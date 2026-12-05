@@ -1,0 +1,3 @@
+# #0508 Stoutland
+
+Wrapped in a sweeping, luxurious beard and warm cloak of shaggy fur, Stoutland braves howling blizzards to rescue stranded travelers on frozen peaks and shipwrecked sailors in icy seas. Its coat insulates so well that hikers buried beside one survive subzero nights without frostbite. Mountain folklore holds that Stoutland can smell a fading heartbeat beneath ten feet of avalanche snow. Trainers who raise one from a Lillipup often swear its wise amber eyes understand unspoken human grief.

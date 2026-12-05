@@ -1,0 +1,3 @@
+# #0626 Bouffalant
+
+Thundering across Unova’s golden plains, Bouffalant channels devastating headbutts capable of derailing a moving train without bruising its own skull. Its dense, curly wool absorbs shock so completely that its horns barely feel the impact of shattering boulders. Frontier ranchers tell stories of herds parting like storm clouds only for trainers brave enough to match their stubborn pride. Many Pokédex scholars suspect Bouffalant and Tauros diverged from a common ancestral bovid adapted to wildly different grasslands.

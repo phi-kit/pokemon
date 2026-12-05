@@ -1,0 +1,3 @@
+# #0708 Phantump
+
+According to grim forest lore, Phantump arises when the wandering spirit of a child lost in deep timber inhabits a decaying tree stump. By mimicking a weeping voice along misty trails, it lures sympathetic travelers off the beaten path so it can gain new playmates—or keep them lost forever. Herbalists still whisper that its sprouting green leaves, steeped at midnight, brew a miraculous panacea, though few dare brave the haunted woods where its hollow eyes glow.

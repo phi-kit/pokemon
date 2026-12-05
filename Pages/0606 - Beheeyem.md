@@ -1,0 +1,3 @@
+# #0606 Beheeyem
+
+Capable of rewriting memories by flashing its tricolor fingertips, Beheeyem drifts silently over arid plateaus and starlit ruins. Whenever livestock vanish near lonely ranches, locals blame hovering silhouettes spotted above wheat fields beneath moonless skies. Community lore insists Beheeyem covertly erases witness recollections—and even League logs—to conceal an extraterrestrial landing site buried beneath Unova's desert sands. Victims who gaze too long at its pulsing lights awaken hours later with pocket watches frozen and strange starlight burned into their minds.

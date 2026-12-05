@@ -1,0 +1,3 @@
+# #0781 Dhelmise
+
+Contrary to appearances, Dhelmise's true body is not the rusted ship's anchor or broken helm, but the spectral green seaweed clinging to them. Animated by lingering soul energy, this seaweed swings its salvaged iron with devastating Steelworker force, ensnaring even massive Wailord to drain their vitality. Old sailors whisper that Dhelmise sprouts from the drowned resentment of wrecked armadas, turning sunken galleons into creeping reef predators whenever a compass needle spins without wind.

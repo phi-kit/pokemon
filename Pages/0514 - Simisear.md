@@ -1,0 +1,3 @@
+# #0514 Simisear
+
+Fueled by an internal furnace that burns sweeter the more sugary treats it devours, Simisear hurls blistering embers from both its blazing tail and fiery crest. Its laid-back, heavy-lidded grin masks explosive aggression the moment a rival threatens its territory or prized sweets. Long-running fan lore famously jokes about Simisear's underdog reputation in popularity polls, inspiring devoted trainers to champion it as a misunderstood hearth guardian. In chill caverns, its sheer warmth creates thriving subterranean oases.

@@ -1,0 +1,3 @@
+# #0853 Grapploct
+
+Forged from pure muscle, Grapploct stalks coastal reefs and crushes prey with grappling holds whose sheer constriction is said to be unmatched among Galar's aquatic fighters. Once an opponent passes out—or a sparring match ends on land—this honorable grappler returns to the sea to recover its strength through Technician-boosted strikes and Octolock holds. Seaside dojo masters revere it as the original inventor of coastal jujitsu, claiming seasoned divers can earn safe passage across its territory simply by bowing before entering the surf.

@@ -1,0 +1,3 @@
+# #0004 Charmander
+
+A steady flame burns at the tip of Charmander's tail from the moment it hatches, flaring brightly when excited and flickering weakly when exhausted or caught in cold rain. In rocky mountain valleys, young Charmander huddle beneath overhangs during storms, listening to the crackle of their tails for reassurance. Trainers have long debated whether the flame truly governs its lifespan or simply mirrors its metabolic heat, though mountain guides swear a dying ember still refuses to go out while its partner keeps fighting.

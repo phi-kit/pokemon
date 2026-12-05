@@ -1,0 +1,3 @@
+# #0012 Butterfree
+
+Dusted with fine, water-repellent scales that also carry toxic spores, Butterfree's broad white wings allow it to flutter steadily across rain-soaked meadows in search of sweet flower nectar. Using sensitive compound eyes and feathery antennae, it tracks blooming fields from miles away, gathering pollen into fuzzy tufts on its legs. Across Kanto and Johto, coastal watchers gather each autumn to witness shimmering clouds of migrating Butterfree cross the ocean at dusk, believing a pink-winged mate among them brings lifelong good fortune.

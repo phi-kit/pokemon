@@ -1,0 +1,3 @@
+# #0837 Rolycoly
+
+Rolling swiftly over jagged cavern floors on its single wheel-like foot, Rolycoly pierces pitch-black mineshafts with the glowing crimson light of its solitary eye. Centuries ago, every Galarian cottage relied on chunks of coal shed from its rocky body to keep winter hearths burning bright. Miners still tap their lanterns in salute whenever one whirs past, believing a sighted Rolycoly brings steady air and safe tunnels.

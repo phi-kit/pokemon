@@ -1,0 +1,3 @@
+# #0990 Iron Treads
+
+Curled into a sleek, metallic wheel with glowing digital eyes, Iron Treads carves scorched trenches straight through bedrock and desert dunes alike. The Violet Book records whispers that this relentless Future Paradox Pokémon is a weaponized rover dispatched by alien surveyors from distant stars. Others speculate that Area Zero's crystalline core forged its titanium treads from humanity's own anxieties over automated machines outliving flesh. Regardless of origin, when its crimson LED visor locks onto a target, nothing in the Asado Desert can slow its rolling fury.

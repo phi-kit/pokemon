@@ -1,0 +1,3 @@
+# #0437 Bronzong
+
+Called the "Bringer of Plenty," Bronzong slept underground for two millennia before its discovery stunned modern excavators and revived ancient agricultural myths. By opening portals to distant rainclouds, its resonant bell-chimes summon life-giving downpours across parched valleys and terraced fields. Farmers still revere it as a guardian spirit of harvests, while scholars wonder if ancient civilizations sealed Bronzong away out of awe for its weather-commanding power.

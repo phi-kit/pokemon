@@ -1,0 +1,3 @@
+# #0327 Spinda
+
+No two Spinda share the same arrangement of crimson spots, with billions of asymmetrical patterns emerging across volcanic ashfields. Its perpetually wobbling, unsteady gait looks helplessly dizzy, yet that erratic stagger deftly foils aimed strikes and disorients predators through Tangled Feet. Ash-basin residents swear its swirling pupils reflect the constant fall of Mt. Chimney's soot, and combat theorists argue its apparent drunkenness is actually a masterwork of deceptive footwork honed to survive rocky mountain slopes.

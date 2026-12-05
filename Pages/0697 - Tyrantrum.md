@@ -1,0 +1,3 @@
+# #0697 Tyrantrum
+
+Reigning unchallenged over the primeval world a hundred million years ago, Tyrantrum crushed thick metal sheets and armored rivals effortlessly between colossal, serrated jaws. Crowned with a rocky crest and a shaggy collar reminiscent of a monarch's mantle, it exudes regal ferocity even in modern fossil laboratories. Paleo-lore buffs still debate whether its once-lush feathering vanished as global climates shifted, leaving behind the bare, scarred tyrant immortalized in stone.

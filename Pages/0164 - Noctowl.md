@@ -1,0 +1,3 @@
+# #0164 Noctowl
+
+Specialized eyes capable of amplifying starlight allow Noctowl to hunt effortlessly through pitch-black canopies, while plush, comb-edged feathers grant it near-total aerial silence. Whenever a puzzle or elusive prey demands deep concentration, it rotates its head nearly upside down to stimulate blood flow and sharpen its keen intellect. Whispered scholarly lore links its hypnotic gaze to ancient psychic sects, claiming sage trainers once kept Noctowl perched beside candlelit desks to ward off illusions. In midnight woods, only the sudden rustle of fallen leaves betrays its dive.

@@ -1,0 +1,3 @@
+# #0503 Samurott
+
+Samurott commands quiet terror with a single icy glare, sheathing twin razor seamitars inside the heavy armor plates guarding its forelegs. With one fluid sweep, it can unsheathe a blade, cleave an adversary, and return the weapon to its scabbard before the water settles. Unovan historians debate whether ancient samurai modeled their lacquered armor after Samurott's crested helm or the Pokémon adapted to honor fallen warlords. Even on four legs, its battle cry rallies entire coastal herds into unbreakable formation.

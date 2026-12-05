@@ -1,0 +1,3 @@
+# #0406 Budew
+
+Nestling beside clear ponds, Budew keeps its twin petals tightly clasped against winter's chill until warm spring sunshine coaxes its bud open. Once unfurled, it scatters mildly irritating pollen on morning breezes, announcing the thaw with a chorus of sneezes. Floaroma gardeners treat emerging Budew as living almanacs, delaying seed sowing until the little Pokémon basks open along stream banks. Old orchard lore even insists that inhaling its first gentle pollen brings an entire season of thriving blossoms.

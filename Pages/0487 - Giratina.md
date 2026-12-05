@@ -1,0 +1,3 @@
+# #0487 Giratina
+
+Banished by Arceus for its untamed violence, Giratina rules the inverted Distortion World, where gravity twists sideways and neither time nor space obeys mortal law. From beyond reflective surfaces, it silently monitors the physical universe, shifting between its grounded Altered Forme and serpentine Origin Forme whenever it crosses dimensional thresholds. Scholars equate Giratina with cosmic antimatter—a fallen sentinel whose rebellion masks a vital role in absorbing reality's darkest instability.

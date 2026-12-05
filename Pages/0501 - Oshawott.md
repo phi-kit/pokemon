@@ -1,0 +1,3 @@
+# #0501 Oshawott
+
+Oshawott keeps a detachable scalchop on its belly grown from the exact same keratinous material as its sharp claws, drawing it like a miniature blade to slice open tough berries or parry incoming strikes. Along Unova's misty riverbanks, young otters polish their shells with river silt until they gleam like porcelain. Riverfolk folklore claims that a cracked scalchop never heals whole; instead, older Oshawott bequeath chipped shells to fledglings as lucky talismans before vanishing downstream to train.

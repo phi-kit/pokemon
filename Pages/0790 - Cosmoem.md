@@ -1,0 +1,3 @@
+# #0790 Cosmoem
+
+Encased in an impenetrable indigo-and-gold shell, Cosmoem rests in absolute stillness while harboring a tiny core denser than lead, weighing nearly a metric ton despite fitting in cupped hands. Though appearing lifeless, its casing feels faintly warm as it greedily drinks in ambient starlight to fuel its metamorphosis. Ancient Alolan monarchs venerated it as the Cocoon of the Stars, and modern cosmologists compare its impossible mass to a slumbering protostar suspended inside a handheld chrysalis.

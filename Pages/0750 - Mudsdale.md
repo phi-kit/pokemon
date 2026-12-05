@@ -1,0 +1,3 @@
+# #0750 Mudsdale
+
+Stoic and unflinching through blistering ash or gale-force winds, Mudsdale cakes its powerful fetlocks in dense, stone-hardened mud that turns every galloping kick into truck-crushing force. Its renowned Stamina hardens its resolve with every blow absorbed, though prolonged downpours soften its clay armor and force a cautious gait. Alolan highland folklore reveres it as the islands' silent mason, crediting tireless Mudsdale teams with hauling ancient temple stones up Paniola's steep ridges while never uttering a single complaint.

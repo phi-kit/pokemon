@@ -1,0 +1,3 @@
+# #0415 Combee
+
+Born as three synchronized bees joined into a single hexagonal unit, Combee spends every sunlit hour ferrying nectar back to its colony's hive. At dusk, hundreds lock together into vast, humming walls that radiate shared warmth through chilly woods. Trainers endlessly scan the lowest face for a telltale crimson mark, knowing only those rare females—just one in eight—can ever ascend into Vespiquen. Beekeepers tell fond stories of the trio's quirky teamwork, with each tiny head bickering softly whenever a breeze upsets their formation.
