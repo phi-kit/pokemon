@@ -23,3 +23,14 @@ Sizzlipede burrows beneath warm stones alongside Larvesta and Torkoal, sharing s
 ### Natural Enemies
 
 Sizzlipede is hunted relentlessly by sharp-beaked birds like Rookidee and Fletchling before its carapace hardens, and it faces fierce territorial hostility from Venipede and Whirlipede along forest floors. Damp-dwelling Chewtle also douse its fiery underside near creek beds.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Dark, Steel
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Water, Flying
+- **Resistances (0.5×):** Ice, Fighting, Bug, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Fire / Bug**-type Pokémon, Sizzlipede exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).

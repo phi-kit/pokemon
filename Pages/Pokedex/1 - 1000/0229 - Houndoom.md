@@ -27,3 +27,13 @@ Houndoom's bone-chilling howls clear vast stretches of dark forest, creating wid
 ### Natural Enemies
 
 Houndoom clashes viciously with Arcanine, Mightyena, and Umbreon for supremacy over nocturnal woodlands and mountain passes. It also drives off encroaching Ursaring and Granbull, leaving scorched trails that warn rivals never to cross its pack's territory.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Ghost, Steel
+- **Weaknesses (2×):** Water, Fighting, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Ghost, Dark, Steel
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Fire**-type Pokémon, Houndoom exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

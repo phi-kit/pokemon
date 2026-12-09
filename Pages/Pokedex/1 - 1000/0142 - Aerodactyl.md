@@ -27,3 +27,13 @@ Soaring over jagged volcanic peaks and windswept prehistoric cliffs, Aerodactyl 
 ### Natural Enemies
 
 Fierce and territorial, Aerodactyl violently contests mountain skies with Charizard, Dragonite, and Salamence over prime alpine hunting ranges. Storm-wielding Zapdos and crushing aquatic titans like Blastoise and Gyarados along sea cliffs are among its deadliest adversaries.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Fighting, Flying, Bug
+- **Weaknesses (2×):** Water, Electric, Ice, Rock, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Rock / Flying**-type Pokémon, Aerodactyl exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Bug**. On the downside, it must stay cautious against **Water**, **Electric**, **Ice**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

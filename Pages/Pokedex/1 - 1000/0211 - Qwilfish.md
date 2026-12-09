@@ -27,3 +27,12 @@ Qwilfish drifts near coastal kelp beds and rocky reefs alongside Tentacool, Skre
 ### Natural Enemies
 
 Swollen with water to appear larger, Qwilfish still faces relentless pursuit from armored predators like Sharpedo, Gyarados, and Pelipper. In shallow bays, electric hunters such as Lanturn and Eelektrik also force it to retreat into tangled seaweed.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Poison
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Electric, Ground, Psychic
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
+
+As a dual **Water / Poison**-type Pokémon, Qwilfish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

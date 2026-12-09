@@ -23,3 +23,15 @@ Masquerain hovers over misty lakes at dusk alongside Yanma and Ribombee, darting
 ### Natural Enemies
 
 Sharp-eyed Fearow and Swellow rarely fall for Masquerain's intimidating eye-patterned antennae once they learn its bluff, diving hard to ground it. Sudden rainstorms also leave it vulnerable to grounded predators like Kecleon and Manectric while it dries its wings beneath broad leaves.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Dark
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Fire, Electric, Ice, Flying
+- **Resistances (0.5×):** Bug
+- **Quad Resistances (0.25×):** Grass, Fighting
+- **Immunities (0×):** Ground
+
+As a dual **Bug / Flying**-type Pokémon, Masquerain exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).

@@ -23,3 +23,12 @@ Charging across sun-baked plains, Blitzle grazes peacefully alongside Deerling a
 ### Natural Enemies
 
 Blitzle must outrun swift savanna predators like Liepard and Krokorok that ambush stragglers near watering holes. Aggressive territorial flyers like Unfezant and Braviary also dive at it when thunderstorms scatter its herd.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Blitzle exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

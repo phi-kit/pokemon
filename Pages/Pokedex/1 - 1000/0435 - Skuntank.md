@@ -23,3 +23,13 @@ Claiming sprawling briar patches and wasteland hollows, Skuntank coexists comfor
 ### Natural Enemies
 
 Large woodland alphas such as Ursaring, Houndoom, and Luxray frequently clash with Skuntank over prized carcasses, enduring its long-range tail spray to drive the stubborn scavenger away from their kills.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Dark
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Fairy
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Grass, Poison, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Poison / Dark**-type Pokémon, Skuntank exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Generous Delibird carries bundles of berries in its rolled tail, freely sharing 
 ### Natural Enemies
 
 Delibird's bulging food sack makes it a prime target for thieving Sneasel, Murkrow, and Glalie lurking along snowy ridges. Overhead, predatory Braviary and Skarmory also pursue it across frozen valleys, forcing Delibird to hurl spare provisions to distract them.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Ground, Flying, Bug, Dragon
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Fire, Electric, Steel
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Ice / Flying**-type Pokémon, Delibird exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Ground**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass** and **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, and **Steel** threats (2×).

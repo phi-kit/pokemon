@@ -27,3 +27,13 @@ Blaziken commands respect across rugged highland ridges, occasionally crossing p
 ### Natural Enemies
 
 Fierce aerial hunters such as Talonflame and Staraptor dive at Blaziken when it bounds over open plateaus, contesting the same sun-baked hunting grounds. Near volcanic springs and coastal cliffs, heavyweights like Swampert and Gyarados pose an overwhelming elemental threat.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Bug, Rock, Dark, Steel
+- **Weaknesses (2×):** Water, Ground, Flying, Psychic
+- **Resistances (0.5×):** Fire, Grass, Ice, Dark, Steel
+- **Quad Resistances (0.25×):** Bug
+
+As a dual **Fire / Fighting**-type Pokémon, Blaziken exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

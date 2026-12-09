@@ -23,3 +23,11 @@ Slaking lounges beneath ancient fruit trees where Passimian and Tropius gather, 
 ### Natural Enemies
 
 Ambitious challengers like Hariyama and Pangoro occasionally test their might against a waking Slaking, only to learn how terrifying its brief bursts of power can be. Clever scavengers like Sableye and Weavile try to pilfer its piled fruit during its long stretches of immobility.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Slaking relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

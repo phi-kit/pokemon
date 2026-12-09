@@ -23,3 +23,12 @@ Bergmite huddles in tight bands across frozen fjords alongside Spheal, Piplup, a
 ### Natural Enemies
 
 Heavyweight coastal brawlers like Crabrawler, Machoke, and Lucario can shatter Bergmite's brittle ice shell with a single focused blow. Fire-wielding travelers such as Houndoom and Arcanine also force it to slide rapidly into freezing surf.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Bergmite exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

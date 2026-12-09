@@ -23,3 +23,12 @@ Preferring solitary stretches of northern coastline, Prinplup maintains a quiet,
 ### Natural Enemies
 
 Shoreline hunters such as Luxio and Electabuzz pose a grave danger to Prinplup, sending crackling currents across wet rocks where it waddles ashore. Cunning Sneasel also ambush it along snowy cliffs before it can slip back into the surf.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Prinplup exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Seedot hangs motionless among the oak boughs beside Pineco and Slakoth, mimickin
 ### Natural Enemies
 
 Pidgey and Taillow routinely peck at dangling Seedot, mistaking them for real nuts until the startled Pokémon tumbles free and scurries away. On the ground, foraging Skwovet and Zigzagoon constantly try to stash Seedot away in their winter burrows.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Seedot exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Ferocious yet strangely musical in its primordial rage, Scream Tail roams the mi
 ### Natural Enemies
 
 Scream Tail unleashes ear-splitting, disorienting screeches at futuristic intruders like Iron Bundle, Iron Valiant, and Iron Jugulis whenever they enter its primal cliffs. It also snaps savagely at Noivern and Talonflame that swoop too close to its roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ghost, Steel
+- **Resistances (0.5×):** Psychic
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Fairy / Psychic**-type Pokémon, Scream Tail exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

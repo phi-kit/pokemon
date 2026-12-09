@@ -23,3 +23,13 @@ Breloom patrols dense woodland thickets alongside Heracross and Pinsir, sharing 
 ### Natural Enemies
 
 Swift aerial strikers like Swellow and Talonflame exploit Breloom's vulnerability from above, forcing the agile brawler to weave through tight branches where wings cannot spread. Territorial Zangoose and Primeape also clash fiercely with Breloom over prime berry groves.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Water, Ice, Ground, Rock, Dark, Steel
+- **Quad Weaknesses (4×):** Flying
+- **Weaknesses (2×):** Fire, Ice, Poison, Psychic, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass, Ground, Rock, Dark
+
+As a dual **Grass / Fighting**-type Pokémon, Breloom exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Rock**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Psychic**, and **Fairy** threats (2×).

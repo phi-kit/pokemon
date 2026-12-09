@@ -23,3 +23,11 @@ Exploud communicates over vast mountain ranges with other booming titans like Ty
 ### Natural Enemies
 
 Stoic alpine brawlers such as Machamp and Hariyama meet Exploud's earth-shaking bellows head-on, clashing in thunderous duels that echo through entire valleys. Territorial Aggron also fiercely evict Exploud whenever its sonic blasts fracture their prized iron-rich mountainsides.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Exploud relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

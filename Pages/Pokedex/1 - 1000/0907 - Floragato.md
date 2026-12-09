@@ -23,3 +23,12 @@ Floragato travels woodland edges in loose understanding with Breloom and Roselia
 ### Natural Enemies
 
 Proud and quick to retaliate when slighted, Floragato clashes regularly with Scyther and Shiftry over prime forest hunting lanes. It also avoids Talonflame and Pyroar, whose scorching ambushes can easily singe the hardened bud tied to its vine.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Floragato exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

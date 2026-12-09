@@ -27,3 +27,11 @@ Raising its young across expansive savannas, Kangaskhan grazes peacefully alongs
 ### Natural Enemies
 
 Any predator foolish enough to approach Kangaskhan's pouch—most notably Persian, Houndoom, and Arbok—is met with ferocious, relentless retaliation. Territorial heavyweights like Rhydon, Nidoking, and Machamp also clash with Kangaskhan over oasis watering grounds.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Kangaskhan relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

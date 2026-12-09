@@ -23,3 +23,13 @@ Dwelling within mist-shrouded volcanic peaks untouched by outsiders, Volcanion s
 ### Natural Enemies
 
 Earth-shattering titans like Groudon, Tyranitar, and Garchomp clash violently with Volcanion whenever they disturb its secluded volcanic ranges. Storm-wielding Zapdos, Zekrom, and territorial Gyarados also contest the boiling lakes and thunderheads surrounding its lair.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Ground, Bug, Rock, Steel
+- **Weaknesses (2×):** Electric, Ground, Rock
+- **Resistances (0.5×):** Bug, Fairy
+- **Quad Resistances (0.25×):** Fire, Ice, Steel
+
+As a dual **Fire / Water**-type Pokémon, Volcanion exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Ground**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire**, **Ice**, and **Steel** and 0.5× resistance against **Bug** and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

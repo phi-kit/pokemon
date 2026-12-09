@@ -27,3 +27,13 @@ Floette dances through sunlit glades with Lilligant, Sunflora, and Butterfree, r
 ### Natural Enemies
 
 Polluting creatures like Garbodor, Muk, and Weezing poison the soil of Floette's cherished flowerbeds, provoking its fierce indignation. Steel-shelled raiders such as Scizor and Corviknight also shred its blossoms when passing through meadowland.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Floette exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,14 @@ Sensing the aura of living beings from over half a mile away, Lucario shares hig
 ### Natural Enemies
 
 Malicious entities like Spiritomb radiate corrupt auras that Lucario instinctively confronts, while cunning Alakazam and fierce Houndoom test its composure in high-stakes territorial clashes.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Steel
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Dragon, Dark, Steel
+- **Quad Resistances (0.25×):** Bug, Rock
+- **Immunities (0×):** Poison
+
+As a dual **Fighting / Steel**-type Pokémon, Lucario exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Bug** and **Rock**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Dragon**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

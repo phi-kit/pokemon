@@ -23,3 +23,14 @@ A prehistoric juggernaut of deep trenches and rocky shores, Carracosta shares va
 ### Natural Enemies
 
 Carracosta crushes the shells of rivals and prey like Crustle, Cloyster, and Omastar, while waging fierce territorial wars against Samurott, Jellicent, and Sharpedo. Along brackish river mouths, its crushing jaws also clash with Seismitoad and Eelektross.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Water / Rock**-type Pokémon, Carracosta exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

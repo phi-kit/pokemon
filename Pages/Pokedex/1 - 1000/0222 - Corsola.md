@@ -27,3 +27,14 @@ Corsola forms vibrant living reefs in warm tropical seas, providing essential sh
 ### Natural Enemies
 
 Mareanie and Toxapex are Corsola's most relentless natural predators, trailing its colonies to feast directly on the regenerating coral branches atop its head. Warming ocean currents and aggressive Sharpedo or Bruxish also damage its fragile shallow-water sanctuaries.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Water / Rock**-type Pokémon, Corsola exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

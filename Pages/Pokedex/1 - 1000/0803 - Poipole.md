@@ -23,3 +23,12 @@ Playful and endlessly curious, Poipole bonds easily with lively, expressive Pok�
 ### Natural Enemies
 
 Poipole's mischievous venom sprays frequently irritate watchful island guardians like Tapu Koko, Tapu Lele, and Silvally whenever it strays through an Ultra Wormhole. Territorial predators such as Crobat, Salazzle, and Dragalge also snap at it when it trespasses into their caverns.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Poipole exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

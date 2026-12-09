@@ -23,3 +23,14 @@ Gentle and placid, Clodsire ferries smaller marshland neighbors like Tadbulb, Lo
 ### Natural Enemies
 
 When aggressive predators such as Krookodile, Veluza, or Kilowattrel lunge at it in the shallows, Clodsire calmly juts out thick, venomous spines from its back to deter them. It also stands unmoved against territorial Toxicroak and Barraskewda.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Poison, Rock, Steel, Fairy
+- **Weaknesses (2×):** Water, Ice, Ground, Psychic
+- **Resistances (0.5×):** Fighting, Bug, Rock, Fairy
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Poison / Ground**-type Pokémon, Clodsire exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Fighting**, **Bug**, **Rock**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ice**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

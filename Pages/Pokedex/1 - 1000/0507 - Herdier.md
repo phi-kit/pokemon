@@ -23,3 +23,11 @@ Loyal and dependable, Herdier works naturally alongside Watchog and Sawsbuck to 
 ### Natural Enemies
 
 Herdier fiercely confronts prowling Liepard and packs of Pawniard that attempt to raid the clearings it guards. In rocky hills, it also clashes with territorial Krokorok and unruly Scrafty whenever they try to intimidate smaller Pokémon.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Herdier relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

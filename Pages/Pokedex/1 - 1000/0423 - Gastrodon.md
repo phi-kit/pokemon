@@ -27,3 +27,13 @@ Gliding slowly across muddy estuaries and shallow bays, Gastrodon shares peacefu
 ### Natural Enemies
 
 Aggressive pincer-bearing predators like Kingler and Crawdaunt frequently nip at Gastrodon's soft, shell-less body, though its sticky purple mucus usually forces them to retreat. Roaming Sharpedo also drive it back into muddy shallows whenever it ventures too far offshore.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Grass
+- **Resistances (0.5×):** Fire, Poison, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Water / Ground**-type Pokémon, Gastrodon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.

@@ -23,3 +23,12 @@ Pyukumuku clings contentedly to calm tidal flats alongside fellow slow-moving re
 ### Natural Enemies
 
 Pyukumuku is frequently harassed by hungry coastal hunters like Wingull, Pelipper, and Bruxish, though most recoil in shock when it launches its fist-shaped innards to punch them away. Invasive coral eaters such as Mareanie also jostle it for prime tidepool perches.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Pyukumuku exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Embodying the thunderous pursuit of Ideals, Zekrom inspires deep awe among resol
 ### Natural Enemies
 
 Zekrom is bound in an ancient, sky-splitting rivalry with Reshiram, its twin of Truth, while both constantly guard against Kyurem, the hollow ice dragon that seeks to fuse with and consume their power. Ruthless agents of chaos like Hydreigon and Thundurus also clash against its righteous thunder.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying, Dragon
+- **Weaknesses (2×):** Ice, Ground, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Grass, Flying, Steel
+- **Quad Resistances (0.25×):** Electric
+
+As a dual **Dragon / Electric**-type Pokémon, Zekrom exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Electric** and 0.5× resistance against **Fire**, **Water**, **Grass**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ice**, **Ground**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

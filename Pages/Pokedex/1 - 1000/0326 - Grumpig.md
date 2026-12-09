@@ -23,3 +23,12 @@ Grumpig performs hypnotic, rhythmic steps in quiet mountain clearings alongside 
 ### Natural Enemies
 
 Shadowy ambushers like Absol, Mightyena, and Banette easily resist Grumpig's psychic dances, closing in swiftly to disrupt its focus. Greedy Sableye also lurk along its woodland trails, eyeing the gleaming black pearls embedded across Grumpig's forehead and torso.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Grumpig exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

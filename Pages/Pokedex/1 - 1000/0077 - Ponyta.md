@@ -27,3 +27,12 @@ Ponyta races across sunlit grasslands alongside Blitzle, Mudbray, and Doduo, usi
 ### Natural Enemies
 
 Young Ponyta must outrun swift savanna predators such as Houndoom, Persian, and Fearow that attempt to isolate foals from the herd. Sudden rainstorms summoned by Politoed or ambushes from river-dwelling Golduck also threaten its fiery mane.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Ponyta exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

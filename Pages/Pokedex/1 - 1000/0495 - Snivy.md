@@ -23,3 +23,12 @@ Snivy basks peacefully in sunlit forest clearings alongside Petilil and Deerling
 ### Natural Enemies
 
 Swift woodland stalkers like Purrloin and Swoobat frequently attempt to ambush Snivy before it can slip into the undergrowth. Territorial pests such as Venipede also clash with it over prime sun-dappled brambles and tender forest shoots.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Snivy exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

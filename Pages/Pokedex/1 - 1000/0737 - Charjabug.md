@@ -23,3 +23,12 @@ Charjabug often hunkers down among leaf litter beside electric companions like T
 ### Natural Enemies
 
 Despite its defensive husk, Charjabug is still harried by determined predators like Toucannon and Salandit that try to flip it over to reach softer gaps. Heat-seeking scavengers such as Heatmor and Houndour also pry it from damp mulch when they sense the warmth of its internal battery.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Electric
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Flying, Psychic, Dark
+- **Weaknesses (2×):** Fire, Rock
+- **Resistances (0.5×):** Electric, Grass, Fighting, Steel
+
+As a dual **Bug / Electric**-type Pokémon, Charjabug exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

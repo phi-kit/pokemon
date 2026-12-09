@@ -23,3 +23,13 @@ Kommo-o stands as an honorable sentinel of remote canyons, sharing quiet mutual 
 ### Natural Enemies
 
 Kommo-o engages in earth-shaking territorial clashes with apex dragons and titans like Salamence, Hydreigon, Tyranitar, and Bewear to prove its mastery of the highlands. It also bristles defensively against radiant fairy guardians such as Gardevoir, Sylveon, and Tapu Koko.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dragon, Dark, Steel
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Ice, Flying, Psychic, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Bug, Rock, Dark
+
+As a dual **Dragon / Fighting**-type Pokémon, Kommo-o exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Bug**, **Rock**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Flying**, **Psychic**, and **Dragon** threats (2×).

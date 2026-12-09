@@ -27,3 +27,13 @@ Decidueye forms silent, mutually respectful partnerships with nocturnal forest g
 ### Natural Enemies
 
 Decidueye regularly contests high-canopy hunting lanes with aggressive raptors like Toucannon and Braviary, using stealth to outmaneuver their brute strength. It also wards off cunning nocturnal raiders such as Houndoom, Honchkrow, and Salazzle that threaten the equilibrium of its wooded domain.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Ghost
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Fire, Ice, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Grass / Ghost**-type Pokémon, Decidueye exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,12 @@ Medicham practices fluid, dance-like forms in secluded highland shrines alongsid
 ### Natural Enemies
 
 Cunning spectral ambushers like Sableye and Gengar exploit the quiet mountain ruins Medicham favors, striking from blind spots that test even its heightened sixth sense. Aggressive aerial hunters like Staraptor and Talonflame also dive upon Medicham when it crosses open ridges.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Psychic
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Fighting, Poison, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Ghost, Fairy
+- **Resistances (0.5×):** Fighting, Rock
+
+As a dual **Fighting / Psychic**-type Pokémon, Medicham exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Fighting**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Rock**. On the downside, it must stay cautious against **Flying**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

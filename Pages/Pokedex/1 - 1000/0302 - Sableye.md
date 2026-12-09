@@ -27,3 +27,13 @@ Sableye skulks through the deepest subterranean galleries alongside Zubat and Du
 ### Natural Enemies
 
 Carbink is Sableye's most coveted prey, relentlessly hunted through crystal caverns for the sparkling gems embedded in its body, though Gabite often swoops in to contest the same prized quarry. Sableye also wages bitter turf wars with Mawile over the darkest cave alcoves, trading ambushes in the gloom.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Fairy
+- **Resistances (0.5×):** Poison
+- **Immunities (0×):** Normal, Fighting, Psychic
+
+As a dual **Dark / Ghost**-type Pokémon, Sableye exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Psychic** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

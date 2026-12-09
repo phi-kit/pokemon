@@ -23,3 +23,14 @@ Drifting like a glassy jellyfish from Ultra Deep Sea, Nihilego shows no true loy
 ### Natural Enemies
 
 Nihilego latches parasitically onto powerful hosts, drawing fierce retaliation from Alola's guardians Tapu Koko, Tapu Lele, and Tapu Fini as well as Silvally. Celestial protectors like Solgaleo and Lunala also drive it back through wormholes to stop its neurotoxins from spreading.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Poison
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Bug, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Water, Psychic, Steel
+- **Resistances (0.5×):** Normal, Fire, Flying, Bug, Fairy
+- **Quad Resistances (0.25×):** Poison
+
+As a dual **Rock / Poison**-type Pokémon, Nihilego exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Poison** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Steel** threats (2×).

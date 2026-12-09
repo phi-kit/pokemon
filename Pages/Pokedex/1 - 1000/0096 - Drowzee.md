@@ -23,3 +23,12 @@ Wandering twilight thickets in search of pleasant dreams, Drowzee frequently sha
 ### Natural Enemies
 
 Drowzee is stalked through the dusk by dark-furred predators like Houndour, Murkrow, and Sneasel that resist its hypnotic pendulums. Aggressive woodland insects such as Scyther and Pinsir also overwhelm Drowzee before it can lull them to sleep.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Drowzee exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

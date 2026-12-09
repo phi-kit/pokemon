@@ -23,3 +23,12 @@ Flashing its tri-colored fingers to converse in silent code, Beheeyem shares sol
 ### Natural Enemies
 
 Beheeyem is feared across pastures and badlands for rewriting the memories of prey like Dubwool and startling desert hunters like Krookodile and Mandibuzz. Rival psychics like Reuniclus and cunning dark predators like Zoroark fiercely resist its telepathic intrusions.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Beheeyem exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

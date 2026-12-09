@@ -23,3 +23,11 @@ Greedent tolerates placid, fruit-bearing giants like Tropius and Abomasnow, ling
 ### Natural Enemies
 
 Thievul regularly raid Greedent's hidden berry larders, relying on speed to outrun the furious squirrel once its theft is discovered. Aggressive foraging rivals like Ursaring and Snorlax also clash with Greedent whenever a bumper berry grove cannot satisfy them all.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Greedent relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

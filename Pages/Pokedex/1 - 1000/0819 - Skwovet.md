@@ -23,3 +23,11 @@ Skwovet happily shares orchard canopies with fellow berry-loving foragers like P
 ### Natural Enemies
 
 Sly Nickit are Skwovet's most persistent tormentors, waiting until its cheeks are stuffed full of berries before startling it into dropping its hoard. Overhead, swooping Rookidee and Pidgeotto constantly scan the treetops for slow, overstuffed Skwovet.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Skwovet relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

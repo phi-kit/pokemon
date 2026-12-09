@@ -23,3 +23,13 @@ Inkay drifts through dim coastal waters alongside Lanturn, Finneon, and Chinchou
 ### Natural Enemies
 
 Swift marine hunters such as Sharpedo, Clawitzer, and Pelipper regularly target Inkay before its flashing light patterns can disorient them. Coastal scavengers like Wingull and Ariados along tidal rocks also snap at it when it rises to the surface.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Psychic, Ghost
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fairy
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Psychic**-type Pokémon, Inkay exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fairy** threats (2×).

@@ -23,3 +23,14 @@ Doublade patrols crumbling fortresses in silent coordination with Golurk, Cofagr
 ### Natural Enemies
 
 Relentless steel-hunters such as Tinkaton and Bisharp seek to test their mettle against Doublade's synchronized slashes. Fiery marauders like Pyroar and Houndoom, along with earth-shaking Excadrill, regularly force it to defend its ancestral vaults.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Ghost
+- **Strong Against (Offensive STAB 2×):** Ice, Psychic, Rock, Ghost, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Grass, Ice, Flying, Psychic, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Poison
+
+As a dual **Steel / Ghost**-type Pokémon, Doublade exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Poison**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

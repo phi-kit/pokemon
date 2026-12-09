@@ -27,3 +27,12 @@ A hollow, frozen husk waiting endlessly for a hero to fill its void, Kyurem endu
 ### Natural Enemies
 
 Kyurem hungers relentlessly to absorb Reshiram or Zekrom to restore the single primordial dragon it once was, placing it in eternal conflict with both. It is also fiercely opposed by Cobalion, Terrakion, Virizion, and Keldeo, who bravely defend the frozen wilds from its encroaching ice.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fighting, Rock, Dragon, Steel, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass
+
+As a dual **Dragon / Ice**-type Pokémon, Kyurem exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Fighting**, **Rock**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

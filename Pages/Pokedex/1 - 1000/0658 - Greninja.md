@@ -27,3 +27,13 @@ Greninja moves through moonlit marshes and waterfalls in quiet understanding wit
 ### Natural Enemies
 
 Crackling hunters such as Electivire, Kilowattrel, and Galvantula pose an acute danger to Greninja whenever it surfaces in open water. Ferocious woodland brawlers like Chesnaught and Pangoro also clash violently with it along forested riverbanks.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Dark
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Electric, Grass, Fighting, Bug, Fairy
+- **Resistances (0.5×):** Fire, Water, Ice, Ghost, Dark, Steel
+- **Immunities (0×):** Psychic
+
+As a dual **Water / Dark**-type Pokémon, Greninja exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Drawn to meteor-strewn highlands, Cleffa dances through starlit clearings with I
 ### Natural Enemies
 
 Cleffa's small stature and nocturnal curiosity make it vulnerable to swooping Murkrow, Sneasel, and Zubat patrolling mountain rims. Houndour packs roaming the foothills also force Cleffa to retreat deep into hidden rocky fissures before dawn.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Cleffa exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Fierce and solitary by nature, Veluza rarely keeps true companions, though it oc
 ### Natural Enemies
 
 Veluza is a terror of Paldean lakes and coastlines, relentlessly hunting Wiglett, Finizen, and Arrokuda after jettisoning excess flesh to sharpen its psychic focus and speed. It also clashes viciously with Dondozo and Gyarados over control of the deepest lake basins.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Fighting, Poison, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass, Bug, Ghost, Dark
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
+
+As a dual **Water / Psychic**-type Pokémon, Veluza exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

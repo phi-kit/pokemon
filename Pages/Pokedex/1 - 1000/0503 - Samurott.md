@@ -27,3 +27,12 @@ As a dignified guardian of rivers and coasts, Samurott holds deep mutual respect
 ### Natural Enemies
 
 Samurott engages in fierce territorial duels with ruthless aquatic predators like Carracosta and Jellicent that threaten coastal ecosystems. On land, its disciplined pride often pits it against bladed rivals such as Bisharp and aggressive brawlers like Emboar.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Samurott exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

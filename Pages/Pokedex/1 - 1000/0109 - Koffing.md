@@ -23,3 +23,12 @@ Floating lazily through smoky volcanic vents and overgrown waste hollows, Koffin
 ### Natural Enemies
 
 Koffing is swiftly chased away from clean valleys by psychic guardians such as Kadabra and Espeon, which disperse its foul gas clouds from afar. Ground-shaking Sandslash and Diglett also disrupt the hollow crevices where Koffing rests.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Koffing exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

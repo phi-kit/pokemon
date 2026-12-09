@@ -23,3 +23,13 @@ Fiercely loyal and dignified, Houndstone keeps quiet night vigil over ancient bu
 ### Natural Enemies
 
 Houndstone erupts into terrifying fury against any trespasser—especially Sableye, Sneasel, or Zoroark—that dares to touch or mock the stone marker atop its head. It also drives off Houndoom and Krookodile packs that disturb the peaceful hollows where it rests.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Houndstone exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

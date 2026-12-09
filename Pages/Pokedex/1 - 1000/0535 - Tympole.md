@@ -23,3 +23,12 @@ Vibrating its cheeks to warn pond mates of approaching danger, Tympole shares ca
 ### Natural Enemies
 
 Tympole is relentlessly hunted in murky shallows by aggressive Basculin and snapping Sandile. Diving waterfowl like Tranquill and hungry Joltik along the reeds also force it to stay submerged among dense lily pads.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Tympole exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

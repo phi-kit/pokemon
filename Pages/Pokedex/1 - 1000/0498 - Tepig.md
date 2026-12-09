@@ -23,3 +23,12 @@ Cheerful and food-motivated, Tepig happily forages for fallen berries alongside 
 ### Natural Enemies
 
 Cunning thieves like Purrloin and Scraggy routinely try to snatch freshly roasted berries right out from under Tepig's snout. In damp riverbanks, territorial Tympole and Basculin splash it with chilly water to drive it away from lush shoreline bushes.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Tepig exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

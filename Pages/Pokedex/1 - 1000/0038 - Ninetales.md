@@ -27,3 +27,12 @@ Revered across misty mountain ridges, Ninetales occasionally shares ancient wood
 ### Natural Enemies
 
 Ninetales fiercely repels brazen territorial invaders such as Houndoom, Zoroark, and Weavile that attempt to claim its ancestral groves. Powerful rock and water rivals like Tyranitar, Gyarados, and Golduck also pose formidable threats when droughts force ranges to overlap.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Ninetales exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

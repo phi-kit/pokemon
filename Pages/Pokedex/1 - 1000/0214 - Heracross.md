@@ -27,3 +27,13 @@ Heracross wanders sweet-smelling forests alongside Butterfree, Beautifly, and Co
 ### Natural Enemies
 
 Across most forests, Heracross and Pinsir are legendary rivals, locking horns in thunderous shoving matches over the richest honey trees. It also fiercely battles Vikavolt for prime treetop sap, while swooping Talonflame and Fearow dive at it whenever it clings exposed to high trunks.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Psychic, Rock, Dark, Steel
+- **Quad Weaknesses (4×):** Flying
+- **Weaknesses (2×):** Fire, Psychic, Fairy
+- **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
+
+As a dual **Bug / Fighting**-type Pokémon, Heracross exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).

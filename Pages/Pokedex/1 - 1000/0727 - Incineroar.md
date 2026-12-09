@@ -23,3 +23,13 @@ Despite its brash demeanor, Incineroar earns the quiet respect of honorable braw
 ### Natural Enemies
 
 Incineroar clashes violently with dominant apex fighters like Pangoro, Bewear, and Krookodile whenever their rugged territories overlap. It also harbors an intense rivalry with aggressive canyon hunters such as Lycanroc and Kommo-o, turning cliffside encounters into explosive contests of dominance.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Dark
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Ghost, Steel
+- **Weaknesses (2×):** Water, Fighting, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Ghost, Dark, Steel
+- **Immunities (0×):** Psychic
+
+As a dual **Fire / Dark**-type Pokémon, Incineroar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Chewing leaves into cozy hoods, Sewaddle thrives peacefully alongside Cottonee, 
 ### Natural Enemies
 
 Sewaddle is a prime target for hungry forest birds like Pidove and Unfezant, as well as aggressive bugs like Venipede. Gliding Emolga also raid its leafy branches for tender buds, forcing it to hide motionless beneath broad foliage.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Psychic, Rock, Dark
+- **Quad Weaknesses (4×):** Fire, Flying
+- **Weaknesses (2×):** Ice, Poison, Bug, Rock
+- **Resistances (0.5×):** Water, Electric, Fighting
+- **Quad Resistances (0.25×):** Grass, Ground
+
+As a dual **Bug / Grass**-type Pokémon, Sewaddle exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).

@@ -23,3 +23,12 @@ Regirock stands as an ancient, living monument sculpted by Regigigas, sharing a 
 ### Natural Enemies
 
 Destructive mountain titans like Tyranitar, Aggron, and Metagross occasionally trespass upon Regirock's desert tomb, provoking earth-rending clashes where Regirock simply repairs its shattered body with fresh boulders. Powerful torrent-summoners like Swampert and Sceptile also threaten its ancient stone frame.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Regirock exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

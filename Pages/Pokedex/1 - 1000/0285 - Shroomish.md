@@ -23,3 +23,12 @@ Shroomish clusters beneath damp, rotting logs alongside Paras and Morelull, brea
 ### Natural Enemies
 
 Foraging Swinub and Spoink root through the undergrowth in search of plump mushrooms, occasionally nudging Shroomish and triggering defensive bursts of noxious spores. Bold Taillow and Pikipek also probe the leaf litter whenever Shroomish emerges into a sunbeam.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Shroomish exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

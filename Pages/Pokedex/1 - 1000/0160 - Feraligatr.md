@@ -23,3 +23,12 @@ As an apex ambush hunter of marshes and estuaries, Feraligatr maintains an uneas
 ### Natural Enemies
 
 Feraligatr engages in brutal territorial battles with Gyarados and Krookodile wherever broad rivers meet coastal deltas. On land, its lumbering patrols bring it into fierce conflict with Ursaring and Scyther whenever it strays too deep into coastal woodlands.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Feraligatr exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

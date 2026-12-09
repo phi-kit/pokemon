@@ -23,3 +23,11 @@ Spinda staggers amiably through ash-draped valleys alongside Swablu and Skitty, 
 ### Natural Enemies
 
 Predators like Skarmory and Mightyena often try to corner Spinda on the ash plains, though Spinda's baffling, erratic footwork frequently causes their lunges to miss completely. Stern brawlers like Hariyama and Breloom, however, quickly cut through its dizzying dance when it stumbles into their territory.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Spinda relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

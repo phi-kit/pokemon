@@ -23,3 +23,12 @@ Anchoring its curled tail to swaying coral branches, Horsea shelters within calm
 ### Natural Enemies
 
 Horsea is constantly hunted by swift reef predators such as Carvanha, Tentacool, and Pelipper dipping low over shallow lagoons. Electric marine prowlers like Chinchou and Lanturn also flush Horsea out from its leafy sea-fan hideouts.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Horsea exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

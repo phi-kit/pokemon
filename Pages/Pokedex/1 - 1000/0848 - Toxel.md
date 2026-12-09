@@ -23,3 +23,13 @@ Toxel waddles around stagnant marshes and industrial ditches alongside Trubbish 
 ### Natural Enemies
 
 Territorial ground dwellers like Sandaconda and Excadrill easily shrug off Toxel's weak static sparks and drive it out of dry burrows. Swooping Corvisquire and hungry Thievul also harass lone juveniles that stray too far from toxic pools.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Poison
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Flying, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Psychic
+- **Resistances (0.5×):** Electric, Grass, Fighting, Poison, Flying, Bug, Steel, Fairy
+
+As a dual **Electric / Poison**-type Pokémon, Toxel exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, **Poison**, **Flying**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Psychic** threats (2×).

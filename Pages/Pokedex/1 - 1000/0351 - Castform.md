@@ -27,3 +27,11 @@ Castform drifts effortlessly on shifting barometric currents alongside Cherrim, 
 ### Natural Enemies
 
 Aggressive sky predators like Swellow, Fearow, and Murkrow frequently chase Castform through squalls, attempting to knock the fragile weather spirit out of the air before it can shift forms. Bold brawlers like Breloom and Medicham also swat it aside whenever it hovers too low over woodland clearings.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Castform relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

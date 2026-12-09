@@ -23,3 +23,15 @@ Generating intense magnetic fields that draw thunderclouds overhead, Magneton ho
 ### Natural Enemies
 
 Magneton's greatest natural foes are earth-shakers like Dugtrio, Rhydon, and Nidoking, whose seismic tremors disrupt its hovering formation. Scorching rivals such as Charizard, Magmar, and Arcanine also easily melt through its linked steel bodies.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Steel
+- **Strong Against (Offensive STAB 2×):** Water, Ice, Flying, Rock, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Fire, Fighting
+- **Resistances (0.5×):** Normal, Electric, Grass, Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Flying, Steel
+- **Immunities (0×):** Poison
+
+As a dual **Electric / Steel**-type Pokémon, Magneton exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).

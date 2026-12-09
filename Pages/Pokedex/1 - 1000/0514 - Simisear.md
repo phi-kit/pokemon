@@ -23,3 +23,12 @@ Energized by sweet foods and fiery camaraderie, Simisear shares sunlit orchards 
 ### Natural Enemies
 
 Simisear clashes frequently with territorial water-dwellers like Seismitoad and Carracosta that douse its embers near coastal cliffs. Greedy scavengers like Garbodor and Liepard also ignite its temper when they raid its prized berry caches.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Simisear exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Naganadel soars gracefully across Ultra Megalopolis, maintaining a quiet, ancien
 ### Natural Enemies
 
 Fiercely protective of its hive, Naganadel unleashes adhesive, glowing venom against intruders like Tapu Koko, Tapu Fini, and Silvally whenever wormholes open near its territory. It also harbors deep, sorrowful conflict with Necrozma, whose dark transformation dimmed its ancestral skies.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Dragon
+- **Strong Against (Offensive STAB 2×):** Grass, Dragon, Fairy
+- **Weaknesses (2×):** Ice, Ground, Psychic, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Fighting, Poison, Bug
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Poison / Dragon**-type Pokémon, Naganadel exerts strong offensive pressure with its native STAB attacks against **Grass**, **Dragon**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Fighting**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ground**, **Psychic**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.

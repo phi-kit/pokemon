@@ -23,3 +23,13 @@ Generating steady electromagnetic pulses, Klang shares Chargestone Cave peaceful
 ### Natural Enemies
 
 Klang fires its minigear in self-defense against territorial tunnelers like Excadrill, Boldore, and Durant colonies. Scorching intruders such as Heatmor and Darmanitan also threaten to warp its interlocking steel teeth.
+
+## Typing & Type Matchups
+
+- **Type:** Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Bug, Rock, Dragon, Steel, Fairy
+- **Immunities (0×):** Poison
+
+As a pure **Steel**-type Pokémon, Klang exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

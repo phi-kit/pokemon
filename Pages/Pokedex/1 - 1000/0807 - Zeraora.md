@@ -23,3 +23,12 @@ Racing like a bolt of lightning across stormy plateaus, Zeraora shares a silent 
 ### Natural Enemies
 
 Zeraora relentlessly battles rampaging Ultra Beasts—most notably Guzzlord, Buzzwole, and Xurkitree—tearing into them with electrified claws to save devastated lands. It also drives off destructive apex bullies like Tyranitar, Krookodile, and Houndoom that terrorize peaceful valleys.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Zeraora exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

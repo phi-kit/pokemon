@@ -23,3 +23,12 @@ Wailmer breaches playfully along sunlit beaches alongside Spheal and Mantine, bo
 ### Natural Enemies
 
 Packs of Carvanha and prowling Sharpedo constantly probe the edges of Wailmer pods, trying to cut off young stragglers in deeper coves. Along rocky coastlines, hungry Tentacruel and electric hazards such as Lanturn startle the gentle whale back out to open water.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Wailmer exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

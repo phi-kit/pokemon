@@ -23,3 +23,12 @@ Snorunt huddles in cozy snowbound caves alongside Spheal, Swinub, and Snom, draw
 ### Natural Enemies
 
 Fiery alpine wanderers like Numel, Torkoal, and Talonflame melt Snorunt's icy shelters whenever they venture near snowline passes, forcing the timid creature deeper into the glacier. Aggressive brawlers like Makuhita and rock-hurling Graveler also scatter Snorunt colonies during spring thaws.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Snorunt exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

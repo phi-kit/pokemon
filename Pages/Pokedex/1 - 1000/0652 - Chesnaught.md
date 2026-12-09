@@ -23,3 +23,13 @@ Serving as a stalwart bulwark of old-growth forests, Chesnaught stands guard ove
 ### Natural Enemies
 
 Apex avian predators like Talonflame and Braviary harass Chesnaught from above, targeting the gaps between its heavy armor plates. In territorial clashes at the forest edge, Pyroar and Scizor frequently challenge its dominance with searing flames and shearing pincers.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Water, Ice, Ground, Rock, Dark, Steel
+- **Quad Weaknesses (4×):** Flying
+- **Weaknesses (2×):** Fire, Ice, Poison, Psychic, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass, Ground, Rock, Dark
+
+As a dual **Grass / Fighting**-type Pokémon, Chesnaught exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Rock**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Psychic**, and **Fairy** threats (2×).

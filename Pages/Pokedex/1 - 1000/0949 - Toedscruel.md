@@ -23,3 +23,14 @@ Toedscruel forms secretive, tightly knit colonies deep inside untouched forests,
 ### Natural Enemies
 
 Toedscruel wraps its ten tough tentacles around greedy intruders like Ursaring, Greedent, and Scovillain that venture into its secluded groves to strip its coveted pleated caps. It also battles Pyroar and Talonflame when wildfires or scorching heat threaten its damp sanctuary.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Grass
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Fire, Flying, Bug
+- **Resistances (0.5×):** Ground, Rock
+- **Immunities (0×):** Electric
+
+As a dual **Ground / Grass**-type Pokémon, Toedscruel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Ground** and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Flying**, and **Bug** threats (2×).

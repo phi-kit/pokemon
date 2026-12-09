@@ -23,3 +23,12 @@ Protective and community-minded, Nidorina forms close-knit warren partnerships w
 ### Natural Enemies
 
 Nidorina fiercely repels burrow-raiding Arbok, Persian, and Mightyena that lurk along the edges of its grassland colonies. Swooping predators like Fearow and Braviary also pose constant threats whenever Nidorina leads its group across open plains.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Nidorina exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

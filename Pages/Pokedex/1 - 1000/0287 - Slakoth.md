@@ -23,3 +23,11 @@ Slakoth drowses peacefully among the highest boughs alongside Komala and Seedot,
 ### Natural Enemies
 
 Opportunistic Murkrow and Aipom occasionally try to pester a sleeping Slakoth for the meager leaves within its reach, though its sheer lethargy often bores them into leaving. Stealthy arboreal hunters like Seviper and Ariados pose a real threat if they climb into its resting tree.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Slakoth relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

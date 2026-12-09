@@ -23,3 +23,12 @@ Wimpod acts as nature's coastal janitor, scavenging damp beaches and tidal rocks
 ### Natural Enemies
 
 Skittish and quick to bolt, Wimpod is relentlessly pursued by sharp-eyed coastal hunters like Wingull, Pelipper, and Yungoos whenever it ventures onto open sand. It also steers wide of predatory traps laid by Sandygast and Mareanie along the tideline.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Psychic, Rock, Dark
+- **Weaknesses (2×):** Electric, Flying, Rock
+- **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
+
+As a dual **Bug / Water**-type Pokémon, Wimpod exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Salazzle rules volcanic caverns with cunning poise, occasionally tolerating noct
 ### Natural Enemies
 
 Salazzle fiercely contests volcanic caves and hunting grounds against Gabite and Talonflame, engaging in vicious territorial battles whenever their lairs overlap. She also clashes with defensive powerhouses like Turtonator and Tsareena, whose tough shells and swift kicks resist her venomous schemes.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Water, Psychic, Rock
+- **Resistances (0.5×):** Fire, Ice, Fighting, Poison, Steel
+- **Quad Resistances (0.25×):** Grass, Bug, Fairy
+
+As a dual **Poison / Fire**-type Pokémon, Salazzle exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy** and 0.5× resistance against **Fire**, **Ice**, **Fighting**, **Poison**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Rock** threats (2×).

@@ -27,3 +27,12 @@ Playful Pichu gathers in woodland glades with Togepi, Pachirisu, and Sentret, to
 ### Natural Enemies
 
 Because Pichu's own jolts frequently startle it into dropping its guard, it is an easy mark for prowling Meowth, Ekans, and Rattata. Overhead, Spearow and Noctowl watch forest clearings closely for lone juveniles straying from their families.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Pichu exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

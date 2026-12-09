@@ -23,3 +23,13 @@ Hunting in coordinated packs across ancient skies and crags, Archeops shares a f
 ### Natural Enemies
 
 Archeops clashes bitterly with dominant modern sky rulers like Braviary and Unfezant over high cliffside rookeries. On rocky ground, aggressive rivals such as Krookodile, Druddigon, and Excadrill fiercely contest its canyon hunting trails.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Fighting, Flying, Bug
+- **Weaknesses (2×):** Water, Electric, Ice, Rock, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Rock / Flying**-type Pokémon, Archeops exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Bug**. On the downside, it must stay cautious against **Water**, **Electric**, **Ice**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

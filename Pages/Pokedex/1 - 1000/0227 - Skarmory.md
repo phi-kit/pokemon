@@ -23,3 +23,14 @@ Skarmory nests among razor-sharp brambles and windswept crags, tolerating Aeroda
 ### Natural Enemies
 
 Skarmory and Corviknight are fierce aerial rivals, clashing in ringing, metallic dogfights whenever they compete for dominance over highland skies. It also battles Braviary, Talonflame, and Magmar over prime mountain roosts, where intense heat threatens its bladed plumage.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Bug, Rock, Fairy
+- **Weaknesses (2×):** Fire, Electric
+- **Resistances (0.5×):** Normal, Flying, Psychic, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass, Bug
+- **Immunities (0×):** Poison, Ground
+
+As a dual **Steel / Flying**-type Pokémon, Skarmory exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Electric** attacks (2×), which cleanly exploit gaps in its defenses.

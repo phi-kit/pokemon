@@ -23,3 +23,14 @@ Radiating intense volcanic heat, Magcargo shares molten caldera ledges with Magm
 ### Natural Enemies
 
 Heavy-bodied ground and water dwellers such as Rhydon, Donphan, and Blastoise easily shatter Magcargo's brittle, cooled-lava shell in territorial disputes. It also avoids misty mountain passes patrolled by Milotic and Lapras, whose chilling spray dims its internal flames.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Bug, Steel
+- **Quad Weaknesses (4×):** Water, Ground
+- **Weaknesses (2×):** Fighting, Rock
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying, Bug, Fairy
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Fire / Rock**-type Pokémon, Magcargo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Water** and **Ground** attacks (4×) and must also watch out for **Fighting** and **Rock** threats (2×).

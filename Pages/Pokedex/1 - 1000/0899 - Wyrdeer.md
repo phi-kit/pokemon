@@ -23,3 +23,13 @@ Wyrdeer leads highland herds in peaceful coexistence with Sawsbuck, Gogoat, and 
 ### Natural Enemies
 
 Solitary mountain predators like Sneasler and Weavile stalk the flanks of Wyrdeer herds along rocky ridges. Territorial bog giants like Ursaluna and cunning Zoroark also clash with it when winter drives them into the same valleys.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Dark
+- **Resistances (0.5×):** Psychic
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Psychic**-type Pokémon, Wyrdeer exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

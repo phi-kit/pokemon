@@ -23,3 +23,13 @@ Sylveon wanders sunlit meadows and woodland paths alongside Gardevoir, Togekiss,
 ### Natural Enemies
 
 When rampaging dragons such as Hydreigon, Salamence, and Haxorus tear through peaceful valleys, Sylveon steps forward to quell their fury with dazzling, ribbon-guided strikes. Venomous Salazzle, noxious Weezing, and steel-clawed Scizor, however, fiercely resist its soothing aura.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Sylveon exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

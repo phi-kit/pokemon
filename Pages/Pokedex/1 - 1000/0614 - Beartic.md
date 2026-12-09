@@ -23,3 +23,12 @@ Freezing its own breath into razor-sharp ice fangs and claws, Beartic shares vas
 ### Natural Enemies
 
 Beartic clashes fiercely with Stoutland when the loyal rescue hound intervenes to protect stranded mountain wildlife from its hunts. It also battles rival northern titans like Abomasnow, Mamoswine, and Ursaring, and fiercely avoids fiery Darmanitan and Volcarona.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Beartic exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

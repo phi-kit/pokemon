@@ -27,3 +27,12 @@ Glalie roams howling blizzard peaks in icy tolerance of Abomasnow and Avalugg, t
 ### Natural Enemies
 
 Glalie ruthlessly freezes unwary mountain prey such as Vanillite and Spheal in solid ice, provoking fierce retaliation from protective Walrein and Mamoswine. Fiery titans like Blaziken and Camerupt, along with iron-clad Metagross, pose an overwhelming threat that can shatter its glacial armor.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Glalie exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

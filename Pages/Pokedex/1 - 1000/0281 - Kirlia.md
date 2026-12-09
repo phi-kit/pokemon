@@ -23,3 +23,14 @@ Kirlia dances in sunlit meadows alongside Bellossom and Lilligant, its graceful 
 ### Natural Enemies
 
 Envious Banette and creeping Duskull sour the tranquil glades Kirlia favors, feeding on sorrow and forcing Kirlia to flee before its mood darkens. Aggressive Absol—though rarely malicious—sometimes cross its path before disasters, sending Kirlia retreating in alarm at the sudden spike of dread.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ghost, Steel
+- **Resistances (0.5×):** Psychic
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Psychic / Fairy**-type Pokémon, Kirlia exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

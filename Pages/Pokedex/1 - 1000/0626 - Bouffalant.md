@@ -23,3 +23,11 @@ Grazing proudly across sweeping open prairies, Bouffalant shares vast grasslands
 ### Natural Enemies
 
 Bouffalant maintains a classic, thunderous plains rivalry with Tauros, clashing head-on in earth-shaking charges to prove whose herd rules the grasslands. Hot-tempered Zebstrika, territorial Conkeldurr, and prowling Krookodile also draw its devastating headbutts.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Bouffalant relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

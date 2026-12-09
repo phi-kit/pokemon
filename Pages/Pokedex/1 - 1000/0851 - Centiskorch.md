@@ -27,3 +27,14 @@ Centiskorch shares scorching volcanic fissures and coal-rich caverns with Coalos
 ### Natural Enemies
 
 Scolipede is Centiskorch's sworn natural enemy, sparking brutal, venomous battles whenever the two giant arthropods cross trails in forest or scrubland. Armored coastal titans like Golisopod and Crustle also fiercely contest its rocky dens.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Dark, Steel
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Water, Flying
+- **Resistances (0.5×):** Ice, Fighting, Bug, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Fire / Bug**-type Pokémon, Centiskorch exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).

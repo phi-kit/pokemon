@@ -23,3 +23,15 @@ Skiploom opens its bright yellow blossom in warm sunlight, drawing Beautifly, Cu
 ### Natural Enemies
 
 Chilly gusts from Snover and Sneasel force Skiploom's flower shut, sending it tumbling into sheltered hollows. Overhead, Fearow and Yanma dart through sunlit air currents, nipping at its buoyant petals.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Fire, Poison, Flying, Rock
+- **Resistances (0.5×):** Water, Fighting
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Grass / Flying**-type Pokémon, Skiploom exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).

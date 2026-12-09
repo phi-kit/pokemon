@@ -23,3 +23,13 @@ Crawling across sunlit stone ledges inside Area Zero, Slither Wing basks in anci
 ### Natural Enemies
 
 Slither Wing locks into fierce territorial battles with its futuristic mirror Iron Moth, as well as Iron Thorns and Iron Treads encroaching on its sunlit cliffs. It also repels aggressive flyers like Talonflame and Salamence with scorching bursts of scale-fire.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Psychic, Rock, Dark, Steel
+- **Quad Weaknesses (4×):** Flying
+- **Weaknesses (2×):** Fire, Psychic, Fairy
+- **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
+
+As a dual **Bug / Fighting**-type Pokémon, Slither Wing exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).

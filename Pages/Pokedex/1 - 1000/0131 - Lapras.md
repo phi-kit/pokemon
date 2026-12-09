@@ -27,3 +27,13 @@ Singing haunting, resonant melodies across icy northern seas, Lapras travels in 
 ### Natural Enemies
 
 Lapras must constantly stay vigilant against ruthless oceanic raiders such as Sharpedo, Gyarados, and Dhelmise that stalk solitary pods across deep trenches. Storm-charged Zapdos and territorial Beartic on pack ice also pose serious threats to its peaceful migrations.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ice
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Flying, Rock, Dragon
+- **Weaknesses (2×):** Electric, Grass, Fighting, Rock
+- **Resistances (0.5×):** Water
+- **Quad Resistances (0.25×):** Ice
+
+As a dual **Water / Ice**-type Pokémon, Lapras exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

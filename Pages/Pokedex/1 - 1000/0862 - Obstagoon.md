@@ -23,3 +23,14 @@ Obstagoon bands together with rowdy, defiant alley-and-badland brawlers like Scr
 ### Natural Enemies
 
 Obstagoon clashes constantly with rival noise-makers like Toxtricity and silence-enforcers like Hatterene. Disciplined fighters like Machamp and Lucario also frequently break up its territorial blockades, while Boltund chases it away from upland pastures.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Normal
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Quad Weaknesses (4×):** Fighting
+- **Weaknesses (2×):** Bug, Fairy
+- **Resistances (0.5×):** Dark
+- **Immunities (0×):** Psychic, Ghost
+
+As a dual **Dark / Normal**-type Pokémon, Obstagoon exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and **Ghost** and 0.5× resistance against **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Bug** and **Fairy** threats (2×).

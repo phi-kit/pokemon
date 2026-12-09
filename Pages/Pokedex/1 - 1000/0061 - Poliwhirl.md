@@ -23,3 +23,12 @@ Poliwhirl patrols muddy riverbanks and misty marshes alongside Wartortle, Quagsi
 ### Natural Enemies
 
 Poliwhirl must evade swooping Fearow and Pelipper when venturing onto open flats to forage for insects. Electric marsh-hunters like Raichu and Electabuzz, as well as snapping Carnivine and Victreebel, pose lethal threats along overgrown swamp borders.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Poliwhirl exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

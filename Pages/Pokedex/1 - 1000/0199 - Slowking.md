@@ -27,3 +27,12 @@ Endowed with serene intellect, Slowking meditates on tidal outcrops alongside Xa
 ### Natural Enemies
 
 Oranguru is Slowking's most famous intellectual rival, with the two frequently engaging in solemn battles of wits along tropical shorelines. In the surf below, prowling Sharpedo, Gyarados, and Tentacruel test its composure whenever they encroach on its tide pools.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Fighting, Poison, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass, Bug, Ghost, Dark
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
+
+As a dual **Water / Psychic**-type Pokémon, Slowking exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

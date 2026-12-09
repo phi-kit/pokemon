@@ -23,3 +23,14 @@ Salandit skulks through volcanic crevices alongside fellow opportunist scavenger
 ### Natural Enemies
 
 Salandit preys ruthlessly on smaller island dwellers like Bounsweet, Cutiefly, and Pikipek, disorienting them with sweet-smelling venom before striking. In volcanic caves, it frequently flees larger territorial predators such as Gabite, Talonflame, and Turtonator that refuse to tolerate its thievery.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Water, Psychic, Rock
+- **Resistances (0.5×):** Fire, Ice, Fighting, Poison, Steel
+- **Quad Resistances (0.25×):** Grass, Bug, Fairy
+
+As a dual **Poison / Fire**-type Pokémon, Salandit exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy** and 0.5× resistance against **Fire**, **Ice**, **Fighting**, **Poison**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Rock** threats (2×).

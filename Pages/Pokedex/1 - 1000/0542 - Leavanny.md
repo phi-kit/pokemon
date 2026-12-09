@@ -23,3 +23,14 @@ Nurturing and maternal toward all small woodland creatures, Leavanny weaves cust
 ### Natural Enemies
 
 Leavanny fiercely defends its woodland nursery against predatory rivals like Scolipede, Unfezant, and Mandibuzz. Fire-wielding wanderers such as Darmanitan and Heatmor also pose a grave threat to the delicate leaf-strewn glades it tends.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Psychic, Rock, Dark
+- **Quad Weaknesses (4×):** Fire, Flying
+- **Weaknesses (2×):** Ice, Poison, Bug, Rock
+- **Resistances (0.5×):** Water, Electric, Fighting
+- **Quad Resistances (0.25×):** Grass, Ground
+
+As a dual **Bug / Grass**-type Pokémon, Leavanny exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).

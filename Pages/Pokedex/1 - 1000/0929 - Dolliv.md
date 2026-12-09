@@ -23,3 +23,13 @@ Dolliv generously shares its fresh, aromatic olive oil with traveling Gogoat, Fl
 ### Natural Enemies
 
 Dolliv turns fiercely defensive when greedy scavengers like Greedent, Murkrow, and Squawkabilly strip its branches without restraint. It also avoids Pyroar and Houndoom, whose fiery presence risks igniting the rich oils stored inside its fruit.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Normal
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Fighting, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Ghost
+
+As a dual **Grass / Normal**-type Pokémon, Dolliv exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

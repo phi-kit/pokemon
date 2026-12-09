@@ -23,3 +23,15 @@ Beautifly drifts from meadow to meadow alongside Butterfree and Roselia, pollina
 ### Natural Enemies
 
 Despite its delicate appearance, Beautifly is fiercely territorial and clashes violently with Combee and Ribombee over prime flower patches. Overhead, swift Swellow and Yanmega stoop from the sky to snatch Beautifly mid-flight.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Dark
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Fire, Electric, Ice, Flying
+- **Resistances (0.5×):** Bug
+- **Quad Resistances (0.25×):** Grass, Fighting
+- **Immunities (0×):** Ground
+
+As a dual **Bug / Flying**-type Pokémon, Beautifly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).

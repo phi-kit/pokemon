@@ -23,3 +23,15 @@ Guiding its three detached Mini-Noses with immense magnetic force, Probopass anc
 ### Natural Enemies
 
 Earth-shattering burrowers like Excadrill and boulder-hurling Rhyperior disrupt Probopass's carefully aligned magnetic fields, while aura-guided Lucario strike squarely through its heavy stone defenses.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Steel
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug, Rock, Fairy
+- **Quad Weaknesses (4×):** Fighting, Ground
+- **Weaknesses (2×):** Water
+- **Resistances (0.5×):** Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Normal, Flying
+- **Immunities (0×):** Poison
+
+As a dual **Rock / Steel**-type Pokémon, Probopass exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).

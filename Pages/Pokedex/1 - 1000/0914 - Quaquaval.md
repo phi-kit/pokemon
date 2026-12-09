@@ -23,3 +23,12 @@ Quaquaval leads vibrant coastal spectacles that captivate Ludicolo and Oricorio,
 ### Natural Enemies
 
 Quaquaval clashes fiercely with Kilowattrel and Luxray, whose crackling ambushes threaten the coastal estuaries it patrols. It also drives away Crawdaunt and Barraskewda when their reckless raiding disrupts the calm lagoons where it performs.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Fire, Ice, Ground, Rock, Dark, Steel
+- **Weaknesses (2×):** Electric, Grass, Flying, Psychic, Fairy
+- **Resistances (0.5×):** Fire, Water, Ice, Bug, Rock, Dark, Steel
+
+As a dual **Water / Fighting**-type Pokémon, Quaquaval exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

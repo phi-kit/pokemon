@@ -23,3 +23,14 @@ Waving its haunting violet flames in decrepit mansions, Chandelure shares spectr
 ### Natural Enemies
 
 Chandelure is deeply feared and opposed by life-giving guardians such as Volcarona, Audino, Musharna, and Victini, whose vitality it hungers to consume. Noble protectors like Stoutland and Absol also rally against its soul-burning blaze.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Ghost, Steel
+- **Weaknesses (2×):** Water, Ground, Rock, Ghost, Dark
+- **Resistances (0.5×):** Fire, Grass, Ice, Poison, Steel, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Ghost / Fire**-type Pokémon, Chandelure exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

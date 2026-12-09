@@ -23,3 +23,11 @@ Shy Dunsparce carves intricate, labyrinthine burrows beneath quiet hills, often 
 ### Natural Enemies
 
 Dunsparce flees in a frantic tail-drill whenever Ekans, Arbok, or Gligar intrude upon its hillside clearings. Above ground, keen-eyed Fearow and Noctowl swoop down the instant it emerges into open sunlight to bask.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Dunsparce relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

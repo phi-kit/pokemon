@@ -27,3 +27,15 @@ Urshifu commands deep respect among master martial artists such as Lucario, Mien
 ### Natural Enemies
 
 Radiant, mystical powerhouses like Gardevoir, Hatterene, and Togekiss naturally counter Urshifu's relentless martial pressure. Tempestuous Tornadus and deceitful Grimmsnarl also challenge its sovereignty over remote coastal towers.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Dark
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Psychic, Rock, Ghost, Dark, Steel
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Fighting, Flying
+- **Resistances (0.5×):** Rock, Ghost
+- **Quad Resistances (0.25×):** Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Fighting / Dark**-type Pokémon, Urshifu exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Rock** and **Ghost**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Fighting** and **Flying** threats (2×).

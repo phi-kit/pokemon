@@ -23,3 +23,13 @@ Farigiraf patrols open Paldean savannas with calm vigilance alongside Sawsbuck, 
 ### Natural Enemies
 
 Protected by the hardened, armored cowl of its tail-head, Farigiraf repels ambush predators like Houndoom, Zoroark, and Weavile with bone-rattling headbutts. It also fends off swooping Honchkrow and Braviary that try to dive into its open grasslands.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Dark
+- **Resistances (0.5×):** Psychic
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Psychic**-type Pokémon, Farigiraf exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

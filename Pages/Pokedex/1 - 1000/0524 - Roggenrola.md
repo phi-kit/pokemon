@@ -23,3 +23,12 @@ Forged deep within tectonic strata, Roggenrola shares quiet cavern chambers with
 ### Natural Enemies
 
 Startled by loud noises, Roggenrola is frequently rattled and displaced by aggressive tunnelers like Drilbur and Excadrill. Hungry rock-munching rivals such as Sableye and Dwebble also pester it in tight subterranean passages.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Roggenrola exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

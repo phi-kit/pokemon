@@ -27,3 +27,13 @@ Mischievous and unpredictable, Hoopa delights in pulling pranks alongside fellow
 ### Natural Enemies
 
 Cosmic guardians of space, time, and order—including Dialga, Palkia, Giratina, and Rayquaza—stand fiercely opposed to Hoopa's reckless dimensional rifts. Zygarde and watchful psychics like Alakazam and Gardevoir also strive to contain its spatial mischief.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Ghost
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Psychic, Ghost
+- **Quad Weaknesses (4×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Psychic
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Psychic / Ghost**-type Pokémon, Hoopa exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Psychic**. Its primary defensive hazard is a glaring 4× weakness to **Ghost** and **Dark** attacks, which can overwhelm it rapidly if left unchecked.

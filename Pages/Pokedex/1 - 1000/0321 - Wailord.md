@@ -23,3 +23,12 @@ Wailord leads vast oceanic pods that shelter entire migrating communities of Man
 ### Natural Enemies
 
 Dhelmise is Wailord's most feared deep-sea adversary, swinging its massive ghost-possessed anchor with enough force to fell the towering whale in a single blow. Packs of Sharpedo and rampaging Gyarados also harass Wailord pods whenever they dive into deep abyssal trenches.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Wailord exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Known as the Desert Spirit, Flygon whips up vast sandstorms that shield shy dese
 ### Natural Enemies
 
 Apex desert dragons and predators like Garchomp and Krookodile fiercely contest Flygon's supremacy over the great dunes, turning sandstorms into howling battlegrounds. Frost-bringing wanderers such as Froslass and Weavile also represent a swift, lethal danger whenever Flygon strays toward highland passes.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Dragon
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Dragon, Steel
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Dragon, Fairy
+- **Resistances (0.5×):** Fire, Poison, Rock
+- **Immunities (0×):** Electric
+
+As a dual **Ground / Dragon**-type Pokémon, Flygon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Dragon** and **Fairy** threats (2×).

@@ -23,3 +23,11 @@ Zangoose rarely lowers its guard, yet it maintains a quiet, mutual respect with 
 ### Natural Enemies
 
 Zangoose and Seviper are locked in a legendary, generational blood feud; the mere scent of Seviper causes Zangoose's fur to bristle and drives it into an instant, claw-baring frenzy. Other serpentine intruders like Arbok and Silicobra also trigger its fierce, instinctive hostility.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Zangoose relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

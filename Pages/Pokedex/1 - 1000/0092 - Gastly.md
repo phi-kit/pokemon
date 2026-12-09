@@ -23,3 +23,14 @@ Drifting through abandoned ruins and foggy graveyards, Gastly gathers alongside 
 ### Natural Enemies
 
 Gastly is swiftly dispersed by wind-calling avian hunters like Pidgeotto and Noctowl, whose sharp gusts scatter its gaseous body. Keen-eyed Houndour, Murkrow, and psychic Kadabra also readily pierce its shadowy ambushes.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Fairy
+- **Weaknesses (2×):** Ground, Psychic, Ghost, Dark
+- **Resistances (0.5×):** Grass, Fairy
+- **Quad Resistances (0.25×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Ghost / Poison**-type Pokémon, Gastly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Poison** and **Bug**, and 0.5× resistance against **Grass** and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

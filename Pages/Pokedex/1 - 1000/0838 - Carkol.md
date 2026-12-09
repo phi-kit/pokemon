@@ -23,3 +23,14 @@ Carkol rumbles through subterranean galleries in harmony with Camerupt and Magca
 ### Natural Enemies
 
 Heavy water-spouting predators like Drednaw and Quagsire quickly douse Carkol's blazing coal piles if it wanders near flooded caverns. Territorial tunnelers like Steelix and Excadrill also ram it off narrow subterranean ledges.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Fire
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Bug, Steel
+- **Quad Weaknesses (4×):** Water, Ground
+- **Weaknesses (2×):** Fighting, Rock
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying, Bug, Fairy
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Fire**-type Pokémon, Carkol exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Water** and **Ground** attacks (4×) and must also watch out for **Fighting** and **Rock** threats (2×).

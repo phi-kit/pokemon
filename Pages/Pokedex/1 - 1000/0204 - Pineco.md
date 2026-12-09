@@ -23,3 +23,12 @@ Pineco clings patiently to sturdy boughs alongside Kakuna, Metapod, and Silcoon,
 ### Natural Enemies
 
 Pineco snaps up passing Caterpie, Cutiefly, and Spinarak that drift within reach of its hidden jaws. Its greatest threats are pecking birds like Pidgeotto, Toucannon, and Pikipek, whose sharp blows can trigger Pineco's volatile defensive detonation.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Pineco exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

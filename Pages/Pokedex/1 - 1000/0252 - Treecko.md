@@ -23,3 +23,12 @@ Treecko shares the high forest canopy with Seedot and Shroomish, alerting them t
 ### Natural Enemies
 
 Aggressive Taillow and Starly frequently swoop through the upper branches looking to snatch young Treecko from their sunning perches. On the forest floor, roving Poochyena and Ekans force the small gecko back into the highest boughs whenever it descends to drink.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Treecko exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

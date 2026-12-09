@@ -23,3 +23,12 @@ Thriving only where soil is rich and water is pure, Petilil shares lush forest c
 ### Natural Enemies
 
 Petilil is frequently targeted by hungry forest pests like Venipede and Swoobat drawn to its bitter, revitalizing leaves. Messy intruders such as Trubbish and Garbodor also drive it away by fouling the pristine earth it depends upon.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Petilil exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

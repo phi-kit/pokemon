@@ -23,3 +23,12 @@ Spirited Tyrogue trains tirelessly along rocky mountain trails alongside Machop,
 ### Natural Enemies
 
 Tyrogue's habit of challenging any stronger passerby quickly brings it into bruising encounters with Primeape, Granbull, and Heracross. Opportunistic Fearow and Gligar also swoop down on exhausted juveniles resting after long mountain drills.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Tyrogue exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

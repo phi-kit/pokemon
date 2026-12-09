@@ -23,3 +23,12 @@ Crackling with restless energy, Elekid twirls its arms beneath storm clouds alon
 ### Natural Enemies
 
 Elekid's loud buzzing and habit of chewing on copper-rich rocks provoke territorial clashes with Geodude, Sandshrew, and Onix. When storm clouds clear and its charge runs low, opportunistic Houndour and Ekans try to corner it in rocky gullies.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Elekid exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

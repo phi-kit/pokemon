@@ -23,3 +23,12 @@ Entei races across volcanic ridges in steadfast brotherhood with Raikou and Suic
 ### Natural Enemies
 
 Whenever Entei's volcanic fury threatens to ignite ancient forests, guardians like Virizion, Meganium, and Kyogre's torrential squalls rise to halt its blaze. Proud highland titans including Tyranitar, Aggron, and Rhydon also bristle at its booming roars.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Entei exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

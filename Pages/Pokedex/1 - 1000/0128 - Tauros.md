@@ -27,3 +27,11 @@ Thundering across open prairies in tight-knit herds, Tauros shares lush grasslan
 ### Natural Enemies
 
 Tauros fiercely charges down stalking savanna predators such as Houndoom, Persian, and Primeape whenever they test the herd's perimeter. Territorial brawlers like Machamp, Nidoking, and Ursaring also lock into bruising contests of strength along wooded prairie borders.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Tauros relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

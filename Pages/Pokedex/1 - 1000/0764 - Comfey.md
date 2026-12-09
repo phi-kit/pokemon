@@ -23,3 +23,13 @@ Comfey drifts across flower-strewn glades alongside Cutiefly, Ribombee, and Flab
 ### Natural Enemies
 
 Comfey avoids aggressive fire and poison species such as Salandit, Salazzle, and Ariados, whose scorching flames and toxins wilt the delicate flowers attached to its vine. Boisterous berry thieves like Trumbeak and Yungoos also scatter its favorite blooms when rummaging through clearings.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Comfey exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

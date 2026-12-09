@@ -23,3 +23,12 @@ Arrokuda schools loosely near swift, open-water neighbors like Finizen and Remor
 ### Natural Enemies
 
 Cramorant is Arrokuda's most notorious aerial predator, plunging from the sky to swallow slow, full-bellied individuals whole. Beneath the waves, voracious Sharpedo and Gyarados also slice through its shoals with terrifying speed.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Arrokuda exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

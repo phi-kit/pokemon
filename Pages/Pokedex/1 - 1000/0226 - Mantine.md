@@ -23,3 +23,14 @@ Mantine glides majestically through open ocean swells with Remoraid attached ben
 ### Natural Enemies
 
 When Mantine leaps gracefully above the waves, opportunistic Kilowattrel and Zapdos-charged storm fronts pose a serious hazard to its broad, exposed wings. Beneath the surface, hungry Sharpedo and Gyarados occasionally test its tranquil pods, though Mantine's speed usually carries it clear.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Electric
+- **Weaknesses (2×):** Rock
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Water / Flying**-type Pokémon, Mantine exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).

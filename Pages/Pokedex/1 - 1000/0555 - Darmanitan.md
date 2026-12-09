@@ -27,3 +27,12 @@ Packed with fiery vitality, Darmanitan shares boisterous camaraderie with Emboar
 ### Natural Enemies
 
 Darmanitan engages in explosive territorial clashes with Krookodile, Hippowdon, and Conkeldurr over prime desert strongholds. In chilly borderlands, it also confronts frosty rivals such as Beartic and Vanilluxe, whose icy blasts threaten its blazing core.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Darmanitan exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

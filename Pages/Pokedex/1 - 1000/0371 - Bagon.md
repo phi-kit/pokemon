@@ -23,3 +23,12 @@ Bagon gathers on rugged canyon rims alongside Larvitar and Aron, sharing the har
 ### Natural Enemies
 
 Territorial Skarmory and Glalie roaming the same jagged highlands mock Bagon's grounded leaps, diving to knock the stubborn hatchling back into the scree. Fierce alpine predators like Sneasel and Weavile also ambush Bagon whenever its battered head leaves it momentarily dazed.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+
+As a pure **Dragon**-type Pokémon, Bagon exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

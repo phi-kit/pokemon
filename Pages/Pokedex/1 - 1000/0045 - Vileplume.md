@@ -23,3 +23,13 @@ Vileplume anchors deep jungle swamps alongside Victreebel, Tangela, and Parasect
 ### Natural Enemies
 
 Vileplume faces fierce threats from flame-wielding invaders like Magmar, Charizard, and Talonflame that can ignite its dry spore clouds from afar. High-flying avian hunters like Pidgeot and Braviary also disperse its pollen with powerful wingbeats to drive it from sunlit clearings.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Poison
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ice, Flying, Psychic
+- **Resistances (0.5×):** Water, Electric, Fighting, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Grass / Poison**-type Pokémon, Vileplume exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

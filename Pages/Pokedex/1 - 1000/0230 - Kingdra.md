@@ -23,3 +23,13 @@ Sleeping quietly on the pitch-black ocean floor, Kingdra shares abyssal trenches
 ### Natural Enemies
 
 Kingdra and Dragonite are bitter natural enemies, erupting into tempestuous, whirlpool-churning battles the instant they cross paths over open seas. It also clashes fiercely with Gyarados and Dragalge over deep underwater currents and sunken canyons.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Dragon
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock, Dragon
+- **Weaknesses (2×):** Dragon, Fairy
+- **Resistances (0.5×):** Steel
+- **Quad Resistances (0.25×):** Fire, Water
+
+As a dual **Water / Dragon**-type Pokémon, Kingdra exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Dwelling near glowing volcanic craters where its arm cannons stay searing hot, M
 ### Natural Enemies
 
 Magmortar wages relentless territorial battles against Heatran for dominion over deep volcanic calderas, and clashes fiercely with its stormy counterpart Electivire. Blizzard-summoning Abomasnow also draw its fiery wrath along mountain borders.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Magmortar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

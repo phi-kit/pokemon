@@ -23,3 +23,13 @@ Feared across Alola for its bone-crushing strength, Bewear nonetheless maintains
 ### Natural Enemies
 
 Bewear is so overwhelmingly powerful that it has been known to wrestle and repel invading Ultra Beasts like Pheromosa and Buzzwole that stray into its woods. It also dominates clashes with local heavyweights such as Pangoro, Incineroar, and Kommo-o whenever they trespass into its forest domain.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Fighting, Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Fighting**-type Pokémon, Bewear exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Fighting**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

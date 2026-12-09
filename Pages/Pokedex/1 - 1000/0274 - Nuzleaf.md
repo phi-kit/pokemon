@@ -23,3 +23,14 @@ Nuzleaf dwells in deep, shadowed woods where its eerie grass-whistle melodies mi
 ### Natural Enemies
 
 Brave Breloom and Vigoroth refuse to be intimidated by Nuzleaf's unsettling flute notes, driving the trickster out of berry-rich clearings with rapid strikes. Fierce airborne hunters like Swellow and Honchkrow also dive through the canopy to strike before Nuzleaf can vanish into the foliage.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Dark
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Psychic, Rock, Ghost
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Fighting, Poison, Flying, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass, Ground, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Grass / Dark**-type Pokémon, Nuzleaf exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).

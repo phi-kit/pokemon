@@ -23,3 +23,13 @@ Mellow by nature, Shroodle scurries through twilight forests alongside Impidimp 
 ### Natural Enemies
 
 Shroodle leaves pungent bite-marks on tree trunks to warn off prowling Meowth, Shinx, and Yungoos before they can corner it in the undergrowth. When startled by diving Murkrow or Staravia, it retaliates with a numbing nip before vanishing into hollow roots.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Normal
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Poison, Bug, Fairy
+- **Immunities (0×):** Ghost
+
+As a dual **Poison / Normal**-type Pokémon, Shroodle exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Grass**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

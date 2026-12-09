@@ -27,3 +27,12 @@ Loyal and vigilant, Growlithe frequently patrols grassy hills and woodland edges
 ### Natural Enemies
 
 Growlithe fiercely defends its den against prowling Meowth, Ekans, and Houndour that attempt to encroach on its pack's territory. Aggressive river-dwellers like Poliwhirl and Golduck also deter Growlithe from lingering too close to deep streams.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Growlithe exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

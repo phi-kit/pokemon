@@ -23,3 +23,13 @@ Shuppet drifts silently beneath the eaves of forgotten mountain shrines alongsid
 ### Natural Enemies
 
 Radiant, empathetic Pokémon like Gardevoir, Togetic, and Audino naturally repel Shuppet, their warm, joyful presence starving the little phantom of the dark emotions it craves. Fierce nocturnal hunters like Mightyena and Houndoom also snap at Shuppet whenever it drifts too close to their dens.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Shuppet exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

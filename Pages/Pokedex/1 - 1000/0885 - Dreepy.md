@@ -23,3 +23,13 @@ Reborn from ancient coastal spirits, tiny Dreepy drifts near gentle, protective 
 ### Natural Enemies
 
 Fragile on its own, Dreepy is constantly threatened by swift predators like Weavile, Corvisquire, and Bisharp whenever it strays from its elders. Mischievous Gengar also delight in chasing lone Dreepy through misty wetlands.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Weaknesses (2×):** Ice, Ghost, Dragon, Dark, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Dragon / Ghost**-type Pokémon, Dreepy exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Drawn to pristine lakes and rushing rivers, Simipour maintains a harmonious bond
 ### Natural Enemies
 
 Simipour fiercely blasts away polluting intruders like Garbodor and Trubbish whenever their filth threatens its clean water sources. Territorial river predators such as Krookodile and Eelektross also force it to defend its favorite pools with high-pressure jets.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Simipour exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

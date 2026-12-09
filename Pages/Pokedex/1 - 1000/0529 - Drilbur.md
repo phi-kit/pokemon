@@ -23,3 +23,13 @@ Burrowing briskly through rich soil, Drilbur inadvertently aerates earth that he
 ### Natural Enemies
 
 Drilbur's reckless digging frequently angers territorial cave dwellers like Boldore and Durant, whose neat chambers it collapses. Surface predators such as Sandile and Rufflet also wait near freshly dug mounds to ambush it when it surfaces.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Drilbur exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

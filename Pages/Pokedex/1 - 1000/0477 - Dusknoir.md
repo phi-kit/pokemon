@@ -23,3 +23,13 @@ Receiving solemn transmissions from the spirit world through the antenna on its 
 ### Natural Enemies
 
 Wandering spirits and tricksters such as Drifblim and Mismagius frequently evade Dusknoir's duty to guide lost souls home, while nightmare-weaving Darkrai actively disrupts the quiet crossing between worlds.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Dusknoir exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

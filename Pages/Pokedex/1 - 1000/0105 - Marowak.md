@@ -27,3 +27,13 @@ Hardened by desert survival, Marowak shares rugged canyon mesas with Sandslash, 
 ### Natural Enemies
 
 Marowak wages a lifelong grudge against Mandibuzz and Fearow, hurling its bone club skyward to shatter their diving ambushes. Territorial badland titans like Krookodile, Tyranitar, and Poliwrath near oasis rivers are also fierce natural adversaries.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Marowak exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

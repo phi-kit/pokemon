@@ -23,3 +23,15 @@ Striding across volcanic quarries and craggy highlands, Rhyperior commands quiet
 ### Natural Enemies
 
 Torrential coastal rulers like Empoleon and graceful Milotic readily erode Rhyperior's thick rocky armor, while venomous Roserade ensnare its lumbering legs in deep ravines. Powerful Machamp also test their might against its boulder-launching palms.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Ice, Poison, Flying, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Water, Grass
+- **Weaknesses (2×):** Ice, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Flying, Rock
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Ground / Rock**-type Pokémon, Rhyperior exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).

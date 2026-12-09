@@ -23,3 +23,13 @@ Oranguru meditates high in ancient jungle canopies alongside calm, contemplative
 ### Natural Enemies
 
 Oranguru shares a well-known, frosty rivalry with Passimian troops, who bristle at Oranguru's solitary authority and refuse to tolerate its meddling near their berry groves. It also uses clever psychic misdirection to drive away disruptive intruders such as Salazzle and Weavile.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Dark
+- **Resistances (0.5×):** Psychic
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Psychic**-type Pokémon, Oranguru exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

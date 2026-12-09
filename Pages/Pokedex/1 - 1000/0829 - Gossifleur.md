@@ -23,3 +23,12 @@ Gossifleur blooms brightest in meadows shared with Butterfree and Ribombee, whos
 ### Natural Enemies
 
 Gluttonous Skwovet and Greedent regularly uproot Gossifleur patches in search of sweet roots and seeds. Fiery Sizzlipede and careless Salandit also threaten its dry pollen tufts whenever they wander into sun-baked clearings.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Gossifleur exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

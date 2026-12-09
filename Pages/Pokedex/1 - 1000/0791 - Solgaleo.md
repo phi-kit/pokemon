@@ -27,3 +27,14 @@ Revered as the emissary of the sun, Solgaleo stands in sacred alliance with Tapu
 ### Natural Enemies
 
 Solgaleo's foremost adversary is Necrozma, which relentlessly hunts the sun-devouring lion to seize and absorb its blinding light. It also confronts marauding Ultra Beasts like Nihilego, Buzzwole, and Guzzlord whenever they tear through dimensional rifts into its skies.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Poison, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Psychic
+- **Immunities (0×):** Poison
+
+As a dual **Psychic / Steel**-type Pokémon, Solgaleo exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

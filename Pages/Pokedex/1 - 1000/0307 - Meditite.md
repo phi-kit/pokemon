@@ -23,3 +23,12 @@ Meditite meditates atop misty mountain ledges alongside Makuhita and Riolu, shar
 ### Natural Enemies
 
 Boisterous Vigoroth and Mankey constantly disrupt Meditite's trance with loud brawling, forcing the ascetic fighter to relocate to steeper, quieter crags. Swooping Swellow and Murkrow also try to snatch the single berry Meditite rations for itself each day.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Psychic
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Fighting, Poison, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Ghost, Fairy
+- **Resistances (0.5×):** Fighting, Rock
+
+As a dual **Fighting / Psychic**-type Pokémon, Meditite exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Fighting**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Rock**. On the downside, it must stay cautious against **Flying**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

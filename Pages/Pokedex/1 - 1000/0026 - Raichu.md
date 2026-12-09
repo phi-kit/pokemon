@@ -27,3 +27,12 @@ Raichu often anchors the edge of woodland colonies, grounding excess voltage alo
 ### Natural Enemies
 
 Insulated ground-dwellers such as Dugtrio, Sandslash, and Rhydon are Raichu's fiercest natural adversaries, shrugging off its lightning bolts while contesting rocky burrows. Apex aerial hunters like Fearow and Salamence also occasionally challenge Raichu during storm-fed territorial disputes.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Raichu exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

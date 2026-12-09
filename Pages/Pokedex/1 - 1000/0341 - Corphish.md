@@ -23,3 +23,12 @@ Corphish's remarkable resilience allows it to thrive in murky ditches and bracki
 ### Natural Enemies
 
 Fierce aquatic predators like Carvanha and Pelipper frequently target Corphish in clear streams, testing its hard shell with snapping jaws and crushing dives. Along grassy banks, territorial Breloom and Electrike swiftly drive the brash crustacean back into the water.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Corphish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

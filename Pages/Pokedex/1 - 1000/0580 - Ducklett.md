@@ -23,3 +23,14 @@ More agile underwater than in the sky, Ducklett paddles cheerfully alongside Pan
 ### Natural Enemies
 
 Ducklett is frequently ambushed beneath the ripples by snapping Basculin and lurking Sandile. Overhead, sharp-eyed raptors like Rufflet and Vullaby force it to dive instantly beneath the water's surface.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Electric
+- **Weaknesses (2×):** Rock
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Water / Flying**-type Pokémon, Ducklett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).

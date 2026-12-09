@@ -27,3 +27,11 @@ Zigzagoon's restless, zigzagging foraging trails inadvertently benefit Skitty an
 ### Natural Enemies
 
 Roving Poochyena and Meowth frequently ambush Zigzagoon to steal the shiny trinkets and berries it hoards in its cheek pouches. When cornered by swooping Swellow or Pidgeotto, Zigzagoon often resorts to playing dead until the predator loses interest.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Zigzagoon relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,13 @@ Revered in futuristic accounts as the Iron Serpent, Miraidon glides effortlessly
 ### Natural Enemies
 
 Miraidon fiercely contests territory against its primal counterpart Koraidon, illuminating the Great Crater with thunderous clashes whenever their paths cross. It also overpowers rampaging ancient predators like Great Tusk and Roaring Moon.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Dragon
+- **Strong Against (Offensive STAB 2×):** Water, Flying, Dragon
+- **Weaknesses (2×):** Ice, Ground, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Grass, Flying, Steel
+- **Quad Resistances (0.25×):** Electric
+
+As a dual **Electric / Dragon**-type Pokémon, Miraidon exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Electric** and 0.5× resistance against **Fire**, **Water**, **Grass**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ice**, **Ground**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

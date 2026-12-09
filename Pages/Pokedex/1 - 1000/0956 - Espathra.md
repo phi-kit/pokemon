@@ -23,3 +23,12 @@ Espathra strides proudly across arid plains alongside Dodrio and Rapidash, shari
 ### Natural Enemies
 
 Fiercely territorial and quick to immobilize trespassers with its mesmerizing gaze, Espathra relentlessly chases down Krookodile, Houndoom, and Luxray that cross its desert flats. It also battles Scovillain and Braviary over high vantage points overlooking the badlands.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Espathra exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

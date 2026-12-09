@@ -23,3 +23,12 @@ Splashing endlessly in rivers, ponds, and coastal shallows, Magikarp travels in 
 ### Natural Enemies
 
 Magikarp is the primary prey of countless predators—most notably diving Pidgeotto, Pidgeot, Fearow, and Pelipper that pluck it straight from the surface. Beneath the waves, Golduck, Sharpedo, and Tentacool relentlessly thin its schools day and night.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Magikarp exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

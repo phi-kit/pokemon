@@ -23,3 +23,13 @@ Dragapult shares high-altitude twilight skies with swift, sleek dragons like Noi
 ### Natural Enemies
 
 Cold-blooded ambushers like Weavile and Mamoswine pose a severe threat to Dragapult whenever it descends over snowy tundras. Powerful mystical and shadow-dwelling apexes like Hatterene and Grimmsnarl also vigorously defend their forests against its supersonic dives.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Weaknesses (2×):** Ice, Ghost, Dragon, Dark, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Dragon / Ghost**-type Pokémon, Dragapult exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Prowling the jagged ledges of Area Zero with calm, calculating poise, Iron Thorn
 ### Natural Enemies
 
 Iron Thorns discharges crackling electromagnetic surges to repel primal rivals like Great Tusk, Sandy Shocks, and Slither Wing whenever they breach its rocky domain. It also overpowers rampaging Garchomp and Baxcalibur that challenge its territory.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Electric
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ice, Flying, Bug
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Water, Grass, Fighting
+- **Resistances (0.5×):** Normal, Fire, Electric, Poison
+- **Quad Resistances (0.25×):** Flying
+
+As a dual **Rock / Electric**-type Pokémon, Iron Thorns exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through heavy 0.25× resistance to **Flying** and 0.5× resistance against **Normal**, **Fire**, **Electric**, and **Poison**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Grass**, and **Fighting** threats (2×).

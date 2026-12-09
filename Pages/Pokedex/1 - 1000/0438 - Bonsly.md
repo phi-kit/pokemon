@@ -23,3 +23,12 @@ Disguising itself among dry scrubland boulders, Bonsly shares arid hillsides wit
 ### Natural Enemies
 
 Water-splashing shoreline creatures like Buizel, Poliwag, and Wingull send Bonsly fleeing in panic, as excessive moisture weakens its stony body and ruins its arid camouflage.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Bonsly exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

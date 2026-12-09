@@ -23,3 +23,13 @@ Pikipek shares fruit-laden canopies with fellow orchard visitors like Oricorio a
 ### Natural Enemies
 
 Pikipek actively hunts burrowing insect Pokémon such as Grubbin and Cutiefly, pecking relentlessly into bark to flush them from hiding. In turn, it must flee larger arboreal ambushers like Salandit and Yungoos that stalk the lower trunks beneath its nesting holes.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Pikipek exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

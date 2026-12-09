@@ -23,3 +23,13 @@ A towering remnant of primordial ecosystems, Tyrantrum tolerates only hardy anci
 ### Natural Enemies
 
 Tyrantrum is the classic ancient adversary of Aurorus, testing its bone-crushing jaws against the sauropod's freezing barriers. In modern highlands, apex titans like Tyranitar, Garchomp, and Mamoswine fiercely contest its claim to undisputed sovereignty.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Dragon
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug, Dragon
+- **Weaknesses (2×):** Ice, Fighting, Ground, Dragon, Steel, Fairy
+- **Resistances (0.5×):** Normal, Electric, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Dragon**-type Pokémon, Tyrantrum exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Electric**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Ground**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

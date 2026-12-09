@@ -23,3 +23,13 @@ Buoyant Marill swims playfully through brisk mountain streams with Wooper, Lotad
 ### Natural Enemies
 
 Swirling eddies hide predatory Arbok, Carvanha, and Crawdaunt that snap at Marill's bobbing tail from beneath overhanging banks. Overhead, Pidgeotto and Kilowattrel dive toward shallow gravel bars whenever Marill ventures away from dense reeds.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Fairy
+- **Strong Against (Offensive STAB 2×):** Fire, Fighting, Ground, Rock, Dragon, Dark
+- **Weaknesses (2×):** Electric, Grass, Poison
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Water / Fairy**-type Pokémon, Marill exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Poison** attacks (2×), which cleanly exploit gaps in its defenses.

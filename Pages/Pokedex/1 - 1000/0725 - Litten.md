@@ -23,3 +23,12 @@ Litten keeps a guarded distance from most Pokémon, though it occasionally share
 ### Natural Enemies
 
 Litten bristles immediately when confronted by boisterous pack hunters like Rockruff and Yungoos, arching its back and igniting shed furballs to keep them at bay. Coastal scavengers such as Wingull and Krabby also provoke its ire whenever they attempt to steal fish it has dragged ashore.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Litten exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

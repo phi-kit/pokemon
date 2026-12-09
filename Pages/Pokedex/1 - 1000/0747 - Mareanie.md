@@ -23,3 +23,12 @@ Mareanie drifts along coral floors beside hardy bottom-dwellers like Pyukumuku a
 ### Natural Enemies
 
 Mareanie is notorious for preying greedily on Corsola, snapping off and devouring the coral branches growing from its victim's head. In turn, Mareanie is hunted mercilessly by Bruxish, whose powerful jaws and tough hide shrug off its venomous spines.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Electric, Ground, Psychic
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
+
+As a dual **Poison / Water**-type Pokémon, Mareanie exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

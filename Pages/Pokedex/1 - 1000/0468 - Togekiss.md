@@ -23,3 +23,14 @@ Shunning all lands tainted by strife, Togekiss glides gracefully over serene val
 ### Natural Enemies
 
 Bringers of malice, nightmares, and senseless destruction such as Spiritomb, Darkrai, and rampaging Hydreigon repel Togekiss entirely, driving it to defend tranquil sanctuaries with swift, dazzling gusts.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug, Dragon, Dark
+- **Weaknesses (2×):** Electric, Ice, Poison, Rock, Steel
+- **Resistances (0.5×):** Grass, Dark
+- **Quad Resistances (0.25×):** Fighting, Bug
+- **Immunities (0×):** Ground, Dragon
+
+As a dual **Fairy / Flying**-type Pokémon, Togekiss exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground** and **Dragon**, heavy 0.25× resistance to **Fighting** and **Bug**, and 0.5× resistance against **Grass** and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Poison**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

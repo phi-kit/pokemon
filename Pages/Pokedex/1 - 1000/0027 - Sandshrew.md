@@ -27,3 +27,13 @@ Sandshrew thrives in arid dunes alongside Trapinch, Phanpy, and Diglett, occasio
 ### Natural Enemies
 
 Even curled into an armored ball, Sandshrew is hunted by sharp-beaked Fearow, Braviary, and Mandibuzz that try to drop it onto hard rocks from above. Burrow-raiding Ekans and swift Houndour also ambush Sandshrew when it surfaces at dusk to forage for insects.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Sandshrew exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

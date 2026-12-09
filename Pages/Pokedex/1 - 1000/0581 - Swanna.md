@@ -23,3 +23,14 @@ Dancing gracefully at dawn over misty lakes, Swanna shares tranquil wetlands har
 ### Natural Enemies
 
 Swanna fiercely drives off aggressive aquatic raiders like Basculin, Krookodile, and Jellicent whenever they threaten its lakeside nests. Dominant aerial predators such as Braviary and Mandibuzz also challenge its mastery of coastal skies.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Electric
+- **Weaknesses (2×):** Rock
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Water / Flying**-type Pokémon, Swanna exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).

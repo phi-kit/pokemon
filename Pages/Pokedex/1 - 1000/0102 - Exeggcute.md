@@ -23,3 +23,13 @@ Huddling telepathically in sunlit jungle clearings, Exeggcute shares warm tropic
 ### Natural Enemies
 
 Because Exeggcute resembles a clutch of ripe eggs, it is relentlessly raided by Pidgeotto, Ekans, and Crabrawler looking for an easy meal. Nocturnal hunters such as Murkrow, Sneasel, and Scyther also attempt to scatter its synchronized cluster.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Psychic
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Poison, Ground, Rock
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
+
+As a dual **Grass / Psychic**-type Pokémon, Exeggcute exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).

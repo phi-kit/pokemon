@@ -23,3 +23,12 @@ Drifting in shimmering coastal currents, Tentacool travels in massive blooms alo
 ### Natural Enemies
 
 Despite its stinging tentacles, Tentacool is preyed upon by thick-skinned marine hunters like Lanturn, Pelipper, and Sharpedo. Voltage-wielding coastal raiders such as Electabuzz and Raichu also scatter Tentacool blooms along rocky beaches.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Poison
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Electric, Ground, Psychic
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
+
+As a dual **Water / Poison**-type Pokémon, Tentacool exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

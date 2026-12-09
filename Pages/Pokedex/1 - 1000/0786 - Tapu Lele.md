@@ -23,3 +23,14 @@ The whimsical guardian of Akala Island, Tapu Lele dances across blooming hills a
 ### Natural Enemies
 
 Tapu Lele turns terrifyingly fierce against invading Ultra Beasts such as Nihilego, Kartana, and Blacephalon, overwhelming their alien forms with dazzling psychic force. It also rallies against Necrozma and destructive raiders like Hydreigon that mar Akala's vibrant landscapes.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ghost, Steel
+- **Resistances (0.5×):** Psychic
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Psychic / Fairy**-type Pokémon, Tapu Lele exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

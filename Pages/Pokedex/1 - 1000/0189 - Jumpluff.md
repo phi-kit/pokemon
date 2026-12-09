@@ -23,3 +23,15 @@ Carried across entire oceans by seasonal trade winds, Jumpluff travels high abov
 ### Natural Enemies
 
 Fierce aerial predators such as Skarmory, Braviary, and Talonflame shred Jumpluff's buoyant cotton puffs if it drifts too close to mountain crags. Freezing squalls summoned by Articuno or Abomasnow also weigh down its spores, grounding it in hostile terrain.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Fire, Poison, Flying, Rock
+- **Resistances (0.5×):** Water, Fighting
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Grass / Flying**-type Pokémon, Jumpluff exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).

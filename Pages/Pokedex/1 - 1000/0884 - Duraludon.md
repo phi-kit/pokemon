@@ -27,3 +27,14 @@ Duraludon maintains a cool, distant truce with fellow steel-bodied peak dwellers
 ### Natural Enemies
 
 Tyranitar is Duraludon's legendary mountain rival, with the two titans locked in constant, earth-shaking battles for dominance over the same rocky highlands. Aggron, Coalossal, and Garchomp also frequently contest its mineral-rich cliffs.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Dragon
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Dragon, Fairy
+- **Weaknesses (2×):** Fighting, Ground
+- **Resistances (0.5×):** Normal, Water, Electric, Flying, Psychic, Bug, Rock, Steel
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Dragon**-type Pokémon, Duraludon exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, **Dragon**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Flying**, **Psychic**, **Bug**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

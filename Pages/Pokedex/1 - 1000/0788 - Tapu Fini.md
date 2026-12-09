@@ -23,3 +23,13 @@ The serene guardian of Poni Island, Tapu Fini collaborates with Tapu Koko, Tapu 
 ### Natural Enemies
 
 Tapu Fini summons crushing tidal fog to repel extradimensional threats like Nihilego, Guzzlord, and Blacephalon before they can taint Poni's sacred springs. It also opposes Necrozma and ruthless ocean predators such as Dhelmise and Gyarados that disturb the peace of its reefs.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Fairy
+- **Strong Against (Offensive STAB 2×):** Fire, Fighting, Ground, Rock, Dragon, Dark
+- **Weaknesses (2×):** Electric, Grass, Poison
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Water / Fairy**-type Pokémon, Tapu Fini exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Poison** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,15 @@ Composed of hundreds of stone lifeforms stacked in unison, Stakataka blends calm
 ### Natural Enemies
 
 Stakataka reacts with crushing force when disturbed, clashing heavily with Tapu Bulu, Silvally, and Machamp whenever its ramparts block mountain passes. Burrowing titans like Tyranitar, Excadrill, and Mudsdale also batter against its stone blocks during territorial tremors.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Steel
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug, Rock, Fairy
+- **Quad Weaknesses (4×):** Fighting, Ground
+- **Weaknesses (2×):** Water
+- **Resistances (0.5×):** Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Normal, Flying
+- **Immunities (0×):** Poison
+
+As a dual **Rock / Steel**-type Pokémon, Stakataka exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).

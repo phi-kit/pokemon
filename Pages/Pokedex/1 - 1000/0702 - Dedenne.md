@@ -23,3 +23,13 @@ Dedenne chatters across power lines and orchard eaves with Pachirisu, Emolga, an
 ### Natural Enemies
 
 Dedenne's cheeky habit of siphoning electricity from Magnezone and Electabuzz frequently earns it angry chases across valleys. Ground-dwelling predators like Excadrill, Arbok, and Krookodile, along with swooping Talonflame, also hunt it whenever it leaves the high branches.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Fairy
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Flying, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ground
+- **Resistances (0.5×):** Electric, Fighting, Flying, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Electric / Fairy**-type Pokémon, Dedenne exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Flying**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Electric**, **Fighting**, **Flying**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

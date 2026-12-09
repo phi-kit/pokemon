@@ -27,3 +27,14 @@ Grimmsnarl commands shadowy forest territories alongside Zoroark and Gengar, coo
 ### Natural Enemies
 
 Grimmsnarl routinely tests its hair-wrapped brawn in brutal territorial bouts against Machamp and Hatterene. Noble woodland and martial protectors like Togekiss, Sylveon, and Gallade also fiercely oppose its dark woodland reign.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Psychic, Ghost, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel, Fairy
+- **Resistances (0.5×):** Ghost
+- **Quad Resistances (0.25×):** Dark
+- **Immunities (0×):** Psychic, Dragon
+
+As a dual **Dark / Fairy**-type Pokémon, Grimmsnarl exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Psychic**, **Ghost**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Psychic** and **Dragon**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Ghost**. On the downside, it must stay cautious against **Poison**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

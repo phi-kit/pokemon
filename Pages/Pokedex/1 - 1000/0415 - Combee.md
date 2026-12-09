@@ -23,3 +23,15 @@ Tirelessly gathering sweet floral nectar from dawn until dusk, Combee maintains 
 ### Natural Enemies
 
 Nocturnal Mothim slip into Combee nests to pilfer hard-won honey, while greedy Teddiursa and Ursaring smash apart their hives outright. Horned Heracross also wrestle Combee swarms away from the sweetest tree-sap flows.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Dark
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Fire, Electric, Ice, Flying
+- **Resistances (0.5×):** Bug
+- **Quad Resistances (0.25×):** Grass, Fighting
+- **Immunities (0×):** Ground
+
+As a dual **Bug / Flying**-type Pokémon, Combee exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).

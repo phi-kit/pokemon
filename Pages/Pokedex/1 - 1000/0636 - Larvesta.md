@@ -23,3 +23,14 @@ Nesting near volcanic foothills, Larvesta shares warm rocky slopes harmoniously 
 ### Natural Enemies
 
 Larvesta fires scorching flames from its five horns to repel hungry mountain predators like Archeops, Rufflet, and Krokorok. Cold-weather dwellers such as Vanillite and Cubchoo also flee or clash with it whenever its volcanic warmth creeps into snowy passes.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Dark, Steel
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Water, Flying
+- **Resistances (0.5×):** Ice, Fighting, Bug, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Bug / Fire**-type Pokémon, Larvesta exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).

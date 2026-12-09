@@ -27,3 +27,13 @@ Revered in ancient legends for its power to forge iron, Melmetal stands peaceful
 ### Natural Enemies
 
 Melmetal swings its centrifugal hex-nut fists to repel rival heavyweights and metal-crushing foes like Tinkaton, Heatmor, and Machamp whenever they encroach on its ore-rich sanctuaries. Volcanic powerhouses such as Camerupt, Magmortar, and Salazzle also clash fiercely with it over mineral veins.
+
+## Typing & Type Matchups
+
+- **Type:** Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Bug, Rock, Dragon, Steel, Fairy
+- **Immunities (0×):** Poison
+
+As a pure **Steel**-type Pokémon, Melmetal exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

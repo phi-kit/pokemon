@@ -27,3 +27,12 @@ Haunting deep, secluded caverns far from civilization, Mewtwo forms almost no na
 ### Natural Enemies
 
 Mewtwo harbors an intense, existential rivalry with its genetic progenitor Mew, clashing over the very nature of purpose and power whenever their paths cross. Extraterrestrial and apex psychic invaders such as Deoxys, Darkrai, and Tyranitar are met with overwhelming telekinetic hostility.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Mewtwo exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

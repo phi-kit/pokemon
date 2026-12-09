@@ -23,3 +23,12 @@ Drifting innocently like a puff of starlight, Cosmog is gently watched over by A
 ### Natural Enemies
 
 Fragile and easily startled, Cosmog is relentlessly hunted by Necrozma, which seeks to harvest the boundless light slumbering within its tiny frame. Opportunistic island predators like Spearow and Yungoos also snap at it when it drifts too low over open trails.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Cosmog exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

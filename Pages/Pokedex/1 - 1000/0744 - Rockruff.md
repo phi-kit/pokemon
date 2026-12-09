@@ -23,3 +23,12 @@ Rockruff bonds naturally with sociable plains and foothill dwellers such as Grow
 ### Natural Enemies
 
 As Rockruff grows bolder with age, it frequently tangles with territorial scrappers like Yungoos, Houndour, and Salandit over rocky dens and prey trails. Overhead raptors such as Braviary and Mandibuzz also target solitary pups that wander too far from their pack's rocky ridge.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Rockruff exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

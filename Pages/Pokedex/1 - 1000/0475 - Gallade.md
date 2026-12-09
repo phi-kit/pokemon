@@ -27,3 +27,12 @@ Guided by strict courtesy and keen intuition, Gallade stands watch over mountain
 ### Natural Enemies
 
 Ruthless bullies like Honchkrow and malevolent Spiritomb draw Gallade's swift, decisive intervention. Fierce martial rivals such as Infernape also test the precision of its blades in intense highland duels.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Fighting, Poison, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Ghost, Fairy
+- **Resistances (0.5×):** Fighting, Rock
+
+As a dual **Psychic / Fighting**-type Pokémon, Gallade exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Fighting**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Rock**. On the downside, it must stay cautious against **Flying**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

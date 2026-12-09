@@ -23,3 +23,14 @@ Wingull rides sea breezes in effortless tandem with Mantyke and Finneon, trackin
 ### Natural Enemies
 
 Aggressive Carvanha and Sharpedo leap from the surf to snap at low-skimming Wingull that dip too close to the waves. Overhead, bold Wattrel and Kilowattrel frequently pirate freshly caught fish straight from Wingull's beak.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Electric
+- **Weaknesses (2×):** Rock
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Water / Flying**-type Pokémon, Wingull exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).

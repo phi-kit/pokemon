@@ -27,3 +27,12 @@ Rolling across storm-swept grasslands and iron-rich plateaus, Voltorb often clus
 ### Natural Enemies
 
 Startled easily into violent discharges, Voltorb is targeted by ground-insulated hunters such as Diglett, Sandshrew, and Ekans that shrug off its shocks. Curious avian scavengers like Murkrow and Spearow also frequently peck at resting Voltorb, triggering chaotic territorial skirmishes.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Voltorb exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

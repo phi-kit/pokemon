@@ -23,3 +23,11 @@ Radiating boundless empathy, Blissey wanders peaceful forests and meadows alongs
 ### Natural Enemies
 
 The prized eggs carried in Blissey's pouch attract ruthless egg-thieves like Sneasel, Seviper, and Ekans lurking in the undergrowth. Aggressive Honchkrow and Houndoom also attempt to bully it off forest trails, forcing nearby woodland allies to rally in its defense.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Blissey relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

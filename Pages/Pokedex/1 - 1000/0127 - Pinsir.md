@@ -27,3 +27,12 @@ Deep within ancient oak groves, Pinsir rarely welcomes company, yet it tolerates
 ### Natural Enemies
 
 Pinsir wages iconic, horn-clashing territorial wars against Heracross and Vikavolt over prime sap-oozing trees—and fiercely duels Scyther in sunlit clearings. Fire-breathing forest hunters like Charizard and swooping Pidgeot also pose grave danger to its exposed shell.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Pinsir exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

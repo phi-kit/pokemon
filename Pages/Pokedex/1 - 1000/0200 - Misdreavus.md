@@ -23,3 +23,13 @@ Misdreavus floats through mist-shrouded groves and abandoned shrines alongside G
 ### Natural Enemies
 
 Misdreavus delights in startling sleeping Hoothoot, Sentret, and Rattata with sudden shrieks, absorbing their fright before vanishing into the trees. Steadfast guardians like Noctowl, Umbreon, and Houndoom have little patience for its pranks and swiftly chase it from their territories.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Misdreavus exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

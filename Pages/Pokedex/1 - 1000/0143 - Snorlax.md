@@ -27,3 +27,11 @@ Dozing peacefully across sunlit mountain meadows, Snorlax is beloved by gentle w
 ### Natural Enemies
 
 Snorlax's gargantuan appetite brings it into frequent, roaring conflicts with territorial Ursaring, Beedrill swarms, and Vespiquen whenever it raids wild berry orchards and honey-laden trees. Aggressive alpine brawlers like Machamp and Primeape also clash with Snorlax when it blocks narrow mountain passes.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Snorlax relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

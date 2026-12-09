@@ -27,3 +27,13 @@ Whipping up blinding blizzards to conceal itself among alpine peaks, Abomasnow s
 ### Natural Enemies
 
 Agile Weavile packs frequently clash with Abomasnow along snow-choked timberlines, darting around its heavy icy fists to raid its territory. Volcanic flame-bearers like Magmortar and Heatran pose an even greater threat, melting its sheltering blizzards into steam.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Ice
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Flying, Rock, Dragon
+- **Quad Weaknesses (4×):** Fire
+- **Weaknesses (2×):** Fighting, Poison, Flying, Bug, Rock, Steel
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a dual **Grass / Ice**-type Pokémon, Abomasnow exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** threats (2×).

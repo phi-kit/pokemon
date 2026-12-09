@@ -23,3 +23,14 @@ Gligar roosts along sheer canyon cliffs alongside Zubat, Skarmory, and Aerodacty
 ### Natural Enemies
 
 Gliding silently from cliff ledges, Gligar ambushes Rattata, Ekans, and Quilava across rocky scrubland before clamping onto them with its pincers. In the air, it competes fiercely with Fearow, Mandibuzz, and Sneasel for prime thermal currents and canyon roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Fighting, Poison, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Water
+- **Resistances (0.5×):** Fighting, Poison, Bug
+- **Immunities (0×):** Electric, Ground
+
+As a dual **Ground / Flying**-type Pokémon, Gligar exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Fighting**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ground** and 0.5× resistance against **Fighting**, **Poison**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Water** threats (2×).

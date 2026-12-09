@@ -23,3 +23,13 @@ Taillow migrates in spirited flocks alongside Wingull and Starly, riding coastal
 ### Natural Enemies
 
 Wurmple and Caterpie are Taillow's staple quarry, though bold Taillow frequently pick losing fights with far larger predators like Skarmory and Mightyena out of sheer stubborn pride. Sudden ambushes from Electrike in the grass below also pose a constant danger.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Taillow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

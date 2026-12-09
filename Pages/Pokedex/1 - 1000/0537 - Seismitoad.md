@@ -23,3 +23,13 @@ A heavyweight ruler of marshes and bogs, Seismitoad shares muddy flats peacefull
 ### Natural Enemies
 
 Seismitoad wages earth-shaking territorial battles against Krookodile, Carracosta, and Eelektross over dominance of brackish river deltas. On land, its vibrating fists also clash with Emboar and Scolipede when coastal marshes meet dense woodlands.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Grass
+- **Resistances (0.5×):** Fire, Poison, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Water / Ground**-type Pokémon, Seismitoad exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.

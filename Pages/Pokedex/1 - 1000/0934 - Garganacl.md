@@ -23,3 +23,12 @@ Garganacl is revered across Paldean highlands as a gentle healer, willingly rubb
 ### Natural Enemies
 
 Garganacl stands as an immovable barrier against destructive canyon predators like Tyranitar, Krookodile, and Baxcalibur when they encroach on its healing springs. It also clashes with Conkeldurr and Annihilape, whose relentless blows test the limits of its salt-fortified armor.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Garganacl exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

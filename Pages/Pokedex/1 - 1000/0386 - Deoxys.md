@@ -27,3 +27,12 @@ Born from an extraterrestrial virus mutated by a cosmic laser, Deoxys has few tr
 ### Natural Enemies
 
 Rayquaza is Deoxys's sworn stratospheric adversary, intercepting the alien intruder in cataclysmic, shape-shifting battles the moment it enters the ozone layer. On the rare occasions it descends toward polar auroras, territorial predators like Weavile, Gengar, and Tyranitar react to its uncanny presence with immediate aggression.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Deoxys exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

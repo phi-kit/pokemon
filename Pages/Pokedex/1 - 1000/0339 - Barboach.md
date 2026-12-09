@@ -23,3 +23,13 @@ Barboach burrows into cool riverbed silt alongside Wooper, Mudkip, and Stunfisk,
 ### Natural Enemies
 
 Hungry Pelipper, Wingull, and Cramorant constantly wade and dive for Barboach, though its extraordinarily slippery hide frequently squirts right out of their beaks. Aggressive Corphish and Carvanha also probe the riverbed mud to snap at its twitching barbels.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Grass
+- **Resistances (0.5×):** Fire, Poison, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Water / Ground**-type Pokémon, Barboach exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.

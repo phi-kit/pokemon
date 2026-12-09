@@ -23,3 +23,12 @@ Lunatone orbits ancient meteor craters and moonlit plateaus in silent cosmic har
 ### Natural Enemies
 
 Aggressive subterranean dwellers like Sableye and Tyranitar intrude upon meteor craters seeking rare stardust and lunar rock, forcing Lunatone to unleash crushing psychic waves. Shadowy nocturnal marauders like Honchkrow and Banette also ambush Lunatone when cloud cover dims the moon.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Fighting, Poison, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Ground, Bug, Ghost, Dark, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying, Psychic
+
+As a dual **Rock / Psychic**-type Pokémon, Lunatone exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Psychic**. On the downside, it must stay cautious against **Water**, **Grass**, **Ground**, **Bug**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,13 @@ Easygoing Wooper waddles happily through cool mudflats alongside Marill, Mudkip,
 ### Natural Enemies
 
 In shallow pools, Wooper must watch for snapping Corphish, Carvanha, and Ekans lurking among the cattails. Swooping Pelipper and Noctowl also target it on land, though its stinging mucous film often convinces predators to drop it quickly.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Grass
+- **Resistances (0.5×):** Fire, Poison, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Water / Ground**-type Pokémon, Wooper exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.

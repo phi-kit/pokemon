@@ -23,3 +23,13 @@ Dewgong swims gracefully through frigid polar currents alongside Lapras, Walrein
 ### Natural Enemies
 
 Dewgong fiercely evades apex oceanic predators like Gyarados, Sharpedo, and Dhelmise when crossing deeper subpolar trenches. On pack ice, territorial Beartic and storm-riding Zapdos represent its most dangerous adversaries.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ice
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Flying, Rock, Dragon
+- **Weaknesses (2×):** Electric, Grass, Fighting, Rock
+- **Resistances (0.5×):** Water
+- **Quad Resistances (0.25×):** Ice
+
+As a dual **Water / Ice**-type Pokémon, Dewgong exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

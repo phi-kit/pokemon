@@ -23,3 +23,12 @@ Timid by nature, Cyndaquil often shares warm, dry burrows and rocky hollows with
 ### Natural Enemies
 
 Cyndaquil's tendency to curl into a defensive ball invites harassment from opportunistic Ekans and Rattata prowling dry scrubland. It is especially wary of Marill and Wooper along stream banks, as a sudden splash can dampen the flare ports along its back.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Cyndaquil exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Secretive Wobbuffet hides its dark tail inside quiet cave alcoves, coexisting pe
 ### Natural Enemies
 
 Because Wobbuffet will never strike first, aggressive hunters like Houndour, Sneasel, and Arbok often lunge at it—only to be sent reeling by its astonishing counterforce. Persistent Sableye and Murkrow that try to peek at its hidden tail provoke an immediate, furious defense.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Wobbuffet exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

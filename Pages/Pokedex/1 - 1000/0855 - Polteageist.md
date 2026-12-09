@@ -27,3 +27,13 @@ Polteageist forms charming, eerie partnerships with Alcremie and Indeedee in qui
 ### Natural Enemies
 
 Mischievous Impidimp and Thievul delight in tipping over Polteageist's prized teapots to scatter its dark brew. Powerful shadow-stalking prowlers like Grimmsnarl and Houndoom also drive it from ruined estates.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Polteageist exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

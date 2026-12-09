@@ -23,3 +23,12 @@ Born anew by the grace of Ho-Oh, Raikou bounds across storm-swept grasslands in 
 ### Natural Enemies
 
 Raikou's deep suspicion of intrusion sparks fierce clashes with territorial apex hunters like Tyranitar, Garchomp, and Thundurus whenever their storm fronts collide. Rampaging Gyarados churning up inland lakes also draw the full fury of its crashing thunderbolts.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Raikou exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

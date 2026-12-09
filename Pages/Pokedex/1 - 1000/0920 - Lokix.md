@@ -23,3 +23,13 @@ Lokix roams rocky brushlands in a respectful, distant alliance with Scizor and H
 ### Natural Enemies
 
 Lokix fiercely contests highland territory with Hawlucha and Falinks, locking into rapid-fire skirmishes when their patrols cross paths. It also avoids Talonflame and Corviknight, whose aerial dominance leaves its devastating spring-loaded kicks little room to land.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Dark
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Dark
+- **Weaknesses (2×):** Fire, Flying, Bug, Rock, Fairy
+- **Resistances (0.5×):** Grass, Ground, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Bug / Dark**-type Pokémon, Lokix exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Dark** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Ground**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Fire**, **Flying**, **Bug**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

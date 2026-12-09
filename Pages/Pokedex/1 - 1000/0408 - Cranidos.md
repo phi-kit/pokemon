@@ -23,3 +23,12 @@ In primeval jungles and rugged badlands, Cranidos roams alongside fellow ancient
 ### Natural Enemies
 
 Cranidos shares an ancient, head-rattling rivalry with Shieldon, endlessly testing its iron-hard skull against the armored herbivore's face. Swooping Aerodactyl also prey upon careless Cranidos caught in open clearings.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Cranidos exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

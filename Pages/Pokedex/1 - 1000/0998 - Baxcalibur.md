@@ -23,3 +23,12 @@ An apex sovereign of the frozen peaks, Baxcalibur tolerates only the hardiest ic
 ### Natural Enemies
 
 Baxcalibur dives blade-first to shatter challengers like Tyranitar, Archaludon, and Salamence that dare encroach on its high-altitude territory. It also clashes violently with Garchomp and Hydreigon over dominance of Paldea's loftiest mountain ridges.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fighting, Rock, Dragon, Steel, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass
+
+As a dual **Dragon / Ice**-type Pokémon, Baxcalibur exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Fighting**, **Rock**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

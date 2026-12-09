@@ -23,3 +23,13 @@ Dhelmise drifts silently across sunken shipwrecks and kelp forests, sharing a su
 ### Natural Enemies
 
 Dhelmise is an apex ambush predator of the deep ocean, capable of knocking out even a massive Wailord with a single thunderous swing of its rusted anchor to drain its vitality. It also clashes violently with rival ocean titans like Gyarados, Sharpedo, and Primarina over sunken reefs.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Fire, Ice, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Ghost / Grass**-type Pokémon, Dhelmise exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

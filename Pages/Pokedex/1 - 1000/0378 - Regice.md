@@ -23,3 +23,12 @@ Regice slumbers within glacial vaults crafted by its creator Regigigas, bound in
 ### Natural Enemies
 
 Blazing volcanic titans like Groudon, Camerupt, and Blaziken challenge the absolute-zero aura surrounding Regice, though even molten magma fails to melt its ancient glacial ice. Iron-clad mountain sovereigns such as Metagross and Aggron also clash thunderously with Regice if they disturb its icy vault.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Regice exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

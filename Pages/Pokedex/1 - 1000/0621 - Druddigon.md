@@ -23,3 +23,12 @@ Basking on sun-warmed cliff ledges to keep its cold-blooded body active, Druddig
 ### Natural Enemies
 
 Druddigon clashes savagely with Excadrill, Haxorus, and Archeops over sunlit cave entrances and narrow subterranean tunnels. Because bitter cold immobilizes it, icy predators like Beartic, Cryogonal, and Vanilluxe are among its most feared adversaries.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+
+As a pure **Dragon**-type Pokémon, Druddigon exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

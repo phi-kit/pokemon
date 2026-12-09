@@ -27,3 +27,13 @@ Known in ancient lore as the Winged King, Koraidon radiates a warm, primal vital
 ### Natural Enemies
 
 Koraidon is locked in a fierce, earth-shaking territorial rivalry with Miraidon, colliding whenever primal instinct clashes with futuristic power. It also asserts undisputed supremacy over aggressive Area Zero titans such as Roaring Moon and Iron Thorns.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Dragon
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dragon, Dark, Steel
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Ice, Flying, Psychic, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Bug, Rock, Dark
+
+As a dual **Fighting / Dragon**-type Pokémon, Koraidon exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Bug**, **Rock**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Flying**, **Psychic**, and **Dragon** threats (2×).

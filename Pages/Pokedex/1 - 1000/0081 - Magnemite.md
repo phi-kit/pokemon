@@ -23,3 +23,15 @@ Drawn to electromagnetic veins and storm-swept cliffs, Magnemite drifts in hummi
 ### Natural Enemies
 
 Magnemite is fiercely targeted by ground-dwelling predators like Diglett, Sandshrew, and Trapinch, which short-circuit its magnetic levitation if it dips too low. Fire-breathing mountain hunters such as Magmar and Houndour also overheat its metallic chassis.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Steel
+- **Strong Against (Offensive STAB 2×):** Water, Ice, Flying, Rock, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Fire, Fighting
+- **Resistances (0.5×):** Normal, Electric, Grass, Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Flying, Steel
+- **Immunities (0×):** Poison
+
+As a dual **Electric / Steel**-type Pokémon, Magnemite exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).

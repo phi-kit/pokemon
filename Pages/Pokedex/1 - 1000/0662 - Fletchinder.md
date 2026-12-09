@@ -23,3 +23,15 @@ Fletchinder circles dry scrubland above Pyroar prides and Torkoal colonies, ridi
 ### Natural Enemies
 
 Fletchinder's habit of scorching tall grass to flush out Scatterbug and Caterpie draws the wrath of woodland guardians like Trevenant. Rival aerial predators such as Staraptor, Swellow, and Kilowattrel also harry it mercilessly over open plains.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Bug, Steel
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Water, Electric
+- **Resistances (0.5×):** Fire, Fighting, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Fire / Flying**-type Pokémon, Fletchinder exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).

@@ -27,3 +27,12 @@ Inteleon maintains an unspoken truce with fellow precision hunters like Deciduey
 ### Natural Enemies
 
 Inteleon fiercely wards off ravenous coastal competitors like Barraskewda and Cramorant that scatter the fish schools beneath its perches. Loud, electric marauders such as Toxtricity and Kilowattrel also pose grave threats whenever they patrol the misty cliffs where it glides.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Inteleon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Unpredictable and scorching hot, Scovillain rarely keeps close company, though i
 ### Natural Enemies
 
 Driven into constant fury by its own fiery spice, Scovillain violently attacks rival desert dominators like Krookodile, Hippowdon, and Tyranitar on sight. It also scorches grazing Arboliva and Gogoat whenever its wandering rampages spill out of the arid wastes.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fire
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ice, Ground, Bug, Rock, Steel
+- **Weaknesses (2×):** Poison, Flying, Rock
+- **Resistances (0.5×):** Electric, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Grass / Fire**-type Pokémon, Scovillain exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ice**, **Ground**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Electric**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

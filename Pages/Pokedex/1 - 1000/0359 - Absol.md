@@ -27,3 +27,13 @@ Though widely misunderstood for appearing before natural calamities, Absol share
 ### Natural Enemies
 
 Fearful, territorial packs of Mightyena and stubborn brawlers like Hariyama often blame Absol for the very disasters it arrives to foretell, driving the solitary sentinel back into the high peaks. Fierce apex predators like Salamence and Scizor also clash sharply with Absol along jagged alpine ridges.
+
+## Typing & Type Matchups
+
+- **Type:** Dark
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Fighting, Bug, Fairy
+- **Resistances (0.5×):** Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a pure **Dark**-type Pokémon, Absol exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

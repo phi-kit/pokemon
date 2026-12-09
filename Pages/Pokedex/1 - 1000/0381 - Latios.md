@@ -27,3 +27,12 @@ Latios flies in steadfast, protective tandem with Latias, folding his wings to o
 ### Natural Enemies
 
 Ruthless skyward predators like Salamence and Garchomp occasionally attempt to intercept Latios across high mountain corridors, sparking supersonic aerial pursuits. Icy alpine hunters like Weavile and spectral ambushers like Gengar also exploit rare moments when he descends to drink from secluded lakes.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon
+- **Weaknesses (2×):** Ice, Bug, Ghost, Dragon, Dark, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Fighting, Psychic
+
+As a dual **Dragon / Psychic**-type Pokémon, Latios exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Fighting**, and **Psychic**. On the downside, it must stay cautious against **Ice**, **Bug**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

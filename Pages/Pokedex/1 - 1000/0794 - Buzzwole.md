@@ -23,3 +23,13 @@ Buzzwole flexes boastfully across Ultra Jungle, occasionally tolerating fellow t
 ### Natural Enemies
 
 Buzzwole clashes explosively with Alola's defenders including Tapu Koko, Tapu Bulu, and Silvally whenever it emerges from a wormhole. Even among wild islanders, it has been famously matched in brute strength by Bewear, while Zeraora darts in to disrupt its rampages.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Psychic, Rock, Dark, Steel
+- **Quad Weaknesses (4×):** Flying
+- **Weaknesses (2×):** Fire, Psychic, Fairy
+- **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
+
+As a dual **Bug / Fighting**-type Pokémon, Buzzwole exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).

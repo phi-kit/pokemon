@@ -23,3 +23,14 @@ Dazzling and erratic, Blacephalon prances through twilight clearings alongside t
 ### Natural Enemies
 
 Because Blacephalon detonates its own head to startle prey and drain their vitality, Tapu Lele, Tapu Fini, and Silvally move swiftly to banish it back into the Ultra Wormhole. Water-wielding guardians like Primarina and Milotic also douse its explosive sparks before they ignite coastal towns.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Ghost
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Ghost, Steel
+- **Weaknesses (2×):** Water, Ground, Rock, Ghost, Dark
+- **Resistances (0.5×):** Fire, Grass, Ice, Poison, Steel, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Fire / Ghost**-type Pokémon, Blacephalon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Binacle anchors itself to wave-battered coastal boulders alongside Corsola, Shuc
 ### Natural Enemies
 
 Sharp-beaked seabirds like Wingull and Pelipper peck persistently at Binacle during low tide when its stone perch is exposed. Crushing marine hunters such as Clawitzer, Octillery, and Machoke also pry it from the rocks.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Water**-type Pokémon, Binacle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

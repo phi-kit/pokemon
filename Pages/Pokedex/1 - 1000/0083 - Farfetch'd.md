@@ -27,3 +27,13 @@ Farfetch'd nests in lush reed marshes where wild leeks flourish, sharing the wet
 ### Natural Enemies
 
 Because wild leeks are scarce and prized, Farfetch'd fiercely battles rival forage-thieves like Spearow, Murkrow, and Raticate over prime wetland patches. Larger aerial hunters such as Fearow and Pidgeotto also swoop down to challenge its stalk-wielding defense.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Farfetch'd exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

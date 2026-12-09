@@ -23,3 +23,13 @@ Rabsca glides serenely above ancient desert ruins alongside Claydol, Sigilyph, a
 ### Natural Enemies
 
 Rabsca unleashes disorienting psychic waves to repel aggressive desert hunters like Krookodile, Mandibuzz, and Tyranitar that threaten the delicate sleeping entity inside its sphere. It also wards off Houndoom and Zoroark stalking the edges of its sacred dunes.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Psychic
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Poison, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Bug, Rock, Ghost, Dark
+- **Resistances (0.5×):** Grass, Ground, Psychic
+- **Quad Resistances (0.25×):** Fighting
+
+As a dual **Bug / Psychic**-type Pokémon, Rabsca exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, **Psychic**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Fighting** and 0.5× resistance against **Grass**, **Ground**, and **Psychic**. On the downside, it must stay cautious against **Fire**, **Flying**, **Bug**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

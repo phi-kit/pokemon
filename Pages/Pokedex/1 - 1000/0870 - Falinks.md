@@ -23,3 +23,12 @@ Falinks marches in mutual respect alongside structured, martial species like Bis
 ### Natural Enemies
 
 Towering solitary bruisers like Corviknight, Duraludon, and Coalossal frequently scatter Falinks's tight phalanx with sheer weight and force. Psychic powerhouses like Hatterene also disrupt the brass leader's commands from afar.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Falinks exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

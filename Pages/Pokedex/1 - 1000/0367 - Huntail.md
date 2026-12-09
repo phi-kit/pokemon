@@ -23,3 +23,12 @@ Huntail patrols the pitch-black abyssal trenches alongside Relicanth and Lanturn
 ### Natural Enemies
 
 Unwary deep-water fish like Lumineon and Luvdisc are drawn straight into Huntail's snapping jaws by its deceptive tail lure. When Huntail ascends toward twilight reefs, apex oceanic hunters like Sharpedo, Gyarados, and Dhelmise fiercely contest its territory.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Huntail exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

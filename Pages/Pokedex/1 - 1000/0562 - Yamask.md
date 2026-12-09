@@ -27,3 +27,13 @@ Drifting mournfully through forgotten desert tombs, Yamask keeps quiet company w
 ### Natural Enemies
 
 Yamask fiercely curses greedy scavengers like Sableye, Purrloin, and Sandile whenever they try to snatch or crack the treasured mask it carries. Aggressive nocturnal hunters like Murkrow and Vullaby also disturb its somber vigils.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Yamask exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Bellossom gathers in sunlit tropical clearings to perform joyful swaying dances 
 ### Natural Enemies
 
 Sudden downpours and chilly drafts brought by Pelipper and Castform dampen Bellossom's spirited rituals, sending it scurrying for cover. Hungry Venipede, Parasect, and Fearow also raid its sunlit glades to nip at its vibrant skirt of leaves.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Bellossom exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

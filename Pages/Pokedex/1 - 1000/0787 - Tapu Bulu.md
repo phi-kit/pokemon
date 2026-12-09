@@ -23,3 +23,14 @@ Tapu Bulu, the stalwart guardian of Ula'ula Island, works in quiet tandem with T
 ### Natural Enemies
 
 Tapu Bulu uproots entire trees to batter back invading Ultra Beasts like Celesteela, Guzzlord, and Kartana whenever they despoil the wilderness. It also harbors deep hostility toward Necrozma and reckless fire-starters like Salazzle or Houndoom that scorch sacred groves.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fairy
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Ground, Rock, Dragon, Dark
+- **Quad Weaknesses (4×):** Poison
+- **Weaknesses (2×):** Fire, Ice, Flying, Steel
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Grass / Fairy**-type Pokémon, Tapu Bulu exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).

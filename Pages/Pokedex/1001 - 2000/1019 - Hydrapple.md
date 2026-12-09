@@ -23,3 +23,14 @@ Guided by seven harmonious syrpents dwelling within a single syrupy fruit, Hydra
 ### Natural Enemies
 
 When greedy sky raiders like Corviknight, Honchkrow, and Bombirdier swoop down to pluck its fruit, all seven heads strike in synchronized fury to drive them away. It also wards off fiery prowlers such as Scovillain and Ninetales.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Dragon
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock, Dragon
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Poison, Flying, Bug, Dragon, Fairy
+- **Resistances (0.5×):** Ground
+- **Quad Resistances (0.25×):** Water, Electric, Grass
+
+As a dual **Grass / Dragon**-type Pokémon, Hydrapple exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).

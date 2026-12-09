@@ -23,3 +23,14 @@ Riding wind currents through sunlit glades, Whimsicott shares vibrant meadows ha
 ### Natural Enemies
 
 Whimsicott's relentless habit of scattering cotton and rearranging belongings earns it the exasperated ire of fastidious Cinccino, Watchog, and Stoutland. Fierce aerial hunters like Braviary and Mandibuzz, along with fiery Darmanitan, also drive it swiftly back into the wind.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fairy
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Ground, Rock, Dragon, Dark
+- **Quad Weaknesses (4×):** Poison
+- **Weaknesses (2×):** Fire, Ice, Flying, Steel
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Grass / Fairy**-type Pokémon, Whimsicott exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).

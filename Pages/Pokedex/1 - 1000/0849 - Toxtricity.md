@@ -27,3 +27,13 @@ Toxtricity shares polluted waterways and rocky wasteland hollows with Garbodor a
 ### Natural Enemies
 
 Belligerent by nature, Toxtricity clashes constantly with loud territorial rivals like Obstagoon and Rillaboom, as well as silence-loving Hatterene that detest its discordant strumming. Ground-shaking predators like Seismitoad and Hippowdon also punish its reckless static surges.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Poison
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Flying, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Psychic
+- **Resistances (0.5×):** Electric, Grass, Fighting, Poison, Flying, Bug, Steel, Fairy
+
+As a dual **Electric / Poison**-type Pokémon, Toxtricity exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, **Poison**, **Flying**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Psychic** threats (2×).

@@ -23,3 +23,11 @@ Cinching its twin tails tightly around its waist to appear imposing, Purugly pro
 ### Natural Enemies
 
 Because Purugly shamelessly barges into other creatures' dens and claims them as its own, it sparks bitter feuds with industrious Bibarel and swift Lopunny. Enraged Ursaring also maul any Purugly bold enough to trespass into their woodland caves.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Purugly relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

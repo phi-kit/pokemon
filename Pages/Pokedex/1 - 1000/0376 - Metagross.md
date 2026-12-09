@@ -27,3 +27,14 @@ Metagross commands snow-dusted alpine peaks with cold, calculating supremacy, oc
 ### Natural Enemies
 
 Metagross wages legendary, earth-shaking territorial duels with Salamence, Tyranitar, and Garchomp for apex dominance over Hoenn's highest crags. Blazing volcanic titans like Camerupt and Volcarona, as well as shadowy predators like Houndoom and Hydreigon, pose rare threats capable of melting or shattering its supercomputer intellect.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Psychic
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Poison, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Psychic
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Psychic**-type Pokémon, Metagross exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

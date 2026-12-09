@@ -23,3 +23,13 @@ Crawdaunt is notoriously pugnacious and drives nearly every neighbor from its po
 ### Natural Enemies
 
 Territorial Swampert, Whiscash, and Gyarados meet Crawdaunt's reckless pincer-waving challenges head-on, erupting into mud-flinging brawls across riverbanks. Swift electric hunters like Manectric and Lanturn also exploit its brash aggression whenever it ventures into shallow estuaries.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Dark
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Electric, Grass, Fighting, Bug, Fairy
+- **Resistances (0.5×):** Fire, Water, Ice, Ghost, Dark, Steel
+- **Immunities (0×):** Psychic
+
+As a dual **Water / Dark**-type Pokémon, Crawdaunt exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

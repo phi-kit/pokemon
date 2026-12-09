@@ -23,3 +23,12 @@ Bruxish is mostly solitary, yet it tolerates swift, non-threatening reef swimmer
 ### Natural Enemies
 
 Bruxish is the dreaded natural predator of Mareanie and Toxapex, crunching straight through their venomous spines with iron-hard teeth while shrugging off their poison. It also contests warm coastal reefs with aggressive hunters like Sharpedo, Golisopod, and Shellder.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Fighting, Poison, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass, Bug, Ghost, Dark
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
+
+As a dual **Water / Psychic**-type Pokémon, Bruxish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

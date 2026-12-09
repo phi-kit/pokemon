@@ -23,3 +23,12 @@ Quaxwell trains its tireless footwork along tide-swept beaches alongside Meditit
 ### Natural Enemies
 
 Quaxwell frequently spars with Crabrawler and Passimian when those boisterous rivals mock its posture or crowd its favorite shoreline training flats. It also wards off Sharpedo and Veluza that venture too close to the shallow coves where it practices.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Quaxwell exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

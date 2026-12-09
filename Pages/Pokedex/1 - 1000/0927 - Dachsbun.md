@@ -23,3 +23,13 @@ Dachsbun's rich, wheat-blossom fragrance nurtures nearby farmland, earning it wa
 ### Natural Enemies
 
 Dachsbun fiercely guards rural settlements and young livestock against Mabosstiff rivals and roaming Houndoom packs. It also confronts Revavroom and Muk when their oily, choking fumes threaten to taint the crisp, fertile valleys where it roams.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Dachsbun exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

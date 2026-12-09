@@ -23,3 +23,14 @@ Riding canyon updrafts without a single audible wingbeat, Gliscor shares shadowe
 ### Natural Enemies
 
 Gliscor engages in bitter, high-speed canyon rivalries with Garchomp over jagged cliffside nests. Freezing alpine giants like Mamoswine and Abomasnow also pose grave danger, stiffening its delicate gliding membranes in heavy blizzards.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Fighting, Poison, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Water
+- **Resistances (0.5×):** Fighting, Poison, Bug
+- **Immunities (0×):** Electric, Ground
+
+As a dual **Ground / Flying**-type Pokémon, Gliscor exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Fighting**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ground** and 0.5× resistance against **Fighting**, **Poison**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Water** threats (2×).

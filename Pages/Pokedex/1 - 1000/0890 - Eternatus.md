@@ -27,3 +27,13 @@ Born from an ancient meteorite, Eternatus shares no true warmth with terrestrial
 ### Natural Enemies
 
 Zacian and Zamazenta are Eternatus's eternal nemeses, having twice broken its cataclysmic reign over Galar. Sky and land sovereigns such as Rayquaza and Calyrex also fiercely oppose the destabilizing energy it bleeds into the biosphere.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Dragon
+- **Strong Against (Offensive STAB 2×):** Grass, Dragon, Fairy
+- **Weaknesses (2×):** Ice, Ground, Psychic, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Fighting, Poison, Bug
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Poison / Dragon**-type Pokémon, Eternatus exerts strong offensive pressure with its native STAB attacks against **Grass**, **Dragon**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Fighting**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ground**, **Psychic**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.

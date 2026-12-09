@@ -27,3 +27,11 @@ Adaptable and curious, Eevee forages across sunlit meadows and forest edges alon
 ### Natural Enemies
 
 Small and energetic, Eevee must stay alert for swooping predators like Pidgeotto, Fearow, and Murkrow scanning open pastures. Cunning ground hunters such as Meowth, Ekans, and Houndour also stalk solitary Eevee venturing too far from sheltered dens.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Eevee relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

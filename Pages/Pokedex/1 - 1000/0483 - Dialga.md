@@ -27,3 +27,14 @@ Governing the steady current of time from its crystalline realm, Dialga honors t
 ### Natural Enemies
 
 Dialga is locked in cataclysmic territorial clashes with Palkia whenever their overlapping dimensions collide, while Giratina frequently ambushes it from the Distortion World to punish any rift in reality.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Dragon
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Dragon, Fairy
+- **Weaknesses (2×):** Fighting, Ground
+- **Resistances (0.5×):** Normal, Water, Electric, Flying, Psychic, Bug, Rock, Steel
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Dragon**-type Pokémon, Dialga exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, **Dragon**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Flying**, **Psychic**, **Bug**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

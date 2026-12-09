@@ -23,3 +23,13 @@ Protected by shaggy winter fur, Piloswine plows paths through waist-deep snowdri
 ### Natural Enemies
 
 Piloswine charges blindly at anything that threatens its foraging grounds, clashing heavily with Beartic, Ursaring, and Avalugg on frozen ridges. Heat-radiating Arcanine and Flareon also unsettle it, forcing it to retreat higher into icy peaks.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Poison, Ground, Flying, Rock, Dragon, Steel
+- **Weaknesses (2×):** Fire, Water, Grass, Fighting, Steel
+- **Resistances (0.5×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Ice / Ground**-type Pokémon, Piloswine exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Ground**, **Flying**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fire**, **Water**, **Grass**, **Fighting**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

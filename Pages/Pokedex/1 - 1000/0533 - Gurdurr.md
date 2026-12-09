@@ -23,3 +23,12 @@ Proudly wielding heavy steel girders, Gurdurr bonds with fellow disciplined labo
 ### Natural Enemies
 
 Gurdurr frequently clashes with stubborn rivals like Pignite, Excadrill, and Crustle over prime mountain training grounds. Cunning urban troublemakers such as Scrafty and Liepard also taunt its pride by attempting to steal or trip its steel beam.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Gurdurr exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

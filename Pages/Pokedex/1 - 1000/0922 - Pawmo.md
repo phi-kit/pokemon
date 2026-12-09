@@ -23,3 +23,12 @@ Pawmo travels in cooperative foraging groups that readily mingle with Raichu and
 ### Natural Enemies
 
 Pawmo defends its colony vigorously against Houndour and Lycanroc, unleashing rapid electric palm-strikes to deter pack raids. It also stays wary of Dugtrio and Krokorok, which ambush from beneath the earth where its static footing is weakest.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Water, Ice, Flying, Rock, Dark, Steel
+- **Weaknesses (2×):** Ground, Psychic, Fairy
+- **Resistances (0.5×):** Electric, Bug, Rock, Dark, Steel
+
+As a dual **Electric / Fighting**-type Pokémon, Pawmo exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Flying**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

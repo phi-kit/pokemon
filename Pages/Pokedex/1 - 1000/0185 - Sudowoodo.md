@@ -23,3 +23,12 @@ Sudowoodo stands motionless among groves of Trevenant, Exeggutor, and Abomasnow,
 ### Natural Enemies
 
 Sudowoodo panics at the slightest splash of water, fleeing immediately whenever playful Marill, Politoed, or Squirtle approach its clearing. Sharp-eyed Machoke and Conkeldurr also expose its disguise effortlessly, testing its sturdy stone frame in rough wrestling bouts.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Sudowoodo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

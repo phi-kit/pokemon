@@ -23,3 +23,12 @@ Unable to generate its own electricity, Joltik forms a quirky, harmless symbiosi
 ### Natural Enemies
 
 Joltik is relentlessly hunted by sharp-beaked birds like Pidove and Tranquill whenever it leaves its electrified webs. Underground tunnelers like Drilbur and territorial Venipede also crush its delicate silken nests.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Electric
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Flying, Psychic, Dark
+- **Weaknesses (2×):** Fire, Rock
+- **Resistances (0.5×):** Electric, Grass, Fighting, Steel
+
+As a dual **Bug / Electric**-type Pokémon, Joltik exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

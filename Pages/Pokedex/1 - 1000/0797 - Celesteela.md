@@ -23,3 +23,14 @@ Towering like an organic spacecraft in Ultra Crater, Celesteela coexists quietly
 ### Natural Enemies
 
 Celesteela's scorching rocket launches ignite forests and canyons, bringing it into direct conflict with Tapu Bulu, Tapu Fini, and Silvally to prevent widespread wildfires. High-altitude guardians like Rayquaza also intercept it whenever its ascent breaches the upper ozone layer.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Bug, Rock, Fairy
+- **Weaknesses (2×):** Fire, Electric
+- **Resistances (0.5×):** Normal, Flying, Psychic, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass, Bug
+- **Immunities (0×):** Poison, Ground
+
+As a dual **Steel / Flying**-type Pokémon, Celesteela exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Electric** attacks (2×), which cleanly exploit gaps in its defenses.

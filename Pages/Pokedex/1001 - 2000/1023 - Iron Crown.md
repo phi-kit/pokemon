@@ -23,3 +23,14 @@ Standing in poised, analytical command over Area Zero's metallic strata, Iron Cr
 ### Natural Enemies
 
 Iron Crown slices cleanly through primal challengers like Raging Bolt, Walking Wake, and Roaring Moon with calculated, unerring strikes. It also subdues aggressive native sovereigns such as Kingambit and Baxcalibur.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Psychic
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Poison, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Psychic
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Psychic**-type Pokémon, Iron Crown exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

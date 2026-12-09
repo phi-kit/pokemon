@@ -23,3 +23,14 @@ Feared across the land as a three-headed engine of ruin, Hydreigon forms no true
 ### Natural Enemies
 
 Hydreigon clashes catastrophically with rival apex dragons and titans such as Haxorus, Dragapult, Tyranitar, and Salamence for dominion over the skies. Noble guardians including Cobalion, Braviary, and Golurk also stand relentlessly against its destructive rampages.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Dragon
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Ice, Fighting, Bug, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Dragon**-type Pokémon, Hydreigon exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).

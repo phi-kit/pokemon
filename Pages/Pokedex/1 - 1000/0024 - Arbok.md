@@ -23,3 +23,12 @@ Arbok frequently patrols ruined shrines and desolate scrublands alongside Weezin
 ### Natural Enemies
 
 Arbok faces fierce retaliation from Pidgeot and Fearow whenever it encroaches on cliffside rookeries. Territorial brawlers like Nidoking, Primeape, and Zangoose also attack Arbok fearlessly, refusing to be intimidated by the shifting hood patterns on its chest.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Arbok exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

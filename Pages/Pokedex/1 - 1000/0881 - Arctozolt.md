@@ -23,3 +23,12 @@ Arctozolt shivers peacefully across glacial flats alongside Abomasnow, Glaceon, 
 ### Natural Enemies
 
 Swift, aggressive hunters like Weavile and Lucario exploit Arctozolt's sluggish gait across snowy plains. Intense heat-radiators like Coalossal and Magmortar also force it to flee deep into frozen caverns.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Ice
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Ground, Rock
+- **Resistances (0.5×):** Electric, Ice, Flying
+
+As a dual **Electric / Ice**-type Pokémon, Arctozolt exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Ice**, and **Flying**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

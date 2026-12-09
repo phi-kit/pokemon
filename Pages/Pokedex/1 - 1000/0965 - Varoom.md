@@ -23,3 +23,15 @@ Varoom clings to mineral-rich canyon walls alongside Roggenrola, Aron, and Carko
 ### Natural Enemies
 
 Varoom constantly clashes with Tinkatink and Tinkatuff, which covet its sturdy steel casing as prime raw material for their hammers. Along dusty canyon trails, it also revs furiously to fend off Sandile, Donphan, and Excadrill.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Rock, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Fire
+- **Resistances (0.5×):** Normal, Ice, Flying, Rock, Dragon, Steel
+- **Quad Resistances (0.25×):** Grass, Bug, Fairy
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Poison**-type Pokémon, Varoom exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy**, and 0.5× resistance against **Normal**, **Ice**, **Flying**, **Rock**, **Dragon**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** threats (2×).

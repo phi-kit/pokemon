@@ -23,3 +23,12 @@ Hariyama respects honorable strength above all else, frequently engaging in spir
 ### Natural Enemies
 
 Rampaging Exploud and Aggron trigger fierce territorial clashes when their deafening roars or iron-crushing rampages threaten Hariyama's training ridges. Psychic guardians like Medicham and Gardevoir also easily outmaneuver its direct palm thrusts when disputes arise over quiet valleys.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Hariyama exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

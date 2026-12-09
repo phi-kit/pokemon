@@ -23,3 +23,12 @@ Using the glowing spots along its flanks to stun prey, Eelektrik shares deep coa
 ### Natural Enemies
 
 Eelektrik clashes fiercely with territorial coastal swimmers like Carracosta, Palpitoad, and Frillish over prime rocky tidepools. Aggressive predators such as Sharpedo and Krokorok also contest the murky estuaries where it hunts.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Eelektrik exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

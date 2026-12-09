@@ -23,3 +23,13 @@ Wattrel nests in bustling coastal cliff colonies alongside Wingull and Rookidee,
 ### Natural Enemies
 
 Wattrel relentlessly dives on Arrokuda, Magikarp, and Tadbulb near the water's surface, using static-charged wings to stun its catch. In turn, it must evade larger coastal predators like Bombirdier and Corviknight that raid cliffside nests for its prized, crunchy roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Flying, Bug
+- **Weaknesses (2×):** Ice, Rock
+- **Resistances (0.5×):** Grass, Fighting, Flying, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Electric / Flying**-type Pokémon, Wattrel exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

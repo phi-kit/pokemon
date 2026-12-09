@@ -27,3 +27,13 @@ When full and content, Morpeko shares sunny meadows amicably with fellow electri
 ### Natural Enemies
 
 Seed-thieving Skwovet, Greedent, and Thievul are Morpeko's bitterest foes, as stealing even a single pocketed seed instantly triggers its ravenous, ferocious Hangry rampage. Predatory Corvisquire also quickly learn to avoid it when its fur turns dark.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Dark
+- **Strong Against (Offensive STAB 2×):** Water, Flying, Psychic, Ghost
+- **Weaknesses (2×):** Fighting, Ground, Bug, Fairy
+- **Resistances (0.5×):** Electric, Flying, Ghost, Dark, Steel
+- **Immunities (0×):** Psychic
+
+As a dual **Electric / Dark**-type Pokémon, Morpeko exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Electric**, **Flying**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Fighting**, **Ground**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

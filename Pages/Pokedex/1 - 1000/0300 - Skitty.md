@@ -23,3 +23,11 @@ Skitty frolics through sunlit glades alongside Jigglypuff, Plusle, and Minun, ir
 ### Natural Enemies
 
 Rowdy Poochyena and Meowth frequently chase Skitty out of shared berry thickets, startling the easily distracted feline into scrambling up the nearest oak. Swooping Taillow and Murkrow also harass Skitty whenever it chases its own tail too far into open meadows.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Skitty relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

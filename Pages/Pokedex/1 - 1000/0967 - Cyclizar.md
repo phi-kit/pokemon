@@ -23,3 +23,13 @@ Friendly and swift, Cyclizar has traveled alongside Paldean communities, Mudsdal
 ### Natural Enemies
 
 Although gentle by nature, Cyclizar sprints away from or whips its tail at relentless highland hunters such as Houndoom, Lycanroc, and Talonflame. Deep in rugged mountain passes, it also stays well clear of territorial Salamence and Baxcalibur.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Normal
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Fighting, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+- **Immunities (0×):** Ghost
+
+As a dual **Dragon / Normal**-type Pokémon, Cyclizar exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

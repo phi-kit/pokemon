@@ -23,3 +23,12 @@ The invigorating, spicy fragrance radiating from Bayleef's neck buds rallies tir
 ### Natural Enemies
 
 Because its spicy aroma stimulates aggression in nearby rivals, Bayleef frequently draws territorial challenges from Houndour and Primeape. Staravia and Fearow also harry it from above, attempting to snatch the aromatic shoots curling around its neck.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Bayleef exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

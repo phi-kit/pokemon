@@ -23,3 +23,12 @@ Knowing the hidden locations of pure forest springs, Grotle willingly ferries sm
 ### Natural Enemies
 
 Territorial Houndoom and restless Vigoroth pose serious threats to Grotle, either scorching the living shrubs on its shell or bullying it away from prized springs. Aggressive Mankey troops also raid its canopy for the nutritious nuts growing along its back.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Grotle exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

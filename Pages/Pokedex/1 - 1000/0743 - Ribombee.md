@@ -23,3 +23,14 @@ Ribombee shares thriving flower fields with Comfey, Lilligant, and Florges, craf
 ### Natural Enemies
 
 Ribombee fiercely avoids damp, storm-bringing predators and opportunistic hunters such as Pelipper, Toucannon, and Salazzle, which ruin its delicate pollen puffs and stalk the meadow borders. Greedy scavengers like Greedent and Murkrow also attempt to raid its sweet pollen stores.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fairy
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Dragon, Dark
+- **Weaknesses (2×):** Fire, Poison, Flying, Rock, Steel
+- **Resistances (0.5×):** Grass, Ground, Bug, Dark
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Bug / Fairy**-type Pokémon, Ribombee exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass**, **Ground**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Fire**, **Poison**, **Flying**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

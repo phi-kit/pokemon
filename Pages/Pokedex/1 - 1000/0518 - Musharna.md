@@ -23,3 +23,12 @@ Draped in drifting pink dream mist, Musharna peacefully inhabits quiet, moonlit 
 ### Natural Enemies
 
 Musharna is deeply unsettled by sinister psychic and spectral entities such as Hypno, Gengar, and Chandelure, which twist or consume the dreams it gently harvests. Disruptive illusionists like Zoroark also clash with it when their phantasms tangle with its dream mist.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Musharna exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,12 @@ Warmhearted and deeply affectionate, Goodra splashes through rain-soaked marshes
 ### Natural Enemies
 
 Glacial predators such as Weavile, Mamoswine, and Beartic pose severe threats to Goodra when winter freezes over its wetlands. Proud territorial rivals like Salamence, Gardevoir, and Grimmsnarl also clash with it when their forest borders overlap.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+
+As a pure **Dragon**-type Pokémon, Goodra exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

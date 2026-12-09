@@ -23,3 +23,13 @@ Monferno commands respect among high-canopy troops, occasionally forging uneasy 
 ### Natural Enemies
 
 Swift river hunters such as Floatzel and Golduck fiercely contest mountain streams where Monferno descends to drink, dousing its tail flame with torrents of water. Territorial Staraptor also stoop from the crags to challenge its dominance over cliffside roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Bug, Rock, Dark, Steel
+- **Weaknesses (2×):** Water, Ground, Flying, Psychic
+- **Resistances (0.5×):** Fire, Grass, Ice, Dark, Steel
+- **Quad Resistances (0.25×):** Bug
+
+As a dual **Fire / Fighting**-type Pokémon, Monferno exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

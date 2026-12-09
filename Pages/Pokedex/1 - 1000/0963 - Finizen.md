@@ -23,3 +23,12 @@ Playful and social, Finizen leaps through sunlit Paldean swells alongside Lantur
 ### Natural Enemies
 
 Finizen pods stay tightly coordinated to outmaneuver fast marine predators like Sharpedo, Veluza, and Barraskewda patrolling offshore drop-offs. Near the surface, they also dive swiftly to avoid diving Kilowattrel and Bombirdier.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Finizen exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

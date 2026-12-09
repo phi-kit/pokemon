@@ -23,3 +23,12 @@ Turtwig thrives along quiet lake margins where it shares sunlit shallows with Lo
 ### Natural Enemies
 
 Flocks of Starly and Spearow frequently dive at Turtwig to peck at the tender, nutrient-rich sprout growing from its crown. Along wooded shorelines, opportunistic Murkrow also harass young Turtwig for the moist berries and shoots gathered in their territories.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Turtwig exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

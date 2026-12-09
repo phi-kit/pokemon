@@ -23,3 +23,12 @@ Armaldo prowls rugged basalt coastlines alongside Kabutops and Aggron, respectin
 ### Natural Enemies
 
 Heavyweight marine titans like Swampert, Gyarados, and Walrein fiercely contest the rich coastal fishing shelves where Armaldo wades in to hunt. Armored boulder-smashers such as Tyranitar and Metagross also clash violently with Armaldo along seaside crags.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Bug
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Psychic, Bug, Dark
+- **Weaknesses (2×):** Water, Rock, Steel
+- **Resistances (0.5×):** Normal, Poison
+
+As a dual **Rock / Bug**-type Pokémon, Armaldo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

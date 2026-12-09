@@ -23,3 +23,12 @@ Radiating eerie alpha waves through misty forests, Kadabra occasionally meditate
 ### Natural Enemies
 
 Kadabra is hunted by dark-dwelling ambushers such as Haunter, Houndoom, and Sneasel, which strike from shadows where psychic foresight is clouded. Aggressive insects like Scyther and Pinsir also rush Kadabra relentlessly in dense woodland brush.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Kadabra exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

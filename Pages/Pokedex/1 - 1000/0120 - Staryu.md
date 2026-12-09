@@ -23,3 +23,12 @@ Illuminating coastal tide pools at night with its pulsing red core, Staryu clust
 ### Natural Enemies
 
 During low tide, exposed Staryu are relentlessly pecked at and carried off by Lumineon, Pelipper, and Wingull—though Staryu can regenerate lost limbs if its core survives. Underwater crunchers like Krabby and Carvanha also regularly prey upon it.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Staryu exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

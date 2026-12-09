@@ -23,3 +23,13 @@ Nearly immobile inside its heavy shell, Dottler relies on the quiet cover of woo
 ### Natural Enemies
 
 Resourceful Corvisquire attempt to crack Dottler's geometric shell by dropping stones from above. Prowling Thievul and aggressive Centiskorch also try to pry it loose from the undergrowth while it cannot flee.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Psychic
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Poison, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Bug, Rock, Ghost, Dark
+- **Resistances (0.5×):** Grass, Ground, Psychic
+- **Quad Resistances (0.25×):** Fighting
+
+As a dual **Bug / Psychic**-type Pokémon, Dottler exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, **Psychic**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Fighting** and 0.5× resistance against **Grass**, **Ground**, and **Psychic**. On the downside, it must stay cautious against **Fire**, **Flying**, **Bug**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

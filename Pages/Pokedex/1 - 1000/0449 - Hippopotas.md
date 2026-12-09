@@ -23,3 +23,13 @@ Submerging itself in warm desert sand with only its eyes peeking out, Hippopotas
 ### Natural Enemies
 
 Predatory Cacturne stalk slow-moving Hippopotas across moonlit dunes, while swooping Gligar and Flygon strike from above before it can sink completely beneath the sand.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Hippopotas exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

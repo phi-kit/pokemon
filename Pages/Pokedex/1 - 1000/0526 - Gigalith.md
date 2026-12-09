@@ -23,3 +23,12 @@ A towering pillar of solar-absorbing stone, Gigalith coexists steadily with pati
 ### Natural Enemies
 
 Gigalith engages in earth-shaking territorial battles against Excadrill, Crustle, and Aggron over mineral-rich mountain hearts. Mighty martial brawlers like Conkeldurr also test their strength against its crystalline hide, triggering thunderous cave-ins.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Gigalith exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

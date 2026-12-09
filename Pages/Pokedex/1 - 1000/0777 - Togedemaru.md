@@ -23,3 +23,15 @@ Togedemaru huddles eagerly beside fellow electric rodents like Pikachu, Dedenne,
 ### Natural Enemies
 
 Togedemaru curls into a lightning-charged sphere to repel terrestrial hunters like Yungoos, Gumshoos, and Sandile that mistake it for defenseless prey. Swooping raptors such as Talonflame and Fearow also regret diving at it once its electrified spines bristle upright.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Steel
+- **Strong Against (Offensive STAB 2×):** Water, Ice, Flying, Rock, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Fire, Fighting
+- **Resistances (0.5×):** Normal, Electric, Grass, Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Flying, Steel
+- **Immunities (0×):** Poison
+
+As a dual **Electric / Steel**-type Pokémon, Togedemaru exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).

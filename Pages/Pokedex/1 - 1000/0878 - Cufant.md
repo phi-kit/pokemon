@@ -23,3 +23,13 @@ Cufant lumbers peacefully through quarries and rocky foothills alongside Mudbray
 ### Natural Enemies
 
 Fierce fire-wielders like Heatmor and Carkol threaten to blister Cufant's soft copper hide if it wanders near volcanic vents. Aggressive Excadrill and Sandaconda also drive it away from loose hillside burrows.
+
+## Typing & Type Matchups
+
+- **Type:** Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Bug, Rock, Dragon, Steel, Fairy
+- **Immunities (0×):** Poison
+
+As a pure **Steel**-type Pokémon, Cufant exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

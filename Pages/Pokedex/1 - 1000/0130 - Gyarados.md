@@ -27,3 +27,14 @@ An apex tempest of both sea and sky, Gyarados rarely tolerates companions, thoug
 ### Natural Enemies
 
 Gyarados engages in cataclysmic territorial battles with Tyranitar along jagged coastlines and clashes fiercely with Wailord, Sharpedo, and Blastoise for oceanic supremacy. High-voltage predators like Zapdos, Lanturn, and Electabuzz are the few foes capable of swiftly felling its rampage.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Electric
+- **Weaknesses (2×):** Rock
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Water / Flying**-type Pokémon, Gyarados exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).

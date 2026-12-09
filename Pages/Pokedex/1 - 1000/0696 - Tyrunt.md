@@ -23,3 +23,13 @@ Restored to modern wildernesses, boisterous Tyrunt shares rugged badlands with C
 ### Natural Enemies
 
 Tyrunt instinctively stalks gentle cold-weather grazers like Amaura and Snover whenever their ranges meet. Larger territorial bruisers such as Krookodile, Machoke, and Aggron quickly put an end to its reckless tantrums.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Dragon
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug, Dragon
+- **Weaknesses (2×):** Ice, Fighting, Ground, Dragon, Steel, Fairy
+- **Resistances (0.5×):** Normal, Electric, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Dragon**-type Pokémon, Tyrunt exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Electric**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Ground**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

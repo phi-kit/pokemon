@@ -23,3 +23,13 @@ Heliolisk sprints across arid flats in loose coexistence with Volcarona, Solrock
 ### Natural Enemies
 
 Apex desert predators including Krookodile, Flygon, and Hippowdon relentlessly pursue Heliolisk across dry basins, shrugging off its jolts with thick, earthy hides. Overhead, Braviary and Mandibuzz also swoop down whenever its sprint slows in the shade.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Normal
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Fighting, Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+- **Immunities (0×):** Ghost
+
+As a dual **Electric / Normal**-type Pokémon, Heliolisk exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

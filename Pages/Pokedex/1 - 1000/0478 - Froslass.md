@@ -23,3 +23,13 @@ Drifting through blizzard-swept mountain passes, Froslass shares frozen, spectra
 ### Natural Enemies
 
 Territorial Abomasnow fiercely contest Froslass's snowy peaks, while flame-bearing Houndoom melt the frozen chambers where it displays its icy trophies. Aura-sensing Lucario also track it down to shatter its frozen traps.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Ghost
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Psychic, Ghost, Dragon
+- **Weaknesses (2×):** Fire, Rock, Ghost, Dark, Steel
+- **Resistances (0.5×):** Ice, Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Ice / Ghost**-type Pokémon, Froslass exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Ice**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Fire**, **Rock**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

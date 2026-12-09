@@ -23,3 +23,12 @@ Scuttling across tidal flats and sandy coves, Krabby shares the shoreline peacef
 ### Natural Enemies
 
 Krabby is relentlessly hunted along open beaches by Wingull, Pelipper, and Fearow swooping down to crack its shell. Electric tide-pool prowlers like Pikachu and grass-rooted Bellsprout along the dune line also prey on unwary Krabby.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Krabby exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

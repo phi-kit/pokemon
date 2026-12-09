@@ -23,3 +23,13 @@ Drampa descends from misty mountain peaks to mingle gently with kindhearted Pok�
 ### Natural Enemies
 
 Normally placid, Drampa unleashes tempestuous fury against bullies and raiders like Salazzle, Houndoom, Krookodile, and Pangoro whenever they torment smaller Pokémon. It also clashes periodically with Turtonator over rugged highland slopes where mountain mists meet volcanic crags.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Dragon
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Fighting, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Dragon**-type Pokémon, Drampa exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

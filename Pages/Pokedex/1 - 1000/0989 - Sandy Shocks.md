@@ -23,3 +23,13 @@ Crackling with untamed prehistoric magnetism, Sandy Shocks stalks the mineral-ri
 ### Natural Enemies
 
 Sandy Shocks unleashes jagged arcs of lightning against futuristic rivals such as Iron Treads, Iron Thorns, and Iron Hands whenever their metallic frames disrupt its magnetic field. It also drives off Garchomp and Excadrill burrowing near its iron-sand dunes.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Electric, Poison, Flying, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Ground
+- **Resistances (0.5×):** Poison, Flying, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Electric / Ground**-type Pokémon, Sandy Shocks exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Flying**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**, **Flying**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

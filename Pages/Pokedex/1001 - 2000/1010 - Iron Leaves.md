@@ -23,3 +23,13 @@ Gliding with razor-sharp precision through Area Zero's overgrown ledges, Iron Le
 ### Natural Enemies
 
 Iron Leaves clashes swiftly with primal beasts like Walking Wake, Gouging Fire, and Slither Wing, slicing through ancient foliage to secure its perimeter. It also intercepts aggressive predators such as Roaring Moon and Scovillain.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Psychic
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Poison, Ground, Rock
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
+
+As a dual **Grass / Psychic**-type Pokémon, Iron Leaves exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).

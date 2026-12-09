@@ -23,3 +23,13 @@ Thievul operates along the same twilight hunting corridors as Zoroark and Honchk
 ### Natural Enemies
 
 Boltund is Thievul's sworn natural enemy, capable of outrunning even the swiftest fox across open moorland to protect flocks and burrows. Territorial Liepard and Mightyena also drive Thievul off whenever it trespasses on their marked hunting trails.
+
+## Typing & Type Matchups
+
+- **Type:** Dark
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Fighting, Bug, Fairy
+- **Resistances (0.5×):** Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a pure **Dark**-type Pokémon, Thievul exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

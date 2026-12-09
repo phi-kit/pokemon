@@ -27,3 +27,13 @@ Leading seasonal migrations across Unova's woods and meadows, Sawsbuck is deeply
 ### Natural Enemies
 
 Sawsbuck defends its herd with sweeping antler charges against ruthless predators like Liepard, Scolipede, and Beartic. Territorial rivals such as Bouffalant and encroaching Krookodile also clash with it when seasonal pastures shrink.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Fighting, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Grass**-type Pokémon, Sawsbuck exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

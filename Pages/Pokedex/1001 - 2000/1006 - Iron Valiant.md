@@ -23,3 +23,14 @@ Engineered as an apex futuristic sentinel, Iron Valiant patrols the deepest crys
 ### Natural Enemies
 
 Iron Valiant locks into blinding, high-speed duels with its primal rival Roaring Moon, as well as Flutter Mane and Scream Tail whenever ancient anomalies breach its sector. It also dispatches hostile Ceruledge and Kingambit without hesitation.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Fighting, Rock, Dragon, Dark, Steel
+- **Weaknesses (2×):** Poison, Flying, Psychic, Steel, Fairy
+- **Resistances (0.5×):** Fighting, Rock
+- **Quad Resistances (0.25×):** Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Fairy / Fighting**-type Pokémon, Iron Valiant exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Bug** and **Dark**, and 0.5× resistance against **Fighting** and **Rock**. On the downside, it must stay cautious against **Poison**, **Flying**, **Psychic**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

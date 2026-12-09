@@ -23,3 +23,12 @@ Dewpider shares tranquil freshwater ponds and reed beds with fellow water-skimme
 ### Natural Enemies
 
 Dewpider clashes regularly with Surskit's larger rivals and agile pond predators such as Yanma, Basculin, and Corphish over submerged hunting stones. On land, swooping birds like Wingull and Pikipek try to puncture its fragile water bubble before it can retreat beneath the surface.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Bug
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Psychic, Rock, Dark
+- **Weaknesses (2×):** Electric, Flying, Rock
+- **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
+
+As a dual **Water / Bug**-type Pokémon, Dewpider exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

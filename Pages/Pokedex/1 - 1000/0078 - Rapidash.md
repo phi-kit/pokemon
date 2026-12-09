@@ -27,3 +27,12 @@ Galloping at breathtaking speed across vast prairies, Rapidash often runs in har
 ### Natural Enemies
 
 Rapidash fiercely defends its prairie range against territorial Tyranitar, Garchomp, and Braviary that swoop or charge across the grasslands. Powerful water-wielders like Blastoise and Gyarados also force Rapidash to retreat when coastal storms sweep inland.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Rapidash exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

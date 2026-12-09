@@ -23,3 +23,12 @@ Minun shares an unbreakable ecological bond with Plusle, blending its negative c
 ### Natural Enemies
 
 Opportunistic Meowth and Poochyena attempt to ambush Minun during heavy rainstorms, knowing it dislikes getting drenched and rushes to shelter beneath eaves or hollow logs. Burrowing Trapinch and Geodude also remain impervious to its sparks, driving Minun off rocky trails.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Minun exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

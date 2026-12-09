@@ -23,3 +23,14 @@ Nidoqueen serves as the stalwart matriarch of expansive savanna warrens, often c
 ### Natural Enemies
 
 Few predators dare confront Nidoqueen head-on, though territorial giants such as Rhydon, Kangaskhan, and Aggron clash with her over mineral-rich grazing flats. Powerful psychic and aquatic rivals like Alakazam and Poliwrath also contest her dominance near oasis watering holes.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Poison, Rock, Steel, Fairy
+- **Weaknesses (2×):** Water, Ice, Ground, Psychic
+- **Resistances (0.5×):** Fighting, Bug, Rock, Fairy
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Poison / Ground**-type Pokémon, Nidoqueen exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Fighting**, **Bug**, **Rock**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ice**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

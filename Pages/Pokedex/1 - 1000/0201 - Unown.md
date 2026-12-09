@@ -27,3 +27,12 @@ Enigmatic Unown drifts silently through ancient stone chambers in resonant harmo
 ### Natural Enemies
 
 Intrusive cavern-dwellers such as Zubat, Sableye, and Mawile frequently disturb Unown's tranquil sanctuaries, causing the symbols to scatter in a flickering psychic storm. Territorial Tyranitar and Aggron shaking the surrounding mountains also threaten the fragile stonework Unown clings to.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Unown exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Walrein acts as the unyielding matriarch and defender of polar rookeries, smashi
 ### Natural Enemies
 
 Apex tundra and marine predators like Beartic, Abomasnow, and Gyarados clash violently with Walrein over rich Arctic hunting channels, leaving shattered floes in their wake. Fierce brawlers like Hariyama and electric titans like Magnezone also pose grave threats along rocky sub-polar shores.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Flying, Rock, Dragon
+- **Weaknesses (2×):** Electric, Grass, Fighting, Rock
+- **Resistances (0.5×):** Water
+- **Quad Resistances (0.25×):** Ice
+
+As a dual **Ice / Water**-type Pokémon, Walrein exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

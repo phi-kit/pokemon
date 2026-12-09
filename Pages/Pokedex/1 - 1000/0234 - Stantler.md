@@ -23,3 +23,11 @@ Stantler grazes peacefully through misty autumn woodlands alongside Deerling, Sa
 ### Natural Enemies
 
 Stantler's coveted antlers and swift stride draw relentless pursuit from Houndoom, Mightyena, and Luxray across forested valleys. During the rut, it also locks antlers with Tauros and Bouffalant whenever their upland meadows overlap.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Stantler relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

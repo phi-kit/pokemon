@@ -23,3 +23,12 @@ Composing intricate melodies with its blade-like arms, Kricketune draws apprecia
 ### Natural Enemies
 
 Relentless aerial predators such as Staraptor and Yanmega track Kricketune by its echoing resonance, forcing it to defend itself with swift slashes. Territorial Scyther also clash with it when both claim the same forest glades.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Kricketune exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

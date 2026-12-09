@@ -23,3 +23,12 @@ Boltund forms an unbreakable protective partnership with Dubwool and Stoutland, 
 ### Natural Enemies
 
 Thievul is Boltund's sworn natural enemy, triggering relentless high-speed pursuits across fields and ravines the moment its scent is caught. Territorial brawlers like Obstagoon and Mightyena also clash fiercely with Boltund over woodland edges.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Boltund exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

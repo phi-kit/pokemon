@@ -23,3 +23,12 @@ Proclaiming its presence along storm-lashed ridges, Electabuzz often gathers nea
 ### Natural Enemies
 
 Electabuzz shares a legendary, fierce ecological rivalry with Magmar, clashing violently whenever volcanic foothills border storm-swept highlands. Insulated earth-shakers such as Rhydon, Dugtrio, and Nidoking also fiercely contest Electabuzz's rugged territories.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Electabuzz exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,11 @@ Ambling through lush berry valleys with its remarkably long, saliva-coated tongu
 ### Natural Enemies
 
 Short-tempered Ursaring and disciplined Machamp frequently clash with Lickilicky when its sweeping tongue accidentally snags their food or coats their territory in dissolving saliva. Razor-clawed Scizor also ward it away from dense forest groves.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Lickilicky relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

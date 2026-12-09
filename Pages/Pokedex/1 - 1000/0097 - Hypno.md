@@ -23,3 +23,12 @@ Hypno haunts misty woodland borders alongside Musharna, Kadabra, and Noctowl, pa
 ### Natural Enemies
 
 Hypno is actively hunted and driven away by vigilant nocturnal protectors such as Arcanine, Houndoom, and Absol. Blade-wielding bugs like Scyther and shadowy ambushers like Gengar and Weavile also easily shatter its hypnotic focus.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Hypno exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

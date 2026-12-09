@@ -23,3 +23,12 @@ Warming chilly mountain glades with its glowing mane, Flareon shares sunlit rock
 ### Natural Enemies
 
 Flareon fiercely avoids torrential river-dwellers such as Golduck, Poliwrath, and Gyarados whenever droughts push it toward valley streams. Heavy rock and ground titans like Rhydon, Golem, and Tyranitar also easily overpower Flareon across jagged mountain passes.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Flareon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ A primal apex sovereign of Area Zero, Roaring Moon shares the crater's deepest c
 ### Natural Enemies
 
 Roaring Moon relentlessly hunts down futuristic interlopers such as Iron Valiant, Iron Jugulis, and Iron Bundle, scattering glowing feathers as it tears through the sky. It also crushes any native dragon like Garchomp or Hydreigon that dares enter its hunting chasm.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Dark
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Ice, Fighting, Bug, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dragon / Dark**-type Pokémon, Roaring Moon exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).

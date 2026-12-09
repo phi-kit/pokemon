@@ -23,3 +23,11 @@ Miltank grazes across lush green pastures in close, protective companionship wit
 ### Natural Enemies
 
 Packs of Houndour, Mightyena, and Lycanroc frequently prowl pasture borders hoping to cut off stragglers, only to be battered back by Miltank's rolling charges. Hungry Ursaring and Munchlax also sneak into its valleys in search of spilled milk and sweet clover.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Miltank relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

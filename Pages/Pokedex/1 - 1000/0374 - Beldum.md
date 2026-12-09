@@ -23,3 +23,14 @@ Beldum floats in synchronized magnetic formations through jagged iron canyons al
 ### Natural Enemies
 
 Fiery volcanic dwellers like Camerupt and Torkoal disrupt Beldum's delicate magnetic levitation with scorching heatwaves whenever it drifts too close to caldera slopes. Opportunistic Sableye and Excadrill also ambush solitary Beldum to strip away its rare metallic body.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Psychic
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Poison, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Psychic
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Psychic**-type Pokémon, Beldum exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

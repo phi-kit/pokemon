@@ -23,3 +23,12 @@ Lileep anchors itself to warm, sunlit seafloor reefs alongside Corsola and Marea
 ### Natural Enemies
 
 Unwary Remoraid and Finneon that mistake Lileep's waving tentacles for harmless sea anemones are swiftly ensnared and swallowed whole. Armored bottom-feeders like Crawdaunt and Cloyster, however, crush Lileep's stony stalk if they stumble upon its camouflage.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Grass
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ice, Ground, Flying, Bug, Rock
+- **Weaknesses (2×):** Ice, Fighting, Bug, Steel
+- **Resistances (0.5×):** Normal, Electric
+
+As a dual **Rock / Grass**-type Pokémon, Lileep exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Electric**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Bug**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

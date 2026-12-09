@@ -23,3 +23,11 @@ Bunnelby shares sprawling meadow warrens with Pachirisu, Furret, and Skwovet, di
 ### Natural Enemies
 
 Swooping predators like Talonflame, Braviary, and Corviknight constantly scan open pastures for Bunnelby venturing away from its burrow entrance. On the ground, Arbok, Lycanroc, and Mightyena stalk its tunnels at dusk.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Bunnelby relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

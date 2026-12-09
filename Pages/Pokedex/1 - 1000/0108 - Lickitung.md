@@ -23,3 +23,11 @@ Wandering damp woodland clearings and berry-rich groves, Lickitung peacefully sh
 ### Natural Enemies
 
 Lickitung's clumsy stride makes it a target for agile brawlers such as Primeape, Machoke, and Sawk that contest its favorite berry thickets. Aggressive hive-defenders like Beedrill and Pinsir also drive Lickitung away when it raids sap-heavy trunks.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Lickitung relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

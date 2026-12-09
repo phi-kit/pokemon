@@ -23,3 +23,12 @@ Quiet and watchful, Espurr tends to linger near calm, empathic neighbors such as
 ### Natural Enemies
 
 Startling predators like Liepard, Houndour, and Murkrow pose a grave danger to Espurr, as sudden ambushes can force its ears open in panic. Shadowy stalkers such as Sableye and stealthy Weavile also unsettle its fragile composure.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Espurr exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

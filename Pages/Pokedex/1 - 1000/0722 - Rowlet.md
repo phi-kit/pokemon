@@ -23,3 +23,15 @@ Rowlet often shares dense woodland canopies with nocturnal neighbors such as Hoo
 ### Natural Enemies
 
 Because Rowlet hunts silently from low branches, it frequently clashes with territorial canopy birds like Pikipek and Trumbeak over prime nesting hollows. On the forest floor, opportunistic predators such as Yungoos and Salandit ambush unwary fledglings that swoop down too slowly.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Fire, Poison, Flying, Rock
+- **Resistances (0.5×):** Water, Fighting
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Grass / Flying**-type Pokémon, Rowlet exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).

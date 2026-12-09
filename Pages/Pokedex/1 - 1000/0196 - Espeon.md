@@ -23,3 +23,12 @@ Attuned to the subtlest shifts in air currents, Espeon suns itself on tranquil r
 ### Natural Enemies
 
 Nocturnal hunters such as Houndoom, Honchkrow, and Absol frequently cross paths with Espeon at twilight, sparking tense standoffs over contested ridges. Cunning Weavile and Zoroark also attempt to outwit its precognitive instincts with sudden feints.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Espeon exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

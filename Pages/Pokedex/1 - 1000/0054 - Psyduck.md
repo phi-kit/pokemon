@@ -23,3 +23,12 @@ Psyduck waddles contentedly along shallow reed-lined ponds beside Slowpoke, Poli
 ### Natural Enemies
 
 Because Psyduck frequently freezes in confusion when startled, it is targeted by shoreline hunters such as Ekans, Pidgeotto, and Meowth. Territorial aquatic rivals like Krabby and Carvanha also nip at its webbed feet in crowded marshes.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Psyduck exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

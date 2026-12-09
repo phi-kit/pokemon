@@ -27,3 +27,12 @@ Dissolving bitter toxins from ruined soil to burst into fields of blooming Graci
 ### Natural Enemies
 
 Shy and quick to curl into an indistinguishable patch of grass, Shaymin flees from noxious polluters like Skuntank as well as sharp-eyed predators such as Honchkrow and Weavile that prowl its blooming glades.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Shaymin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

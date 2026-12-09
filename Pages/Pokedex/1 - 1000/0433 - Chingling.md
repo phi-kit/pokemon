@@ -23,3 +23,12 @@ Bounding lightly across windswept hillsides, Chingling rings the small orb insid
 ### Natural Enemies
 
 Nocturnal hunters such as Zubat and Murkrow are irritated or drawn straight to Chingling's incessant ringing, forcing it to flee into dense brush. Nimble Sneasel also ambush it along rocky trails.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Chingling exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

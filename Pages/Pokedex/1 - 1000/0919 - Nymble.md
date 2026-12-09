@@ -23,3 +23,12 @@ Nymble hops through tall Paldean grasslands alongside Kricketot and Hoppip, scat
 ### Natural Enemies
 
 Agile birds like Starly, Fletchling, and Squawkabilly constantly flush Nymble from the grass to snatch it mid-leap. It also stays well clear of Yungoos and Ekans, which coil patiently along meadow paths waiting for the tiny insect to land.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Nymble exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

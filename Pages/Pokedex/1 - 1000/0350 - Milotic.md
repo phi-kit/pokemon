@@ -23,3 +23,12 @@ Milotic glides through crystal-clear mountain lakes as a living embodiment of se
 ### Natural Enemies
 
 High-voltage hunters like Lanturn and Manectric patrolling stormy lakefronts disrupt Milotic's tranquil domain, their crackling discharges piercing its graceful defenses. Territorial Ludicolo and Sceptile along overgrown river deltas also occasionally challenge Milotic when seasonal floods shift their borders.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Milotic exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

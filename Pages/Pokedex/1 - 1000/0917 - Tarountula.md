@@ -23,3 +23,12 @@ Tarountula hides among dense forest undergrowth alongside Caterpie and Scatterbu
 ### Natural Enemies
 
 Fletchling and Rookidee relentlessly hunt Tarountula, pecking at the taut silk ball wrapped around its body to pry it from branches. Its fiercest woodland rival, Scyther, also slices effortlessly through its elastic threads, forcing Tarountula to bounce frantically to safety.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Tarountula exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ In temperate Kalosian woodlands, Chespin frequently forages for fallen nuts and 
 ### Natural Enemies
 
 Swift aerial hunters such as Talonflame and Corviknight regularly stoop on unwary Chespin wandering too far from the underbrush. On the forest floor, Houndoom and Scyther routinely drive it from prime berry thickets and threaten its stout head quills.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Chespin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

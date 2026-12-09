@@ -23,3 +23,12 @@ Mudkip thrives in tranquil marshes alongside Lotad and Wooper, using the sensiti
 ### Natural Enemies
 
 Hungry Wingull and Pelipper patrol shallow estuaries to scoop up unwary Mudkip venturing into open water. Along the reedy shore, lurking Carvanha and Corphish snap at the small amphibian whenever it swims too far from the safety of the mudflats.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Mudkip exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,11 @@ Oinkologne commands respect across lush berry groves, where Combee and Flabébé
 ### Natural Enemies
 
 Oinkologne aggressively charges Mightyena and Houndoom that attempt to raid its territory, using its dense muscular bulk to shield weaker meadow dwellers. It also clashes with Ursaring and Pangoro over prime truffle beds deep within forested valleys.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Oinkologne relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Numel trudges patiently up ash-dusted volcanic trails alongside Torkoal and Slug
 ### Natural Enemies
 
 Sudden downpours and territorial Marshtomp or Quagsire in lowland valleys quickly chill Numel's magma, leaving the sluggish camel vulnerable and lethargic. Aggressive Sandslash and Trapinch along the arid foothills also nip at its hooves when it drifts into their burrows.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Ice, Poison, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Water
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Fire, Poison, Bug, Steel, Fairy
+- **Immunities (0×):** Electric
+
+As a dual **Fire / Ground**-type Pokémon, Numel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Ice**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Water** attacks (4×) and must also watch out for **Ground** threats (2×).

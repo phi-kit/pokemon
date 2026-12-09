@@ -27,3 +27,13 @@ Indeedee flourishes beside compassionate, nurturing companions like Chansey, Aud
 ### Natural Enemies
 
 Spiteful emotion-feeders like Impidimp, Morgrem, and Grimmsnarl are Indeedee's natural opposites, sowing distress that weakens it. Mischievous Gengar and Thievul also raid the quiet clearings it tends.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Normal
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Dark
+- **Resistances (0.5×):** Psychic
+- **Immunities (0×):** Ghost
+
+As a dual **Psychic / Normal**-type Pokémon, Indeedee exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

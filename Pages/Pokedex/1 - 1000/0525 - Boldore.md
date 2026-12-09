@@ -23,3 +23,12 @@ Glowing with leaked orange crystal energy, Boldore illuminates pitch-black tunne
 ### Natural Enemies
 
 Boldore clashes bitterly with Excadrill and Conkeldurr, whose relentless digging and heavy blows fracture its precious crystal growths. Territorial cave dragons like Druddigon also drive it from sun-warmed cavern mouths.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Boldore exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

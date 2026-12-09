@@ -23,3 +23,11 @@ Hyper-vigilant by nature, Patrat serves as an unofficial alarm system for peacef
 ### Natural Enemies
 
 Patrat is a favorite target of sly woodland predators such as Purrloin and Sandile, which stalk its burrows at dusk. Swooping raptors like Tranquill and Rufflet also force it to keep one sentry posted on high ground at all hours.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Patrat relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Lurantis maintains immaculate forest clearings alongside graceful plant dwellers
 ### Natural Enemies
 
 Lurantis uses its dazzling disguise to ambush careless insect and bird interlopers like Scyther, Pinsir, and Toucannon that mistake it for an ordinary blossom. Its heavy reliance on sunlight also makes it fiercely hostile toward Salazzle and Houndoom, whose scorched trails destroy the lush clearings it requires.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Lurantis exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

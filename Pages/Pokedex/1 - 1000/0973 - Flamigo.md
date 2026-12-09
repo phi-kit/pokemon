@@ -23,3 +23,14 @@ Flamigo gathers in tightly synchronized flocks along tranquil Paldean lagoons al
 ### Natural Enemies
 
 When predators like Krookodile, Veluza, or Kilowattrel threaten the estuary, entire Flamigo flocks unleash perfectly timed strikes in unison to overwhelm the intruder. They also fiercely drive away Bombirdier and Honchkrow that attempt to raid their waterside nesting flats.
+
+## Typing & Type Matchups
+
+- **Type:** Flying / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Fighting, Bug, Rock, Dark, Steel
+- **Weaknesses (2×):** Electric, Ice, Flying, Psychic, Fairy
+- **Resistances (0.5×):** Grass, Fighting, Dark
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Ground
+
+As a dual **Flying / Fighting**-type Pokémon, Flamigo exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Fighting**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Gliding from bough to bough while grilling sweet berries with sparks, Emolga sha
 ### Natural Enemies
 
 Emolga must constantly outmaneuver swooping aerial predators like Unfezant, Braviary, and Mandibuzz that try to snatch it mid-glide. Tree-climbing hunters like Liepard and venomous Scolipede also raid its hollowed-out tree nests.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Flying, Bug
+- **Weaknesses (2×):** Ice, Rock
+- **Resistances (0.5×):** Grass, Fighting, Flying, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Electric / Flying**-type Pokémon, Emolga exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Unbothered by foul environments, Stunky scavenges through damp thickets and alle
 ### Natural Enemies
 
 Hungry predators like Shinx and Poochyena occasionally try to corner Stunky, only to recoil from a lingering stench that clings for a full day. Sharp-eyed Staravia still attempt to dive at it from upwind before it can raise its tail.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Dark
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Fairy
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Grass, Poison, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Poison / Dark**-type Pokémon, Stunky exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

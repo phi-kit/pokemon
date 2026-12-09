@@ -23,3 +23,13 @@ Dusclops stands like a silent monolith in ancient burial mounds alongside Cofagr
 ### Natural Enemies
 
 Bold nocturnal marauders like Houndoom, Weavile, and Tyranitar refuse to be hypnotized by Dusclops's waving hands, shattering its eerie composure with relentless, shadowy assaults. Fierce psychic sentinels like Gardevoir and Metagross also keep Dusclops strictly confined to its forgotten hollows.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Dusclops exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

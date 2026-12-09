@@ -23,3 +23,12 @@ Victini radiates boundless warmth and vitality, naturally drawing gentle, altrui
 ### Natural Enemies
 
 Because its endless inner fire is coveted across the land, Victini is relentlessly pursued by domineering apex predators like Hydreigon and ruthless hunters such as Genesect. It also flees the draining presence of Chandelure, whose spectral flames seek to siphon away its radiant life force.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Poison, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock, Ghost, Dark
+- **Resistances (0.5×):** Fire, Grass, Ice, Fighting, Psychic, Steel, Fairy
+
+As a dual **Psychic / Fire**-type Pokémon, Victini exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Poison**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Fighting**, **Psychic**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

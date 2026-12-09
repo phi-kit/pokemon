@@ -23,3 +23,11 @@ Blending effortlessly into almost any ecosystem, Ditto frequently coexists along
 ### Natural Enemies
 
 When caught off guard before it can transform—or while sleeping disguised as an ordinary stone—Ditto is targeted by keen-eyed hunters such as Noctowl, Houndoom, and Persian. Psychic observers like Alakazam and Espeon also effortlessly see through its cellular mimicry.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Ditto relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

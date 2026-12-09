@@ -23,3 +23,12 @@ Chewtle shares muddy riverbanks with easygoing neighbors like Quagsire and Shell
 ### Natural Enemies
 
 Swift river hunters like Arrokuda and Floatzel dart in to nip at Chewtle's tail before it can pivot its heavy jaws. Overhead, sharp-eyed Cramorant and Kilowattrel occasionally try to pluck careless juveniles from shallow sandbars.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Chewtle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

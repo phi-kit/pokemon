@@ -27,3 +27,12 @@ Raised and trained from youth by Cobalion, Terrakion, and Virizion after a devas
 ### Natural Enemies
 
 Keldeo boldly tests its resolute horn against the terrifying might of Kyurem, standing firm to protect its mentors and the wilds from absolute zero. Rampaging threats like Hydreigon, Tornadus, and Thundurus also meet the swift justice of its surging waters.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Fire, Ice, Ground, Rock, Dark, Steel
+- **Weaknesses (2×):** Electric, Grass, Flying, Psychic, Fairy
+- **Resistances (0.5×):** Fire, Water, Ice, Bug, Rock, Dark, Steel
+
+As a dual **Water / Fighting**-type Pokémon, Keldeo exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

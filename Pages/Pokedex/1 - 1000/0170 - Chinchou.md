@@ -23,3 +23,13 @@ Chinchou drifts through pitch-black ocean trenches alongside Finneon and Corsola
 ### Natural Enemies
 
 Chinchou's bioluminescent lures attract fierce deep-sea predators like Sharpedo, Huntail, and Gorebyss that strike out of the gloom. It also competes with Frillish and Tentacool for drifting schools of tiny marine prey.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Electric
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ground, Flying, Rock
+- **Weaknesses (2×):** Grass, Ground
+- **Resistances (0.5×):** Fire, Water, Ice, Flying
+- **Quad Resistances (0.25×):** Steel
+
+As a dual **Water / Electric**-type Pokémon, Chinchou exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, **Flying**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Steel** and 0.5× resistance against **Fire**, **Water**, **Ice**, and **Flying**. On the downside, it must stay cautious against **Grass** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

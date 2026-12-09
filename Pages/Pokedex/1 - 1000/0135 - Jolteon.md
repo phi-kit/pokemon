@@ -23,3 +23,12 @@ Sprinting across storm-swept highlands, Jolteon occasionally runs alongside Mane
 ### Natural Enemies
 
 Jolteon's bristling electrical needles are shrugged off by heavily armored earth-dwellers like Dugtrio, Sandslash, and Rhydon, which fiercely contest its rocky burrows. Apex alpine predators such as Garchomp and Tyranitar also pose overwhelming natural threats.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Jolteon exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,14 @@ Drednaw tolerates sturdy, non-competing shoreline neighbors like Barbaracle and 
 ### Natural Enemies
 
 Drednaw engages in ferocious territorial clashes with Gyarados and Feraligatr over deep river bends and lakefronts. Heavy-hitting land rivals like Conkeldurr and Rillaboom also challenge it when it lumbers onto forested banks to crush timber and stone.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Water / Rock**-type Pokémon, Drednaw exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

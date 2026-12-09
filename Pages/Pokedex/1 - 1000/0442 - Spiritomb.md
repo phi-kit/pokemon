@@ -23,3 +23,13 @@ Bound to its cracked Odd Keystone in forgotten shrines, Spiritomb draws an eerie
 ### Natural Enemies
 
 Benevolent aura-guardians like Gardevoir and Togekiss actively repel Spiritomb's chilling presence, while omen-sensing Absol patrol the borders of its cursed ruins to warn travelers away.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Dark
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Fairy
+- **Resistances (0.5×):** Poison
+- **Immunities (0×):** Normal, Fighting, Psychic
+
+As a dual **Ghost / Dark**-type Pokémon, Spiritomb exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Psychic** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

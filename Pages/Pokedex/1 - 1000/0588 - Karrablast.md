@@ -23,3 +23,12 @@ Small yet fiercely opportunistic, Karrablast shares damp forest undergrowth peac
 ### Natural Enemies
 
 Karrablast harbors an iconic, single-minded obsession with Shelmet, relentlessly attacking it with acidic spit to force it out of its prized steel-like shell. It also clashes with territorial forest bugs like Venipede and Joltik, and flees hungry Unfezant.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Karrablast exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

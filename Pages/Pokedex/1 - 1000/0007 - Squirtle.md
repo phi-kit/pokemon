@@ -23,3 +23,12 @@ In clear freshwater streams and coastal coves, Squirtle travels in loose schools
 ### Natural Enemies
 
 Young Squirtle must stay wary of swooping hunters like Fearow and Pelipper, which try to snatch them before they can retreat into their shells. On land, snapping predators such as Ekans and Meowth frequently ambush stragglers venturing too far from the water's edge.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Squirtle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

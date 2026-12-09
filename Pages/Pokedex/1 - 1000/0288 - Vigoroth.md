@@ -23,3 +23,11 @@ Vigoroth's boundless energy makes it an unlikely sparring partner for Mankey and
 ### Natural Enemies
 
 Solemn woodland guardians like Ursaring and Shiftry lose their temper quickly when Vigoroth barrels through their quiet territories, sparking thunderous brawls. Packs of Mightyena also harass solitary Vigoroth, hoping to exhaust it—a gamble that rarely pays off.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Vigoroth relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

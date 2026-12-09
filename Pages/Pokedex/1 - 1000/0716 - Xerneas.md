@@ -27,3 +27,13 @@ As the radiant embodiment of eternal life, Xerneas awakens dormant forests in de
 ### Natural Enemies
 
 Xerneas stands in eternal opposition to Yveltal, whose life-draining wings undo everything the Life Pokémon nurtures. World-devouring anomalies such as Eternatus, Guzzlord, and Necrozma also provoke its dazzling, protective wrath.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Xerneas exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

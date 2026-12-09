@@ -27,3 +27,14 @@ Revived from an ancient fossil and altered with cybernetic weaponry, Genesect is
 ### Natural Enemies
 
 Feared as an unnatural apex predator, Genesect triggers instinctive hostility from modern insect titans like Volcarona, Scolipede, Scizor, Escavalier, and Durant colonies. It also shares a tense, legendary ideological clash with Mewtwo, another bio-engineered powerhouse struggling with its unnatural origin.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Steel
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Rock, Dark, Fairy
+- **Quad Weaknesses (4×):** Fire
+- **Resistances (0.5×):** Normal, Ice, Psychic, Bug, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Poison
+
+As a dual **Bug / Steel**-type Pokémon, Genesect exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Ice**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. Its primary defensive hazard is a glaring 4× weakness to **Fire** attacks, which can overwhelm it rapidly if left unchecked.

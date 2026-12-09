@@ -23,3 +23,12 @@ Descended from sea-dwelling ancestors that migrated onto Glaseado Mountain, Ceto
 ### Natural Enemies
 
 Cetoddle stays alert for swift highland hunters like Sneasel, Weavile, and Glalie prowling the snowy timberline. Lower down the mountain slopes, it also retreats quickly from Pyroar and Houndoom whose fiery ambushes melt its icy shelter.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Cetoddle exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

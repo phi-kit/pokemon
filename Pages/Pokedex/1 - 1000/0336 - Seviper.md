@@ -23,3 +23,12 @@ Seviper coils silently in dense reeds and tall grass alongside Ekans and Ariados
 ### Natural Enemies
 
 Seviper's bitter, ancestral hatred for Zangoose defines its entire existence, sparking relentless, venomous clashes across generations whenever the two cross paths in the wild. Agile predators like Swellow and Sandslash also strike at Seviper before it can bring its bladed tail to bear.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Seviper exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

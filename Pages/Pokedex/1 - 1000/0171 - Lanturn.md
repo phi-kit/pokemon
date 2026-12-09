@@ -23,3 +23,13 @@ Known as the deep-sea star, Lanturn illuminates dark abyssal plains where Relica
 ### Natural Enemies
 
 Lanturn and Lumineon are fierce ecological rivals, competing directly over glowing lures to attract Starmie and other deep-water prey. Massive predators such as Gyarados, Sharpedo, and Dhelmise also converge on its radiant beacon, forcing Lanturn to flash blinding discharges to escape.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Electric
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ground, Flying, Rock
+- **Weaknesses (2×):** Grass, Ground
+- **Resistances (0.5×):** Fire, Water, Ice, Flying
+- **Quad Resistances (0.25×):** Steel
+
+As a dual **Water / Electric**-type Pokémon, Lanturn exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, **Flying**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Steel** and 0.5× resistance against **Fire**, **Water**, **Ice**, and **Flying**. On the downside, it must stay cautious against **Grass** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

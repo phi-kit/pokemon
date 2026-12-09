@@ -23,3 +23,11 @@ Keeping one ear tightly coiled for sudden danger, Buneary forages across sunlit 
 ### Natural Enemies
 
 Stealthy predators such as Glameow, Shinx, and Sneasel constantly stalk Buneary through the undergrowth, forcing it to unleash powerful ear-springs to escape. Swooping Staravia also hunt the young rabbit in open fields.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Buneary relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

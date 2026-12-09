@@ -23,3 +23,13 @@ Swift as a woodland gale, Virizion patrols ancient forests in complete harmony w
 ### Natural Enemies
 
 Virizion intercepts any threat to the forest floor, clashing fiercely with frozen apex foes like Kyurem, rampaging Hydreigon, and storm-bringing Tornadus and Thundurus. Destructive woodland invaders such as Scolipede and Garbodor also face its sweeping leaf-blades.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Water, Ice, Ground, Rock, Dark, Steel
+- **Quad Weaknesses (4×):** Flying
+- **Weaknesses (2×):** Fire, Ice, Poison, Psychic, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass, Ground, Rock, Dark
+
+As a dual **Grass / Fighting**-type Pokémon, Virizion exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Rock**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Psychic**, and **Fairy** threats (2×).

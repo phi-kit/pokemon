@@ -23,3 +23,15 @@ Kartana drifts like a razor-sharp origami leaf through Ultra Forest, occasionall
 ### Natural Enemies
 
 Because Kartana slices effortlessly through steel towers and ancient trees alike, Tapu Bulu, Tapu Lele, and Silvally mobilize swiftly to contain its passage. Fire-wielding islanders such as Talonflame, Salazzle, and Turtonator also pose an immediate hazard to its papery body.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Steel
+- **Strong Against (Offensive STAB 2×):** Water, Ice, Ground, Rock, Fairy
+- **Quad Weaknesses (4×):** Fire
+- **Weaknesses (2×):** Fighting
+- **Resistances (0.5×):** Normal, Water, Electric, Psychic, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Poison
+
+As a dual **Grass / Steel**-type Pokémon, Kartana exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting** threats (2×).

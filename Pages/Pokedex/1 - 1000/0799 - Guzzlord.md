@@ -23,3 +23,14 @@ Guzzlord's bottomless appetite leaves it almost entirely solitary in Ultra Ruin,
 ### Natural Enemies
 
 Guzzlord devours mountains, seas, and entire cities, making it a mortal foe of Zeraora, Tapu Koko, Tapu Bulu, Tapu Fini, and Silvally. Even celestial guardians like Solgaleo, Lunala, and Zygarde intervene decisively whenever its ravenous maw threatens the living world.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Dragon
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Ice, Fighting, Bug, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Dragon**-type Pokémon, Guzzlord exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).

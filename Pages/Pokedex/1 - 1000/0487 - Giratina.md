@@ -27,3 +27,13 @@ Banished to the silent, reversed expanses of the Distortion World, Giratina is s
 ### Natural Enemies
 
 Giratina harbors an ancient, simmering hostility toward Arceus for its exile, and strikes ruthlessly at Dialga and Palkia whenever their cosmic clashes ripple into and destabilize its distorted sanctuary.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Dragon
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Weaknesses (2×):** Ice, Ghost, Dragon, Dark, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Ghost / Dragon**-type Pokémon, Giratina exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

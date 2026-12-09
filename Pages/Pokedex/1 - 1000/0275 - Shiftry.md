@@ -23,3 +23,14 @@ Shiftry perches atop millennium-old trees as a feared woodland guardian, sharing
 ### Natural Enemies
 
 Boisterous Ludicolo and territorial Sceptile frequently clash with Shiftry where dense mountain forests meet lush river valleys. Fire-wielding marauders like Houndoom and Magmortar are Shiftry's mortal foes, as its dry leafy fans are perilously vulnerable to wildfire.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Dark
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Psychic, Rock, Ghost
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Fighting, Poison, Flying, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass, Ground, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Grass / Dark**-type Pokémon, Shiftry exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).

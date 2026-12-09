@@ -23,3 +23,13 @@ As an apex predator of the dunes, Krookodile shares a famous ecological synergy 
 ### Natural Enemies
 
 Krookodile clashes violently with rival desert titans like Hippowdon, Crustle, and Garchomp over vast canyon territories. Along river deltas and ruins, it also faces fierce resistance from Seismitoad, Sigilyph, and Golurk.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Dark
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Psychic, Rock, Ghost, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Fighting, Bug, Fairy
+- **Resistances (0.5×):** Poison, Rock, Ghost, Dark
+- **Immunities (0×):** Electric, Psychic
+
+As a dual **Ground / Dark**-type Pokémon, Krookodile exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Psychic** and 0.5× resistance against **Poison**, **Rock**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

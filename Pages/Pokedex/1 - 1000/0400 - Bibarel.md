@@ -23,3 +23,13 @@ Bibarel's leak-proof dams of mud and gnawed timber transform rushing streams int
 ### Natural Enemies
 
 Massive river tyrants like Gyarados and Feraligatr resent Bibarel's dams blocking their hunting runs and frequently smash the structures apart. Hungry Ursaring also tear into Bibarel's lodges while raiding the ponds for trapped fish.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass, Fighting
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Water**-type Pokémon, Bibarel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

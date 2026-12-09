@@ -27,3 +27,13 @@ As the King of Bountiful Harvests, Calyrex shares its deepest bonds with its fai
 ### Natural Enemies
 
 Blight-bringing forces like Eternatus and Yveltal stand in direct opposition to Calyrex's mission of healing and abundance. Ruthless cold-weather predators like Weavile and fiery woodland ravagers like Centiskorch also threaten the verdant valleys it restores.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Poison, Ground, Rock
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
+
+As a dual **Psychic / Grass**-type Pokémon, Calyrex exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).

@@ -27,3 +27,12 @@ Playful, curious, and deeply kind beneath her fearsome masks, Ogerpon befriends 
 ### Natural Enemies
 
 Ogerpon holds an unyielding, righteous enmity toward Pecharunt and its treacherous trio—Okidogi, Munkidori, and Fezandipiti—who ambushed her and stole her cherished masks long ago. She fiercely drives them and any cruel raiders like Honchkrow away from her mountain home.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Ogerpon exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

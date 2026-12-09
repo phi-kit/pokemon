@@ -23,3 +23,13 @@ Clefable glides silently across remote mountain lakes in the company of Lunatone
 ### Natural Enemies
 
 Clefable avoids aggressive mountain raiders such as Gengar, Honchkrow, and Weavile, which disrupt its moonlit rituals and covet its secluded peaks. Metallic and venomous intruders like Aggron and Nidoking also drive Clefable deeper into untouched mountain ranges.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Clefable exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

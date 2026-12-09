@@ -23,3 +23,12 @@ Wugtrio lurks along rocky coastal reefs in loose coexistence with Mareanie, Cors
 ### Natural Enemies
 
 Far fiercer than its slender form suggests, Wugtrio coils its elongated bodies around passing Barraskewda, Veluza, and Lumineon to drag them back into its sandy lair. In turn, it must fend off hungry Sharpedo, Kilowattrel, and Gastrodon competing for prime reef territories.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Wugtrio exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

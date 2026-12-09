@@ -23,3 +23,13 @@ Duskull weaves silently through mist-shrouded pine forests alongside Shuppet, Li
 ### Natural Enemies
 
 Sharp-eyed nocturnal predators like Mightyena, Sableye, and Honchkrow relentlessly pursue Duskull through the undergrowth, unfazed by its eerie floating mask. Bright-spirited woodland guardians such as Kirlia and Delcatty also drive Duskull away from sunlit clearings.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Duskull exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

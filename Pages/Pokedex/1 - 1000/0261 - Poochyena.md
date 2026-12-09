@@ -23,3 +23,13 @@ Poochyena scavenges the fringes of tall grass in loose proximity to Zigzagoon an
 ### Natural Enemies
 
 Spunky Taillow and territorial Electrike fiercely chase Poochyena away from nesting clearings, nipping at its heels until the pup retreats in a panic. When it gets overly bold and bites at larger quarry, a single kick from Nuzleaf or Combusken sends it yelping into the undergrowth.
+
+## Typing & Type Matchups
+
+- **Type:** Dark
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Fighting, Bug, Fairy
+- **Resistances (0.5×):** Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a pure **Dark**-type Pokémon, Poochyena exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

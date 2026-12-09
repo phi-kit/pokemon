@@ -27,3 +27,13 @@ Flabébé forms an intimate, lifelong bond with flowering meadows tended by Comf
 ### Natural Enemies
 
 Toxic urban and marshland wanderers like Skuntank, Grimer, and Koffing wilt the delicate flowers Flabébé depends on for survival. Hungry grazers and shearers such as Durant, Pinsir, and Fletchling also force it to flee whenever its blossom is threatened.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Flabébé exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

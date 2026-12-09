@@ -23,3 +23,13 @@ Orthworm burrows smoothly through arid Paldean desert soil alongside Excadrill, 
 ### Natural Enemies
 
 Because its gleaming metallic hide is rich in refined iron, Orthworm is constantly stalked by Tinkaton and Tinkatuff hoping to pry loose plates for their hammers. Above ground, it whips its sudden, punching tendrils at Krookodile and Hippowdon competing for desert dunes.
+
+## Typing & Type Matchups
+
+- **Type:** Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Bug, Rock, Dragon, Steel, Fairy
+- **Immunities (0×):** Poison
+
+As a pure **Steel**-type Pokémon, Orthworm exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

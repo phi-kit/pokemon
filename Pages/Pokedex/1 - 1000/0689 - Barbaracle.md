@@ -23,3 +23,14 @@ Barbaracle dominates rocky breakwaters and sea caves in quiet tolerance with Kin
 ### Natural Enemies
 
 Heavyweight coastal bruisers such as Machamp, Conkeldurr, and Clawitzer routinely clash with Barbaracle over prime rocky shoals. Ravenous Sharpedo and dive-bombing Kilowattrel also harry its seven-limbed frame whenever it wades into deep surf.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Water**-type Pokémon, Barbaracle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

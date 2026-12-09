@@ -23,3 +23,15 @@ Humming through mountain skies on powerful electromagnetic currents, Magnezone s
 ### Natural Enemies
 
 Insulated earth-burrowers like Excadrill and soaring Garchomp disrupt Magnezone's patrol routes, shrugging off its crackling discharges. Blazing Magmortar also overheat its metallic hull whenever their mountain territories overlap.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Steel
+- **Strong Against (Offensive STAB 2×):** Water, Ice, Flying, Rock, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Fire, Fighting
+- **Resistances (0.5×):** Normal, Electric, Grass, Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Flying, Steel
+- **Immunities (0×):** Poison
+
+As a dual **Electric / Steel**-type Pokémon, Magnezone exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).

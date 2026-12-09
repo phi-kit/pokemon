@@ -23,3 +23,12 @@ Rolycoly rolls peacefully through dark mine shafts alongside Roggenrola and Geod
 ### Natural Enemies
 
 Burrowing rivals like Excadrill and Diglett frequently collapse Rolycoly's favorite coal seams while excavating their own tunnels. Damp cavern dwellers such as Wooper and Shellos also force it to retreat whenever underground streams flood its tracks.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Rolycoly exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

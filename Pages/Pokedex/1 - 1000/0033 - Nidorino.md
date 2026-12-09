@@ -23,3 +23,12 @@ Quick-tempered yet fiercely loyal to its colony, Nidorino often pairs with Nidor
 ### Natural Enemies
 
 Nidorino frequently locks horns in violent territorial bouts with Rhyhorn, Primeape, and Tauros over prime hillside vantage points. Cunning predators like Arbok, Houndoom, and Persian also attempt to ambush solitary Nidorino during dusk patrols.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Nidorino exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

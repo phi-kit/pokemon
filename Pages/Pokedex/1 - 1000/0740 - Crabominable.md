@@ -23,3 +23,12 @@ Having climbed into snowy peaks, Crabominable shares frozen ridges with hardy al
 ### Natural Enemies
 
 Crabominable frequently brawls with dominant mountain predators such as Abomasnow, Beartic, and Weavile, unleashing reckless haymakers that trigger localized avalanches. Territorial flyers like Braviary and Glalie also clash with it whenever it climbs too close to their high-altitude nests.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Ice
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Ground, Flying, Rock, Dragon, Dark, Steel
+- **Weaknesses (2×):** Fire, Fighting, Flying, Psychic, Steel, Fairy
+- **Resistances (0.5×):** Ice, Bug, Dark
+
+As a dual **Fighting / Ice**-type Pokémon, Crabominable exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Ground**, **Flying**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Ice**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Flying**, **Psychic**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

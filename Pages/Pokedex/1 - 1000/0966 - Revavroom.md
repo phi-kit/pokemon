@@ -23,3 +23,15 @@ Revavroom rumbles across desolate scrap-strewn badlands alongside Magnezone, Kli
 ### Natural Enemies
 
 Revavroom fiercely defends its iron-rich hide from raiding Tinkaton and Tinkatuff looking to harvest its cylinders for hammer plating. It also clashes violently with Excadrill, Donphan, and Mudsdale whenever its deafening exhaust disturbs canyon burrows.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Rock, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Fire
+- **Resistances (0.5×):** Normal, Ice, Flying, Rock, Dragon, Steel
+- **Quad Resistances (0.25×):** Grass, Bug, Fairy
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Poison**-type Pokémon, Revavroom exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy**, and 0.5× resistance against **Normal**, **Ice**, **Flying**, **Rock**, **Dragon**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** threats (2×).

@@ -23,3 +23,13 @@ Embodying the blazing pursuit of Truth, Reshiram commands solemn reverence from 
 ### Natural Enemies
 
 Reshiram shares an eternal, world-shaking philosophical and elemental rivalry with Zekrom, its counterpart of Ideals, while both must remain ever vigilant against Kyurem, the frozen shell that hungers to absorb them and reclaim its lost wholeness. Destructive dark titans like Hydreigon also recoil from its searing flare.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Dragon, Steel
+- **Weaknesses (2×):** Ground, Rock, Dragon
+- **Resistances (0.5×):** Electric, Bug, Steel
+- **Quad Resistances (0.25×):** Fire, Grass
+
+As a dual **Dragon / Fire**-type Pokémon, Reshiram exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Dragon**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Grass** and 0.5× resistance against **Electric**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Rock**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.

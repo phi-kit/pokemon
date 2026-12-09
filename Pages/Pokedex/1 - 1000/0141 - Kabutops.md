@@ -23,3 +23,14 @@ Slicing effortlessly through coastal surf and dark abyssal canyons, Kabutops occ
 ### Natural Enemies
 
 Kabutops wages a primordial rivalry with Omastar for dominance over ancient coastal reefs, slashing fiercely at its opponent's heavy shell. Powerful brawlers and aquatic giants like Poliwrath, Gyarados, and Venusaur along lush shores remain its most formidable natural enemies.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Water**-type Pokémon, Kabutops exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

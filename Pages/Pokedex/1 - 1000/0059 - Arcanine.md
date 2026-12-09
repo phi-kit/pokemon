@@ -27,3 +27,12 @@ Swift as the wind across open steppes, Arcanine runs alongside Rapidash, Ninetal
 ### Natural Enemies
 
 Arcanine regularly confronts apex territorial invaders such as Houndoom, Persian, and Tyranitar to defend its sweeping mountain ranges. Powerful aquatic rivals like Gyarados and Blastoise also contest its dominance whenever Arcanine patrols coastal cliffs.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Arcanine exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

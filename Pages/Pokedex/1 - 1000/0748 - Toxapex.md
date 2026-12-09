@@ -23,3 +23,12 @@ Toxapex crawls slowly across the seabed near venomous or unpalatable neighbors l
 ### Natural Enemies
 
 Toxapex ruthlessly stalks Corsola colonies, leaving trails of broken coral shards across reefs while immobilizing prey with excruciating venom. Its primary natural predator is Bruxish, which shatters Toxapex's protective dome with grinding teeth, though Sharpedo and Golisopod also clash with it over deep-water ledges.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Electric, Ground, Psychic
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
+
+As a dual **Poison / Water**-type Pokémon, Toxapex exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

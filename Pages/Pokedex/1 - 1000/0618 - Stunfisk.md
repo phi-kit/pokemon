@@ -27,3 +27,13 @@ Burying its flat body in muddy tidal flats, Stunfisk coexists peacefully with Pa
 ### Natural Enemies
 
 Stunfisk unleashes startling jolts of electricity at heavy-footed wading predators like Krookodile, Basculin, and Carracosta whenever they step on its ambush spot. Sharp-eyed shoreline birds such as Swanna and Pelipper also force it to stay buried deep in the muck.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Electric
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Electric, Poison, Flying, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Ground
+- **Resistances (0.5×):** Poison, Flying, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Ground / Electric**-type Pokémon, Stunfisk exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Flying**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**, **Flying**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

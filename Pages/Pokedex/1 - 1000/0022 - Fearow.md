@@ -23,3 +23,13 @@ Fearow glides effortlessly over arid canyons alongside Mandibuzz and Skarmory, t
 ### Natural Enemies
 
 Fearow fiercely contests the skies with Pidgeot, Braviary, and Talonflame, engaging in vicious beak-to-beak skirmishes over high cliff perches. On the ground, venomous Arbok and armored Sandslash vigorously repel its diving strikes.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Fearow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

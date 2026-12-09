@@ -23,3 +23,12 @@ Hovering heavily over the rocky basins of Area Zero, Iron Hands stands in stoic,
 ### Natural Enemies
 
 Iron Hands delivers thunderous, shockwave-inducing palm strikes against primal titans like Brute Bonnet, Great Tusk, and Slither Wing whenever they charge its perimeter. It also crushes aggressive challengers such as Annihilape and Tyranitar.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Electric
+- **Strong Against (Offensive STAB 2×):** Normal, Water, Ice, Flying, Rock, Dark, Steel
+- **Weaknesses (2×):** Ground, Psychic, Fairy
+- **Resistances (0.5×):** Electric, Bug, Rock, Dark, Steel
+
+As a dual **Fighting / Electric**-type Pokémon, Iron Hands exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Flying**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

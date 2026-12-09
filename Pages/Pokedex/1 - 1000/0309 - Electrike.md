@@ -23,3 +23,12 @@ Electrike sprints across windswept plains alongside Ponyta and Blitzle, racing a
 ### Natural Enemies
 
 Packs of Poochyena and Zigzagoon are routinely driven out of tall-grass hunting grounds by Electrike's blistering speed and sudden jolts. Ground-dwelling ambushers like Sandshrew and Trapinch, however, shrug off its sparks and snap at its paws when it dashes over sandy flats.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Electrike exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

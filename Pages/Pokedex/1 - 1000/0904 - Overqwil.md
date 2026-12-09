@@ -23,3 +23,13 @@ Overqwil lurks among venomous reefs and murky seabeds alongside Toxapex, Tentacr
 ### Natural Enemies
 
 Known as the Sea Fiend, Overqwil clashes violently with swift river-and-sea titans like Basculegion and Gyarados. Mud-dwelling Gastrodon and Whiscash also shrug off its poisonous spikes and drive it away from coastal shallows.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Fairy
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Grass, Poison, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Poison**-type Pokémon, Overqwil exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

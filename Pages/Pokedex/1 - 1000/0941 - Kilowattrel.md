@@ -23,3 +23,13 @@ Kilowattrel soars effortlessly across open seas alongside Pelipper and Braviary,
 ### Natural Enemies
 
 Kilowattrel hunts swift marine prey like Barraskewda, Veluza, and Clauncher, plunging from thunderheads with blinding speed. Its dominance of the coastal skies brings it into frequent territorial clashes with Talonflame, Corviknight, and Bombirdier.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Flying, Bug
+- **Weaknesses (2×):** Ice, Rock
+- **Resistances (0.5×):** Grass, Fighting, Flying, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Electric / Flying**-type Pokémon, Kilowattrel exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

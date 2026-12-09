@@ -23,3 +23,14 @@ Two cooperative wyrms sharing a single syrupy apple, Dipplin rests peacefully am
 ### Natural Enemies
 
 Dipplin coats aggressive orchard raiders like Murkrow, Bombirdier, and Greedent in thick, immobilizing syrup whenever they try to peck its glossy shell. It also hides swiftly from swooping Staraptor and Talonflame patrolling Kitakami's apple groves.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Dragon
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock, Dragon
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Poison, Flying, Bug, Dragon, Fairy
+- **Resistances (0.5×):** Ground
+- **Quad Resistances (0.25×):** Water, Electric, Grass
+
+As a dual **Grass / Dragon**-type Pokémon, Dipplin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).

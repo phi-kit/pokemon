@@ -23,3 +23,13 @@ Sociable and trusting, Pidove gathers in bustling flocks alongside Patrat, Mincc
 ### Natural Enemies
 
 Because Pidove is easily distracted, it falls frequent prey to stealthy hunters like Purrloin, Liepard, and Galvantula. Larger raptors such as Braviary and Mandibuzz also scatter its flocks whenever they sweep across open meadows.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Pidove exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

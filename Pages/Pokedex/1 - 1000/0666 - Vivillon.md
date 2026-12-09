@@ -27,3 +27,15 @@ Vivillon drifts across flower-strewn valleys alongside Butterfree, Ribombee, and
 ### Natural Enemies
 
 Swift aerial insectivores such as Swellow, Yanmega, and Talonflame pursue Vivillon through open meadows for its bright wings. Web-weaving hunters like Ariados and Galvantula also string traps across its favorite nectar corridors.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Dark
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Fire, Electric, Ice, Flying
+- **Resistances (0.5×):** Bug
+- **Quad Resistances (0.25×):** Grass, Fighting
+- **Immunities (0×):** Ground
+
+As a dual **Bug / Flying**-type Pokémon, Vivillon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).

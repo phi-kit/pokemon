@@ -27,3 +27,13 @@ Mimikyu seeks quiet solidarity among fellow lonely or shadowy Pokémon like Bane
 ### Natural Enemies
 
 Driven by deep, aching envy of its sunny popularity, Mimikyu harbors an intense rivalry toward Pikachu and Raichu, reacting with sudden hostility whenever they cross paths. Aggressive dark hunters like Houndoom and Honchkrow also threaten it by tearing carelessly at its treasured disguise.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Psychic, Ghost, Dragon, Dark
+- **Weaknesses (2×):** Ghost, Steel
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Dragon
+
+As a dual **Ghost / Fairy**-type Pokémon, Mimikyu exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Psychic**, **Ghost**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Dragon** and heavy 0.25× resistance to **Bug**. On the downside, it must stay cautious against **Ghost** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

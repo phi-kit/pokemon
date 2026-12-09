@@ -23,3 +23,15 @@ Ninjask zips between sap-heavy oaks alongside Heracross and Beautifly, its high-
 ### Natural Enemies
 
 Sharp-eyed Swellow and Yanmega push their wings to the limit trying to intercept Ninjask in midair, leading to blistering dogfights through the trees. Near rocky cliffs, Aerodactyl and Skarmory easily withstand its frantic strikes and drive it from the skies.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Dark
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Fire, Electric, Ice, Flying
+- **Resistances (0.5×):** Bug
+- **Quad Resistances (0.25×):** Grass, Fighting
+- **Immunities (0×):** Ground
+
+As a dual **Bug / Flying**-type Pokémon, Ninjask exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).

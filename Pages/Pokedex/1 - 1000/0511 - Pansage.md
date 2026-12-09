@@ -23,3 +23,12 @@ Generous with the stress-relieving leaves sprouting from its head, Pansage share
 ### Natural Enemies
 
 Pansage must constantly watch for venomous forest prowlers like Venipede and Purrloin that climb into its roosting trees. Swooping Unfezant and hungry Joltik also harass it whenever it ventures onto exposed limbs to sunbathe.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Pansage exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

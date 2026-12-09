@@ -27,3 +27,12 @@ Notoriously belligerent and quick to snap, Basculin forms virtually no gentle fr
 ### Natural Enemies
 
 Basculin wages constant territorial brawls against rival river predators such as Samurott, Seismitoad, and Barraskewda over prime rapids. Above the surface, keen-eyed hunters like Swanna, Braviary, and Krookodile routinely plunge in to snatch it from shallow eddies.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Basculin exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

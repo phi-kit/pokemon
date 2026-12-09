@@ -23,3 +23,12 @@ Alert and ears constantly swiveling, Nidoran♂ patrols grassland fringes alongs
 ### Natural Enemies
 
 Nidoran♂ is frequently stalked by Meowth, Ekans, and Pidgeotto, which try to strike from its blind spots before it can charge with its venomous horn. Territorial Mankey also harass young Nidoran♂ when their forest-edge territories overlap.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Nidoran♂ exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

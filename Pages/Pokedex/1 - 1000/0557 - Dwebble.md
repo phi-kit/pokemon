@@ -23,3 +23,12 @@ Carving cozy homes from boulders using acidic secretions, Dwebble coexists quiet
 ### Natural Enemies
 
 Dwebble fiercely defends its stone shell from opportunistic predators like Krokorok, Scraggy, and Mandibuzz that try to pry it loose. Territorial cave dwellers such as Boldore and Drilbur also clash with it over the sturdiest desert boulders.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Psychic, Bug, Dark
+- **Weaknesses (2×):** Water, Rock, Steel
+- **Resistances (0.5×):** Normal, Poison
+
+As a dual **Bug / Rock**-type Pokémon, Dwebble exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

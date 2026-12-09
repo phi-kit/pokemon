@@ -27,3 +27,14 @@ Gardevoir stands as a serene protector of woodland sanctuaries, maintaining deep
 ### Natural Enemies
 
 Darkness-shrouded predators like Spiritomb, Gengar, and Honchkrow bitterly oppose Gardevoir, seeking to sow panic and shadow across the peaceful groves it defends. Ruthless steel-clawed hunters such as Bisharp and Scizor also pose a grave physical threat when they intrude upon its territory.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ghost, Steel
+- **Resistances (0.5×):** Psychic
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Psychic / Fairy**-type Pokémon, Gardevoir exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Having shed its heavy shell to gain blinding ninja agility, Accelgor shares swif
 ### Natural Enemies
 
 Accelgor is locked in an iconic, lifelong rivalry with Escavalier—the armored knight wearing the very shell it once abandoned—constantly outmaneuvering its heavy lances in blurred woodland duels. Dry desert heat from Darmanitan and predators like Braviary and Galvantula also threaten its moisture-dependent body.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Accelgor exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

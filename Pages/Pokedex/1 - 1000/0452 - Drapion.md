@@ -23,3 +23,13 @@ Known as the brute of the desert, Drapion commands fearsome respect from fellow 
 ### Natural Enemies
 
 Massive Hippowdon fiercely contest Drapion's desert oases, shrugging off its venomous strikes with thick sandy hides. Swift Flygon and Gliscor also harry it from the sky across rocky badlands.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Dark
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Fairy
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Grass, Poison, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Poison / Dark**-type Pokémon, Drapion exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

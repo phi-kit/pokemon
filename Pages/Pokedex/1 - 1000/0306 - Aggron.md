@@ -27,3 +27,15 @@ Aggron fiercely tends the entire mountain it claims as home, replanting uprooted
 ### Natural Enemies
 
 Aggron and Tyranitar are legendary alpine rivals, erupting into earth-shattering battles whenever Tyranitar's destructive rampages scar the ridges Aggron painstakingly protects. Rampaging Excadrill and Garchomp that tear through its subterranean iron veins are met with merciless, horn-first charges.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug, Rock, Fairy
+- **Quad Weaknesses (4×):** Fighting, Ground
+- **Weaknesses (2×):** Water
+- **Resistances (0.5×):** Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Normal, Flying
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Rock**-type Pokémon, Aggron exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).

@@ -23,3 +23,14 @@ Sociable and exuberant, Gholdengo surfs across Paldean hills on shimmering coin-
 ### Natural Enemies
 
 When greedy marauders like Honchkrow, Tinkaton, or Zoroark attempt to plunder its golden body for treasure, Gholdengo unleashes blinding barrages of high-speed coins. It also clashes with Krookodile and Houndoom when they threaten its traveling companions.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Ghost
+- **Strong Against (Offensive STAB 2×):** Ice, Psychic, Rock, Ghost, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Grass, Ice, Flying, Psychic, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Poison
+
+As a dual **Steel / Ghost**-type Pokémon, Gholdengo exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Poison**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

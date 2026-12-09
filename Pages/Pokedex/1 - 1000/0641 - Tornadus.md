@@ -27,3 +27,13 @@ Racing across the sky at blinding speeds atop fierce cyclones, Tornadus keeps al
 ### Natural Enemies
 
 Tornadus is locked in a tempestuous, destructive rivalry with Thundurus, tearing across Unova in violent squalls until Landorus intervenes to punish them both and restore calm. Skyward protectors like Braviary, Rayquaza, and the Swords of Justice also oppose its reckless gales.
+
+## Typing & Type Matchups
+
+- **Type:** Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Fighting, Bug
+- **Immunities (0×):** Ground
+
+As a pure **Flying**-type Pokémon, Tornadus exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

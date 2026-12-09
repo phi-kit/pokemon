@@ -23,3 +23,13 @@ Houndour hunts across twilight hills in tight-knit packs, occasionally toleratin
 ### Natural Enemies
 
 Houndour packs relentlessly harry Mareep, Stantler, and Sentret along pasture borders, coordinating their flanking maneuvers with eerie barks. Territorial Mightyena, Lycanroc, and Ursaring fiercely contest its hunting grounds, sparking loud nocturnal skirmishes.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Ghost, Steel
+- **Weaknesses (2×):** Water, Fighting, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Ghost, Dark, Steel
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Fire**-type Pokémon, Houndour exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

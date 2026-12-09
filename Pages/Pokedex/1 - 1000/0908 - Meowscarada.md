@@ -23,3 +23,14 @@ Meowscarada weaves through moonlit groves alongside Zoroark and Roserade, formin
 ### Natural Enemies
 
 Meowscarada despises blunt, destructive intruders like Weavile and Scizor that slash through its carefully staged flower-bomb traps before they can detonate. It also remains intensely territorial toward Persian and Liepard, refusing to share twilight hunting grounds with rival felines.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Dark
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Psychic, Rock, Ghost
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Fighting, Poison, Flying, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass, Ground, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Grass / Dark**-type Pokémon, Meowscarada exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).

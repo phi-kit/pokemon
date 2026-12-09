@@ -27,3 +27,13 @@ Zacian shares an inseparable, legendary bond with Zamazenta, standing blade-to-s
 ### Natural Enemies
 
 Eternatus is Zacian's sworn cosmic adversary, having once plunged the skies into the Darkest Day before being sealed away by its blade. Destructive marauders like Yveltal and rampaging Hydreigon also draw its immediate, decisive fury.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Zacian exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Drifting silently through ancient burial chambers and crumbling temples, Bronzor
 ### Natural Enemies
 
 Gem-and-mineral hunters like Sableye and Mawile chip away at Bronzor's polished metallic surface when they encounter it in dark caverns. Flame-breathing Houndour also prowl ancient ruins, overheating its bronze body.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Psychic
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Poison, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Psychic
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Psychic**-type Pokémon, Bronzor exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

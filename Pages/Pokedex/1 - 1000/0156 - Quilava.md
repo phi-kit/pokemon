@@ -23,3 +23,12 @@ Quilava patrols arid ridges and volcanic foothills alongside Ponyta and Litleo, 
 ### Natural Enemies
 
 Territorial Golduck and Quagsire drive Quilava away from canyon rivers whenever drought forces it down to drink. In rocky gorges, it frequently clashes with Gligar and Onix, which ambush it from above or beneath the loose shale.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Quilava exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Easygoing and perpetually hungry, Fuecoco wanders sun-baked orchard paths alongs
 ### Natural Enemies
 
 Fuecoco's slow reflexes make it an easy mark for opportunistic hunters like Murkrow and Bombirdier, which snatch berries right out of its open jaws. It also scrambles away from Buizel and Wingull near riverbanks, as sudden splashes quickly douse its drifting head-sparks.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Fuecoco exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

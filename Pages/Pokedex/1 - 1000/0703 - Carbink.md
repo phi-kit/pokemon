@@ -23,3 +23,14 @@ Slumbering for epochs inside deep subterranean veins, Carbink clusters loyally a
 ### Natural Enemies
 
 Sableye is Carbink's most notorious and relentless predator, stalking dark caves to pry loose and devour its shimmering gems. Tunneling Excadrill, Steelix, and hammer-wielding Tinkaton also shatter its quiet underground sanctuaries.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Fairy
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Fighting, Flying, Bug, Dragon, Dark
+- **Quad Weaknesses (4×):** Steel
+- **Weaknesses (2×):** Water, Grass, Ground
+- **Resistances (0.5×):** Normal, Fire, Flying, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Rock / Fairy**-type Pokémon, Carbink exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Flying**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Dark**. However, it is severely vulnerable to **Steel** attacks (4×) and must also watch out for **Water**, **Grass**, and **Ground** threats (2×).

@@ -23,3 +23,14 @@ Hunting in coordinated packs of four or five across frozen peaks, Weavile carves
 ### Natural Enemies
 
 Weavile packs relentlessly challenge towering Abomasnow and Mamoswine on snowy slopes, using speed and teamwork to bring down far larger rivals. Aura-sensing Lucario also confront them whenever their raids spill into peaceful mountain valleys.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Psychic, Ghost, Dragon
+- **Quad Weaknesses (4×):** Fighting
+- **Weaknesses (2×):** Fire, Bug, Rock, Steel, Fairy
+- **Resistances (0.5×):** Ice, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Ice**-type Pokémon, Weavile exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ice**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire**, **Bug**, **Rock**, **Steel**, and **Fairy** threats (2×).

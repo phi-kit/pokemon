@@ -23,3 +23,12 @@ Curious Smoochum explores snowy pine glades alongside Snorunt, Cleffa, and Sphea
 ### Natural Enemies
 
 Smoochum's fascination with its own reflection in frozen ponds leaves it distracted and vulnerable to prowling Sneasel, Houndour, and Glalie. Mischievous Murkrow also swoop down to startle it whenever it pauses to groom its face by icy streams.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Psychic
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Poison, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Bug, Rock, Ghost, Dark, Steel
+- **Resistances (0.5×):** Ice, Psychic
+
+As a dual **Ice / Psychic**-type Pokémon, Smoochum exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice** and **Psychic**. On the downside, it must stay cautious against **Fire**, **Bug**, **Rock**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

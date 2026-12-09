@@ -23,3 +23,14 @@ Applin hides quietly among orchard boughs alongside Cherubi and Combee, whose bu
 ### Natural Enemies
 
 Hungry bird Pokémon like Rookidee, Corvisquire, and Pidove are Applin's greatest terror, forcing it to tuck itself tight inside its hollowed apple whenever shadows pass overhead. Foraging Skwovet also inadvertently endanger it by trying to hoard its shell.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Dragon
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock, Dragon
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Poison, Flying, Bug, Dragon, Fairy
+- **Resistances (0.5×):** Ground
+- **Quad Resistances (0.25×):** Water, Electric, Grass
+
+As a dual **Grass / Dragon**-type Pokémon, Applin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).

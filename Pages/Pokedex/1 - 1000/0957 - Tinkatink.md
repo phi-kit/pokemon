@@ -23,3 +23,14 @@ Tinkatink lingers near rocky outcrops and human-adjacent scrap yards alongside R
 ### Natural Enemies
 
 Small and easily bullied before its forging skills mature, Tinkatink frequently has its handmade iron rattle stolen by metal-eating predators like Aron, Orthworm, and Varoom. It also scrambles away from Pawniard and Sneasel that jeer at and scatter its carefully gathered scrap piles.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy / Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Rock, Dragon, Dark, Fairy
+- **Weaknesses (2×):** Fire, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Rock, Dark, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Poison, Dragon
+
+As a dual **Fairy / Steel**-type Pokémon, Tinkatink exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Octillery wedges itself into rocky seabed crevices alongside Clamperl, Shellder,
 ### Natural Enemies
 
 Octillery fiercely contests deep kelp caves with Grapploct, Malamar, and Huntail, blasting thick clouds of blinding ink to cover its escape when outmatched. Voracious Sharpedo and Gyarados also patrol its rocky shelves, forcing it to stay camouflaged until dusk.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Octillery exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

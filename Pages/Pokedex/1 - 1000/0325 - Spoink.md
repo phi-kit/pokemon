@@ -23,3 +23,12 @@ Spoink relies on a remarkable ecological connection with Clamperl, prized across
 ### Natural Enemies
 
 Covetous Sableye and Murkrow relentlessly stalk Spoink in hopes of knocking loose and stealing its precious pearl, a crisis that sends the little pig into sheer panic. Aggressive Poochyena and Mightyena also chase Spoink through the brush, forcing it to bounce endlessly to keep its heart beating.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Spoink exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

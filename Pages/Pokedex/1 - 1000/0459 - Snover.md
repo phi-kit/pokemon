@@ -23,3 +23,13 @@ Curious about rare visitors to its snowy mountain forests, Snover waddles peacef
 ### Natural Enemies
 
 Cunning Sneasel and swooping Staravia frequently ambush Snover to pluck the delicious frozen berries straight from its torso. Flame-bearing Houndour also drive it higher up the slopes whenever snowmelt opens the lower trails.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Ice
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Flying, Rock, Dragon
+- **Quad Weaknesses (4×):** Fire
+- **Weaknesses (2×):** Fighting, Poison, Flying, Bug, Rock, Steel
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a dual **Grass / Ice**-type Pokémon, Snover exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** threats (2×).

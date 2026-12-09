@@ -23,3 +23,12 @@ Thriving in snowy mountain ranges, Vanillish shares crystalline peaks peacefully
 ### Natural Enemies
 
 Vanillish must evade scorching rivals like Darmanitan, Heatmor, and Lampent whose intense flames threaten to vaporize its icy body. Fierce tundra predators such as Weavile and Beartic also scatter its chilly gatherings.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Vanillish exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

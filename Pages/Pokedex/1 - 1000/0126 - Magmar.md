@@ -23,3 +23,12 @@ Basking inside simmering volcanic craters, Magmar shares geothermal vents peacef
 ### Natural Enemies
 
 Magmar maintains a bitter, longstanding rivalry with Electabuzz whenever their highland territories collide, erupting into dazzling clashes of fire and lightning. Torrential aquatic apexes like Blastoise, Gyarados, and Poliwrath are also deadly threats if Magmar ventures near coastal cliffs.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Magmar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

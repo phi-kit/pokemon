@@ -23,3 +23,13 @@ As its budding flower swells with sweet nectar, Ivysaur attracts swarms of Beaut
 ### Natural Enemies
 
 Its rich floral aroma inevitably draws aggressive insectivores and herbivores such as Pinsir and Heracross looking to raid its sap. Territorial fire-dwellers like Magmar and roving Charmeleon are also dangerous rivals capable of scorching the dense thickets Ivysaur depends on.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Poison
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ice, Flying, Psychic
+- **Resistances (0.5×):** Water, Electric, Fighting, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Grass / Poison**-type Pokémon, Ivysaur exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

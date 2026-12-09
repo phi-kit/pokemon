@@ -23,3 +23,11 @@ Territorial Ursaring generally prefers solitude, yet it maintains a gruff tolera
 ### Natural Enemies
 
 Ursaring wages fierce woodland wars against Primeape, Pangoro, and Beartic over prime berry thickets and winter hibernation caves. Angry swarms of Beedrill and Vespiquen also mob it relentlessly whenever it tears open hollow trees in search of honey.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Ursaring relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

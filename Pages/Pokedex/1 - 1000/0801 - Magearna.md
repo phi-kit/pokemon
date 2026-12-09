@@ -27,3 +27,14 @@ Crafted centuries ago with a compassionate Soul-Heart, Magearna forms deep bonds
 ### Natural Enemies
 
 Magearna's radiant Soul-Heart attracts greedy or malevolent forces such as Houndoom, Honchkrow, and Sableye that covet its priceless core. It also stands firm against emotionless threats like Nihilego and Necrozma whenever they endanger the living hearts it cherishes.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Fairy
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Rock, Dragon, Dark, Fairy
+- **Weaknesses (2×):** Fire, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Rock, Dark, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Poison, Dragon
+
+As a dual **Steel / Fairy**-type Pokémon, Magearna exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Cutiefly hovers in shimmering clouds alongside floral companions like Comfey, Fl
 ### Natural Enemies
 
 Cutiefly's tiny size makes it vulnerable to agile insect hunters like Pikipek, Ariados, and Yanma that patrol the edges of sunlit clearings. It also flees swiftly from irritable or volatile Pokémon like Salandit and Yungoos, whose agitated auras signal imminent danger.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fairy
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Dragon, Dark
+- **Weaknesses (2×):** Fire, Poison, Flying, Rock, Steel
+- **Resistances (0.5×):** Grass, Ground, Bug, Dark
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Bug / Fairy**-type Pokémon, Cutiefly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass**, **Ground**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Fire**, **Poison**, **Flying**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

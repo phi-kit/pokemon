@@ -23,3 +23,15 @@ Talonflame soars across volcanic ridges and savannas in loose coexistence with P
 ### Natural Enemies
 
 A relentless aerial apex predator, Talonflame dives at blinding speeds to hunt Wingull and Pikipek along the coast and even snatches unwary Salandit from rocky outcrops. In turn, it engages in vicious midair battles with Corviknight, Braviary, and Noivern over prime cliffside roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Bug, Steel
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Water, Electric
+- **Resistances (0.5×):** Fire, Fighting, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Fire / Flying**-type Pokémon, Talonflame exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).

@@ -27,3 +27,13 @@ Copperajah works in quiet harmony with powerhouse neighbors like Donphan, Mudsda
 ### Natural Enemies
 
 Copperajah clashes heavily with territorial quarry rivals like Duraludon and Coalossal, whose intense heat and metallic resilience test its immense trunk strength. Fiery Centiskorch and burrowing Excadrill also contest its mineral-rich ridges.
+
+## Typing & Type Matchups
+
+- **Type:** Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Bug, Rock, Dragon, Steel, Fairy
+- **Immunities (0×):** Poison
+
+As a pure **Steel**-type Pokémon, Copperajah exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

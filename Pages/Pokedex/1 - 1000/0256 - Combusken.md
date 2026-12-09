@@ -23,3 +23,13 @@ Combusken often trains along rocky riverbanks and hillsides alongside Makuhita a
 ### Natural Enemies
 
 Territorial Primeape and Zangoose frequently take Combusken's loud, spirited cries as a direct challenge, sparking bruising brawls across the foothills. In damp ravines, ambush predators like Marshtomp and Quagsire quickly douse its fiery momentum.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Bug, Rock, Dark, Steel
+- **Weaknesses (2×):** Water, Ground, Flying, Psychic
+- **Resistances (0.5×):** Fire, Grass, Ice, Dark, Steel
+- **Quad Resistances (0.25×):** Bug
+
+As a dual **Fire / Fighting**-type Pokémon, Combusken exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

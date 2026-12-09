@@ -23,3 +23,12 @@ Floating gently above sleeping creatures to nibble on their dreams, Munna shares
 ### Natural Enemies
 
 Munna flees from malevolent nightmare-bringers like Darkrai and soul-draining Litwick, whose dark energies sour the sweet dreams it depends on. Predatory prowlers such as Purrloin and Liepard also force it to stay hidden in overgrown ruins by day.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Munna exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

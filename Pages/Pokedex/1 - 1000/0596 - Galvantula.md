@@ -23,3 +23,12 @@ Weaving glowing traps of electrified silk across caverns and forest eaves, Galva
 ### Natural Enemies
 
 Galvantula preys upon flying cave and woodland dwellers like Swoobat, Unfezant, and Emolga, ensnaring them in paralyzed webs. It also wages fierce turf wars against Excadrill, Scolipede, and Durant colonies over prime subterranean corridors.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Electric
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Flying, Psychic, Dark
+- **Weaknesses (2×):** Fire, Rock
+- **Resistances (0.5×):** Electric, Grass, Fighting, Steel
+
+As a dual **Bug / Electric**-type Pokémon, Galvantula exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

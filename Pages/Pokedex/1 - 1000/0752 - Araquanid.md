@@ -23,3 +23,12 @@ Despite its intimidating appearance, Araquanid displays a surprisingly nurturing
 ### Natural Enemies
 
 Araquanid fiercely confronts aggressive aquatic hunters like Basculin, Crawdaunt, and Pelipper, dragging intruding predators into its bubble to subdue them. Along coastal estuaries, it also trades territorial blows with Golisopod and Sharpedo whenever saltwater currents push them inland.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Bug
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Psychic, Rock, Dark
+- **Weaknesses (2×):** Electric, Flying, Rock
+- **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
+
+As a dual **Water / Bug**-type Pokémon, Araquanid exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

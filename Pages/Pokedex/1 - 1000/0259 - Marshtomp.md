@@ -23,3 +23,13 @@ Marshtomp cooperates naturally with Quagsire and Lombre in tidal bogs, churning 
 ### Natural Enemies
 
 Cacturne and Shiftry that prowl the edges of overgrown swamps view Marshtomp as a prime target, striking from the shadows of gnarled trees. In deeper river channels, aggressive Crawdaunt and Floatzel fiercely drive Marshtomp out of their prized fishing holes.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Grass
+- **Resistances (0.5×):** Fire, Poison, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Water / Ground**-type Pokémon, Marshtomp exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.

@@ -27,3 +27,13 @@ Squawkabilly flocks occasionally perch near human-frequented rooftops and plazas
 ### Natural Enemies
 
 Fiercely clannish even among neighboring avians, Squawkabilly constantly brawls with Staravia, Talonflame, and Bombirdier over prime roosting eaves and orchard trees. It also harasses Meowth and Persian from the air whenever those feline hunters stalk beneath its perches.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Squawkabilly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

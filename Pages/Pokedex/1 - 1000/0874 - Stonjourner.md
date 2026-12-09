@@ -23,3 +23,12 @@ Stonjourner stands in quiet solidarity with Solrock, Claydol, and Runerigus, ali
 ### Natural Enemies
 
 Heavy demolition-minded rivals like Conkeldurr, Machamp, and Copperajah occasionally test their strength by trying to topple Stonjourner's balanced slabs. Burrowing Excadrill also undermine the level ground it needs to stand upright.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Stonjourner exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

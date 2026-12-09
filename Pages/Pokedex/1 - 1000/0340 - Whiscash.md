@@ -23,3 +23,13 @@ Whiscash claims sprawling marsh lakes where smaller mud-dwellers like Quagsire a
 ### Natural Enemies
 
 Verdant wetland rivals like Ludicolo and Tangrowth pose a serious hazard to Whiscash, draining its vigor before it can trigger an earth-shaking tantrum. Predatory Gyarados and Crawdaunt that trespass into its prized lake provoke colossal, mud-churning brawls.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Grass
+- **Resistances (0.5×):** Fire, Poison, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Water / Ground**-type Pokémon, Whiscash exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.

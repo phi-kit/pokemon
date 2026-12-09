@@ -23,3 +23,15 @@ Though gruff and short-tempered, Pangoro acts as a fierce protector of gentle wo
 ### Natural Enemies
 
 Pangoro harbors a notorious, bruising rivalry with Obstagoon, engaging in thunderous shouting matches and brawls over territory. It also mercilessly drives out bullies and gang leaders like Scrafty, Krookodile, and Honchkrow whenever they encroach on its woods.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Dark
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Psychic, Rock, Ghost, Dark, Steel
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Fighting, Flying
+- **Resistances (0.5×):** Rock, Ghost
+- **Quad Resistances (0.25×):** Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Fighting / Dark**-type Pokémon, Pangoro exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Rock** and **Ghost**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Fighting** and **Flying** threats (2×).

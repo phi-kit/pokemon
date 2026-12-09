@@ -23,3 +23,12 @@ Born inside frigid storm clouds, Cryogonal drifts silently across wintry peaks a
 ### Natural Enemies
 
 Because warm weather turns its crystalline body into vapor, Cryogonal flees from or fiercely freezes blazing foes like Volcarona, Darmanitan, Heatmor, and Chandelure. Aggressive rock-shattering mountain dwellers like Conkeldurr and Tyranitar also threaten its fragile lattice.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Cryogonal exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

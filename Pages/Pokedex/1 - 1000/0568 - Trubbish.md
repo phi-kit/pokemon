@@ -23,3 +23,12 @@ Born from discarded refuse and industrial waste, Trubbish bonds naturally with f
 ### Natural Enemies
 
 Trubbish is relentlessly chased out of parks and burrows by obsessive cleaners like Minccino, Cinccino, and Watchog. Predatory sludge-eaters like Muk also intimidate it, forcing it to flee into narrow drainpipes.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Trubbish exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

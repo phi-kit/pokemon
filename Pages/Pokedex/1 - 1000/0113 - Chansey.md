@@ -23,3 +23,11 @@ Beloved across peaceful meadows and quiet valleys, Chansey travels alongside Aud
 ### Natural Enemies
 
 Because its eggs are so prized and nourishing, Chansey is relentlessly stalked by cunning egg-thieves like Ekans, Sneasel, and Meowth. Aggressive brawlers such as Primeape and Machoke also occasionally harass solitary Chansey in hopes of stealing its pouch treasures.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Chansey relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

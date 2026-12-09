@@ -23,3 +23,12 @@ Weak on its own, Tynamo schools tightly inside magnetic caverns alongside fellow
 ### Natural Enemies
 
 Tynamo is relentlessly targeted by hungry underwater hunters like Basculin, Frillish, and Carvanha whenever it strays out to sea. In caves, aggressive diggers such as Drilbur and Swoobat scatter its tight defensive schools.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Tynamo exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,12 @@ Typhlosion commands respect across volcanic highlands, occasionally sharing remo
 ### Natural Enemies
 
 When Typhlosion's fury ignites dry brush, it inevitably clashes with forest guardians like Meganium and Feraligatr rushing to contain the blaze. On jagged mountain slopes, it also battles Ursaring and Tyranitar for control of sheltered caverns and high-altitude territory.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Typhlosion exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

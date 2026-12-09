@@ -23,3 +23,15 @@ Wedging its steel spikes into cavern ceilings to absorb rich minerals, Ferroseed
 ### Natural Enemies
 
 Ferroseed fires volleys of metal needles when startled by reckless tunnelers like Drilbur and Excadrill. Intense heat from roaming Heatmor, Darumaka, or Larvesta poses an immediate peril, forcing it to roll swiftly into deeper stone crevices.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Steel
+- **Strong Against (Offensive STAB 2×):** Water, Ice, Ground, Rock, Fairy
+- **Quad Weaknesses (4×):** Fire
+- **Weaknesses (2×):** Fighting
+- **Resistances (0.5×):** Normal, Water, Electric, Psychic, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Poison
+
+As a dual **Grass / Steel**-type Pokémon, Ferroseed exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting** threats (2×).

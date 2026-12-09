@@ -23,3 +23,13 @@ Rookidee perches peaceably alongside small meadow dwellers like Wooloo and Gossi
 ### Natural Enemies
 
 Fiercely brave for its size, Rookidee constantly picks midair squabbles with Pidove and Starly over nesting branches. On the ground, prowling Nickit and Sizzlipede wait beneath low shrubs to ambush overconfident Rookidee that dive too close.
+
+## Typing & Type Matchups
+
+- **Type:** Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Fighting, Bug
+- **Immunities (0×):** Ground
+
+As a pure **Flying**-type Pokémon, Rookidee exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

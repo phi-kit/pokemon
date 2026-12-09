@@ -23,3 +23,11 @@ Having sculpted its elemental kin from clay, ice, and magma after towing the con
 ### Natural Enemies
 
 Other primordial shapers of earth and sea—specifically Groudon, Kyogre, and magma-born Heatran—disturb the continental balance Regigigas forged, rousing the sleeping colossus from its temple slumber.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Regigigas relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

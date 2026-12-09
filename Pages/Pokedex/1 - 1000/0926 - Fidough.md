@@ -23,3 +23,13 @@ Fidough trots happily near villages and sunlit grain fields alongside Appletun a
 ### Natural Enemies
 
 Its delectable, bakery-sweet scent draws hungry prowlers such as Houndour, Meowth, and Murkrow, which trail Fidough hoping for an easy meal. It also retreats from Salandit and Ekans, whose acrid venom ruins the delicate yeast-rich air it relies on.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Fidough exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

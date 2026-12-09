@@ -23,3 +23,12 @@ Cacnea thrives in arid badlands alongside Maractus and Sandshrew, sharing the sc
 ### Natural Enemies
 
 Hungry Trapinch and Darumaka prowl the dry scrublands looking to uproot Cacnea for the precious water stored inside its prickly body. Swooping Fearow and Talonflame also strike from above, carefully avoiding its thorny arms as they dive.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Cacnea exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

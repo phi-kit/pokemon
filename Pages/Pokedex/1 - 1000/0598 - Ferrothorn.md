@@ -23,3 +23,15 @@ Clinging to cavern ceilings with its three spiked feelers, Ferrothorn coexists c
 ### Natural Enemies
 
 Ferrothorn lashes out violently at tunnel-collapsing rivals like Excadrill, Druddigon, and Conkeldurr whenever they shake its perch. Fire-wielding predators such as Heatmor, Darmanitan, and Volcarona are its deadliest natural threats, capable of searing right through its iron barbs.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Steel
+- **Strong Against (Offensive STAB 2×):** Water, Ice, Ground, Rock, Fairy
+- **Quad Weaknesses (4×):** Fire
+- **Weaknesses (2×):** Fighting
+- **Resistances (0.5×):** Normal, Water, Electric, Psychic, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Poison
+
+As a dual **Grass / Steel**-type Pokémon, Ferrothorn exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting** threats (2×).

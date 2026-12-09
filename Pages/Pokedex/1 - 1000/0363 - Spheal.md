@@ -23,3 +23,13 @@ Spheal rolls gleefully across drifting ice floes alongside Seel, Piplup, and Wai
 ### Natural Enemies
 
 Prowling polar predators like Beartic, Sneasel, and Sharpedo stalk the edges of drifting floes looking to separate clumsy Spheal from its pod. Overhead, hungry Kilowattrel and Pelipper occasionally dive at solitary Spheal bobbing in open leads.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Flying, Rock, Dragon
+- **Weaknesses (2×):** Electric, Grass, Fighting, Rock
+- **Resistances (0.5×):** Water
+- **Quad Resistances (0.25×):** Ice
+
+As a dual **Ice / Water**-type Pokémon, Spheal exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

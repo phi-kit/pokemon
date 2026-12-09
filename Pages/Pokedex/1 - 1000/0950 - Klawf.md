@@ -23,3 +23,12 @@ Perched upside down along Paldean canyon cliffs, Klawf maintains a silent truce 
 ### Natural Enemies
 
 Klawf ambushes passing prey such as Sandile, Yungoos, and Lechonk from overhead ledges, clamping down with immense shear force before retreating upward. In turn, it faces relentless pressure from Bombirdier, Corviknight, and Tinkatuff seeking its prized, regenerative claws.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Klawf exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

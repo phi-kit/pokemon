@@ -23,3 +23,13 @@ Cruising high through the misty upper atmosphere of Area Zero, Iron Jugulis flie
 ### Natural Enemies
 
 Iron Jugulis ruthlessly bombards primal aerial rivals like Roaring Moon, Flutter Mane, and Scream Tail to assert dominance over the crater's airspace. It also drives off Corviknight and Braviary that stray too deep into the fog.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Ghost
+- **Weaknesses (2×):** Electric, Ice, Rock, Fairy
+- **Resistances (0.5×):** Grass, Ghost, Dark
+- **Immunities (0×):** Ground, Psychic
+
+As a dual **Dark / Flying**-type Pokémon, Iron Jugulis exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Ground** and **Psychic** and 0.5× resistance against **Grass**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

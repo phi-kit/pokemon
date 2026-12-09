@@ -27,3 +27,13 @@ Swampert serves as a stalwart sentinel of coastal deltas, sensing approaching ty
 ### Natural Enemies
 
 Apex riverine and forest titans like Sceptile and Feraligatr challenge Swampert for dominance over the richest estuaries. Farther upstream, rampaging Gyarados and territorial Whiscash trigger earth-shaking clashes that reshape entire riverbanks.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Grass
+- **Resistances (0.5×):** Fire, Poison, Rock, Steel
+- **Immunities (0×):** Electric
+
+As a dual **Water / Ground**-type Pokémon, Swampert exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.

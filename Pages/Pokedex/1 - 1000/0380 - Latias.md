@@ -27,3 +27,12 @@ Latias shares an inseparable, telepathic bond with her elder counterpart Latios,
 ### Natural Enemies
 
 Aggressive aerial tyrants like Salamence and Hydreigon pose a grave danger whenever Latias drops her invisible cloak to aid an injured wild Pokémon. Shadowy predators like Weavile, Gengar, and Absol's darker mountain rivals such as Honchkrow also try to corner her if she is separated from Latios.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon
+- **Weaknesses (2×):** Ice, Bug, Ghost, Dragon, Dark, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Fighting, Psychic
+
+As a dual **Dragon / Psychic**-type Pokémon, Latias exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Fighting**, and **Psychic**. On the downside, it must stay cautious against **Ice**, **Bug**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

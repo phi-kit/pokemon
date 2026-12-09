@@ -23,3 +23,12 @@ Fierce and independent, Charmeleon rarely forms close bonds, yet it tolerates th
 ### Natural Enemies
 
 Charmeleon frequently locks into vicious territorial disputes with Gabite, Rhydon, and Graveler over sunlit rocky crags. Aquatic ambushers like Poliwrath and Golduck also pose severe hazards whenever Charmeleon descends into river canyons to drink.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Charmeleon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Striding across the crystal-clear pools of Area Zero, Walking Wake roams in prim
 ### Natural Enemies
 
 Walking Wake fiercely opposes futuristic anomalies such as Iron Leaves, Iron Boulder, and Iron Crown whenever their sharp, calculated patrols disturb its sacred springs. It also drives off aggressive aquatic rivals like Gyarados and Veluza.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Dragon
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock, Dragon
+- **Weaknesses (2×):** Dragon, Fairy
+- **Resistances (0.5×):** Steel
+- **Quad Resistances (0.25×):** Fire, Water
+
+As a dual **Water / Dragon**-type Pokémon, Walking Wake exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

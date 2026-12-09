@@ -23,3 +23,11 @@ Proudly cradling a smooth white stone in its belly pouch, Happiny wanders gentle
 ### Natural Enemies
 
 Greedy egg-raiders like Murkrow, Sneasel, and Ekans frequently ambush Happiny, mistaking its treasured white stone for a nutritious egg and causing the gentle youngster to flee in tears.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Happiny relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

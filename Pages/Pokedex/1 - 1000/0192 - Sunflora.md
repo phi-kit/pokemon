@@ -23,3 +23,12 @@ Radiant Sunflora turns its bright face toward the sun alongside Bellossom, Cherr
 ### Natural Enemies
 
 When dusk falls and Sunflora grows sluggish, nocturnal predators like Murkrow, Ariados, and Houndour creep into its meadows. During the day, fire-prone Slugma and hungry Pinsir also threaten the dense gardens it inhabits.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Sunflora exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

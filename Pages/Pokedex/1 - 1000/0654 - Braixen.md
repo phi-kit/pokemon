@@ -23,3 +23,12 @@ Braixen communicates across twilight clearings with Ninetales and Espeon, sharin
 ### Natural Enemies
 
 Ruthless dark-furred rivals like Pangoro and Weavile disrupt Braixen's focus in the woods, aiming to snap or knock away its treasured twig. Along coastal creeks and floodplains, Krookodile and Golduck ambushes quickly extinguish its fiery displays.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Braixen exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Jirachi awakens for seven brief days each millennium beneath the light of a pass
 ### Natural Enemies
 
 Covetous shadow-dwellers like Sableye, Gengar, and Darkrai are drawn to the immense cosmic energy radiating from Jirachi's awakening, forcing it to unleash defensive blasts of starlight even in its sleep. Fierce subterranean titans like Tyranitar and Metagross can also inadvertently threaten its secluded resting caverns.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Psychic
+- **Strong Against (Offensive STAB 2×):** Ice, Fighting, Poison, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Psychic
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Psychic**-type Pokémon, Jirachi exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

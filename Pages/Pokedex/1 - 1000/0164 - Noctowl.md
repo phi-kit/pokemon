@@ -23,3 +23,13 @@ Noctowl glides silently through moonlit woods in loose coexistence with Umbreon 
 ### Natural Enemies
 
 Noctowl is a relentless predator of Sentret, Rattata, and Pichu, using its soundless feathers to strike before they can reach their burrows. Its nocturnal dominion is fiercely contested by Honchkrow and Crobat, which clash with it over wooded hunting corridors.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Noctowl exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

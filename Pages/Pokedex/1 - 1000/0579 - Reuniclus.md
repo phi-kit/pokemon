@@ -23,3 +23,12 @@ Wielding astonishing psychic strength inside its buoyant liquid cloak, Reuniclus
 ### Natural Enemies
 
 Reuniclus holds a storied rivalry with its psychic counterpart Gothitelle, each defending its own vision of psychic equilibrium. Destructive apex foes like Hydreigon, Tyranitar, and Chandelure also draw its crushing telekinetic fists.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Reuniclus exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

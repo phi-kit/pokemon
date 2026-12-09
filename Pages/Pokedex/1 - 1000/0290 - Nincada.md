@@ -23,3 +23,13 @@ Nincada tunnels through tangled tree roots alongside Diglett and Sandshrew, shar
 ### Natural Enemies
 
 Keen-eared Trapinch and Excadrill hunt through the underground tunnels, ambushing Nincada before it can burrow deeper into the roots. When Nincada surfaces to molt, waiting Taillow and Kecleon strike swiftly from the brush.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Poison, Psychic, Rock, Dark, Steel
+- **Weaknesses (2×):** Fire, Water, Ice, Flying
+- **Resistances (0.5×):** Fighting, Poison, Ground
+- **Immunities (0×):** Electric
+
+As a dual **Bug / Ground**-type Pokémon, Nincada exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fighting**, **Poison**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Water**, **Ice**, and **Flying** attacks (2×), which cleanly exploit gaps in its defenses.

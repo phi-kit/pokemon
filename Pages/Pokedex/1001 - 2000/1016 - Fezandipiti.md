@@ -23,3 +23,14 @@ Adorned with lustrous, pheromone-laden plumes courtesy of Pecharunt's Binding Mo
 ### Natural Enemies
 
 Fezandipiti is a sworn foe of Ogerpon, having helped ambush the masked guardian to claim her treasured relics for its master. It also clashes with sharp-eyed Kitakami flyers like Mandibuzz, Noctowl, and Staraptor that resist its deceptive allure.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Fairy
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Dragon, Dark, Fairy
+- **Weaknesses (2×):** Ground, Psychic, Steel
+- **Resistances (0.5×):** Grass, Dark, Fairy
+- **Quad Resistances (0.25×):** Fighting, Bug
+- **Immunities (0×):** Dragon
+
+As a dual **Poison / Fairy**-type Pokémon, Fezandipiti exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting** and **Bug**, and 0.5× resistance against **Grass**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

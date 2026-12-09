@@ -23,3 +23,13 @@ Swinub roots happily through snowy spruce floors alongside Snover, Cubchoo, and 
 ### Natural Enemies
 
 Swinub's prized subterranean fungi bring it into sharp contention with Paras and Foongus guarding mossy roots. On open snowfields, hungry Sneasel, Houndour, and Glalie stalk its scent trails, forcing it to dash into dense brambles.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Poison, Ground, Flying, Rock, Dragon, Steel
+- **Weaknesses (2×):** Fire, Water, Grass, Fighting, Steel
+- **Resistances (0.5×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Ice / Ground**-type Pokémon, Swinub exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Ground**, **Flying**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fire**, **Water**, **Grass**, **Fighting**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

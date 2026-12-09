@@ -23,3 +23,14 @@ Shiinotic illuminates deep, humid thickets shared with ancient forest spirits li
 ### Natural Enemies
 
 Shiinotic wages fierce, silent turf wars with Parasect over prime mushroom-bearing trees, blanketing contested groves in clouds of competing spores. It also preys opportunistically on wandering forest Pokémon such as Rockruff, Pikipek, and Yungoos, lulling them to sleep before draining their vitality.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fairy
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Ground, Rock, Dragon, Dark
+- **Quad Weaknesses (4×):** Poison
+- **Weaknesses (2×):** Fire, Ice, Flying, Steel
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Grass / Fairy**-type Pokémon, Shiinotic exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).

@@ -23,3 +23,12 @@ Basking in dappled forest clearings to perform quiet photosynthesis, Leafeon pur
 ### Natural Enemies
 
 Flame-breathing Houndoom and steel-sheared Scizor pose severe dangers to Leafeon's leafy tail and ears, while diving Staraptor disrupt its sunlit naps whenever it ventures too close to forest edges.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Leafeon exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,12 @@ Radiating cozy warmth from its internal fire, Darumaka is warmly welcomed by chi
 ### Natural Enemies
 
 Darumaka's boisterous energy frequently sparks scuffles with territorial Sandile, Scraggy, and Dwebble across rocky badlands. Cold-hearted hunters like Sneasel and aggressive water-dwellers like Tympole also douse its spirits whenever their territories meet.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Darumaka exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

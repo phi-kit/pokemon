@@ -23,3 +23,12 @@ Shaped from crystallized dragon energy by Regigigas, Regidrago stands in ancient
 ### Natural Enemies
 
 Radiant sylvan guardians like Zacian, Xerneas, and Hatterene effortlessly nullify Regidrago's surging draconic breath. Frigid polar titans like Mamoswine and Alolan Ninetales also threaten to fracture its crystalline energy shell.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+
+As a pure **Dragon**-type Pokémon, Regidrago exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

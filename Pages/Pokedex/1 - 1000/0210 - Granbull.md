@@ -23,3 +23,13 @@ Surprisingly timid beneath its heavy jaws, Granbull prefers the calm company of 
 ### Natural Enemies
 
 When provoked by aggressive Ursaring, Primeape, or Houndoom encroaching on its territory, Granbull unleashes tremendous biting strength to drive them off. Rowdy Murkrow and Meowth that tease it from low fences also learn to scatter when its patience finally snaps.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Granbull exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

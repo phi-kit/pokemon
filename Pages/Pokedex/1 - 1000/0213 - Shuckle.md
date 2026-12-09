@@ -23,3 +23,12 @@ Tucked motionless beneath mossy boulders, Shuckle shares damp crevices with Para
 ### Natural Enemies
 
 The delicious berry juice brewing inside Shuckle's shell attracts persistent raids from Munchlax, Teddiursa, and Greedent attempting to shake it loose. Heavy-jawed predators like Tyrantrum and Aggron also try to crack its rock-hard shell, though few succeed.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Psychic, Bug, Dark
+- **Weaknesses (2×):** Water, Rock, Steel
+- **Resistances (0.5×):** Normal, Poison
+
+As a dual **Bug / Rock**-type Pokémon, Shuckle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

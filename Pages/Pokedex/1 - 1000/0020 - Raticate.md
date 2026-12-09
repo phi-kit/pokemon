@@ -27,3 +27,11 @@ Raticate often establishes its riverside and barn-side territories near Bibarel 
 ### Natural Enemies
 
 Raticate is fiercely hunted by Persian, Arbok, and Houndoom, all of which match its ferocity in close-quarters ambushes. Aerial predators like Pidgeot, Fearow, and Braviary also swoop down to carry off Raticate caught crossing open fields.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Raticate relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

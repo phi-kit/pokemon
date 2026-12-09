@@ -23,3 +23,14 @@ Soaring at Mach speeds to guard ancient monuments and distant skies, Golurk stan
 ### Natural Enemies
 
 Golurk unleashes devastating kinetic blasts to repel catastrophic intruders like Hydreigon, Tyranitar, and Krookodile whenever they threaten its ruins. Tunnel-wrecking Excadrill and mischievous Zoroark also provoke its unyielding defense.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Ghost
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Psychic, Rock, Ghost, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Ghost, Dark
+- **Resistances (0.5×):** Bug, Rock
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Normal, Electric, Fighting
+
+As a dual **Ground / Ghost**-type Pokémon, Golurk exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

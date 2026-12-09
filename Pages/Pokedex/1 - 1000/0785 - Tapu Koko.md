@@ -23,3 +23,13 @@ As the fickle guardian deity of Melemele Island, Tapu Koko cooperates closely wi
 ### Natural Enemies
 
 Tapu Koko fiercely intercepts extradimensional invaders such as Buzzwole, Pheromosa, Xurkitree, and Nihilego, striking like lightning to drive them back through Ultra Wormholes. It also stands among the frontline defenders opposing Necrozma whenever darkness threatens the islands.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Fairy
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Flying, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ground
+- **Resistances (0.5×):** Electric, Fighting, Flying, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Electric / Fairy**-type Pokémon, Tapu Koko exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Flying**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Electric**, **Fighting**, **Flying**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

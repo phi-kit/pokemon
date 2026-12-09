@@ -23,3 +23,12 @@ Golisopod patrols deep rocky trenches and sunken wrecks in solemn solitude, main
 ### Natural Enemies
 
 Golisopod engages in legendary, fiercely contested duels with Grapploct along rocky shorelines and shallow reefs, fighting until one withdraws to deeper waters. It also clashes brutally with apex marine bullies like Sharpedo, Gyarados, and Bruxish over prime coastal hunting ledges.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Psychic, Rock, Dark
+- **Weaknesses (2×):** Electric, Flying, Rock
+- **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
+
+As a dual **Bug / Water**-type Pokémon, Golisopod exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,13 @@ Groudon rests deep within subterranean magma chambers as the primordial shaper o
 ### Natural Enemies
 
 Groudon's eternal, cataclysmic feud with Kyogre threatens to tear the world apart whenever the two awaken, ending only when Rayquaza intervenes from the heavens to drive them back into dormancy. Ocean-borne guardians like Swampert and Milotic also dread the parching sunlight that precedes Groudon's rise.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Groudon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

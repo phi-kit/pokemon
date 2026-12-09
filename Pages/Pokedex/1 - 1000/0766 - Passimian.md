@@ -23,3 +23,12 @@ Passimian troops thrive in bustling jungle canopies alongside athletic, social p
 ### Natural Enemies
 
 Passimian troops harbor a fierce territorial feud with Oranguru, refusing to let the solitary sage command their forest trails. They also skirmish frequently with Crabrawler and Toucannon over the ripest highland berries, pelting rivals with coordinated volleys of hard fruit.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Passimian exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

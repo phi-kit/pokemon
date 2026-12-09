@@ -23,3 +23,13 @@ Jigglypuff wanders flower-filled meadows alongside Clefairy, Chansey, and Audino
 ### Natural Enemies
 
 Nocturnal hunters like Zubat, Murkrow, and Meowth frequently try to ambush Jigglypuff before it can draw breath to sing. Sound-resistant or earplugged rivals such as Whismur, Loudred, and Exploud also clash with Jigglypuff, refusing to fall asleep to its hypnotic tune.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Bug, Dark
+- **Immunities (0×):** Ghost, Dragon
+
+As a dual **Normal / Fairy**-type Pokémon, Jigglypuff exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ghost** and **Dragon** and 0.5× resistance against **Bug** and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

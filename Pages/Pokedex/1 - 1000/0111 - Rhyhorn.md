@@ -23,3 +23,15 @@ Charging blindly across rocky savannas, Rhyhorn travels alongside Tauros, Donpha
 ### Natural Enemies
 
 Rhyhorn routinely collides in stubborn territorial clashes with Nidorino, Machoke, and Nidoking over rocky hillside salt licks. River-dwelling Poliwhirl and Golduck, as well as vine-snaring Tangela, pose grave hazards whenever Rhyhorn charges near lush wetlands.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Ice, Poison, Flying, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Water, Grass
+- **Weaknesses (2×):** Ice, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Flying, Rock
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Ground / Rock**-type Pokémon, Rhyhorn exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).

@@ -27,3 +27,15 @@ Oricorio flits gracefully through flower meadows alongside gentle nectar-drinker
 ### Natural Enemies
 
 Oricorio's bright plumage and constant dancing attract keen-eyed predators such as Salandit, Talonflame, and Sneasel, forcing it to dart rapidly between dense hedges. Territorial meadow grazers like Tauros and Bouffalant also scatter its feeding grounds when stampeding through flowerbeds.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Bug, Steel
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Water, Electric
+- **Resistances (0.5×):** Fire, Fighting, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Fire / Flying**-type Pokémon, Oricorio exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).

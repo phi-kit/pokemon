@@ -23,3 +23,13 @@ Smoliv roots quietly in sun-drenched olive groves alongside Sunflora and Petilil
 ### Natural Enemies
 
 Startled easily by sudden shadows, Smoliv sprays bitter, astringent oil at Fletchling, Rookidee, and Skwovet that try to pluck the plump fruit from its crown. It also flees from Lechonk and Deerling browsing too enthusiastically through its terraced groves.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Normal
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Fighting, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Ghost
+
+As a dual **Grass / Normal**-type Pokémon, Smoliv exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Agile and endlessly curious, Chimchar often shares rocky cliffside foraging grou
 ### Natural Enemies
 
 Cliff-dwelling Gligar silently glide down to ambush Chimchar on narrow ledges, while sharp-eyed Spearow dive at it when its tail flame flickers low. Cold-taloned Sneasel also stalk Chimchar at dusk when the young climber extinguishes its fire to sleep.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Chimchar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

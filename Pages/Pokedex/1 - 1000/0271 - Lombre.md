@@ -23,3 +23,13 @@ Lombre comes alive at twilight along reedy riverbanks, sharing its playful, misc
 ### Natural Enemies
 
 Grumpy Crawdaunt and Golduck have no patience for Lombre's pranks, chasing the prankster out of their quiet pools whenever it tugs at submerged reeds or startles the local fish. Nocturnal Ariados and Seviper also lurk along the muddy shores waiting to ambush careless Lombre.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Grass
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ground, Rock
+- **Weaknesses (2×):** Poison, Flying, Bug
+- **Resistances (0.5×):** Ground, Steel
+- **Quad Resistances (0.25×):** Water
+
+As a dual **Water / Grass**-type Pokémon, Lombre exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Water** and 0.5× resistance against **Ground** and **Steel**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

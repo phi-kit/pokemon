@@ -27,3 +27,12 @@ Thriving in sprawling landfills and polluted waterways, Garbodor shares an uneas
 ### Natural Enemies
 
 Garbodor is actively preyed upon by voracious Muk, which devour its toxic bulk with gusto, while fastidious Cinccino and Simipour despise its filth and drive it from clean streams. Proud woodland guardians like Sawsbuck and Lilligant also flee or oppose its encroaching blight.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Garbodor exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

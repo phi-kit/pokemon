@@ -27,3 +27,14 @@ Lurking in deep mountain shadows and moonless valleys, Gengar occasionally share
 ### Natural Enemies
 
 Gengar locks into legendary nocturnal rivalries with Alakazam, Houndoom, and Clefable—the latter fiercely guarding its moonlit sanctuaries against Gengar's intrusions. Dark-aura predators like Tyranitar and Weavile also pose lethal threats to Gengar's spectral body.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Fairy
+- **Weaknesses (2×):** Ground, Psychic, Ghost, Dark
+- **Resistances (0.5×):** Grass, Fairy
+- **Quad Resistances (0.25×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Ghost / Poison**-type Pokémon, Gengar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Poison** and **Bug**, and 0.5× resistance against **Grass** and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

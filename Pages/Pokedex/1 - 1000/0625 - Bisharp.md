@@ -23,3 +23,14 @@ Commanding its blade-wielding retainers with ruthless tactical precision, Bishar
 ### Natural Enemies
 
 Bisharp wages bitter, storied turf wars against Fraxure and Haxorus over riverbeds rich in sharpening stones, with neither side yielding an inch. Honorable duelists like Samurott, Escavalier, Gallade, and Mienshao also fiercely oppose its merciless hunting tactics.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Psychic, Rock, Ghost, Fairy
+- **Quad Weaknesses (4×):** Fighting
+- **Weaknesses (2×):** Fire, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Ghost, Dragon, Dark, Steel
+- **Immunities (0×):** Poison, Psychic
+
+As a dual **Dark / Steel**-type Pokémon, Bisharp exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Psychic** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Ghost**, **Dragon**, **Dark**, and **Steel**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire** and **Ground** threats (2×).

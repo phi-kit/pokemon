@@ -27,3 +27,12 @@ Bound in a lifelong mutualistic partnership with the Shellder clamped to its tai
 ### Natural Enemies
 
 Slowbro must defend its shoreline territory against aggressive aquatic raiders like Sharpedo, Gyarados, and Kingler. Electric beach-prowlers such as Electabuzz and Raichu, as well as shadowy Gengar, pose serious threats to its deliberate pace.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Fighting, Poison, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass, Bug, Ghost, Dark
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
+
+As a dual **Water / Psychic**-type Pokémon, Slowbro exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

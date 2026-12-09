@@ -23,3 +23,14 @@ Blind and navigating entirely by biting its surroundings, Deino rarely forms gen
 ### Natural Enemies
 
 Deino's reckless biting quickly provokes fierce retaliation from territorial cave dwellers like Drilbur, Boldore, and Pawniard. Swooping mountain raptors such as Rufflet and Vullaby also harass it whenever it wanders out of dark caverns.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Dragon
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Ice, Fighting, Bug, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Dragon**-type Pokémon, Deino exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).

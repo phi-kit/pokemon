@@ -23,3 +23,12 @@ Chikorita basks in sunlit clearings alongside Sunflora and Hoppip, sharing warm 
 ### Natural Enemies
 
 The fragrant leaf atop Chikorita's head makes it a frequent target for hungry Pidgeotto and Spearow swooping over open grasslands. It also steers clear of Venonat and Paras, whose acidic spores and nibbling mandibles can quickly damage its tender foliage.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Chikorita exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Curious and social, Meltan gathers in cheerful clusters alongside fellow metal-f
 ### Natural Enemies
 
 Meltan's liquid-metal body makes it a tempting target for greedy scavengers and metal-hunters like Tinkaton, Sableye, and Durant. Scorching fire predators such as Heatmor, Magmar, and Salandit also force Meltan colonies to scatter before their molten frames overheat.
+
+## Typing & Type Matchups
+
+- **Type:** Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Psychic, Bug, Rock, Dragon, Steel, Fairy
+- **Immunities (0×):** Poison
+
+As a pure **Steel**-type Pokémon, Meltan exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

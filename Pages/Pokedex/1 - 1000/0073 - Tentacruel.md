@@ -23,3 +23,12 @@ Commanding deep ocean reefs and nocturnal currents, Tentacruel occasionally shar
 ### Natural Enemies
 
 Tentacruel engages in brutal undersea clashes with Gyarados, Sharpedo, and Wailord over prime pelagic migration corridors. Electric ocean predators like Lanturn and Zapdos, as well as psychic marine rivals like Starmie, pose lethal threats to its sprawling tentacles.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Poison
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Electric, Ground, Psychic
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
+
+As a dual **Water / Poison**-type Pokémon, Tentacruel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

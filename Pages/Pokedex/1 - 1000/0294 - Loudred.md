@@ -23,3 +23,11 @@ Loudred stakes out echoing canyon ledges where Noibat and Chatot occasionally ga
 ### Natural Enemies
 
 Heavyweight cave dwellers like Hariyama and Graveler despise Loudred's deafening bellows, charging straight through the shockwaves to silence the noisy intruder. Territorial Golbat colonies also swarm Loudred when its shouting disrupts their daytime roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Loudred relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

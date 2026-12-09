@@ -27,3 +27,11 @@ Linoone shares open meadows with Furret and Dodrio, relying on their heightened 
 ### Natural Enemies
 
 Agile predators like Manectric and Liepard exploit Linoone's inability to turn sharply at full speed, cutting off its straight-line escape routes across the plains. Territorial Zangoose and Arbok also clash with Linoone whenever it barrels blindly into their hunting thickets.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Linoone relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

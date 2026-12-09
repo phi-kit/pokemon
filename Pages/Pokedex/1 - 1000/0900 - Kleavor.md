@@ -23,3 +23,12 @@ Kleavor shares rugged, timber-lined foothills with sturdy rock-armored neighbors
 ### Natural Enemies
 
 Kleavor regularly collides with heavy wetland and mountain rivals like Ursaluna, Empoleon, and Aggron, whose crushing blows can chip its prized stone axes. Fierce aquatic predators like Basculegion and Drednaw also drive it back from river crossings.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Psychic, Bug, Dark
+- **Weaknesses (2×):** Water, Rock, Steel
+- **Resistances (0.5×):** Normal, Poison
+
+As a dual **Bug / Rock**-type Pokémon, Kleavor exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

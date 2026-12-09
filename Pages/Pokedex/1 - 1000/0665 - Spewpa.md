@@ -23,3 +23,12 @@ Tucked deep within hollow logs and thorny brambles, Spewpa endures its dormant s
 ### Natural Enemies
 
 Hungry raptors and forest birds including Fletchinder, Pidgeotto, and Murkrow repeatedly peck at Spewpa, though its bristling, steel-hard fur often blunts their beaks. Persistent predators like Houndour and Heracross still try to pry it from its hiding spots.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Spewpa exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

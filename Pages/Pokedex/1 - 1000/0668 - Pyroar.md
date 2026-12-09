@@ -27,3 +27,13 @@ Pyroar prides rule sun-drenched grasslands in mutual tolerance with Torkoal and 
 ### Natural Enemies
 
 Pyroar hunts swift savanna herbivores such as Gogoat, Sawsbuck, and Girafarig, while locking horns with rival apex predators like Luxray, Houndoom, and Arcanine. Along watering holes, Hippowdon and Krookodile fiercely contest its dominance.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Normal
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Fighting, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+- **Immunities (0×):** Ghost
+
+As a dual **Fire / Normal**-type Pokémon, Pyroar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

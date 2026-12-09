@@ -27,3 +27,13 @@ Revered as the emissary of the moon, Lunala glides silently alongside Alola's gu
 ### Natural Enemies
 
 Lunala is locked in an ancient, desperate conflict with Necrozma, which stalks it across dimensions to devour its lunar radiance. It also battles invasive Ultra Beasts like Nihilego, Pheromosa, and Guzzlord whenever their rifts fracture the night sky.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Ghost
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Psychic, Ghost
+- **Quad Weaknesses (4×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Psychic
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Psychic / Ghost**-type Pokémon, Lunala exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Psychic**. Its primary defensive hazard is a glaring 4× weakness to **Ghost** and **Dark** attacks, which can overwhelm it rapidly if left unchecked.

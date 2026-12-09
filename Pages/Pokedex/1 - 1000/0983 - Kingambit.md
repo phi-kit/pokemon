@@ -23,3 +23,14 @@ Ruling vast armored legions with iron authority, Kingambit commands grudging res
 ### Natural Enemies
 
 Kingambit wages relentless turf wars against Tinkaton, whose giant hammer threatens to shatter its prized steel crest, as well as against rival commanders like Gallade, Lucario, and Corviknight. It also crushes unruly challengers such as Tyranitar and Hydreigon that refuse to bow.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Psychic, Rock, Ghost, Fairy
+- **Quad Weaknesses (4×):** Fighting
+- **Weaknesses (2×):** Fire, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Ghost, Dragon, Dark, Steel
+- **Immunities (0×):** Poison, Psychic
+
+As a dual **Dark / Steel**-type Pokémon, Kingambit exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Psychic** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Ghost**, **Dragon**, **Dark**, and **Steel**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire** and **Ground** threats (2×).

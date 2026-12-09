@@ -23,3 +23,13 @@ Silicobra shares arid dune slopes with Hippopotas and Trapinch, digging quiet sa
 ### Natural Enemies
 
 Soaring desert raptors like Braviary and Mandibuzz constantly scan the dunes for half-buried Silicobra, forcing it to fire blinding jets of grit from its nostrils. Aggressive Krokorok also dig up its hiding spots in search of an easy meal.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Silicobra exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

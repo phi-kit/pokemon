@@ -23,3 +23,12 @@ Naclstack patrols arid mesas alongside Lycanroc and Carkol, sharing rocky outcro
 ### Natural Enemies
 
 Naclstack hunts smaller prey like Sandshrew and Bramblin by spraying compressed pellets of salt that dehydrate them in moments. In turn, it faces fierce opposition from Excadrill, Hariyama, and Donphan, which can shatter its dense cubic hide.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Naclstack exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

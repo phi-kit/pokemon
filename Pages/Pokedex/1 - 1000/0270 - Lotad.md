@@ -23,3 +23,13 @@ Lotad acts as a living ferry across tranquil ponds, willingly carrying small lan
 ### Natural Enemies
 
 Snap-jawed Carvanha and Corphish nip at Lotad's dangling feet from beneath the murky surface, forcing the pond dweller to scramble onto the bank. Overhead, Pelipper and Cramorant occasionally mistake floating Lotad for easy prey before spitting out its tough leaf.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Grass
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ground, Rock
+- **Weaknesses (2×):** Poison, Flying, Bug
+- **Resistances (0.5×):** Ground, Steel
+- **Quad Resistances (0.25×):** Water
+
+As a dual **Water / Grass**-type Pokémon, Lotad exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Water** and 0.5× resistance against **Ground** and **Steel**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

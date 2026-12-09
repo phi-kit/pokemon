@@ -27,3 +27,11 @@ Maushold maintains sprawling multi-chambered nests that occasionally shelter wan
 ### Natural Enemies
 
 When predators like Mabosstiff, Houndoom, or Honchkrow threaten its young, Maushold abandons all timidity and swarms them with relentless coordinated bites. It also fiercely expels Sableye and Sneasel caught trying to pilfer shiny trinkets from its nursery chambers.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Maushold relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

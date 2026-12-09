@@ -23,3 +23,12 @@ Known for rescuing struggling swimmers with its buoyant neck sac, Floatzel patro
 ### Natural Enemies
 
 Rampaging Gyarados contest Floatzel's control over broad waterways, while towering Electivire make river crossings perilous during storms. Venomous Drapion also ambush Floatzel along swampy deltas.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Floatzel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

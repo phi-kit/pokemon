@@ -23,3 +23,14 @@ Patrolling misty swamps with lethal venom dripping from its knuckle claws, Toxic
 ### Natural Enemies
 
 Sharp-eyed aerial hunters like Gliscor and Staraptor strike at Toxicroak from beyond the reach of its poisoned fists, while calculating Alakazam outmaneuver its sudden wetland ambushes.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Rock, Dark, Steel, Fairy
+- **Quad Weaknesses (4×):** Psychic
+- **Weaknesses (2×):** Ground, Flying
+- **Resistances (0.5×):** Grass, Fighting, Poison, Rock, Dark
+- **Quad Resistances (0.25×):** Bug
+
+As a dual **Poison / Fighting**-type Pokémon, Toxicroak exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Rock**, and **Dark**. However, it is severely vulnerable to **Psychic** attacks (4×) and must also watch out for **Ground** and **Flying** threats (2×).

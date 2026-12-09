@@ -23,3 +23,14 @@ Morelull drifts along damp forest floors at night beside fellow fungal and noctu
 ### Natural Enemies
 
 Morelull must constantly relocate to avoid aggressive predators like Yungoos, Salandit, and Ariados that track its glowing cap through the dark. When threatened, it bursts into blinding flashes to disorient hunters such as Murkrow and Paras before scuttling to fresh roots.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fairy
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Ground, Rock, Dragon, Dark
+- **Quad Weaknesses (4×):** Poison
+- **Weaknesses (2×):** Fire, Ice, Flying, Steel
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Grass / Fairy**-type Pokémon, Morelull exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).

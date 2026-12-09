@@ -23,3 +23,12 @@ Guided by a strict code of honor, Armarouge stands shoulder to shoulder with Gal
 ### Natural Enemies
 
 Armarouge is locked in an eternal, bitter rivalry with Ceruledge, clashing whenever its honorable blaze meets the vengeful resentment of spectral blades. It also confronts merciless predators such as Houndoom, Spiritomb, and Hydreigon whenever they prey upon the weak.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Psychic
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Poison, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock, Ghost, Dark
+- **Resistances (0.5×):** Fire, Grass, Ice, Fighting, Psychic, Steel, Fairy
+
+As a dual **Fire / Psychic**-type Pokémon, Armarouge exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Poison**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Fighting**, **Psychic**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

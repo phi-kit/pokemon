@@ -23,3 +23,11 @@ Standing upright with glowing stripes through the night, Watchog forms an effect
 ### Natural Enemies
 
 Watchog's bright warning patterns regularly draw the ire of nocturnal hunters like Liepard and Zoroark, which resent having their ambushes spoiled. Aggressive urban scavengers such as Scrafty and Garbodor also clash with it when encroaching on its meticulously patrolled burrows.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Watchog relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Drifting silently through dark coastal depths, Frillish shares cold, shadowy cur
 ### Natural Enemies
 
 Frillish clashes with vigilant coastal protectors like Alomomola, Dewott, and Tirtouga that rescue prey from its paralyzing veils. Aggressive ocean hunters such as Carvanha and Eelektrik also tear through its shadowy hunting grounds.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ghost
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Electric, Grass, Ghost, Dark
+- **Resistances (0.5×):** Fire, Water, Ice, Poison, Bug, Steel
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Water / Ghost**-type Pokémon, Frillish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Poison**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

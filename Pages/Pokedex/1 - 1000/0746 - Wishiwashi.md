@@ -27,3 +27,12 @@ In its lone state, Wishiwashi shelters among dense reefs beside peaceful swimmer
 ### Natural Enemies
 
 Solitary Wishiwashi are relentlessly hunted by Wingull, Pelipper, and Carvanha, which snap them up near the surface before they can signal for help. Yet once schooled together, Wishiwashi turns the tables on apex sea predators like Gyarados, Sharpedo, and Toxapex, driving even the fiercest ocean terrors into retreat.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Wishiwashi exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ A powerhouse of both river and ocean currents, Poliwrath occasionally shares coa
 ### Natural Enemies
 
 Poliwrath engages in fierce aquatic brawls with Gyarados, Feraligatr, and Kingler over prime coastal fishing territories. High-voltage predators like Electabuzz and Zapdos, along with psychic masters such as Alakazam, are among its most dangerous natural foes.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Fire, Ice, Ground, Rock, Dark, Steel
+- **Weaknesses (2×):** Electric, Grass, Flying, Psychic, Fairy
+- **Resistances (0.5×):** Fire, Water, Ice, Bug, Rock, Dark, Steel
+
+As a dual **Water / Fighting**-type Pokémon, Poliwrath exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

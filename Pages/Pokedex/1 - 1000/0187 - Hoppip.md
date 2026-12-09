@@ -23,3 +23,15 @@ Light as a dandelion seed, Hoppip drifts on gentle spring breezes alongside Cott
 ### Natural Enemies
 
 Sudden gales whipped up by Pidgeotto and Swellow scatter Hoppip colonies miles from their home valleys. Hungry Starly, Spearow, and Spinarak also pluck low-drifting individuals out of the air before they can catch a rising current.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Fire, Poison, Flying, Rock
+- **Resistances (0.5×):** Water, Fighting
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Grass / Flying**-type Pokémon, Hoppip exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).

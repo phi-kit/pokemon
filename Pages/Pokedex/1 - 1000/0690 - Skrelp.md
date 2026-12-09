@@ -23,3 +23,12 @@ Skrelp drifts motionless among tangled kelp beds alongside Mareanie, Qwilfish, a
 ### Natural Enemies
 
 Keen-eyed predators like Clauncher, Pelipper, and Sharpedo probe kelp forests to flush Skrelp from its disguise. Territorial reef hunters such as Lanturn and Tentacruel also drive it out of shallow tide pools.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Electric, Ground, Psychic
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
+
+As a dual **Poison / Water**-type Pokémon, Skrelp exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

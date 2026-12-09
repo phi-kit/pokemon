@@ -27,3 +27,15 @@ Blending effortlessly into mountain scree, Geodude shares rocky hillsides with R
 ### Natural Enemies
 
 Because Geodude often looks like an ordinary boulder, territorial Rhyhorn and Donphan frequently ram it aside without hesitation. Water-wielding canyon dwellers like Poliwhirl and Golduck, along with grass-rooted Bellsprout, easily erode its rocky hide.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Ice, Poison, Flying, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Water, Grass
+- **Weaknesses (2×):** Ice, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Flying, Rock
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Rock / Ground**-type Pokémon, Geodude exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).

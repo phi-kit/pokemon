@@ -27,3 +27,12 @@ Exuding a calming floral fragrance that soothes weary minds, Lilligant flourishe
 ### Natural Enemies
 
 Lilligant must guard its prized blossom from jealous or destructive woodland threats like Scolipede, Liepard, and Mandibuzz. Intense heat from roaming Darmanitan or Volcarona can wilt its delicate petals, forcing it to seek cool, shaded sanctuaries.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Lilligant exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

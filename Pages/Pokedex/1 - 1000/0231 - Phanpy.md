@@ -23,3 +23,13 @@ Energetic Phanpy gathers along sandy riverbanks at dawn with Mudbray, Cubone, an
 ### Natural Enemies
 
 Despite its surprising strength, young Phanpy must stay alert for Ekans, Houndour, and Gligar prowling dry canyon slopes. Along wide rivers, aggressive Croconaw and Krokorok also snap at unwary juveniles that linger too long in the shallows.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Phanpy exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

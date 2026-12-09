@@ -27,3 +27,13 @@ Cunning and strategic, Tatsugiri forms a legendary partnership with Dondozo, com
 ### Natural Enemies
 
 Tatsugiri plays dead near the waterline to lure in greedy avian hunters like Kilowattrel, Bombirdier, and Pelipper, ambushing them with its giant partner the instant they strike. It also outwits sneaky predators such as Veluza and Weavile that try to catch it stranded on shore.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock, Dragon
+- **Weaknesses (2×):** Dragon, Fairy
+- **Resistances (0.5×):** Steel
+- **Quad Resistances (0.25×):** Fire, Water
+
+As a dual **Dragon / Water**-type Pokémon, Tatsugiri exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

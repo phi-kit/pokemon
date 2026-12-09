@@ -23,3 +23,13 @@ Azumarill uses its acute hearing to detect distant currents and submerged threat
 ### Natural Enemies
 
 In deep lakes and broad rivers, Azumarill clashes fiercely with Feraligatr, Sharpedo, and Gyarados to defend its sheltered coves. Along marshy edges, electric hunters such as Jolteon and Luxray also pose a sharp hazard.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Fairy
+- **Strong Against (Offensive STAB 2×):** Fire, Fighting, Ground, Rock, Dragon, Dark
+- **Weaknesses (2×):** Electric, Grass, Poison
+- **Resistances (0.5×):** Fire, Water, Ice, Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Water / Fairy**-type Pokémon, Azumarill exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Poison** attacks (2×), which cleanly exploit gaps in its defenses.

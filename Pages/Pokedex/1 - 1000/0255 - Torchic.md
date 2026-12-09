@@ -23,3 +23,12 @@ Torchic huddles closely with gentle pasture dwellers like Mareep and Skitty duri
 ### Natural Enemies
 
 Sly Poochyena and Zigzagoon stalk stray Torchic whenever they wander too far from cover, hoping to startle the chick before it can unleash a burst of sparks. Overhead, sharp-eyed Wingull and Murkrow watch for lone hatchlings crossing open meadows.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Torchic exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

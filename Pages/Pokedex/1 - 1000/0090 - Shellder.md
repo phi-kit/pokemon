@@ -23,3 +23,12 @@ Shellder is famously linked in a symbiotic bond with Slowpoke, clinging tightly 
 ### Natural Enemies
 
 Despite its diamond-hard bivalve shell, Shellder is pried open by powerful coastal predators such as Kingler, Pelipper, and Sharpedo. Voltage-wielding Lanturn and shoreline Electabuzz also easily stun Shellder when its shell parts to jet through the water.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Shellder exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

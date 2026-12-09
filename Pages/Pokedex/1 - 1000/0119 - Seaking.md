@@ -23,3 +23,12 @@ Leaping boldly up roaring waterfalls each autumn, Seaking shares brisk mountain 
 ### Natural Enemies
 
 Seaking fiercely rams invasive aquatic rivals such as Gyarados, Poliwrath, and Golduck that attempt to raid its spawning rapids. Swooping raptors like Braviary and Pidgeot, along with shoreline Electabuzz, routinely hunt Seaking during its upstream migrations.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Seaking exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

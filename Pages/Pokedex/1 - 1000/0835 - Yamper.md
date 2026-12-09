@@ -23,3 +23,12 @@ Yamper is a natural guardian to Wooloo and Mareep, bounding tirelessly around gr
 ### Natural Enemies
 
 Sly Nickit and Purrloin are Yamper's chief rivals around pastures and barnyards, darting through hedgerows to bait the puppy into frantic chases. Aggressive Skwovet also drop acorns from overhanging boughs whenever it barks beneath their trees.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Yamper exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

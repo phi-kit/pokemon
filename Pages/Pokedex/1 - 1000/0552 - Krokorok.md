@@ -23,3 +23,13 @@ Hunting in small desert groups beneath moonlit skies, Krokorok occasionally bene
 ### Natural Enemies
 
 Krokorok regularly battles territorial rivals such as Crustle, Scrafty, and Darmanitan for control of shaded canyon passes. Alert guardians like Herdier and Sigilyph also drive its hunting packs away from ancient ruins and oasis edges.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Dark
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Psychic, Rock, Ghost, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Fighting, Bug, Fairy
+- **Resistances (0.5×):** Poison, Rock, Ghost, Dark
+- **Immunities (0×):** Electric, Psychic
+
+As a dual **Ground / Dark**-type Pokémon, Krokorok exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Psychic** and 0.5× resistance against **Poison**, **Rock**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

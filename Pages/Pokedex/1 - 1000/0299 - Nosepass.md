@@ -23,3 +23,12 @@ Nosepass anchors itself magnetically along iron-rich cliff faces beside Magnemit
 ### Natural Enemies
 
 Territorial Graveler and Excadrill frequently collide with Nosepass while tunneling through magnetic veins, trying to pry the stubborn monolith loose from the rock. Heavyweight brawlers like Hariyama and Machoke also test their strength by attempting to budge it from its northern alignment.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Nosepass exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

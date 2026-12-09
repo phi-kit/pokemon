@@ -23,3 +23,13 @@ Hakamo-o echoes war cries through echoing gorges alongside dedicated martial Pok
 ### Natural Enemies
 
 Hakamo-o aggressively tests its shedding scales against formidable predators like Gabite, Flygon, and Salamence, seeking ever tougher adversaries to temper its body. It remains fiercely wary of nimble fairy-aligned foes like Gardevoir and Togekiss that outmaneuver its heavy strikes.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dragon, Dark, Steel
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Ice, Flying, Psychic, Dragon
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Bug, Rock, Dark
+
+As a dual **Dragon / Fighting**-type Pokémon, Hakamo-o exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Bug**, **Rock**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Flying**, **Psychic**, and **Dragon** threats (2×).

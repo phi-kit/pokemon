@@ -27,3 +27,14 @@ Camerupt inhabits scorching volcanic calderas alongside Magcargo and Torkoal, cr
 ### Natural Enemies
 
 Sea-dwelling titans like Swampert, Gyarados, and Milotic represent Camerupt's greatest natural hazards, capable of quenching its erupting humps in clouds of scalding steam. Territorial Tyranitar and Rhydon also clash violently with Camerupt over prime caldera grazing grounds.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Ice, Poison, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Water
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Fire, Poison, Bug, Steel, Fairy
+- **Immunities (0×):** Electric
+
+As a dual **Fire / Ground**-type Pokémon, Camerupt exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Ice**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Water** attacks (4×) and must also watch out for **Ground** threats (2×).

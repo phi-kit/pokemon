@@ -23,3 +23,12 @@ Gulpin oozes slowly along compost-rich forest edges and mossy trails alongside G
 ### Natural Enemies
 
 Fastidious Psychic guardians like Kirlia and Chimecho recoil from Gulpin's pungent digestive gases, driving it away from pristine glades with sharp bursts of energy. Aggressive Zangoose and Linoone also bat Gulpin aside whenever it tries to swallow their cached berries whole.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Gulpin exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

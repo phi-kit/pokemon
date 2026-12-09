@@ -23,3 +23,13 @@ Ludicolo's infectious joy draws festive gatherings along lush riverbanks, where 
 ### Natural Enemies
 
 Solemn, territorial Shiftry and Cacturne are irritated by Ludicolo's boisterous energy, unleashing biting winds or thorny volleys to drive the dancing giant from their silent woods. Aggressive Gyarados patrolling storm-swollen rivers also disrupt its lakeside revelry.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Grass
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ground, Rock
+- **Weaknesses (2×):** Poison, Flying, Bug
+- **Resistances (0.5×):** Ground, Steel
+- **Quad Resistances (0.25×):** Water
+
+As a dual **Water / Grass**-type Pokémon, Ludicolo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Water** and 0.5× resistance against **Ground** and **Steel**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

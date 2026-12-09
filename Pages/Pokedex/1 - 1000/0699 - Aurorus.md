@@ -23,3 +23,13 @@ Aurorus moves serenely across glacial tundras in the company of Lapras, Abomasno
 ### Natural Enemies
 
 Tyrantrum remains Aurorus's fiercest ancient predator, charging relentlessly through snowdrifts to shatter its icy defenses. Steel-armored rivals like Aggron and Metagross, as well as powerhouse brawlers like Machamp and Beartic, also pose grave threats across alpine passes.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Ice
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Ground, Flying, Bug, Dragon
+- **Quad Weaknesses (4×):** Fighting, Steel
+- **Weaknesses (2×):** Water, Grass, Ground, Rock
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+
+As a dual **Rock / Ice**-type Pokémon, Aurorus exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Ground**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Fighting** and **Steel** attacks (4×) and must also watch out for **Water**, **Grass**, **Ground**, and **Rock** threats (2×).

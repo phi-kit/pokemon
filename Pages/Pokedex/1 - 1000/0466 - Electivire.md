@@ -23,3 +23,12 @@ Crackling with enough raw voltage to illuminate entire valleys, Electivire thriv
 ### Natural Enemies
 
 Electivire shares a fierce, elemental rivalry with Magmortar wherever volcanic peaks meet stormy ridges. Massive earth-armored titans like Rhyperior and Hippowdon also thwart its ferocious charges by grounding its twin-tail discharges.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Electivire exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

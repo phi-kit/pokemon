@@ -27,3 +27,11 @@ Aloof and calculating, Persian rarely keeps true companions, though it occasiona
 ### Natural Enemies
 
 Persian engages in vicious, high-stakes turf wars with Arcanine, Houndoom, and Primeape over woodland borders and hillside dens. Armored brawlers like Machoke and Rhydon also refuse to yield to Persian's stealthy strikes.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Persian relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

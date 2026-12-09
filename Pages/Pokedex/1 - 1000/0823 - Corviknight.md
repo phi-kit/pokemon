@@ -27,3 +27,14 @@ Corviknight maintains a dignified coexistence with noble sky-dwellers like Bravi
 ### Natural Enemies
 
 Tinkaton is Corviknight's most notorious bane, hurling heavy forged boulders skyward to knock it from the air wherever their ranges overlap. It also battles Skarmory for aerial supremacy over Galar's peaks and gives wide berth to voltage-crackling Toxtricity and Magnezone.
+
+## Typing & Type Matchups
+
+- **Type:** Flying / Steel
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Bug, Rock, Fairy
+- **Weaknesses (2×):** Fire, Electric
+- **Resistances (0.5×):** Normal, Flying, Psychic, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass, Bug
+- **Immunities (0×):** Poison, Ground
+
+As a dual **Flying / Steel**-type Pokémon, Corviknight exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Electric** attacks (2×), which cleanly exploit gaps in its defenses.

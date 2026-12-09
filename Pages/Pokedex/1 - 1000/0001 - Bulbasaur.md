@@ -23,3 +23,13 @@ In sunlit forest clearings, Bulbasaur often rests alongside Oddish and Sunflora,
 ### Natural Enemies
 
 Because Bulbasaur spends long stretches motionless in open sunlight, it is frequently targeted by swooping avian predators such as Pidgeotto and Spearow. Invasive brush-burners like Houndour and foraging Ekans also pose constant threats to its sheltered meadow habitats.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Poison
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ice, Flying, Psychic
+- **Resistances (0.5×):** Water, Electric, Fighting, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Grass / Poison**-type Pokémon, Bulbasaur exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

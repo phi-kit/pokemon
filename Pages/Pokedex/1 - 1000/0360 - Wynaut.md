@@ -23,3 +23,12 @@ Wynaut bounds playfully through sunlit orchards alongside Togepi, Pichu, and Ski
 ### Natural Enemies
 
 Cunning orchard raiders like Poochyena, Sableye, and Murkrow frequently try to snatch ripe berries away from Wynaut, though its sudden, stubborn counter-shoves often send bullies tumbling backward. Hungry Ariados lurking in the fruit trees also ambush solitary Wynaut at dusk.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Wynaut exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

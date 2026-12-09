@@ -23,3 +23,13 @@ Empowered with keen psychic cunning by Pecharunt's Binding Mochi, Munkidori sche
 ### Natural Enemies
 
 Munkidori harbors a venomous grudge against Ogerpon, relentlessly hurling psychic insults and toxic blasts from afar whenever she confronts the trio. It also torments peaceful Kitakami residents like Politoed, Yanmega, and Noctowl.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Psychic
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Poison, Fairy
+- **Weaknesses (2×):** Ground, Ghost, Dark
+- **Resistances (0.5×):** Grass, Poison, Fairy
+- **Quad Resistances (0.25×):** Fighting
+
+As a dual **Poison / Psychic**-type Pokémon, Munkidori exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Fighting** and 0.5× resistance against **Grass**, **Poison**, and **Fairy**. On the downside, it must stay cautious against **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

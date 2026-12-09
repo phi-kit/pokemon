@@ -23,3 +23,14 @@ In deep, secluded marine trenches where ancient currents still stir, Omanyte dri
 ### Natural Enemies
 
 Omanyte faces fierce predation from ancient rival Kabuto and modern reef-crackers like Kingler and Sharpedo that crush its spiral shell. Electric deep-sea hunters such as Lanturn and heavy aquatic predators like Carracosta also hunt Omanyte along rocky shelves.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Water**-type Pokémon, Omanyte exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

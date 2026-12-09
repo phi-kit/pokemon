@@ -27,3 +27,12 @@ Lycanroc hunts and patrols rugged ridges alongside similarly disciplined canyon 
 ### Natural Enemies
 
 Lycanroc engages in fierce territorial duels with rival apex hunters like Krookodile, Houndoom, and Mightyena across sun-baked mesas and moonlit crags. Its midnight-prowling kin also provoke relentless brawls with powerhouse fighters such as Incineroar and Pangoro just for the thrill of combat.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Lycanroc exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

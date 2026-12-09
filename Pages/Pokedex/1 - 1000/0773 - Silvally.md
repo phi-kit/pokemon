@@ -27,3 +27,11 @@ Freed from its mask, Silvally stands as a resolute ally to Alola's guardians suc
 ### Natural Enemies
 
 Engineered specifically as a beast-slaying guardian, Silvally fiercely confronts invading Ultra Beasts including Nihilego, Buzzwole, Pheromosa, Kartana, and Guzzlord. It also stands unyielding against Necrozma whenever the light-starved titan tears open rifts above the islands.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Silvally relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

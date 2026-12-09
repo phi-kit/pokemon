@@ -23,3 +23,12 @@ Solrock hovers silently over sun-scorched craters alongside its twin celestial s
 ### Natural Enemies
 
 Riverine marauders like Crawdaunt and Golduck disrupt Solrock's sun-baked sanctuaries near oasis canyons, cooling its radiant stone core. Territorial Krookodile and Tyranitar also hurl boulders at hovering Solrock whenever its blinding solar flashes disturb their dens.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Fighting, Poison, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Ground, Bug, Ghost, Dark, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying, Psychic
+
+As a dual **Rock / Psychic**-type Pokémon, Solrock exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Psychic**. On the downside, it must stay cautious against **Water**, **Grass**, **Ground**, **Bug**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

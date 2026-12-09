@@ -23,3 +23,12 @@ Wiglett pokes cautiously from warm Paldean beach sands alongside Sandygast, Pyuk
 ### Natural Enemies
 
 Capable of detecting the scent of a Veluza from twenty meters away, Wiglett instantly retracts deep beneath the sand whenever that razor-fast hunter cruises the shoreline. It also hides swiftly from Wingull, Pelipper, and Wattrel patrolling low over exposed sandbars.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Wiglett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Surskit glides across glassy forest ponds alongside Lotad and Poliwag, sharing t
 ### Natural Enemies
 
 Swellow and Wingull swoop low over the surface to snatch Surskit before it can dart into the overhanging sedge. Below the waterline, hungry Barboach and Froakie track the tiny ripples of its feet and strike from underneath.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ground, Psychic, Rock, Dark
+- **Weaknesses (2×):** Electric, Flying, Rock
+- **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
+
+As a dual **Bug / Water**-type Pokémon, Surskit exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

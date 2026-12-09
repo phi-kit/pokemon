@@ -23,3 +23,12 @@ Grookey thrives alongside pollen-scattering flora dwellers such as Gossifleur an
 ### Natural Enemies
 
 Careless ember-scatterers like Salandit and Sizzlipede are fierce nuisances to Grookey, as their sparks threaten the mossy groves it works to revitalize. Overhead, sharp-eyed Rookidee frequently swoop down to snatch the smooth drumming twigs it prizes.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Grookey exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

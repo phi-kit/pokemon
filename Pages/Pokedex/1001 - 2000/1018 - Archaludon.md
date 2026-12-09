@@ -23,3 +23,14 @@ Towering over rocky gorges like a living suspension bridge, Archaludon stands in
 ### Natural Enemies
 
 Archaludon locks into colossal mountain rivalries with Tyranitar and Baxcalibur, bracing its bridge-like frame to unleash blinding beams of gathered electricity. It also repels aggressive canyon titans such as Garchomp and Excadrill.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Dragon
+- **Strong Against (Offensive STAB 2×):** Ice, Rock, Dragon, Fairy
+- **Weaknesses (2×):** Fighting, Ground
+- **Resistances (0.5×):** Normal, Water, Electric, Flying, Psychic, Bug, Rock, Steel
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Dragon**-type Pokémon, Archaludon exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, **Dragon**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Flying**, **Psychic**, **Bug**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

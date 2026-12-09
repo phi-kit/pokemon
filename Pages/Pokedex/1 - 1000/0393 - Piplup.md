@@ -23,3 +23,12 @@ Though notoriously proud, Piplup shares frigid coastal rookeries with playful Sp
 ### Natural Enemies
 
 Predatory Sharpedo patrol the deeper coves where Piplup dives, forcing the small swimmer onto jagged ice floes for safety. Territorial Walrein and wandering Glalie also drive young Piplup away from prime resting beaches.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Piplup exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

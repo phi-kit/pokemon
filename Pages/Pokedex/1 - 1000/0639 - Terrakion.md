@@ -23,3 +23,12 @@ Wielding mountain-shattering strength solely to shield the vulnerable, Terrakion
 ### Natural Enemies
 
 Terrakion charges headlong into battle against relentless destroyers like Kyurem, Hydreigon, and Tyranitar whenever they threaten wild sanctuaries. Destructive tempest spirits such as Tornadus and Thundurus also provoke its earth-splitting fury.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Fire, Ice, Flying, Bug, Rock, Dark, Steel
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Psychic, Steel, Fairy
+- **Resistances (0.5×):** Normal, Fire, Poison, Bug, Rock, Dark
+
+As a dual **Rock / Fighting**-type Pokémon, Terrakion exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, **Psychic**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

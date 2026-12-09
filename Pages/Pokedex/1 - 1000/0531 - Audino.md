@@ -27,3 +27,11 @@ Beloved across every meadow and forest, Audino forms nurturing bonds with fellow
 ### Natural Enemies
 
 Because of its soft, unassuming nature, Audino is targeted by ruthless woodland hunters like Liepard, Scolipede, and Scrafty. Predatory scavengers such as Mandibuzz and soul-draining Chandelure also force it to rely on its sensitive ear-feelers to detect approaching danger early.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Audino relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

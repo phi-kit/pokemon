@@ -23,3 +23,11 @@ Teddiursa spends sunny afternoons trailing sweet scents alongside Munchlax, Panc
 ### Natural Enemies
 
 Teddiursa's obsession with honey brings it into constant, stinging conflict with Combee, Vespiquen, and Beedrill guarding their woodland hives. When it wanders too far from its den, prowling Houndour and Sneasel attempt to steal its carefully blended nectar.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Teddiursa relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

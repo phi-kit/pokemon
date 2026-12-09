@@ -27,3 +27,12 @@ Drifting through polar seas like a living glacier, Avalugg offers a broad, flat 
 ### Natural Enemies
 
 Explosive fire-breathers such as Magmortar, Pyroar, and Arcanine can fracture Avalugg's dense glacial hull with sustained heat. Immensely strong rivals including Machamp, Conkeldurr, and Copperajah also test their might against its frozen armor along rocky coastlines.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Avalugg exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

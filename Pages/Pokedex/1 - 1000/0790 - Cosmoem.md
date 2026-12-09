@@ -23,3 +23,12 @@ Motionless within its dense cosmic shell, Cosmoem is quietly shielded by guardia
 ### Natural Enemies
 
 Cosmoem's immense stored starlight acts like a beacon for Necrozma, which stalks it relentlessly to consume its luminous core. Extradimensional predators such as Nihilego and Guzzlord also gravitate toward its rift-warping aura if left unguarded.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Cosmoem exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

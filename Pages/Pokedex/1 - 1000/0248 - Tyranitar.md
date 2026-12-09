@@ -27,3 +27,14 @@ Few creatures dare linger near Tyranitar, yet hardy scavengers like Sableye, Aro
 ### Natural Enemies
 
 Tyranitar and Duraludon are bitter mountain rivals, engaging in earth-shaking clashes across rugged crags whenever they meet. It also wages devastating territorial battles against Aggron, Garchomp, and Steelix, reshaping entire valleys in its quest for undisputed supremacy.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Dark
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Psychic, Bug, Ghost
+- **Quad Weaknesses (4×):** Fighting
+- **Weaknesses (2×):** Water, Grass, Ground, Bug, Steel, Fairy
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Rock / Dark**-type Pokémon, Tyranitar exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Water**, **Grass**, **Ground**, **Bug**, **Steel**, and **Fairy** threats (2×).

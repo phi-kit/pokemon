@@ -23,3 +23,14 @@ Operating in disciplined blade-honing packs, Pawniard rarely trusts outsiders, t
 ### Natural Enemies
 
 Pawniard clashes relentlessly with Axew and Fraxure along rocky riverbanks over the smooth stones needed to keep its chest blades razor-sharp. Vigilant guardians like Herdier, Watchog, and Mienfoo also fiercely repel its coordinated raids.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Steel
+- **Strong Against (Offensive STAB 2×):** Ice, Psychic, Rock, Ghost, Fairy
+- **Quad Weaknesses (4×):** Fighting
+- **Weaknesses (2×):** Fire, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Flying, Rock, Ghost, Dragon, Dark, Steel
+- **Immunities (0×):** Poison, Psychic
+
+As a dual **Dark / Steel**-type Pokémon, Pawniard exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Psychic** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Ghost**, **Dragon**, **Dark**, and **Steel**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire** and **Ground** threats (2×).

@@ -27,3 +27,13 @@ Minior drifts gracefully through the upper atmosphere alongside cosmic wanderers
 ### Natural Enemies
 
 High in the ozone layer, Minior is a primary food source for the sky dragon Rayquaza, which sweeps through drifting clusters to devour them whole. Lower in the atmosphere, swift aerial predators such as Swellow, Talonflame, and Braviary also snap at falling Minior before they can shield themselves.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Fighting, Flying, Bug
+- **Weaknesses (2×):** Water, Electric, Ice, Rock, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Rock / Flying**-type Pokémon, Minior exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Bug**. On the downside, it must stay cautious against **Water**, **Electric**, **Ice**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

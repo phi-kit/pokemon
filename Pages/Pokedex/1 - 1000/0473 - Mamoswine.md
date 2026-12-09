@@ -23,3 +23,13 @@ A living relic of the ancient ice ages, Mamoswine tramps across frozen tundras i
 ### Natural Enemies
 
 Cunning packs of Weavile famously coordinate ambushes to hunt Mamoswine across snowy plains, darting between its massive tusks. Volcanic flame-bearers like Magmortar and Infernape also threaten to melt its prized frozen ivory.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Poison, Ground, Flying, Rock, Dragon, Steel
+- **Weaknesses (2×):** Fire, Water, Grass, Fighting, Steel
+- **Resistances (0.5×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Ice / Ground**-type Pokémon, Mamoswine exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Ground**, **Flying**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fire**, **Water**, **Grass**, **Fighting**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

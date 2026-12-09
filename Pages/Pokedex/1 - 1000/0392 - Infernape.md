@@ -23,3 +23,13 @@ Disciplined and fierce in mountain combat, Infernape holds a deep mutual respect
 ### Natural Enemies
 
 Formidable coastal rulers like Empoleon and psychic tacticians like Alakazam are among the few rivals capable of matching Infernape's blinding speed or extinguishing its relentless assault. Keen-bladed Gallade also clash with it when their patrols intersect in the highlands.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Bug, Rock, Dark, Steel
+- **Weaknesses (2×):** Water, Ground, Flying, Psychic
+- **Resistances (0.5×):** Fire, Grass, Ice, Dark, Steel
+- **Quad Resistances (0.25×):** Bug
+
+As a dual **Fire / Fighting**-type Pokémon, Infernape exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Gliding through time to nurture ancient woods, Celebi shares a timeless kinship 
 ### Natural Enemies
 
 Celebi fiercely opposes forces that ravage old-growth forests or twist the flow of nature, clashing with destructive wildfires sparked by Entei or Houndoom packs as well as space-warping disturbances from Palkia and Dialga. Rampaging Tyranitar and Scolipede swarms tearing through sacred groves also draw its swift, restorative intervention.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Poison, Ground, Rock
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
+
+As a dual **Psychic / Grass**-type Pokémon, Celebi exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).

@@ -27,3 +27,12 @@ Social and observant, Pikachu often forages for roasted berries alongside Pachir
 ### Natural Enemies
 
 Pikachu must constantly watch the skies for Pidgeotto, Fearow, and Murkrow, which try to snatch solitary individuals before they can discharge electricity. Ground-dwelling predators like Ekans, Arbok, and Sandslash—insulated against electrical shocks—are among its most dangerous natural foes.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Pikachu exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

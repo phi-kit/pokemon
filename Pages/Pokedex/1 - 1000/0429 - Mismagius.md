@@ -23,3 +23,13 @@ Weaving eerie incantations beneath crescent moons, Mismagius shares shadowed gro
 ### Natural Enemies
 
 Skeptical nocturnal guardians like Absol and Umbreon resist Mismagius's tormenting chants and drive it away from settlements. Ruthless Honchkrow bosses also clash with it whenever its illusions scatter their roosting flocks.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Mismagius exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

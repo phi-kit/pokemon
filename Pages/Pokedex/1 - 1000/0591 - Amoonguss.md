@@ -23,3 +23,13 @@ Swaying its patterned caps in shadowed swamps, Amoonguss shares humid woodland f
 ### Natural Enemies
 
 Amoonguss is frequently driven out or uprooted by territorial tunnelers like Excadrill and fiery predators like Darmanitan and Volcarona. Sharp-eyed raptors like Braviary and Unfezant also avoid its lures and strike from above.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Poison
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ice, Flying, Psychic
+- **Resistances (0.5×):** Water, Electric, Fighting, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Grass / Poison**-type Pokémon, Amoonguss exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Instinctively nurturing, Drakloak gets along warmly with caring species like Kan
 ### Natural Enemies
 
 Sharp-clawed hunters like Weavile and Grimmsnarl actively stalk Drakloak through dusk-lit marshes, trying to ambush it from cover. Fierce Hatterene and territorial Hydreigon also drive it away from dense forest canopies.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost, Dragon
+- **Weaknesses (2×):** Ice, Ghost, Dragon, Dark, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass, Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Dragon / Ghost**-type Pokémon, Drakloak exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

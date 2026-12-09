@@ -23,3 +23,12 @@ Clawitzer patrols clear coastal reefs in mutual respect with Octillery, Starmie,
 ### Natural Enemies
 
 Clawitzer is locked in an intense ecological rivalry with Dragalge, blasting away its corrosive mists to claim contested reefs. It also knocks Pelipper and Kilowattrel from the sky while fending off crackling ambushes from Eelektross and Lanturn.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Clawitzer exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

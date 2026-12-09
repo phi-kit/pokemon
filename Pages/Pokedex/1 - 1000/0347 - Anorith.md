@@ -23,3 +23,12 @@ Anorith skims across warm, sun-dappled shallows alongside Kabuto and Corphish, u
 ### Natural Enemies
 
 Territorial Crawdaunt and Carvanha patrol the same coastal rock pools, snapping at Anorith whenever it ventures away from the protective crevices of the reef. Overhead, sharp-eyed Pelipper and Wingull stoop whenever Anorith swims too close to the surface.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Bug
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Psychic, Bug, Dark
+- **Weaknesses (2×):** Water, Rock, Steel
+- **Resistances (0.5×):** Normal, Poison
+
+As a dual **Rock / Bug**-type Pokémon, Anorith exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

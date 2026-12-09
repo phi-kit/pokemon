@@ -23,3 +23,13 @@ Solitary by nature, Cubone occasionally finds quiet comfort near Sandshrew, Kang
 ### Natural Enemies
 
 Cubone is famously hunted by Mandibuzz, Vullaby, and Fearow, which swoop down over desert badlands drawn by its echoing wails and bone club. Ground-raiding Ekans and packs of Houndour also stalk solitary Cubone across rocky scrub.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Cubone exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

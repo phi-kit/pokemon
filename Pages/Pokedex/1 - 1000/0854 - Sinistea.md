@@ -27,3 +27,13 @@ Sinistea drifts quietly through dim manor ruins and mossy shrines alongside Litw
 ### Natural Enemies
 
 Inquisitive Nickit and Sableye frequently shatter Sinistea's treasured teacups while pawing through abandoned antiques. Fierce Houndour and Murkrow also spook it from its shelving whenever they prowl old ruins.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Sinistea exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

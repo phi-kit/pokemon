@@ -23,3 +23,13 @@ Ruling sunken shipwrecks in pitch-black trenches, Jellicent shares an eerie abys
 ### Natural Enemies
 
 Jellicent battles fiercely against coastal guardians and ocean apex predators like Carracosta, Samurott, Gyarados, and Lapras, which resist its sinking grasp. Gentle Alomomola also tirelessly rescue sailors and sea life that escape its shadowy clutches.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ghost
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Electric, Grass, Ghost, Dark
+- **Resistances (0.5×):** Fire, Water, Ice, Poison, Bug, Steel
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Water / Ghost**-type Pokémon, Jellicent exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Poison**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

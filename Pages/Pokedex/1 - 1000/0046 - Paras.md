@@ -23,3 +23,14 @@ Paras tunnels gently around the damp roots of ancient trees alongside Oddish, Sh
 ### Natural Enemies
 
 Slow-moving and tender beneath its mushrooms, Paras is relentlessly hunted by Pidgey, Spearow, and Murkrow scanning the leaf litter. Ground predators such as Ekans, Meowth, and Mankey also prey on Paras, sometimes harvesting the medicinal tochukaso fungi from its back.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Psychic, Rock, Dark
+- **Quad Weaknesses (4×):** Fire, Flying
+- **Weaknesses (2×):** Ice, Poison, Bug, Rock
+- **Resistances (0.5×):** Water, Electric, Fighting
+- **Quad Resistances (0.25×):** Grass, Ground
+
+As a dual **Bug / Grass**-type Pokémon, Paras exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).

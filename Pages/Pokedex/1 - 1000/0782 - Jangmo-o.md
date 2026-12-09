@@ -23,3 +23,12 @@ Jangmo-o trains relentlessly in rocky canyons alongside disciplined sparring par
 ### Natural Enemies
 
 Jangmo-o's bold refusal to turn its back on any foe draws it into fierce scrapes with canyon predators like Gabite, Lycanroc, and Krokorok. Agile fairy-folk such as Ribombee and Cutiefly also frustrate the young dragon, darting effortlessly around its rigid charges.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+
+As a pure **Dragon**-type Pokémon, Jangmo-o exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

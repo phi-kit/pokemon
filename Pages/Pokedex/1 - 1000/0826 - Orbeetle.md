@@ -27,3 +27,13 @@ Orbeetle communicates across vast distances with other cerebral species like Beh
 ### Natural Enemies
 
 Crafty shadow-dwelling prowlers like Grimmsnarl and Honchkrow actively disrupt Orbeetle's psychic surveillance, ambushing it from shadowed thickets. Brutish aerial predators such as Hydreigon and Drapion also clash violently with it when it attempts to steer them away from its woods.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Psychic
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Poison, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Bug, Rock, Ghost, Dark
+- **Resistances (0.5×):** Grass, Ground, Psychic
+- **Quad Resistances (0.25×):** Fighting
+
+As a dual **Bug / Psychic**-type Pokémon, Orbeetle exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, **Psychic**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Fighting** and 0.5× resistance against **Grass**, **Ground**, and **Psychic**. On the downside, it must stay cautious against **Fire**, **Flying**, **Bug**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

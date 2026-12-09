@@ -23,3 +23,11 @@ Gumshoos maintains a quiet, pragmatic coexistence with daytime patrol Pokémon l
 ### Natural Enemies
 
 Gumshoos stakes out trails for hours waiting to ambush Alolan Rattata and Alolan Raticate, though its tendency to nod off at dusk allows its nocturnal rivals to slip past under cover of darkness. It also clashes with territorial burrowers like Dugtrio and Sandslash when their tunnels undermine its stakeout posts.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Gumshoos relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

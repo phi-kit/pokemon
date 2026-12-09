@@ -23,3 +23,12 @@ Trailing ribbons of shimmering lunar mist across moonlit skies, Cresselia shares
 ### Natural Enemies
 
 Cresselia stands as the eternal lunar counterpart to Darkrai, tirelessly scattering its Lunar Feathers to dispel unending nightmares, while also warding off curse-weaving Mismagius and malevolent Spiritomb.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Cresselia exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

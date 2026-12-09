@@ -23,3 +23,13 @@ Amaura wanders quiet snowy valleys alongside Snover, Spheal, and Snom, thriving 
 ### Natural Enemies
 
 Young Amaura is a prime target for ancient predators like Tyrunt and modern pack hunters such as Sneasel and Houndour. Heavy rock-crushers like Graveler and Machoke also threaten its delicate crystal-studded neck.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Ice
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Ground, Flying, Bug, Dragon
+- **Quad Weaknesses (4×):** Fighting, Steel
+- **Weaknesses (2×):** Water, Grass, Ground, Rock
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+
+As a dual **Rock / Ice**-type Pokémon, Amaura exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Ground**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Fighting** and **Steel** attacks (4×) and must also watch out for **Water**, **Grass**, **Ground**, and **Rock** threats (2×).

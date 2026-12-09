@@ -23,3 +23,12 @@ Ekans often shares sun-baked rocky crevices and dry grass hollows with Sandshrew
 ### Natural Enemies
 
 Because Ekans relentlessly raids the nests of Pidgey and Spearow for eggs, adult Pidgeotto and Fearow aggressively dive-bomb it on sight. Swift mammalian hunters like Zangoose, Persian, and Primeape also prey upon Ekans in open savannas.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Ekans exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

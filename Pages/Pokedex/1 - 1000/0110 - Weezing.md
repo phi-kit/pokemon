@@ -27,3 +27,12 @@ Weezing thrives in dense sulfurous bogs and abandoned ruins alongside Muk, Garbo
 ### Natural Enemies
 
 Weezing faces relentless pressure from powerful psychic rivals like Alakazam, Gardevoir, and Metagross that keep its noxious haze from spreading into verdant forests. Storm-calling Pidgeot and Suicune also scatter its fumes whenever winds shift.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Weezing exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

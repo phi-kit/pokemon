@@ -23,3 +23,11 @@ Renowned for braving blizzards to rescue stranded travelers and wildlife, Stoutl
 ### Natural Enemies
 
 In the frozen mountains, Stoutland frequently stands between vulnerable wildlife and relentless apex hunters like Beartic and Weavile. Across temperate plains, it also clashes with cunning Liepard and ferocious Hydreigon that prey upon isolated herds.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Stoutland relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

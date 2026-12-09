@@ -23,3 +23,14 @@ Hoarding gleaming stones inside deep mountain caves, Gabite maintains rough terr
 ### Natural Enemies
 
 Gem-eating Sableye are Gabite's most detested foes, constantly sneaking into its lair to devour its prized treasures and sparking ferocious cave battles. Gliding Gliscor and freezing Weavile also contest its mountain passes.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Dragon, Steel
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Dragon, Fairy
+- **Resistances (0.5×):** Fire, Poison, Rock
+- **Immunities (0×):** Electric
+
+As a dual **Dragon / Ground**-type Pokémon, Gabite exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Dragon** and **Fairy** threats (2×).

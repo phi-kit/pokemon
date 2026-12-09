@@ -23,3 +23,12 @@ Fomantis basks motionless in sun-drenched groves beside peaceful floral Pokémon
 ### Natural Enemies
 
 Fomantis's sweet, leafy scent attracts hungry herbivores and avian predators such as Trumbeak, Toucannon, and Swellow, forcing it to slash wildly with its sickle arms before fleeing. Fire-wielding prowlers like Salandit also ruin its sunlit resting spots, compelling it to abandon groves where they nest.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Fomantis exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

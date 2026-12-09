@@ -23,3 +23,12 @@ Fennekin often shares dry, sun-dappled meadows and scrubland with Vulpix and Lit
 ### Natural Enemies
 
 Larger pack hunters such as Houndoom and Mightyena readily chase solitary Fennekin out of prime hunting grounds. Near riverbanks and marsh edges, Floatzel and Pelipper force it to flee before its dry fur and heated ears are drenched.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Fennekin exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

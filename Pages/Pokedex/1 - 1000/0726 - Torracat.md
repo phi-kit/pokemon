@@ -23,3 +23,12 @@ Torracat thrives alongside spirited spars with fiery mountain dwellers like Grow
 ### Natural Enemies
 
 Torracat fiercely defends its hunting turf from rival ambush predators such as Persian, Liepard, and Lycanroc, using the blazing bell at its throat to intimidate challengers. Larger aquatic bullies like Sharpedo and Gyarados also force it inland whenever it prowls too close to rocky surf.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Torracat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

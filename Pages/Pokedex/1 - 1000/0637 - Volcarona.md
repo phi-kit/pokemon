@@ -23,3 +23,14 @@ Revered in ancient lore as a living replacement for the sun during ash-darkened 
 ### Natural Enemies
 
 Volcarona shares an elemental rivalry with its frosty nocturnal counterpart Frosmoth, as well as icy mountain titans like Beartic, Cryogonal, and Vanilluxe whose blizzards clash with its blazing scales. It also fiercely opposes life-draining Chandelure and destructive predators like Hydreigon and Tyranitar.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Dark, Steel
+- **Quad Weaknesses (4×):** Rock
+- **Weaknesses (2×):** Water, Flying
+- **Resistances (0.5×):** Ice, Fighting, Bug, Steel, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Bug / Fire**-type Pokémon, Volcarona exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).

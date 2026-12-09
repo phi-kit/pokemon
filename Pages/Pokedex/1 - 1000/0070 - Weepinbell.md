@@ -23,3 +23,13 @@ Hanging silently from jungle boughs, Weepinbell shares the humid understory with
 ### Natural Enemies
 
 Weepinbell's hanging silhouette makes it a frequent target for swooping Fearow, Pidgeotto, and Scyther that slice its vine-like stem in midflight. Fire-starting predators like Charmeleon and Houndour also scorch its jungle perches whenever ranges overlap.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Poison
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Ground, Rock, Fairy
+- **Weaknesses (2×):** Fire, Ice, Flying, Psychic
+- **Resistances (0.5×):** Water, Electric, Fighting, Fairy
+- **Quad Resistances (0.25×):** Grass
+
+As a dual **Grass / Poison**-type Pokémon, Weepinbell exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

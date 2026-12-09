@@ -23,3 +23,11 @@ Whismur huddles in quiet cave alcoves alongside Chingling and Jigglypuff, findin
 ### Natural Enemies
 
 Startled by the slightest scrape of claws, Whismur is frequently cornered by cave-prowling Sableye and Zubat's larger cousins like Golbat, though its panicked wails often trigger rockfalls that save it. Outside cave mouths, Poochyena and Electrike chase it right back into the dark.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Whismur relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

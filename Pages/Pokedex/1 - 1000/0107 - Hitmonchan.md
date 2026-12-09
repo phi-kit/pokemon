@@ -23,3 +23,12 @@ Honing its lightning-fast combinations in quiet canyon hollows, Hitmonchan maint
 ### Natural Enemies
 
 Hitmonchan engages in intense martial rivalries with Primeape, Conkeldurr, and Toxicroak over secluded highland training grounds. Elusive psychic adversaries like Alakazam and swooping aerial hunters such as Pidgeot and Talonflame also pose sharp natural threats.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Hitmonchan exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Frigibax shelters in freezing caves atop Glaseado Mountain alongside Snorunt, Sn
 ### Natural Enemies
 
 Because Frigibax prefers undisturbed subzero hollows, it snaps sharply at prowling Sneasel, Glalie, and Bombirdier that try to corner it on exposed ridges. It also avoids Pyroar and Salazzle, whose scorching heat overwhelms its small dorsal heat-sink.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fighting, Rock, Dragon, Steel, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass
+
+As a dual **Dragon / Ice**-type Pokémon, Frigibax exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Fighting**, **Rock**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

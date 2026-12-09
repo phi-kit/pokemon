@@ -23,3 +23,11 @@ Expressing trust by linking its twin tails into tight rings, Ambipom shares high
 ### Natural Enemies
 
 Cunning Weavile packs and roost-raiding Honchkrow flocks constantly contest Ambipom's favorite fruiting trees at twilight. Coiling Arbok also ambush it along thick branches when its hands are preoccupied with grooming its tails.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Ambipom relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

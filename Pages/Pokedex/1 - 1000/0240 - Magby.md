@@ -23,3 +23,12 @@ Magby splashes happily in bubbling volcanic pools alongside Slugma, Torkoal, and
 ### Natural Enemies
 
 Because Magby's small flames flicker weakly in sudden cold, it steers well clear of roaming Marill, Wooper, and Poliwag near mountain rivers. Aggressive Gligar and Graveler also drive it away from warm mineral crevices along canyon walls.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Magby exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

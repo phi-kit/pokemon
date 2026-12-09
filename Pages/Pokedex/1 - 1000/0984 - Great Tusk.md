@@ -23,3 +23,14 @@ Stomping across the primordial floor of Area Zero, Great Tusk shares its ancient
 ### Natural Enemies
 
 Great Tusk violently clashes with its futuristic counterpart Iron Treads whenever their rolling patrols intersect inside the Great Crater. Beyond the depths, its rampaging tusks also terrify native apex species such as Tyranitar, Baxcalibur, and Garchomp.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Fire, Electric, Ice, Poison, Rock, Dark, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Flying, Psychic, Fairy
+- **Resistances (0.5×):** Poison, Bug, Dark
+- **Quad Resistances (0.25×):** Rock
+- **Immunities (0×):** Electric
+
+As a dual **Ground / Fighting**-type Pokémon, Great Tusk exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Electric**, **Ice**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Rock**, and 0.5× resistance against **Poison**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,12 @@ Illumise choreographs vast evening light displays by guiding flocks of Volbeat w
 ### Natural Enemies
 
 Sharp-eyed Murkrow and Ariados are drawn to the very fragrance Illumise uses to direct its partners, laying silken traps or diving from the shadowed canopy to ambush it. Territorial Ninjask also buzz aggressively through its twilight clearings when dusk arrives late.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Illumise exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

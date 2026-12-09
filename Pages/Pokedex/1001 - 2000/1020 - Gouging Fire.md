@@ -23,3 +23,13 @@ Blazing with ancient volcanic might across the scorched ledges of Area Zero, Gou
 ### Natural Enemies
 
 Gouging Fire charges headlong against futuristic adversaries like Iron Boulder, Iron Crown, and Iron Leaves whenever they intrude upon its thermal territory. It also overpowers rampaging canyon titans such as Tyranitar and Garchomp.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Dragon
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Dragon, Steel
+- **Weaknesses (2×):** Ground, Rock, Dragon
+- **Resistances (0.5×):** Electric, Bug, Steel
+- **Quad Resistances (0.25×):** Fire, Grass
+
+As a dual **Fire / Dragon**-type Pokémon, Gouging Fire exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Dragon**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Grass** and 0.5× resistance against **Electric**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Rock**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Wigglytuff presides gently over lush hillside glades alongside Clefable, Blissey
 ### Natural Enemies
 
 Wigglytuff is harassed by sharp-clawed raiders like Weavile, Persian, and Bisharp that seek to puncture its puffed-up posture. Loud, boisterous rivals like Exploud and toxic ambushers such as Muk and Weezing also threaten its tranquil meadow sanctuaries.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Bug, Dark
+- **Immunities (0×):** Ghost, Dragon
+
+As a dual **Normal / Fairy**-type Pokémon, Wigglytuff exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ghost** and **Dragon** and 0.5× resistance against **Bug** and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

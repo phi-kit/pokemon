@@ -27,3 +27,12 @@ Shy and folded tight under gray skies, Cherrim bursts into radiant bloom in dire
 ### Natural Enemies
 
 Frost-bringing dwellers like Snover and Abomasnow are natural foes of Cherrim, blanketing the sky in hail and forcing its petals tightly shut. Sharp-eyed Staraptor also dive toward its bright crimson blooms when it opens in exposed fields.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Cherrim exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

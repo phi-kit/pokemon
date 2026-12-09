@@ -23,3 +23,12 @@ Vikavolt zips effortlessly through forest canopies alongside agile electric flye
 ### Natural Enemies
 
 Vikavolt engages in fierce aerial and treetop rivalries with powerhouse beetles like Pinsir and Heracross, dueling over prime sap-rich trees and sunlit clearings. It also blasts territorial predators such as Scizor and Toucannon with focused electric beams whenever they challenge its supremacy in the canopy.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Electric
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Flying, Psychic, Dark
+- **Weaknesses (2×):** Fire, Rock
+- **Resistances (0.5×):** Electric, Grass, Fighting, Steel
+
+As a dual **Bug / Electric**-type Pokémon, Vikavolt exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

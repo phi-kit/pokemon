@@ -23,3 +23,12 @@ Swalot patrols overgrown marshes and forgotten hollows alongside Muk and Garbodo
 ### Natural Enemies
 
 Massive earth-shakers like Whiscash and Hippowdon contest the same swampy basins, effortlessly shrugging off Swalot's corrosive sprays while forcing it out of the mud. Fierce psychic hunters like Grumpig and Medicham also keep Swalot well clear of highland meadows.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Swalot exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

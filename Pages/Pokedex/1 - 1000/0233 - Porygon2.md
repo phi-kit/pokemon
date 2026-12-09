@@ -23,3 +23,11 @@ Hovering smoothly through bustling research outposts and magnetically charged ca
 ### Natural Enemies
 
 Unpredictable wild bursts from Jolteon, Electivire, and Zapdos can scramble Porygon2's delicate navigational equilibrium, forcing it to retreat. In rough terrain, aggressive Machamp and Heracross also mistake its smooth floating frame for an odd sparring target.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Porygon2 relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

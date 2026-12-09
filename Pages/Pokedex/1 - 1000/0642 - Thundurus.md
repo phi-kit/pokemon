@@ -27,3 +27,13 @@ Crackling across thunderheads and igniting dry plains with stray bolts, Thunduru
 ### Natural Enemies
 
 Thundurus relentlessly clashes with Tornadus in sky-splitting tempests, drawing the swift wrath of Landorus, who descends to quell their chaos and heal the scorched earth. Forest protectors like Virizion, Cobalion, and Braviary also fiercely resist its destructive lightning.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Flying, Bug
+- **Weaknesses (2×):** Ice, Rock
+- **Resistances (0.5×):** Grass, Fighting, Flying, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Electric / Flying**-type Pokémon, Thundurus exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

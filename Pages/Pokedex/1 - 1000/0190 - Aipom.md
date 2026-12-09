@@ -23,3 +23,11 @@ Mischievous Aipom swings through fruit-laden canopies alongside Mankey, Passimia
 ### Natural Enemies
 
 Aipom's relentless pilfering of nests and fruit stores provokes fierce retaliation from Beedrill, Ursaring, and Fearow. On the forest floor, prowling Sneasel and Arbok ambush it whenever it drops from the treetops to gather fallen nuts.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Aipom relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

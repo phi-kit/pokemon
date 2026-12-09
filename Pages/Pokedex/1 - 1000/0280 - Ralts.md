@@ -23,3 +23,14 @@ Ralts gravitates toward gentle, joyful Pokémon like Togepi, Skitty, and Plusle,
 ### Natural Enemies
 
 Malicious tricksters like Sableye and Shuppet distress Ralts with their heavy, brooding emotions, forcing the timid Pokémon to teleport away immediately. Predatory Poochyena and Murkrow also flush Ralts from the tall grass whenever they sense its vulnerable presence.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ghost, Steel
+- **Resistances (0.5×):** Psychic
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Psychic / Fairy**-type Pokémon, Ralts exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

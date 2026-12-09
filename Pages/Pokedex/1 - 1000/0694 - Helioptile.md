@@ -23,3 +23,13 @@ Helioptile basks on sun-scorched dunes alongside Maractus, Sunflora, and Torkoal
 ### Natural Enemies
 
 Desert ambush predators such as Trapinch, Sandile, and Mandibuzz constantly scan the open sand for Helioptile lingering too long in the sun. Fierce burrowers like Diggersby and Excadrill also collapse its shallow dune shelters.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Normal
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Fighting, Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+- **Immunities (0×):** Ghost
+
+As a dual **Electric / Normal**-type Pokémon, Helioptile exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

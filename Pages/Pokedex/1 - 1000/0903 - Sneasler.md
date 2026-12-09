@@ -23,3 +23,14 @@ Though fiercely solitary on sheer mountain crags, Sneasler maintains a wary mutu
 ### Natural Enemies
 
 Sneasler clashes sharply with soaring highland raptors like Braviary and keen telepathic guardians like Alakazam and Gallade. It also hunts and spars with Wyrdeer and Ursaluna wherever rocky slopes meet forested valleys.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Poison
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Rock, Dark, Steel, Fairy
+- **Quad Weaknesses (4×):** Psychic
+- **Weaknesses (2×):** Ground, Flying
+- **Resistances (0.5×):** Grass, Fighting, Poison, Rock, Dark
+- **Quad Resistances (0.25×):** Bug
+
+As a dual **Fighting / Poison**-type Pokémon, Sneasler exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Rock**, and **Dark**. However, it is severely vulnerable to **Psychic** attacks (4×) and must also watch out for **Ground** and **Flying** threats (2×).

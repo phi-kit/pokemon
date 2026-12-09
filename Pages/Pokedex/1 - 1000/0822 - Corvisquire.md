@@ -23,3 +23,13 @@ Clever Corvisquire sometimes cooperates loosely with Murkrow along rocky crags, 
 ### Natural Enemies
 
 Corvisquire faces bitter aerial competition from Skarmory and Swellow over the sharpest cliffside roosts. Ground-based predators like Thievul and Luxio also lie in wait whenever it descends to collect shiny stones.
+
+## Typing & Type Matchups
+
+- **Type:** Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Fighting, Bug
+- **Immunities (0×):** Ground
+
+As a pure **Flying**-type Pokémon, Corvisquire exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,13 @@ Brambleghast haunts windswept badlands alongside Cacturne and Mandibuzz, patroll
 ### Natural Enemies
 
 Brambleghast ambushes wandering prey such as Donphan, Tauros, and Mudsdale by unfurling its tangled branches to envelop them and drain their vitality. In turn, it flees from Volcarona, Talonflame, and Pyroar, whose searing flames reduce its dry husk to ash.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Ghost
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Fire, Ice, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Grass / Ghost**-type Pokémon, Brambleghast exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

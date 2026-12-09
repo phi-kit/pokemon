@@ -23,3 +23,12 @@ Using its piercing x-ray vision to watch over its territory, Luxray occasionally
 ### Natural Enemies
 
 Massive sand-armored predators like Hippowdon and Krookodile are natural nemeses of Luxray, enduring its electrical fury while snapping back with crushing jaws. Silent Gliscor also duel it over rocky canyon overlooks.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Luxray exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

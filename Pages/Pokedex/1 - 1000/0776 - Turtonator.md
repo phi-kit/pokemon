@@ -23,3 +23,13 @@ Turtonator basks calmly on sulfur-rich volcanic slopes alongside heat-loving nei
 ### Natural Enemies
 
 Turtonator disguises itself as a boulder to blast unwary predators and scavengers like Salandit, Salazzle, and Gabite that step onto its spiky shell. It also shares a longstanding territorial friction with Drampa whenever volcanic foothills border misty mountain peaks.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Dragon
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Dragon, Steel
+- **Weaknesses (2×):** Ground, Rock, Dragon
+- **Resistances (0.5×):** Electric, Bug, Steel
+- **Quad Resistances (0.25×):** Fire, Grass
+
+As a dual **Fire / Dragon**-type Pokémon, Turtonator exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Dragon**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Grass** and 0.5× resistance against **Electric**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Rock**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.

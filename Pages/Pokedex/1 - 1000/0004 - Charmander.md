@@ -23,3 +23,12 @@ Young Charmander often warm themselves beside rocky vents inhabited by Torkoal a
 ### Natural Enemies
 
 Rain-heralding Pokémon like Poliwag and Wingull are naturally avoided by Charmander, as a sudden drenching can dangerously weaken its tail flame. Larger alpine hunters such as Pidgeotto, Fearow, and Gligar routinely stalk solitary Charmander along exposed ridges.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Charmander exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

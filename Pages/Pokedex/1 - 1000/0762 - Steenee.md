@@ -23,3 +23,12 @@ Steenee dances energetically through jungle groves alongside lively companions l
 ### Natural Enemies
 
 Steenee actively fends off persistent avian predators like Toucannon and Trumbeak that once hunted it in its youth, swatting them away with brisk kicks and slapping leaves. Sneaky forest raiders such as Salandit and Murkrow also provoke its fiery temper whenever they try to snatch berries from its turf.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Steenee exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

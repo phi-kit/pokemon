@@ -23,3 +23,12 @@ Crabrawler shares sandy beaches and coastal palm groves with fellow crustacean s
 ### Natural Enemies
 
 Crabrawler fiercely contests fallen fruit beneath palm trees against Passimian, Trumbeak, and Exeggutor, sometimes mistaking a tall Exeggutor's trunk for a berry tree and earning a swift stomp in return. Coastal predators such as Pelipper and Bruxish also try to snap at its pincers when it ventures too close to the surf.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Crabrawler exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

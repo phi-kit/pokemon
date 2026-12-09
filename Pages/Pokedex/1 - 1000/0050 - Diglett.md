@@ -27,3 +27,13 @@ Diglett works beneath fertile meadows and orchards alongside Sandshrew, Phanpy, 
 ### Natural Enemies
 
 Whenever Diglett pokes its head above the turf, swooping hunters like Pidgeotto, Spearow, and Murkrow try to snatch it before it can dive back down. Subterranean rivals such as Trapinch, Ekans, and Onix also invade its narrow tunnel networks.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Diglett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,15 @@ Noibat hangs in pitch-black caverns alongside Zubat, Woobat, and Gligar, relying
 ### Natural Enemies
 
 Frost-clawed cave stalkers such as Sneasel and Snorunt pose an immediate lethal threat to Noibat's delicate wings. Territorial rock-dwellers like Boldore and swooping Murkrow also drive it out of shallow cavern mouths.
+
+## Typing & Type Matchups
+
+- **Type:** Flying / Dragon
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug, Dragon
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Rock, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Flying / Dragon**-type Pokémon, Noibat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).

@@ -23,3 +23,13 @@ Believed to nest in deep, peaceful forests free of strife, Tranquill coexists ha
 ### Natural Enemies
 
 Tranquill remains constantly wary of ruthless aerial predators like Mandibuzz and Archeops that patrol the upper canopy. Venomous ambushers such as Whirlipede and Galvantula also pose serious threats whenever it descends to forage on the forest floor.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock
+- **Resistances (0.5×):** Grass, Bug
+- **Immunities (0×):** Ground, Ghost
+
+As a dual **Normal / Flying**-type Pokémon, Tranquill exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

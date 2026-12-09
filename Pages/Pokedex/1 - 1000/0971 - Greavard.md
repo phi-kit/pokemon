@@ -23,3 +23,13 @@ Affectionate and eager for company, Greavard pops joyfully out of the earth to f
 ### Natural Enemies
 
 Greavard whimpers and burrows hastily underground whenever aggressive predators like Houndoom, Mightyena, and Honchkrow stalk the moonlit plains. It also avoids Murkrow flocks that swoop down to peck at the flickering candle protruding from its buried head.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Greavard exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

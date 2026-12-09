@@ -27,3 +27,13 @@ Powered by the lingering spirits of its fallen kin, Basculegion swims in solemn 
 ### Natural Enemies
 
 Basculegion fiercely confronts ruthless aquatic marauders like Gyarados, Sharpedo, and Overqwil that prey upon river shoals. Voltage-crackling shore hunters like Luxray and Electivire also pose a grave hazard whenever it leaps up waterfalls.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Ghost
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Electric, Grass, Ghost, Dark
+- **Resistances (0.5×):** Fire, Water, Ice, Poison, Bug, Steel
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Water / Ghost**-type Pokémon, Basculegion exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Poison**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

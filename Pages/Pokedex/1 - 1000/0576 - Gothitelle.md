@@ -23,3 +23,12 @@ Capable of reading distant fates in the movement of stars, Gothitelle shares sol
 ### Natural Enemies
 
 Gothitelle maintains a quiet, enduring ecological rivalry with its psychic counterpart Reuniclus over ley-line sanctuaries. It also fiercely opposes chaotic dark forces like Hydreigon, Zoroark, and Spiritomb, whose destructive futures cast shadows over its visions.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Gothitelle exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

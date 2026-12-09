@@ -23,3 +23,12 @@ Cetitan dominates the freezing peaks of Glaseado Mountain in peaceful coexistenc
 ### Natural Enemies
 
 Cetitan fiercely contests alpine ridges against territorial Baxcalibur and roaming Tyranitar, using its ice-coated horn to freeze the ground beneath rival titans. It also drives off Magmortar and Talonflame that venture too high into its subzero domain.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Cetitan exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

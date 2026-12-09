@@ -23,3 +23,15 @@ Leading rough-and-tumble gangs across rocky wastes and city fringes, Scrafty mai
 ### Natural Enemies
 
 Scrafty fiercely defends its claimed territory against Krookodile, Liepard, and Stoutland, delivering ruthless kicks to any rival that crosses its border. Disciplined martial artists like Mienshao and Sawk also despise its underhanded brawling tactics.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Psychic, Rock, Ghost, Dark, Steel
+- **Quad Weaknesses (4×):** Fairy
+- **Weaknesses (2×):** Fighting, Flying
+- **Resistances (0.5×):** Rock, Ghost
+- **Quad Resistances (0.25×):** Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Fighting**-type Pokémon, Scrafty exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Rock** and **Ghost**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Fighting** and **Flying** threats (2×).

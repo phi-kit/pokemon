@@ -23,3 +23,14 @@ Honedge drifts through ancient armories and moss-grown ruins alongside Litwick, 
 ### Natural Enemies
 
 Metal-craving Tinkatink and Tinkaton eagerly hunt Honedge to salvage its spectral steel, while Heatmor and Houndour threaten its cloth hilt with searing flames. Subterranean burrowers like Excadrill also shatter the ruins where it slumbers.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Ghost
+- **Strong Against (Offensive STAB 2×):** Ice, Psychic, Rock, Ghost, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Grass, Ice, Flying, Psychic, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Poison
+
+As a dual **Steel / Ghost**-type Pokémon, Honedge exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Poison**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

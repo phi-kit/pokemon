@@ -23,3 +23,12 @@ Arctibax patrols frozen alpine ledges in calm coexistence with Abomasnow, Frosmo
 ### Natural Enemies
 
 Arctibax fiercely guards its jagged territory against rival alpine hunters such as Weavile, Mamoswine, and Cetitan. It also drives off Magmortar and Talonflame that attempt to thaw the glacial passes where it hunts.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fighting, Rock, Dragon, Steel, Fairy
+- **Resistances (0.5×):** Water, Electric, Grass
+
+As a dual **Dragon / Ice**-type Pokémon, Arctibax exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Fighting**, **Rock**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

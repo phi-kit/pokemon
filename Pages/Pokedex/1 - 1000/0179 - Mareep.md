@@ -23,3 +23,12 @@ Mareep grazes in peaceful, crackling flocks alongside Miltank, Wooloo, and Skidd
 ### Natural Enemies
 
 Houndour, Mightyena, and Luxio stalk the fringes of Mareep pastures, attempting to separate young stragglers from the static-shielded herd. Swooping Pidgeotto and Fearow also test the flock's defenses during dry summer afternoons.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Mareep exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

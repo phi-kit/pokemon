@@ -23,3 +23,14 @@ Slumbering in the abyssal trenches of the Whirl Islands, Lugia serves as the anc
 ### Natural Enemies
 
 When Articuno, Zapdos, and Moltres fall into cataclysmic discord, Lugia must rise from the depths to quell their destructive clashes by force. Deep-sea leviathans such as Kyogre and rampaging Gyarados also disrupt the oceanic balance Lugia strives to keep tranquil.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Poison, Bug
+- **Weaknesses (2×):** Electric, Ice, Rock, Ghost, Dark
+- **Resistances (0.5×):** Grass, Psychic
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Ground
+
+As a dual **Psychic / Flying**-type Pokémon, Lugia exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass** and **Psychic**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

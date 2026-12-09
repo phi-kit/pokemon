@@ -23,3 +23,11 @@ Coated in dust-repelling natural oil, Cinccino gravitates toward pristine, grace
 ### Natural Enemies
 
 Cinccino harbors an intense rivalry with messy Pokémon like Garbodor, Muk, and Seismitoad, lashing out fiercely whenever grime threatens its immaculate fur. Prankster Whimsicott and unruly Scrafty also provoke its wrath by trashing its spotless nests.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Cinccino relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

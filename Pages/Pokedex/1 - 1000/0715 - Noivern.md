@@ -23,3 +23,15 @@ Master of moonless mountain skies and deep caverns, Noivern shares vast subterra
 ### Natural Enemies
 
 Noivern clashes bitterly with Weavile across frigid mountain crags, as the icy predator's razor claws can quickly ground its wide wings. It also battles rival aerial and cliffside titans including Aerodactyl, Talonflame, Tyranitar, and Mamoswine for dominance of the night sky.
+
+## Typing & Type Matchups
+
+- **Type:** Flying / Dragon
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug, Dragon
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Rock, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Flying / Dragon**-type Pokémon, Noivern exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).

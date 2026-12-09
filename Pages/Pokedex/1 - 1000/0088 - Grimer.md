@@ -27,3 +27,12 @@ Born from stagnant estuaries and muddy industrial runoff, Grimer oozes peacefull
 ### Natural Enemies
 
 Grimer is actively purged from clean waterways by psychic and earth-moving guardians such as Golduck, Alakazam, and Sandslash. Scavenging Mudbray and Dugtrio also bury Grimer colonies beneath fresh soil to reclaim fertile riverbanks.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Grimer exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

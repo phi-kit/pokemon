@@ -23,3 +23,13 @@ Aromatisse fills misty gardens and twilight salons with intoxicating scents that
 ### Natural Enemies
 
 Foul-smelling rivals such as Skuntank, Weezing, and Garbodor wage constant olfactory warfare against Aromatisse, turning tranquil clearings acrid. Venomous Salazzle and steel-plated Scizor also pose grave hazards to its buoyant, feathered frame.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Aromatisse exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

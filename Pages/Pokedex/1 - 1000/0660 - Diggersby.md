@@ -23,3 +23,13 @@ Diggersby loosens compacted earth and clears boulders alongside Sandslash and Mu
 ### Natural Enemies
 
 Heavy subterranean rivals such as Excadrill and Steelix fiercely contest Diggersby's claim to rich underground veins. Above ground, apex predators like Pyroar, Corviknight, and Abomasnow challenge its immense ear strength when territories overlap.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Fighting
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric, Ghost
+
+As a dual **Normal / Ground**-type Pokémon, Diggersby exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ghost** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

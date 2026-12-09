@@ -23,3 +23,13 @@ Spritzee flutters through fragrant orchards and garden paths alongside Flabébé
 ### Natural Enemies
 
 Noxious interlopers like Skuntank, Koffing, and Grimer overpower Spritzee's delicate fragrances with acrid stench. Metal-clawed hunters such as Scyther, Durant, and Corviknight also scatter it from its favored floral roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Spritzee exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

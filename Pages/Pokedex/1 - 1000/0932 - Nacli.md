@@ -23,3 +23,12 @@ Nacli tumbles through dry canyons and coastal salt flats alongside Roggenrola an
 ### Natural Enemies
 
 Nacli must constantly evade Machop and Timburr, which pry loose chunks of its mineral body for strength training or seasoning. Near damp caves and riverbanks, it also flees from Buizel and Shellos, whose splashing water rapidly dissolves its salty crust.
+
+## Typing & Type Matchups
+
+- **Type:** Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Fighting, Ground, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying
+
+As a pure **Rock**-type Pokémon, Nacli exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

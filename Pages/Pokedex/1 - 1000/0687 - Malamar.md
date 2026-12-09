@@ -23,3 +23,13 @@ A cunning and unsettling denizen of deep waters and shadowy coves, Malamar forms
 ### Natural Enemies
 
 Fierce oceanic rivals like Sharpedo, Gyarados, and Dragalge resist Malamar's hypnotic flashes with sheer ferocity. Along coastal cliffs and marshes, buzzing predators such as Vikavolt, Yanmega, and Scizor shred its undulating mantle whenever it ventures ashore.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Psychic, Ghost
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fairy
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Psychic**-type Pokémon, Malamar exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fairy** threats (2×).

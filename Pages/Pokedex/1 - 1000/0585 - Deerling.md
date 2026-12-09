@@ -27,3 +27,13 @@ Changing its coat and scent with the turning seasons, Deerling grazes in peacefu
 ### Natural Enemies
 
 Deerling is a primary prey species for stealthy woodland hunters like Purrloin, Liepard, and Venipede. Swooping raptors such as Rufflet and Vullaby also force it to dart deep into seasonal brush for cover.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Fighting, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Ghost
+
+As a dual **Normal / Grass**-type Pokémon, Deerling exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

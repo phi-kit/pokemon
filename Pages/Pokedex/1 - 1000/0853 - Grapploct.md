@@ -23,3 +23,12 @@ Grapploct shares an unspoken martial respect with Poliwrath and Machamp, occasio
 ### Natural Enemies
 
 Golisopod is Grapploct's famed natural rival, with the two armored and muscular titans regularly clashing in ferocious duels on tide-swept beaches for dominance. Psychic-wielding coastal dwellers like Slowking and Starmie also repel its relentless grappling holds.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Grapploct exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Relicanth drifts unchanged through lightless abyssal trenches alongside Chinchou
 ### Natural Enemies
 
 Deep-sea ambushers like Dhelmise and Malamar prowl the same murky canyons, though Relicanth's dull, stony hide rarely tempts predators unless food grows scarce. Near undersea volcanic vents, territorial Cradily and Swampert also crowd Relicanth out of nutrient-rich crevices.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Water / Rock**-type Pokémon, Relicanth exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

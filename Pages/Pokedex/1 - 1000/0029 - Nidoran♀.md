@@ -23,3 +23,12 @@ Nidoran♀ grazes cautiously across open savannas alongside Nidoran♂, Deerling
 ### Natural Enemies
 
 Despite its venomous barbs, Nidoran♀ is targeted by swift hunters like Pidgeotto, Persian, and Houndour that attempt to isolate it from its warren. Serpentine predators such as Ekans and Arbok also raid its shallow burrows under cover of darkness.
+
+## Typing & Type Matchups
+
+- **Type:** Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
+
+As a pure **Poison**-type Pokémon, Nidoran♀ exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

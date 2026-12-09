@@ -23,3 +23,13 @@ Equipped with an astonishingly acute sense of smell, Slurpuff cooperates with Ap
 ### Natural Enemies
 
 Voracious rivals like Snorlax, Swalot, and Greedent regularly raid Slurpuff's sweet caches, forcing it to tangle them in sticky threads. Steel-clawed Scizor, Durant, and toxic Salazzle also threaten it along the forest perimeter.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Slurpuff exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

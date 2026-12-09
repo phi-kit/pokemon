@@ -23,3 +23,12 @@ Spinning its twin tails like propellers through brisk currents, Buizel shares ri
 ### Natural Enemies
 
 Electric hunters such as Luxio patrol the riverbanks where Buizel surfaces to inflate its flotation sac, while diving Staravia snatch at it from above. In coastal estuaries, swift Sharpedo force Buizel back into shallow freshwater creeks.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Buizel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

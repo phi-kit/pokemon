@@ -23,3 +23,11 @@ Furret's narrow, winding tunnel networks occasionally intersect with those of Di
 ### Natural Enemies
 
 Rattata and Raticate are among Furret's most bitter rivals, frequently raiding its dens and sparking high-speed chases through tall grass. Above ground, Pidgeot and Arbok remain constant threats, forcing Furret to slip into crevices too narrow for either predator to follow.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Furret relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

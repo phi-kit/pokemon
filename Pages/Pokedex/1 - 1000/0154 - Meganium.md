@@ -23,3 +23,12 @@ Meganium's breath revives withered grasses and stunted saplings, making it a che
 ### Natural Enemies
 
 Wildfires sparked by roaming Magmar and Houndoom threaten the verdant valleys Meganium works to nurture, prompting fierce defensive standoffs. It must also ward off swarms of Beedrill and Scolipede that descend to strip the blooming meadows it restores.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Meganium exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

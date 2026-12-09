@@ -23,3 +23,12 @@ Meticulous and tidy, Quaxly grooms along clean riverbanks beside Ducklett and Wi
 ### Natural Enemies
 
 Quaxly cannot stand the mud-slinging antics of Grimer and Paldean Wooper, fleeing whenever their murky trails threaten to soil its glossy head-crest. It also keeps a sharp eye on Wattrel and Pelipper, which routinely swoop in to steal small fish from its feeding shallows.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Quaxly exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

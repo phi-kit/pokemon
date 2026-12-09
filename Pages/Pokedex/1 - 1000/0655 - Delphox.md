@@ -23,3 +23,12 @@ Delphox dwells in secluded groves where it shares mystic vigilance with Gardevoi
 ### Natural Enemies
 
 Swift aquatic stalkers like Greninja and Floatzel can snuff out Delphox's swirling vortexes of fire before its foresight takes hold. Cunning nocturnal predators such as Houndoom, Krookodile, and Tyranitar also invade its quiet sanctuaries to challenge its mastery.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Psychic
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Fighting, Poison, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock, Ghost, Dark
+- **Resistances (0.5×):** Fire, Grass, Ice, Fighting, Psychic, Steel, Fairy
+
+As a dual **Fire / Psychic**-type Pokémon, Delphox exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Poison**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Fighting**, **Psychic**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

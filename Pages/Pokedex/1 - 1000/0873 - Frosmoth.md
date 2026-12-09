@@ -23,3 +23,13 @@ Frosmoth glides gracefully through alpine twilight alongside Alolan Ninetales an
 ### Natural Enemies
 
 Frosmoth unleashes punishing blizzards against fiery desecrators like Centiskorch, Coalossal, and Talonflame whenever their flames scar its mountain forests. Ruthless ice-pack hunters like Weavile also clash with it over high cliffside roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Ice / Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Psychic, Dragon, Dark
+- **Quad Weaknesses (4×):** Fire, Rock
+- **Weaknesses (2×):** Flying, Steel
+- **Resistances (0.5×):** Grass, Ice, Ground
+
+As a dual **Ice / Bug**-type Pokémon, Frosmoth exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Dragon**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Ice**, and **Ground**. However, it is severely vulnerable to **Fire** and **Rock** attacks (4×) and must also watch out for **Flying** and **Steel** threats (2×).

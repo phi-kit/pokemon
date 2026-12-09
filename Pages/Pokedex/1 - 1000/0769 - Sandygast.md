@@ -23,3 +23,14 @@ Sandygast lurks quietly along twilight beaches near fellow shadowy or mineral-lo
 ### Natural Enemies
 
 Sandygast preys cunningly on curious beachgoers like Pikachu, Yungoos, and Wimpod, using its ghostly grudge to draw them into its sandy vortex and siphon their vitality. Territorial coastal birds such as Pelipper and Kilowattrel also scatter its mound with gusting winds whenever it encroaches on their roosts.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Psychic, Rock, Ghost, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Ghost, Dark
+- **Resistances (0.5×):** Bug, Rock
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Normal, Electric, Fighting
+
+As a dual **Ghost / Ground**-type Pokémon, Sandygast exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

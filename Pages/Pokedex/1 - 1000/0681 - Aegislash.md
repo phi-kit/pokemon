@@ -27,3 +27,14 @@ Aegislash watches over ancient citadels alongside Golurk, Runerigus, and Chandel
 ### Natural Enemies
 
 Powerful fire and shadow wielders such as Houndoom, Pyroar, and Hydreigon challenge Aegislash's impenetrable stance to claim its ruined strongholds. Earth-rending rivals like Excadrill and Tyranitar, as well as hammer-wielding Tinkaton, also clash fiercely with its spectral blade.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Ghost
+- **Strong Against (Offensive STAB 2×):** Ice, Psychic, Rock, Ghost, Fairy
+- **Weaknesses (2×):** Fire, Ground, Ghost, Dark
+- **Resistances (0.5×):** Grass, Ice, Flying, Psychic, Rock, Dragon, Steel, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Poison
+
+As a dual **Steel / Ghost**-type Pokémon, Aegislash exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Poison**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

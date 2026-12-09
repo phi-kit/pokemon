@@ -23,3 +23,13 @@ Gliding like a phantom across the twilight cliffs of Area Zero, Flutter Mane dri
 ### Natural Enemies
 
 Flutter Mane relentlessly harries futuristic anomalies like Iron Valiant, Iron Bundle, and Iron Jugulis, weaving through their beams to strike with ancient spectral malice. It also drives away nocturnal predators such as Hydreigon and Gengar.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Psychic, Ghost, Dragon, Dark
+- **Weaknesses (2×):** Ghost, Steel
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Dragon
+
+As a dual **Ghost / Fairy**-type Pokémon, Flutter Mane exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Psychic**, **Ghost**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Dragon** and heavy 0.25× resistance to **Bug**. On the downside, it must stay cautious against **Ghost** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

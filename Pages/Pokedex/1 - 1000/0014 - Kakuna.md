@@ -23,3 +23,13 @@ Clinging motionless to rough tree bark, Kakuna benefits from the proximity of Sp
 ### Natural Enemies
 
 Wood-pecking and insectivorous birds like Fearow, Pidgeotto, and Toucannon frequently pry Kakuna loose from tree hollows despite its venomous barb. Climbing predators such as Mankey and Sneasel also raid Kakuna clusters during lean autumn months.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark, Fairy
+- **Weaknesses (2×):** Fire, Flying, Psychic, Rock
+- **Resistances (0.5×):** Poison, Bug, Fairy
+- **Quad Resistances (0.25×):** Grass, Fighting
+
+As a dual **Bug / Poison**-type Pokémon, Kakuna exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

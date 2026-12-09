@@ -23,3 +23,12 @@ Machoke roams rugged alpine passes alongside Graveler, Hariyama, and Primeape, o
 ### Natural Enemies
 
 Machoke regularly locks into fierce territorial grapples with Rhydon, Ursaring, and Nidoking over prime mountain caves. Cunning aerial and psychic rivals such as Alakazam, Braviary, and Hypno also outflank Machoke across exposed ridges.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Fairy
+- **Resistances (0.5×):** Bug, Rock, Dark
+
+As a pure **Fighting**-type Pokémon, Machoke exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

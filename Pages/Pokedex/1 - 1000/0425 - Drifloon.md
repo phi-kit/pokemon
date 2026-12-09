@@ -23,3 +23,14 @@ Drifting aimlessly on evening breezes, Drifloon often congregates near misty cro
 ### Natural Enemies
 
 Sharp-beaked birds like Murkrow and Staravia pose a constant hazard to Drifloon's fragile, gas-filled body. It also shares a quiet nocturnal rivalry with Duskull, as both specters haunt the same lonely twilight lanes in search of wandering spirits.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Ghost
+- **Weaknesses (2×):** Electric, Ice, Rock, Ghost, Dark
+- **Resistances (0.5×):** Grass, Poison
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Ground
+
+As a dual **Ghost / Flying**-type Pokémon, Drifloon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Ground**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass** and **Poison**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

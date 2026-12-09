@@ -23,3 +23,14 @@ Acting as a roaming sanctuary, Torterra hosts entire generations of small birds 
 ### Natural Enemies
 
 Bitter mountain dwellers like Abomasnow and Mamoswine clash fiercely with Torterra when winter snows push them into the same valleys, as their freezing blasts wither its living foliage. Swift Weavile packs also harry its flanks whenever it migrates near alpine passes.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Electric, Poison, Ground, Rock, Steel
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Fire, Flying, Bug
+- **Resistances (0.5×):** Ground, Rock
+- **Immunities (0×):** Electric
+
+As a dual **Grass / Ground**-type Pokémon, Torterra exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Ground** and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Flying**, and **Bug** threats (2×).

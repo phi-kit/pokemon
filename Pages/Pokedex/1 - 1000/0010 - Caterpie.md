@@ -23,3 +23,12 @@ Caterpie shares the leafy understory with fellow foliage-grazers like Oddish and
 ### Natural Enemies
 
 Caterpie sits near the base of the woodland food web and is relentlessly hunted by Pidgey, Spearow, and Taillow from the canopy above. Ground-prowling predators like Rattata and Ekans also eagerly snap up any Caterpie caught crossing open forest trails.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Caterpie exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

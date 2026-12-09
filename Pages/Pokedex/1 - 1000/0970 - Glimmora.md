@@ -23,3 +23,14 @@ Glimmora floats majestically through the deepest crystalline reaches of Area Zer
 ### Natural Enemies
 
 When hostile intruders like Roaring Moon, Iron Valiant, or rampaging Tyranitar approach its crystal sanctuaries, Glimmora flares its jagged petals and fires concentrated beams of energy. It also repels Garchomp and Excadrill that attempt to tunnel into its mineralized nests.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Poison
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Bug, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Water, Psychic, Steel
+- **Resistances (0.5×):** Normal, Fire, Flying, Bug, Fairy
+- **Quad Resistances (0.25×):** Poison
+
+As a dual **Rock / Poison**-type Pokémon, Glimmora exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Poison** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Steel** threats (2×).

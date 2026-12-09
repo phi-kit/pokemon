@@ -23,3 +23,14 @@ Ruling the freezing northern seas with regal composure, Empoleon shares pack-ice
 ### Natural Enemies
 
 Relentless challengers such as Infernape and Machamp test Empoleon's pride along rugged coastal cliffs, while towering Electivire threaten it whenever storms drive the emperor inland. Aggressive Gyarados also contest its supremacy over deep-water fishing straits.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Steel
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Rock, Fairy
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Water, Flying, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Ice, Steel
+- **Immunities (0×):** Poison
+
+As a dual **Water / Steel**-type Pokémon, Empoleon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Ice** and **Steel**, and 0.5× resistance against **Normal**, **Water**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

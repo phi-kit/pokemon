@@ -27,3 +27,14 @@ Born from a rare, radiant transformation, Diancie is cherished and escorted by l
 ### Natural Enemies
 
 Sableye stalks Diancie with obsessive greed, drawn by the dazzling pink diamonds it compresses from thin air. Heavy steel-wielding rivals such as Tinkaton, Aggron, Bisharp, and Scizor, along with venomous Salazzle, also threaten its crystalline radiance.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Fairy
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Fighting, Flying, Bug, Dragon, Dark
+- **Quad Weaknesses (4×):** Steel
+- **Weaknesses (2×):** Water, Grass, Ground
+- **Resistances (0.5×):** Normal, Fire, Flying, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Rock / Fairy**-type Pokémon, Diancie exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Flying**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Dark**. However, it is severely vulnerable to **Steel** attacks (4×) and must also watch out for **Water**, **Grass**, and **Ground** threats (2×).

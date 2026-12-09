@@ -23,3 +23,12 @@ Torkoal bunkers down inside abandoned coal seams and volcanic tunnels alongside 
 ### Natural Enemies
 
 Aggressive Excadrill and Graveler frequently bulldoze through Torkoal's coal-rich caverns, forcing the tortoise to retreat into its shell behind billowing screens of black smoke. Downhill near hot springs, territorial Golduck and Swampert swiftly douse its fiery defenses.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Torkoal exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

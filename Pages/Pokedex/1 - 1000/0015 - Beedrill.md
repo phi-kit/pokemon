@@ -27,3 +27,13 @@ Though notoriously aggressive, Beedrill colonies maintain a pragmatic truce with
 ### Natural Enemies
 
 Beedrill fiercely defends its woodland nests against honey-thieving Ursaring, Snorlax, and Munchlax that attempt to tear open its hives. Rival aerial hunters like Pidgeot, Fearow, and Scyther are also met with coordinated, relentless stinger barrages.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark, Fairy
+- **Weaknesses (2×):** Fire, Flying, Psychic, Rock
+- **Resistances (0.5×):** Poison, Bug, Fairy
+- **Quad Resistances (0.25×):** Grass, Fighting
+
+As a dual **Bug / Poison**-type Pokémon, Beedrill exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

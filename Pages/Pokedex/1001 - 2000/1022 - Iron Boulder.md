@@ -23,3 +23,12 @@ Advancing with unstoppable precision along the crystalline canyons of Area Zero,
 ### Natural Enemies
 
 Iron Boulder cleaves through primal rivals such as Gouging Fire, Raging Bolt, and Great Tusk whenever their raw strength threatens its futuristic patrol routes. It also shatters the rocky defenses of Garganacl and Tyranitar.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Fighting, Poison, Flying, Bug
+- **Weaknesses (2×):** Water, Grass, Ground, Bug, Ghost, Dark, Steel
+- **Resistances (0.5×):** Normal, Fire, Poison, Flying, Psychic
+
+As a dual **Rock / Psychic**-type Pokémon, Iron Boulder exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Psychic**. On the downside, it must stay cautious against **Water**, **Grass**, **Ground**, **Bug**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

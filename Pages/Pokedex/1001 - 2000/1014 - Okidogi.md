@@ -23,3 +23,14 @@ Transformed into a hulking brawler by Pecharunt's Binding Mochi, Okidogi marches
 ### Natural Enemies
 
 Okidogi is a bitter, notorious enemy of Ogerpon, having raided Oni Mountain alongside its cohorts to steal her cherished masks. It also bullies local Kitakami defenders such as Ursaring, Kommo-o, and Milotic whenever they challenge its toxic reign.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Rock, Dark, Steel, Fairy
+- **Quad Weaknesses (4×):** Psychic
+- **Weaknesses (2×):** Ground, Flying
+- **Resistances (0.5×):** Grass, Fighting, Poison, Rock, Dark
+- **Quad Resistances (0.25×):** Bug
+
+As a dual **Poison / Fighting**-type Pokémon, Okidogi exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Rock**, and **Dark**. However, it is severely vulnerable to **Psychic** attacks (4×) and must also watch out for **Ground** and **Flying** threats (2×).

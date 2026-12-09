@@ -23,3 +23,14 @@ Hovering like a silent sentinel above the glowing crystals of Area Zero, Iron Mo
 ### Natural Enemies
 
 Iron Moth unleashes searing, pinpoint thermal beams against its ancient mirror Slither Wing, as well as Brute Bonnet and Walking Wake whenever their primal territories expand. It also scorches curious Volcarona and Talonflame that approach its orbiting wings.
+
+## Typing & Type Matchups
+
+- **Type:** Fire / Poison
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel, Fairy
+- **Quad Weaknesses (4×):** Ground
+- **Weaknesses (2×):** Water, Psychic, Rock
+- **Resistances (0.5×):** Fire, Ice, Fighting, Poison, Steel
+- **Quad Resistances (0.25×):** Grass, Bug, Fairy
+
+As a dual **Fire / Poison**-type Pokémon, Iron Moth exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy** and 0.5× resistance against **Fire**, **Ice**, **Fighting**, **Poison**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Rock** threats (2×).

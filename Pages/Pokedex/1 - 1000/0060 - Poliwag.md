@@ -23,3 +23,12 @@ Poliwag gathers in clear, weed-choked ponds alongside Squirtle, Psyduck, and Lot
 ### Natural Enemies
 
 Vulnerable on land and small in the water, Poliwag is eagerly hunted by Pidgey, Wingull, and Spearow swooping low over pond margins. Underwater ambushers such as Krabby, Tentacool, and Ekans along the bank also prey heavily on solitary Poliwag.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Poliwag exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,11 @@ Perpetually watchful Sentret often shares open meadows with Mareep and Buneary, 
 ### Natural Enemies
 
 Sentret is a primary prey species for silent nocturnal hunters like Noctowl and Murkrow, which swoop down the moment a lookout nods off. On the ground, Ekans and Meowth stalk its shallow grass nests, forcing colonies to stay constantly alert.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Sentret relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

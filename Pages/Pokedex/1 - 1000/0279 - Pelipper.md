@@ -23,3 +23,14 @@ Pelipper serves as a vital courier of the open coast, gently carrying small, exh
 ### Natural Enemies
 
 Opportunistic Cramorant and Kilowattrel harass Pelipper in midair, attempting to force the heavy seabird to disgorge its haul of fish. Out at sea, predatory Sharpedo and Tentacruel lunge from beneath the waves whenever Pelipper rests on the water's surface.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Electric
+- **Weaknesses (2×):** Rock
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug, Steel
+- **Immunities (0×):** Ground
+
+As a dual **Water / Flying**-type Pokémon, Pelipper exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).

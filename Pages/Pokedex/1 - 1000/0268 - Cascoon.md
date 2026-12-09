@@ -23,3 +23,12 @@ Cascoon conceals itself beneath fallen leaves and hollow logs alongside Spinarak
 ### Natural Enemies
 
 Sharp-beaked Noctowl and Murkrow rummage through the nocturnal leaf litter, striking at any Cascoon whose silk catches the moonlight. Opportunistic Poochyena and Zigzagoon also nose under rotting logs, though Cascoon remembers every injury it endures.
+
+## Typing & Type Matchups
+
+- **Type:** Bug
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock
+- **Resistances (0.5×):** Grass, Fighting, Ground
+
+As a pure **Bug**-type Pokémon, Cascoon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

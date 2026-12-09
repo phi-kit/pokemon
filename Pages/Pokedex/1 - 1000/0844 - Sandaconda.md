@@ -27,3 +27,13 @@ Sandaconda coexists comfortably with Hippowdon and Flygon across windswept badla
 ### Natural Enemies
 
 Territorial desert predators like Krookodile and Garchomp regularly battle Sandaconda for control of prime oasis slopes. Swift water-wielders like Floatzel and Drednaw also put it at a severe disadvantage whenever seasonal rains flood its dunes.
+
+## Typing & Type Matchups
+
+- **Type:** Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric
+
+As a pure **Ground**-type Pokémon, Sandaconda exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.

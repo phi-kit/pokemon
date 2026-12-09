@@ -23,3 +23,12 @@ Hauling itself onto shorelines with powerful arms, Eelektross commands wary resp
 ### Natural Enemies
 
 Eelektross wages ferocious battles along rocky shores and river mouths against Seismitoad, Carracosta, and Jellicent over coastal supremacy. In open waters, apex predators like Gyarados and Sharpedo fiercely challenge its relentless hunting runs.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Eelektross exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

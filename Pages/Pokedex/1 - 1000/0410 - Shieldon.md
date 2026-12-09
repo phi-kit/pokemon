@@ -23,3 +23,15 @@ Gentle and cautious, Shieldon grazes peacefully beside Aron and Tropius, rubbing
 ### Natural Enemies
 
 Hot-headed Cranidos constantly pick fights with Shieldon to test their skulls, while predatory Tyrunt and Aerodactyl attempt to circle behind its armored face where its defenses are weakest.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Steel
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Flying, Bug, Rock, Fairy
+- **Quad Weaknesses (4×):** Fighting, Ground
+- **Weaknesses (2×):** Water
+- **Resistances (0.5×):** Ice, Psychic, Bug, Rock, Dragon, Fairy
+- **Quad Resistances (0.25×):** Normal, Flying
+- **Immunities (0×):** Poison
+
+As a dual **Rock / Steel**-type Pokémon, Shieldon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).

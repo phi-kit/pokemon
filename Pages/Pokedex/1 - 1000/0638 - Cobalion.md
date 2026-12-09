@@ -23,3 +23,14 @@ As the steadfast leader of the Swords of Justice, Cobalion fights in unbreakable
 ### Natural Enemies
 
 Cobalion stands fearlessly against destructive forces that threaten wild habitats, clashing directly with Kyurem, Hydreigon, and Tyranitar. Rampaging storm deities like Tornadus and Thundurus also draw the swift judgment of its sacred blade.
+
+## Typing & Type Matchups
+
+- **Type:** Steel / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Rock, Dark, Steel, Fairy
+- **Weaknesses (2×):** Fire, Fighting, Ground
+- **Resistances (0.5×):** Normal, Grass, Ice, Dragon, Dark, Steel
+- **Quad Resistances (0.25×):** Bug, Rock
+- **Immunities (0×):** Poison
+
+As a dual **Steel / Fighting**-type Pokémon, Cobalion exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Bug** and **Rock**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Dragon**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

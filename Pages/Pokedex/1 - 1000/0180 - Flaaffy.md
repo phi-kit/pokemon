@@ -23,3 +23,12 @@ Flaaffy guards the outer edges of highland pastures with Gogoat and Tauros, usin
 ### Natural Enemies
 
 Pack hunters like Houndoom and Manectric test Flaaffy's resolve along mountain meadows, though its rubbery skin insulates it from rival jolts. Aggressive Ursaring and Rhydon also clash with herds when competing for rich alpine forage.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Flaaffy exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,13 @@ Spectrier shares a storied bond with Calyrex, carrying the ancient sovereign sil
 ### Natural Enemies
 
 Glastrier is Spectrier's fiercely contested rival for the Crown Tundra's expanse, neither steed willing to yield the highlands to the other. Nocturnal shadow prowlers like Zoroark, Grimmsnarl, and Houndoom also disrupt its solitary midnight gallops.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Ghost, Dark
+- **Resistances (0.5×):** Poison, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a pure **Ghost**-type Pokémon, Spectrier exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

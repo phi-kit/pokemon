@@ -23,3 +23,15 @@ Tropius is a beloved benefactor of tropical jungles, generously sharing the swee
 ### Natural Enemies
 
 Frost-bringing wanderers like Glalie, Weavile, and Abomasnow pose a devastating threat whenever cold mountain gales sweep down into Tropius's warm valleys. Aggressive sky tyrants such as Salamence and Talonflame also raid its sunlit canopy, scattering the smaller herbivores it shelters.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Flying
+- **Strong Against (Offensive STAB 2×):** Water, Grass, Fighting, Ground, Bug, Rock
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Fire, Poison, Flying, Rock
+- **Resistances (0.5×):** Water, Fighting
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Grass / Flying**-type Pokémon, Tropius exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).

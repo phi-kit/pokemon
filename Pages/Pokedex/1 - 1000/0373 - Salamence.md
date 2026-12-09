@@ -27,3 +27,15 @@ Salamence rules the high mountain skies as a proud, solitary tyrant, yet it main
 ### Natural Enemies
 
 Frost-wielding predators like Glalie, Weavile, and Mamoswine represent Salamence's greatest natural foil, capable of freezing its crimson wings mid-dive. When its fiery temper flares, fierce territorial battles erupt against Metagross, Garchomp, and Altaria across entire mountain ranges.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug, Dragon
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Rock, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Fighting, Bug
+- **Quad Resistances (0.25×):** Grass
+- **Immunities (0×):** Ground
+
+As a dual **Dragon / Flying**-type Pokémon, Salamence exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).

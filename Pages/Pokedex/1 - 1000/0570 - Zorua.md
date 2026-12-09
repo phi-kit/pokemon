@@ -27,3 +27,13 @@ Timid yet clever, Zorua disguises itself to travel safely alongside gentle woodl
 ### Natural Enemies
 
 Zorua flees immediately from sharp-nosed trackers like Herdier, Stoutland, and Watchog that can sniff right through its illusions. Ruthless forest predators like Liepard and Scolipede also force it to stay perpetually guarded.
+
+## Typing & Type Matchups
+
+- **Type:** Dark
+- **Strong Against (Offensive STAB 2×):** Psychic, Ghost
+- **Weaknesses (2×):** Fighting, Bug, Fairy
+- **Resistances (0.5×):** Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a pure **Dark**-type Pokémon, Zorua exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

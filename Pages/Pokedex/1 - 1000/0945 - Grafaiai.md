@@ -23,3 +23,13 @@ Grafaiai shares deep, shadowy canopies in quiet detachment with Smeargle and Kec
 ### Natural Enemies
 
 Grafaiai lures in unsuspecting insects like Heracross, Pinsir, and Scyther with its sweet-smelling toxic markings, paralyzing them the moment they draw near. It fiercely defends its painted territory from aggressive intruders like Pangoro, Ursaring, and Honchkrow.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Normal
+- **Strong Against (Offensive STAB 2×):** Grass, Fairy
+- **Weaknesses (2×):** Ground, Psychic
+- **Resistances (0.5×):** Grass, Poison, Bug, Fairy
+- **Immunities (0×):** Ghost
+
+As a dual **Poison / Normal**-type Pokémon, Grafaiai exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Grass**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

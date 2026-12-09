@@ -23,3 +23,12 @@ Shelgon tucks itself motionless inside deep, shadowed cliffside caves alongside 
 ### Natural Enemies
 
 Persistent cave hunters like Weavile, Mawile, and Garchomp test the limits of Shelgon's armored shell, trying to crack it open before its metamorphosis completes. Territorial Aggron also occasionally roll dormant Shelgon out of their prized iron-rich caverns.
+
+## Typing & Type Matchups
+
+- **Type:** Dragon
+- **Strong Against (Offensive STAB 2×):** Dragon
+- **Weaknesses (2×):** Ice, Dragon, Fairy
+- **Resistances (0.5×):** Fire, Water, Electric, Grass
+
+As a pure **Dragon**-type Pokémon, Shelgon exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

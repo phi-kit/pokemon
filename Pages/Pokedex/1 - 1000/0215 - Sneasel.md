@@ -27,3 +27,14 @@ Cunning Sneasel hunts in coordinated packs through snowy pine forests, occasiona
 ### Natural Enemies
 
 Sneasel is infamous for scaling trees under cover of darkness to raid the nests of Pidgey and Spearow, devouring eggs before the parents can drive it off. It also clashes violently with Zangoose, Delibird, and Ursaring over mountain caves and winter food caches.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Psychic, Ghost, Dragon
+- **Quad Weaknesses (4×):** Fighting
+- **Weaknesses (2×):** Fire, Bug, Rock, Steel, Fairy
+- **Resistances (0.5×):** Ice, Ghost, Dark
+- **Immunities (0×):** Psychic
+
+As a dual **Dark / Ice**-type Pokémon, Sneasel exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ice**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire**, **Bug**, **Rock**, **Steel**, and **Fairy** threats (2×).

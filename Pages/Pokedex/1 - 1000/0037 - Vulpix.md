@@ -27,3 +27,12 @@ Vulpix often shares sunlit woodland clearings and hillside dens with Growlithe, 
 ### Natural Enemies
 
 Young Vulpix is frequently targeted by larger forest predators such as Persian, Houndoom, and Pidgeotto, forcing it to rely on feigned injuries and flickering illusions to escape. Water-dwelling ambushers like Golduck and Poliwhirl also deter it from lingering near forest streams.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Vulpix exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

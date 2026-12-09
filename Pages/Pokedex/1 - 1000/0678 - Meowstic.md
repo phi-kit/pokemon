@@ -27,3 +27,12 @@ Meowstic maintains poised, silent partnerships with Gardevoir, Gothitelle, and H
 ### Natural Enemies
 
 Cunning dark-furred hunters such as Zoroark, Liepard, and Houndoom exploit Meowstic's mental focus with sudden feints and ambushes. Territorial tricksters like Honchkrow, Weavile, and Sableye also disrupt its tranquil domains.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Meowstic exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

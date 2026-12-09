@@ -23,3 +23,12 @@ Carrying massive slabs of compacted earth on its back, Crustle tolerates slow, a
 ### Natural Enemies
 
 Crustle fights savage territorial battles against Rhyperior, Gigalith, and Krookodile, slamming its massive stone slab into rivals until one yields the desert ridge. Heavy hitters like Conkeldurr and Excadrill also shatter its hard-won boulders during disputes.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Psychic, Bug, Dark
+- **Weaknesses (2×):** Water, Rock, Steel
+- **Resistances (0.5×):** Normal, Poison
+
+As a dual **Bug / Rock**-type Pokémon, Crustle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

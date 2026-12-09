@@ -27,3 +27,13 @@ Zipping invisibly through electrical currents to inhabit humming motors, mischie
 ### Natural Enemies
 
 Solemn Dusknoir and rival haunt-dwellers like Gengar clash with Rotom over abandoned estates, while shadowy Umbreon stalk its glowing plasma form through darkened corridors.
+
+## Typing & Type Matchups
+
+- **Type:** Electric / Ghost
+- **Strong Against (Offensive STAB 2×):** Water, Flying, Psychic, Ghost
+- **Weaknesses (2×):** Ground, Ghost, Dark
+- **Resistances (0.5×):** Electric, Poison, Flying, Bug, Steel
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Electric / Ghost**-type Pokémon, Rotom exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Electric**, **Poison**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

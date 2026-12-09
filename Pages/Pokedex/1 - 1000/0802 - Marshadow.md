@@ -27,3 +27,14 @@ Slipping silently into the shadows of dedicated martial artists, Marshadow studi
 ### Natural Enemies
 
 Marshadow emerges from hiding to confront corrupt or shadowy rivals such as Gengar, Spiritomb, Zoroark, and Yveltal whenever they abuse darkness to harm the innocent. It also clashes with Necrozma when unnatural eclipses distort the shadows it calls home.
+
+## Typing & Type Matchups
+
+- **Type:** Fighting / Ghost
+- **Strong Against (Offensive STAB 2×):** Normal, Ice, Psychic, Rock, Ghost, Dark, Steel
+- **Weaknesses (2×):** Flying, Psychic, Ghost, Fairy
+- **Resistances (0.5×):** Poison, Rock
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Fighting / Ghost**-type Pokémon, Marshadow exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Flying**, **Psychic**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

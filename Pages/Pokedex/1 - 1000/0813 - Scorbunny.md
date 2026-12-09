@@ -23,3 +23,12 @@ Scorbunny shares open meadows and rolling hills with energetic runners like Yamp
 ### Natural Enemies
 
 Ambush predators of the tall grass such as Nickit and Sandaconda frequently try to trip up or corner reckless Scorbunny during its sprints. Near riverbanks, snapping Chewtle and aggressive Floatzel drive it back from the water's edge whenever its heated footpads hiss against wet mud.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Scorbunny exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

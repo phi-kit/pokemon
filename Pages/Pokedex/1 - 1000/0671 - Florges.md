@@ -27,3 +27,13 @@ Florges cultivates vast, centuries-old flower sanctuaries where Vivillon, Ribomb
 ### Natural Enemies
 
 Florges unleashes devastating waves of floral energy against encroaching polluters like Garbodor, Weezing, and Salazzle that taint its soil. Fire-wielding invaders such as Pyroar and Houndoom, as well as metal-clawed Scizor, are driven relentlessly from its borders.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Fighting, Bug, Dark
+- **Immunities (0×):** Dragon
+
+As a pure **Fairy**-type Pokémon, Florges exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

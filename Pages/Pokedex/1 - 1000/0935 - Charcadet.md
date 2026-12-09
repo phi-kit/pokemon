@@ -23,3 +23,12 @@ Driven by an earnest fighting spirit, Charcadet trains tirelessly in rocky scrub
 ### Natural Enemies
 
 Charcadet refuses to back down from bullies like Houndour, Murkrow, and Pawniard, even when severely outmatched in size or numbers. It also stays fiercely on guard against Gastly and Shuppet, whose chilling presence threatens to sap the fierce charcoal flame inside its chest.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Charcadet exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

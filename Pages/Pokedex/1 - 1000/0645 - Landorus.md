@@ -27,3 +27,14 @@ Revered across Unova as the Guardian of the Fields, Landorus enriches barren soi
 ### Natural Enemies
 
 Landorus tirelessly hunts down and punishes Tornadus and Thundurus whenever their reckless storms and lightning ruin the harvests and woodlands below. Polluting or earth-scarring forces such as Garbodor and Hydreigon also draw its stern tectonic wrath.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Flying
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Fighting, Poison, Bug, Rock, Steel
+- **Quad Weaknesses (4×):** Ice
+- **Weaknesses (2×):** Water
+- **Resistances (0.5×):** Fighting, Poison, Bug
+- **Immunities (0×):** Electric, Ground
+
+As a dual **Ground / Flying**-type Pokémon, Landorus exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Fighting**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ground** and 0.5× resistance against **Fighting**, **Poison**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Water** threats (2×).

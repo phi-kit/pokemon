@@ -23,3 +23,14 @@ Revived from primordial seas, Tirtouga swims peacefully alongside fellow ancient
 ### Natural Enemies
 
 Tirtouga hunts aggressively and clashes with territorial coastal dwellers like Basculin, Frillish, and Corphish over shallow reefs. Swift marine predators such as Carvanha and Sharpedo also test the strength of its armored carapace.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Rock
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Water / Rock**-type Pokémon, Tirtouga exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

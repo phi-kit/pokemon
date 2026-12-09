@@ -27,3 +27,14 @@ Hatterene tolerates only the calmest, most restrained forest spirits such as Gar
 ### Natural Enemies
 
 Boisterous, high-energy species like Toxtricity, Exploud, and Rillaboom are Hatterene's most despised intruders, drawing devastating psychic fury the moment their noise echoes into its forest. Malicious Grimmsnarl also wage bitter turf wars against it in shadowed thickets.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison, Dragon, Dark
+- **Weaknesses (2×):** Poison, Ghost, Steel
+- **Resistances (0.5×):** Psychic
+- **Quad Resistances (0.25×):** Fighting
+- **Immunities (0×):** Dragon
+
+As a dual **Psychic / Fairy**-type Pokémon, Hatterene exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

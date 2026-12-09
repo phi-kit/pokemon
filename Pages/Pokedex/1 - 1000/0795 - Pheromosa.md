@@ -23,3 +23,13 @@ Pheromosa glides across Ultra Desert with aloof elegance, showing faint toleranc
 ### Natural Enemies
 
 Pheromosa's blazing speed and hypnotic pheromones provoke immediate resistance from Tapu Koko, Tapu Lele, and Silvally whenever it crosses into Alola. Surprisingly, Bewear also stands fearless against its lightning kicks, matching its alien agility with sheer, immovable power.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Fighting
+- **Strong Against (Offensive STAB 2×):** Normal, Grass, Ice, Psychic, Rock, Dark, Steel
+- **Quad Weaknesses (4×):** Flying
+- **Weaknesses (2×):** Fire, Psychic, Fairy
+- **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
+
+As a dual **Bug / Fighting**-type Pokémon, Pheromosa exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).

@@ -23,3 +23,14 @@ Floating silently in dusk-lit clusters across mountain valleys, Drifblim drifts 
 ### Natural Enemies
 
 Territorial Honchkrow flocks tear fiercely through drifting Drifblim herds that cross their nocturnal flight paths. Solemn Dusclops and Dusknoir also clash with Drifblim over the wandering souls that linger along mountain passes.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Psychic, Bug, Ghost
+- **Weaknesses (2×):** Electric, Ice, Rock, Ghost, Dark
+- **Resistances (0.5×):** Grass, Poison
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting, Ground
+
+As a dual **Ghost / Flying**-type Pokémon, Drifblim exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Ground**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass** and **Poison**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

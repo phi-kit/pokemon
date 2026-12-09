@@ -23,3 +23,13 @@ Shaped by centuries of ancient fear poured into a ritual vessel, Ting-Lu wanders
 ### Natural Enemies
 
 Ting-Lu splits the earth with catastrophic fissures, sparking fierce opposition from highland protectors like Garganacl, Hippowdon, and Tyranitar. Water-borne guardians such as Palafin and Dondozo also dread its landslides choking Paldean rivers and lakes.
+
+## Typing & Type Matchups
+
+- **Type:** Dark / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Psychic, Rock, Ghost, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Fighting, Bug, Fairy
+- **Resistances (0.5×):** Poison, Rock, Ghost, Dark
+- **Immunities (0×):** Electric, Psychic
+
+As a dual **Dark / Ground**-type Pokémon, Ting-Lu exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Psychic** and 0.5× resistance against **Poison**, **Rock**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

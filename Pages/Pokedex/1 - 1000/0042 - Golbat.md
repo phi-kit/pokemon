@@ -23,3 +23,14 @@ Golbat hunts through twilight canyons alongside Noivern, Swoobat, and Ariados, s
 ### Natural Enemies
 
 Golbat frequently clashes with Noctowl, Gliscor, and Honchkrow over nocturnal hunting corridors above forests and marshes. Powerful cave-dwellers like Onix, Rhydon, and Machoke also drive Golbat away when it attempts to drain their vitality.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug, Fairy
+- **Weaknesses (2×):** Electric, Ice, Psychic, Rock
+- **Resistances (0.5×):** Poison, Fairy
+- **Quad Resistances (0.25×):** Grass, Fighting, Bug
+- **Immunities (0×):** Ground
+
+As a dual **Poison / Flying**-type Pokémon, Golbat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, **Fighting**, and **Bug**, and 0.5× resistance against **Poison** and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ice**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

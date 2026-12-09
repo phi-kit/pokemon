@@ -23,3 +23,11 @@ Drifting between electromagnetic relay towers and quiet metallic ruins, Porygon 
 ### Natural Enemies
 
 Porygon is disrupted by erratic, high-energy brawlers like Primeape, Machoke, and Sawk that smash through the tranquil structures it inhabits. Mischievous spectral intruders such as Haunter and Sableye also interfere with its precise crystalline equilibrium.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Porygon relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -23,3 +23,14 @@ Hovering silently near dim crossroads and forgotten manors, Lampent keeps eerie 
 ### Natural Enemies
 
 Lampent is fiercely opposed by compassionate healers like Audino and Blissey, as well as protective Stoutland, which drive it away from the sick and weary. Solar spirits like Larvesta and vigilant Absol also confront its ominous presence.
+
+## Typing & Type Matchups
+
+- **Type:** Ghost / Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Psychic, Bug, Ghost, Steel
+- **Weaknesses (2×):** Water, Ground, Rock, Ghost, Dark
+- **Resistances (0.5×):** Fire, Grass, Ice, Poison, Steel, Fairy
+- **Quad Resistances (0.25×):** Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Ghost / Fire**-type Pokémon, Lampent exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

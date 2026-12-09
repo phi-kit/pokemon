@@ -27,3 +27,13 @@ Born from the lingering regrets of a Kitakami tea master, Poltchageist hovers qu
 ### Natural Enemies
 
 Poltchageist sprinkles vitality-draining matcha onto disrespectful intruders like Greedent, Aipom, and Murkrow that shatter heirloom bowls or raid quiet shrines. It also flees from blazing predators such as Ninetales and Houndoom that scorch its delicate caddy.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Ghost
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Psychic, Rock, Ghost
+- **Weaknesses (2×):** Fire, Ice, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Grass / Ghost**-type Pokémon, Poltchageist exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,14 @@ Coalossal shares volcanic calderas and deep coal veins with Torkoal and Gigalith
 ### Natural Enemies
 
 Coalossal clashes fiercely with subterranean titans like Steelix and Excadrill over rich ore deposits, and it is deeply threatened by water-wielding river guardians like Drednaw and Seismitoad. Mountain rivals such as Tyranitar and Duraludon also contest its high rocky ridges.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Fire
+- **Strong Against (Offensive STAB 2×):** Fire, Grass, Ice, Flying, Bug, Steel
+- **Quad Weaknesses (4×):** Water, Ground
+- **Weaknesses (2×):** Fighting, Rock
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying, Bug, Fairy
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Fire**-type Pokémon, Coalossal exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Water** and **Ground** attacks (4×) and must also watch out for **Fighting** and **Rock** threats (2×).

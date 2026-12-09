@@ -23,3 +23,14 @@ Drifting on sunlit breezes like tufts of living silk, Cottonee naturally gathers
 ### Natural Enemies
 
 When cornered by swooping predators like Pidove, Unfezant, or Purrloin, Cottonee sheds puffs of cotton as decoys to slip away. Scorching desert wanderers such as Darumaka and venomous Venipede also pose grave dangers to its delicate downy body.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Fairy
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Ground, Rock, Dragon, Dark
+- **Quad Weaknesses (4×):** Poison
+- **Weaknesses (2×):** Fire, Ice, Flying, Steel
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Dark
+- **Immunities (0×):** Dragon
+
+As a dual **Grass / Fairy**-type Pokémon, Cottonee exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).

@@ -23,3 +23,12 @@ Gorebyss glides with ethereal grace through warm, sunlit tropical seas alongside
 ### Natural Enemies
 
 Despite its delicate beauty, Gorebyss is a ruthless predator of small reef dwellers like Remoraid and Finneon, piercing them with its slender mouth. Larger pelagic rivals such as Sharpedo, Tentacruel, and Lanturn disrupt its serene reefs and force it back into deeper currents.
+
+## Typing & Type Matchups
+
+- **Type:** Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock
+- **Weaknesses (2×):** Electric, Grass
+- **Resistances (0.5×):** Fire, Water, Ice, Steel
+
+As a pure **Water**-type Pokémon, Gorebyss exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.

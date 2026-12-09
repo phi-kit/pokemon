@@ -27,3 +27,13 @@ Ursaluna lumbers through the peat-rich wetlands alongside Quagsire, Gastrodon, a
 ### Natural Enemies
 
 Ursaluna engages in ferocious turf battles with neighboring heavyweights like Kleavor, Machamp, and Gyarados along mireland borders. Agile mountain predators like Sneasler and towering Abomasnow also contest its foraging grounds during lean seasons.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Normal
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Fighting
+- **Resistances (0.5×):** Poison, Rock
+- **Immunities (0×):** Electric, Ghost
+
+As a dual **Ground / Normal**-type Pokémon, Ursaluna exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ghost** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

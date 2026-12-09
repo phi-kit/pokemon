@@ -23,3 +23,11 @@ Artistic Smeargle wanders sunlit groves and coastal cliffs alongside Grafaiai, M
 ### Natural Enemies
 
 Smeargle's habit of splashing bright tail-fluid onto boulders and tree trunks frequently infuriates territorial Primeape, Ursaring, and Houndour. Sneaky Meowth and Murkrow also harass it, trying to steal the colorful berries it crushes for pigment.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Smeargle relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

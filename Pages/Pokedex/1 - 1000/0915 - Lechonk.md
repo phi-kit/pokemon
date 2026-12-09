@@ -23,3 +23,11 @@ Guided by its remarkably keen nose, Lechonk roots through Paldean woodlands alon
 ### Natural Enemies
 
 Because Lechonk's fragrant, herb-fed scent is unmistakable, predators such as Houndour, Shinx, and Maschiff constantly stalk the edges of its foraging trails. It also flees in a panic from Staravia and Talonflame, dashing blindly into thorny brush to escape aerial dives.
+
+## Typing & Type Matchups
+
+- **Type:** Normal
+- **Weaknesses (2×):** Fighting
+- **Immunities (0×):** Ghost
+
+As a pure **Normal**-type Pokémon, Lechonk relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.

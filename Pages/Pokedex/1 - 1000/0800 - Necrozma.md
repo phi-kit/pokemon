@@ -27,3 +27,12 @@ Consumed by agony over its lost radiance, Necrozma keeps no true friends, though
 ### Natural Enemies
 
 Necrozma relentlessly hunts Solgaleo and Lunala across worlds, attempting to fuse with them and drain every drop of their solar and lunar brilliance. Its light-stealing rampages also unite Tapu Koko, Tapu Lele, Tapu Bulu, Tapu Fini, Silvally, and Zygarde in fierce opposition.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Necrozma exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

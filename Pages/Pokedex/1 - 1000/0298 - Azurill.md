@@ -23,3 +23,13 @@ Azurill bounces joyfully along sunny riverbanks alongside Pichu, Lotad, and Woop
 ### Natural Enemies
 
 Sly Poochyena and Zigzagoon stalk the sandy shallows hoping to grab Azurill's buoyant, nutrient-packed tail before it can bounce away. Overhead, sharp-eyed Wingull and Carvanha lurking near the drop-off pose constant hazards whenever it splashes too far from the reeds.
+
+## Typing & Type Matchups
+
+- **Type:** Normal / Fairy
+- **Strong Against (Offensive STAB 2×):** Fighting, Dragon, Dark
+- **Weaknesses (2×):** Poison, Steel
+- **Resistances (0.5×):** Bug, Dark
+- **Immunities (0×):** Ghost, Dragon
+
+As a dual **Normal / Fairy**-type Pokémon, Azurill exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ghost** and **Dragon** and 0.5× resistance against **Bug** and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

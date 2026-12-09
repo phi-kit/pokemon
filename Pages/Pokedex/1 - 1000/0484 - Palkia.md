@@ -27,3 +27,13 @@ Stabilizing the vast fabric of space with every breath, Palkia reveres Arceus ab
 ### Natural Enemies
 
 Palkia wages reality-shattering battles against Dialga along the borders of time and space, fiercely repels Giratina's incursions from the Distortion World, and intercepts extraterrestrial intruders like Deoxys.
+
+## Typing & Type Matchups
+
+- **Type:** Water / Dragon
+- **Strong Against (Offensive STAB 2×):** Fire, Ground, Rock, Dragon
+- **Weaknesses (2×):** Dragon, Fairy
+- **Resistances (0.5×):** Steel
+- **Quad Resistances (0.25×):** Fire, Water
+
+As a dual **Water / Dragon**-type Pokémon, Palkia exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.

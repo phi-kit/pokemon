@@ -23,3 +23,14 @@ Nidoking rules rocky steppes and cavernous hills alongside Nidoqueen, forming on
 ### Natural Enemies
 
 Nidoking engages in earth-shaking territorial clashes with Rhydon, Tyranitar, and Ursaring over cavern mouths and mineral veins. Powerful aquatic and ice-wielding adversaries like Blastoise, Gyarados, and Lapras also drive Nidoking back when it ventures too close to coastal cliffs.
+
+## Typing & Type Matchups
+
+- **Type:** Poison / Ground
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Grass, Poison, Rock, Steel, Fairy
+- **Weaknesses (2×):** Water, Ice, Ground, Psychic
+- **Resistances (0.5×):** Fighting, Bug, Rock, Fairy
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Electric
+
+As a dual **Poison / Ground**-type Pokémon, Nidoking exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Fighting**, **Bug**, **Rock**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ice**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.

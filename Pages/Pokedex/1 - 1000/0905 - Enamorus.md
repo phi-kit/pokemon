@@ -27,3 +27,14 @@ As the Herald of Spring, Enamorus flies in ancient seasonal harmony with the oth
 ### Natural Enemies
 
 Enamorus fiercely opposes harbingers of endless frost and decay such as Kyurem, Articuno, and Yveltal, whose bitter chill or blight resists spring's return. Territorial winter giants like Abomasnow and Glastrier also clash with it along thawing mountain passes.
+
+## Typing & Type Matchups
+
+- **Type:** Fairy / Flying
+- **Strong Against (Offensive STAB 2×):** Grass, Fighting, Bug, Dragon, Dark
+- **Weaknesses (2×):** Electric, Ice, Poison, Rock, Steel
+- **Resistances (0.5×):** Grass, Dark
+- **Quad Resistances (0.25×):** Fighting, Bug
+- **Immunities (0×):** Ground, Dragon
+
+As a dual **Fairy / Flying**-type Pokémon, Enamorus exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground** and **Dragon**, heavy 0.25× resistance to **Fighting** and **Bug**, and 0.5× resistance against **Grass** and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Poison**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

@@ -27,3 +27,13 @@ Towering over tropical groves like a living grove of palms, Exeggutor provides b
 ### Natural Enemies
 
 Exeggutor is fiercely targeted by scythe-limbed insects like Scyther, Pinsir, and Heracross that slice at its sturdy trunk to reach its sweet sap. Fire-breathing rivals such as Charizard and Magmar, as well as icy Weavile, pose severe threats to its tropical groves.
+
+## Typing & Type Matchups
+
+- **Type:** Grass / Psychic
+- **Strong Against (Offensive STAB 2×):** Water, Fighting, Poison, Ground, Rock
+- **Quad Weaknesses (4×):** Bug
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Ghost, Dark
+- **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
+
+As a dual **Grass / Psychic**-type Pokémon, Exeggutor exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).

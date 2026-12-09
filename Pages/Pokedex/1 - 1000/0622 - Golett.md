@@ -23,3 +23,14 @@ Sculpted from clay by an ancient civilization to protect people and Pokémon, Go
 ### Natural Enemies
 
 Golett stands firm against tomb-raiding intruders like Sandile, Krokorok, and Sableye whenever they try to loot its ancient halls. Reckless cavern diggers such as Drilbur also anger it by cracking the sacred walls it was built to defend.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Ghost
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Poison, Psychic, Rock, Ghost, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Ghost, Dark
+- **Resistances (0.5×):** Bug, Rock
+- **Quad Resistances (0.25×):** Poison
+- **Immunities (0×):** Normal, Electric, Fighting
+
+As a dual **Ground / Ghost**-type Pokémon, Golett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

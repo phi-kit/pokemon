@@ -23,3 +23,12 @@ Cradily lumbers across warm tidal shoals alongside Gastrodon and Lapras, anchori
 ### Natural Enemies
 
 Swift, blade-armed predators like Kabutops and Sharpedo tear through Cradily's coastal hunting grounds, forcing the heavy reef dweller to anchor itself and lash out with extendable tentacles. Icy deep-water hunters such as Walrein and Cloyster also chill its warm-water sanctuaries.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Grass
+- **Strong Against (Offensive STAB 2×):** Fire, Water, Ice, Ground, Flying, Bug, Rock
+- **Weaknesses (2×):** Ice, Fighting, Bug, Steel
+- **Resistances (0.5×):** Normal, Electric
+
+As a dual **Rock / Grass**-type Pokémon, Cradily exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Electric**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Bug**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

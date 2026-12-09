@@ -23,3 +23,14 @@ Scuttling silently across sandy seabeds and hidden tidal caves, Kabuto shares da
 ### Natural Enemies
 
 Kabuto competes fiercely with Omanyte for reef space and is relentlessly hunted by crushing shoreline predators such as Kingler, Pelipper, and Sharpedo. Grass-rooted coastal ambushers and voltage-wielding Chinchou also threaten Kabuto in shallow tide pools.
+
+## Typing & Type Matchups
+
+- **Type:** Rock / Water
+- **Strong Against (Offensive STAB 2×):** Fire, Ice, Ground, Flying, Bug, Rock
+- **Quad Weaknesses (4×):** Grass
+- **Weaknesses (2×):** Electric, Fighting, Ground
+- **Resistances (0.5×):** Normal, Ice, Poison, Flying
+- **Quad Resistances (0.25×):** Fire
+
+As a dual **Rock / Water**-type Pokémon, Kabuto exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).

@@ -23,3 +23,12 @@ Dancing rhythmically across arid plains, Maractus shares sun-drenched desert oas
 ### Natural Enemies
 
 Maractus shakes its spiky limbs like maracas specifically to startle and drive off hungry bird Pokémon like Unfezant, Mandibuzz, and Archeops that try to peck at its prized flower seeds. Aggressive desert grazers and predators like Krookodile also force it to keep its thorns raised.
+
+## Typing & Type Matchups
+
+- **Type:** Grass
+- **Strong Against (Offensive STAB 2×):** Water, Ground, Rock
+- **Weaknesses (2×):** Fire, Ice, Poison, Flying, Bug
+- **Resistances (0.5×):** Water, Electric, Grass, Ground
+
+As a pure **Grass**-type Pokémon, Maractus exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.

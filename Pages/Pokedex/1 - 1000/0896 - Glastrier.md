@@ -27,3 +27,12 @@ Though fiercely proud in the wild, Glastrier forms a legendary partnership with 
 ### Natural Enemies
 
 Spectrier is Glastrier's bitterest rival steed, with the two proud stallions clashing over dominance across the snowy Crown Tundra. Blazing volcanic titans like Heatran and Volcarona, as well as disciplined Lucario, also challenge its icy hooves.
+
+## Typing & Type Matchups
+
+- **Type:** Ice
+- **Strong Against (Offensive STAB 2×):** Grass, Ground, Flying, Dragon
+- **Weaknesses (2×):** Fire, Fighting, Rock, Steel
+- **Resistances (0.5×):** Ice
+
+As a pure **Ice**-type Pokémon, Glastrier exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.

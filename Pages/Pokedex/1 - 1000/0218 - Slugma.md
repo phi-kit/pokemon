@@ -23,3 +23,12 @@ Slugma glides slowly across volcanic slag fields alongside Torkoal, Numel, and M
 ### Natural Enemies
 
 Sudden downpours or splashes from wandering Quagsire, Golduck, and Politoed can rapidly harden Slugma's outer crust, leaving it vulnerable. Territorial Onix and Graveler also crush through its basalt ledges, forcing it to retreat deeper into active craters.
+
+## Typing & Type Matchups
+
+- **Type:** Fire
+- **Strong Against (Offensive STAB 2×):** Grass, Ice, Bug, Steel
+- **Weaknesses (2×):** Water, Ground, Rock
+- **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
+
+As a pure **Fire**-type Pokémon, Slugma exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.

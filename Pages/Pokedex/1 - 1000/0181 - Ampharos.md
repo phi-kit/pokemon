@@ -27,3 +27,12 @@ Ampharos stands atop coastal bluffs and mountain peaks as a living beacon, guidi
 ### Natural Enemies
 
 Predators that rely on darkness for ambush, including Honchkrow, Mightyena, and Tyranitar, resent Ampharos's blinding illumination and drive it from contested ridges. Ground-shaking Rhydon and Donphan also challenge its footing whenever it descends to rocky plains.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Ampharos exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.

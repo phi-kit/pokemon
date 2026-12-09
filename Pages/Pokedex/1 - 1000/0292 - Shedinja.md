@@ -23,3 +23,13 @@ Shedinja drifts silently through hushed, moonlit forests alongside Duskull and P
 ### Natural Enemies
 
 Curious Murkrow and Houndoom pose a fatal hazard to Shedinja, as a single ember or dark swipe shatters its fragile, hollow husk. Fierce territorial Talonflame and Aerodactyl also scatter Shedinja effortlessly with blasts of wind and flame.
+
+## Typing & Type Matchups
+
+- **Type:** Bug / Ghost
+- **Strong Against (Offensive STAB 2×):** Grass, Psychic, Ghost, Dark
+- **Weaknesses (2×):** Fire, Flying, Rock, Ghost, Dark
+- **Resistances (0.5×):** Grass, Poison, Ground, Bug
+- **Immunities (0×):** Normal, Fighting
+
+As a dual **Bug / Ghost**-type Pokémon, Shedinja exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Dark** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Grass**, **Poison**, **Ground**, and **Bug**. On the downside, it must stay cautious against **Fire**, **Flying**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

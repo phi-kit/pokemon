@@ -23,3 +23,13 @@ Claydol patrols forgotten desert temples in solemn partnership with Sigilyph and
 ### Natural Enemies
 
 Relentless desert tyrants like Krookodile and Tyranitar smash straight through the ruined monoliths Claydol guards, sparking devastating psychic and earthen clashes. Cunning Sableye and Banette drawn to ancient artifacts also ambush Claydol from the shadows of collapsed columns.
+
+## Typing & Type Matchups
+
+- **Type:** Ground / Psychic
+- **Strong Against (Offensive STAB 2×):** Fire, Electric, Fighting, Poison, Rock, Steel
+- **Weaknesses (2×):** Water, Grass, Ice, Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Poison, Psychic, Rock
+- **Immunities (0×):** Electric
+
+As a dual **Ground / Psychic**-type Pokémon, Claydol exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Fighting**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fighting**, **Poison**, **Psychic**, and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

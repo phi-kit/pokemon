@@ -23,3 +23,12 @@ When its twin brains align in harmony, Duosion shares focused telepathic stillne
 ### Natural Enemies
 
 Duosion frequently clashes with its psychic counterpart Gothorita and territorial Beheeyem over high-altitude sanctuaries. Aggressive ambushers like Liepard and Krokorok also exploit moments when its divided brains disagree.
+
+## Typing & Type Matchups
+
+- **Type:** Psychic
+- **Strong Against (Offensive STAB 2×):** Fighting, Poison
+- **Weaknesses (2×):** Bug, Ghost, Dark
+- **Resistances (0.5×):** Fighting, Psychic
+
+As a pure **Psychic**-type Pokémon, Duosion exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.

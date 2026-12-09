@@ -23,3 +23,12 @@ Though notoriously ill-tempered, Zebstrika shares vast savannas with Sawsbuck an
 ### Natural Enemies
 
 Zebstrika frequently erupts into explosive territorial clashes with stubborn Bouffalant and proud Braviary over prime plains. Ground-dwelling ambushers like Excadrill and Krookodile also provoke its fury by collapsing the flat grasslands it needs to gallop at full speed.
+
+## Typing & Type Matchups
+
+- **Type:** Electric
+- **Strong Against (Offensive STAB 2×):** Water, Flying
+- **Weaknesses (2×):** Ground
+- **Resistances (0.5×):** Electric, Flying, Steel
+
+As a pure **Electric**-type Pokémon, Zebstrika exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
