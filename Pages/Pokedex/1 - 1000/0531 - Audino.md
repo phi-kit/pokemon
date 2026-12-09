@@ -3,3 +3,17 @@
 ![Audino](../1%20-%201000%20(Images)/0531.jpg)
 
 By pressing its sensitive ear feelers against a creature, Audino reads heartbeats and emotional tremors with clinical precision, making it an indispensable partner inside Pokémon Centers. Its acute hearing catches the faintest rustle of distant footsteps across quiet meadows. Though seasoned trainers sheepishly joke that rustling grass lures them into relentless battles for rapid experience, regional folklore insists a wild Audino willingly endures these bouts to toughen promising youths.
+
+## Family
+
+### Pre-Evolutions
+
+Audino does not evolve from any other Pokémon. Naturally compassionate and perceptive, it uses the sensitive feelers on its ears to listen to heartbeats and gauge the health and emotions of those nearby.
+
+### Evolutions
+
+Audino does not have a permanent evolution into another species. Its innate nurturing physiology is already complete in its standard form.
+
+### Alternative Forms
+
+When bonded deeply with a Trainer holding a Key Stone and carrying the Audinite Mega Stone, Audino can temporarily undergo Mega Evolution into Mega Audino. In this serene Normal/Fairy-type form, its fur turns snowy white like a physician's coat, and its secondary feelers emit calming pulses that soothe hostility and lull nearby foes into peaceful slumber.

@@ -3,3 +3,13 @@
 ![Milcery](../1%20-%201000%20(Images)/0868.jpg)
 
 Condensed from sweet-scented airborne moisture, Milcery's body consists of fresh cream that smells faintly of vanilla and grows richer when raised with genuine affection. Bakers consider a Milcery wandering into a kitchen a sign of peak pastry fortune, as its Sweet Veil aura wards off drowsiness while infusing desserts with delicate aroma. Culinary folklore across Wedgehurst holds that Galar's finest whipped toppings were never invented by chefs at all, but gifted by wild Milcery dancing over warm teacups.
+
+## Family
+
+### Pre-Evolutions
+
+Milcery is the first stage of its evolutionary line and has no pre-evolutions. Formed from airborne particles of sweet cream, it drifts gently through the air until it bonds with a caring Trainer.
+
+### Evolutions
+
+Milcery evolves into Alcremie when it holds a specialty Sweet—a Strawberry, Love, Berry, Clover, Flower, Star, or Ribbon Sweet—and its Trainer performs a celebratory spinning dance. The time of day, spin direction, and duration of the whirl all blend together to determine the final flavor of Alcremie's whipped cream.

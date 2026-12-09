@@ -3,3 +3,13 @@
 ![Lileep](../1%20-%201000%20(Images)/0345.jpg)
 
 Extinct for a hundred million years before modern science restored it from Root Fossils, Lileep anchors firmly to seafloor boulders using Suction Cups. Disguised as swaying purple seaweed, it waves petal-like tentacles to beckon careless fish before engulfing them whole. Paleo-ecologists point out that the glowing yellow spots inside its hood are false eyes, conjuring vivid visions of primordial reefs where every colorful sea-flower concealed a patient ambush.
+
+## Family
+
+### Pre-Evolutions
+
+Lileep is the revived first stage of an ancient evolutionary line and has no pre-evolution. Restored to life from a Root Fossil after vanishing roughly one hundred million years ago, it anchors itself to seafloor boulders and sways its pink tentacles like harmless seaweed.
+
+### Evolutions
+
+As Lileep matures and adapts to modern oceans, it evolves into Cradily. Shedding its stationary disguise, it develops a stout, movable base and an extendable neck capable of ambushing prey across shallow coastal reefs.

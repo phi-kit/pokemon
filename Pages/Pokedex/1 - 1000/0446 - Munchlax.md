@@ -3,3 +3,13 @@
 ![Munchlax](../1%20-%201000%20(Images)/0446.jpg)
 
 Swallowing whole meals without chewing, Munchlax hides emergency snacks inside its shaggy fur and digests even rotten scraps thanks to formidable stomach acids. It wanders forest trails at a sleepy pace, forgetting the food tucked into its coat until hunger strikes again. Ranchers view its bottomless appetite with bewildered fondness, passing around playful folklore that a Munchlax once slept through a blizzard simply by dreaming of berry orchards.
+
+## Family
+
+### Pre-Evolutions
+
+Munchlax is the baby stage of its evolutionary line and has no pre-evolution. Born with a bottomless appetite, it stashes food beneath its thick fur and swallows entire meals nearly whole without a second thought.
+
+### Evolutions
+
+When a Munchlax is raised with deep friendship, care, and abundant nourishment, it evolves into Snorlax. Its restless foraging gives way to immense bulk and legendary, uninterrupted slumbers.

@@ -3,3 +3,13 @@
 ![Porygon-Z](../1%20-%201000%20(Images)/0474.jpg)
 
 Created when unauthorized, buggy software—the infamous Dubious Disc—was forced onto Porygon2 in hopes of enabling interdimensional travel, Porygon-Z behaves with unsettling, twitchy unpredictability. Its detached head tilts at unnatural angles and its digital cry stutters like corrupted audio, clearly showing that its dimensional patch never functioned as intended. Tech circles debate to this day whether those violent glitches are merely broken code—or fleeting static from alien dimensions bleeding straight through its fractured wireframe.
+
+## Family
+
+### Pre-Evolutions
+
+Porygon-Z evolves from Porygon2—itself an upgraded evolution of the artificial Pokémon Porygon—when traded while holding a Dubious Disc. The unverified software patch was intended to enable interdimensional travel, yet it left Porygon-Z with erratic, twitching behavior.
+
+### Evolutions
+
+Porygon-Z does not evolve further, standing as the unstable, cutting-edge endpoint of the Porygon line. Researchers still debate whether its bizarre motions reflect a programming flaw or an alien mode of perception.

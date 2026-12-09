@@ -3,3 +3,13 @@
 ![Tyrogue](../1%20-%201000%20(Images)/0236.jpg)
 
 Brimming with restless fighting spirit, Tyrogue challenges opponents many times its size and rises immediately after every tumble to demand another match. Its physique shifts subtly with the regimen it follows, channeling raw offense, steadfast guard, or fluid balance into three distinct martial evolutions. Dojo masters compare this pint-sized brawler to uncast iron, believing each bruise and stubborn stance slowly reveals the legendary discipline sleeping within its blood.
+
+## Family
+
+### Pre-Evolutions
+
+Tyrogue is an infant base-stage Pokémon with no pre-evolution. Brimming with restless fighting spirit, it constantly challenges larger opponents to test its mettle and never backs down from a bout.
+
+### Evolutions
+
+As Tyrogue matures through rigorous training and battle experience, its evolution branches according to its physical development: it becomes Hitmonlee if its offensive striking power surpasses its defense, Hitmonchan if its defensive resilience surpasses its offense, or Hitmontop if its offensive and defensive strengths are perfectly balanced.

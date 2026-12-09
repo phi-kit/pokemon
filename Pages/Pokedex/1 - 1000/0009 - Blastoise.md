@@ -3,3 +3,17 @@
 ![Blastoise](../1%20-%201000%20(Images)/0009.jpg)
 
 Twin pressurized cannons emerge from Blastoise's heavy carapace, firing water jets powerful enough to punch cleanly through thick steel plating from over one hundred sixty feet away. To absorb the bone-rattling recoil of its hydro barrages, this aquatic powerhouse deliberately packs on immense weight and anchors its clawed feet deep into shoreline bedrock. Naval folklore tells of lone Blastoise guarding fog-shrouded lighthouses against raging typhoons, using their cannons as storm-breakers while guiding lost wooden vessels safely back toward harbor lights.
+
+## Family
+
+### Pre-Evolutions
+
+Blastoise evolves from Wartortle after developing the massive musculature and reinforced shell structure necessary to withstand the recoil of its hydro cannons. It is the fully realized apex of the Squirtle evolutionary line.
+
+### Evolutions
+
+Blastoise is a final-stage species with no further natural evolutions. Its heavy armor and high-pressure water jets represent the pinnacle of its biological development.
+
+### Alternative Forms
+
+Resonating with a Blastoisinite allows Blastoise to Mega Evolve, merging its twin shoulder jets into a single colossal dorsal cannon while adding secondary jets to its arms. Under the influence of Gigantamax energy in Galar, Gigantamax Blastoise expands its shell into a towering mobile fortress bristling with dozens of artillery-like water cannons.

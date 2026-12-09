@@ -3,3 +3,13 @@
 ![Roggenrola](../1%20-%201000%20(Images)/0524.jpg)
 
 Sculpted from clay compressed underground over centuries, Roggenrola hides no eyes at all—only a hollow, hexagonal ear cavity through which it hears footsteps and tremors. Curiosity compels it to follow distant voices, though touching that sensitive core invites an immediate, rocky tackle. Miners tell eerie tales of deep caves humming like organ pipes when dozens of Roggenrola shift beneath Unova's crust. Many fans speculate its geometric aperture echoes the resonant heart of an ancient meteorite.
+
+## Family
+
+### Pre-Evolutions
+
+Roggenrola is the first stage of its evolutionary line and has no pre-evolution. Compressed underground by immense tectonic pressure, its body is as hard as steel and houses a glowing energy core beneath its hexagonal ear.
+
+### Evolutions
+
+As Roggenrola's internal energy intensifies through growth and combat, it evolves into Boldore. The excess power can no longer be contained inside its rocky shell and erupts outward as radiant orange crystals.

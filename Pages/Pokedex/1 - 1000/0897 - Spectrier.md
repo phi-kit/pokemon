@@ -3,3 +3,17 @@
 ![Spectrier](../1%20-%201000%20(Images)/0897.jpg)
 
 As silent as a winter shadow, Spectrier gallops through moonlit valleys by absorbing the life force of sleeping creatures instead of relying on sight. Its spectral kicks allegedly strip souls from wandering bodies, leaving frost-bitten travelers waking in cold sweats without remembering their dreams. Crown Tundra ghost stories whisper that Spectrier was once Calyrex's loyal warhorse felled in ancient battle, lingering as an ethereal stallion drawn only to solitary graves and spectral carrots.
+
+## Family
+
+### Pre-Evolutions
+
+Spectrier is a phantom Legendary steed of the Crown Tundra with no pre-evolutions. Roaming silently through moonlit nights, it absorbs the life force of sleeping creatures.
+
+### Evolutions
+
+Spectrier does not evolve further. Its ethereal speed and ghostly aura are enduring traits of its Legendary nature.
+
+### Alternative Forms
+
+Although Spectrier has no standalone alternate form, it can merge with Calyrex using the sacred Reins of Unity. United as Shadow Rider Calyrex, Spectrier's eerie spectral speed amplifies Calyrex's psychic sovereignty to extraordinary heights.

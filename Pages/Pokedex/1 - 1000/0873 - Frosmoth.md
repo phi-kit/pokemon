@@ -3,3 +3,13 @@
 ![Frosmoth](../1%20-%201000%20(Images)/0873.jpg)
 
 Spreading translucent wings cooled to minus 290 degrees Fahrenheit, Frosmoth scatters freezing, snow-like scales across Galarian mountains as it glides silently beneath moonlight. Despite its delicate grace and Ice Scales resilience, this nocturnal sentinel shows zero mercy to anyone who tramples snowy fields or pollutes pristine springs, whipping up blinding blizzards in retribution. Alpine folklore reveres Frosmoth as winter's quiet judge, teaching hikers to leave snowdrifts unscarred lest icy wings extinguish their campfire.
+
+## Family
+
+### Pre-Evolutions
+
+Frosmoth evolves from Snom once the snow-eating larva develops profound affection for its Trainer and undergoes metamorphosis at night. Its modest icy bumps blossom into luminous, frost-dusted wings.
+
+### Evolutions
+
+Frosmoth is the final stage of its evolutionary line and does not evolve further. Gliding silently over frozen peaks to punish those who despoil the wilderness, it represents its species' complete maturity.

@@ -3,3 +3,13 @@
 ![Woobat](../1%20-%201000%20(Images)/0527.jpg)
 
 Dwelling in pitch-black caverns, Woobat navigates narrow stone passages by emitting ultrasonic pulses from its distinctive heart-shaped nostril. When resting, it anchors itself to cavern ceilings through sheer suction, leaving behind a faint heart-shaped imprint on the rock face. Superstitious spelunkers prize these markings as charms of good fortune, while ecological lore suggests the fluffy fuzz hiding its eyes evolved alongside distant Zubat cousins to shield against abrasive cave dust.
+
+## Family
+
+### Pre-Evolutions
+
+Woobat is the initial stage of its evolutionary family and does not evolve from any other Pokémon. Roosting in dark caves and dense forests, it clings to cavern ceilings with its heart-shaped nostrils and emits ultrasonic waves.
+
+### Evolutions
+
+Woobat evolves into Swoobat when it forms a deep, heartfelt bond of trust and affection with its Trainer. The emotional warmth awakens its dormant psychic faculties and elongates its wings and tail.

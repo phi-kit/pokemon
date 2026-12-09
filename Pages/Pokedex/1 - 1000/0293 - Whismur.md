@@ -3,3 +3,13 @@
 ![Whismur](../1%20-%201000%20(Images)/0293.jpg)
 
 Timid and soft-spoken, Whismur usually murmurs at a volume barely louder than rustling grass, hiding quietly inside dark caves like Rusturf Tunnel. When startled, however, it claps its ears shut and unleashes shrieks as deafening as a jet engine, breathing through hidden ear canals so it never needs to pause for air. Hoenn miners carry thick earmuffs and speak in hushed tones underground, joking that one dropped wrench turns a peaceful cavern into an echo chamber of panic. Once exhausted, it quickly cries itself asleep.
+
+## Family
+
+### Pre-Evolutions
+
+Whismur is the base stage of its evolutionary line and does not evolve from any other Pokémon. Normally soft-spoken and easily startled, it lets out an ear-splitting cry as loud as a jet engine when frightened, inhaling continuously through its ear holes so it never pauses for breath.
+
+### Evolutions
+
+As Whismur grows bolder and develops greater lung capacity through experience, it evolves into Loudred, whose speaker-like ears can topple wooden structures. Further maturation turns Loudred into Exploud, a living pipe organ of thunderous sound.

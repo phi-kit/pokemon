@@ -3,3 +3,13 @@
 ![Blitzle](../1%20-%201000%20(Images)/0522.jpg)
 
 Blitzle thrives under bruised thunderheads, raising its zigzag mane like a living lightning rod to drink stray bolts from the sky. The stored electricity pulses visibly down its crest, letting herds coordinate frantic night sprints across dark savannas through rhythmic flashes. Ranchers along Unova's grasslands claim you can predict a summer squall hours early by watching young Blitzle kick up sparks in unison. When a storm finally breaks, their joyous whinnies crackle louder than distant thunder.
+
+## Family
+
+### Pre-Evolutions
+
+Blitzle is the initial stage of its evolutionary family and does not evolve from any other Pokémon. Living in herds across sunlit savannas, young Blitzle communicate by flashing the electrified manes atop their heads.
+
+### Evolutions
+
+As Blitzle grows stronger and absorbs greater electrical charges from storm clouds, it evolves into Zebstrika. Its body becomes sleeker and far more tempestuous, enabling it to gallop at lightning speed.

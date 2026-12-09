@@ -3,3 +3,17 @@
 ![Metagross](../1%20-%201000%20(Images)/0376.jpg)
 
 Forged from the magnetic fusion of two Metang, Metagross links four brains into a neural network faster than any supercomputer. Folding its steel legs to levitate via electromagnetism, it crushes prey beneath its massive body and feeds through the mouth on its underside. Hoenn mountaineers whisper that its cross-shaped face plate acts as an ancient seal, theorizing that forgotten civilizations consulted these calculating titans as living observatories long before human machines existed.
+
+## Family
+
+### Pre-Evolutions
+
+Metagross is the final natural evolution of Beldum, formed when two Metang magnetically merge into a single towering, four-legged titan. Its four linked brains process complex battle calculations in fractions of a second while it pins prey beneath its massive steel frame.
+
+### Evolutions
+
+Metagross does not evolve further through natural growth. Folding its four heavy legs neatly beneath its body, it uses intense magnetism to hover and glide silently through the air.
+
+### Alternative Forms
+
+When holding a Metagrossite and resonating with a Trainer's Key Stone, Metagross undergoes Mega Evolution into Mega Metagross. In an astonishing display of magnetic convergence, a Metagross, a Metang, and two Beldum link together into a hovering, golden-clawed colossus whose merciless intellect drives it to secure victory at any cost.

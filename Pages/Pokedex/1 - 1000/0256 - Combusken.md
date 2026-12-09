@@ -3,3 +3,13 @@
 ![Combusken](../1%20-%201000%20(Images)/0256.jpg)
 
 Forged by relentless sprints across rugged hillsides and scorching plains, Combusken develops muscular legs capable of unleashing ten blistering kicks in a single second. Before striking, it lets loose piercing, resonant cries that rattle opponents while sharpening its own fighting spirit to a razor edge. Martial artists in Hoenn’s remote dojos claim traditional rapid-kick forms were first copied from watching wild flocks spar at sunrise. Even amidst intense bouts, its internal flame surges hotter with every breath, scorching the air around its talons.
+
+## Family
+
+### Pre-Evolutions
+
+Combusken evolves from Torchic as its internal flame intensifies and its physique toughens through rigorous running and sparring. Shedding its fragile chick-like build, it gains muscular legs capable of delivering ten kicks in a single second.
+
+### Evolutions
+
+Once Combusken refines its fighting spirit and learns to channel its blazing heat through both limbs and instincts, it evolves into Blaziken. This final stage towers over its predecessor and can clear a thirty-story building in a single bound.

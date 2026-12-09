@@ -3,3 +3,17 @@
 ![Corsola](../1%20-%201000%20(Images)/0222.jpg)
 
 Thriving only in crystal-clear tropical currents, Corsola draws nourishment through the glowing coral branches crowning its head, regenerating broken tips within days. Harbor towns prize its shed coral as protective charms, though this peaceful Pokémon faces relentless predation from Mareanie and sudden ocean pollution. Seafarers view flourishing Corsola clusters as the ocean's truest pulse—and in whispered maritime lore, fading pink reefs serve as a solemn warning that the seas are falling ill.
+
+## Family
+
+### Pre-Evolutions
+
+Corsola is a base-stage Pokémon with no pre-evolution. Standard Water- and Rock-type Corsola thrive in warm, clear tropical seas, continually shedding and regrowing their pink coral branches.
+
+### Evolutions
+
+Standard Johto Corsola does not evolve any further. However, the Ghost-type Galarian Corsola evolves into Cursola as its restless spectral energy matures and overflows its brittle shell.
+
+### Alternative Forms
+
+In the Galar region, sudden ancient climate shifts wiped out local reefs and gave rise to Galarian Corsola, a bleached-white Ghost-type regional variant. Resembling dead coral strewn across old seafloors, it curses anyone who accidentally kicks it and drains the vitality of living creatures before eventually evolving into Cursola.

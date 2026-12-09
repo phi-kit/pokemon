@@ -3,3 +3,17 @@
 ![Indeedee](../1%20-%201000%20(Images)/0876.jpg)
 
 Sensing emotions through the twin horns crowning its head, Indeedee thrives on gratitude and positive feelings, dedicating itself as a tireless attendant in both woodland clearings and sprawling manor halls. Males act as stoic bodyguards and attentive valets, while females excel as nurturing caretakers who keep their charges healthy and calm. Old Galarian estate legends even whisper that an Indeedee's Psychic Terrain manifests only where hospitality is genuine, turning harsh guests away with invisible, comforting pressure.
+
+## Family
+
+### Pre-Evolutions
+
+Indeedee is a standalone species with no pre-evolutions. From youth, it uses the sensitive horns on its head to read emotions and seek out gratitude from companions.
+
+### Evolutions
+
+Indeedee does not evolve into any other Pokémon. Its empathetic instincts and psychic attentiveness are fully developed from the beginning.
+
+### Alternative Forms
+
+Indeedee exhibits distinct male and female forms that differ in appearance, disposition, and battle style. Male Indeedee have upward-curving horns, a proud and composed bearing, and specialize in offensive psychic power while serving as diligent valets; female Indeedee have downward-curving horns, a warm nurturing nature, and excel at protective, supportive techniques while caring for allies and young.

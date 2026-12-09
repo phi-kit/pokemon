@@ -3,3 +3,13 @@
 ![Tadbulb](../1%20-%201000%20(Images)/0938.jpg)
 
 Drifting gracefully above muddy riverbanks, Tadbulb generates electricity by rapidly shaking its tail, inflating its plump body with stored charge until it floats like a glowing lantern. When danger approaches, its bulbous head flashes in rhythmic warning pulses that ripple across entire marshland schools after dusk. Rural anglers joke that a cluster of Tadbulb makes the world's most reliable—and easily startled—nightlight along foggy piers. Its Static skin ensures that any predator foolish enough to nip at it receives an immediate jolt.
+
+## Family
+
+### Pre-Evolutions
+
+Tadbulb is the starting point of its evolutionary line, with no known pre-evolutions. It floats effortlessly through damp air by generating mild electrical currents with its wagging tail.
+
+### Evolutions
+
+When exposed to the concentrated electrical resonance of a Thunder Stone, Tadbulb undergoes a rapid transformation into Bellibolt. Its supple body expands into a round, dynamo-like form capable of discharging powerful jolts.

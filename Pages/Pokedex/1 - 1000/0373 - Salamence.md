@@ -3,3 +3,17 @@
 ![Salamence](../1%20-%201000%20(Images)/0373.jpg)
 
 Driven by an obsession carried since infancy, Salamence literally rewrote its cellular blueprint to sprout sweeping crimson wings and claim the open sky. Overwhelmed by ecstatic triumph, it wheels above mountain peaks spouting celebratory torrents of flame—though crossing its path in anger invites devastating, blind fury. Mountain folk view a newly evolved Salamence carving fiery arcs across twilight clouds as both a majestic spectacle and an urgent cue to clear the ridges.
+
+## Family
+
+### Pre-Evolutions
+
+Salamence is the final natural evolution of Bagon, having emerged from Shelgon's armored chrysalis after generations of wishing to fly literally rewrote its cellular structure. Overwhelmed by exhilaration upon gaining its wings, it tears across the heavens breathing scorching flames.
+
+### Evolutions
+
+Salamence stands at the summit of its natural evolutionary line and does not evolve further. Its fierce pride and blazing speed make it one of the most formidable draconic rulers of the skies.
+
+### Alternative Forms
+
+When holding a Salamencite and resonating with a Trainer's Key Stone, Salamence undergoes Mega Evolution into Mega Salamence. Its twin wings fuse into a colossal, razor-sharp crimson crescent blade, and it tucks its forelegs into its streamlined armored vest to slice through the air at supersonic speed—though the overwhelming rush of power can make it dangerously aggressive.

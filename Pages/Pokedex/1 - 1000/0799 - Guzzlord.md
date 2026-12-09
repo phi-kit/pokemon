@@ -3,3 +3,13 @@
 ![Guzzlord](../1%20-%201000%20(Images)/0799.jpg)
 
 Driven by bottomless hunger, Guzzlord extends twin grappling tongues from a cavernous maw to devour boulders, skyscrapers, and entire oceans whole. Remarkably, its digestive tract leaves zero waste behind, annihilating everything it swallows directly into raw energy. Survivors' tales from the devastated Ultra Ruin fuel chilling theories that UB-05 Glutton is no mere alien invader, but a living apocalypse born from a ruined world's unchecked pollution—forever screaming for a meal that can never satisfy.
+
+## Family
+
+### Pre-Evolutions
+
+Guzzlord has no pre-evolutions. Designated Ultra Beast UB-05 Glutton, it wanders through the ruined expanses of the Ultra Ruin with an insatiable, cavernous maw.
+
+### Evolutions
+
+Guzzlord does not evolve. Everything it swallows—from towering buildings to sheer cliffs—is converted completely into energy, leaving nothing behind in its wake.

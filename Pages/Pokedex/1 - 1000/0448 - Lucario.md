@@ -3,3 +3,17 @@
 ![Lucario](../1%20-%201000%20(Images)/0448.jpg)
 
 Reading the thoughts and movements of opponents through subtle aura ripples, Lucario strikes from over half a mile away in spirit before closing in with lethal precision. Its spiked paws channel concentrated aura spheres born of fierce discipline and unwavering loyalty to virtuous trainers. Immortalized in legends of the Aura Guardians, Lucario remains the subject of enduring folklore claiming it only reveals its true strength to hearts completely free of deceit.
+
+## Family
+
+### Pre-Evolutions
+
+Lucario evolves from Riolu through deep daytime friendship and disciplined harmony with its Trainer. As it matures, its slender frame gains steel-like spikes and an extraordinary sensitivity to the aura of every living thing.
+
+### Evolutions
+
+Lucario does not evolve further through natural means, standing as the fully realized martial master of the Riolu line. However, its aura can be pushed to an explosive peak through Mega Evolution.
+
+### Alternative Forms
+
+When holding a Lucarionite in harmony with a Trainer's Key Stone, Lucario undergoes Mega Evolution into Mega Lucario. Overflowing aura stains parts of its fur black and red, heightening its combative instincts and empowering its strikes to merciless intensity.

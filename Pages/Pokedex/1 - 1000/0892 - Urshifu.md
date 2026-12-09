@@ -3,3 +3,17 @@
 ![Urshifu](../1%20-%201000%20(Images)/0892.jpg)
 
 Having mastered the rigorous trials of either the Tower of Darkness or the Tower of Waters, Urshifu channels boundless fighting spirit into two starkly opposed martial styles. Single Strike Urshifu delivers one devastating blow designed to shatter defenses instantly, whereas Rapid Strike Urshifu unleashes an unbroken torrent of punches like crashing ocean surf. Remote island legends tell of wandering monks who watched wild Urshifu train beneath waterfalls, modeling entire regional martial arts after its shifting breath.
+
+## Family
+
+### Pre-Evolutions
+
+Urshifu evolves from Kubfu after the young martial artist masters its chosen discipline and reads either the Scroll of Darkness or the Scroll of Waters. The revelation channels Kubfu's raw determination into supreme combat artistry.
+
+### Evolutions
+
+Urshifu is fully evolved and does not evolve further. Its perfected fighting stance represents the ultimate mastery of the Isle of Armor's martial traditions.
+
+### Alternative Forms
+
+Urshifu exists in two permanent martial styles determined by the scroll it viewed as a Kubfu: Single Strike Style, which channels Dark-type ferocity into one devastating, decisive blow, and Rapid Strike Style, which unleashes Water-type precision in a flowing flurry of strikes. Moreover, each style possesses its own distinct Gigantamax form—Gigantamax Single Strike Style glows with fiery crimson wrath, while Gigantamax Rapid Strike Style radiates serene, surging azure energy.

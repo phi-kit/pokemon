@@ -3,3 +3,13 @@
 ![Luxio](../1%20-%201000%20(Images)/0404.jpg)
 
 Sharp claws laced with surging voltage allow Luxio to fell prey with a single grazing swipe, yet this proud lynx rarely hunts alone. Members of a pride clasp their star-tipped tails together, sharing steady electrical pulses like a living circuit to coordinate ambushes and comfort wounded kin. Trainers often compare its unruly mane and fierce stance to a spirited adolescent testing its newfound spark. Mountain folklore warns that when a pack's linked tails glow in unison, lightning soon answers from above.
+
+## Family
+
+### Pre-Evolutions
+
+Luxio evolves from Shinx once the cub develops sharper claws and the ability to channel potent voltage directly through them. Its darker mane begins to thicken as it takes on a protective role within its pride.
+
+### Evolutions
+
+Through continued growth and mastery of its bioelectric energy, Luxio evolves into Luxray, its final stage. Its eyes gain the extraordinary power to see straight through solid walls in search of prey or endangered packmates.

@@ -3,3 +3,13 @@
 ![Gothorita](../1%20-%201000%20(Images)/0575.jpg)
 
 Drawing psychic vitality directly from clear night skies, Gothorita arranges river pebbles into eerie geometric mirrors of distant constellations whenever starlight bathes the hills. Once empowered, it weaves hypnotic whispers to puppet sleeping travelers or guide unsuspecting children toward moonlit clearings under false dreams. Rural folklore still urges families to latch window shutters on cloudless evenings, warning that neat circles of garden stones signal a Gothorita rehearsing star-bound spells.
+
+## Family
+
+### Pre-Evolutions
+
+Gothorita evolves from Gothita once the young psychic awakens its connection to the night sky. Drawing power from starlight, it guides lost travelers—or occasionally leads them astray—through subtle telepathic suggestion.
+
+### Evolutions
+
+With further psychic maturation and cosmic attunement, Gothorita evolves into Gothitelle. Its vision expands across vast gulfs of space and time, enabling it to glimpse the distant future in the alignment of stars.

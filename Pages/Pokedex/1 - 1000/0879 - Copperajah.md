@@ -3,3 +3,17 @@
 ![Copperajah](../1%20-%201000%20(Images)/0879.jpg)
 
 Copperajah's oxidized green plating shrugs off water and rust alike, allowing herds of these gentle titans to reshape mountainsides with trunks strong enough to crush bedrock. Though docile toward trusted caretakers, it grows stubborn when startled, stomping the earth to test ground stability before marching forward. Many scholars and trainers suspect its ancestors hailed from an ancient eastern empire outside Galar, where royal architects once adorned temple facades with shed flakes of its polished bronze hide.
+
+## Family
+
+### Pre-Evolutions
+
+Copperajah evolves from Cufant once the hardworking calf matures into a colossal, green-patinated powerhouse. Its formidable trunk gains the strength to pulverize solid rock with ease.
+
+### Evolutions
+
+Copperajah is the final stage of its evolutionary line and does not evolve further. Its waterproof, oxidized hide and earth-shattering grip mark its full maturity.
+
+### Alternative Forms
+
+In Galar's Power Spots, Copperajah can undergo Gigantamaxing to become Gigantamax Copperajah. Rising onto its hind legs into a massive, fortress-like silhouette, its trunk expands into an enormous steel-crushing appendage capable of flattening entire mountainsides.

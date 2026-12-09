@@ -3,3 +3,13 @@
 ![Thwackey](../1%20-%201000%20(Images)/0811.jpg)
 
 Obsessed with maintaining an unbroken tempo, this energetic drummer wields two stout sticks and practices complex beats from dawn until dusk. The faster it strikes logs, boulders, and rivals, the deeper the respect it earns from its forest troop, often losing track of danger in the thrill of the rhythm. Rural woodcutters say you can navigate misty Galarian thickets blindfolded simply by following the echoing cadence of competing Thwackey.
+
+## Family
+
+### Pre-Evolutions
+
+Thwackey evolves from Grookey once the young chimpanzee develops keen rhythmic precision and learns to wield two wooden sticks in tandem. Traces of Grookey's playful energy remain, though now channeled into relentless beat-keeping.
+
+### Evolutions
+
+When Thwackey attains complete command over tempo and harmony within its forest troop, it evolves into Rillaboom. Its two drumsticks are then joined by a massive stump drum that channels verdant power.

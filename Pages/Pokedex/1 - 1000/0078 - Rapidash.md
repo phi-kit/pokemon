@@ -3,3 +3,17 @@
 ![Rapidash](../1%20-%201000%20(Images)/0078.jpg)
 
 Capable of galloping at 150 miles per hour after just ten strides, Rapidash races across plains with its fiery mane streaming like a comet's tail. Competitive by nature, it instinctively chases speeding trains or rival Pokémon, its hooves barely grazing the ground as its flames flare brighter with every surge of speed. Courier guilds pass down legends of Rapidash outrunning lightning storms along Kanto's highways, leaving charred hoofprints that glow until dawn. Only the steadiest riders can stay astride once it hits full stride.
+
+## Family
+
+### Pre-Evolutions
+
+Rapidash evolves from Ponyta once its stride reaches blistering speed and its flaming mane flares along its entire spine. Galarian Rapidash evolves from Galarian Ponyta as its psychic horn lengthens and its Fairy-attuned aura awakens.
+
+### Evolutions
+
+Rapidash is the final stage of its evolutionary line and has no further evolutions. Mature Kantonian Rapidash gallop at speeds approaching one hundred fifty miles per hour, racing anything swift that crosses their plains.
+
+### Alternative Forms
+
+Galarian Rapidash is a Psychic- and Fairy-type regional variant revered for its proud, noble bearing. It dashes lightly through enchanted forests while firing razor-sharp psychic blades from its gleaming spiral horn.

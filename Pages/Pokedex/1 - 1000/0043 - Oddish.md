@@ -3,3 +3,13 @@
 ![Oddish](../1%20-%201000%20(Images)/0043.jpg)
 
 By day, Oddish buries its round indigo body up to its sprouting leaves to disguise itself as an ordinary weed while drinking soil nutrients. Once moonlight bathes the meadow, it uproots itself on stubby feet and wanders up to a thousand feet to scatter fresh seeds. Herbalists traditionally knew it as Wandering Weed, and villagers whisper that pulling one carelessly at midnight fills the woods with shrill, echoing cries.
+
+## Family
+
+### Pre-Evolutions
+
+Oddish is a first-stage botanical species with no known pre-evolution. During the day it buries its round body in fertile soil to soak up nutrients, emerging at night to wander up to a thousand feet while scattering seeds.
+
+### Evolutions
+
+Through steady nutrient absorption and maturation, Oddish sprouts a drooling blossom atop its head and evolves into Gloom. From there, its lineage branches: a Leaf Stone transforms Gloom into Vileplume, whereas a Sun Stone awakens the sunlit dancer Bellossom.

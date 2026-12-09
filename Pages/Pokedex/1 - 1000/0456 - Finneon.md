@@ -3,3 +3,13 @@
 ![Finneon](../1%20-%201000%20(Images)/0456.jpg)
 
 Revered by sailors as the "Beautifly of the Sea," Finneon glides effortlessly through sunlit shallows by fluttering its twin, wing-shaped tail fins. Throughout the day, the vivid pink lines running along its body absorb solar radiance, allowing the small fish to shimmer with an ethereal luminescence once night falls over the waves. Coastal folklore holds that when thick sea fog blinds a fishing vessel, a ribbon of glowing Finneon rising toward the surface will faithfully guide lost crews back toward safe harbor.
+
+## Family
+
+### Pre-Evolutions
+
+Finneon is the first stage of its evolutionary line and has no pre-evolution. Nicknamed the 'Beautifly of the Sea,' it stores absorbed sunlight along the pink lines of its butterfly-like tail fins so they glow softly at night.
+
+### Evolutions
+
+Through growth and graceful adaptation to deeper ocean currents, Finneon evolves into Lumineon. Its tail fins expand into sweeping, luminous wings that glitter like stars along the dark seabed.

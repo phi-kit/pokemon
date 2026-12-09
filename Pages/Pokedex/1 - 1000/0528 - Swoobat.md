@@ -3,3 +3,13 @@
 ![Swoobat](../1%20-%201000%20(Images)/0528.jpg)
 
 Swoobat lashes its coiled tail vigorously to amplify ultrasonic waves that range from soothing melodies to shockwaves capable of shattering solid concrete. Males perform dazzling aerial serenades whose resonant frequencies induce sudden euphoria in any traveler fortunate enough to overhear them. Though modern trainers know its joyful cries stem from courtship biology, hillside folklore holds that Swoobat harmonizes with the ambient aura of ancient caves to mend broken spirits.
+
+## Family
+
+### Pre-Evolutions
+
+Swoobat evolves from Woobat through unwavering friendship and mutual devotion. Its sonic emissions become powerful enough to shatter concrete, yet the gentler waves it produces during courtship fill listeners with buoyant joy.
+
+### Evolutions
+
+Swoobat does not evolve into any other Pokémon. Its heightened psychic resonance and mastery of sound waves represent its fully realized form.

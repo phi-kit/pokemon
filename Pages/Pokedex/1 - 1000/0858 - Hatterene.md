@@ -3,3 +3,17 @@
 ![Hatterene](../1%20-%201000%20(Images)/0858.jpg)
 
 Known across Galar as the Forest Witch, Hatterene detests clamor so deeply that it unleashes psychic beams strong enough to cause splitting headaches and tears victims apart with the claws on its single hair-tentacle. Anyone who disturbs its silent domain risks being obliterated without warning, leaving only scorched earth and broken branches behind. Folklorists compare its towering, robe-like hair cloak to ancient woodland hexes, whispering that peaceful travelers may pass unharmed only if they match the forest's hushed stillness.
+
+## Family
+
+### Pre-Evolutions
+
+Hatterene is the final stage of an evolutionary line starting with Hatenna and passing through Hattrem. Its progression transforms a timid empath into a formidable guardian of absolute quiet.
+
+### Evolutions
+
+Hatterene is fully evolved and does not evolve further. Its devastating psychic beams and razor-sharp hair tentacles represent the complete flowering of its power.
+
+### Alternative Forms
+
+When Gigantamaxed in Galar, Hatterene transforms into Gigantamax Hatterene. Towering like an ethereal forest witch clad in luminous pink hair and swirling mist, its psychic energy surges so intensely that its mere presence can cause headaches from miles away.

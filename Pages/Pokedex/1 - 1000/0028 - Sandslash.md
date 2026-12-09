@@ -3,3 +3,17 @@
 ![Sandslash](../1%20-%201000%20(Images)/0028.jpg)
 
 Across jagged scrubland, Sandslash races through brush with hardened dorsal spikes and curved claws that snap cleanly in battle only to regrow stronger overnight. It climbs gnarled trees to ambush prey from above, curling into a whirling thicket of needles on descent. Desert smiths once collected its shed quills to forge resilient arrowheads, while campfire legends warn that an ancient Sandslash burrows beneath Mount Moon, sharpening its blades against veins of raw iron.
+
+## Family
+
+### Pre-Evolutions
+
+Sandslash evolves from Sandshrew after its claws and dorsal scales harden into sharp defensive quills suited for slashing and rapid tunneling. Alolan Sandslash evolves from Alolan Sandshrew when exposed to an Ice Stone.
+
+### Evolutions
+
+Sandslash is the final stage of its evolutionary line and has no further evolutions. Though its claws and spikes occasionally break during fierce burrowing or combat, they regrow rapidly in mature individuals.
+
+### Alternative Forms
+
+Alolan Sandslash is a regional variant whose dorsal quills are encased in thick, jagged icicles and whose hooked claws allow it to scale vertical glaciers effortlessly. It slices through deep snowbanks at blinding speed, kicking up freezing clouds of powder to ambush prey.

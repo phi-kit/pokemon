@@ -3,3 +3,17 @@
 ![Avalugg](../1%20-%201000%20(Images)/0713.jpg)
 
 Towering across arctic seas like a floating fortress, Avalugg boasts a frozen carapace harder than tempered steel, capable of cleaving freighters and glaciers alike as it plows through pack ice. Its broad, table-flat back serves as a mobile sanctuary for herds of Bergmite, earning it the nickname of nature's icebound aircraft carrier. Seafarers tell hushed stories of whaling crews mooring to what they mistook for an island shelf, only to feel the mountain groan and sail northward at dawn.
+
+## Family
+
+### Pre-Evolutions
+
+Avalugg evolves from Bergmite once the Ice Chunk Pokémon freezes enough mass to form a colossal, flat-topped iceberg. Often carrying entire clusters of Bergmite across frigid seas on its back, it resembles a living aircraft carrier of ice.
+
+### Evolutions
+
+Avalugg is the final stage of its evolutionary line and has no further evolutions. Its diamond-hard glacial armor shrugs off fierce impacts, though warm climates can cause crevices to form.
+
+### Alternative Forms
+
+In ancient Hisui, Bergmite evolved into Hisuian Avalugg, an Ice- and Rock-type regional variant whose lower jaw is reinforced with massive stone plates and twin icy plows. Though smaller in overall footprint than Kalosian Avalugg, Hisuian Avalugg can smash effortlessly through thick bedrock and snowdrifts with its rugged, glacial prow.

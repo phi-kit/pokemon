@@ -3,3 +3,13 @@
 ![Rhyhorn](../1%20-%201000%20(Images)/0111.jpg)
 
 Clad in jagged tectonic plates capable of shattering steel, Rhyhorn possesses immense raw power paired with a notoriously tiny brain and fleeting attention span. Once its stubborn eyes lock onto a target, it barrels forward in an unstoppable straight line, frequently forgetting why it began charging halfway through the stampede. Veteran rangers joke that surviving a Rhyhorn ambush requires only a sharp sidestep, while Kanto historians honor its lineage as the blueprint for ancient guardian statues.
+
+## Family
+
+### Pre-Evolutions
+
+Rhyhorn is a foundational first-stage armored species with no known pre-evolution. With bones a thousand times denser than a human's, young Rhyhorn charge straight ahead without hesitation—often forgetting why they started running once they smash through an obstacle.
+
+### Evolutions
+
+Through rugged endurance and physical maturation, Rhyhorn rises onto its hind legs as the drill-horned Rhydon. Exchanging Rhydon in a trade between trainers while it holds a Protector later armors it further into the boulder-launching Rhyperior.

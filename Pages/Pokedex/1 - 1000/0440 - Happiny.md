@@ -3,3 +3,13 @@
 ![Happiny](../1%20-%201000%20(Images)/0440.jpg)
 
 Treasuring round, smooth white stones above all else, Happiny tucks a polished pebble into its belly pouch to mimic the egg carried by Chansey. Though clumsy on stubby legs, it fiercely protects its prized stone and bursts into tears if its curled hair is tousled. Caretakers indulge its adorable imitation with hand-selected river rocks, passing down sweet folklore that a gifted pebble from Happiny guarantees lifelong health and gentle luck.
+
+## Family
+
+### Pre-Evolutions
+
+Happiny is the baby stage of its evolutionary family and has no pre-evolution. Fond of carrying a smooth, white, egg-shaped pebble in its belly pouch, it eagerly imitates the nurturing habits of older members of its line.
+
+### Evolutions
+
+When a Happiny carries an Oval Stone under the light of day, its nurturing instincts awaken and it evolves into Chansey. With deep friendship and heartfelt devotion to its Trainer, Chansey can then evolve a final time into Blissey.

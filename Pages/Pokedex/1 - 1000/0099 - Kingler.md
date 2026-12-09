@@ -3,3 +3,17 @@
 ![Kingler](../1%20-%201000%20(Images)/0099.jpg)
 
 Wielding one massively oversized pincer capable of crushing steel with ten thousand horsepower of force, Kingler struts along surf lines like an armored monarch. Yet its colossal claw is so heavy that the crustacean tilts clumsily when aiming and tires quickly if forced to fight prolonged duels. Harbor legends describe rival Kingler settling territory through silent, ritualized claw-waving contests on misty piers—and veteran mariners still swap stories of a rookie's underdog Krabby evolving mid-league to crush titans.
+
+## Family
+
+### Pre-Evolutions
+
+Kingler evolves from Krabby once its oversized left pincer develops steel-hard density and ten-thousand-horsepower crushing force. Though the massive claw is so heavy that aiming takes effort, a single snap can shatter almost any defense.
+
+### Evolutions
+
+Kingler has no further natural evolutions. Mature individuals patrol tidal flats and communicate across long distances by waving their giant pincers.
+
+### Alternative Forms
+
+In the Galar region, Kingler infused with Gigantamax energy can become Gigantamax Kingler. Its massive claw grows even more colossal, and a thick beard of intensely alkaline foam cascades from its mouth, capable of dissolving obstacles and foes alike.

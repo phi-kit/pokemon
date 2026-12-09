@@ -3,3 +3,13 @@
 ![Beheeyem](../1%20-%201000%20(Images)/0606.jpg)
 
 Capable of rewriting memories by flashing its tricolor fingertips, Beheeyem drifts silently over arid plateaus and starlit ruins. Whenever livestock vanish near lonely ranches, locals blame hovering silhouettes spotted above wheat fields beneath moonless skies. Community lore insists Beheeyem covertly erases witness recollections—and even League logs—to conceal an extraterrestrial landing site buried beneath Unova's desert sands. Victims who gaze too long at its pulsing lights awaken hours later with pocket watches frozen and strange starlight burned into their minds.
+
+## Family
+
+### Pre-Evolutions
+
+Beheeyem evolves from Elgyem once its extraterrestrial psychic faculties reach full maturity. Hovering silently over wheat fields and lonely highways, it communicates through rhythmic patterns of light emitted from its fingertips.
+
+### Evolutions
+
+Beheeyem does not evolve any further. Its mysterious, memory-altering intellect represents the completed form of its species.

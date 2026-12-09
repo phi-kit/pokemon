@@ -3,3 +3,17 @@
 ![Basculin](../1%20-%201000%20(Images)/0550.jpg)
 
 Red-Striped and Blue-Striped Basculin erupt into frantic brawls on sight, turning quiet Unovan rivers into churning arenas of snapping jaws—though oddball strays occasionally swim peacefully within rival schools. Surprisingly prized by chefs for its flaky flesh, it remains notoriously stubborn to reel in. Regional anglers compare its endless color feud to bitter river-town rivalries, while northern folklore remembers gentler White-Striped ancestors whose restless spirits still guide Basculegion upstream.
+
+## Family
+
+### Pre-Evolutions
+
+Basculin is the initial stage of its evolutionary lineage and does not evolve from any other Pokémon. Red-Striped and Blue-Striped Basculin are famously combative, engaging in fierce territorial skirmishes whenever their schools cross paths.
+
+### Evolutions
+
+Red-Striped and Blue-Striped Basculin do not evolve further. However, the gentler White-Striped Basculin—native to ancient Hisui and secluded waters—can evolve into Basculegion after enduring immense recoil strain in battle, absorbing the lingering spirits of comrades that perished during arduous upstream migrations.
+
+### Alternative Forms
+
+Basculin occurs in three distinct forms distinguished by the colored stripe along its flank: Red-Striped Form, Blue-Striped Form, and White-Striped Form. Red-Striped and Blue-Striped Basculin share a bitter rivalry across Unova's rivers, whereas White-Striped Basculin possesses a milder temperament and a unique spiritual bond with its fallen schoolmates that unlocks evolution into Basculegion.

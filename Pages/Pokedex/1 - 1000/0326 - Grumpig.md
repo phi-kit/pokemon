@@ -3,3 +3,13 @@
 ![Grumpig](../1%20-%201000%20(Images)/0326.jpg)
 
 Studded with lustrous black pearls that amplify its psychic waves, Grumpig performs bizarre, rhythmic dances to seize total control of an opponent's mind. Unlike its pre-evolution Spoink, whose heart stops if it ceases bouncing, the evolved manipulator channels calm, deliberate telekinesis through its spring-like tail. Rural folklore warns travelers never to watch its hypnotic steps in dim mountain clearings, and researchers long theorized its forehead pearls originate from Clamperl, forged darker through decades of resonant psychic saturation.
+
+## Family
+
+### Pre-Evolutions
+
+Grumpig evolves from Spoink once it replaces its single white pearl with lustrous black pearls embedded along its forehead and belly. Now able to stand firmly on two feet, it performs bizarre, hypnotic dances to take control of an opponent's mind.
+
+### Evolutions
+
+Grumpig is the final stage of its evolutionary line and does not evolve further. The glistening black pearls it wears are prized as lucky charms, though Grumpig guards them fiercely with potent psychic waves.

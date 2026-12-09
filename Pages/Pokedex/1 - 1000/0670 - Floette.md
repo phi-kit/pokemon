@@ -3,3 +3,17 @@
 ![Floette](../1%20-%201000%20(Images)/0670.jpg)
 
 Floette dances above manicured beds and wild meadows alike, coaxing wilted petals back to life while channeling red-wavelength floral energy in battle. Fiercely protective of neglected blooms, it turns gentle sunlight into dazzling beams against trespassers. Romantics weave flower crowns beneath Floette-frequented trellises for good fortune, yet somber legends persist around Geosenge's ancient stones. Whispers still speak of an immortal Floette clutching a dark, unwithering blossom across three millennia.
+
+## Family
+
+### Pre-Evolutions
+
+Floette evolves from Flabébé once the tiny Fairy Pokémon deepens its symbiosis with its cherished flower. Now able to carry its bloom like a parasol, it flutters effortlessly over meadows to revive wilting plants.
+
+### Evolutions
+
+When exposed to the radiant wavelengths of a Shiny Stone, Floette evolves into Florges. Its single cherished blossom multiplies into a lush, living garland woven directly around its neck and shoulders.
+
+### Alternative Forms
+
+Like Flabébé, Floette appears in five natural color variants—Red, Yellow, Orange, Blue, and White Flower—matching the bloom it bonded with in youth. Ancient Kalosian legends also tell of a singular Eternal Flower Floette, cradling a dark, crimson-and-black blossom of a species long extinct; steeped in ageless vitality and wielding immense power, this unique Floette cannot evolve into Florges.

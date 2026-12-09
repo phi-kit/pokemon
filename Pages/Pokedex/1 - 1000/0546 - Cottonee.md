@@ -3,3 +3,13 @@
 ![Cottonee](../1%20-%201000%20(Images)/0546.jpg)
 
 Light enough to ride gentle breezes wherever the wind blows, Cottonee travels in cloud-like flocks that scatter across sunny meadows. When cornered by predators, it sheds tufts of buoyant cotton as a decoy and slips away unscathed, though sudden downpours soak its fluff until it must huddle motionless beneath broad tree canopies. Rural folklore reads drifting Cottonee as nature's barometer, while textile artisans whisper its shed tufts bring peaceful dreams.
+
+## Family
+
+### Pre-Evolutions
+
+Cottonee is the initial stage of its evolutionary line and does not evolve from any other Pokémon. Carried aloft by gentle breezes, flocks of Cottonee drift together like white clouds and shoot puffs of cotton to escape predators.
+
+### Evolutions
+
+Cottonee evolves into Whimsicott when bathed in the warm radiance of a Sun Stone. The solar catalyst expands its cottony fleece into a lush, mischievous mane and grants it the power to slip through the tiniest cracks like a gust of wind.

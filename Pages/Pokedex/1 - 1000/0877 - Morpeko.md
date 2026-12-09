@@ -3,3 +3,17 @@
 ![Morpeko](../1%20-%201000%20(Images)/0877.jpg)
 
 Morpeko's cheek sacs continuously generate electricity, burning through calories so rapidly that it carries roasted seeds everywhere like emergency rations. When hunger finally overwhelms its metabolism, hormones shift its fur to violet and plunge it into Hangry Mode, swapping serene curiosity for reckless aggression. Competitive trainers joke that Aura Wheel changes type alongside its blood sugar, while Galarian trail guides warn travelers never to eat snacks audibly near tall grass unless they want an ambush.
+
+## Family
+
+### Pre-Evolutions
+
+Morpeko is a standalone species with no pre-evolutions. Its cheek pouches continually generate electricity from the moment it hatches, leaving it perpetually hungry.
+
+### Evolutions
+
+Morpeko does not evolve further. Instead of growing into a new stage, its life revolves around managing its relentless metabolism and sudden mood swings.
+
+### Alternative Forms
+
+Because its bioelectric glands burn calories at an astonishing pace, Morpeko alternates continuously between two forms during battle. When well-fed, it stays cheerful in its bright golden Full Belly Mode; as soon as hunger strikes, its hormones spike and its fur darkens into purple-black Hangry Mode, turning its demeanor ferocious and infusing its signature Aura Wheel with Dark-type malice.

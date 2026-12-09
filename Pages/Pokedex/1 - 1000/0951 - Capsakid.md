@@ -3,3 +3,13 @@
 ![Capsakid](../1%20-%201000%20(Images)/0951.jpg)
 
 Basking across Paldea's sun-baked plains, this Spicy Pepper Pokémon grows spicier with every hour spent absorbing sunlight, though its shed baby teeth still make for dangerously fiery local delicacies. When threatened, Capsakid unleashes a volatile, capsaicin-laced bite whose heat rivals industrial pepper spray. Ranchers joke that its perpetually scowling brow comes from chronic heartburn, while desert travelers swear a single dropped tooth can keep a stew simmering until dawn.
+
+## Family
+
+### Pre-Evolutions
+
+Capsakid stands at the beginning of its evolutionary line, with no known pre-evolutions. Basking in arid sunlight intensifies the fiery capsaicin compounds accumulating within its small, pepper-like frame.
+
+### Evolutions
+
+When exposed to the searing elemental resonance of a Fire Stone, Capsakid evolves into Scovillain. Its spicy chemicals ignite into true flame, and a second, fiercely aggressive red head sprouts beside its original green one.

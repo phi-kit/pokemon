@@ -3,3 +3,13 @@
 ![Horsea](../1%20-%201000%20(Images)/0116.jpg)
 
 Anchoring its tightly curled tail around coral branches to resist roaring ocean currents, Horsea flutters a single translucent dorsal fin to hover or swim backward with effortless grace. When startled by larger marine predators, it fires precise jets of pitch-black ink from its tubular snout and vanishes into the murky cloud. Coastal fishermen say schools of Horsea gather beneath moonlit piers to dance in gentle eddies, an auspicious omen of calm seas ahead.
+
+## Family
+
+### Pre-Evolutions
+
+Horsea is a first-stage marine species with no known pre-evolution. Dwelling calmly in coral reefs, young Horsea anchor themselves with curled tails and shoot precise jets of water or black ink from their snouts to hunt insects and evade danger.
+
+### Evolutions
+
+As Horsea matures in stronger ocean currents, its fins sharpen into venomous quills and its temperament turns fiercely protective, evolving into Seadra. Exchanging Seadra in a trade between trainers while it holds a Dragon Scale then awakens its draconic apex form, Kingdra.

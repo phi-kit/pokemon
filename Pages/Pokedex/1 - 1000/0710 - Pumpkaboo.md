@@ -3,3 +3,17 @@
 ![Pumpkaboo](../1%20-%201000%20(Images)/0710.jpg)
 
 A restless spirit dwells inside Pumpkaboo's hollow gourd, projecting eerie amber light from twin jack-o'-lantern pores to guide stray souls toward the afterlife. Depending on the girth of the phantom bound within, individuals range from pocket-sized sprouts to towering Super Size specimens whose deep-throated sighs echo across autumn orchards. Rural villagers hang carved gourds on fence posts every harvest moon, hoping passing Pumpkaboo will mistake their porches for friendly waystations rather than lingering inside until dawn.
+
+## Family
+
+### Pre-Evolutions
+
+Pumpkaboo is the initial stage of its evolutionary line and has no pre-evolutions. It is said to form when a restless spirit trapped in the mortal world inhabits a hollow pumpkin.
+
+### Evolutions
+
+Pumpkaboo evolves into Gourgeist when it is traded, the transfer igniting its spectral flame and elongating its body. Its evolved stature faithfully mirrors whichever size variety it belonged to as a Pumpkaboo.
+
+### Alternative Forms
+
+Pumpkaboo naturally occurs in four distinct size varieties: Small Size, Average Size, Large Size, and Super Size. Smaller Pumpkaboo dart swiftly through the twilight air, while the rarer Super Size individuals are noticeably heavier, sturdier, and said to ferry the spirits of larger souls to the afterlife.

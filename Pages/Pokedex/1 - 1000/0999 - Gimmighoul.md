@@ -3,3 +3,17 @@
 ![Gimmighoul](../1%20-%201000%20(Images)/0999.jpg)
 
 Born from centuries of human greed clinging to ancient Paldean treasure, Gimmighoul exists in two starkly different forms. Its tiny Roaming Form darts out of sight clutching a single coin, while its heavy Chest Form ambushes greedy travelers, hypnotizing them to pile 999 gold pieces into its coffer. Merchant guilds warn apprentices never to pocket stray coins found beside ruined watchtowers, lest they become tireless servants of a haunted vault. Only when the final coin clicks into place does this spectral hoarder reveal its gilded true destiny.
+
+## Family
+
+### Pre-Evolutions
+
+Gimmighoul has no known pre-evolutions, said to have been born roughly fifteen centuries ago inside a dusty treasure chest brimming with gold. Obsessed with gleaming currency, it manipulates passersby into gathering coins on its behalf.
+
+### Evolutions
+
+When a Gimmighoul succeeds in amassing a vast hoard of 999 Gimmighoul Coins, the collective luster and restless spirit bound within the coins surge together, triggering its dazzling evolution into Gholdengo.
+
+### Alternative Forms
+
+Gimmighoul is encountered in two distinct forms: Chest Form and Roaming Form. Chest Form lurks inside a heavy antique treasure chest, projecting ghostly energy to compel travelers to drop coins into its hoard while relying on the chest's sturdy lid for defense. Roaming Form travels lightly on its own with a single coin strapped to its back, darting away at startling speed the instant anyone draws near.

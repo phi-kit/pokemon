@@ -3,3 +3,13 @@
 ![Ludicolo](../1%20-%201000%20(Images)/0272.jpg)
 
 The moment cheerful music drifts across a riverbank, Ludicolo’s cellular chemistry surges with irrepressible vigor, compelling it to break into wild, high-stepping dances. Even when battered in fierce battles, upbeat rhythms instantly rekindle its stamina, turning exhaustion into rhythmic celebration. Rural harvest festivals in Hoenn intentionally play lively brass tunes near wetlands, hoping wild Ludicolo will wander in to splash puddles and bless the season’s crops. Trainers who travel alongside one swear no rainy camp ever stays gloomy for long.
+
+## Family
+
+### Pre-Evolutions
+
+Ludicolo is the final evolution of Lotad, formed when a Lombre is infused with the power of a Water Stone. Its somber, prankish habits vanish completely, replaced by exuberant dancing whenever it hears lively rhythms.
+
+### Evolutions
+
+Ludicolo is the culmination of its evolutionary line and does not evolve further. Whenever festive melodies reach its ears, its cells hum with renewed vigor, empowering it to dance tirelessly.

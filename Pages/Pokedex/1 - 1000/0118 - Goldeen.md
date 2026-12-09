@@ -3,3 +3,13 @@
 ![Goldeen](../1%20-%201000%20(Images)/0118.jpg)
 
 Celebrated as the Water Queen, Goldeen glides effortlessly at five knots while its translucent tail billows through river currents like a silk ballroom gown. Yet beneath that serene elegance lies a sharp, solitary pride: confined to a cramped glass tank, it will smash straight through thick walls with a single thrust of its forehead horn. Every spring, riverbank villagers gather to watch thousands surge upstream in shimmering ribbons, heralding the return of warm rains.
+
+## Family
+
+### Pre-Evolutions
+
+Goldeen is a first-stage freshwater species with no known pre-evolution. Admired as the water queen for its billowing, gown-like fins, young Goldeen swim gracefully in rivers yet fiercely jab intruders with their sharp forehead horns.
+
+### Evolutions
+
+Through seasonal upstream migrations and physical maturation, Goldeen develops a larger, drill-like horn and richer calico coloration, evolving into Seaking.

@@ -3,3 +3,17 @@
 ![Gastrodon](../1%20-%201000%20(Images)/0423.jpg)
 
 Millennia ago, Gastrodon's ancestors hauled heavy spiral shells across ancient reefs before discarding that stony armor in favor of supple, mucus-sheathed agility. Only faint vestigial shell fragments remain hidden beneath its spongy hide, still divided cleanly into western rose and eastern azure lineages. Should predators strike, sticky violet slime clogs their jaws while its earthy body drinks in incoming torrents. Competitive lore reveres this unassuming sea slug as a tranquil titan capable of absorbing oceanic blasts without flinching.
+
+## Family
+
+### Pre-Evolutions
+
+Gastrodon evolves from Shellos as the shoreline Pokémon grows into a bulky, mud-dwelling adult. Though its ancient ancestors once bore sturdy dorsal shells, modern Gastrodon retain only traces of that armor beneath their thick, pliable skin.
+
+### Evolutions
+
+Gastrodon does not evolve further, representing the fully grown stage of its evolutionary line. It defends its muddy coastal territory by secreting a sticky, purple fluid whenever startled or threatened.
+
+### Alternative Forms
+
+Like Shellos, Gastrodon appears in two regional forms divided by Mt. Coronet: the brown-and-pink West Sea form and the blue-and-green East Sea form. Each form retains the distinct markings and crest shape inherited from its juvenile habitat.

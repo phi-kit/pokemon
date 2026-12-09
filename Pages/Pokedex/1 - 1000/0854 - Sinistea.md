@@ -3,3 +3,17 @@
 ![Sinistea](../1%20-%201000%20(Images)/0854.jpg)
 
 Born when a lonely soul possessed a cup of cold, leftover black tea, Sinistea drifts through shadowy Galarian parlors searching for someone careless enough to take a sip. Though its taste is wretchedly bitter and drains life force from unwary drinkers, antique collectors prize the rare authentic specimens stamped beneath their porcelain rims. Tavern lore insists that if a teacup clinks softly in an empty cupboard at midnight, a Sinistea is merely checking whether the household still remembers proper tea etiquette.
+
+## Family
+
+### Pre-Evolutions
+
+Sinistea is the first stage of its evolutionary line and has no pre-evolutions. It is born when a lonely spirit possesses a cup of abandoned, cold black tea.
+
+### Evolutions
+
+Sinistea evolves into Polteageist when presented with a matching vessel to inhabit. A Phony Form Sinistea evolves when exposed to a Cracked Pot, whereas a rare Antique Form Sinistea requires an authentic Chipped Pot to complete the transformation.
+
+### Alternative Forms
+
+Sinistea exists in two subtle forms based on the porcelain cup it inhabits: the common Phony Form, which dwells in a mass-produced forgery, and the rare Antique Form, which occupies a genuine heirloom teacup bearing an authenticity stamp beneath its base.

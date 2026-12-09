@@ -3,3 +3,13 @@
 ![Dusknoir](../1%20-%201000%20(Images)/0477.jpg)
 
 Guided by the antenna atop its head, Dusknoir receives mysterious transmissions from the spirit world instructing it to ferry lost souls across the veil. Its pliable, hollow torso splits open at the belly like a second maw, swallowing wandering spirits whole before releasing them safely into the afterlife. Though ancient superstition paints it as a grim reaper, ghost-type scholars view Dusknoir as a stoic psychopomp bound by its Reaper Cloth—a solemn warden rumored in folk tales to answer directly to the guardians of time itself.
+
+## Family
+
+### Pre-Evolutions
+
+Dusknoir evolves from Dusclops—which itself matures from the wandering spirit Duskull—when traded while holding a Reaper Cloth. The spectral fabric binds it to the spirit world, granting it a wide, gaping abdominal maw and a head antenna that receives transmissions from beyond.
+
+### Evolutions
+
+Dusknoir does not evolve any further, standing as the solemn, fully realized guide of the Duskull line. Obeying enigmatic signals from the spirit realm, it gathers lost souls within its body to ferry them home.

@@ -3,3 +3,13 @@
 ![Swellow](../1%20-%201000%20(Images)/0277.jpg)
 
 Circling high above sunlit forests, Swellow spots prey from afar before plunging in an unerring dive to snatch it with razor-sharp talons. It spends hours preening its glossy plumage and twin tail feathers, which stand upright whenever the bird is in peak health. Hoenn sky-racers treat those spotless plumes as a badge of honor, and folklore claims two Swellow grooming each other have sworn a lifelong pact. Rural couriers still watch its soaring silhouettes to read approaching upper-air storms.
+
+## Family
+
+### Pre-Evolutions
+
+Swellow evolves from Taillow once the plucky young bird builds the endurance and aerial precision needed for long-distance flight. Its tail feathers stand stiffly upright as a sign of good health, and it takes immense pride in keeping its glossy feathers spotless.
+
+### Evolutions
+
+Swellow is the final form of its evolutionary family and does not evolve further. Circling high above the clouds, it spots distant prey and plunges downward at blinding speed to snatch it without ever missing.

@@ -3,3 +3,13 @@
 ![Runerigus](../1%20-%201000%20(Images)/0867.jpg)
 
 Awakened when a wandering Yamask absorbed a wicked ancient curse carved into stone tablets, Runerigus binds its shattered slate fragments together with twisting shadow-energy. Should anyone brush against its glowing crimson runes, the creature forces them to witness the horrific memories etched across its stone plates. Ruin explorers in the Dusty Bowl treat every cracked rune slab with reverent dread, believing the jagged serpent motif warns trespassers that Galar's oldest tombs remember every thief who disturbed their slumber.
+
+## Family
+
+### Pre-Evolutions
+
+Runerigus evolves from Galarian Yamask after the haunted spirit endures grave injury in battle and passes beneath the great natural stone arch of Galar's Dusty Bowl. The ancient curse etched into its clay tablet then awakens fully, pulling its shadowed body together into a spectral mural.
+
+### Evolutions
+
+Runerigus is fully evolved and does not evolve further. Its floating, carved stone fragments and vengeful energy represent the complete manifestation of its ancient grudge.

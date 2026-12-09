@@ -3,3 +3,17 @@
 ![Enamorus](../1%20-%201000%20(Images)/0905.jpg)
 
 Riding vernal gales across frigid seas, Enamorus heralds the end of bitter winters by breathing fresh blooms across barren valleys. Though gentle toward blossoming life, this Fairy-type guardian unleashes merciless Springtide Storms upon anyone who carelessly tramples emerging sprouts or exploits the land. Rural myths often link its softshell Therian Forme to the Four Symbols of ancient eastern astrology, claiming its skyward patrols keep the tempestuous Forces of Nature locked in seasonal harmony.
+
+## Family
+
+### Pre-Evolutions
+
+Enamorus is a Legendary Force of Nature with no pre-evolutions. Heralded in Hisuian folklore as the Herald of Spring, it flies across the sea to melt winter's frost and spark new life.
+
+### Evolutions
+
+Enamorus does not evolve into any other Pokémon. Its divine role as a bringer of vernal warmth and love is eternal.
+
+### Alternative Forms
+
+When exposed to the mystical Reveal Glass, Enamorus shifts between its two Legendary formes. In its cloud-riding Incarnate Forme, it gracefully dispenses spring winds and punishes those who disrespect life; in its Therian Forme, it takes on the armored, serpentine-tailed visage of a softshell turtle, gliding down from the clouds with heightened defensive resolve to watch over the land.

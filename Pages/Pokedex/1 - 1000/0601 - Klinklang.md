@@ -3,3 +3,13 @@
 ![Klinklang](../1%20-%201000%20(Images)/0601.jpg)
 
 Its red core acts as an energy tank, spinning the spiked outer gear at high speed to hurl charged bolts across magnetic caves. Dwelling deep within Chargestone Cave, Klinklang amplifies electrical fields around every metallic vein it touches. Miners and Unovan scholars speculate it first awoke alongside early factories—or even predated them as a living blueprint for ancient clockwork automatons. When its rings lock into overdrive, compasses whirl helplessly and forgotten tunnels hum like waking foundries.
+
+## Family
+
+### Pre-Evolutions
+
+Klinklang is the final stage of Klink's line, evolving from Klang once its red energy core ignites. The spiked gear surrounding its core spins furiously to store and fire potent bursts of electrical energy.
+
+### Evolutions
+
+Klinklang does not evolve any further. Its self-sustaining clockwork core marks the apex of its mechanical lineage.

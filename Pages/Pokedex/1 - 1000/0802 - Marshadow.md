@@ -3,3 +3,17 @@
 ![Marshadow](../1%20-%201000%20(Images)/0802.jpg)
 
 Slipping effortlessly into the shadows of people and Pokémon alike, this elusive fighter reads its host's emotions and copies their movements with uncanny precision. By hiding inside the silhouettes of master martial artists, it gradually absorbs their techniques until its spectral fists surpass the originals. Alolan storytellers warn travelers never to spar with their own elongating dusk shadows, believing Marshadow only reveals its blazing green fighting spirit when a rival's resolve proves worthy.
+
+## Family
+
+### Pre-Evolutions
+
+Marshadow has no pre-evolutions. A timid, elusive Mythical spirit, it slips unseen into the shadows of living beings to observe their hearts and quietly copy their martial stances.
+
+### Evolutions
+
+Marshadow does not evolve. By absorbing the techniques of countless master fighters from the dark, it eventually surpasses the very warriors whose shadows it followed.
+
+### Alternative Forms
+
+When Marshadow pours its full fighting spirit into a decisive strike, its dusky cowl and fist flames ignite into a luminous emerald-green glow, revealing the hidden intensity normally veiled in shadow.

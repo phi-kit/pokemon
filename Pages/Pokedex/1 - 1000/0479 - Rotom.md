@@ -3,3 +3,17 @@
 ![Rotom](../1%20-%201000%20(Images)/0479.jpg)
 
 Composed of volatile, crackling plasma, Rotom delights in slipping into electronic motors to possess household appliances and play elaborate pranks on startled owners. From refrigerators and lawn mowers to modern Pokédexes and phones, its typing and abilities shift to match whatever machine it inhabits. Though researchers first documented Rotom haunting Sinnoh's derelict Old Chateau, popular folklore dubs it the benevolent gremlin of the digital age—suggesting humanity finally tamed a centuries-old poltergeist by giving it batteries and a touchscreen.
+
+## Family
+
+### Pre-Evolutions
+
+Rotom has no known pre-evolution. Composed of mischievous, disembodied plasma, it slips effortlessly through wiring and electrical outlets to play pranks on unsuspecting households.
+
+### Evolutions
+
+Rotom does not evolve into any other Pokémon. Rather than growing into a new species, it adapts by infiltrating mechanical motors and channeling its plasma through human-built appliances.
+
+### Alternative Forms
+
+Rotom can possess five specialized household appliances, transforming both its silhouette and its secondary typing: Heat Rotom inside a microwave oven (Electric/Fire), Wash Rotom inside a washing machine (Electric/Water), Frost Rotom inside a refrigerator (Electric/Ice), Fan Rotom inside an electric fan (Electric/Flying), and Mow Rotom inside a lawnmower (Electric/Grass). It can slip freely back into its pure Electric/Ghost plasma body whenever it vacates the device.

@@ -3,3 +3,17 @@
 ![Palafin](../1%20-%201000%20(Images)/0964.jpg)
 
 While its Zero Form looks virtually identical to Finizen save for a faint heart crest, Palafin transforms unseen the moment an ally cries for help. Emerging as Hero Form, its water-wrapped muscles condense into titanic strength capable of hoisting cruise ships and shattering icebergs with a single Jet Punch. Maritime legends swear no human has ever witnessed the transformation mid-frame, inspiring countless fan theories that its hidden shift obeys old superhero vows.
+
+## Family
+
+### Pre-Evolutions
+
+Palafin evolves from Finizen after maturing amid the encouraging presence of distant allies, gaining a distinct heart-shaped emblem upon its chest. Even after evolution, it initially appears almost identical to its playful pre-evolution.
+
+### Evolutions
+
+Palafin is the final stage of its evolutionary line and does not evolve further. Its true potential lies not in another evolution, but in the astonishing physical transformation it keeps hidden from onlookers.
+
+### Alternative Forms
+
+Palafin shifts between its modest Zero Form and its awe-inspiring Hero Form. In Zero Form, it resembles a gentle Finizen distinguished only by a chest heart, keeping its strength concealed; however, when allies cry out for help, it slips out of sight to transform into Hero Form, awakening ancient oceanic power and immense muscular might capable of lifting a cruise ship with a single fin.

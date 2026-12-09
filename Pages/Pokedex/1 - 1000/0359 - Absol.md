@@ -3,3 +3,17 @@
 ![Absol](../1%20-%201000%20(Images)/0359.jpg)
 
 Solitary and fleet-footed along jagged peaks, Absol uses its scythe-like horn to detect faint tremors in earth and atmosphere long before quakes or landslides strike. Whenever it descends to warn villages of impending calamity, fearful onlookers historically mistook the messenger for the cause, branding it the ominous Disaster Pokémon. Modern ecologists and sympathetic mountain folk now view Absol as a tragic sentinel, leaving bowls of sweet berries on high passes in quiet gratitude for its thankless vigilance.
+
+## Family
+
+### Pre-Evolutions
+
+Absol has no pre-evolution and does not belong to an evolving family. Living deep in rugged alpine peaks, it uses the curved horn on its head to sense subtle shifts in the sky and earth that foretell impending natural disasters.
+
+### Evolutions
+
+Absol does not evolve further. Long misunderstood by superstitious townsfolk who blamed it for the calamities it came down from the mountains to warn them about, it remains a noble, solitary guardian.
+
+### Alternative Forms
+
+When holding an Absolite and synchronizing with a Trainer's Key Stone, Absol can Mega Evolve into Mega Absol. Surging dark energy causes the white fur on its back to stand on end like shimmering angel wings—though incapable of true flight, its aura radiates with intimidating intensity.

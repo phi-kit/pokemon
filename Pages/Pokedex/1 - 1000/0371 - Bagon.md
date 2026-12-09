@@ -3,3 +3,13 @@
 ![Bagon](../1%20-%201000%20(Images)/0371.jpg)
 
 Consumed by an overwhelming yearning to soar, Bagon hurls itself from jagged cliff edges every day in stubborn defiance of gravity. Each punishing impact has forged its cranial dome into rock-crushing armor, leaving the tiny dragon battered yet endlessly undeterred inside caves like Meteor Falls. Trainers revere Bagon as a fierce emblem of sheer willpower, whispering that its obsessive skyward leaps literally coaxed dormant draconic genetics into sprouting wings.
+
+## Family
+
+### Pre-Evolutions
+
+Bagon is the initial stage of its draconic evolutionary line and does not evolve from any other Pokémon. Consumed by a fierce, lifelong dream of soaring through the skies, it leaps recklessly off high cliffs every day, tempering its skull until it becomes as hard as tempered steel.
+
+### Evolutions
+
+Once Bagon's relentless determination hardens its body enough to begin its metamorphosis, it evolves into Shelgon, encasing itself in a heavy bone-like shell. After enduring quiet transformation inside that armor, Shelgon finally breaks free and evolves into the winged dragon Salamence.

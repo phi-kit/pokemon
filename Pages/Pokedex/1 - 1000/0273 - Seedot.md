@@ -3,3 +3,13 @@
 ![Seedot](../1%20-%201000%20(Images)/0273.jpg)
 
 Hanging motionless from oak boughs by its sturdy stem, Seedot mimics an ordinary acorn so flawlessly that foraging squirrels and birds scarcely notice it until it drops beside them with a startling thud. It drinks tree sap and morning moisture directly through its stem, swelling until its shell gleams like polished mahogany, then fastidiously buffs its cap with fallen leaves each day. Autumn tales warn children gathering acorns in Petalburg Woods to check twice before pocketing any nut that feels unusually warm.
+
+## Family
+
+### Pre-Evolutions
+
+Seedot is the initial stage of its evolutionary line and has no pre-evolution. Resembling an ordinary acorn, it hangs motionlessly from forest branches while absorbing moisture from the tree until its glossy shell grows plump and heavy.
+
+### Evolutions
+
+After absorbing enough nutrients and gaining experience in woodland skirmishes, Seedot evolves into Nuzleaf, sprouting limbs and a single leaf atop its head. Exposing a Nuzleaf to a Leaf Stone triggers its final evolution into the mystical forest guardian Shiftry.

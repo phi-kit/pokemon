@@ -3,3 +3,17 @@
 ![Oinkologne](../1%20-%201000%20(Images)/0916.jpg)
 
 Oinkologne flaunts striking differences between the sexes, from glossy, prideful males displaying thick muscles to gentle females leaping gracefully over vineyard fences. Both rely on gland-secreted perfumes, one rich and earthy, the other delicately floral, to lull rivals or overwhelm foes with Lingering Aroma. Rural storytellers claim high-society perfumers once tried bottling their essence, only to abandon the project after every test vial made wild herd leaders charge straight through town.
+
+## Family
+
+### Pre-Evolutions
+
+Oinkologne evolves from Lechonk once the foraging hog matures and its herb-infused diet gives its skin a lustrous sheen. Its keen nose for delicacies remains sharp, though its demeanor grows far more poised and self-assured.
+
+### Evolutions
+
+Oinkologne is the final stage of its evolutionary line and does not evolve further. Both males and females rely on their distinct scents and sturdy physiques to thrive in the wild.
+
+### Alternative Forms
+
+Oinkologne exhibits pronounced sexual dimorphism between its Male and Female forms. The Male form bears a dark, glossy coat with bold markings and exudes a captivating, musky perfume to assert dominance and charm companions. The Female form has a softer brown hide, emits a delicate floral fragrance that soothes those nearby, and is noticeably nimbler and more watchful.

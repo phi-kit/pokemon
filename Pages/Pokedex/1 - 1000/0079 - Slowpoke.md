@@ -3,3 +3,17 @@
 ![Slowpoke](../1%20-%201000%20(Images)/0079.jpg)
 
 Notorious for taking five full seconds to register pain, Slowpoke lounges along riverbanks dipping its sweet, sap-oozing tail into the water to lure unsuspecting prey. Even when a fish or Shellder clamps down, it often misses the bite entirely until hours later, drifting in a tranquil haze. Scholars and seaside storytellers alike debate whether its vacant stare masks profound psychic detachment—some insist Slowpoke perceives time so slowly that storms pass like mere blinks. Its shed tails regrow effortlessly and remain prized as a savory delicacy.
+
+## Family
+
+### Pre-Evolutions
+
+Slowpoke is a first-stage amphibious species with no known pre-evolution. Famously absentminded and unhurried, young Slowpoke lounge by water's edge, dipping their sweet-oozing tails into the shallows to fish.
+
+### Evolutions
+
+Kantonian Slowpoke branches into two distinct forms: through maturation (famously accompanied by a Shellder clamping onto its tail) it becomes Slowbro, whereas exchanging it in a trade while holding a King's Rock lets a Shellder crown its head to awaken the brilliant Slowking. Galarian Slowpoke instead evolves using spices native to the Isle of Armor—donning a Galarica Cuff to become Galarian Slowbro, or a Galarica Wreath to become Galarian Slowking.
+
+### Alternative Forms
+
+In the Galar region, generations of grazing on the spicy Galarica seeds along the Isle of Armor gave rise to the pure Psychic-type Galarian Slowpoke. Its tail and forehead carry a golden hue from the accumulated spice, and its vacant gaze occasionally sharpens with sudden flashes of intense focus.

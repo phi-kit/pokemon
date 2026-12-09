@@ -3,3 +3,17 @@
 ![Lycanroc](../1%20-%201000%20(Images)/0745.jpg)
 
 Shaped by the light claiming its evolution, Lycanroc takes three fierce forms: swift, blade-maned Midday; reckless, blood-eyed Midnight; and the elusive Dusk form uniting calm discipline with burning resolve. Midday packs strike like desert wind and obey worthy trainers loyally, whereas Midnight scorns timid orders to bait devastating counterblows. Alolan canyon lore links each silhouette to a distinct omen—guided off cliffs by sunlit scouts, challenged by lunar berserkers, or briefly watched by green-eyed Dusk sentinels at sunset's emerald flash.
+
+## Family
+
+### Pre-Evolutions
+
+Lycanroc evolves from Rockruff as the young pup matures under the light of the sun, the moon, or the fleeting glow of dusk. The celestial light it absorbs during this turning point permanently shapes its temperament and posture.
+
+### Evolutions
+
+Lycanroc is the final stage of its evolutionary line and does not evolve further. Regardless of the sky that shaped it, each adult commands razor-sharp stone manes and fierce loyalty to its partner.
+
+### Alternative Forms
+
+Lycanroc appears in three distinct forms tied to the time of its evolution. Midday Form is swift and disciplined, Midnight Form is hunched and ferociously counterattack-driven, and the rare Dusk Form blends the calm focus of day with the burning intensity of night.

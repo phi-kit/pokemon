@@ -3,3 +3,13 @@
 ![Buneary](../1%20-%201000%20(Images)/0427.jpg)
 
 Coiling its fluffy ears tightly like springs, Buneary can launch devastating kicks strong enough to shatter boulders when startled or cornered. In freezing weather, it curls its fur-lined ears over its face to trap warmth, sleeping upright with one ear alert for predators. Trainers jokingly note its notoriously guarded affection, as Sinnoh breeders pass down tales that only patience and shared berries can persuade a shy Buneary to uncoil its defensive stance and trust a partner.
+
+## Family
+
+### Pre-Evolutions
+
+Buneary is the initial stage of its evolutionary line and has no pre-evolution. Naturally cautious, it keeps one ear tightly coiled so it can unspring it with startling force the instant danger approaches.
+
+### Evolutions
+
+When a Buneary overcomes its wariness and develops deep friendship and heartfelt trust toward its Trainer, it evolves into Lopunny. Its cautious posture transforms into graceful poise and astonishing leg strength.

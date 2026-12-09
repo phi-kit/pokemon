@@ -3,3 +3,17 @@
 ![Zacian](../1%20-%201000%20(Images)/0888.jpg)
 
 Known in ancient Galarian murals as the Fairy King's Sword, Zacian slices through thick iron plates and towering Dynamax foes with a single sweep of the blade gripped in its jaws. After sleeping for millennia inside the Slumbering Weald's mist, it awakens only when crimson light threatens the region's balance. Scholars still whisper that Zacian and Zamazenta were once siblings to a forgotten royal hero, their twin blades and shields forged from the fallen crown of Galar's earliest monarch.
+
+## Family
+
+### Pre-Evolutions
+
+Zacian is a singular Legendary Pokémon of Galar with no pre-evolutions. Revered in ancient folklore as the Fairy King's sword, it has existed for millennia as a guardian of the region.
+
+### Evolutions
+
+Zacian does not evolve into any other Pokémon. Its immense martial prowess is innate rather than attained through biological evolution.
+
+### Alternative Forms
+
+Zacian normally appears in its Hero of Many Battles form, bearing ancient scars across its fur. When entrusted with the legendary Rusted Sword, it absorbs the artifact's metallic essence and transforms into its Crowned Sword form, sheathing itself in gleaming golden armor and wielding a colossal blade capable of cleaving through even Gigantamax foes in a single flash.

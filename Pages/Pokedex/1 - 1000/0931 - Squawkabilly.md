@@ -3,3 +3,17 @@
 ![Squawkabilly](../1%20-%201000%20(Images)/0931.jpg)
 
 Filling coastal cities and canyon cliffs with raucous chatter, Squawkabilly divides into four distinct plumage colors—Green, Blue, Yellow, and White—that wage noisy territorial rivalries over prime roosts. Green-feathered flocks dominate urban rooftops with sheer numbers, while rarer White flocks rely on cunning teamwork and sheer audacity. City dwellers jokingly compare their morning squabbles to rival street gangs negotiating air-traffic rights above bustling plazas. Driven by fierce Hustle or Guts, even a lone Squawkabilly refuses to back down when defending its chosen perch.
+
+## Family
+
+### Pre-Evolutions
+
+Squawkabilly has no known pre-evolutions. It hatches ready to join noisy, tightly organized urban flocks that roost along eaves and market squares.
+
+### Evolutions
+
+Squawkabilly is not known to evolve into any other Pokémon. Rather than relying on physical transformation, it thrives through vocal coordination and strength in numbers.
+
+### Alternative Forms
+
+Squawkabilly appears in four distinct plumage varieties—Green, Blue, Yellow, and White—with flocks strictly segregated by feather color. Green-plumaged flocks are the most numerous and boldly claim bustling town centers, Blue flocks are fiercely competitive rivals, Yellow flocks are especially aggressive, and the rarest White flocks rely on tight teamwork to hold their territory.

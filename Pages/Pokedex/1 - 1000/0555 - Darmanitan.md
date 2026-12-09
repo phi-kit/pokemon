@@ -3,3 +3,17 @@
 ![Darmanitan](../1%20-%201000%20(Images)/0555.jpg)
 
 Fueled by an internal blaze surpassing two thousand degrees, Darmanitan delivers roaring punches heavy enough to demolish armored trucks in a single strike. When battered near collapse, its Zen Mode awakens: it seals its flames inside, hardens into an immovable stone idol, and channels psychic clarity to mend its fighting spirit. Scholars and ruins-explorers speculate that the weathered statues flanking Unova's sunken desert castles were inspired by Darmanitan meditating through centuries of drifting sand.
+
+## Family
+
+### Pre-Evolutions
+
+Darmanitan evolves from Darumaka—maturing naturally in its fiery Unovan form, or transforming via an Ice Stone in its icy Galarian form. Its internal energy surges dramatically upon evolution, granting it immense physical might.
+
+### Evolutions
+
+Darmanitan does not evolve into any other Pokémon. Instead of a further evolutionary stage, certain individuals channel their power into a meditative combat state.
+
+### Alternative Forms
+
+Darmanitan exhibits both a regional variant and a remarkable combat transformation known as Zen Mode. In Galar, Galarian Darmanitan is an Ice-type powerhouse that carries a frozen snowball atop its head to hurl at foes. Furthermore, individuals endowed with the Zen Mode trait shift forms when heavily weakened in battle: Unovan Darmanitan hardens into a tranquil, floating Fire/Psychic stone statue, while Galarian Darmanitan reignites its dormant fire sac, blazing into an erratic Ice/Fire snowman of explosive fury.

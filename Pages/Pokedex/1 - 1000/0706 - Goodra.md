@@ -3,3 +3,17 @@
 ![Goodra](../1%20-%201000%20(Images)/0706.jpg)
 
 When rain clouds gather over Kalosian marshes, Goodra emerges joyfully to embrace travelers and trainers alike, drenching them in thick, affectionate slime. Behind that docile smile lies astonishing power: its retractable horns strike with the force of a hundred heavyweight boxers, and a single whip of its viscous tail can topple heavy trucks. Country legends hold that an abandoned Goodra weeps hard enough to summon weeklong downpours, contrasting its tender heart with the ruthless ferocity of other pseudo-legendary dragons.
+
+## Family
+
+### Pre-Evolutions
+
+Goodra evolves from Sliggoo when the Soft Tissue Pokémon reaches full maturity during a downpour or heavy fog, tracing its origins back to tiny Goomy. The drenching weather allows it to shed its fragile, sluggish posture for an exuberant, towering form.
+
+### Evolutions
+
+Goodra is the final stage of its evolutionary line and does not evolve further. Warm-hearted and affectionate, it greets trusted companions with slime-drenched hugs while packing enough tail strength to send heavy trucks flying.
+
+### Alternative Forms
+
+Hisuian Goodra, a Dragon- and Steel-type regional form from ancient Hisui, evolved from Hisuian Sliggoo and carries a colossal, coiled iron shell on its back. Far more possessive and easily wounded by loneliness than Kalosian Goodra, it can retract its soft body entirely inside its metallic fortress when threatened or sulking.

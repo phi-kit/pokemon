@@ -3,3 +3,17 @@
 ![Ogerpon](../1001%20-%202000%20(Images)/1017.jpg)
 
 Once feared across Kitakami as a menacing oni, Ogerpon is actually a shy, playful Grass-type who channels four Tera-crystal masks crafted long ago by a kind mask maker. Depending on whether she dons the Teal, Wellspring, Hearthflame, or Cornerstone Mask, her Ivy Cudgel shifts elemental fury while Embody Aspect awakens after Terastallization. Though villages shunned her after the Loyal Three stole her treasures and slew her human companion, restored records have since cleared her name, turning the Mask Festival into a joyful homecoming.
+
+## Family
+
+### Pre-Evolutions
+
+Ogerpon has no known pre-evolutions. A solitary Legendary guardian dwelling on Oni Mountain in Kitakami, it treasures four ornate masks carved long ago by a compassionate mask maker who befriended it.
+
+### Evolutions
+
+Ogerpon is not known to evolve into any other Pokémon. Its remarkable versatility stems from the elemental power crystallized within each of its cherished masks rather than biological evolution.
+
+### Alternative Forms
+
+Ogerpon shifts its elemental typing and aura by donning four treasured masks: its signature Teal Mask of pure greenery, the aqua-infused Wellspring Mask, the blazing Hearthflame Mask, and the steadfast Cornerstone Mask. When Terastallizing while wearing any of these four masks, the mask expands into a radiant, crystalline visage that dramatically amplifies that mask's elemental aspect.

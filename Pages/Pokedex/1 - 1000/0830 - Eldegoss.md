@@ -3,3 +3,13 @@
 ![Eldegoss](../1%20-%201000%20(Images)/0830.jpg)
 
 Crowned in a billowing halo of soft cotton, Eldegoss cushions fierce attacks with its resilient fluff while releasing nutrient-rich seeds onto the wind. Wherever those drifting seeds settle, parched meadows and tired pastures bloom anew in lush, vibrant green. Weavers prize thread spun from its shed fibers for its warm, pearlescent sheen, and old farmwives claim cloaks made from it carry the lingering blessing of sunlit fields.
+
+## Family
+
+### Pre-Evolutions
+
+Eldegoss evolves from Gossifleur when the flowering sprout finishes blooming and produces a thick, cushioned tuft of nutrient-rich cotton seeds. Its gentle healing pollen becomes even more restorative.
+
+### Evolutions
+
+Eldegoss is fully evolved and has no further evolutions. Its buoyant cotton crown and nourishing seeds represent the complete flowering of its life cycle.

@@ -3,3 +3,17 @@
 ![Yamask](../1%20-%201000%20(Images)/0562.jpg)
 
 Born from the lingering spirit of a human laid to rest in ancient tombs, Yamask drifts through shadowy corridors cradling a golden mask carved in the likeness of its former living face. Explorers sometimes catch it staring silently at the mask's features, weeping soft tears for memories it can no longer quite piece together. Tomb folklore sternly warns never to touch a discarded mask on a pedestal, lest you see your own reflection staring back.
+
+## Family
+
+### Pre-Evolutions
+
+Yamask is the initial stage of its evolutionary lineage and has no pre-evolution. Born from the lingering spirit of a person buried in ancient ruins, a Unovan Yamask cradles a golden mask bearing the face it wore in life.
+
+### Evolutions
+
+Unovan Yamask matures through battle and spiritual growth into Cofagrigus, encasing itself in a gilded sarcophagus. Galarian Yamask follows a hauntingly different path: after enduring heavy wounds in combat and passing beneath the great stone arch of Galar's Dusty Bowl, the cursed runes on its clay slab awaken and transform it into Runerigus.
+
+### Alternative Forms
+
+In the Galar region, Yamask manifests as a Ground/Ghost-type regional variant known as Galarian Yamask. Rather than carrying a golden mask, this spirit is bound to a cracked clay tablet etched with a malevolent, rune-like painting that gradually absorbs the spirit's dark energy.

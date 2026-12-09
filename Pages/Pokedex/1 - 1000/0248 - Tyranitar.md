@@ -3,3 +3,17 @@
 ![Tyranitar](../1%20-%201000%20(Images)/0248.jpg)
 
 Clad in impervious green armor and driven by insolent fearlessness, Tyranitar possesses enough brute strength to topple cliffs and bury valleys with a single sweep of its tail. Whenever it rampages through mountain ranges, landscapes change so drastically that surveyors must draft entirely new regional maps. Alpine cartographers half-jokingly leave wide margins on highland charts, while old ballads claim jagged twin peaks are merely shattered stones from two Tyranitar settling a grudge.
+
+## Family
+
+### Pre-Evolutions
+
+Tyranitar is the final evolution of Larvitar, emerging from Pupitar's pressurized shell once it achieves full maturity and battle prowess. Its thick, jagged hide shrugs off nearly any attack, making it a fearless apex predator of mountainous regions.
+
+### Evolutions
+
+Tyranitar does not undergo any further permanent evolution. Its earth-shattering strength frequently forces cartographers to redraw maps after its territorial rampages.
+
+### Alternative Forms
+
+When holding a Tyranitarite and resonating with a Trainer's Key Stone, Tyranitar can temporarily undergo Mega Evolution into Mega Tyranitar. Overflowing Mega Evolution energy splits open its back to reveal glowing crimson vents and towering dorsal spikes, driving it into a relentless, destructive frenzy governed purely by instinct.

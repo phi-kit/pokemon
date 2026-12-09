@@ -3,3 +3,17 @@
 ![Vivillon](../1%20-%201000%20(Images)/0666.jpg)
 
 Vivillon unfurls mosaic wings whose colors shift dramatically according to the climate and soil of its native homeland. Though delicate in appearance, it beats those wings to scatter bright, toxic scales across sunlit meadows. Infamous among fans for sharing Pokédex number 666—earning tongue-in-cheek nicknames as a gentle "chaos butterfly"—it actually brings communities together. Worldwide trainers exchange regional Vivillon like living postcards celebrating distant skies.
+
+## Family
+
+### Pre-Evolutions
+
+Vivillon evolves from Spewpa, having begun its life cycle as a humble Scatterbug. Its emergence marks the completion of a remarkable metamorphosis into a graceful winged Pokémon.
+
+### Evolutions
+
+Vivillon is the final, adult stage of its evolutionary line and does not evolve further. It spends its days drifting on the breeze and scattering colorful scales.
+
+### Alternative Forms
+
+Vivillon is celebrated by researchers for exhibiting twenty distinct wing patterns shaped by the climate, terrain, and atmospheric conditions of its birthplace. Eighteen regional patterns—including Meadow, Polar, Tundra, Continental, Garden, Elegant, Icy Snow, Modern, Marine, Archipelago, High Plains, Sandstorm, River, Monsoon, Savanna, Sun, Ocean, and Jungle—reflect habitats from frozen wastes to lush tropics. Two exceptionally rare patterns, the ornate Fancy Pattern and the striking Poké Ball Pattern, are prized oddities seldom witnessed in the wild.

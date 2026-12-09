@@ -3,3 +3,17 @@
 ![Raichu](../1%20-%201000%20(Images)/0026.jpg)
 
 When its cheek pouches overflow with up to 100,000 volts of electricity, Raichu plants its spade-tipped tail into the earth to discharge excess current, leaving scorched rings around its nest. If its sacs run empty, it raises its tail to gather static from storm clouds while growing fiercely territorial. Kanto folklore whispers that those blackened clearings never regrow grass, and trainers still debate whether Raichu's sudden temper mirrors the lost evolutionary form Gorochu.
+
+## Family
+
+### Pre-Evolutions
+
+Raichu evolves from Pikachu upon exposure to a Thunder Stone, expanding its electrical capacity to handle up to one hundred thousand volts. Its tail lengthens into a grounding rod that prevents its own immense charge from overwhelming it.
+
+### Evolutions
+
+Raichu is the final stage of the Pichu and Pikachu lineage and has no further evolutions. Fully charged individuals glow faintly in the dark and discharge excess voltage directly into the earth.
+
+### Alternative Forms
+
+In the Alola region, Pikachu exposed to a Thunder Stone evolve into Alolan Raichu, a regional variant that combines electrical mastery with psychic power. Riding its rounded tail like a floating surfboard, Alolan Raichu emits a sweet, pancake-like aroma from its cheeks—a trait local researchers humorously attribute to Alola's climate and diet.

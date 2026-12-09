@@ -3,3 +3,13 @@
 ![Snubbull](../1%20-%201000%20(Images)/0209.jpg)
 
 Beneath its ferocious scowl and protruding lower fangs lies one of the most affectionate, easily startled temperaments in Johto. Snubbull bares its teeth in hopes of intimidating strangers, yet bolts behind its trainer's ankles the moment a foe refuses to flinch. Wealthy aristocrats in Goldenrod City adore keeping it in silk-lined parlors, joking that this 'scowling guardian' drives off nosy gossips at the front gate while whining shamelessly for treats and belly rubs inside.
+
+## Family
+
+### Pre-Evolutions
+
+Snubbull is a base-stage Pokémon with no pre-evolution. Despite its scowling face and protruding fangs, it is actually timid and affectionate, often growling simply to mask its own nervousness.
+
+### Evolutions
+
+As Snubbull matures and gains battle experience, it evolves into Granbull. Its lower jaw widens dramatically with heavy fangs, giving it a fearsome appearance that belies its gentle, easily startled nature.
