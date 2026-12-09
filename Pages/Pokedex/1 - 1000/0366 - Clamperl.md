@@ -13,3 +13,13 @@ Clamperl is the base stage of its branching marine line and does not evolve from
 ### Evolutions
 
 Clamperl evolves into one of two strikingly different deep-sea forms depending on the relic it holds when traded between Trainers. Trading a Clamperl while it holds a Deep Sea Tooth awakens its ferocious evolution into Huntail, whereas trading it with a Deep Sea Scale brings forth the graceful, serene Gorebyss.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clamperl rests securely on deep-sea coral beds alongside Relicanth, Corsola, and Chinchou, snapping its heavy bivalve shell shut to weather ocean currents in quiet safety. On the surface, Spoink shares a vital indirect link to Clamperl, treasuring the luminous pearl Clamperl produces once in a lifetime.
+
+### Natural Enemies
+
+Cunning scavengers and deep-sea crushers like Crawdaunt, Octillery, and Sharpedo attempt to pry open Clamperl's armored shell to reach its soft interior and prized pearl. Electric predators like Lanturn also jolt the reef floor, forcing Clamperl to clamp tightly until danger passes.

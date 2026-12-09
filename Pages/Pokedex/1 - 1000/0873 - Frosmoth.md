@@ -13,3 +13,13 @@ Frosmoth evolves from Snom once the snow-eating larva develops profound affectio
 ### Evolutions
 
 Frosmoth is the final stage of its evolutionary line and does not evolve further. Gliding silently over frozen peaks to punish those who despoil the wilderness, it represents its species' complete maturity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Frosmoth glides gracefully through alpine twilight alongside Alolan Ninetales and Froslass, acting as a silent guardian of pristine peaks and frozen glades. Majestic Aurorus also share its aurora-lit valleys in serene harmony.
+
+### Natural Enemies
+
+Frosmoth unleashes punishing blizzards against fiery desecrators like Centiskorch, Coalossal, and Talonflame whenever their flames scar its mountain forests. Ruthless ice-pack hunters like Weavile also clash with it over high cliffside roosts.

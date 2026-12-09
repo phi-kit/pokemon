@@ -17,3 +17,13 @@ As an adult butterfly Pokémon, Butterfree has no further natural evolutions. It
 ### Alternative Forms
 
 In the Galar region, Butterfree infused with Gigantamax energy can transform into Gigantamax Butterfree. Its wings expand to immense, luminescent proportions, scattering glittering, toxic scales that can carry debilitating spores across an entire battlefield.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Butterfree flutters through flower-strewn meadows alongside Beautifly, Vivillon, and Combee, exchanging pollen between patches of Sunflora and Bellossom. Its shimmering wing scales also drift over resting Ivysaur and Roselia, forging a vital pollination partnership across temperate valleys.
+
+### Natural Enemies
+
+Despite its toxic wing dust, Butterfree is regularly pursued through the air by Pidgeot, Swellow, and Yanmega. Territorial Beedrill swarms also drive Butterfree away from rich clover fields whenever nectar becomes scarce in late summer.

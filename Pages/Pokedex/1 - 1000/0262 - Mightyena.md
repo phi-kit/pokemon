@@ -13,3 +13,13 @@ Mightyena evolves from Poochyena once the young hound develops the strength, fan
 ### Evolutions
 
 Mightyena is a fully grown predator and does not evolve further. Its keen sense of smell and fierce loyalty make it a dependable partner to any Trainer it recognizes as worthy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mightyena packs maintain a wary truce with Murkrow and Honchkrow, as the sharp-eyed birds spot stray herds from above and guide the canines toward weakened prey in exchange for a share of the spoils. On occasion, solitary Absol will cross paths with a pack without hostility, both species reading the subtle signs of the wilderness.
+
+### Natural Enemies
+
+Packs of Manectric and Houndoom fiercely contest the same savannas and twilight woodlands, erupting into howling border skirmishes whenever territories overlap. Sturdy herd defenders like Hariyama and Ursaring also stand their ground, scattering any Mightyena pack that misjudges their strength.

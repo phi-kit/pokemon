@@ -17,3 +17,13 @@ Kangaskhan has no natural evolutions. Mature mothers are famously gentle when un
 ### Alternative Forms
 
 When resonating with a Kangaskhanite and a trainer's Key Stone, Kangaskhan undergoes Mega Evolution—uniquely channeling the surge of energy into its child. The joey leaps eagerly out of the pouch to fight in seamless tandem beside its mother, allowing the pair to strike twice in rapid succession.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Raising its young across expansive savannas, Kangaskhan grazes peacefully alongside Miltank, Chansey, and Nidoqueen, forming a formidable maternal alliance that deters opportunistic pack hunters. Shy desert-edge dwellers like Cubone sometimes trail near Kangaskhan's pastures for quiet security.
+
+### Natural Enemies
+
+Any predator foolish enough to approach Kangaskhan's pouch—most notably Persian, Houndoom, and Arbok—is met with ferocious, relentless retaliation. Territorial heavyweights like Rhydon, Nidoking, and Machamp also clash with Kangaskhan over oasis watering grounds.

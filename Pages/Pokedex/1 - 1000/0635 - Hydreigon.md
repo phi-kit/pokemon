@@ -13,3 +13,13 @@ Hydreigon is the final stage of Deino's lineage, evolving from Zweilous after a 
 ### Evolutions
 
 Hydreigon does not evolve any further. Its three-headed, sky-ruling silhouette stands as the dreaded apex of its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Feared across the land as a three-headed engine of ruin, Hydreigon forms no true alliances, though brazen scavengers like Mandibuzz trail its scorched flight paths from miles away and elusive loners like Zoroark maintain a silent, distant truce.
+
+### Natural Enemies
+
+Hydreigon clashes catastrophically with rival apex dragons and titans such as Haxorus, Dragapult, Tyranitar, and Salamence for dominion over the skies. Noble guardians including Cobalion, Braviary, and Golurk also stand relentlessly against its destructive rampages.

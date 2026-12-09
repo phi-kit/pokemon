@@ -13,3 +13,13 @@ Maractus does not evolve from any other Pokémon. Thriving in sun-drenched deser
 ### Evolutions
 
 Maractus does not evolve into any other Pokémon. Its buoyant, musical physiology is fully realized as a standalone desert bloom.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dancing rhythmically across arid plains, Maractus shares sun-drenched desert oases harmoniously with Cacnea, Cacturne, and Heliolisk, thriving alongside fellow sun-loving flora and reptiles. Gentle pollinators like Ribombee and Lilligant also appreciate its bright blossoms.
+
+### Natural Enemies
+
+Maractus shakes its spiky limbs like maracas specifically to startle and drive off hungry bird Pokémon like Unfezant, Mandibuzz, and Archeops that try to peck at its prized flower seeds. Aggressive desert grazers and predators like Krookodile also force it to keep its thorns raised.

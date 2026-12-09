@@ -13,3 +13,13 @@ Bounsweet is the base stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 As Bounsweet develops sturdy legs and a tougher calyx to defend itself, it evolves into Steenee. Once Steenee masters the powerful Stomp technique, it ascends to its regal final form as Tsareena.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bounsweet tumbles happily across sunlit meadows beside fellow sweet-natured plant Pokémon like Petilil, Cherubi, and Comfey, filling clearings with a soothing tropical aroma. Gentle protectors such as Drampa and Ribombee often linger nearby, drawn by its pleasant scent.
+
+### Natural Enemies
+
+Bounsweet's delicious fragrance makes it a constant target for hungry bird Pokémon like Pikipek, Trumbeak, and Toucannon, which swoop down to swallow it whole. Opportunistic ground raiders such as Salandit and Skwovet also chase it relentlessly through the brush.

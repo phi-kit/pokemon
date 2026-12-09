@@ -13,3 +13,13 @@ Noibat is the initial stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 After honing its echolocation and endurance through nocturnal flights and battles, Noibat evolves into Noivern. Its wings broaden dramatically and its ear speakers amplify into devastating acoustic cannons.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Noibat hangs in pitch-black caverns alongside Zubat, Woobat, and Gligar, relying on crisp ultrasonic waves to navigate narrow passages without colliding. Outside its caves at dusk, it forages peacefully near Tropius and Greedent, tapping fruit with sound to check for ripeness.
+
+### Natural Enemies
+
+Frost-clawed cave stalkers such as Sneasel and Snorunt pose an immediate lethal threat to Noibat's delicate wings. Territorial rock-dwellers like Boldore and swooping Murkrow also drive it out of shallow cavern mouths.

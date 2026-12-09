@@ -13,3 +13,13 @@ Sizzlipede is the first stage of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 As Sizzlipede grows longer and its internal combustion intensifies through wild survival or battle, it evolves into Centiskorch. Its modest yellow heat circles ignite into blazing, undulating flame tendrils.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sizzlipede burrows beneath warm stones alongside Larvesta and Torkoal, sharing sun-baked volcanic soil and geothermal crevices. It also coexists calmly with Rolycoly in heated mine shafts.
+
+### Natural Enemies
+
+Sizzlipede is hunted relentlessly by sharp-beaked birds like Rookidee and Fletchling before its carapace hardens, and it faces fierce territorial hostility from Venipede and Whirlipede along forest floors. Damp-dwelling Chewtle also douse its fiery underside near creek beds.

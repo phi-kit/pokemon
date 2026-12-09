@@ -13,3 +13,13 @@ Dedenne has no pre-evolutions. It enters the world as a compact, whisker-antenna
 ### Evolutions
 
 Dedenne does not evolve into any other Pokémon. Because its tiny body generates only modest electricity on its own, it relies on its nimble tail to siphon extra charge from outlets and power lines.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dedenne chatters across power lines and orchard eaves with Pachirisu, Emolga, and Pikachu, using its whiskerlike antennae to relay distant warnings to fellow cheek-pouch rodents. It also shares berry stashes peacefully with Greedent and Togedemaru.
+
+### Natural Enemies
+
+Dedenne's cheeky habit of siphoning electricity from Magnezone and Electabuzz frequently earns it angry chases across valleys. Ground-dwelling predators like Excadrill, Arbok, and Krookodile, along with swooping Talonflame, also hunt it whenever it leaves the high branches.

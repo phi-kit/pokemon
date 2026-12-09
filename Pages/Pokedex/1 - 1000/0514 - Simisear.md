@@ -13,3 +13,13 @@ Simisear evolves from Pansear through the catalyst of a Fire Stone. Its body bec
 ### Evolutions
 
 Simisear does not evolve into any other Pokémon. Its Fire Stone-induced transformation represents the final stage of its lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Energized by sweet foods and fiery camaraderie, Simisear shares sunlit orchards with Simisage and Simipour, trading roasted nuts and fresh fruit among their troops. It also gets along boisterously with Darmanitan, bonding over their shared love of blazing heat.
+
+### Natural Enemies
+
+Simisear clashes frequently with territorial water-dwellers like Seismitoad and Carracosta that douse its embers near coastal cliffs. Greedy scavengers like Garbodor and Liepard also ignite its temper when they raid its prized berry caches.

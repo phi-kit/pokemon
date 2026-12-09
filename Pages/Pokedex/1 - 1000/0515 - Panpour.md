@@ -13,3 +13,13 @@ Panpour is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 When exposed to the aquatic energy of a Water Stone, Panpour evolves into Simipour. Its water-storing crest cascades into flowing dreadlock-like tendrils, and its tail gains the pressure to blast high-velocity torrents.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carrying nutrient-rich water in its head tuft, Panpour generously waters thirsty plants and shares cool forest streams with Pansage, Pansear, and Petilil. Gentle waterfowl such as Ducklett also paddle peacefully beside it in tranquil ponds.
+
+### Natural Enemies
+
+Dry-weather pests and aggressive swimmers like Basculin frequently nip at Panpour to drive it out of prime river pools. Electric ambushers such as Joltik and Blitzle also startle it away from open watering holes.

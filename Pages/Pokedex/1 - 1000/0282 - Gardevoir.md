@@ -17,3 +17,13 @@ Gardevoir has reached the end of its natural evolutionary line and does not evol
 ### Alternative Forms
 
 While holding a Gardevoirite and resonating with a Trainer's Key Stone, Gardevoir can Mega Evolve into Mega Gardevoir. Its flowing form unfurls like a radiant ballgown and the red plate upon its chest splits wide, symbolizing an open heart that unleashes overwhelming psychic power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gardevoir stands as a serene protector of woodland sanctuaries, maintaining deep empathetic bonds with Clefable, Togekiss, and Audino as they tend to injured wild Pokémon. Its foresight allows it to guide fragile herds of Deerling away from landslides and wildfires long before danger strikes.
+
+### Natural Enemies
+
+Darkness-shrouded predators like Spiritomb, Gengar, and Honchkrow bitterly oppose Gardevoir, seeking to sow panic and shadow across the peaceful groves it defends. Ruthless steel-clawed hunters such as Bisharp and Scizor also pose a grave physical threat when they intrude upon its territory.

@@ -17,3 +17,13 @@ Keldeo does not evolve into any other Pokémon. Rather than evolving, its spirit
 ### Alternative Forms
 
 Keldeo normally appears in its youthful Ordinary Form, but once it awakens true courage and masters its signature technique, Secret Sword, it transforms into Resolute Form. In this poised state, its brow horn elongates into a shimmering azure blade and three colorful feathers—echoing its three mentors—unfurl beside its crimson mane.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Raised and trained from youth by Cobalion, Terrakion, and Virizion after a devastating forest fire, Keldeo shares an unbreakable bond with the Swords of Justice. Graceful aquatic companions like Samurott, Swanna, and Alomomola also welcome it as it races across gleaming waters.
+
+### Natural Enemies
+
+Keldeo boldly tests its resolute horn against the terrifying might of Kyurem, standing firm to protect its mentors and the wilds from absolute zero. Rampaging threats like Hydreigon, Tornadus, and Thundurus also meet the swift justice of its surging waters.

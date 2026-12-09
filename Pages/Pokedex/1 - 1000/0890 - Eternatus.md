@@ -17,3 +17,13 @@ Eternatus does not evolve into any other Pokémon. Its skeletal, energy-rich bod
 ### Alternative Forms
 
 When Eternatus absorbs massive quantities of Galar particles from across the region, it sheds its restraints and transforms into the gargantuan Eternamax Eternatus. Taking the form of a towering, serpentine hand encircling a blinding vortex of infinite energy, this cataclysmic state warps space-time and cannot be sustained stably under normal circumstances.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from an ancient meteorite, Eternatus shares no true warmth with terrestrial life, yet eerie cosmic anomalies like Necrozma and Nihilego occasionally resonate with its warping energy. Electromagnetic dwellers like Magnezone and Beheeyem are also drawn from afar to its surging Galar particles.
+
+### Natural Enemies
+
+Zacian and Zamazenta are Eternatus's eternal nemeses, having twice broken its cataclysmic reign over Galar. Sky and land sovereigns such as Rayquaza and Calyrex also fiercely oppose the destabilizing energy it bleeds into the biosphere.

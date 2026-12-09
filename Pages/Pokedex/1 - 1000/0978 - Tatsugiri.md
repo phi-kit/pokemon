@@ -17,3 +17,13 @@ Tatsugiri is not known to evolve into any other Pokémon. It achieves dominance 
 ### Alternative Forms
 
 Tatsugiri occurs in three distinct regional and behavioral forms—Curly Form, Droopy Form, and Stretchy Form—each displaying unique coloration and posture to mimic different varieties of bait. Orange Curly Form favors aggressive, direct offense; pink Droopy Form emphasizes cunning endurance and defensive poise; and yellow Stretchy Form prioritizes swift, agile maneuvering, with each form subtly shaping how its partner Dondozo fights.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cunning and strategic, Tatsugiri forms a legendary partnership with Dondozo, commanding the colossal catfish from inside its mouth to secure effortless meals and unmatched protection. Along quiet reed beds, it also observes Clamperl and Lumineon without disturbing them.
+
+### Natural Enemies
+
+Tatsugiri plays dead near the waterline to lure in greedy avian hunters like Kilowattrel, Bombirdier, and Pelipper, ambushing them with its giant partner the instant they strike. It also outwits sneaky predators such as Veluza and Weavile that try to catch it stranded on shore.

@@ -17,3 +17,13 @@ Ampharos does not undergo any further permanent evolution. Its dazzling bio-elec
 ### Alternative Forms
 
 When holding an Ampharosite and resonating with a Trainer's Key Stone, Ampharos can temporarily undergo Mega Evolution into Mega Ampharos. The surge of Mega Evolution energy awakens dormant dragon blood within its cells, granting it the Dragon type and sprouting a flowing mane and tail of white wool studded with glowing red orbs.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ampharos stands atop coastal bluffs and mountain peaks as a living beacon, guiding migrating Wingull, Pelipper, and Mantine safely through fog-shrouded straits. Inland, its radiant tail light reassures nocturnal travelers like Noctowl and Stantler navigating dark valleys.
+
+### Natural Enemies
+
+Predators that rely on darkness for ambush, including Honchkrow, Mightyena, and Tyranitar, resent Ampharos's blinding illumination and drive it from contested ridges. Ground-shaking Rhydon and Donphan also challenge its footing whenever it descends to rocky plains.

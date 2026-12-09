@@ -13,3 +13,13 @@ Scraggy is the first stage of its evolutionary family and does not evolve from a
 ### Evolutions
 
 Through streetwise brawling and steady maturation, Scraggy evolves into Scrafty. Its shed skin stretches into a hooded cloak, and its crest flares brightly as it assumes leadership over a pack.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swaggering through arid badlands and alleyways, Scraggy occasionally hangs around fellow scrappy misfits like Trubbish, Zorua, and Croagunk, sharing an unspoken bond among urban and desert outcasts. It respects tough loners that leave its territory alone.
+
+### Natural Enemies
+
+Scraggy picks constant headbutting fights with Sandile, Timburr, and Herdier over turf and stolen berries. Vigilant guardians like Watchog and disciplined fighters like Mienfoo swiftly teach it to keep its distance from settled trails.

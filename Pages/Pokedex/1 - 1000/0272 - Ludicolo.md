@@ -13,3 +13,13 @@ Ludicolo is the final evolution of Lotad, formed when a Lombre is infused with t
 ### Evolutions
 
 Ludicolo is the culmination of its evolutionary line and does not evolve further. Whenever festive melodies reach its ears, its cells hum with renewed vigor, empowering it to dance tirelessly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ludicolo's infectious joy draws festive gatherings along lush riverbanks, where Chatot, Kricketune, and Bellossom spontaneously join its rhythmic dances in the rain. Even reclusive Politoed will emerge from the reeds to add its booming chorus to Ludicolo's lively celebrations.
+
+### Natural Enemies
+
+Solemn, territorial Shiftry and Cacturne are irritated by Ludicolo's boisterous energy, unleashing biting winds or thorny volleys to drive the dancing giant from their silent woods. Aggressive Gyarados patrolling storm-swollen rivers also disrupt its lakeside revelry.

@@ -13,3 +13,13 @@ Omanyte is a revived prehistoric first-stage species with no known pre-evolution
 ### Evolutions
 
 As Omanyte matures and feeds on prehistoric plankton and shellfish, its spiral shell grows heavy and spiked while its beak hardens, culminating in its evolution into Omastar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+In deep, secluded marine trenches where ancient currents still stir, Omanyte drifts peacefully alongside Corsola, Shellder, and Relicanth, feasting on drifting plankton and microscopic reef algae. Gentle Lileep beds along the ocean floor offer natural camouflage for its spiral shell.
+
+### Natural Enemies
+
+Omanyte faces fierce predation from ancient rival Kabuto and modern reef-crackers like Kingler and Sharpedo that crush its spiral shell. Electric deep-sea hunters such as Lanturn and heavy aquatic predators like Carracosta also hunt Omanyte along rocky shelves.

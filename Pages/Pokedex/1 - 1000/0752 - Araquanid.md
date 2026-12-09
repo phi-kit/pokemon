@@ -13,3 +13,13 @@ Araquanid evolves from Dewpider once the small water spider grows large enough t
 ### Evolutions
 
 Araquanid is the final stage of its evolutionary line and does not evolve further. Its protective instincts and crushing water-bubble headbutts make it a formidable guardian of freshwater habitats.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Despite its intimidating appearance, Araquanid displays a surprisingly nurturing streak, often tucking weak or injured pond dwellers like Poliwag, Lotad, and Surskit inside its water bubble to shield them from danger. It also coexists calmly with Quagsire and Gastrodon along marshy shores.
+
+### Natural Enemies
+
+Araquanid fiercely confronts aggressive aquatic hunters like Basculin, Crawdaunt, and Pelipper, dragging intruding predators into its bubble to subdue them. Along coastal estuaries, it also trades territorial blows with Golisopod and Sharpedo whenever saltwater currents push them inland.

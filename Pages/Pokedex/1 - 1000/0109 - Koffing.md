@@ -13,3 +13,13 @@ Koffing is a first-stage gaseous species with no known pre-evolution. Buoyed by 
 ### Evolutions
 
 As Koffing matures, its internal gases expand and split into a conjoined twin form, evolving into Weezing. In the Galar region, historic industrial smog caused maturing Koffing to develop tall smokestack hats and purifying glands, evolving into Galarian Weezing instead.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Floating lazily through smoky volcanic vents and overgrown waste hollows, Koffing drifts alongside Grimer, Trubbish, and Gastly, feeding on stagnant fumes and decaying matter that other species shun. Venomous Ekans often den directly beneath its floating clusters.
+
+### Natural Enemies
+
+Koffing is swiftly chased away from clean valleys by psychic guardians such as Kadabra and Espeon, which disperse its foul gas clouds from afar. Ground-shaking Sandslash and Diglett also disrupt the hollow crevices where Koffing rests.

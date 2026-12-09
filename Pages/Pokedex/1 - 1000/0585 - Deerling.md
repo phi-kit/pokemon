@@ -17,3 +17,13 @@ Through natural growth and endurance across the changing year, Deerling evolves 
 ### Alternative Forms
 
 Deerling shifts seamlessly between four seasonal appearances—Spring Form, Summer Form, Autumn Form, and Winter Form—in harmony with the climate and vegetation around it. Its pelt turns blossom-pink in spring, lush green in summer, fiery orange in autumn, and warm, shaggy brown with white accents in winter, allowing it to blend naturally into every landscape.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Changing its coat and scent with the turning seasons, Deerling grazes in peaceful harmony alongside Petilil, Sewaddle, Audino, and Lillipup. Vigilant Patrat and Pidove frequently alert its small herds before hidden predators can close in.
+
+### Natural Enemies
+
+Deerling is a primary prey species for stealthy woodland hunters like Purrloin, Liepard, and Venipede. Swooping raptors such as Rufflet and Vullaby also force it to dart deep into seasonal brush for cover.

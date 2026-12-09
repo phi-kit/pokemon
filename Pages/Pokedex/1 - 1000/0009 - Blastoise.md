@@ -17,3 +17,13 @@ Blastoise is a final-stage species with no further natural evolutions. Its heavy
 ### Alternative Forms
 
 Resonating with a Blastoisinite allows Blastoise to Mega Evolve, merging its twin shoulder jets into a single colossal dorsal cannon while adding secondary jets to its arms. Under the influence of Gigantamax energy in Galar, Gigantamax Blastoise expands its shell into a towering mobile fortress bristling with dozens of artillery-like water cannons.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Blastoise acts as an undisputed sentinel of deep lagoons and coastal reefs, often swimming alongside Lapras and Dewgong to deter aggressive oceanic raiders. Smaller reef-dwellers like Starmie and Corsola thrive in the calm, protected waters where Blastoise anchors itself.
+
+### Natural Enemies
+
+Blastoise frequently engages in thunderous coastal battles with Gyarados and Feraligatr over prime ocean hunting grounds. High-altitude fire-breathers like Charizard and voltage-wielding Zapdos are also formidable adversaries when their territories intersect along stormy sea cliffs.

@@ -13,3 +13,13 @@ Crobat evolves from Golbat—which itself evolves from Zubat—only when Golbat 
 ### Evolutions
 
 Crobat is a fully evolved Pokémon and does not evolve further. Its four-winged anatomy allows it to fly silently for great distances without resting.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crobat slices through cavern vaults and twilight skies with astonishing speed, coexisting peacefully with Noivern and Swoobat in vast subterranean roosts where echolocation keeps flocks from colliding. Deep underground, it ignores slow mineral-eaters like Geodude and Nosepass that line the cave walls.
+
+### Natural Enemies
+
+Crobat competes intensely with Noctowl and Gliscor for nocturnal airspace over forested valleys, driving rivals away with silent, four-winged dives. It also preys on small, unwary creatures like Pichu and Cleffa whenever they wander too far from their burrows after dark.

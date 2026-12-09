@@ -13,3 +13,13 @@ Vileplume evolves from Gloom upon exposure to a Leaf Stone, causing its crown fl
 ### Evolutions
 
 Vileplume is a final-stage evolution with no further stages. Mature individuals shake their heavy petals to unleash billowing clouds of allergenic pollen across dense jungles.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Vileplume anchors deep jungle swamps alongside Victreebel, Tangela, and Parasect, forming a dense botanical canopy that shelters countless smaller spore-dwellers. Resilient poison-adapted species like Muk and Toxicroak often patrol the surrounding mire without suffering from its toxic pollen clouds.
+
+### Natural Enemies
+
+Vileplume faces fierce threats from flame-wielding invaders like Magmar, Charizard, and Talonflame that can ignite its dry spore clouds from afar. High-flying avian hunters like Pidgeot and Braviary also disperse its pollen with powerful wingbeats to drive it from sunlit clearings.

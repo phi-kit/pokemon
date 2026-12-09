@@ -13,3 +13,13 @@ Trevenant evolves from Phantump when the Stump Pokémon is traded. Its ghostly c
 ### Evolutions
 
 Trevenant is the final stage of its evolutionary line and has no further evolutions. While merciless to those who harm its forest, it is remarkably gentle toward the Pokémon that nest among its branches.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As the living wrath and shield of ancient woods, Trevenant shelters gentle forest dwellers including Sawsbuck, Gogoat, Pachirisu, and Florges beneath its tangled roots. It also shares a solemn, protective bond with Shiinotic and Chesnaught to preserve untouched timberland.
+
+### Natural Enemies
+
+Trevenant mercilessly traps and punishes creatures that burn, fell, or ravage its forest, clashing violently with Pyroar, Houndoom, and Magmortar. Timber-shearing Scizor, Durant, and Conkeldurr, as well as shadow-stalking Weavile and Honchkrow, also provoke its relentless fury.

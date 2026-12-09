@@ -13,3 +13,13 @@ Snover is the first stage of its evolutionary line and has no pre-evolution. Spe
 ### Evolutions
 
 As Snover matures and endures frigid alpine winters, it evolves into Abomasnow. Its stout, sapling-like frame towers into a massive snow-covered giant capable of conjuring fierce blizzards at will.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Curious about rare visitors to its snowy mountain forests, Snover waddles peacefully alongside Cubchoo, Spheal, and Swinub across frosted clearings. In spring, it gladly shares the sweet frozen berries that sprout around its belly with gentle woodland neighbors.
+
+### Natural Enemies
+
+Cunning Sneasel and swooping Staravia frequently ambush Snover to pluck the delicious frozen berries straight from its torso. Flame-bearing Houndour also drive it higher up the slopes whenever snowmelt opens the lower trails.

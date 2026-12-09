@@ -13,3 +13,13 @@ Chien-Pao has no known pre-evolutions. One of the Legendary Treasures of Ruin, i
 ### Evolutions
 
 Chien-Pao is not known to evolve into any other Pokémon. Effortlessly commanding avalanches and leaping across jagged peaks, this calamitous feline entity remains fixed in its Legendary state.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Forged from the hatred of those felled by an ancient sword, Chien-Pao prowls frozen wastelands in grim, unspoken kinship with Wo-Chien, Ting-Lu, and Chi-Yu. Only cold-hearted phantoms like Froslass and Weavile dare linger near the edges of its avalanches.
+
+### Natural Enemies
+
+Chien-Pao's relentless snowstorms and razor-fang strikes make it the mortal foe of alpine titans like Baxcalibur, Cetitan, and Abomasnow. Noble guardians such as Lucario and Armarouge also oppose it whenever it descends from the peaks to terrorize lowlands.

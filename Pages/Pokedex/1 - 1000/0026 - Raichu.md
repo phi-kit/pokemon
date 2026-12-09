@@ -17,3 +17,13 @@ Raichu is the final stage of the Pichu and Pikachu lineage and has no further ev
 ### Alternative Forms
 
 In the Alola region, Pikachu exposed to a Thunder Stone evolve into Alolan Raichu, a regional variant that combines electrical mastery with psychic power. Riding its rounded tail like a floating surfboard, Alolan Raichu emits a sweet, pancake-like aroma from its cheeks—a trait local researchers humorously attribute to Alola's climate and diet.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Raichu often anchors the edge of woodland colonies, grounding excess voltage alongside Mareep, Ampharos, and Manectric during summer thunderstorms. Smaller electric foragers like Emolga and Dedenne frequently nest near Raichu's territory, relying on its intimidating crackling aura to keep predators at bay.
+
+### Natural Enemies
+
+Insulated ground-dwellers such as Dugtrio, Sandslash, and Rhydon are Raichu's fiercest natural adversaries, shrugging off its lightning bolts while contesting rocky burrows. Apex aerial hunters like Fearow and Salamence also occasionally challenge Raichu during storm-fed territorial disputes.

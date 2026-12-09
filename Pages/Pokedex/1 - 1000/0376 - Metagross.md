@@ -17,3 +17,13 @@ Metagross does not evolve further through natural growth. Folding its four heavy
 ### Alternative Forms
 
 When holding a Metagrossite and resonating with a Trainer's Key Stone, Metagross undergoes Mega Evolution into Mega Metagross. In an astonishing display of magnetic convergence, a Metagross, a Metang, and two Beldum link together into a hovering, golden-clawed colossus whose merciless intellect drives it to secure victory at any cost.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Metagross commands snow-dusted alpine peaks with cold, calculating supremacy, occasionally tolerating Aggron and Magnezone that share its mineral-rich mountain ranges without encroaching on its hunting territory. High-altitude flocks of Skarmory sometimes scavenge the aftermath of its swift, decisive hunts.
+
+### Natural Enemies
+
+Metagross wages legendary, earth-shaking territorial duels with Salamence, Tyranitar, and Garchomp for apex dominance over Hoenn's highest crags. Blazing volcanic titans like Camerupt and Volcarona, as well as shadowy predators like Houndoom and Hydreigon, pose rare threats capable of melting or shattering its supercomputer intellect.

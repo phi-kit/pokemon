@@ -13,3 +13,13 @@ Marshtomp evolves from Mudkip once it adapts to life along slick wetlands and de
 ### Evolutions
 
 Through seasoned battle experience and physical maturity, Marshtomp evolves into Swampert. Its already sturdy frame expands dramatically, granting it the sheer brute strength needed to haul massive boulders and weather violent coastal storms.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Marshtomp cooperates naturally with Quagsire and Lombre in tidal bogs, churning up nutrient-rich mud that exposes buried roots and crustaceans for the entire wetland community. Its sturdy legs allow it to navigate treacherous mire where clumsy neighbors like Slowpoke also seek refuge.
+
+### Natural Enemies
+
+Cacturne and Shiftry that prowl the edges of overgrown swamps view Marshtomp as a prime target, striking from the shadows of gnarled trees. In deeper river channels, aggressive Crawdaunt and Floatzel fiercely drive Marshtomp out of their prized fishing holes.

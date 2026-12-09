@@ -13,3 +13,13 @@ Pineco is a base-stage Pokémon with no pre-evolution. Hanging silently from for
 ### Evolutions
 
 As Pineco matures and gains battle experience, it evolves into Forretress. Its bark shell hardens into an impenetrable double-layered steel casing that opens only briefly to snatch prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pineco clings patiently to sturdy boughs alongside Kakuna, Metapod, and Silcoon, thickening its pinecone shell with layers of bark while blending into the forest canopy. It frequently attaches itself to motionless Sudowoodo, mistaking the rock mimic for a particularly reliable tree.
+
+### Natural Enemies
+
+Pineco snaps up passing Caterpie, Cutiefly, and Spinarak that drift within reach of its hidden jaws. Its greatest threats are pecking birds like Pidgeotto, Toucannon, and Pikipek, whose sharp blows can trigger Pineco's volatile defensive detonation.

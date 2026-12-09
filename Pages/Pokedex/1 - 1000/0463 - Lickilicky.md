@@ -13,3 +13,13 @@ Lickilicky evolves from Lickitung once the Pokémon masters the tumbling techniq
 ### Evolutions
 
 Lickilicky does not evolve further, representing the fully matured stage of the Lickitung line. Its elastic tongue can stretch far beyond its height and coat targets in numbing, acidic saliva.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ambling through lush berry valleys with its remarkably long, saliva-coated tongue, Lickilicky shares abundant orchards peacefully with Snorlax, Gulpin, and Swirlix, cleaning up fallen fruit and sticky sap.
+
+### Natural Enemies
+
+Short-tempered Ursaring and disciplined Machamp frequently clash with Lickilicky when its sweeping tongue accidentally snags their food or coats their territory in dissolving saliva. Razor-clawed Scizor also ward it away from dense forest groves.

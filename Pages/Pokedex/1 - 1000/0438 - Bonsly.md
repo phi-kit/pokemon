@@ -13,3 +13,13 @@ Bonsly is the baby stage of its evolutionary line and has no pre-evolution. To r
 ### Evolutions
 
 Once Bonsly learns to imitate the movements of others by mastering the technique Mimic, it evolves into Sudowoodo. Its potted-sapling disguise grows into a full, swaying imitation of a woodland tree.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Disguising itself among dry scrubland boulders, Bonsly shares arid hillsides with Sandshrew, Phanpy, and Roggenrola, shedding salty droplets from its eyes to stay properly desiccated in the heat.
+
+### Natural Enemies
+
+Water-splashing shoreline creatures like Buizel, Poliwag, and Wingull send Bonsly fleeing in panic, as excessive moisture weakens its stony body and ruins its arid camouflage.

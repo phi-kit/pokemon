@@ -13,3 +13,13 @@ Staravia evolves from Starly after gaining the aerial stamina and confidence nee
 ### Evolutions
 
 As Staravia develops greater wing strength and combative ferocity, it evolves into Staraptor, its final stage. Upon evolving, it abandons flock life altogether to hunt alone as a fearless skyward striker.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Patrolling forest edges in tight-knit flocks, Staravia shares airy feeding territories with Pidgeotto and Swellow, occasionally mobbing larger intruding predators together. Canopy dwellers like Pachirisu rely on Staravia's piercing alarm cries to dart back into their hollows.
+
+### Natural Enemies
+
+Fierce woodland predators like Luxio and Weavile ambush Staravia whenever it swoops low over thickets in pursuit of prey. Rival aerial hunters such as Braviary also drive Staravia flocks away from high mountain ridges.

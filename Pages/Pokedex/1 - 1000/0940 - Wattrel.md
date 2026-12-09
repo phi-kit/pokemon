@@ -13,3 +13,13 @@ Wattrel begins its evolutionary line with no known pre-evolutions. Nesting along
 ### Evolutions
 
 As Wattrel matures and learns to ride storm fronts across open waters, it evolves into Kilowattrel. Its wingspan broadens dramatically, and an inflatable throat sac develops to amplify its stored lightning.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wattrel nests in bustling coastal cliff colonies alongside Wingull and Rookidee, riding ocean updrafts together to spot shimmering schools of fish below. Its swift warning cries also alert Finizen pods when storm fronts roll in over Paldean bays.
+
+### Natural Enemies
+
+Wattrel relentlessly dives on Arrokuda, Magikarp, and Tadbulb near the water's surface, using static-charged wings to stun its catch. In turn, it must evade larger coastal predators like Bombirdier and Corviknight that raid cliffside nests for its prized, crunchy roosts.

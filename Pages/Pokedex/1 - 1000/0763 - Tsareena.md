@@ -13,3 +13,13 @@ Tsareena evolves from Steenee after perfecting the Stomp technique, having origi
 ### Evolutions
 
 Tsareena is the final evolutionary stage of its line and does not evolve further. It rules over Bounsweet groves with imperious pride, punishing intruders with lightning-fast kicks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tsareena presides over lush tropical orchards with regal authority, allowing graceful plant dwellers like Lilligant, Roserade, and Lurantis to share her sunlit domain. Gentle pollinators such as Ribombee and Comfey also thrive under her protection, safe from most woodland pests.
+
+### Natural Enemies
+
+Tsareena mercilessly kicks away invading predators like Toucannon, Salazzle, and Passimian, punctuating every victory with a proud, mocking laugh. She also harbors spirited rivalries with proud, agile fighters such as Lopunny and Mienshao whenever they cross into her jungle territory.

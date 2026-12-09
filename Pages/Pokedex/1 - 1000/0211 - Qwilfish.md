@@ -17,3 +17,13 @@ Standard Water- and Poison-type Qwilfish from Johto do not evolve any further. H
 ### Alternative Forms
 
 In the cold waters of ancient Hisui and northern seas, Qwilfish adapted into a Dark- and Poison-type regional variant known as Hisuian Qwilfish. Distinguished by its dark coloration and fierce temperament, it sprays potent venom from bristling barbed spines and alone possesses the ability to evolve into Overqwil.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Qwilfish drifts near coastal kelp beds and rocky reefs alongside Tentacool, Skrelp, and Mareanie, relying on shared venomous deterrents to keep open-water cruisers at bay. Small schooling fish like Remoraid sometimes shelter behind its inflated spines during turbulent tides.
+
+### Natural Enemies
+
+Swollen with water to appear larger, Qwilfish still faces relentless pursuit from armored predators like Sharpedo, Gyarados, and Pelipper. In shallow bays, electric hunters such as Lanturn and Eelektrik also force it to retreat into tangled seaweed.

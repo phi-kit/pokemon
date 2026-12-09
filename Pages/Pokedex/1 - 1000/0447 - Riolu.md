@@ -13,3 +13,13 @@ Riolu is the earliest stage of its evolutionary line and has no pre-evolution. E
 ### Evolutions
 
 When Riolu forges a deep bond of friendship and trust with its Trainer during the daytime, it evolves into Lucario. Its rudimentary aura perception blossoms into full mastery, allowing it to read emotions and shape energy into spheres.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Capable of running tirelessly across mountain trails all night, Riolu trains alongside earnest peers like Meditite, Mienfoo, and Rockruff, reading their rising spirits through subtle aura ripples.
+
+### Natural Enemies
+
+Nocturnal Houndour packs and sneaky Sneasel try to corner young Riolu on dark ridges, while sharp-minded Kadabra disrupt its focus with disorienting psychic waves.

@@ -17,3 +17,13 @@ Magearna does not evolve. Engineered to endure across the ages, its mechanical v
 ### Alternative Forms
 
 While most modern sightings reveal a weathered, silver-plated exterior, Magearna originally gleamed in its Original Color form—a regal lacquer of crimson and gold painted when it was first presented as a gift to a king's daughter five hundred years ago.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crafted centuries ago with a compassionate Soul-Heart, Magearna forms deep bonds with noble protectors like Volcanion and Diancie, sensing the emotions of gentle beings around it. Peaceful fairy and mechanical companions such as Clefable, Gardevoir, and Klinklang also gather warmly in its presence.
+
+### Natural Enemies
+
+Magearna's radiant Soul-Heart attracts greedy or malevolent forces such as Houndoom, Honchkrow, and Sableye that covet its priceless core. It also stands firm against emotionless threats like Nihilego and Necrozma whenever they endanger the living hearts it cherishes.

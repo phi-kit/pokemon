@@ -13,3 +13,13 @@ Quaxly begins its evolutionary line with no known pre-evolutions. Even as a smal
 ### Evolutions
 
 Through relentless footwork practice and natural growth, Quaxly evolves into Quaxwell, whose lengthened legs and disciplined posture allow it to perform fluid aquatic steps. When Quaxwell's rhythm, balance, and kicking power reach their zenith, it evolves into Quaquaval.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Meticulous and tidy, Quaxly grooms along clean riverbanks beside Ducklett and Wingull, sharing shallow pools where the water remains crystal clear. It also gets along well with Azurill and Finizen, admiring their neat, buoyant movements across calm coastal coves.
+
+### Natural Enemies
+
+Quaxly cannot stand the mud-slinging antics of Grimer and Paldean Wooper, fleeing whenever their murky trails threaten to soil its glossy head-crest. It also keeps a sharp eye on Wattrel and Pelipper, which routinely swoop in to steal small fish from its feeding shallows.

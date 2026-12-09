@@ -17,3 +17,13 @@ Unovan Yamask matures through battle and spiritual growth into Cofagrigus, encas
 ### Alternative Forms
 
 In the Galar region, Yamask manifests as a Ground/Ghost-type regional variant known as Galarian Yamask. Rather than carrying a golden mask, this spirit is bound to a cracked clay tablet etched with a malevolent, rune-like painting that gradually absorbs the spirit's dark energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting mournfully through forgotten desert tombs, Yamask keeps quiet company with fellow ancient spirits and ruin sentinels like Golett, Baltoy, and Duskull. Sensitive psychics such as Munna occasionally soothe its lingering grief from afar.
+
+### Natural Enemies
+
+Yamask fiercely curses greedy scavengers like Sableye, Purrloin, and Sandile whenever they try to snatch or crack the treasured mask it carries. Aggressive nocturnal hunters like Murkrow and Vullaby also disturb its somber vigils.

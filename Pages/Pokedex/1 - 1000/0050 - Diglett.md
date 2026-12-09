@@ -17,3 +17,13 @@ Through subterranean maturation and social bonding, Diglett evolves into Dugtrio
 ### Alternative Forms
 
 In volcanic regions of Alola, Diglett adapted into the Ground- and Steel-type Alolan Diglett. Three metallic, whisker-like hairs sprout from its head, serving as sensitive sensors that detect vibrations and communicate mood without exposing its body above ground.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Diglett works beneath fertile meadows and orchards alongside Sandshrew, Phanpy, and Oddish, churning and aerating the soil so wild roots and berries flourish above. Farmers and woodland grazers like Miltank and Mareep indirectly benefit from the lush pastures its tunnels sustain.
+
+### Natural Enemies
+
+Whenever Diglett pokes its head above the turf, swooping hunters like Pidgeotto, Spearow, and Murkrow try to snatch it before it can dive back down. Subterranean rivals such as Trapinch, Ekans, and Onix also invade its narrow tunnel networks.

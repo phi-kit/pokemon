@@ -13,3 +13,13 @@ Skitty is the first stage of its evolutionary line and does not evolve from any 
 ### Evolutions
 
 Skitty does not evolve through age or combat alone; instead, it evolves into Delcatty when exposed to the lunar radiance of a Moon Stone. The transformation refines its restless kittenish habits into poised, independent elegance.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Skitty frolics through sunlit glades alongside Jigglypuff, Plusle, and Minun, irresistibly drawn to anything that flutters or sways in the breeze. Its playful nature also endears it to gentle Lotad and Swablu, which tolerate the kitten batting harmlessly at their leaves and feathers.
+
+### Natural Enemies
+
+Rowdy Poochyena and Meowth frequently chase Skitty out of shared berry thickets, startling the easily distracted feline into scrambling up the nearest oak. Swooping Taillow and Murkrow also harass Skitty whenever it chases its own tail too far into open meadows.

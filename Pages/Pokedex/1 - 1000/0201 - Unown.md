@@ -17,3 +17,13 @@ Unown does not evolve into any other Pokémon. Individual Unown possess only mod
 ### Alternative Forms
 
 Unown manifests in twenty-eight distinct glyph forms corresponding to the twenty-six letters of the alphabet as well as exclamation and question marks. Scholars continue to debate whether ancient writing systems were inspired by Unown's shapes or whether Unown patterned themselves after human script, and legends note that different forms resonate with subtle variations in dimensional energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Enigmatic Unown drifts silently through ancient stone chambers in resonant harmony with Sigilyph, Baltoy, and Bronzor, responding to subtle psychic vibrations within forgotten ruins. When large clusters gather, they occasionally attract the quiet curiosity of Xatu and Natu perched along the outer pillars.
+
+### Natural Enemies
+
+Intrusive cavern-dwellers such as Zubat, Sableye, and Mawile frequently disturb Unown's tranquil sanctuaries, causing the symbols to scatter in a flickering psychic storm. Territorial Tyranitar and Aggron shaking the surrounding mountains also threaten the fragile stonework Unown clings to.

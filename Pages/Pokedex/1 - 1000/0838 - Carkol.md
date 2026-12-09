@@ -13,3 +13,13 @@ Carkol evolves from Rolycoly once the small lump of coal expands into a heavy ca
 ### Evolutions
 
 When Carkol's blazing core intensifies and its mineral shell fuses into a towering frame, it evolves into Coalossal. The peaceful hauler becomes a living mountain of glowing coal.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carkol rumbles through subterranean galleries in harmony with Camerupt and Magcargo, whose intense heat helps keep the coal heaped on its back glowing bright. Sturdy Boldore also coexist peacefully with it along deep quarry walls.
+
+### Natural Enemies
+
+Heavy water-spouting predators like Drednaw and Quagsire quickly douse Carkol's blazing coal piles if it wanders near flooded caverns. Territorial tunnelers like Steelix and Excadrill also ram it off narrow subterranean ledges.

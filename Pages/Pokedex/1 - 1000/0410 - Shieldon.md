@@ -13,3 +13,13 @@ Shieldon is an ancient Pokémon revived from an Armor Fossil and has no pre-evol
 ### Evolutions
 
 As Shieldon matures and endures countless impacts in battle, it evolves into Bastiodon. Its protective face expands into a towering, fortress-like steel wall that renders frontal assaults virtually futile.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gentle and cautious, Shieldon grazes peacefully beside Aron and Tropius, rubbing its durable facial armor against tree trunks while keeping its soft hindquarters safely toward dense brush. Calm Amaura also share its quiet highland meadows.
+
+### Natural Enemies
+
+Hot-headed Cranidos constantly pick fights with Shieldon to test their skulls, while predatory Tyrunt and Aerodactyl attempt to circle behind its armored face where its defenses are weakest.

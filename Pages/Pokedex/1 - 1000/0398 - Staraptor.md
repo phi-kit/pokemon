@@ -13,3 +13,13 @@ Staraptor is the final stage of the Starly line, evolving from Staravia once its
 ### Evolutions
 
 Staraptor does not evolve further, representing the peak of its evolutionary development. Its crimson-tipped crest and unmatched aerial ferocity define its mature form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Once it leaves its flock to live a solitary life, Staraptor forms few close bonds, though mountain scavengers like Murkrow and watchful Noctowl often trail its hunting grounds at a respectful distance. Smaller meadow grazers like Bidoof indirectly benefit when Staraptor clears rival predators from the valley.
+
+### Natural Enemies
+
+Fearless even against vastly larger foes, Staraptor clashes violently with Luxray over open plains and locks talons with Braviary for control of alpine thermals. Packs of Weavile also harry it fiercely whenever it descends to feed near snowy timberlines.

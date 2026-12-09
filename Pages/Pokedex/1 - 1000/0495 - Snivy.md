@@ -13,3 +13,13 @@ Snivy is the initial stage of its evolutionary line and does not evolve from any
 ### Evolutions
 
 As Snivy matures through battle experience and steady solar nourishment, it evolves into Servine. This transformation lengthens its serpentine frame and sharpens its agility, allowing it to dart gracefully through dense undergrowth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Snivy basks peacefully in sunlit forest clearings alongside Petilil and Deerling, sharing warm patches of meadow where they can all soak in solar nourishment. It also tolerates the quiet, industrious presence of Sewaddle, whose leaf-stitching rarely disturbs Snivy's dignified composure.
+
+### Natural Enemies
+
+Swift woodland stalkers like Purrloin and Swoobat frequently attempt to ambush Snivy before it can slip into the undergrowth. Territorial pests such as Venipede also clash with it over prime sun-dappled brambles and tender forest shoots.

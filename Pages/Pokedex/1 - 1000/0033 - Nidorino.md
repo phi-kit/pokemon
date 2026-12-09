@@ -13,3 +13,13 @@ Nidorino evolves from Nidoran♂ once its diamond-hard horn and aggressive terri
 ### Evolutions
 
 When exposed to a Moon Stone, Nidorino evolves into the towering Nidoking, gaining a muscular tail capable of snapping utility poles and a venom-secreting horn of devastating power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Quick-tempered yet fiercely loyal to its colony, Nidorino often pairs with Nidorina to patrol rocky outcrops and grassy hills, driving away intruders together. It tolerates sturdy grazers like Rhyhorn and Tauros nearby, as their heavy presence discourages smaller ambush predators.
+
+### Natural Enemies
+
+Nidorino frequently locks horns in violent territorial bouts with Rhyhorn, Primeape, and Tauros over prime hillside vantage points. Cunning predators like Arbok, Houndoom, and Persian also attempt to ambush solitary Nidorino during dusk patrols.

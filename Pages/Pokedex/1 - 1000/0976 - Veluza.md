@@ -13,3 +13,13 @@ Veluza has no known pre-evolutions. Swift and relentless from birth, it patrols 
 ### Evolutions
 
 Veluza is not known to evolve into any other Pokémon. Instead of relying on evolutionary growth, it sharpens its speed by deliberately shedding surplus flesh—an extreme adaptation that temporarily boosts its psychic might before swiftly regenerating.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fierce and solitary by nature, Veluza rarely keeps true companions, though it occasionally tolerates Sharpedo and Barraskewda cruising neighboring deep-water channels of Casseroya Lake as long as their hunting lanes do not overlap. Scavenging Skrelp sometimes trail at a safe distance to feed on its shed fillets.
+
+### Natural Enemies
+
+Veluza is a terror of Paldean lakes and coastlines, relentlessly hunting Wiglett, Finizen, and Arrokuda after jettisoning excess flesh to sharpen its psychic focus and speed. It also clashes viciously with Dondozo and Gyarados over control of the deepest lake basins.

@@ -13,3 +13,13 @@ Lumineon evolves from Finneon once the reef-dwelling fish matures and migrates t
 ### Evolutions
 
 Lumineon does not evolve further, standing as the fully mature jewel of its evolutionary line. It crawls delicately along the ocean floor on its front fins while competing with Lanturn for deep-sea prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crawling along the dark ocean floor on its pectoral fins, Lumineon shares deep-sea trenches peacefully with Gorebyss, Huntail, and Octillery, using subtle flashes of light to navigate the abyss.
+
+### Natural Enemies
+
+Lumineon wages a fierce, endless rivalry with Lanturn in the pitch-black depths, as both bioluminescent hunters flash their lights to lure away the exact same deep-sea prey. Roaming Sharpedo and Gyarados also pose constant threats.

@@ -13,3 +13,13 @@ Gorebyss evolves from Clamperl when traded while holding a Deep Sea Scale, emerg
 ### Evolutions
 
 Gorebyss is the final stage of its evolutionary branch and does not evolve further. Although its swimming form is breathtakingly elegant, it can turn surprisingly ruthless when hunting, using its thin snout to siphon the bodily fluids of its prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gorebyss glides with ethereal grace through warm, sunlit tropical seas alongside Milotic, Luvdisc, and Corsola, its vivid spring-pink scales shimmering like coral blossoms in clear currents. Gentle Lapras and Mantine share its tranquil open-water migration lanes without ever disturbing its elegance.
+
+### Natural Enemies
+
+Despite its delicate beauty, Gorebyss is a ruthless predator of small reef dwellers like Remoraid and Finneon, piercing them with its slender mouth. Larger pelagic rivals such as Sharpedo, Tentacruel, and Lanturn disrupt its serene reefs and force it back into deeper currents.

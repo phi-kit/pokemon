@@ -13,3 +13,13 @@ Fearow evolves from Spearow once its wings grow broad enough to ride high-altitu
 ### Evolutions
 
 Fearow is the fully matured final stage of its lineage and has no further evolutions. It dominates open skies with tireless gliding and swift diving strikes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fearow glides effortlessly over arid canyons alongside Mandibuzz and Skarmory, tolerating their presence on the same thermal updrafts while scanning the desert floor below. Ground scavengers like Mightyena often follow its circling silhouette to locate weakened prey.
+
+### Natural Enemies
+
+Fearow fiercely contests the skies with Pidgeot, Braviary, and Talonflame, engaging in vicious beak-to-beak skirmishes over high cliff perches. On the ground, venomous Arbok and armored Sandslash vigorously repel its diving strikes.

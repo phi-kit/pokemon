@@ -13,3 +13,13 @@ Togepi is an infant base-stage Pokémon with no pre-evolution. Still nestled ins
 ### Evolutions
 
 Once Togepi experiences profound happiness and forms a deep bond of friendship with its Trainer, it emerges from its shell and evolves into Togetic. When exposed to the radiant power of a Shiny Stone, Togetic can evolve once more into Togekiss.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Radiating warmth and good fortune, Togepi is warmly welcomed by Chansey, Cleffa, and Pichu, whose cheerful temperaments help fill its shell with positive energy. Gentle grazers such as Mareep and Deerling often let it nestle in their wool or beside their hooves while resting.
+
+### Natural Enemies
+
+Sneasel, Ekans, and Murkrow frequently mistake Togepi for an unguarded bird egg, attempting to snatch it from mossy hollows before its shell glows in alarm. Aggressive Mankey and Meowth also chase it out of berry thickets whenever it wanders alone.

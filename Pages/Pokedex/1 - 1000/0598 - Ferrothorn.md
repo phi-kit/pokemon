@@ -13,3 +13,13 @@ Ferrothorn evolves from Ferroseed once its mineral-rich carapace expands and spr
 ### Evolutions
 
 Ferrothorn does not evolve any further. Its ironclad defense and steel-whipping tendrils represent the culmination of its mineral-feeding line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clinging to cavern ceilings with its three spiked feelers, Ferrothorn coexists calmly with Gigalith, Klinklang, and Galvantula inside mineral-rich chambers like Chargestone Cave. Quiet rock dwellers such as Carbink often shelter safely beneath its metallic overhang.
+
+### Natural Enemies
+
+Ferrothorn lashes out violently at tunnel-collapsing rivals like Excadrill, Druddigon, and Conkeldurr whenever they shake its perch. Fire-wielding predators such as Heatmor, Darmanitan, and Volcarona are its deadliest natural threats, capable of searing right through its iron barbs.

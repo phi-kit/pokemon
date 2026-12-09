@@ -13,3 +13,13 @@ Igglybuff is an infant base-stage Pokémon with no pre-evolution. Its soft, elas
 ### Evolutions
 
 Through deep friendship and affectionate care from its Trainer, Igglybuff evolves into Jigglypuff, developing a far stronger singing voice. Jigglypuff can subsequently evolve into Wigglytuff when exposed to the energy of a Moon Stone.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Igglybuff bounces across soft meadows alongside Cleffa, Happiny, and Marill, sharing sweet berries and practicing its fledgling lullabies with patient companions. Audino and Altaria frequently soothe its strained throat with gentle hums after long afternoons of singing.
+
+### Natural Enemies
+
+Once Igglybuff starts rolling uncontrollably downhill, opportunistic Meowth, Poochyena, and Rattata try to corner it before it can regain its footing. Swooping Spearow and Taillow also harass it in open fields where there are few bushes to duck beneath.

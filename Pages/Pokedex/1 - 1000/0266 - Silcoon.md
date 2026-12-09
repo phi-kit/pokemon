@@ -13,3 +13,13 @@ Silcoon evolves from Wurmple when the larva anchors itself to a sturdy branch an
 ### Evolutions
 
 Once the transformation inside its hardened silk shell is complete, Silcoon bursts free and evolves into Beautifly. Shedding its immobile cocoon state, it takes flight on vibrant, patterned wings in search of sweet flower nectar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Silcoon anchors itself tightly to shadowed branches near Metapod and Kakuna, blending into the tangled silk and moss where forest songbirds rarely linger. Peaceful Nincada resting on the same tree trunks indirectly help conceal its pale cocoon from passing eyes.
+
+### Natural Enemies
+
+Persistent Taillow and Pikipek peck relentlessly at Silcoon's silken shell, forcing the dormant pupa to endure the assault until its tough threads discourage them. Hungry Pineco and Kecleon also prowl the same limbs, probing for any weakened chrysalis.

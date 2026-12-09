@@ -13,3 +13,13 @@ Bagon is the initial stage of its draconic evolutionary line and does not evolve
 ### Evolutions
 
 Once Bagon's relentless determination hardens its body enough to begin its metamorphosis, it evolves into Shelgon, encasing itself in a heavy bone-like shell. After enduring quiet transformation inside that armor, Shelgon finally breaks free and evolves into the winged dragon Salamence.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bagon gathers on rugged canyon rims alongside Larvitar and Aron, sharing the hard, sun-baked limestone ledges where it endlessly leaps toward the open sky in pursuit of flight. Peaceful Altaria gliding overhead occasionally inspire Bagon's determined, cliff-diving jumps.
+
+### Natural Enemies
+
+Territorial Skarmory and Glalie roaming the same jagged highlands mock Bagon's grounded leaps, diving to knock the stubborn hatchling back into the scree. Fierce alpine predators like Sneasel and Weavile also ambush Bagon whenever its battered head leaves it momentarily dazed.

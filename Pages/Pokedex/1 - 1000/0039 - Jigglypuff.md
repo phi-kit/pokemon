@@ -13,3 +13,13 @@ Jigglypuff evolves from the bouncy, singing-obsessed Igglybuff once the young Po
 ### Evolutions
 
 When exposed to the gentle glow of a Moon Stone, Jigglypuff evolves into Wigglytuff, developing extraordinarily plush fur and an even greater lung capacity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Jigglypuff wanders flower-filled meadows alongside Clefairy, Chansey, and Audino, sharing peaceful clearings where its lullabies soothe restless woodland neighbors. Pollinators like Butterfree and Combee often drift lazily around it, unbothered by its soft melodies.
+
+### Natural Enemies
+
+Nocturnal hunters like Zubat, Murkrow, and Meowth frequently try to ambush Jigglypuff before it can draw breath to sing. Sound-resistant or earplugged rivals such as Whismur, Loudred, and Exploud also clash with Jigglypuff, refusing to fall asleep to its hypnotic tune.

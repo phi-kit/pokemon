@@ -17,3 +17,13 @@ Poltchageist evolves into Sinistcha when its matcha-like essence is poured into 
 ### Alternative Forms
 
 Poltchageist occurs in two forms distinguished by the authenticity of its wooden tea caddy: Counterfeit Form, whose caddy lacks a genuine maker's mark, and the far rarer Artisan Form, which bears a subtle, authentic craftsman's stamp beneath its base. Both forms delight in sprinkling vitality-draining matcha powder and mending cracked household wares.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from the lingering regrets of a Kitakami tea master, Poltchageist hovers quietly inside dim, cool storehouses alongside Litwick, Phantump, and Dipplin, occasionally mending chipped pottery with its fine matcha powder. It shares a tranquil, eerie kinship with wandering Froslass.
+
+### Natural Enemies
+
+Poltchageist sprinkles vitality-draining matcha onto disrespectful intruders like Greedent, Aipom, and Murkrow that shatter heirloom bowls or raid quiet shrines. It also flees from blazing predators such as Ninetales and Houndoom that scorch its delicate caddy.

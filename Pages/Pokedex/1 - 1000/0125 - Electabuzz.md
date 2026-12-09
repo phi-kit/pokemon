@@ -13,3 +13,13 @@ Electabuzz evolves from the endlessly arm-spinning Elekid once the young Pokémo
 ### Evolutions
 
 When Electabuzz undergoes the energy exchange of a trade between trainers while holding an Electirizer, its body swells with concentrated electric fury and twin conductive tails emerge, completing its evolution into Electivire.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Proclaiming its presence along storm-lashed ridges, Electabuzz often gathers near Raichu, Ampharos, and Manectric during summer squalls to feast on surging atmospheric electricity. Floating Magneton occasionally orbit its rocky perches, drawn by the crackle of its static field.
+
+### Natural Enemies
+
+Electabuzz shares a legendary, fierce ecological rivalry with Magmar, clashing violently whenever volcanic foothills border storm-swept highlands. Insulated earth-shakers such as Rhydon, Dugtrio, and Nidoking also fiercely contest Electabuzz's rugged territories.

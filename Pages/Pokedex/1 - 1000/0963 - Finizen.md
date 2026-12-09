@@ -13,3 +13,13 @@ Finizen stands at the beginning of its evolutionary line, with no known pre-evol
 ### Evolutions
 
 Finizen evolves into Palafin through an extraordinary social catalyst: when it matures while being cheered on by a kindred companion from afar, united in spirit across distances, its dormant heroic genes stir awake.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Playful and social, Finizen leaps through sunlit Paldean swells alongside Lanturn, Wailmer, and Buizel, using its glowing water-ring tail to toss buoyant spray in friendly games. Its ultrasonic clicks also help guide lost Horsea and Luvdisc back toward calm coastal reefs.
+
+### Natural Enemies
+
+Finizen pods stay tightly coordinated to outmaneuver fast marine predators like Sharpedo, Veluza, and Barraskewda patrolling offshore drop-offs. Near the surface, they also dive swiftly to avoid diving Kilowattrel and Bombirdier.

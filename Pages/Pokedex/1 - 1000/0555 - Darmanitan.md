@@ -17,3 +17,13 @@ Darmanitan does not evolve into any other Pokémon. Instead of a further evoluti
 ### Alternative Forms
 
 Darmanitan exhibits both a regional variant and a remarkable combat transformation known as Zen Mode. In Galar, Galarian Darmanitan is an Ice-type powerhouse that carries a frozen snowball atop its head to hurl at foes. Furthermore, individuals endowed with the Zen Mode trait shift forms when heavily weakened in battle: Unovan Darmanitan hardens into a tranquil, floating Fire/Psychic stone statue, while Galarian Darmanitan reignites its dormant fire sac, blazing into an erratic Ice/Fire snowman of explosive fury.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Packed with fiery vitality, Darmanitan shares boisterous camaraderie with Emboar, Simisear, and Heatmor in sun-scorched crags and volcanic foothills. When it enters serene meditation, quiet psychics like Sigilyph and Musharna peacefully share its rocky plateaus.
+
+### Natural Enemies
+
+Darmanitan engages in explosive territorial clashes with Krookodile, Hippowdon, and Conkeldurr over prime desert strongholds. In chilly borderlands, it also confronts frosty rivals such as Beartic and Vanilluxe, whose icy blasts threaten its blazing core.

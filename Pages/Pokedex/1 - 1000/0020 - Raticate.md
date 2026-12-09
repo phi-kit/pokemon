@@ -17,3 +17,13 @@ Raticate is the final stage of its evolutionary line and has no further evolutio
 ### Alternative Forms
 
 Alolan Raticate is a regional variant adapted to urban life in Alola, possessing a heavier build and plump cheeks stuffed with choice food gathered by subordinate Alolan Rattata. Unlike its Kantonian counterpart, it is strictly nocturnal and fiercely protective of its hoarded cuisine.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Raticate often establishes its riverside and barn-side territories near Bibarel and Linoone, benefiting from the chewed timber dams and gnawed pathways they carve through dense brush. Opportunistic Murkrow sometimes perch nearby, alerting Raticate to approaching threats in exchange for leftover scraps.
+
+### Natural Enemies
+
+Raticate is fiercely hunted by Persian, Arbok, and Houndoom, all of which match its ferocity in close-quarters ambushes. Aerial predators like Pidgeot, Fearow, and Braviary also swoop down to carry off Raticate caught crossing open fields.

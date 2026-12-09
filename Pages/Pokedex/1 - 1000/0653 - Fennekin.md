@@ -13,3 +13,13 @@ Fennekin is the first stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 As Fennekin grows more confident and refines its fiery temperament through experience, it stands upright and evolves into Braixen. With continued mastery over flame and psychic focus, Braixen eventually evolves into Delphox.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fennekin often shares dry, sun-dappled meadows and scrubland with Vulpix and Litleo, warming itself beside their embers during chilly nights. It also maintains a quiet rapport with Flabébé and Sunflora, leaving flowering patches undisturbed while it gathers fallen twigs to chew.
+
+### Natural Enemies
+
+Larger pack hunters such as Houndoom and Mightyena readily chase solitary Fennekin out of prime hunting grounds. Near riverbanks and marsh edges, Floatzel and Pelipper force it to flee before its dry fur and heated ears are drenched.

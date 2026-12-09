@@ -13,3 +13,13 @@ Tapu Fini has no pre-evolutions. As the solemn guardian deity of Poni Island, it
 ### Evolutions
 
 Tapu Fini does not evolve. It tests the resolve of those who seek its purifying fog, guiding lost souls with serene oceanic authority.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+The serene guardian of Poni Island, Tapu Fini collaborates with Tapu Koko, Tapu Lele, and Tapu Bulu, veiling coastal shrines in purifying mist that calms turbulent seas. Noble aquatic beings such as Lapras, Milotic, and Suicune share its reverence for pristine waters.
+
+### Natural Enemies
+
+Tapu Fini summons crushing tidal fog to repel extradimensional threats like Nihilego, Guzzlord, and Blacephalon before they can taint Poni's sacred springs. It also opposes Necrozma and ruthless ocean predators such as Dhelmise and Gyarados that disturb the peace of its reefs.

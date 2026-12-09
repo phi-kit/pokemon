@@ -17,3 +17,13 @@ Marowak is the final stage of its evolutionary line and has no further evolution
 ### Alternative Forms
 
 Alolan Marowak is a Fire- and Ghost-type regional variant that developed a sixth sense and spiritual bond with its kin to ward off Alola's abundant Grass-type foes. Rubbing its bone against its forehead ignites cursed green flames that dance in eerie rituals and relentlessly pursue targets.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hardened by desert survival, Marowak shares rugged canyon mesas with Sandslash, Dugtrio, and Donphan, keeping an unspoken truce over the sparse watering holes. Younger desert dwellers like Trapinch often shelter near Marowak's cliffside dens for protection.
+
+### Natural Enemies
+
+Marowak wages a lifelong grudge against Mandibuzz and Fearow, hurling its bone club skyward to shatter their diving ambushes. Territorial badland titans like Krookodile, Tyranitar, and Poliwrath near oasis rivers are also fierce natural adversaries.

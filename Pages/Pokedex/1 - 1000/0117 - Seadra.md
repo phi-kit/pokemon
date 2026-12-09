@@ -13,3 +13,13 @@ Seadra evolves from Horsea once its body hardens with toxic dorsal spines capabl
 ### Evolutions
 
 When Seadra undergoes the energy exchange of a trade between trainers while holding a gleaming Dragon Scale, dormant draconic vitality surges through its scales, transforming it into the whirlpool-summoning Kingdra.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Seadra patrols swirling kelp forests and coral canyons alongside Starmie, Lanturn, and Octillery, using its venomous dorsal quills to hold prime current channels. Smaller reef-dwellers like Corsola and Luvdisc thrive safely beneath the protective shadow of its nest.
+
+### Natural Enemies
+
+Seadra fiercely defends its coral crevices against aggressive oceanic hunters like Sharpedo, Gyarados, and Tentacruel. Powerful marine birds such as Pelipper and voltage-wielding coastal raiders also threaten Seadra when it rises to the surface.

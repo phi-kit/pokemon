@@ -13,3 +13,13 @@ Reuniclus is the final evolution of Solosis, maturing from Duosion once its twin
 ### Evolutions
 
 Reuniclus does not evolve any further. Its harmonious blend of physical force and supreme psychic clarity completes its cellular lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wielding astonishing psychic strength inside its buoyant liquid cloak, Reuniclus shares deep intellectual kinship with Alakazam, Metagross, and Musharna. Gentle healers like Audino also welcome its protective presence near remote mountain communities.
+
+### Natural Enemies
+
+Reuniclus holds a storied rivalry with its psychic counterpart Gothitelle, each defending its own vision of psychic equilibrium. Destructive apex foes like Hydreigon, Tyranitar, and Chandelure also draw its crushing telekinetic fists.

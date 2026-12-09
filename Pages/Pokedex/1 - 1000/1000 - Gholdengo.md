@@ -13,3 +13,13 @@ Gholdengo evolves from Gimmighoul once the greedy coin spirit gathers 999 Gimmig
 ### Evolutions
 
 Gholdengo is the final stage of its evolutionary line and does not evolve further. Effortlessly summoning a shimmering surfboard of gold coins, it glides across land and waves while befriending anyone it meets.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sociable and exuberant, Gholdengo surfs across Paldean hills on shimmering coin-boards alongside Cyclizar, Klefki, and Sableye, effortlessly making friends wherever it travels. Its cheerful, gleaming energy even draws playful curiosity from Pichu and Meowth.
+
+### Natural Enemies
+
+When greedy marauders like Honchkrow, Tinkaton, or Zoroark attempt to plunder its golden body for treasure, Gholdengo unleashes blinding barrages of high-speed coins. It also clashes with Krookodile and Houndoom when they threaten its traveling companions.

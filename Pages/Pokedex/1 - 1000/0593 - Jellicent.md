@@ -13,3 +13,13 @@ Jellicent evolves from Frillish once the marine spirit grows vast enough to rule
 ### Evolutions
 
 Jellicent does not evolve any further. Its imperial presence across the dark ocean floor marks the final stage of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ruling sunken shipwrecks in pitch-black trenches, Jellicent shares an eerie abyssal coexistence with Tentacruel, Malamar, and Dragalge. Spectral peers like Chandelure and Dhelmise occasionally linger near the haunted coastlines it patrols.
+
+### Natural Enemies
+
+Jellicent battles fiercely against coastal guardians and ocean apex predators like Carracosta, Samurott, Gyarados, and Lapras, which resist its sinking grasp. Gentle Alomomola also tirelessly rescue sailors and sea life that escape its shadowy clutches.

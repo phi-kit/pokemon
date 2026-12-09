@@ -17,3 +17,13 @@ Pyroar is the final stage of its evolutionary line and does not evolve any furth
 ### Alternative Forms
 
 Pyroar displays dramatic sexual dimorphism in the shape of its fiery mane. Male Pyroar boast a wide, radiant circular mane resembling a blazing sun or the character for fire, and the individual with the grandest mane leads the pride. Female Pyroar instead sport a long, sweeping crest of golden-orange flame that trails down their backs as they coordinate swift group hunts.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pyroar prides rule sun-drenched grasslands in mutual tolerance with Torkoal and Mandibuzz, letting the vultures clear carcasses while the pride rests in the heat. Talonflame frequently circles overhead, alerting the pride to moving herds across the tall grass.
+
+### Natural Enemies
+
+Pyroar hunts swift savanna herbivores such as Gogoat, Sawsbuck, and Girafarig, while locking horns with rival apex predators like Luxray, Houndoom, and Arcanine. Along watering holes, Hippowdon and Krookodile fiercely contest its dominance.

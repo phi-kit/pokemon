@@ -13,3 +13,13 @@ Paras is a first-stage insectoid species with no known pre-evolution. Shortly af
 ### Evolutions
 
 As Paras matures, the twin mushrooms on its back grow rapidly and eventually fuse into one colossal cap that overtakes the host's nervous system, culminating in its evolution into Parasect.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Paras tunnels gently around the damp roots of ancient trees alongside Oddish, Shroomish, and Foongus, sharing the cool fungal understory of dark forests. Its burrowing aerates the soil around resting Bulbasaur and Tangela, creating a mutually beneficial woodland floor.
+
+### Natural Enemies
+
+Slow-moving and tender beneath its mushrooms, Paras is relentlessly hunted by Pidgey, Spearow, and Murkrow scanning the leaf litter. Ground predators such as Ekans, Meowth, and Mankey also prey on Paras, sometimes harvesting the medicinal tochukaso fungi from its back.

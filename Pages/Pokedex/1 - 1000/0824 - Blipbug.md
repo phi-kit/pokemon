@@ -13,3 +13,13 @@ Blipbug is the earliest stage of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 Once Blipbug absorbs enough information and nourishment, it encases itself in a sturdy shell and evolves into Dottler. After incubating its budding psychic power inside that shell, Dottler hatches anew as Orbeetle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Blipbug quietly inhabits garden plots and leafy hedgerows alongside Caterpie and Sewaddle, exchanging subtle vibrational cues that warn the whole patch of approaching footsteps. It also shelters beneath the wide leaves of Oddish during afternoon showers.
+
+### Natural Enemies
+
+Sharp-beaked insectivores like Rookidee, Fletchling, and Taillow relentlessly hunt Blipbug among low shrubs. Even on the ground, fiery Sizzlipede creep through the mulch to devour it before it can burrow away.

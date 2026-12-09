@@ -13,3 +13,13 @@ Vanillite is the initial stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 As Vanillite freezes greater volumes of moisture and thickens its frosty body, it evolves into Vanillish. Dwelling atop snowy peaks, it chills opponents with frigid gusts before encasing them in solid ice.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from icicles bathed in morning sunlight, Vanillite drifts playfully alongside Cubchoo, Snorunt, and Snom across frosty alpine valleys. Gentle Delibird often share frozen berries with it during brisk winter dawns.
+
+### Natural Enemies
+
+Vanillite melts rapidly in the heat radiated by wandering Darumaka, Pansear, and Larvesta, forcing it to flee into shaded snowdrifts. Hungry mountain hunters like Sneasel and Rufflet also chase it across open glaciers.

@@ -13,3 +13,13 @@ Spoink is the base stage of its evolutionary line and does not evolve from any o
 ### Evolutions
 
 As Spoink matures and strengthens its mental control, it evolves into Grumpig, finally gaining sturdy legs that free it from having to bounce nonstop to survive.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spoink relies on a remarkable ecological connection with Clamperl, prized across Hoenn for the lustrous pearl Spoink balances atop its head to amplify its psychic focus. In sunny meadows, it bounces cheerfully alongside Buneary and Skitty, never ceasing its rhythmic hops.
+
+### Natural Enemies
+
+Covetous Sableye and Murkrow relentlessly stalk Spoink in hopes of knocking loose and stealing its precious pearl, a crisis that sends the little pig into sheer panic. Aggressive Poochyena and Mightyena also chase Spoink through the brush, forcing it to bounce endlessly to keep its heart beating.

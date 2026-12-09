@@ -13,3 +13,13 @@ Aurorus evolves from Amaura when the gentle prehistoric Pokémon reaches maturit
 ### Evolutions
 
 Aurorus is the final stage of its evolutionary line and does not evolve further. In ancient eras, its towering grace and sub-zero aura kept even the fiercest predators at bay.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Aurorus moves serenely across glacial tundras in the company of Lapras, Abomasnow, and Avalugg, raising towering walls of ice to shelter smaller snow-dwellers like Frosmoth from blizzards. Its nocturnal aurora displays also harmonize with Froslass and Dewgong.
+
+### Natural Enemies
+
+Tyrantrum remains Aurorus's fiercest ancient predator, charging relentlessly through snowdrifts to shatter its icy defenses. Steel-armored rivals like Aggron and Metagross, as well as powerhouse brawlers like Machamp and Beartic, also pose grave threats across alpine passes.

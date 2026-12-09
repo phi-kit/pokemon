@@ -13,3 +13,13 @@ Stonjourner is a standalone species with no pre-evolutions. Composed of massive,
 ### Evolutions
 
 Stonjourner does not evolve into any other Pokémon. Once a year on a specific date, individuals gather in great rings across the grasslands, maintaining their timeless stone forms unchanged.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Stonjourner stands in quiet solidarity with Solrock, Claydol, and Runerigus, aligning itself with the sun's path across ancient plains. Peaceful flocks of Wooloo often shelter from wind and rain right beneath its towering stone legs.
+
+### Natural Enemies
+
+Heavy demolition-minded rivals like Conkeldurr, Machamp, and Copperajah occasionally test their strength by trying to topple Stonjourner's balanced slabs. Burrowing Excadrill also undermine the level ground it needs to stand upright.

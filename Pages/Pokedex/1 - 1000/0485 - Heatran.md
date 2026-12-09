@@ -13,3 +13,13 @@ Heatran is a Legendary Pokémon with no pre-evolution. Forged from the molten co
 ### Evolutions
 
 Heatran does not evolve into any other Pokémon. Its partially melted steel carapace and cross-shaped claws allow it to scale cavern ceilings and endure the planet's deepest volcanic heat unchanged.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clinging to molten cavern ceilings with cross-shaped claws, Heatran shares the primordial fury of deep volcanic rifts with Groudon, while hardy Torkoal and Volcarona thrive in the searing heat radiating from its lair.
+
+### Natural Enemies
+
+Heatran clashes violently with Magmortar over supremacy in volcanic calderas, while ocean-summoning Kyogre and continent-hauling Regigigas threaten to quench or bury its subterranean magma chambers.

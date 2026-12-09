@@ -17,3 +17,13 @@ Grimmsnarl is fully evolved and does not evolve further. Its hair-reinforced mus
 ### Alternative Forms
 
 Through the Gigantamax phenomenon in Galar, Grimmsnarl becomes Gigantamax Grimmsnarl. Its body hair stretches into a colossal, jagged suit of dark fibers, granting its limbs immense reach and enough leaping strength to bound over mountains.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Grimmsnarl commands shadowy forest territories alongside Zoroark and Gengar, cooperating loosely to keep bright, orderly intruders out of deep mist-bound woods. Eerie Shiinotic also share its twilight thickets, lulling trespassers with glowing spores.
+
+### Natural Enemies
+
+Grimmsnarl routinely tests its hair-wrapped brawn in brutal territorial bouts against Machamp and Hatterene. Noble woodland and martial protectors like Togekiss, Sylveon, and Gallade also fiercely oppose its dark woodland reign.

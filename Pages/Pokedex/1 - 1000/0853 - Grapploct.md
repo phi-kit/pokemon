@@ -13,3 +13,13 @@ Grapploct evolves from Clobbopus once the inquisitive octopus masters the move T
 ### Evolutions
 
 Grapploct is fully evolved and does not evolve further. Its crushing submission holds and fearless martial discipline stand at the pinnacle of its line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Grapploct shares an unspoken martial respect with Poliwrath and Machamp, occasionally engaging in disciplined shoreline grappling bouts that end without bloodshed. Deep-water Octillery also share its rocky reefs peacefully, each hunting different prey.
+
+### Natural Enemies
+
+Golisopod is Grapploct's famed natural rival, with the two armored and muscular titans regularly clashing in ferocious duels on tide-swept beaches for dominance. Psychic-wielding coastal dwellers like Slowking and Starmie also repel its relentless grappling holds.

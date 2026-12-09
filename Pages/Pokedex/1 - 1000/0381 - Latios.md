@@ -17,3 +17,13 @@ Latios does not evolve further. By folding its forelegs tightly against its slee
 ### Alternative Forms
 
 When holding a Latiosite and synchronizing with a Trainer's Key Stone, Latios can Mega Evolve into Mega Latios. Its aerodynamic form expands into a larger violet jet silhouette marked by piercing crimson eyes, enabling it to execute blistering high-speed maneuvers across vast skies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Latios flies in steadfast, protective tandem with Latias, folding his wings to outpace storm fronts while sharing his sight telepathically across vast ocean horizons. Noble skyward travelers like Dragonite, Togekiss, and Altaria respect his swift, silent passage through the upper troposphere.
+
+### Natural Enemies
+
+Ruthless skyward predators like Salamence and Garchomp occasionally attempt to intercept Latios across high mountain corridors, sparking supersonic aerial pursuits. Icy alpine hunters like Weavile and spectral ambushers like Gengar also exploit rare moments when he descends to drink from secluded lakes.

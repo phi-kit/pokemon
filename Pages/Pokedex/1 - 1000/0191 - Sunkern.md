@@ -13,3 +13,13 @@ Sunkern is a base-stage Pokémon with no pre-evolution. Remarkably fragile, it b
 ### Evolutions
 
 When exposed to the radiant energy of a Sun Stone, Sunkern evolves into Sunflora. The transformation bursts it out of its timid seed stage into an energetic, sun-loving Pokémon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fragile Sunkern drinks morning dew from broad leaves alongside Caterpie, Ledyba, and Hoppip, staying almost completely motionless to conserve its precious energy. Gentle Chikorita and Bellossom often shelter it beneath their shade during harsh midday heat.
+
+### Natural Enemies
+
+Because Sunkern has virtually no defense beyond shaking its leaves, it is relentlessly hunted by Spearow, Pidgey, and Taillow scouring the grass at dawn. Hungry Rattata and Ekans also nose through clover patches in search of its nutrient-rich body.

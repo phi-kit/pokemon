@@ -13,3 +13,13 @@ Noivern evolves from Noibat once the Sound Wave Pokémon matures into a swift, d
 ### Evolutions
 
 Noivern is the final stage of its evolutionary line and does not evolve further. Fierce and territorial under the moon, it nonetheless softens immediately when offered ripe, sweet fruit.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Master of moonless mountain skies and deep caverns, Noivern shares vast subterranean roosts in wary truce with Crobat, Swoobat, and Gliscor. Despite its fierce nocturnal temperament, it grows surprisingly docile around fruit-bearing Tropius when offered ripe harvests.
+
+### Natural Enemies
+
+Noivern clashes bitterly with Weavile across frigid mountain crags, as the icy predator's razor claws can quickly ground its wide wings. It also battles rival aerial and cliffside titans including Aerodactyl, Talonflame, Tyranitar, and Mamoswine for dominance of the night sky.

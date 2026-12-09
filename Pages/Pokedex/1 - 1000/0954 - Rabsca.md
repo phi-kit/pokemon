@@ -13,3 +13,13 @@ Rabsca evolves from Rellor following long, steady treks in which the dung beetle
 ### Evolutions
 
 Rabsca is the final stage of its evolutionary line and is not known to evolve further. The glowing sphere it holds aloft is said to contain an infant-like psychic presence capable of even reviving exhausted allies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rabsca glides serenely above ancient desert ruins alongside Claydol, Sigilyph, and Bronzong, cradling its glowing psychic orb in quiet communion with fellow mystical guardians. Its calm aura also soothes restless Yamask and Baltoy drifting across the sands.
+
+### Natural Enemies
+
+Rabsca unleashes disorienting psychic waves to repel aggressive desert hunters like Krookodile, Mandibuzz, and Tyranitar that threaten the delicate sleeping entity inside its sphere. It also wards off Houndoom and Zoroark stalking the edges of its sacred dunes.

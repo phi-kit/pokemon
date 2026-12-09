@@ -13,3 +13,13 @@ Lotad is the first stage of its evolutionary line and does not evolve from any o
 ### Evolutions
 
 As Lotad matures and grows stronger, it evolves into Lombre, rising onto two legs and adopting a mischievous nocturnal lifestyle along riverbanks. If a Lombre is later exposed to a Water Stone, it undergoes a final joyful transformation into Ludicolo.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lotad acts as a living ferry across tranquil ponds, willingly carrying small land-dwelling Pokémon like Skitty, Pichu, and Surskit on its broad leaf when they need to cross deep water. It drifts peacefully beside Poliwag and Mudkip, soaking in the afternoon sun.
+
+### Natural Enemies
+
+Snap-jawed Carvanha and Corphish nip at Lotad's dangling feet from beneath the murky surface, forcing the pond dweller to scramble onto the bank. Overhead, Pelipper and Cramorant occasionally mistake floating Lotad for easy prey before spitting out its tough leaf.

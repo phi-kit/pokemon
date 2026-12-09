@@ -13,3 +13,13 @@ Hawlucha does not evolve from any Pokémon. It hatches with natural acrobatic fl
 ### Evolutions
 
 Hawlucha does not evolve into any other species. Instead of changing form, it refines its midair maneuvers and dramatic finishing dives to perfection.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Prideful yet deeply honorable, Hawlucha spars enthusiastically with disciplined martial artists such as Passimian, Hitmonlee, and Lucario along rocky mountain plateaus. It also respects the agile aerial formations of Falinks and Medicham, sharing cliffside training grounds without malice.
+
+### Natural Enemies
+
+Hawlucha maintains a legendary, fiery rivalry with Machamp, constantly seeking high-flying rematches to prove that grace outshines raw muscle. It also clashes fiercely with aggressive brawlers like Primeape and Conkeldurr, as well as territorial raptors like Braviary and Crobat.

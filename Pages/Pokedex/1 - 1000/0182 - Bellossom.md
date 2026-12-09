@@ -13,3 +13,13 @@ Bellossom evolves from Gloom—which itself evolves from Oddish—when exposed t
 ### Evolutions
 
 Bellossom is a fully evolved Pokémon and does not evolve further. Groups of them often gather beneath clear skies to perform rhythmic dances said to summon the sun.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bellossom gathers in sunlit tropical clearings to perform joyful swaying dances alongside Sunflora, Lilligant, and Oricorio, coaxing stubborn rainclouds to part. Its fragrant petals attract Butterfree and Comfey, which weave garlands of fallen blossoms around its dancing rings.
+
+### Natural Enemies
+
+Sudden downpours and chilly drafts brought by Pelipper and Castform dampen Bellossom's spirited rituals, sending it scurrying for cover. Hungry Venipede, Parasect, and Fearow also raid its sunlit glades to nip at its vibrant skirt of leaves.

@@ -17,3 +17,13 @@ Appletun is a final branched evolution of Applin and does not evolve further. It
 ### Alternative Forms
 
 In Galar's Power Spots, Appletun can undergo Gigantamaxing to become Gigantamax Appletun. Its body enlarges into an enormous apple overflowing with rich, syrupy nectar that closely resembles Gigantamax Flapple in outward shape, though its nectar is overwhelmingly sweet rather than sour.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Appletun's sweet nectar scent draws friendly flocks of Combee, Ribombee, and Heracross, which sip harmlessly near its resting mounds and alert it to approaching danger. Calm forest neighbors like Eldegoss and Slurpuff also share its sunlit clearings.
+
+### Natural Enemies
+
+Because the sweet skin on Appletun's back is prized as a delicacy, it is constantly harried by gluttonous Greedent, Munchlax, and Thievul. Cold-hearted predators like Weavile also ambush it in autumn woods to tear at its fragrant hide.

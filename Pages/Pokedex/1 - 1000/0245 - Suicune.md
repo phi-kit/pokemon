@@ -13,3 +13,13 @@ Suicune is a Legendary Pokémon with no known pre-evolution. According to Ecrute
 ### Evolutions
 
 As a Legendary Pokémon, Suicune does not evolve into any other form. Carrying the crisp breath of the north wind, it dashes effortlessly across lakes and seas to purify fouled waters wherever it treads.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding across mirrored lakes on the north wind, Suicune shares an eternal bond with Ho-Oh, Raikou, and Entei, purifying fouled springs wherever its paws touch the water. Graceful aquatic spirits like Milotic, Lapras, and Vaporeon gather in its crystal-clear wake.
+
+### Natural Enemies
+
+Suicune relentlessly drives away toxic polluters such as Muk, Weezing, and Garbodor whose sludge threatens pristine watersheds. Aggressive territorial monsters like Gyarados and Feraligatr also clash with it when they disturb the tranquil sanctuaries it cleanses.

@@ -13,3 +13,13 @@ Swadloon evolves from Sewaddle once the larva wraps itself in a thick cocoon of 
 ### Evolutions
 
 Swadloon evolves into Leavanny when nurtured with deep friendship and affectionate care from its Trainer. Warmed by that trust, it emerges from its leafy shell as a slender, nurturing caretaker armed with leaf-cutter blades.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+By turning fallen leaves into rich soil nutrients, Swadloon enriches the forest floor for Petilil, Deerling, and Foongus, earning quiet appreciation from woodland ecosystems. Gentle Audino and Lilligant often guard the shaded hollows where it rests.
+
+### Natural Enemies
+
+Because Swadloon crawls slowly in its leafy cloak, it is vulnerable to probing predators like Whirlipede, Unfezant, and Purrloin. Scorching heat from wandering Darumaka or Pansear also forces it to retreat deep into damp, mossy undergrowth.

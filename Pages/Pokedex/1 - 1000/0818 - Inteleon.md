@@ -17,3 +17,13 @@ Inteleon is fully evolved and has no further evolutions. Its hidden nictitating 
 ### Alternative Forms
 
 Through the Gigantamax phenomenon in Galar, Inteleon transforms into Gigantamax Inteleon. Its tail elongates into a towering, spire-like sniper perch from which it surveys the battlefield and fires pressurized water beams with astonishing accuracy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Inteleon maintains an unspoken truce with fellow precision hunters like Decidueye and Kecleon, dividing high-canopy vantage points so their territories never overlap. It also coexists smoothly with Milotic in deep, tranquil lakes where neither disturbs the other's stillness.
+
+### Natural Enemies
+
+Inteleon fiercely wards off ravenous coastal competitors like Barraskewda and Cramorant that scatter the fish schools beneath its perches. Loud, electric marauders such as Toxtricity and Kilowattrel also pose grave threats whenever they patrol the misty cliffs where it glides.

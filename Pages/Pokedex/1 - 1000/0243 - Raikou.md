@@ -13,3 +13,13 @@ Raikou is a Legendary Pokémon with no known pre-evolution. Legends of Johto tel
 ### Evolutions
 
 As a Legendary Pokémon, Raikou does not evolve into any other form. It races endlessly across the plains beneath thunderclouds, unleashing bolts of lightning as its roar shakes the sky.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born anew by the grace of Ho-Oh, Raikou bounds across storm-swept grasslands in deep spiritual kinship with Entei and Suicune, each answering the ancient call of their phoenix benefactor. Wild flocks of Zapdos and Kilowattrel occasionally ride the thundering updrafts trailing its raincloud mane.
+
+### Natural Enemies
+
+Raikou's deep suspicion of intrusion sparks fierce clashes with territorial apex hunters like Tyranitar, Garchomp, and Thundurus whenever their storm fronts collide. Rampaging Gyarados churning up inland lakes also draw the full fury of its crashing thunderbolts.

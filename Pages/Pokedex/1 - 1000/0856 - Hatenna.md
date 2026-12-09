@@ -13,3 +13,13 @@ Hatenna is the earliest stage of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 As Hatenna grows stronger and less willing to simply hide from emotional noise, it evolves into Hattrem. With further psychic development and an intolerance for rowdy commotion, Hattrem evolves into Hatterene.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hatenna seeks out the serene, unhurried company of Indeedee and Morelull in tranquil woodland glades, basking in their calm emotional auras. Gentle Eldegoss drifting silently overhead also soothe its sensitive antennae.
+
+### Natural Enemies
+
+Loud, rowdy creatures like Toxel, Exploud, and Impidimp overwhelm Hatenna's empathic senses, sending it fleeing deep into the undergrowth. Prowling Nickit and Corvisquire also take advantage of its timidity whenever it is startled.

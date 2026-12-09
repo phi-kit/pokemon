@@ -13,3 +13,13 @@ Scream Tail has no known pre-evolutions. As an ancient Paradox Pokémon document
 ### Evolutions
 
 Scream Tail is not known to evolve into any other Pokémon. Fierce, territorial, and ancient beyond reckoning, it remains fixed in this ferocious prehistoric state.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ferocious yet strangely musical in its primordial rage, Scream Tail roams the misty ridges of Area Zero alongside Flutter Mane and Brute Bonnet, forming an eerie chorus that echoes through the crater. Its wild energy resonates faintly with the crystalline veins nurtured by Terapagos.
+
+### Natural Enemies
+
+Scream Tail unleashes ear-splitting, disorienting screeches at futuristic intruders like Iron Bundle, Iron Valiant, and Iron Jugulis whenever they enter its primal cliffs. It also snaps savagely at Noivern and Talonflame that swoop too close to its roosts.

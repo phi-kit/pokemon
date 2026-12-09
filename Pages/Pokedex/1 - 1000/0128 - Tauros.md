@@ -17,3 +17,13 @@ Tauros has no natural evolutions. Mature bulls channel their immense stamina int
 ### Alternative Forms
 
 In the Paldea region, Tauros adapted into three distinct Fighting-type regional breeds known collectively as Paldean Tauros. The stocky Combat Breed boasts thick, brawling musculature; the fiery Blaze Breed heats its horns to over eighteen hundred degrees to charge through foes; and the buoyant Aqua Breed blasts pressurized jets of water from tiny vents in its horns to swim and strike with aquatic force.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Thundering across open prairies in tight-knit herds, Tauros shares lush grasslands harmoniously with Miltank, forming protective grazing rings where calves are kept safe from prowlers. Swift Rapidash and vigilant Dodrio often run alongside Tauros herds across the plains.
+
+### Natural Enemies
+
+Tauros fiercely charges down stalking savanna predators such as Houndoom, Persian, and Primeape whenever they test the herd's perimeter. Territorial brawlers like Machamp, Nidoking, and Ursaring also lock into bruising contests of strength along wooded prairie borders.

@@ -13,3 +13,13 @@ Toxapex evolves from Mareanie once the spiny predator matures enough to build it
 ### Evolutions
 
 Toxapex is the final stage of its evolutionary line and does not evolve further. Protected within its impenetrable crown of venomous spikes, few marine predators dare disturb it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Toxapex crawls slowly across the seabed near venomous or unpalatable neighbors like Dragalge and Tentacruel, maintaining a wary truce with fellow toxic predators. Scavengers such as Frillish and Dhelmise occasionally trail behind its hunting path to claim scraps left in its poisonous wake.
+
+### Natural Enemies
+
+Toxapex ruthlessly stalks Corsola colonies, leaving trails of broken coral shards across reefs while immobilizing prey with excruciating venom. Its primary natural predator is Bruxish, which shatters Toxapex's protective dome with grinding teeth, though Sharpedo and Golisopod also clash with it over deep-water ledges.

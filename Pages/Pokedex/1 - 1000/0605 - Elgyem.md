@@ -13,3 +13,13 @@ Elgyem is the first stage of its evolutionary family and does not evolve from an
 ### Evolutions
 
 As Elgyem deepens its telepathic command and cognitive complexity, it evolves into Beheeyem. Its stature grows taller and more enigmatic, and its flashing, tricolor fingertips allow it to rewrite memories.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Appearing mysteriously near remote desert crash sites, Elgyem shares quiet, starlit dunes with Baltoy, Sigilyph, and Clefairy, communicating through subtle telepathic pulses. Gentle Munna occasionally drift nearby, fascinated by its alien dream patterns.
+
+### Natural Enemies
+
+Elgyem triggers blinding headaches to drive off curious desert predators like Sandile, Krokorok, and Vullaby. Rival psychics such as Gothorita and Duosion also view its uncanny desert presence with wary suspicion.

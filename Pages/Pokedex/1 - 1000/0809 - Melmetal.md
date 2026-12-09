@@ -17,3 +17,13 @@ Melmetal is the final stage of its evolutionary line and does not evolve further
 ### Alternative Forms
 
 In the Galar region, Dynamax energy can transform Melmetal into its Gigantamax form, stretching its liquid-metal frame into a towering cyclopean colossus. In this state, it fires rapid beams of condensed electricity from the core of its massive torso while smashing the ground with iron fists.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered in ancient legends for its power to forge iron, Melmetal stands peacefully alongside monumental steel titans like Registeel, Aggron, Steelix, and Metagross. Smaller mineral-dwellers such as Magnemite and Klink often orbit its massive shoulders, feeding on the magnetic fields it radiates.
+
+### Natural Enemies
+
+Melmetal swings its centrifugal hex-nut fists to repel rival heavyweights and metal-crushing foes like Tinkaton, Heatmor, and Machamp whenever they encroach on its ore-rich sanctuaries. Volcanic powerhouses such as Camerupt, Magmortar, and Salazzle also clash fiercely with it over mineral veins.

@@ -17,3 +17,13 @@ Beedrill has no further natural evolutions beyond this adult form. Mature swarms
 ### Alternative Forms
 
 When holding a Beedrillite and bonded with a trainer's Key Stone, Beedrill can undergo Mega Evolution. Its limbs elongate into razor-sharp, venom-tipped lances and its wings gain explosive speed, turning it into a relentless aerial striker.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Though notoriously aggressive, Beedrill colonies maintain a pragmatic truce with Vespiquen and Combee when vast wildflower blooms provide enough nectar for all. They also occasionally tolerate Parasect and Ariados around the lower trunks of their nesting trees, as those neighbors deter ground-based hive raiders.
+
+### Natural Enemies
+
+Beedrill fiercely defends its woodland nests against honey-thieving Ursaring, Snorlax, and Munchlax that attempt to tear open its hives. Rival aerial hunters like Pidgeot, Fearow, and Scyther are also met with coordinated, relentless stinger barrages.

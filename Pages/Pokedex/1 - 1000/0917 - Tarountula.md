@@ -13,3 +13,13 @@ Tarountula is the initial stage of its evolutionary line, with no known pre-evol
 ### Evolutions
 
 Once Tarountula outgrows its protective silk sphere and masters weaving intricate traps across forest canopies, it evolves into Spidops. In this mature form, its thread becomes tough enough to bind trespassers and suspend its body invisibly among branches.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tarountula hides among dense forest undergrowth alongside Caterpie and Scatterbug, weaving silken shelters that blend seamlessly into leafy tangles. It occasionally shares quiet hollow logs with Pineco, relying on stillness and tough thread-armor to stay unnoticed.
+
+### Natural Enemies
+
+Fletchling and Rookidee relentlessly hunt Tarountula, pecking at the taut silk ball wrapped around its body to pry it from branches. Its fiercest woodland rival, Scyther, also slices effortlessly through its elastic threads, forcing Tarountula to bounce frantically to safety.

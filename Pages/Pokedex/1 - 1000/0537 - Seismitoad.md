@@ -13,3 +13,13 @@ Seismitoad is the final evolution of Tympole, maturing from Palpitoad as its vib
 ### Evolutions
 
 Seismitoad does not evolve any further. Its mastery of concussive vibrations and amphibious strength completes its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A heavyweight ruler of marshes and bogs, Seismitoad shares muddy flats peacefully with Stunfisk, Amoonguss, and Quagsire, letting them flourish in the wake of its booming vibrations. Even gentle Swanna respect its boundaries along the edges of wide floodplains.
+
+### Natural Enemies
+
+Seismitoad wages earth-shaking territorial battles against Krookodile, Carracosta, and Eelektross over dominance of brackish river deltas. On land, its vibrating fists also clash with Emboar and Scolipede when coastal marshes meet dense woodlands.

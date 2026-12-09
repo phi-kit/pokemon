@@ -13,3 +13,13 @@ Marill evolves from the infant Pokémon Azurill when it develops a deep bond of 
 ### Evolutions
 
 As Marill matures and gains battle experience, it evolves into Azumarill. Its ears lengthen to detect distant sounds underwater, and its body develops a bubble-like pattern that camouflages it in rivers and streams.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Buoyant Marill swims playfully through brisk mountain streams with Wooper, Lotad, and Buizel, using its oil-filled tail to stay afloat even in foaming rapids. Along riverbanks, it shares sweet waterweeds with Psyduck and Poliwag.
+
+### Natural Enemies
+
+Swirling eddies hide predatory Arbok, Carvanha, and Crawdaunt that snap at Marill's bobbing tail from beneath overhanging banks. Overhead, Pidgeotto and Kilowattrel dive toward shallow gravel bars whenever Marill ventures away from dense reeds.

@@ -13,3 +13,13 @@ Patrat is the first stage of its evolutionary family and does not evolve from an
 ### Evolutions
 
 As Patrat grows older and sharpens its vigilance, it evolves into Watchog. Its stature becomes taller and more upright, and the markings on its fur develop luminescent properties used to intimidate nocturnal predators.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hyper-vigilant by nature, Patrat serves as an unofficial alarm system for peaceful meadow dwellers like Pidove, Deerling, and Lillipup, alerting the whole clearing at the first sign of danger. It occasionally trades hoarded cheek-pouch seeds with Cottonee in sunlit fields.
+
+### Natural Enemies
+
+Patrat is a favorite target of sly woodland predators such as Purrloin and Sandile, which stalk its burrows at dusk. Swooping raptors like Tranquill and Rufflet also force it to keep one sentry posted on high ground at all hours.

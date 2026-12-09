@@ -13,3 +13,13 @@ Clawitzer evolves from Clauncher after the Water Gun Pokémon hardens its shell 
 ### Evolutions
 
 Clawitzer is the final stage of its evolutionary line and has no further evolutions. Its pinpoint aquatic artillery already rivals the firepower of a naval cannon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clawitzer patrols clear coastal reefs in mutual respect with Octillery, Starmie, and Blastoise, sharing open hunting lanes while keeping invasive kelp-bed predators at bay. Slowking also tolerates its presence near rocky shoals, undisturbed by its booming water cannons.
+
+### Natural Enemies
+
+Clawitzer is locked in an intense ecological rivalry with Dragalge, blasting away its corrosive mists to claim contested reefs. It also knocks Pelipper and Kilowattrel from the sky while fending off crackling ambushes from Eelektross and Lanturn.

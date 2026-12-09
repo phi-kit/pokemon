@@ -13,3 +13,13 @@ Bergmite is the first stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 As Bergmite accumulates layers of compressed glacial ice through cold-weather growth and battle, it evolves into Avalugg. In the harsh, mineral-laden mountains of ancient Hisui, Bergmite instead evolved into Hisuian Avalugg.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bergmite huddles in tight bands across frozen fjords alongside Spheal, Piplup, and Eiscue, mending cracks in its icy coat with blasts of frigid air. It also shares glacial ledges peacefully with Cryogonal and Snom.
+
+### Natural Enemies
+
+Heavyweight coastal brawlers like Crabrawler, Machoke, and Lucario can shatter Bergmite's brittle ice shell with a single focused blow. Fire-wielding travelers such as Houndoom and Arcanine also force it to slide rapidly into freezing surf.

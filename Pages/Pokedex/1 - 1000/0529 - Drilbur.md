@@ -13,3 +13,13 @@ Drilbur is the base stage of its evolutionary line and has no pre-evolution. By 
 ### Evolutions
 
 Through relentless burrowing and combat maturation, Drilbur evolves into Excadrill. Its claws and forehead crest harden into razor-sharp steel blades that can bore straight through solid bedrock and iron plates.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Burrowing briskly through rich soil, Drilbur inadvertently aerates earth that helps woodland plants, Petilil, and Sewaddle thrive above its tunnels. Underground, it occasionally shares quiet clay seams with Sandshrew and Roggenrola when foraging separately.
+
+### Natural Enemies
+
+Drilbur's reckless digging frequently angers territorial cave dwellers like Boldore and Durant, whose neat chambers it collapses. Surface predators such as Sandile and Rufflet also wait near freshly dug mounds to ambush it when it surfaces.

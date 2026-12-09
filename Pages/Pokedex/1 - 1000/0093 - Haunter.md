@@ -13,3 +13,13 @@ Haunter evolves from Gastly once its gaseous essence coalesces into a jagged, fl
 ### Evolutions
 
 When Haunter undergoes the energy exchange of a trade between trainers, its form condenses into a stout, shadowy body, completing its evolution into Gengar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Haunter haunts pitch-black caverns and derelict towers alongside Banette, Dusclops, and Golbat, reveling in chilling ambushes across overlapping twilight territories. Shadowy Murkrow occasionally perch near its lairs, scavenging from frightened travelers who drop their provisions.
+
+### Natural Enemies
+
+Haunter fiercely avoids dark-adapted nocturnal hunters such as Houndoom, Weavile, and Honchkrow, which can strike directly through its spectral form. Powerful psychic sentinels like Alakazam and Espeon also purge Haunter from sacred groves.

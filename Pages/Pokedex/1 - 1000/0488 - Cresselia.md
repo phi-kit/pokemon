@@ -13,3 +13,13 @@ Cresselia is a Legendary Pokémon with no pre-evolution. Associated with the cre
 ### Evolutions
 
 Cresselia does not evolve into any other Pokémon. Holding one of its luminous Lunar Feathers is said to dispel even the darkest nightmares induced by its lunar counterpart, Darkrai.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Trailing ribbons of shimmering lunar mist across moonlit skies, Cresselia shares tranquil vigilance with peace-bringing Togekiss, wise Uxie, and empathetic Gardevoir to keep sleeping lands serene.
+
+### Natural Enemies
+
+Cresselia stands as the eternal lunar counterpart to Darkrai, tirelessly scattering its Lunar Feathers to dispel unending nightmares, while also warding off curse-weaving Mismagius and malevolent Spiritomb.

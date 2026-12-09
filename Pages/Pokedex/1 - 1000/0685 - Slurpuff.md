@@ -13,3 +13,13 @@ Slurpuff evolves from Swirlix when the Cotton Candy Pokémon is traded while hol
 ### Evolutions
 
 Slurpuff is the final stage of its evolutionary line and has no further evolutions. Its buoyant body and hyper-sensitive nose allow it to detect the faintest aromas from afar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Equipped with an astonishingly acute sense of smell, Slurpuff cooperates with Appletun, Dachsbun, and Alcremie to locate the richest wild honey and orchard harvests. It also keeps peaceful company with Vespiquen and Aromatisse in flowering meadows.
+
+### Natural Enemies
+
+Voracious rivals like Snorlax, Swalot, and Greedent regularly raid Slurpuff's sweet caches, forcing it to tangle them in sticky threads. Steel-clawed Scizor, Durant, and toxic Salazzle also threaten it along the forest perimeter.

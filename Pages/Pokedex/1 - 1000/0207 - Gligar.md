@@ -13,3 +13,13 @@ Gligar is a base-stage Pokémon with no pre-evolution. Clinging to sheer cliff f
 ### Evolutions
 
 When Gligar gains battle experience at night while holding a Razor Fang, it evolves into Gliscor. Its purple hide darkens into a midnight-blue carapace with a wider wingspan and a far more formidable scorpion-like tail.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gligar roosts along sheer canyon cliffs alongside Zubat, Skarmory, and Aerodactyl, riding warm desert updrafts to survey the rocky valleys below. In arid gorges, it tolerates Skorupi and Sandshrew so long as they stay out of its favorite nesting crevices.
+
+### Natural Enemies
+
+Gliding silently from cliff ledges, Gligar ambushes Rattata, Ekans, and Quilava across rocky scrubland before clamping onto them with its pincers. In the air, it competes fiercely with Fearow, Mandibuzz, and Sneasel for prime thermal currents and canyon roosts.

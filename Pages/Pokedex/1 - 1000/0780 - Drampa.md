@@ -13,3 +13,13 @@ Drampa has no pre-evolutions and dwells high atop cloud-wreathed mountains, thou
 ### Evolutions
 
 Drampa does not evolve into another species. Gentle by nature, it unleashes devastating winds and dragonfire if anyone dares harm a child it has befriended.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drampa descends from misty mountain peaks to mingle gently with kindhearted Pokémon like Bounsweet, Cutiefly, Clefairy, and Altaria, delighting in peaceful company. Wise forest elders such as Oranguru also greet it warmly whenever it drifts down into sunlit valleys.
+
+### Natural Enemies
+
+Normally placid, Drampa unleashes tempestuous fury against bullies and raiders like Salazzle, Houndoom, Krookodile, and Pangoro whenever they torment smaller Pokémon. It also clashes periodically with Turtonator over rugged highland slopes where mountain mists meet volcanic crags.

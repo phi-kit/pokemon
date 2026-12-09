@@ -13,3 +13,13 @@ Zebstrika evolves from Blitzle once the colt's electrical capacity and muscular 
 ### Evolutions
 
 Zebstrika does not evolve into any other Pokémon. Its volatile, storm-forged speed marks the mature peak of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Though notoriously ill-tempered, Zebstrika shares vast savannas with Sawsbuck and Girafarig, tolerating their calm presence so long as they give its thunderous sprints plenty of room. Its crackling hide also attracts hitchhiking Joltik that feed on its excess static.
+
+### Natural Enemies
+
+Zebstrika frequently erupts into explosive territorial clashes with stubborn Bouffalant and proud Braviary over prime plains. Ground-dwelling ambushers like Excadrill and Krookodile also provoke its fury by collapsing the flat grasslands it needs to gallop at full speed.

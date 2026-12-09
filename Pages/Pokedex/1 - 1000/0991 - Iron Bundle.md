@@ -13,3 +13,13 @@ Iron Bundle has no known pre-evolutions. A futuristic Paradox Pokémon first doc
 ### Evolutions
 
 Iron Bundle is not known to evolve into any other Pokémon. Propelled by blasts of subzero snow from its spherical ice-cannon pack, it exists as a self-contained technological enigma.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Darting swiftly across frozen cascades and misty pools in Area Zero, Iron Bundle glides in playful, erratic tandem with Iron Valiant and Iron Treads, using its pressurized ice-jet ski to scout ahead. Its frosty trails occasionally draw curious Frosmoth and Glalie.
+
+### Natural Enemies
+
+Iron Bundle blasts freezing jets at aggressive ancient anomalies like Scream Tail, Flutter Mane, and Roaring Moon whenever they ambush its scouting runs. It also outmaneuvers and chills pursuing Talonflame and Delibird startled by its mechanical mimicry.

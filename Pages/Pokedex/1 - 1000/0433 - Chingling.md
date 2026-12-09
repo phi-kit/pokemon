@@ -13,3 +13,13 @@ Chingling is the baby stage of its evolutionary line and has no pre-evolution. I
 ### Evolutions
 
 When Chingling develops deep friendship and affection for its Trainer under the quiet of night, it evolves into Chimecho. Its bell-like frame lengthens into a graceful, ribbon-tailed wind chime capable of echoing ultrasonic cries.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bounding lightly across windswept hillsides, Chingling rings the small orb inside its mouth in crisp chimes that delight musical neighbors like Kricketot and Jigglypuff. Mimicking Chatot often perch nearby to echo its bright, high-frequency notes.
+
+### Natural Enemies
+
+Nocturnal hunters such as Zubat and Murkrow are irritated or drawn straight to Chingling's incessant ringing, forcing it to flee into dense brush. Nimble Sneasel also ambush it along rocky trails.

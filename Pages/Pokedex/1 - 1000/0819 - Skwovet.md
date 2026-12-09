@@ -13,3 +13,13 @@ Skwovet is the base stage of its evolutionary line and has no pre-evolutions. It
 ### Evolutions
 
 After seasons of gathering, hoarding, and growing through experience in the wild or alongside a Trainer, Skwovet evolves into Greedent. Its appetite and storage capacity expand dramatically upon evolution.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Skwovet happily shares orchard canopies with fellow berry-loving foragers like Pachirisu and Cherubi, chattering softly when harvests are abundant. It also trails behind Eldegoss in autumn breezes, eagerly gathering the nutrient-rich cotton seeds left in its wake.
+
+### Natural Enemies
+
+Sly Nickit are Skwovet's most persistent tormentors, waiting until its cheeks are stuffed full of berries before startling it into dropping its hoard. Overhead, swooping Rookidee and Pidgeotto constantly scan the treetops for slow, overstuffed Skwovet.

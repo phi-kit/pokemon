@@ -13,3 +13,13 @@ Solrock has no pre-evolution and stands alone in its evolutionary lineage. Rumor
 ### Evolutions
 
 Solrock does not evolve further. Expressing neither joy nor anger upon its stony face, it reads the thoughts of those around it while hovering silently beneath the noon sun.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Solrock hovers silently over sun-scorched craters alongside its twin celestial sentinel Lunatone, absorbing intense solar radiation by day while Lunatone watches over the night. Sun-loving Espeon and Sunflora often bask beneath the comforting warmth radiating from Solrock's spinning spires.
+
+### Natural Enemies
+
+Riverine marauders like Crawdaunt and Golduck disrupt Solrock's sun-baked sanctuaries near oasis canyons, cooling its radiant stone core. Territorial Krookodile and Tyranitar also hurl boulders at hovering Solrock whenever its blinding solar flashes disturb their dens.

@@ -17,3 +17,13 @@ When Graveler undergoes the energy exchange of a trade between trainers, it shed
 ### Alternative Forms
 
 Alolan Graveler is a Rock- and Electric-type regional variant whose body bristles with glowing magnetic crystals formed from its mineral-rich diet. When two Alolan Graveler collide, sparks and thunderous flashes erupt across the mountainside.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Graveler rolls thunderously down alpine trails alongside Rhyhorn, Machoke, and Boldore, carving wide stone chutes through mountain forests. Subterranean dwellers like Dugtrio and Onix tolerate its presence along upper ridge lines where their territories meet.
+
+### Natural Enemies
+
+Graveler frequently collides in violent territorial disputes with Aggron, Rhydon, and Tyranitar over mineral-rich crags. Heavy aquatic ambushers such as Poliwrath and Feraligatr also threaten Graveler whenever it tumbles too close to mountain rivers.

@@ -13,3 +13,13 @@ Rampardos evolves from Cranidos once the prehistoric Pokémon reaches full physi
 ### Evolutions
 
 Rampardos does not evolve further, representing the fully grown apex of its fossil line. Its massive, spiked cranium and relentless charging power mark the limit of its evolutionary growth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Charging through dense boulder fields, Rampardos grudgingly shares mountainous crags with armored Aggron and stubborn Rhyhorn that yield the narrow trails to its stampedes. Massive Tyrantrum also respect its destructive might from across canyon divides.
+
+### Natural Enemies
+
+Bastiodon stands as Rampardos's historic nemesis, locking horns in earth-shaking collisions where unstoppable force meets an immovable wall. Agile Machamp and diving Aerodactyl also challenge its reign over rocky highlands.

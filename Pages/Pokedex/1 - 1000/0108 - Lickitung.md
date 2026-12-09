@@ -13,3 +13,13 @@ Lickitung is a first-stage species with no known pre-evolution. Equipped with a 
 ### Evolutions
 
 When Lickitung masters the rolling momentum of the technique Rollout and continues to mature, its frame swells and its saliva becomes extraordinarily viscous and potent, evolving it into Lickilicky.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wandering damp woodland clearings and berry-rich groves, Lickitung peacefully shares foraging patches with Snorlax, Slowpoke, and Munchlax, lapping up fallen fruit and sticky tree sap. Gentle pollinators like Butterfree occasionally drift nearby, though they stay clear of its darting tongue.
+
+### Natural Enemies
+
+Lickitung's clumsy stride makes it a target for agile brawlers such as Primeape, Machoke, and Sawk that contest its favorite berry thickets. Aggressive hive-defenders like Beedrill and Pinsir also drive Lickitung away when it raids sap-heavy trunks.

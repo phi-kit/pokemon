@@ -13,3 +13,13 @@ Surskit is the initial stage of its evolutionary line and does not evolve from a
 ### Evolutions
 
 Once Surskit matures through experience along its watery home, it evolves into Masquerain, trading its aquatic skating lifestyle for graceful, four-winged flight. Its Water typing gives way to Flying as its antennae expand into intimidating eyespot patterns.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Surskit glides across glassy forest ponds alongside Lotad and Poliwag, sharing the calm, reed-choked waters where still currents allow it to skate effortlessly. The sweet, syrupy aroma it secretes when startled occasionally attracts peaceful Beautifly to the water's edge.
+
+### Natural Enemies
+
+Swellow and Wingull swoop low over the surface to snatch Surskit before it can dart into the overhanging sedge. Below the waterline, hungry Barboach and Froakie track the tiny ripples of its feet and strike from underneath.

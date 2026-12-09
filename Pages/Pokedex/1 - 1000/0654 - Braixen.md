@@ -13,3 +13,13 @@ Braixen evolves from Fennekin once the young Fox Pokémon develops greater contr
 ### Evolutions
 
 When Braixen deepens both its pyrokinetic skill and its intuitive psychic focus through battle and study, it evolves into Delphox. The simple branch it once carried becomes a true wand-like focus for conjuring swirling vortexes of fire.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Braixen communicates across twilight clearings with Ninetales and Espeon, sharing a quiet affinity for arcane currents and crackling hearthfire. It occasionally cooperates with Torkoal, using the tortoise's drifting ember plumes to ignite its signature tail branch.
+
+### Natural Enemies
+
+Ruthless dark-furred rivals like Pangoro and Weavile disrupt Braixen's focus in the woods, aiming to snap or knock away its treasured twig. Along coastal creeks and floodplains, Krookodile and Golduck ambushes quickly extinguish its fiery displays.

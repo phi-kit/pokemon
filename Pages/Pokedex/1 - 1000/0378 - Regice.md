@@ -13,3 +13,13 @@ Regice is a Legendary titan with no pre-evolution. Formed entirely from ancient 
 ### Evolutions
 
 Regice does not evolve further. Its primordial glacial structure is so impossibly resilient that even plunging directly into molten volcanic magma cannot melt a single facet of its body.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Regice slumbers within glacial vaults crafted by its creator Regigigas, bound in ancient kinship to Regirock and Registeel as an eternal guardian of Hoenn's frozen depths. Hardy polar dwellers like Walrein and Abomasnow thrive in the frigid microclimate radiating from its crystalline chamber.
+
+### Natural Enemies
+
+Blazing volcanic titans like Groudon, Camerupt, and Blaziken challenge the absolute-zero aura surrounding Regice, though even molten magma fails to melt its ancient glacial ice. Iron-clad mountain sovereigns such as Metagross and Aggron also clash thunderously with Regice if they disturb its icy vault.

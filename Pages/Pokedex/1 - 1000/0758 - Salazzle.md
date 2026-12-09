@@ -13,3 +13,13 @@ Salazzle evolves exclusively from female Salandit that have grown strong on the 
 ### Evolutions
 
 Salazzle is the final stage of its evolutionary line and does not evolve further. Its venomous fire and intoxicating pheromones allow it to dominate cavernous volcanic habitats.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Salazzle rules volcanic caverns with cunning poise, occasionally tolerating nocturnal ambushers like Crobat and Ariados that roost in the upper ceilings without challenging her domain. She also leaves placid mineral dwellers like Carbink alone so long as they stay out of her smoky chambers.
+
+### Natural Enemies
+
+Salazzle fiercely contests volcanic caves and hunting grounds against Gabite and Talonflame, engaging in vicious territorial battles whenever their lairs overlap. She also clashes with defensive powerhouses like Turtonator and Tsareena, whose tough shells and swift kicks resist her venomous schemes.

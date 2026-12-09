@@ -13,3 +13,13 @@ Buizel is the initial stage of its evolutionary line and has no pre-evolution. I
 ### Evolutions
 
 Through vigorous swimming, hunting, and battle experience, Buizel evolves into Floatzel. Its flotation sac elongates down its back and around its shoulders, transforming it into an unmatched aquatic rescuer and pursuer.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spinning its twin tails like propellers through brisk currents, Buizel shares river eddies with playful Azumarill and Bidoof. Nimble Dewott also respect its aquatic agility along shared rocky rapids.
+
+### Natural Enemies
+
+Electric hunters such as Luxio patrol the riverbanks where Buizel surfaces to inflate its flotation sac, while diving Staravia snatch at it from above. In coastal estuaries, swift Sharpedo force Buizel back into shallow freshwater creeks.

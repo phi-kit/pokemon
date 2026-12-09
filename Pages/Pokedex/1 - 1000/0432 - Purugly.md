@@ -13,3 +13,13 @@ Purugly evolves from Glameow as the haughty feline matures into a brazen, heavy-
 ### Evolutions
 
 Purugly does not evolve further, marking the fully grown stage of the Glameow line. Its intimidating glare and cinched posture represent the peak of its territorial confidence.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cinching its twin tails tightly around its waist to appear imposing, Purugly prowls urban outskirts alongside opportunistic Persian and Liepard. Noxious Skuntank also tolerate its brazen presence near shared scavenging grounds.
+
+### Natural Enemies
+
+Because Purugly shamelessly barges into other creatures' dens and claims them as its own, it sparks bitter feuds with industrious Bibarel and swift Lopunny. Enraged Ursaring also maul any Purugly bold enough to trespass into their woodland caves.

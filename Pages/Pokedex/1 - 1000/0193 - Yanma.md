@@ -13,3 +13,13 @@ Yanma is a base-stage Pokémon with no pre-evolution. Its large compound eyes gr
 ### Evolutions
 
 After awakening the primordial move Ancient Power and gaining further experience, Yanma evolves into Yanmega. Its wingspan and jaw strength expand dramatically, allowing it to carry an adult human in flight with ease.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Yanma skims swiftly over reed-choked marshes alongside Masquerain and Surskit, sharing sunny hunting ponds where midges swarm in thick clouds. It occasionally perches on the broad floating pads of Lotad and Ludicolo to rest its vibrating wings.
+
+### Natural Enemies
+
+Yanma's rapid wingbeats shatter fragile webs and disturb resting flocks, provoking clashes with Ariados, Swellow, and Noctowl. Beneath the water's surface, Politoed and Quagsire wait with darting tongues whenever it hovers too low over the reeds.

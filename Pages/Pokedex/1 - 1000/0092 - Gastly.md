@@ -13,3 +13,13 @@ Gastly is a first-stage spectral species with no known pre-evolution. Formed alm
 ### Evolutions
 
 As Gastly condenses its eerie miasma and grows stronger through spectral maturation, it forms disembodied clawed hands and evolves into Haunter. Exchanging Haunter in a trade between trainers then solidifies its shadow into the mischievous Gengar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting through abandoned ruins and foggy graveyards, Gastly gathers alongside Misdreavus, Shuppet, and Zubat, drawn to chilly nocturnal places rich in eerie drafts. Poisonous Koffing also floats comfortably through the same stagnant alleys without conflict.
+
+### Natural Enemies
+
+Gastly is swiftly dispersed by wind-calling avian hunters like Pidgeotto and Noctowl, whose sharp gusts scatter its gaseous body. Keen-eyed Houndour, Murkrow, and psychic Kadabra also readily pierce its shadowy ambushes.

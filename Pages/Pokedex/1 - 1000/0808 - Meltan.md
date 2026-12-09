@@ -13,3 +13,13 @@ Meltan is the earliest stage of its evolutionary line and has no pre-evolutions.
 ### Evolutions
 
 When hundreds of Meltan gather and coalesce into a single colossal union, they fuse together and evolve into Melmetal. This rare convergence awakens a mythic titan unseen for three millennia.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Curious and social, Meltan gathers in cheerful clusters alongside fellow metal-foraging Pokémon like Magnemite, Aron, Klink, and Beldum, clinking gently as they dissolve stray iron together. Calm metallic guardians such as Steelix and Registeel also tolerate its playful nibbling on discarded ore.
+
+### Natural Enemies
+
+Meltan's liquid-metal body makes it a tempting target for greedy scavengers and metal-hunters like Tinkaton, Sableye, and Durant. Scorching fire predators such as Heatmor, Magmar, and Salandit also force Meltan colonies to scatter before their molten frames overheat.

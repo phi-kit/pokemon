@@ -13,3 +13,13 @@ Kommo-o evolves from Hakamo-o, which began its disciplined journey as Jangmo-o. 
 ### Evolutions
 
 Kommo-o is the final evolutionary stage of its line and does not evolve further. Clanging its tail scales together sends thunderous shockwaves that warn lesser foes to flee.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kommo-o stands as an honorable sentinel of remote canyons, sharing quiet mutual respect with noble warriors like Lucario, Gallade, and Machamp. Weaker cliff dwellers such as Rockruff and Carbink often shelter near its resonant caves, knowing Kommo-o refuses to harm the defenseless.
+
+### Natural Enemies
+
+Kommo-o engages in earth-shaking territorial clashes with apex dragons and titans like Salamence, Hydreigon, Tyranitar, and Bewear to prove its mastery of the highlands. It also bristles defensively against radiant fairy guardians such as Gardevoir, Sylveon, and Tapu Koko.

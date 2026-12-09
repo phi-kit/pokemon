@@ -13,3 +13,13 @@ Tapu Koko has no pre-evolutions. As the ancient guardian deity of Melemele Islan
 ### Evolutions
 
 Tapu Koko does not evolve. When it closes the gilded shells on its arms, it resembles a towering totem, channeling storm-cloud electricity at blinding speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As the fickle guardian deity of Melemele Island, Tapu Koko cooperates closely with fellow island guardians Tapu Lele, Tapu Bulu, and Tapu Fini whenever Alola faces crisis. It also respects swift electric spirits like Raikou and Zeraora that race alongside tropical thunderstorms.
+
+### Natural Enemies
+
+Tapu Koko fiercely intercepts extradimensional invaders such as Buzzwole, Pheromosa, Xurkitree, and Nihilego, striking like lightning to drive them back through Ultra Wormholes. It also stands among the frontline defenders opposing Necrozma whenever darkness threatens the islands.

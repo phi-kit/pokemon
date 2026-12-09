@@ -13,3 +13,13 @@ Pancham is the initial stage of its evolutionary line and has no pre-evolutions.
 ### Evolutions
 
 Pancham only evolves into Pangoro when it matures in the company of a Dark-type Pokémon, whose tough, rebellious aura pushes Pancham to embrace its own gruff resolve. Without that shadowy influence nearby, Pancham stays in its youthful form despite growing stronger.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pancham mimics the bold stances of rugged forest mentors like Ursaring, Hariyama, and Passimian, chewing its trademark leaf while practicing its glare. Despite its tough front, it quietly shares bamboo groves with Komala and Skiddo.
+
+### Natural Enemies
+
+Bullying ruffians such as Scraggy, Murkrow, and Sneasel delight in mocking Pancham's stern expression and snatching the leaf from its mouth. Larger woodland predators like Mightyena and Talonflame also force it to scramble into thick bamboo.

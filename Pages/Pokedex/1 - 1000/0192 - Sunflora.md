@@ -13,3 +13,13 @@ Sunflora evolves from Sunkern upon exposure to a Sun Stone. Absorbing sunlight d
 ### Evolutions
 
 Sunflora is a fully evolved Pokémon and does not evolve further. As twilight falls, it closes its petals and rests quietly until dawn returns.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Radiant Sunflora turns its bright face toward the sun alongside Bellossom, Cherrim, and Heliolisk, creating dazzling fields of warmth that hum with pollinating Butterfree and Ribombee. Grazing Deerling and Miltank often rest near its sunlit groves, enjoying the calm atmosphere.
+
+### Natural Enemies
+
+When dusk falls and Sunflora grows sluggish, nocturnal predators like Murkrow, Ariados, and Houndour creep into its meadows. During the day, fire-prone Slugma and hungry Pinsir also threaten the dense gardens it inhabits.

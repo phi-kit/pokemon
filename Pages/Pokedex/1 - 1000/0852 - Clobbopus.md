@@ -13,3 +13,13 @@ Clobbopus is the initial form of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 When Clobbopus sharpens its fighting spirit and masters the provocative technique Taunt, its restless curiosity matures into disciplined grappling prowess and it evolves into Grapploct.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Curious Clobbopus often spars playfully with Tyrogue and Crabrawler along sandy coves, testing its soft tentacles without real malice. Easygoing shoreline dwellers like Pyukumuku also tolerate its inquisitive poking.
+
+### Natural Enemies
+
+Clobbopus's habit of punching anything unfamiliar makes it a frequent target of irritated Krabby, Corphish, and Drednaw. Overhead, swooping Pelipper and Cramorant try to snatch lone juveniles whenever they crawl onto dry beaches.

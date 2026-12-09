@@ -17,3 +17,13 @@ Rapidash is the final stage of its evolutionary line and has no further evolutio
 ### Alternative Forms
 
 Galarian Rapidash is a Psychic- and Fairy-type regional variant revered for its proud, noble bearing. It dashes lightly through enchanted forests while firing razor-sharp psychic blades from its gleaming spiral horn.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Galloping at breathtaking speed across vast prairies, Rapidash often runs in harmonious parallel with Arcanine, Zebstrika, and Dodrio, commanding the open plains together. Grazing Tauros and Miltank herds frequently benefit from Rapidash driving away stalking predators.
+
+### Natural Enemies
+
+Rapidash fiercely defends its prairie range against territorial Tyranitar, Garchomp, and Braviary that swoop or charge across the grasslands. Powerful water-wielders like Blastoise and Gyarados also force Rapidash to retreat when coastal storms sweep inland.

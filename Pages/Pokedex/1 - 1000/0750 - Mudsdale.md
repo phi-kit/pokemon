@@ -13,3 +13,13 @@ Mudsdale evolves from Mudbray once the sturdy foal grows into a towering draft h
 ### Evolutions
 
 Mudsdale is the final stage of its evolutionary line and does not evolve further. A single kick from its mud-armored hooves can reduce massive machinery to scrap.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mudsdale shares sprawling highland trails and volcanic roads with sturdy companions like Rapidash, Bouffalant, and Gogoat, calmly pacing beside them even through torrential rain. Smaller plains dwellers such as Rockruff and Furret often follow in the firm tracks its mud-caked hooves stamp into treacherous slopes.
+
+### Natural Enemies
+
+Mudsdale stands its ground fearlessly against canyon predators like Krookodile, Salazzle, and Tyranitar, delivering earth-shaking kicks capable of shattering boulders. Aggressive aerial hunters such as Braviary and Talonflame also steer clear after learning how fiercely it defends its grazing territory.

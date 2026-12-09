@@ -17,3 +17,13 @@ Shaymin does not evolve into any other Pokémon. Instead of undergoing permanent
 ### Alternative Forms
 
 Shaymin naturally inhabits its humble, Grass-type Land Forme, resembling a flower-tufted hedgehog. When exposed to the pollen of a Gracidea flower during the daytime, it transforms into its spirited, Grass/Flying Sky Forme, taking flight on petal-like ears until nightfall or freezing cold returns it to Land Forme.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dissolving bitter toxins from ruined soil to burst into fields of blooming Gracidea flowers, Shaymin flourishes alongside Leafeon, Roserade, and grateful Combee swarms that pollinate its restored meadows.
+
+### Natural Enemies
+
+Shy and quick to curl into an indistinguishable patch of grass, Shaymin flees from noxious polluters like Skuntank as well as sharp-eyed predators such as Honchkrow and Weavile that prowl its blooming glades.

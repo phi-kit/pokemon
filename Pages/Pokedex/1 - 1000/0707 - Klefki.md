@@ -13,3 +13,13 @@ Klefki does not evolve from any Pokémon. According to old tales, it first appea
 ### Evolutions
 
 Klefki does not evolve into any other species. It remains a compact, jingling collector for life, fiercely guarding any key entrusted to its ring.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Klefki jingles cheerfully through manor halls and dusty ruins alongside Polteageist, Rotom, and Chandelure, trading shiny trinkets and guarding prized keys with fierce devotion. It also drifts peacefully near Bronzong and Wigglytuff in quiet settlements.
+
+### Natural Enemies
+
+Covetous thieves such as Murkrow, Honchkrow, Thievul, and Sableye relentlessly ambush Klefki to snatch its rattling collection of keys. Fiery predators like Houndoom and Heatmor, as well as burrowing Excadrill, also threaten to warp or melt its treasured metalwork.

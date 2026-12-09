@@ -13,3 +13,13 @@ Magby is an infant base-stage Pokémon with no pre-evolution. Living near volcan
 ### Evolutions
 
 As Magby matures and gains battle experience, it evolves into Magmar, whose flaming body blends seamlessly into pools of molten lava. Magmar can subsequently evolve into its final form, Magmortar, when traded while holding a Magmarizer.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Magby splashes happily in bubbling volcanic pools alongside Slugma, Torkoal, and Numel, thriving in scalding geothermal springs that soothe its fiery constitution. Playful Growlithe and Vulpix occasionally romp with it along sun-baked basalt flats.
+
+### Natural Enemies
+
+Because Magby's small flames flicker weakly in sudden cold, it steers well clear of roaming Marill, Wooper, and Poliwag near mountain rivers. Aggressive Gligar and Graveler also drive it away from warm mineral crevices along canyon walls.

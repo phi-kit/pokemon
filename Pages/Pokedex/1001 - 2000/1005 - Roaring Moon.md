@@ -13,3 +13,13 @@ Roaring Moon has no known pre-evolutions. An ancient Paradox Pokémon lurking in
 ### Evolutions
 
 Roaring Moon is not known to evolve into any other Pokémon. Ferocious and primal beyond measure, it scatters shimmering feathers while diving at prey from the darkened skies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A primal apex sovereign of Area Zero, Roaring Moon shares the crater's deepest caverns in tense, ancient dominance with Great Tusk, Flutter Mane, and Gouging Fire. Its crescent wings command awe even from wild Salamence peering down from the crater's rim.
+
+### Natural Enemies
+
+Roaring Moon relentlessly hunts down futuristic interlopers such as Iron Valiant, Iron Jugulis, and Iron Bundle, scattering glowing feathers as it tears through the sky. It also crushes any native dragon like Garchomp or Hydreigon that dares enter its hunting chasm.

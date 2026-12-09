@@ -13,3 +13,13 @@ Manaphy is a Mythical Pokémon with no pre-evolution. Born on a frigid seafloor,
 ### Evolutions
 
 Manaphy does not evolve into any other Pokémon. However, when it produces an Egg in warmer climates, that Egg hatches into the closely related Mythical Pokémon Phione rather than another Manaphy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born upon the frigid ocean floor yet capable of bonding with any living heart, Manaphy glides across vast migratory routes guided by serene Lapras, graceful Milotic, and gentle Dewgong.
+
+### Natural Enemies
+
+Ferocious deep-sea predators like Sharpedo, Huntail, and rampaging Gyarados threaten the tranquil oceanic sanctuaries where Manaphy rests during its long voyages home.

@@ -13,3 +13,13 @@ Garganacl is the culmination of the line starting with Nacli and progressing thr
 ### Evolutions
 
 Garganacl is the final stage of its evolutionary line and does not evolve further. Wild Pokémon often gather around it to lick the healing salt that flakes from its colossal fingertips.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Garganacl is revered across Paldean highlands as a gentle healer, willingly rubbing its mineral-rich fingertips to cure injured Gogoat, Mudsdale, and Tauros that seek out its mountain ledges. Smaller rock-dwellers like Carbink and Sableye also shelter peacefully in the shadow of its towering frame.
+
+### Natural Enemies
+
+Garganacl stands as an immovable barrier against destructive canyon predators like Tyranitar, Krookodile, and Baxcalibur when they encroach on its healing springs. It also clashes with Conkeldurr and Annihilape, whose relentless blows test the limits of its salt-fortified armor.

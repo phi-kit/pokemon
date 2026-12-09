@@ -13,3 +13,13 @@ Vigoroth evolves from Slakoth in a dramatic reversal of temperament, driven by a
 ### Evolutions
 
 As Vigoroth's body grows massively heavier and its wild restlessness eventually burns out, it evolves into Slaking. Though it returns to a life of sprawling laziness, its hulking physique stores astonishing, dormant power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Vigoroth's boundless energy makes it an unlikely sparring partner for Mankey and Combusken, tearing through mountain clearings in chaotic, tireless chases that leave all three exhilarated. Its wild thrashing through the canopy also shakes loose ripe berries for grateful Zigzagoon below.
+
+### Natural Enemies
+
+Solemn woodland guardians like Ursaring and Shiftry lose their temper quickly when Vigoroth barrels through their quiet territories, sparking thunderous brawls. Packs of Mightyena also harass solitary Vigoroth, hoping to exhaust it—a gamble that rarely pays off.

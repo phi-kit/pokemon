@@ -13,3 +13,13 @@ Arbok evolves from Ekans after maturing into a thick-bodied constrictor capable 
 ### Evolutions
 
 Arbok is the final stage of its evolutionary line and has no further evolutions. Interestingly, researchers have documented numerous regional variations in the frightening hood patterns of mature Arbok, though these reflect local populations rather than distinct evolutionary forms.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Arbok frequently patrols ruined shrines and desolate scrublands alongside Weezing and Ariados, forming a venomous deterrent that keeps larger intruders away from their shared lairs. Opportunistic Murkrow sometimes follow Arbok's trail to scavenge nests it has emptied.
+
+### Natural Enemies
+
+Arbok faces fierce retaliation from Pidgeot and Fearow whenever it encroaches on cliffside rookeries. Territorial brawlers like Nidoking, Primeape, and Zangoose also attack Arbok fearlessly, refusing to be intimidated by the shifting hood patterns on its chest.

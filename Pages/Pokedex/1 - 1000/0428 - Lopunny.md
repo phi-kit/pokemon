@@ -17,3 +17,13 @@ Lopunny does not evolve further through natural maturation, representing the ful
 ### Alternative Forms
 
 When holding a Lopunnite and resonating with a Trainer's Key Stone, Lopunny undergoes Mega Evolution into Mega Lopunny. Its wild, aggressive fighting spirit erupts—granting it the Normal/Fighting typing and allowing it to lash out with whip-like ears and devastating kicks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fastidious and keenly alert, Lopunny maintains tidy woodland territories alongside Cinccino and Lilligant, exchanging soft warning thumps whenever intruders enter the glade. Watchful Gardevoir also share its quiet forest sanctuaries.
+
+### Natural Enemies
+
+Brazen Purugly frequently attempt to bully Lopunny out of its carefully groomed burrows, triggering furious, high-speed kicking matches. Relentless Houndoom and Weavile also stalk it when winter forces it to shed its lighter coat.

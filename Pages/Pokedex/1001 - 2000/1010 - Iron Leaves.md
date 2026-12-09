@@ -13,3 +13,13 @@ Iron Leaves has no known pre-evolutions. Recorded as a futuristic Paradox Pokém
 ### Evolutions
 
 Iron Leaves is not known to evolve into any other Pokémon. Slicing cleanly through towering boulders with radiant plasma-like swords, it stands as a complete, futuristic anomaly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding with razor-sharp precision through Area Zero's overgrown ledges, Iron Leaves coordinates seamlessly with Iron Boulder and Iron Crown, forming a disciplined futuristic vanguard. Its emerald energy blades also draw cautious curiosity from native Virizion.
+
+### Natural Enemies
+
+Iron Leaves clashes swiftly with primal beasts like Walking Wake, Gouging Fire, and Slither Wing, slicing through ancient foliage to secure its perimeter. It also intercepts aggressive predators such as Roaring Moon and Scovillain.

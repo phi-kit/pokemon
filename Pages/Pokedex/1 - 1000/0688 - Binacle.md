@@ -13,3 +13,13 @@ Binacle is the first stage of its evolutionary line and has no pre-evolutions. I
 ### Evolutions
 
 As the pair grows stronger and synchronizes their attacks, the two Binacle divide and multiply into seven coordinated individuals fused into Barbaracle. Only through true teamwork can the colony function as one.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Binacle anchors itself to wave-battered coastal boulders alongside Corsola, Shuckle, and Krabby, filtering plankton and small crustaceans swept in by the surf. Its twin heads also coexist peacefully with Staryu clinging to neighboring tidal ledges.
+
+### Natural Enemies
+
+Sharp-beaked seabirds like Wingull and Pelipper peck persistently at Binacle during low tide when its stone perch is exposed. Crushing marine hunters such as Clawitzer, Octillery, and Machoke also pry it from the rocks.

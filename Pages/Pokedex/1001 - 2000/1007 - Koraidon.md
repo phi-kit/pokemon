@@ -17,3 +17,13 @@ Koraidon is not known to evolve into any other Pokémon. Rather than evolving, i
 ### Alternative Forms
 
 Koraidon dynamically shifts among five distinct physiological builds. In Apex Build, it unfurls its feathered crest and flares its throat sac for full battle might, whereas Limited Build conserves strength when resting or traveling calmly. To traverse any terrain effortlessly, it also adapts into Sprinting Build for overland speed, Swimming Build with webbed limbs for crossing open water, and Gliding Build by spreading its head plumes to catch updrafts.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Known in ancient lore as the Winged King, Koraidon radiates a warm, primal vitality that draws instinctive kinship from Cyclizar, Great Tusk, and Slither Wing across the depths of Area Zero. Its towering presence also resonates deeply with the crystalline energy of Terapagos.
+
+### Natural Enemies
+
+Koraidon is locked in a fierce, earth-shaking territorial rivalry with Miraidon, colliding whenever primal instinct clashes with futuristic power. It also asserts undisputed supremacy over aggressive Area Zero titans such as Roaring Moon and Iron Thorns.

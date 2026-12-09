@@ -13,3 +13,13 @@ Kricketune evolves from Kricketot after the small bug grows and refines its acou
 ### Evolutions
 
 Kricketune does not evolve any further, standing as the mature virtuoso of its family. Its ornate mustache and resonant cry represent the complete realization of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Composing intricate melodies with its blade-like arms, Kricketune draws appreciative audiences of Jigglypuff and Volbeat in twilight clearings. Wandering Chatot frequently perch overhead to mimic and harmonize with its improvisational performances.
+
+### Natural Enemies
+
+Relentless aerial predators such as Staraptor and Yanmega track Kricketune by its echoing resonance, forcing it to defend itself with swift slashes. Territorial Scyther also clash with it when both claim the same forest glades.

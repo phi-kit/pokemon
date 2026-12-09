@@ -13,3 +13,13 @@ Toedscruel evolves from Toedscool once the fleet-footed forest mushroom develops
 ### Evolutions
 
 Toedscruel is the final stage of its evolutionary line and does not evolve further. Colonies of these Pokémon gather deep within old-growth forests, fiercely driving away intruders who disturb their nutrient-rich groves.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Toedscruel forms secretive, tightly knit colonies deep inside untouched forests, quietly coexisting with Shiinotic, Amoonguss, and Trevenant to nurture thriving fungal groves. Its tangled mycelial network enriches the woodland soil for nearby Lilligant and Bellossom.
+
+### Natural Enemies
+
+Toedscruel wraps its ten tough tentacles around greedy intruders like Ursaring, Greedent, and Scovillain that venture into its secluded groves to strip its coveted pleated caps. It also battles Pyroar and Talonflame when wildfires or scorching heat threaten its damp sanctuary.

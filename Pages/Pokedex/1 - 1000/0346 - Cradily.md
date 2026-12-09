@@ -13,3 +13,13 @@ Cradily evolves from Lileep once the restored sea-lily Pokémon grows strong eno
 ### Evolutions
 
 Cradily is the final stage of its prehistoric evolutionary line and does not evolve further. Stretching its long neck out from tidal pools, it ensnares prey with its eight petal-like tentacles and dissolves them with potent digestive fluids.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cradily lumbers across warm tidal shoals alongside Gastrodon and Lapras, anchoring its massive weight against surging currents where smaller reef dwellers like Luvdisc shelter in its lee. Ancient Relicanth and Omastar also share the secluded underwater grottos it favors.
+
+### Natural Enemies
+
+Swift, blade-armed predators like Kabutops and Sharpedo tear through Cradily's coastal hunting grounds, forcing the heavy reef dweller to anchor itself and lash out with extendable tentacles. Icy deep-water hunters such as Walrein and Cloyster also chill its warm-water sanctuaries.

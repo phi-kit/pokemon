@@ -13,3 +13,13 @@ Venonat is a foundational first-stage species with no known pre-evolution. Cover
 ### Evolutions
 
 After accumulating enough nourishment and combat maturity, Venonat sheds its plump fuzzy form and emerges with broad, powder-coated wings as Venomoth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Venonat stalks the twilight undergrowth alongside Spinarak, Oddish, and Hoothoot, drawn to the same moonlit clearings where tiny glowing insects congregate. It also tolerates Paras and Caterpie nearby, focusing its radar-like eyes on much smaller winged prey.
+
+### Natural Enemies
+
+Venonat is hunted after sunset by Noctowl, Golbat, and Murkrow, which swoop silently out of the dark canopy. Ground ambushers like Meowth, Ekans, and Growlithe also flush Venonat out of hollow tree stumps where it sleeps during the day.

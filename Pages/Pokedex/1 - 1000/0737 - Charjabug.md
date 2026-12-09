@@ -13,3 +13,13 @@ Charjabug evolves from Grubbin as the larva wraps itself in a sturdy, battery-li
 ### Evolutions
 
 Charjabug evolves into Vikavolt when stimulated by the radiant charge of a Thunder Stone or the powerful magnetic currents of places like Vast Poni Canyon and Blush Mountain. The surge ruptures its cocoon and awakens its gleaming stag-beetle wings.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Charjabug often hunkers down among leaf litter beside electric companions like Togedemaru, Dedenne, and Pichu, willingly sharing excess static charge in exchange for mutual protection. Its sturdy shell also lets it rest undisturbed alongside sluggish forest dwellers like Metapod and Pineco.
+
+### Natural Enemies
+
+Despite its defensive husk, Charjabug is still harried by determined predators like Toucannon and Salandit that try to flip it over to reach softer gaps. Heat-seeking scavengers such as Heatmor and Houndour also pry it from damp mulch when they sense the warmth of its internal battery.

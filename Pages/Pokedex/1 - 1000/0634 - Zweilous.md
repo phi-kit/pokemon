@@ -13,3 +13,13 @@ Zweilous evolves from Deino once the young dragon grows larger and divides its f
 ### Evolutions
 
 After enduring an exceptionally long and grueling maturation, Zweilous evolves into Hydreigon. The dominant head takes full control as the central intellect, while its wings unfurl and its forelimbs become snapping, brainless draconic maws.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Constantly bickering between its own two heads over every scrap of food, Zweilous has almost no true allies, though opportunistic scavengers like Vullaby and Murkrow linger behind its destructive path to gather leftovers. Distant cave spirits like Sableye stay quietly out of reach.
+
+### Natural Enemies
+
+Zweilous rampages across mountain territories, clashing violently with Fraxure, Druddigon, and Krokorok until it devours everything in sight. Powerful local guardians like Conkeldurr and Stoutland band together to drive its twin jaws out of settled valleys.

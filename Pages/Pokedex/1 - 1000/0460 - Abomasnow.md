@@ -17,3 +17,13 @@ Abomasnow does not evolve further through natural growth, standing as the coloss
 ### Alternative Forms
 
 When holding an Abomasite and resonating with a Trainer's Key Stone, Abomasnow undergoes Mega Evolution into Mega Abomasnow. Massive icy sprouts erupt from its back as its body hunches forward, radiating bone-chilling cold far more severe than before.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Whipping up blinding blizzards to conceal itself among alpine peaks, Abomasnow shares frozen mountain ranges peacefully with Mamoswine, Beartic, and Avalugg, all of which flourish in the deep snowdrifts it summons.
+
+### Natural Enemies
+
+Agile Weavile packs frequently clash with Abomasnow along snow-choked timberlines, darting around its heavy icy fists to raid its territory. Volcanic flame-bearers like Magmortar and Heatran pose an even greater threat, melting its sheltering blizzards into steam.

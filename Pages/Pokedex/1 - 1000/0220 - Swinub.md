@@ -13,3 +13,13 @@ Swinub is a base-stage Pokémon with no pre-evolution. Guided by a keen sense of
 ### Evolutions
 
 As Swinub matures and gains experience, it evolves into Piloswine, growing a thick, shaggy coat and short ivory tusks. Once Piloswine awakens the primordial move Ancient Power and gains further experience, it evolves into the colossal Mamoswine.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swinub roots happily through snowy spruce floors alongside Snover, Cubchoo, and Deerling, using its keen nose to uncover buried mushrooms and steaming hot springs that benefit the whole clearing. Gentle Delibird sometimes drops stray berries near its foraging trails during harsh blizzards.
+
+### Natural Enemies
+
+Swinub's prized subterranean fungi bring it into sharp contention with Paras and Foongus guarding mossy roots. On open snowfields, hungry Sneasel, Houndour, and Glalie stalk its scent trails, forcing it to dash into dense brambles.

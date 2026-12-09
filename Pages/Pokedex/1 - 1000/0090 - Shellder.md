@@ -13,3 +13,13 @@ Shellder is a first-stage bivalve species with no known pre-evolution. Clamping 
 ### Evolutions
 
 When exposed to the aquatic energy of a Water Stone, Shellder evolves into the heavily armored Cloyster. Remarkably, Shellder also shares a famous symbiotic bond with Slowpoke, transforming into a spiral shell when biting a Slowpoke's tail or head—though that symbiosis produces Slowbro or Slowking rather than a direct Shellder evolution.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shellder is famously linked in a symbiotic bond with Slowpoke, clinging tightly to its tail to feed on sweet secretions while gaining mobility across coastal shallows. On sandy seabeds, Shellder also clusters peacefully near Staryu, Corsola, and Horsea.
+
+### Natural Enemies
+
+Despite its diamond-hard bivalve shell, Shellder is pried open by powerful coastal predators such as Kingler, Pelipper, and Sharpedo. Voltage-wielding Lanturn and shoreline Electabuzz also easily stun Shellder when its shell parts to jet through the water.

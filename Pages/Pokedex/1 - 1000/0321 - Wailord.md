@@ -13,3 +13,13 @@ Wailord evolves from Wailmer as its colossal body elongates and its lung capacit
 ### Evolutions
 
 Wailord is the final stage of its evolutionary line and does not evolve further. Despite its massive size, its low body density lets it float effortlessly and breach high above the waves to startle rivals.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wailord leads vast oceanic pods that shelter entire migrating communities of Mantine, Luvdisc, and Finneon in the calm current behind its colossal flanks. Peaceful Lapras often sing across the open swells alongside Wailord herds as they traverse seasonal feeding routes.
+
+### Natural Enemies
+
+Dhelmise is Wailord's most feared deep-sea adversary, swinging its massive ghost-possessed anchor with enough force to fell the towering whale in a single blow. Packs of Sharpedo and rampaging Gyarados also harass Wailord pods whenever they dive into deep abyssal trenches.

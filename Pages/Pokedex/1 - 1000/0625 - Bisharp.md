@@ -13,3 +13,13 @@ Bisharp evolves from Pawniard after honing its blade-covered physique and leader
 ### Evolutions
 
 Only a Bisharp of unmatched dominance can evolve further into Kingambit. By carrying a Leader's Crest and defeating three rival Bisharp that each command their own packs of Pawniard, it claims absolute supremacy and transforms into a towering, shogun-like overlord.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Commanding its blade-wielding retainers with ruthless tactical precision, Bisharp holds only cold, wary respect for fellow steel-clad warriors like Scizor and Aegislash. Opportunistic scavengers like Mandibuzz occasionally linger on the fringes of its battlegrounds.
+
+### Natural Enemies
+
+Bisharp wages bitter, storied turf wars against Fraxure and Haxorus over riverbeds rich in sharpening stones, with neither side yielding an inch. Honorable duelists like Samurott, Escavalier, Gallade, and Mienshao also fiercely oppose its merciless hunting tactics.

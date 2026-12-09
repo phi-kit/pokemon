@@ -13,3 +13,13 @@ Whimsicott evolves from Cottonee through exposure to a Sun Stone. Retaining its 
 ### Evolutions
 
 Whimsicott does not evolve any further. Its Sun Stone-awakened mastery of the wind marks the final form of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Riding wind currents through sunlit glades, Whimsicott shares vibrant meadows harmoniously with its botanical counterpart Lilligant, as well as Florges and Ribombee. Playful woodland sprites like Emolga occasionally join its breezy games high in the treetops.
+
+### Natural Enemies
+
+Whimsicott's relentless habit of scattering cotton and rearranging belongings earns it the exasperated ire of fastidious Cinccino, Watchog, and Stoutland. Fierce aerial hunters like Braviary and Mandibuzz, along with fiery Darmanitan, also drive it swiftly back into the wind.

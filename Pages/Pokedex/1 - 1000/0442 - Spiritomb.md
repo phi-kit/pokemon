@@ -13,3 +13,13 @@ Spiritomb has no pre-evolution and does not follow a conventional biological lif
 ### Evolutions
 
 Spiritomb does not evolve into any other Pokémon. Eternally tethered to its keystone vessel, its swirling spectral form remains unchanged across the centuries.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bound to its cracked Odd Keystone in forgotten shrines, Spiritomb draws an eerie congregation of ancient specters including Cofagrigus, Sableye, and Dusknoir, all drawn to its dense aura of lingering malice.
+
+### Natural Enemies
+
+Benevolent aura-guardians like Gardevoir and Togekiss actively repel Spiritomb's chilling presence, while omen-sensing Absol patrol the borders of its cursed ruins to warn travelers away.

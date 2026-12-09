@@ -13,3 +13,13 @@ Snorunt is the base stage of its evolutionary line and does not evolve from any 
 ### Evolutions
 
 Snorunt's evolutionary path branches into two distinct wintry forms. Through steady maturation and battle experience, any Snorunt can evolve into the armored, floating Glalie; alternatively, exposing a female Snorunt to a Dawn Stone awakens its spectral, snow-woman evolution into Froslass.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Snorunt huddles in cozy snowbound caves alongside Spheal, Swinub, and Snom, drawing comfort from the crisp winter stillness and sharing frosty berries beneath glittering icicles. Peaceful Delibird traversing the same snowy passes occasionally toss spare snacks to shivering Snorunt groups.
+
+### Natural Enemies
+
+Fiery alpine wanderers like Numel, Torkoal, and Talonflame melt Snorunt's icy shelters whenever they venture near snowline passes, forcing the timid creature deeper into the glacier. Aggressive brawlers like Makuhita and rock-hurling Graveler also scatter Snorunt colonies during spring thaws.

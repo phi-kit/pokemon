@@ -13,3 +13,13 @@ Haxorus is the final form of Axew, evolving from Fraxure once its armored hide a
 ### Evolutions
 
 Haxorus does not evolve any further. Its gleaming golden armor and steel-shearing tusks stand at the pinnacle of its draconic line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Surprisingly gentle unless its territory is threatened, Haxorus shares dignified mutual respect with noble warriors like Samurott, Conkeldurr, Braviary, and Lucario. Peaceful forest dwellers such as Sawsbuck graze calmly along the borders of its mountain valleys.
+
+### Natural Enemies
+
+Haxorus clashes violently with Bisharp over prime riverbed sharpening territories and faces off against rampaging apex dragons like Hydreigon, Druddigon, and Garchomp. Destructive titans such as Tyranitar also provoke its steel-shearing tusks.

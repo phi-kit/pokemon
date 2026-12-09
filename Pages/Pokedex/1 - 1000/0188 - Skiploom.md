@@ -13,3 +13,13 @@ Skiploom evolves from Hoppip through natural maturation and battle experience. I
 ### Evolutions
 
 Through continued growth and experience, Skiploom evolves into Jumpluff. Its single blossom gives way to three large cottony puffs that catch seasonal winds with effortless precision.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Skiploom opens its bright yellow blossom in warm sunlight, drawing Beautifly, Cutiefly, and Sunflora into cheerful alpine meadows. On balmy afternoons, it floats peacefully above grazing Mareep and Gogoat, serving as a living weather vane that closes tightly before rain arrives.
+
+### Natural Enemies
+
+Chilly gusts from Snover and Sneasel force Skiploom's flower shut, sending it tumbling into sheltered hollows. Overhead, Fearow and Yanma dart through sunlit air currents, nipping at its buoyant petals.

@@ -13,3 +13,13 @@ Talonflame is the final evolution of Fletchinder, having begun life as the gentl
 ### Evolutions
 
 Talonflame has no further evolutions and sits at the apex of its evolutionary line. It rules the skies as an unmatched aerial hunter, shedding glowing embers as it dives.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Talonflame soars across volcanic ridges and savannas in loose coexistence with Pyroar and Torkoal, capitalizing on brushfires and stampedes to spot fleeing prey from immense altitudes. It also shares high mountain updrafts peacefully with Aerodactyl when hunting different quarries.
+
+### Natural Enemies
+
+A relentless aerial apex predator, Talonflame dives at blinding speeds to hunt Wingull and Pikipek along the coast and even snatches unwary Salandit from rocky outcrops. In turn, it engages in vicious midair battles with Corviknight, Braviary, and Noivern over prime cliffside roosts.

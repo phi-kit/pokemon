@@ -13,3 +13,13 @@ Pansear is the base form of its evolutionary family and does not evolve from any
 ### Evolutions
 
 Pansear evolves into Simisear only when exposed to the radiant heat of a Fire Stone. This elemental resonance amplifies its internal embers, giving it a sweeping mane of fiery fur and a love for sweet foods that fuel its flames.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Living near volcanic caves and warm woods, Pansear happily roasts berries for its close companions Pansage and Panpour, as well as hungry Tepig and Darumaka. Its gentle warmth also attracts chilly forest dwellers like Cottonee during brisk autumn evenings.
+
+### Natural Enemies
+
+Pansear's roasted treats are frequently targeted by sneaky Purrloin and opportunistic Scraggy lurking near its rocky dens. Damp, territorial Tympole and aggressive Basculin also drive it away from streams whenever it comes down to drink.

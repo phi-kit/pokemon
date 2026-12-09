@@ -17,3 +17,13 @@ Samurott does not evolve any further. Whether in its traditional Unovan form or 
 ### Alternative Forms
 
 In the ancient Hisui region, Samurott manifested as a regional variant known as Hisuian Samurott, a Water/Dark-type Pokémon with blackened, jagged shell armor and crimson accents. Unlike the honorable, straightforward Unovan Samurott, Hisuian Samurott favors relentless, merciless waves of slashes and underhanded tactics to overwhelm foes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As a dignified guardian of rivers and coasts, Samurott holds deep mutual respect for honorable martial peers such as Mienshao and Braviary. In the open surf, it swims calmly alongside protective Alomomola and Lapras, ensuring coastal waters remain safe for smaller aquatic life.
+
+### Natural Enemies
+
+Samurott engages in fierce territorial duels with ruthless aquatic predators like Carracosta and Jellicent that threaten coastal ecosystems. On land, its disciplined pride often pits it against bladed rivals such as Bisharp and aggressive brawlers like Emboar.

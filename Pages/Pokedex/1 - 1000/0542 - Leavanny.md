@@ -13,3 +13,13 @@ Leavanny is the final form of Sewaddle, emerging from Swadloon through the power
 ### Evolutions
 
 Leavanny does not evolve any further. Its graceful, maternal form represents the completed stage of its woodland lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nurturing and maternal toward all small woodland creatures, Leavanny weaves custom leaf garments for young Snivy, Cottonee, Deerling, and Pichu whenever it encounters them. It also shares sunlit groves harmoniously with Lilligant, Audino, and Sawsbuck.
+
+### Natural Enemies
+
+Leavanny fiercely defends its woodland nursery against predatory rivals like Scolipede, Unfezant, and Mandibuzz. Fire-wielding wanderers such as Darmanitan and Heatmor also pose a grave threat to the delicate leaf-strewn glades it tends.

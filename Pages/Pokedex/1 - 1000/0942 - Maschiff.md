@@ -13,3 +13,13 @@ Maschiff has no known pre-evolutions, standing at the start of its evolutionary 
 ### Evolutions
 
 As Maschiff matures and its protective instincts deepen, it evolves into Mabosstiff. Its frame broadens into a formidable guardian's build, and its enlarged throat pouch stores energy to unleash in defense of its family.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Despite its fierce scowl, Maschiff trots loyally around villages and pastures beside Growlithe, Fidough, and Lillipup, quietly watching over younger companions. It also shares shady roadside rests with Herdier, trading low, reassuring rumbles at dusk.
+
+### Natural Enemies
+
+Maschiff snarls and lunges at mischievous prowlers such as Meowth, Murkrow, and Yungoos that try to steal food from its territory. Out in the scrublands, it also stands its ground against Houndour packs contesting prime hunting trails.

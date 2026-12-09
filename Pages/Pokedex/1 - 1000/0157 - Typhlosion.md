@@ -17,3 +17,13 @@ Typhlosion is a fully evolved Pokémon with no further evolutions. Its blisterin
 ### Alternative Forms
 
 In the ancient Hisui region, Quilava evolved into Hisuian Typhlosion, a Fire- and Ghost-type regional variant shaped by the spiritual energy of Mount Coronet. Unlike its fiery-tempered Johto counterpart, Hisuian Typhlosion is calm and gentle, conjuring ghostly purple flames around its neck to purify lost spirits and guide them to the afterlife.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Typhlosion commands respect across volcanic highlands, occasionally sharing remote geothermal calderas with Magmortar and Coalossal when prey is abundant. Smaller heat-seeking species like Slugma and Numel trail safely behind its shimmering heat haze, feeding on minerals exposed by its fiery blasts.
+
+### Natural Enemies
+
+When Typhlosion's fury ignites dry brush, it inevitably clashes with forest guardians like Meganium and Feraligatr rushing to contain the blaze. On jagged mountain slopes, it also battles Ursaring and Tyranitar for control of sheltered caverns and high-altitude territory.

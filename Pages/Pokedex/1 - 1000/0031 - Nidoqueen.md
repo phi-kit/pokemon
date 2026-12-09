@@ -13,3 +13,13 @@ Nidoqueen evolves from Nidorina upon exposure to a Moon Stone, encasing its body
 ### Evolutions
 
 Nidoqueen has no further evolutions. Having reached full armored strength, it devotes its energy to guarding its burrows and raising the next generation.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nidoqueen serves as the stalwart matriarch of expansive savanna warrens, often coordinating defense with Nidoking to protect their shared territory from marauding packs. Smaller burrowers like Diglett and Sandslash frequently settle along the outer fringes of her domain, enjoying the security her armored presence provides.
+
+### Natural Enemies
+
+Few predators dare confront Nidoqueen head-on, though territorial giants such as Rhydon, Kangaskhan, and Aggron clash with her over mineral-rich grazing flats. Powerful psychic and aquatic rivals like Alakazam and Poliwrath also contest her dominance near oasis watering holes.

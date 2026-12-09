@@ -13,3 +13,13 @@ Dusknoir evolves from Dusclops—which itself matures from the wandering spirit 
 ### Evolutions
 
 Dusknoir does not evolve any further, standing as the solemn, fully realized guide of the Duskull line. Obeying enigmatic signals from the spirit realm, it gathers lost souls within its body to ferry them home.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Receiving solemn transmissions from the spirit world through the antenna on its head, Dusknoir presides over misty ruins alongside ancient specters like Spiritomb, Chandelure, and Cofagrigus.
+
+### Natural Enemies
+
+Wandering spirits and tricksters such as Drifblim and Mismagius frequently evade Dusknoir's duty to guide lost souls home, while nightmare-weaving Darkrai actively disrupts the quiet crossing between worlds.

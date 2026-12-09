@@ -13,3 +13,13 @@ Larvesta is the base stage of its evolutionary family and has no pre-evolution. 
 ### Evolutions
 
 When Larvesta has matured enough for its grand metamorphosis, it spins a cocoon of silk around itself and erupts in flames to evolve into Volcarona. Emerging with six radiant, sun-like wings, it scatters searing scales across the sky.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nesting near volcanic foothills, Larvesta shares warm rocky slopes harmoniously with Darumaka, Pansear, and Torkoal, radiating comforting heat through chilly mountain nights. Quiet desert flora like Maractus thrive undisturbed near its sun-baked crevices.
+
+### Natural Enemies
+
+Larvesta fires scorching flames from its five horns to repel hungry mountain predators like Archeops, Rufflet, and Krokorok. Cold-weather dwellers such as Vanillite and Cubchoo also flee or clash with it whenever its volcanic warmth creeps into snowy passes.

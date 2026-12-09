@@ -17,3 +17,13 @@ Sawsbuck does not evolve any further. Its stately antlers and deep attunement to
 ### Alternative Forms
 
 Like its pre-evolution, Sawsbuck manifests in four seasonal forms—Spring Form, Summer Form, Autumn Form, and Winter Form—each transforming the flora blooming along its majestic antlers. Pink cherry blossoms crown it in spring, dense emerald leaves in summer, scarlet foliage in autumn, and frosty white snow-dusted branches alongside a thick winter coat during the coldest months.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Leading seasonal migrations across Unova's woods and meadows, Sawsbuck is deeply respected by Leavanny, Lilligant, Watchog, and Virizion, with whom it shares the guardianship of thriving forests. Stoutland and Braviary also honor its proud, gentle herds.
+
+### Natural Enemies
+
+Sawsbuck defends its herd with sweeping antler charges against ruthless predators like Liepard, Scolipede, and Beartic. Territorial rivals such as Bouffalant and encroaching Krookodile also clash with it when seasonal pastures shrink.

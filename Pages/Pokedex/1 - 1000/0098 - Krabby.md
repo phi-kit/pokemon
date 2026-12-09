@@ -13,3 +13,13 @@ Krabby is a first-stage crustacean species with no known pre-evolution. Scuttlin
 ### Evolutions
 
 Through coastal foraging and seasoned maturation, one of Krabby's pincers swells to colossal, crushing proportions, culminating in its evolution into Kingler.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Scuttling across tidal flats and sandy coves, Krabby shares the shoreline peacefully with Corphish, Shellder, and Staryu, scavenging kelp and tiny crustaceans uncovered at low tide. Squatting Slowpoke nearby often provide welcome shade along sun-baked beaches.
+
+### Natural Enemies
+
+Krabby is relentlessly hunted along open beaches by Wingull, Pelipper, and Fearow swooping down to crack its shell. Electric tide-pool prowlers like Pikachu and grass-rooted Bellsprout along the dune line also prey on unwary Krabby.

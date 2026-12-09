@@ -13,3 +13,13 @@ Nuzleaf evolves from Seedot once the acorn Pokémon breaks free of its passive c
 ### Evolutions
 
 Nuzleaf reaches its final stage only when exposed to a Leaf Stone, evolving into Shiftry. The stone's botanical radiance causes massive leafy fans to sprout from its hands and turns its temperament aloof and commanding.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nuzleaf dwells in deep, shadowed woods where its eerie grass-whistle melodies mingle with the distant calls of Hoothoot and Phantump. It occasionally cooperates with Kecleon, both relying on stealth and woodland camouflage to confuse intruders wandering off the beaten path.
+
+### Natural Enemies
+
+Brave Breloom and Vigoroth refuse to be intimidated by Nuzleaf's unsettling flute notes, driving the trickster out of berry-rich clearings with rapid strikes. Fierce airborne hunters like Swellow and Honchkrow also dive through the canopy to strike before Nuzleaf can vanish into the foliage.

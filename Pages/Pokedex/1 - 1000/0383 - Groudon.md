@@ -17,3 +17,13 @@ Groudon does not evolve into any other Pokémon. Its colossal stature and contro
 ### Alternative Forms
 
 When Groudon resonates with the ancient Red Orb, it undergoes Primal Reversion into Primal Groudon, restoring its primordial volcanic might. Its obsidian-like plates crack open to reveal blazing rivers of magma, awakening the Fire type alongside Ground and summoning a Desolate Land whose scorching heat evaporates water instantly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Groudon rests deep within subterranean magma chambers as the primordial shaper of continents, its radiant, drought-bringing heat passively sustaining volcanic colonies of Camerupt, Torkoal, and Magcargo along the surface calderas above. Ancient earthen titans like Regirock and Tyranitar endure silently in the wake of its slumber.
+
+### Natural Enemies
+
+Groudon's eternal, cataclysmic feud with Kyogre threatens to tear the world apart whenever the two awaken, ending only when Rayquaza intervenes from the heavens to drive them back into dormancy. Ocean-borne guardians like Swampert and Milotic also dread the parching sunlight that precedes Groudon's rise.

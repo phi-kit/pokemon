@@ -13,3 +13,13 @@ Hoothoot is a base-stage Pokémon with no pre-evolution. Even as a fledgling, it
 ### Evolutions
 
 As Hoothoot matures and accumulates experience, it evolves into Noctowl. Its plumage thickens for silent flight, and its keen nocturnal vision sharpens to pierce even the faintest moonlight.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hoothoot's unerring internal clock makes it a valued nocturnal neighbor to Ariados and Clefairy, whose nightly routines align with its rhythmic hoots. During daylight hours, it roosts peacefully in dense canopies alongside Pineco and Kakuna, blending seamlessly into the bark.
+
+### Natural Enemies
+
+At dusk, Hoothoot hunts Spinarak and Caterpie across forest clearings, making it deeply feared by small canopy dwellers. In turn, it must watch for Sneasel and Murkrow, which raid its daytime roosts and challenge it for prime hunting perches.

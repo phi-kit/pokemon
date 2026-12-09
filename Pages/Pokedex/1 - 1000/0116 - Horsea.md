@@ -13,3 +13,13 @@ Horsea is a first-stage marine species with no known pre-evolution. Dwelling cal
 ### Evolutions
 
 As Horsea matures in stronger ocean currents, its fins sharpen into venomous quills and its temperament turns fiercely protective, evolving into Seadra. Exchanging Seadra in a trade between trainers while it holds a Dragon Scale then awakens its draconic apex form, Kingdra.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Anchoring its curled tail to swaying coral branches, Horsea shelters within calm reefs alongside Corsola, Finneon, and Staryu, relying on their bustling colonies to disguise its tiny silhouette. Gentle Shellder beds beneath the coral provide a safe backdrop for its ink-cloud escapes.
+
+### Natural Enemies
+
+Horsea is constantly hunted by swift reef predators such as Carvanha, Tentacool, and Pelipper dipping low over shallow lagoons. Electric marine prowlers like Chinchou and Lanturn also flush Horsea out from its leafy sea-fan hideouts.

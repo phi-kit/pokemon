@@ -13,3 +13,13 @@ Wurmple is the larval beginning of its branching evolutionary line and does not 
 ### Evolutions
 
 After eating its fill of forest leaves and maturing, Wurmple spins a protective silk cocoon and evolves into either Silcoon or Cascoon. Which cocoon it becomes depends entirely on its individual nature and hidden temperament, setting it on the path toward either Beautifly or Dustox.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wurmple clings to the undersides of broad leaves alongside Caterpie and Weedle, relying on sheer numbers and dense foliage to survive in lush woodland clearings. It also feeds quietly near Seedot and Shroomish, sharing the damp bark and fallen leaves of the forest floor.
+
+### Natural Enemies
+
+Swellow and Taillow are Wurmple's most relentless natural predators, swooping through the brush to pluck the plump larvae from branches before they can deploy their rear spikes. Starly and Murkrow likewise scour tree trunks all morning in search of this easy meal.

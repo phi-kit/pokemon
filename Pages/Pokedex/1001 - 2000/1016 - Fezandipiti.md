@@ -13,3 +13,13 @@ Fezandipiti has no known pre-evolutions. Folklore tells that it was once a plain
 ### Evolutions
 
 Fezandipiti is a Legendary Pokémon and is not known to evolve into any other species. Flapping its lustrous wings to scatter beguiling, venomous scents, it charms onlookers while maintaining its eternal Legendary form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Adorned with lustrous, pheromone-laden plumes courtesy of Pecharunt's Binding Mochi, Fezandipiti flutters gracefully beside Okidogi and Munkidori, charming onlookers to lower their guard. It remains bound in loyal servitude to Pecharunt through its toxic chain.
+
+### Natural Enemies
+
+Fezandipiti is a sworn foe of Ogerpon, having helped ambush the masked guardian to claim her treasured relics for its master. It also clashes with sharp-eyed Kitakami flyers like Mandibuzz, Noctowl, and Staraptor that resist its deceptive allure.

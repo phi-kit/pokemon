@@ -17,3 +17,13 @@ Rayquaza does not evolve into any other Pokémon. Unseen from the ground for age
 ### Alternative Forms
 
 Unlike any other Pokémon, Rayquaza does not require a Mega Stone to undergo Mega Evolution into Mega Rayquaza. Instead, by drawing upon meteorite energy stored within its unique mikado organ—awakened through its mastery of Dragon Ascent and the fervent wishes of humanity—it sprouts luminous emerald tendrils and golden energy filaments, summoning a Delta Stream of turbulent winds that shields the skies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rayquaza glides eternally through the ozone layer as the supreme mediator of Hoenn's skies, its emerald presence revered from below by soaring Altaria, Dragonite, and Latios whenever storms threaten to consume the horizon. Peaceful Jirachi drifting on high celestial currents occasionally crosses its stratospheric path in harmony.
+
+### Natural Enemies
+
+Rayquaza fiercely defends the upper atmosphere against Deoxys, engaging the extraterrestrial intruder in devastating stratospheric duels whenever it breaches the ozone layer. Below, it descends in thundering fury to suppress the cataclysmic clashes of Kyogre and Groudon before they destroy the surface world.

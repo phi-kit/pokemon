@@ -13,3 +13,13 @@ Quaquaval is the final evolution of the line that starts with Quaxly and advance
 ### Evolutions
 
 Quaquaval stands at the pinnacle of its evolutionary line and is not known to evolve further. Its fluid kicks and spinning aquatic flourishes embody the height of its physical refinement.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Quaquaval leads vibrant coastal spectacles that captivate Ludicolo and Oricorio, often trading exuberant dances along sun-drenched promenades and sandy deltas. It also earns the respect of Hawlucha and Tsareena, fellow acrobatic strikers who share its pride in flawless technique.
+
+### Natural Enemies
+
+Quaquaval clashes fiercely with Kilowattrel and Luxray, whose crackling ambushes threaten the coastal estuaries it patrols. It also drives away Crawdaunt and Barraskewda when their reckless raiding disrupts the calm lagoons where it performs.

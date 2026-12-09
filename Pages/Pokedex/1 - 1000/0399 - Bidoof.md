@@ -13,3 +13,13 @@ Bidoof is the first stage of its evolutionary line and has no pre-evolution. It 
 ### Evolutions
 
 Through natural growth and industrious dam-building along waterways, Bidoof evolves into Bibarel. Upon evolving, its coat becomes water-repellent and its broad, flat tail adapts it thoroughly for aquatic life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Placid and unbothered by most commotion, Bidoof shares muddy riverbanks with Wooper and Lotad, whose preferred shallow pools expand wherever Bidoof clears fallen timber. Playful Buizel also swim through its riverside channels without disturbing the industrious gnawers.
+
+### Natural Enemies
+
+Because Bidoof moves slowly on land, it is a frequent target for meadow predators such as Shinx, Ekans, and swooping Staravia. Hungry Poochyena packs also dig into its shallow riverbank burrows during lean seasons.

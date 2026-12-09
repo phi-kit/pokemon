@@ -13,3 +13,13 @@ Grafaiai evolves from Shroodle once the small rodent develops elongated digits a
 ### Evolutions
 
 Grafaiai is the final stage of its evolutionary line and does not evolve further. Nocturnal and fiercely territorial, it relies on its intoxicating painted patterns to lure unsuspecting prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Grafaiai shares deep, shadowy canopies in quiet detachment with Smeargle and Kecleon, occasionally crossing paths while painting intricate, berry-scented patterns across ancient bark. It also tolerates Ariados in nearby boughs, as both rely on subtle traps rather than noisy chases.
+
+### Natural Enemies
+
+Grafaiai lures in unsuspecting insects like Heracross, Pinsir, and Scyther with its sweet-smelling toxic markings, paralyzing them the moment they draw near. It fiercely defends its painted territory from aggressive intruders like Pangoro, Ursaring, and Honchkrow.

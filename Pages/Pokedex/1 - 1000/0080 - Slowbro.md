@@ -17,3 +17,13 @@ Slowbro is a final-stage evolution with no further natural stages; notably, folk
 ### Alternative Forms
 
 Galarian Slowbro is a Poison- and Psychic-type variant that fires corrosive venom from the Shellder clamped to its arm like a cannon. Meanwhile, Kantonian Slowbro resonating with a Slowbronite can undergo Mega Evolution, causing the Shellder to swallow nearly its entire body and turn it into an armored, spinning top of extraordinary defense.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bound in a lifelong mutualistic partnership with the Shellder clamped to its tail, Slowbro thrives along calm tide pools alongside Lapras, Dewgong, and Starmie. Smaller coastal species like Krabby and Corsola often shelter near its tranquil coves, protected by its surprising psychic might.
+
+### Natural Enemies
+
+Slowbro must defend its shoreline territory against aggressive aquatic raiders like Sharpedo, Gyarados, and Kingler. Electric beach-prowlers such as Electabuzz and Raichu, as well as shadowy Gengar, pose serious threats to its deliberate pace.

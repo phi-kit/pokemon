@@ -13,3 +13,13 @@ Dhelmise has no pre-evolutions; its true body is actually a mass of haunted gree
 ### Evolutions
 
 Dhelmise does not evolve into another species. It swings its colossal rusting anchor effortlessly, capable of knocking out even a massive Wailord in a single sweeping blow.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dhelmise drifts silently across sunken shipwrecks and kelp forests, sharing a surprisingly amicable coexistence with Skrelp, which blends effortlessly into its ghostly seaweed tendrils. Deep-sea relics such as Relicanth and Frillish also linger calmly near its anchored haunts.
+
+### Natural Enemies
+
+Dhelmise is an apex ambush predator of the deep ocean, capable of knocking out even a massive Wailord with a single thunderous swing of its rusted anchor to drain its vitality. It also clashes violently with rival ocean titans like Gyarados, Sharpedo, and Primarina over sunken reefs.

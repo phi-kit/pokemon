@@ -13,3 +13,13 @@ Breloom evolves from Shroomish once the timid mushroom Pokémon develops nimble 
 ### Evolutions
 
 Breloom does not evolve further, representing the fully matured form of its fungal fighting line. In combat, it darts around foes with light, rhythmic footwork while releasing clouds of debilitating spores from the seeds along its tail.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Breloom patrols dense woodland thickets alongside Heracross and Pinsir, sharing the rich sap-flowing trees while keeping mutual distance out of respect for one another's strength. Smaller forest dwellers like Nincada and Seedot benefit from Breloom driving larger marauders out of the grove.
+
+### Natural Enemies
+
+Swift aerial strikers like Swellow and Talonflame exploit Breloom's vulnerability from above, forcing the agile brawler to weave through tight branches where wings cannot spread. Territorial Zangoose and Primeape also clash fiercely with Breloom over prime berry groves.

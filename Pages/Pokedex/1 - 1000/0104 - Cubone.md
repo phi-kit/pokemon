@@ -13,3 +13,13 @@ Cubone is a first-stage solitary species with no known pre-evolution. Wearing th
 ### Evolutions
 
 When Cubone overcomes its grief and hardens its spirit through maturation, the skull fuses seamlessly to its head as it evolves into Marowak. In the Alola region, maturing under the moonlit night sky amid fierce Grass-type predators instead guides Cubone to evolve into the flame-wielding Alolan Marowak.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Solitary by nature, Cubone occasionally finds quiet comfort near Sandshrew, Kangaskhan, and Chansey in arid canyonlands, drawn to gentle neighbors that respect its mourning cries. Nocturnal Hoothoot sometimes perch near its rocky hollows without startling it.
+
+### Natural Enemies
+
+Cubone is famously hunted by Mandibuzz, Vullaby, and Fearow, which swoop down over desert badlands drawn by its echoing wails and bone club. Ground-raiding Ekans and packs of Houndour also stalk solitary Cubone across rocky scrub.

@@ -13,3 +13,13 @@ Volbeat has no pre-evolution and stands on its own as a nocturnal firefly Pokém
 ### Evolutions
 
 Volbeat does not evolve into any other species. Drawn irresistibly to the sweet aroma produced by Illumise, entire flocks gather at dusk to weave luminous dances above the water.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Volbeat gathers in dazzling swarms above tranquil ponds alongside Illumise, painting sweeping geometric constellations across the dusk sky as it follows the sweet fragrance Illumise releases. Peaceful Lotad and Surskit float beneath their aerial light shows, undisturbed by the gentle spectacle.
+
+### Natural Enemies
+
+Nocturnal hunters like Noctowl, Crobat, and Yanmega lock onto Volbeat's glowing tail from afar, swooping through the twilight swarms to pluck stragglers from the air. Hungry Kecleon clinging to lakeside branches also flick their long tongues at low-flying Volbeat.

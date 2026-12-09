@@ -13,3 +13,13 @@ Thievul evolves from Nickit once the young fox masters the art of covert foragin
 ### Evolutions
 
 Thievul is the final stage of its evolutionary line and does not evolve further. Its swiftness and deceptive charm mark the peak of its natural cunning.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Thievul operates along the same twilight hunting corridors as Zoroark and Honchkrow, occasionally scavenging the spoils left behind by their illusions and aerial raids. Clever Sneasel also cross paths with it peaceably along rocky slopes when prey is abundant.
+
+### Natural Enemies
+
+Boltund is Thievul's sworn natural enemy, capable of outrunning even the swiftest fox across open moorland to protect flocks and burrows. Territorial Liepard and Mightyena also drive Thievul off whenever it trespasses on their marked hunting trails.

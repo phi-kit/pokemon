@@ -13,3 +13,13 @@ Carvanha is the first stage of its evolutionary line and has no pre-evolution. S
 ### Evolutions
 
 With battle experience and physical growth, Carvanha evolves into Sharpedo, shedding its schooling dependency to become a solitary, jet-propelled predator of the open ocean.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carvanha rarely tolerates outsiders, yet its frenzied feeding schools inadvertently draw scavenging Wingull and Frillish that dart in to claim shredded scraps left drifting in the wake. In deep tropical rivers, cautious Basculin sometimes shadow the edge of a Carvanha shoal to avoid larger predators.
+
+### Natural Enemies
+
+Territorial Crawdaunt and Floatzel fiercely defend their river bends against invading Carvanha packs, knowing a single stray bite can summon dozens more. Overhead, bold Pelipper and Kilowattrel dive to snatch isolated Carvanha, which lose their ferocious courage the moment they are separated from the shoal.

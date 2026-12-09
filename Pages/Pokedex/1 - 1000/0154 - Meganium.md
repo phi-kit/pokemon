@@ -13,3 +13,13 @@ Meganium is the final stage of a line that begins with Chikorita and progresses 
 ### Evolutions
 
 Meganium is a fully evolved Pokémon and does not evolve any further. Its restorative aura and mastery over botanical vitality represent the pinnacle of its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Meganium's breath revives withered grasses and stunted saplings, making it a cherished keystone companion to Shaymin, Florges, and Comfey in lush botanical sanctuaries. Peaceful herds of Sawsbuck and Miltank routinely follow its migratory paths to graze on the vibrant flora springing up in its wake.
+
+### Natural Enemies
+
+Wildfires sparked by roaming Magmar and Houndoom threaten the verdant valleys Meganium works to nurture, prompting fierce defensive standoffs. It must also ward off swarms of Beedrill and Scolipede that descend to strip the blooming meadows it restores.

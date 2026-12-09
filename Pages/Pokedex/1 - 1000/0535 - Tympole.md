@@ -13,3 +13,13 @@ Tympole is the first stage of its evolutionary family and does not evolve from a
 ### Evolutions
 
 As Tympole matures and develops amphibious limbs, it evolves into Palpitoad. Its vocal sacs expand across its head, enabling it to generate tremors on land as well as ripples across the water.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Vibrating its cheeks to warn pond mates of approaching danger, Tympole shares calm marshes peacefully with Ducklett, Wooper, and Stunfisk. Its rhythmic warning hums help skittish Panpour and Poliwag dive to safety before predators strike.
+
+### Natural Enemies
+
+Tympole is relentlessly hunted in murky shallows by aggressive Basculin and snapping Sandile. Diving waterfowl like Tranquill and hungry Joltik along the reeds also force it to stay submerged among dense lily pads.

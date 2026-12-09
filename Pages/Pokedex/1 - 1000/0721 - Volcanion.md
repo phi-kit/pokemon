@@ -13,3 +13,13 @@ Volcanion is a Mythical Pokémon with no pre-evolutions. Shrouded in mist-veiled
 ### Evolutions
 
 Volcanion does not evolve into any other Pokémon. Its internal boiler-like organs already fuse fire and water into explosive blasts of scalding steam strong enough to flatten mountains.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dwelling within mist-shrouded volcanic peaks untouched by outsiders, Volcanion shares its steaming geothermal springs with Torkoal, Camerupt, Coalossal, and Heatran. Along cooler mountain basins fed by its runoff, Milotic and Politoed also thrive in the mineral-rich mist.
+
+### Natural Enemies
+
+Earth-shattering titans like Groudon, Tyranitar, and Garchomp clash violently with Volcanion whenever they disturb its secluded volcanic ranges. Storm-wielding Zapdos, Zekrom, and territorial Gyarados also contest the boiling lakes and thunderheads surrounding its lair.

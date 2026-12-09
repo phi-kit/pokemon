@@ -17,3 +17,13 @@ Maushold represents the final stage of its evolutionary line and is not known to
 ### Alternative Forms
 
 Maushold is observed in two natural group compositions: the widespread Family of Four, consisting of two larger mice and two little ones, and the notably rarer Family of Three, which includes only a single young member. Despite the difference in size, both forms display identical devotion and cooperative resourcefulness.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Maushold maintains sprawling multi-chambered nests that occasionally shelter wandering Pichu and Happiny during harsh Paldean rainstorms. Its industrious foraging habits also create a quiet coexistence with Greedent and Furret, as each family keeps to its own well-defined orchard lanes.
+
+### Natural Enemies
+
+When predators like Mabosstiff, Houndoom, or Honchkrow threaten its young, Maushold abandons all timidity and swarms them with relentless coordinated bites. It also fiercely expels Sableye and Sneasel caught trying to pilfer shiny trinkets from its nursery chambers.

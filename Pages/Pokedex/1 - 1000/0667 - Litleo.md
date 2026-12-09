@@ -13,3 +13,13 @@ Litleo is the first stage of its evolutionary line and has no pre-evolutions. As
 ### Evolutions
 
 Once Litleo matures enough to leave its pride, hunt independently, and prove its mettle in battle, it evolves into Pyroar. Its small tuft of burning fur blossoms into an imposing mane of living flame.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Young Litleo bask on sun-baked savanna rocks alongside Heliolisk and Torkoal, absorbing dry heat while practicing pounces in the dust. Scavenging Vullaby often trail its pride at a safe distance, cleaning up scraps left behind after a hunt.
+
+### Natural Enemies
+
+Solitary Litleo that venture too far from their pride are targeted by opportunistic hunters such as Houndoom, Mightyena, and Braviary. Territorial grazers like Bouffalant and Tauros also charge aggressively to drive curious cubs away from their calves.

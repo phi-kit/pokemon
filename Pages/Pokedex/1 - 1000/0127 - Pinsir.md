@@ -17,3 +17,13 @@ Pinsir has no natural evolutions. Mature individuals fiercely contest woodland s
 ### Alternative Forms
 
 When holding a Pinsirite and resonating with a trainer's Key Stone, Pinsir undergoes Mega Evolution into Mega Pinsir. Surging with pure exhilaration, it unfurls translucent wings that grant it sustained, high-speed flight while its elongated pincers tear through foes from above.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Deep within ancient oak groves, Pinsir rarely welcomes company, yet it tolerates quiet bark-dwellers like Ariados and Parasect around the lower roots of its sap-rich trees. Nocturnal Venomoth sometimes flutter safely through its canopy after Pinsir buries itself to sleep.
+
+### Natural Enemies
+
+Pinsir wages iconic, horn-clashing territorial wars against Heracross and Vikavolt over prime sap-oozing trees—and fiercely duels Scyther in sunlit clearings. Fire-breathing forest hunters like Charizard and swooping Pidgeot also pose grave danger to its exposed shell.

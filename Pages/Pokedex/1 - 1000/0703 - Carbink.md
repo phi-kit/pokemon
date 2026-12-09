@@ -13,3 +13,13 @@ Carbink does not evolve from any Pokémon. Born deep underground from immense he
 ### Evolutions
 
 Carbink has no standard evolution and remains in its crystalline form throughout its long life. However, ancient lore states that an extraordinary, spontaneous mutation can transform a Carbink into the Mythical Pokémon Diancie, though this miraculous event cannot be replicated through ordinary training.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slumbering for epochs inside deep subterranean veins, Carbink clusters loyally around Diancie, its revered crystalline sovereign. It also shares mineral-rich caverns peacefully with Gigalith, Shuckle, and Glimmora, which leave its sparkling body undisturbed.
+
+### Natural Enemies
+
+Sableye is Carbink's most notorious and relentless predator, stalking dark caves to pry loose and devour its shimmering gems. Tunneling Excadrill, Steelix, and hammer-wielding Tinkaton also shatter its quiet underground sanctuaries.

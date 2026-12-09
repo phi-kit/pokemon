@@ -13,3 +13,13 @@ Cofagrigus evolves from Unovan Yamask as the ancient spirit's power intensifies 
 ### Evolutions
 
 Cofagrigus does not evolve any further. Its gilded coffin form is the final, regal state of the Unovan Yamask lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Resting motionless in gold-veined vaults, Cofagrigus shares ancient sanctuaries peacefully with Golurk, Sigilyph, and Claydol, bound by a shared duty to guard forgotten kingdoms. Spectral peers like Chandelure and Dusknoir also drift through its halls without conflict.
+
+### Natural Enemies
+
+Cofagrigus mercilessly traps greedy intruders and gem-hunters like Sableye, Krookodile, and Liepard inside its gilded body if they mistake it for treasure. Bold scavengers such as Mandibuzz and Zoroark also learn to steer clear of its cursed chambers.

@@ -13,3 +13,13 @@ Cloyster evolves from Shellder upon exposure to a Water Stone, reinforcing its a
 ### Evolutions
 
 Cloyster is the final stage of its evolutionary line and has no further evolutions. Mature individuals propel themselves by swallowing seawater and blasting it rearward while launching razor-sharp shell spikes at attackers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Anchored along frigid coastal reefs and rocky shoals, Cloyster shares deep marine shelves with Dewgong, Lapras, and Starmie, deterring raiders with its impenetrable spiked armor. Tiny reef-dwellers like Finneon and Corsola often hide within the shadow of its outer shell.
+
+### Natural Enemies
+
+Cloyster faces relentless pressure from crushing oceanic rivals like Kingler, Poliwrath, and Gyarados that attempt to pry its valves apart. Electric deep-sea hunters such as Lanturn and fiery coastal predators like Charizard also threaten its icy shell.

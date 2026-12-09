@@ -13,3 +13,13 @@ Serperior is the final form of Snivy, evolving directly from Servine after exten
 ### Evolutions
 
 Serperior does not evolve any further. Having reached the pinnacle of its lineage, it reserves its full strength only for opponents worthy of its royal stature.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Serperior holds a regal respect for proud, noble forest guardians such as Virizion and Sawsbuck, peacefully sharing ancient woodland borders with them. In sun-drenched glades, it also permits serene Pokémon like Lilligant and Leavanny to flourish undisturbed beneath its watchful gaze.
+
+### Natural Enemies
+
+Serperior reserves its full wrath for fierce, uncompromising rivals like Haxorus and Braviary, who refuse to yield to its intimidating glare. It also fiercely drives off destructive invaders such as Scolipede and Hydreigon whenever they threaten the serenity of its domain.

@@ -13,3 +13,13 @@ Mienshao evolves from Mienfoo once the martial artist achieves supreme focus and
 ### Evolutions
 
 Mienshao does not evolve any further. Its graceful, whip-like martial mastery represents the pinnacle of its fighting lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flowing through combat with whip-like arm fur, Mienshao shares deep martial reverence with Lucario, Gallade, Sawk, Throh, and Samurott. Quiet, perceptive forest guardians like Zoroark and Virizion also respect its serene discipline.
+
+### Natural Enemies
+
+Mienshao ruthlessly dismantles chaotic ambush predators and bullies like Scrafty, Liepard, and Bisharp whenever they prey on mountain trails. Ferocious dragons such as Druddigon and Hydreigon also test the limits of its lightning-fast strikes.

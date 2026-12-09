@@ -13,3 +13,13 @@ Magmortar evolves from Magmar—which itself matures from the baby Pokémon Magb
 ### Evolutions
 
 Magmortar does not evolve further, standing as the incandescent pinnacle of the Magby line. Making its home inside volcanic craters, its mature body glows pale white whenever it unleashes its full thermal fury.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dwelling near glowing volcanic craters where its arm cannons stay searing hot, Magmortar coexists comfortably with heat-loving Torkoal, Camerupt, and Coalossal across smoking basalt ridges.
+
+### Natural Enemies
+
+Magmortar wages relentless territorial battles against Heatran for dominion over deep volcanic calderas, and clashes fiercely with its stormy counterpart Electivire. Blizzard-summoning Abomasnow also draw its fiery wrath along mountain borders.

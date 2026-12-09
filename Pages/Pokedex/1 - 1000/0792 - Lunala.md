@@ -17,3 +17,13 @@ Lunala is the final stage of its cosmic evolutionary line and does not evolve fu
 ### Alternative Forms
 
 When channeling its deepest lunar power, Lunala enters its Full Moon phase, unveiling a glowing third eye as its wings shimmer like a midnight nebula. Its radiant light can also be absorbed by Necrozma via the N-Lunarizer to form Dawn Wings Necrozma.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered as the emissary of the moon, Lunala glides silently alongside Alola's guardians Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini, weaving moonlight across the islands. Lunar and nocturnal beings such as Cresselia, Umbreon, and Clefable draw tranquil strength from its starry wings.
+
+### Natural Enemies
+
+Lunala is locked in an ancient, desperate conflict with Necrozma, which stalks it across dimensions to devour its lunar radiance. It also battles invasive Ultra Beasts like Nihilego, Pheromosa, and Guzzlord whenever their rifts fracture the night sky.

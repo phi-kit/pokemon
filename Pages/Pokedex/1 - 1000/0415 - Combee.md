@@ -13,3 +13,13 @@ Combee is the first stage of its evolutionary line and has no pre-evolution. Fro
 ### Evolutions
 
 Only female Combee—distinguishable by the red triangular mark on their lower face—are capable of evolving, maturing into the regal Vespiquen. Male Combee never evolve and instead dedicate their entire lives to gathering sweet floral honey for their queen.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tirelessly gathering sweet floral nectar from dawn until dusk, Combee maintains vital pollination partnerships with Cherubi, Sunflora, and Flabébé across sunlit meadows. At night, hundreds link together into living walls to keep their shared hive warm.
+
+### Natural Enemies
+
+Nocturnal Mothim slip into Combee nests to pilfer hard-won honey, while greedy Teddiursa and Ursaring smash apart their hives outright. Horned Heracross also wrestle Combee swarms away from the sweetest tree-sap flows.

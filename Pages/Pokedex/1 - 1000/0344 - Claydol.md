@@ -13,3 +13,13 @@ Claydol evolves from Baltoy, growing into a larger, mystically animated clay fig
 ### Evolutions
 
 Claydol is the final stage of its evolutionary line and does not evolve further. Floating silently through desert skies, it keeps a vigilant watch in every direction with the ring of eyes encircling its head.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Claydol patrols forgotten desert temples in solemn partnership with Sigilyph and Golurk, hovering silently to keep trespassers away from ancient murals and sacred chambers. Reclusive Lunatone and Solrock orbiting nearby desert craters also share its timeless, stoic vigilance.
+
+### Natural Enemies
+
+Relentless desert tyrants like Krookodile and Tyranitar smash straight through the ruined monoliths Claydol guards, sparking devastating psychic and earthen clashes. Cunning Sableye and Banette drawn to ancient artifacts also ambush Claydol from the shadows of collapsed columns.

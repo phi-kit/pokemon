@@ -17,3 +17,13 @@ Eiscue does not evolve further. Rather than changing permanently through evoluti
 ### Alternative Forms
 
 Eiscue shifts between two forms depending on the condition of its icy helm. Normally it wears a solid block of ice around its head in its Ice Face form, which absorbs a single physical impact before shattering to reveal its startled, agile Noice Face form underneath. Whenever falling snow or hail chills the air, Eiscue rapidly freezes a fresh block of ice around its head to restore its Ice Face.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Eiscue drifts cheerfully on frigid floes alongside Spheal, Piplup, and Delibird, sharing fishing holes and bobbing together in icy currents. Tap-dancing Mr. Rime also greet it warmly whenever it washes ashore on snowy beaches.
+
+### Natural Enemies
+
+Apex polar predators like Beartic, Walrein, and Sharpedo relentlessly hunt Eiscue in open water, shattering its protective ice-cube head with heavy blows. Sneaky Weavile also ambush it on coastal ice shelves.

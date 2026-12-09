@@ -13,3 +13,13 @@ Jangmo-o is the earliest stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 Through relentless training in harsh mountain gorges, Jangmo-o evolves into Hakamo-o, standing upright to fight with armored fists. Once Hakamo-o masters its martial discipline and sheds its old scales for gleaming golden plates, it evolves into Kommo-o.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Jangmo-o trains relentlessly in rocky canyons alongside disciplined sparring partners like Riolu, Machop, and Kubfu, clanging its head scale against stones to announce honorable challenges. Hardy canyon dwellers such as Trapinch and Aron share its arid cliffs without hostility.
+
+### Natural Enemies
+
+Jangmo-o's bold refusal to turn its back on any foe draws it into fierce scrapes with canyon predators like Gabite, Lycanroc, and Krokorok. Agile fairy-folk such as Ribombee and Cutiefly also frustrate the young dragon, darting effortlessly around its rigid charges.

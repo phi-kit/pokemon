@@ -13,3 +13,13 @@ Grovyle evolves from Treecko once the young gecko Pokémon develops sufficient a
 ### Evolutions
 
 As Grovyle hones its speed and masters the rhythm of the forest, it eventually evolves into Sceptile. This final transformation replaces its slender leaf blades with razor-sharp forearm leaves and nutrient-rich yellow seeds along its back.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As a swift canopy guardian, Grovyle forms loose mutualisms with Tropius and Swablu, patrolling the same dense jungle crowns where their nests and fruit groves overlap. Its silent leaps from branch to branch also flush out pests that would otherwise strip the foliage tended by Leavanny.
+
+### Natural Enemies
+
+Swellow and Scyther fiercely contest the mid-canopy hunting lanes, clashing with Grovyle in blinding bursts of feathers and leaf blades. Territorial Seviper also coil in the thick undergrowth below, waiting to ambush any Grovyle that drops too close to the jungle floor.

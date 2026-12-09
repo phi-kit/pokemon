@@ -13,3 +13,13 @@ Mabosstiff evolves from Maschiff once the young hound grows into a commanding, w
 ### Evolutions
 
 Mabosstiff is the final stage of its evolutionary line and is not known to evolve further. It reserves its full, devastating charge for moments when its pack or loved ones are threatened.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mabosstiff is deeply affectionate toward gentle neighbors like Dachsbun, Audino, and Deerling, often escorting young or injured Pokémon safely back to sheltered groves. It also maintains a dignified mutual respect with Arcanine and Stoutland along rural borders.
+
+### Natural Enemies
+
+When interlopers threaten those under its care, Mabosstiff erupts with terrifying ferocity, driving off Houndoom, Krookodile, and Honchkrow with crushing jaws. It also clashes regularly with Zoroark and Weavile that attempt to slip past its watchful patrols.

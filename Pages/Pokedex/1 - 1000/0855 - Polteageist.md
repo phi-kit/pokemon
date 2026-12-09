@@ -17,3 +17,13 @@ Polteageist is the final form of its evolutionary line and does not evolve furth
 ### Alternative Forms
 
 Like its pre-evolution, Polteageist occurs in two forms depending on its vessel's provenance: the widespread Phony Form, housed in a replica pot, and the prized Antique Form, which resides in a genuine vintage teapot marked with a hidden stamp on its underside.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Polteageist forms charming, eerie partnerships with Alcremie and Indeedee in quiet woodland glades and abandoned parlors, hosting hushed twilight gatherings. Fellow spectral furnishings like Chandelure also share its shadowy halls in tranquil harmony.
+
+### Natural Enemies
+
+Mischievous Impidimp and Thievul delight in tipping over Polteageist's prized teapots to scatter its dark brew. Powerful shadow-stalking prowlers like Grimmsnarl and Houndoom also drive it from ruined estates.

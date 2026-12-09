@@ -13,3 +13,13 @@ Chimecho evolves from Chingling once the tiny bell Pokémon forms a deep bond of
 ### Evolutions
 
 Chimecho is the final stage of its evolutionary line and does not evolve further. Riding warm seasonal breezes across hillsides, it resonates with seven distinct chimes to communicate with distant companions or drive away foes with ultrasonic waves.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Chimecho rides gentle alpine breezes alongside Altaria, Meditite, and Swablu, ringing seven distinct musical notes that soothe agitated wildlife across misty mountain shrines. Peaceful Gardevoir and Jigglypuff often linger near its favorite wind-swept eaves to listen to its pure chimes.
+
+### Natural Enemies
+
+Rowdy nocturnal tricksters like Sableye, Murkrow, and Banette despise Chimecho's harmonious melodies, ambushing the delicate wind spirit to silence its echoing calls. Violent gale-bringers like Shiftry and Salamence also scatter Chimecho from its favored ridge perches.

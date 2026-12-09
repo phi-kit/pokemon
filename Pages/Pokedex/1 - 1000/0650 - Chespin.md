@@ -13,3 +13,13 @@ Chespin is the initial stage of its evolutionary line and has no pre-evolutions.
 ### Evolutions
 
 As Chespin matures through training and real-world battles, its sturdy shell thickens and wraps around its torso to become Quilladin. With further growth and combat mastery, Quilladin ultimately evolves into the armored protector Chesnaught.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+In temperate Kalosian woodlands, Chespin frequently forages for fallen nuts and berries alongside Skwovet and Pachirisu, trading alarm chirps whenever shadows pass overhead. It also thrives beneath the protective canopy tended by Trevenant, which shields its earthen burrows from harsh weather.
+
+### Natural Enemies
+
+Swift aerial hunters such as Talonflame and Corviknight regularly stoop on unwary Chespin wandering too far from the underbrush. On the forest floor, Houndoom and Scyther routinely drive it from prime berry thickets and threaten its stout head quills.

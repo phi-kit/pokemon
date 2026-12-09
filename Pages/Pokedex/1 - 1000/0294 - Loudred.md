@@ -13,3 +13,13 @@ Loudred evolves from Whismur once the timid creature learns to harness its voice
 ### Evolutions
 
 Through continued growth and vocal mastery, Loudred evolves into Exploud. Its body develops rows of acoustic tubes that let it project deafening roars audible from miles away.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Loudred stakes out echoing canyon ledges where Noibat and Chatot occasionally gather to mimic its booming cadence across the cliffs. In subterranean caverns, its rhythmic stomping sometimes dislodges loose ore chunks that grateful Aron scavenge from the rubble.
+
+### Natural Enemies
+
+Heavyweight cave dwellers like Hariyama and Graveler despise Loudred's deafening bellows, charging straight through the shockwaves to silence the noisy intruder. Territorial Golbat colonies also swarm Loudred when its shouting disrupts their daytime roosts.

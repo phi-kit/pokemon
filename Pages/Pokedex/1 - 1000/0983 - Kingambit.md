@@ -13,3 +13,13 @@ Kingambit evolves from Bisharp, which itself evolves from Pawniard. Only an exce
 ### Evolutions
 
 Kingambit is the final stage of the Pawniard evolutionary line and does not evolve further. Though it commands vast armies of Pawniard and Bisharp with unchallenged authority, it relies on overwhelming brute force rather than intricate tactics when stepping onto the battlefield itself.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ruling vast armored legions with iron authority, Kingambit commands grudging respect from disciplined warrior species like Aegislash, Falinks, and Escavalier. It occasionally shares desolate bamboo groves and rocky battlefields in tense neutrality with Ceruledge and Scizor.
+
+### Natural Enemies
+
+Kingambit wages relentless turf wars against Tinkaton, whose giant hammer threatens to shatter its prized steel crest, as well as against rival commanders like Gallade, Lucario, and Corviknight. It also crushes unruly challengers such as Tyranitar and Hydreigon that refuse to bow.

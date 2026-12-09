@@ -13,3 +13,13 @@ Drifblim evolves from Drifloon once the ghostly balloon accumulates enough spiri
 ### Evolutions
 
 Drifblim does not evolve further, serving as the fully formed stage of its spectral family. Its buoyant, gas-filled body wanders wherever the upper winds carry it, vanishing abruptly if noticed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Floating silently in dusk-lit clusters across mountain valleys, Drifblim drifts peacefully alongside Mismagius and Chandelure, riding the same cool thermal updrafts. Playful Gengar occasionally hitch rides in its shadow before vanishing into the mist.
+
+### Natural Enemies
+
+Territorial Honchkrow flocks tear fiercely through drifting Drifblim herds that cross their nocturnal flight paths. Solemn Dusclops and Dusknoir also clash with Drifblim over the wandering souls that linger along mountain passes.

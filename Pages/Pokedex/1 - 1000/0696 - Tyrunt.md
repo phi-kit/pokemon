@@ -13,3 +13,13 @@ Tyrunt is the first stage of its prehistoric evolutionary line and has no pre-ev
 ### Evolutions
 
 When a Tyrunt matures and proves its fierce dominance under the light of daytime, it evolves into Tyrantrum. The warm sun awakens its regal crest and colossal, bone-crushing jaws.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Restored to modern wildernesses, boisterous Tyrunt shares rugged badlands with Cranidos, Shieldon, and Tropius, roughhousing with sturdy neighbors that can withstand its playful jaw snaps. Scavenging Archen also trail behind it to snatch insects stirred up by its heavy footfalls.
+
+### Natural Enemies
+
+Tyrunt instinctively stalks gentle cold-weather grazers like Amaura and Snover whenever their ranges meet. Larger territorial bruisers such as Krookodile, Machoke, and Aggron quickly put an end to its reckless tantrums.

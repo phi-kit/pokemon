@@ -13,3 +13,13 @@ Toedscool begins its own distinct fungal evolutionary line, with no known pre-ev
 ### Evolutions
 
 As Toedscool matures and settles into damp, shaded woodland colonies, it evolves into Toedscruel. Its slender running stalks thicken into ten sprawling mycelial tendrils capable of sapping nutrients from surrounding trees.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Toedscool darts rapidly across damp forest floors alongside Morelull, Foongus, and Paras, thriving amid fallen leaves and mossy roots where moisture lingers. Its swift, skittering flight also alerts timid woodland dwellers like Petilil when larger predators approach.
+
+### Natural Enemies
+
+Because Toedscool's chewy, flavorful body flaps are considered a rare woodland delicacy, predators such as Greedent, Shinx, and Murkrow relentlessly chase it through the undergrowth. It also flees from Lechonk and Oinkologne rooting eagerly around the damp logs where it hides.

@@ -13,3 +13,13 @@ Fletchinder evolves from Fletchling when the little robin's inner heat ignites, 
 ### Evolutions
 
 Through high-speed dives and fierce aerial battles that stoke its internal flame sac to peak temperature, Fletchinder evolves into Talonflame. Its wings lengthen dramatically, enabling scorching, breakneck swoops across the sky.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fletchinder circles dry scrubland above Pyroar prides and Torkoal colonies, riding rising thermal currents and picking off prey flushed from the grass. It also shares sunlit cliff ledges with Slugma and Salandit without disturbing their basking sites.
+
+### Natural Enemies
+
+Fletchinder's habit of scorching tall grass to flush out Scatterbug and Caterpie draws the wrath of woodland guardians like Trevenant. Rival aerial predators such as Staraptor, Swellow, and Kilowattrel also harry it mercilessly over open plains.

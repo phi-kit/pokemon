@@ -13,3 +13,13 @@ Frillish is the base stage of its evolutionary line and has no pre-evolution. Dr
 ### Evolutions
 
 Through deep-sea growth and spectral maturation, Frillish evolves into Jellicent. Its crown and flowing mantle expand into a regal, ghostly silhouette that commands the dark abyssal currents.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting silently through dark coastal depths, Frillish shares cold, shadowy currents with Tentacool, Inkay, and Skrelp without competing for the same prey. Ghostly sea mist draws occasional Litwick along foggy harbor cliffs.
+
+### Natural Enemies
+
+Frillish clashes with vigilant coastal protectors like Alomomola, Dewott, and Tirtouga that rescue prey from its paralyzing veils. Aggressive ocean hunters such as Carvanha and Eelektrik also tear through its shadowy hunting grounds.

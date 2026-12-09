@@ -13,3 +13,13 @@ Mantine evolves from the juvenile Pokémon Mantyke through natural growth and ba
 ### Evolutions
 
 Mantine is a fully evolved Pokémon and does not evolve further. Gracefully leaping clear of ocean swells, it can glide for hundreds of feet above the waves when it builds enough speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mantine glides majestically through open ocean swells with Remoraid attached beneath its sweeping pectoral fins, forming a classic mutualistic partnership that keeps Mantine clean while offering Remoraid protection and leftover scraps. It also migrates peacefully alongside Wailord, Lapras, and Wingull across sunlit seas.
+
+### Natural Enemies
+
+When Mantine leaps gracefully above the waves, opportunistic Kilowattrel and Zapdos-charged storm fronts pose a serious hazard to its broad, exposed wings. Beneath the surface, hungry Sharpedo and Gyarados occasionally test its tranquil pods, though Mantine's speed usually carries it clear.

@@ -13,3 +13,13 @@ Ducklett is the base stage of its evolutionary family and does not evolve from a
 ### Evolutions
 
 As Ducklett grows graceful and builds endurance in its wings, it evolves into Swanna. Its downy blue feathers give way to gleaming white plumage built for soaring thousands of miles without rest.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+More agile underwater than in the sky, Ducklett paddles cheerfully alongside Panpour, Tympole, and Oshawott in reed-lined marshes and calm lakes. Protective Alomomola and Lapras often shelter migrating flocks when they rest near coastal bays.
+
+### Natural Enemies
+
+Ducklett is frequently ambushed beneath the ripples by snapping Basculin and lurking Sandile. Overhead, sharp-eyed raptors like Rufflet and Vullaby force it to dive instantly beneath the water's surface.

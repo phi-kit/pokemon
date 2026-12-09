@@ -13,3 +13,13 @@ Aipom is a base-stage Pokémon with no pre-evolution. Living high in forest cano
 ### Evolutions
 
 When Aipom masters the move Double Hit and continues to gain battle experience, it evolves into Ambipom. Its single tail splits into two nimble, hand-like appendages capable of peeling nuts and delivering rapid strikes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mischievous Aipom swings through fruit-laden canopies alongside Mankey, Passimian, and Emolga, trading berries and staging exuberant acrobatic chases from bough to bough. It also shares high orchard branches with Pachirisu, using its agile tail to pluck fruit just out of its neighbor's reach.
+
+### Natural Enemies
+
+Aipom's relentless pilfering of nests and fruit stores provokes fierce retaliation from Beedrill, Ursaring, and Fearow. On the forest floor, prowling Sneasel and Arbok ambush it whenever it drops from the treetops to gather fallen nuts.

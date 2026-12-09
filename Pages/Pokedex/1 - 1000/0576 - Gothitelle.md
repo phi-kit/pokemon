@@ -13,3 +13,13 @@ Gothitelle is the final form of Gothita, evolving from Gothorita after mastering
 ### Evolutions
 
 Gothitelle does not evolve any further. Its reality-bending psychic reach marks the transcendent pinnacle of its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Capable of reading distant fates in the movement of stars, Gothitelle shares solemn, telepathic kinship with Gardevoir, Musharna, and Beheeyem. Gentle lunar beings like Cresselia also drift calmly through the quiet valleys it inhabits.
+
+### Natural Enemies
+
+Gothitelle maintains a quiet, enduring ecological rivalry with its psychic counterpart Reuniclus over ley-line sanctuaries. It also fiercely opposes chaotic dark forces like Hydreigon, Zoroark, and Spiritomb, whose destructive futures cast shadows over its visions.

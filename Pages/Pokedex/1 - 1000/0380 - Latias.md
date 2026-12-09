@@ -17,3 +17,13 @@ Latias does not evolve into any other Pokémon. Gentle and protective by nature,
 ### Alternative Forms
 
 When holding a Latiasite and resonating with a Trainer's Key Stone, Latias undergoes Mega Evolution into Mega Latias. Its sleek body elongates into a violet, jet-like silhouette with swept-back wings and glowing golden eyes, granting it extraordinary aerial agility and speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Latias shares an inseparable, telepathic bond with her elder counterpart Latios, soaring together through coastal cloud banks and refracting light off their glass-like down to watch over peaceful havens. Gentle guardians like Altaria, Gardevoir, and Milotic sense her compassionate heart and welcome her fleeting visits.
+
+### Natural Enemies
+
+Aggressive aerial tyrants like Salamence and Hydreigon pose a grave danger whenever Latias drops her invisible cloak to aid an injured wild Pokémon. Shadowy predators like Weavile, Gengar, and Absol's darker mountain rivals such as Honchkrow also try to corner her if she is separated from Latios.

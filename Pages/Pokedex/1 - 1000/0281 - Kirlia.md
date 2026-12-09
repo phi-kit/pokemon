@@ -13,3 +13,13 @@ Kirlia evolves from Ralts as its empathic horns sharpen and its psychic powers b
 ### Evolutions
 
 Kirlia can follow two distinct evolutionary paths. Through steady growth and deepening psychic mastery, any Kirlia can evolve into Gardevoir; alternatively, when a male Kirlia is exposed to the radiant energy of a Dawn Stone, it evolves into the blade-armed protector Gallade.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kirlia dances in sunlit meadows alongside Bellossom and Lilligant, its graceful twirls heightened by the serene, uplifting atmosphere those floral companions create. Cheerful flocks of Swablu often gather on nearby branches, drawn by the gentle psychic ripples of its performances.
+
+### Natural Enemies
+
+Envious Banette and creeping Duskull sour the tranquil glades Kirlia favors, feeding on sorrow and forcing Kirlia to flee before its mood darkens. Aggressive Absol—though rarely malicious—sometimes cross its path before disasters, sending Kirlia retreating in alarm at the sudden spike of dread.

@@ -13,3 +13,13 @@ Dreepy is the earliest stage of its evolutionary line and has no pre-evolutions.
 ### Evolutions
 
 As Dreepy grows stronger through ghostly skirmishes, it evolves into Drakloak, which lovingly carries a young Dreepy atop its head. Once Drakloak's maternal care and spectral speed reach their zenith, it evolves into Dragapult.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Reborn from ancient coastal spirits, tiny Dreepy drifts near gentle, protective neighbors like Phantump, Mimikyu, and Dratini, seeking company so it does not feel helpless alone. Quiet Snom also allow it to hover peacefully over their snowy slopes.
+
+### Natural Enemies
+
+Fragile on its own, Dreepy is constantly threatened by swift predators like Weavile, Corvisquire, and Bisharp whenever it strays from its elders. Mischievous Gengar also delight in chasing lone Dreepy through misty wetlands.

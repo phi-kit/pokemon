@@ -17,3 +17,13 @@ Absol does not evolve further. Long misunderstood by superstitious townsfolk who
 ### Alternative Forms
 
 When holding an Absolite and synchronizing with a Trainer's Key Stone, Absol can Mega Evolve into Mega Absol. Surging dark energy causes the white fur on its back to stand on end like shimmering angel wings—though incapable of true flight, its aura radiates with intimidating intensity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Though widely misunderstood for appearing before natural calamities, Absol shares a deep, silent understanding with perceptive guardians like Gardevoir, Lucario, and Ninetales, which recognize its true intent as a selfless warner of danger. Calm Altaria soaring above mountain passes also heed its solemn cries before avalanches strike.
+
+### Natural Enemies
+
+Fearful, territorial packs of Mightyena and stubborn brawlers like Hariyama often blame Absol for the very disasters it arrives to foretell, driving the solitary sentinel back into the high peaks. Fierce apex predators like Salamence and Scizor also clash sharply with Absol along jagged alpine ridges.

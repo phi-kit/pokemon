@@ -13,3 +13,13 @@ Virizion is a Legendary Pokémon that does not evolve from any other species. Sw
 ### Evolutions
 
 Virizion does not evolve into any other Pokémon. Its graceful, blade-swift physique represents its eternal Legendary state.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swift as a woodland gale, Virizion patrols ancient forests in complete harmony with its sworn allies Cobalion, Terrakion, and Keldeo. Woodland guardians and spirits like Sawsbuck, Lilligant, Serperior, and Landorus also share its devotion to thriving green sanctuaries.
+
+### Natural Enemies
+
+Virizion intercepts any threat to the forest floor, clashing fiercely with frozen apex foes like Kyurem, rampaging Hydreigon, and storm-bringing Tornadus and Thundurus. Destructive woodland invaders such as Scolipede and Garbodor also face its sweeping leaf-blades.

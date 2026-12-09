@@ -17,3 +17,13 @@ As Flabébé draws out more of its chosen blossom's hidden energy and grows stro
 ### Alternative Forms
 
 Flabébé is found in five distinct flower varieties—Red Flower, Yellow Flower, Orange Flower, Blue Flower, and White Flower—determined by the hue of the blossom it claims upon birth. Once Flabébé bonds with a flower of a particular color, it treasures that bloom and carries that same floral shade throughout its life and subsequent evolutions.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flabébé forms an intimate, lifelong bond with flowering meadows tended by Comfey, Ribombee, and Vivillon, drawing subtle vitality from the blossoms it carries. It also shelters safely beside grazing Skiddo and Bellossom, which avoid trampling its chosen blooms.
+
+### Natural Enemies
+
+Toxic urban and marshland wanderers like Skuntank, Grimer, and Koffing wilt the delicate flowers Flabébé depends on for survival. Hungry grazers and shearers such as Durant, Pinsir, and Fletchling also force it to flee whenever its blossom is threatened.

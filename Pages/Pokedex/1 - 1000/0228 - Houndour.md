@@ -13,3 +13,13 @@ Houndour is a base-stage Pokémon with no pre-evolution. Hunting in tightly coor
 ### Evolutions
 
 As Houndour matures and gains battle experience, it evolves into Houndoom. Its skeletal bands expand into curved horns and an arrow-tipped tail, and the flames it exhales become laced with lingering toxins.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Houndour hunts across twilight hills in tight-knit packs, occasionally tolerating Murkrow overhead whose sharp eyes spot stray prey in exchange for scavenged scraps. In dry volcanic foothills, it shares a wary neutrality with Growlithe and Poochyena when game is plentiful.
+
+### Natural Enemies
+
+Houndour packs relentlessly harry Mareep, Stantler, and Sentret along pasture borders, coordinating their flanking maneuvers with eerie barks. Territorial Mightyena, Lycanroc, and Ursaring fiercely contest its hunting grounds, sparking loud nocturnal skirmishes.

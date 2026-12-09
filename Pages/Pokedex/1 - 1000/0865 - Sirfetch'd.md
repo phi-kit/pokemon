@@ -13,3 +13,13 @@ Sirfetch'd evolves from Galarian Farfetch'd only after the determined bird lands
 ### Evolutions
 
 Sirfetch'd is fully evolved and does not evolve further. Only the most disciplined warriors ever achieve this chivalrous form, fighting honorably until their cherished leek withers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sirfetch'd shares a chivalrous bond with honorable warriors like Gallade and Lucario, sparring across sunlit meadows to keep their blades and shields sharp. Stalwart Aegislash also stand alongside it when defending ancient highland sanctuaries.
+
+### Natural Enemies
+
+Escavalier is Sirfetch'd's storied rival, with the two armored knights meeting in dramatic jousting duels across Galar's fields. Dishonorable ambushers like Thievul and Grimmsnarl also earn the immediate point of its leek lance.

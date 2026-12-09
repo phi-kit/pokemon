@@ -13,3 +13,13 @@ Golisopod evolves from Wimpod, undergoing a dramatic transformation from skittis
 ### Evolutions
 
 Golisopod is the final stage of its evolutionary line and does not evolve further. It meditates silently in sunken shipwrecks and abyssal caves, sharpening its six razor-edged claws.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Golisopod patrols deep rocky trenches and sunken wrecks in solemn solitude, maintaining a grudging mutual respect with disciplined oceanic hunters like Kingdra and Dragalge. Smaller reef cleaners such as Chinchou and Relicanth swim undisturbed in its shadow, as Golisopod disdains weak quarry.
+
+### Natural Enemies
+
+Golisopod engages in legendary, fiercely contested duels with Grapploct along rocky shorelines and shallow reefs, fighting until one withdraws to deeper waters. It also clashes brutally with apex marine bullies like Sharpedo, Gyarados, and Bruxish over prime coastal hunting ledges.

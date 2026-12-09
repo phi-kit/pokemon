@@ -13,3 +13,13 @@ Iron Moth has no known pre-evolutions. Observed hovering silently in Area Zero, 
 ### Evolutions
 
 Iron Moth is not known to evolve into any other Pokémon. Whether it is a scout craft from an unknown era or a synthetic organism, its radiant, heat-channeling frame does not evolve.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hovering like a silent sentinel above the glowing crystals of Area Zero, Iron Moth patrols in synchronized formation with Iron Jugulis and Iron Valiant, tracking thermal signatures across the chasm. Its detached, radiant glow also fascinates hovering Glimmora.
+
+### Natural Enemies
+
+Iron Moth unleashes searing, pinpoint thermal beams against its ancient mirror Slither Wing, as well as Brute Bonnet and Walking Wake whenever their primal territories expand. It also scorches curious Volcarona and Talonflame that approach its orbiting wings.

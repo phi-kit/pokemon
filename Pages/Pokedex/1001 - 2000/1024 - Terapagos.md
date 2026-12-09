@@ -17,3 +17,13 @@ Terapagos is not known to evolve into any other Pokémon. Instead of evolving, i
 ### Alternative Forms
 
 Terapagos manifests across three remarkable forms: its compact, turtle-like Normal Form used to conserve energy; its battle-ready Terastal Form, in which a gleaming, faceted shell of elemental Tera Crystals shields its body; and its transcendent Stellar Form, awakened through full Terastallization as it floats atop a radiant, globe-like prism brimming with all-encompassing Terastal energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slumbering for millennia within the radiant Underdepths of Area Zero, Terapagos is the crystalline heart of the Terastal phenomenon, nurturing Glimmora, Glimmet, and Carbink with its shimmering energy. Its ancient presence also draws Koraidon, Miraidon, and wandering Paradox Pokémon toward the crater's luminous core.
+
+### Natural Enemies
+
+When reckless intruders or ruinous forces—such as the Treasures of Ruin like Chi-Yu and Chien-Pao, or rampaging Roaring Moon and Iron Valiant—threaten the balance of its subterranean crystal sanctuary, Terapagos shifts into its dazzling Stellar form to seal the disturbance away.

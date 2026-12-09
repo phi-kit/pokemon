@@ -17,3 +17,13 @@ Toxtricity is fully evolved and does not evolve further. Its mastery of toxic re
 ### Alternative Forms
 
 Toxtricity naturally manifests in two distinct forms determined by its disposition upon evolving from Toxel: the yellow-crested Amped Form, which strums six chest protrusions like an electric guitar with fiery aggression, and the blue-crested Low Key Form, which plucks four protrusions like a bass guitar with cool detachment. Additionally, both forms can Gigantamax in Galar into Gigantamax Toxtricity, a quadrupedal titan that conducts colossal bolts of toxic lightning through an immense guitar-shaped surge of energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Toxtricity shares polluted waterways and rocky wasteland hollows with Garbodor and Muk, peacefully drinking the same stagnant pools that sustain them. Boisterous Loudred and Exploud also occasionally trade resonant rumbles with it across echoing canyons.
+
+### Natural Enemies
+
+Belligerent by nature, Toxtricity clashes constantly with loud territorial rivals like Obstagoon and Rillaboom, as well as silence-loving Hatterene that detest its discordant strumming. Ground-shaking predators like Seismitoad and Hippowdon also punish its reckless static surges.

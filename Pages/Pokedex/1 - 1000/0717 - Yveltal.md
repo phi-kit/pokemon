@@ -13,3 +13,13 @@ Yveltal is a Legendary Pokémon with no pre-evolutions. Revered and feared in Ka
 ### Evolutions
 
 Yveltal does not evolve into any other species. When its own life cycle nears its close, it spreads its wings and tail feathers wide to absorb the life force of its surroundings before sealing itself back into a cocoon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wherever Yveltal spreads its crimson wings in quiet menace, grim scavengers and shadow-dwellers such as Mandibuzz, Honchkrow, and Spiritomb gather at the distant fringes of its desolate wake. Darkrai and Guzzlord also resonate dimly with the heavy stillness left behind when life energy fades.
+
+### Natural Enemies
+
+Yveltal is locked in an age-old cosmic counterbalance with Xerneas, whose surge of life resists its consuming darkness. Zygarde vigilantly rises from the depths to suppress Yveltal whenever its destruction threatens to unravel the entire ecosystem, while guardians like Lugia and Rayquaza repel its intrusion.

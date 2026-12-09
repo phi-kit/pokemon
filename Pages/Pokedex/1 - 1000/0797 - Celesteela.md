@@ -13,3 +13,13 @@ Celesteela has no pre-evolutions. Classified as Ultra Beast UB-04 Blaster, this 
 ### Evolutions
 
 Celesteela does not evolve. Huge reserves of flammable gas course through its metallic frame, erupting from its twin thruster arms to launch it across the stratosphere.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Towering like an organic spacecraft in Ultra Crater, Celesteela coexists quietly with lofty, sky-bound Pokémon such as Skarmory, Corviknight, and Tropius that share its calm altitude. Fellow Ultra Beasts like Kartana and Stakataka also inhabit overlapping rifts without provoking its thrusters.
+
+### Natural Enemies
+
+Celesteela's scorching rocket launches ignite forests and canyons, bringing it into direct conflict with Tapu Bulu, Tapu Fini, and Silvally to prevent widespread wildfires. High-altitude guardians like Rayquaza also intercept it whenever its ascent breaches the upper ozone layer.

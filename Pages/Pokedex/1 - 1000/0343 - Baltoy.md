@@ -13,3 +13,13 @@ Baltoy is the initial stage of its evolutionary line and does not evolve from an
 ### Evolutions
 
 As Baltoy absorbs ancient psychic resonance and matures through battle, it evolves into Claydol. Its earthen frame expands into a hovering, multi-eyed idol whose detached arms float freely through telekinesis.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Baltoy spins tirelessly through ancient desert ruins alongside Bronzor, Sigilyph, and Unown, drawn together by the faint psychic resonance lingering in weathered stone tablets. Gentle Sandshrew and Trapinch often share the surrounding dunes, stepping lightly around the rotating clay dolls.
+
+### Natural Enemies
+
+Roving Cacturne and Sandile packs frequently knock Baltoy off balance while scavenging the same ruins, shattering its quiet concentration. Sudden desert cloudbursts and wandering Gastrodon or Ludicolo near oasis edges also soften its baked-clay body.

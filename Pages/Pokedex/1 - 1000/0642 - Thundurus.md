@@ -17,3 +17,13 @@ Thundurus does not evolve into any other Pokémon. Its stormy power is expressed
 ### Alternative Forms
 
 Exposed to the enchanted Reveal Glass, Thundurus shifts between its cloud-borne Incarnate Forme and its bipedal, draconic Therian Forme. In Therian Forme, its electrical output surges to devastating heights, channeling lightning straight through its lengthened, crackling tail.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crackling across thunderheads and igniting dry plains with stray bolts, Thundurus forms no true friendships, though tiny static-feeders like Joltik and hardy electric flyers like Zapdos occasionally linger along the distant fringes of its storm fronts.
+
+### Natural Enemies
+
+Thundurus relentlessly clashes with Tornadus in sky-splitting tempests, drawing the swift wrath of Landorus, who descends to quell their chaos and heal the scorched earth. Forest protectors like Virizion, Cobalion, and Braviary also fiercely resist its destructive lightning.

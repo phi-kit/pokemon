@@ -13,3 +13,13 @@ Monferno evolves from Chimchar as the young Pokémon hones its agility and learn
 ### Evolutions
 
 When Monferno refines its fighting style through rigorous sparring and battle mastery, it evolves into its final stage, Infernape. Its flame migrates to its crown as a blazing crest, symbolizing peak speed and martial prowess.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Monferno commands respect among high-canopy troops, occasionally forging uneasy truces with Primeape and Ambipom to drive larger intruders from shared mountain groves. High-soaring Talonflame also tolerate Monferno's blazing displays along sun-baked crags.
+
+### Natural Enemies
+
+Swift river hunters such as Floatzel and Golduck fiercely contest mountain streams where Monferno descends to drink, dousing its tail flame with torrents of water. Territorial Staraptor also stoop from the crags to challenge its dominance over cliffside roosts.

@@ -13,3 +13,13 @@ Kricketot is the earliest stage of its evolutionary line and has no pre-evolutio
 ### Evolutions
 
 As Kricketot matures and develops a richer resonance within its hollow thorax, it evolves into Kricketune. Its stubby forelimbs transform into blade-like arms capable of composing intricate melodies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+During crisp autumn evenings, Kricketot fills tall meadows with xylophone-like notes that attract gentle sound-lovers like Chimecho and Chatot. Peaceful nectar-feeders such as Butterfree often roost in the same golden grasses, lulled by its rhythmic clicking.
+
+### Natural Enemies
+
+Sharp-eyed insectivores like Starly and Taillow home in on Kricketot's resonant chirping, forcing it to freeze motionless among fallen leaves. Web-spinning Ariados also string silk across its favored meadow paths after dark.

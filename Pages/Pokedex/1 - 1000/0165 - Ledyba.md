@@ -13,3 +13,13 @@ Ledyba is a base-stage Pokémon with no pre-evolution. Timid when alone, it hudd
 ### Evolutions
 
 Through maturation and battle experience, Ledyba evolves into Ledian. Its rounded shell slims down into an agile, upright form that draws energy from starlight.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Timid Ledyba huddles in large clusters during cool mornings, often sharing sunny flowerbeds with Butterfree, Combee, and Sunkern for mutual warmth and safety. It also communicates via gentle wing scents with Cutiefly and Hoppip drifting across the same meadows.
+
+### Natural Enemies
+
+Slow and easily startled when isolated, Ledyba falls prey to Pidgey, Spearow, and Hoothoot patrolling orchard edges. Spinarak frequently strings sticky webs across Ledyba's favored flight paths, trapping stragglers before they can rejoin their swarm.

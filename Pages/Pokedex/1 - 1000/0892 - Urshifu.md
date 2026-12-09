@@ -17,3 +17,13 @@ Urshifu is fully evolved and does not evolve further. Its perfected fighting sta
 ### Alternative Forms
 
 Urshifu exists in two permanent martial styles determined by the scroll it viewed as a Kubfu: Single Strike Style, which channels Dark-type ferocity into one devastating, decisive blow, and Rapid Strike Style, which unleashes Water-type precision in a flowing flurry of strikes. Moreover, each style possesses its own distinct Gigantamax form—Gigantamax Single Strike Style glows with fiery crimson wrath, while Gigantamax Rapid Strike Style radiates serene, surging azure energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Urshifu commands deep respect among master martial artists such as Lucario, Mienshao, and Gallade, sharing secluded mountain peaks for silent, rigorous conditioning. Stalwart Terrakion also acknowledges its unmatched single-strike and rapid-strike discipline.
+
+### Natural Enemies
+
+Radiant, mystical powerhouses like Gardevoir, Hatterene, and Togekiss naturally counter Urshifu's relentless martial pressure. Tempestuous Tornadus and deceitful Grimmsnarl also challenge its sovereignty over remote coastal towers.

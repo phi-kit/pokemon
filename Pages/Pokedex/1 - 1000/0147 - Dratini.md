@@ -13,3 +13,13 @@ Dratini is a foundational first-stage dragon species with no known pre-evolution
 ### Evolutions
 
 Through patient maturation and repeated molting, Dratini lengthens into the luminous, weather-sensing Dragonair. With further years of growth and mastery over storms, Dragonair eventually sprouts wings and transforms into the benevolent Dragonite.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Coiling gracefully beneath crystal-clear waterfalls and hidden mountain lakes, Dratini shares tranquil freshwater sanctuaries with Milotic, Lapras, and Goldeen, thriving in waters untouched by pollution. Gentle river-dwellers like Poliwag and Marill often shelter near its mossy pools.
+
+### Natural Enemies
+
+Reclusive and vulnerable while shedding its skin, Dratini is relentlessly stalked by icy and draconic hunters such as Weavile, Dewgong, and Gyarados. Sharp-eyed raptors like Pidgeot and Braviary also scan remote alpine lakes hoping to catch Dratini surfacing.

@@ -13,3 +13,13 @@ Roggenrola is the first stage of its evolutionary line and has no pre-evolution.
 ### Evolutions
 
 As Roggenrola's internal energy intensifies through growth and combat, it evolves into Boldore. The excess power can no longer be contained inside its rocky shell and erupts outward as radiant orange crystals.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Forged deep within tectonic strata, Roggenrola shares quiet cavern chambers with Woobat, Ferroseed, and Nosepass, clustering near mineral-rich veins without disturbing its neighbors. Its sturdy hexagonal ear responds peacefully to the rhythmic humming of nearby Klink.
+
+### Natural Enemies
+
+Startled by loud noises, Roggenrola is frequently rattled and displaced by aggressive tunnelers like Drilbur and Excadrill. Hungry rock-munching rivals such as Sableye and Dwebble also pester it in tight subterranean passages.

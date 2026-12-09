@@ -17,3 +17,13 @@ Charizard has no further natural evolutions beyond this mature form. Having mast
 ### Alternative Forms
 
 Charizard is uniquely capable of two distinct Mega Evolutions depending on its Mega Stone: Charizardite X turns its hide charcoal black and ignites blazing blue flames as it awakens Draconic power, while Charizardite Y streamlines its wings for unmatched aerial mastery and intensifies sunlight around it. In Galar, individuals bearing the Gigantamax factor can become Gigantamax Charizard, whose wings erupt into pure living fire capable of melting mountains.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Charizard commands the high thermal drafts alongside fellow sky-soarers like Talonflame and Braviary, occasionally tolerating them when hunting over vast volcanic valleys. In remote mountain sanctuaries, it is known to respect the territory of Dragonite and Salamence, maintaining an uneasy truce along shared ridge lines.
+
+### Natural Enemies
+
+Driven by an instinct to test its strength against worthy foes, Charizard regularly clashes with Tyranitar, Garchomp, and Hydreigon for dominance over mountain peaks. Powerful aquatic rivals such as Blastoise and Gyarados are also bitter enemies whenever Charizard hunts near coastal cliffs.

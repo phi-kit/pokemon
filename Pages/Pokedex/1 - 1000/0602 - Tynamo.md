@@ -13,3 +13,13 @@ Tynamo is the base stage of its evolutionary line and has no pre-evolution. Indi
 ### Evolutions
 
 As Tynamo matures and develops an elongated, serpentine body, it evolves into Eelektrik. Round, luminous spots line its flanks, acting as high-voltage organs that paralyze prey on contact.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Weak on its own, Tynamo schools tightly inside magnetic caverns alongside fellow electric mites like Joltik and Klink, sharing the ambient static of Chargestone Cave. In coastal shallows, it occasionally drifts quietly near Chinchou and Lanturn.
+
+### Natural Enemies
+
+Tynamo is relentlessly targeted by hungry underwater hunters like Basculin, Frillish, and Carvanha whenever it strays out to sea. In caves, aggressive diggers such as Drilbur and Swoobat scatter its tight defensive schools.

@@ -17,3 +17,13 @@ Ursaluna is fully evolved and does not evolve further. Its immense bulk and keen
 ### Alternative Forms
 
 In the Timeless Woods of Kitakami dwells an extraordinary, singular variant known as Bloodmoon Ursaluna. Having drifted across the sea long ago and survived for ages in the misty forest, its clay armor hardened into dark, scarred plates and the lunar mark on its brow turned a glowing crimson, granting it fearsome special power and an eerie presence unlike any other Ursaluna.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ursaluna lumbers through the peat-rich wetlands alongside Quagsire, Gastrodon, and Torterra, peacefully sharing muddy flats while sniffing out buried roots and tubers. Gentle Goodra also wander its misty bogs without stirring its temper.
+
+### Natural Enemies
+
+Ursaluna engages in ferocious turf battles with neighboring heavyweights like Kleavor, Machamp, and Gyarados along mireland borders. Agile mountain predators like Sneasler and towering Abomasnow also contest its foraging grounds during lean seasons.

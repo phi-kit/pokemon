@@ -13,3 +13,13 @@ Sigilyph does not evolve from any other Pokémon. Ancient murals depict it as th
 ### Evolutions
 
 Sigilyph does not evolve into any other Pokémon. Its enigmatic, psychic-powered form has remained unchanged since the fall of the ancient city it once protected.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Patrolling the exact flight paths of ancient cities for millennia, Sigilyph shares a timeless vigil alongside fellow ruin guardians Golurk, Claydol, and Bronzong. Mystical desert psychics like Beheeyem also respect its silent, unwavering aerial routes.
+
+### Natural Enemies
+
+Sigilyph relentlessly blasts away tomb-raiders and territorial intruders such as Krookodile, Mandibuzz, and Archeops whenever they trespass over its sacred ruins. Chaotic forces like Hydreigon and Zoroark also trigger its fierce protective instincts.

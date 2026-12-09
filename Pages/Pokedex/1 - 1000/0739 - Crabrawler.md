@@ -13,3 +13,13 @@ Crabrawler is the first stage of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 Crabrawler evolves into Crabominable when exposed to the biting chill of an Ice Stone or after climbing into the freezing gales of a snowbound peak like Mount Lanakila. Its body grows thick white fur to endure the brutal cold.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crabrawler shares sandy beaches and coastal palm groves with fellow crustacean scavengers like Krabby and Dwebble, generally ignoring them unless ripe berries tumble to the sand. It also exchanges spirited sparring gestures with Makuhita along rocky shorelines, respecting any fighter that stands its ground.
+
+### Natural Enemies
+
+Crabrawler fiercely contests fallen fruit beneath palm trees against Passimian, Trumbeak, and Exeggutor, sometimes mistaking a tall Exeggutor's trunk for a berry tree and earning a swift stomp in return. Coastal predators such as Pelipper and Bruxish also try to snap at its pincers when it ventures too close to the surf.

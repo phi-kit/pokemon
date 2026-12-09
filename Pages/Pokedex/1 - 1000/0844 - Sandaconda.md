@@ -17,3 +17,13 @@ Sandaconda is fully evolved and does not evolve further. Its immense lung capaci
 ### Alternative Forms
 
 When exposed to Gigantamax energy in Galar, Sandaconda becomes Gigantamax Sandaconda. Its colossal body coils upright into a towering living tornado surrounded by a swirling vortex of over a million tons of sand.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sandaconda coexists comfortably with Hippowdon and Flygon across windswept badlands, where their overlapping sandstorms shield all three from outsiders. Hardy Maractus also thrive along the edges of its territory, untouched by its abrasive coils.
+
+### Natural Enemies
+
+Territorial desert predators like Krookodile and Garchomp regularly battle Sandaconda for control of prime oasis slopes. Swift water-wielders like Floatzel and Drednaw also put it at a severe disadvantage whenever seasonal rains flood its dunes.

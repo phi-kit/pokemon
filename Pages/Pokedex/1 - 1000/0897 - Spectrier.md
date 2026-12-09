@@ -17,3 +17,13 @@ Spectrier does not evolve further. Its ethereal speed and ghostly aura are endur
 ### Alternative Forms
 
 Although Spectrier has no standalone alternate form, it can merge with Calyrex using the sacred Reins of Unity. United as Shadow Rider Calyrex, Spectrier's eerie spectral speed amplifies Calyrex's psychic sovereignty to extraordinary heights.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spectrier shares a storied bond with Calyrex, carrying the ancient sovereign silently across moonlit valleys at breathtaking speed. Nocturnal spirits like Chandelure, Mismagius, and Spiritomb also drift peacefully along its shadowed trails.
+
+### Natural Enemies
+
+Glastrier is Spectrier's fiercely contested rival for the Crown Tundra's expanse, neither steed willing to yield the highlands to the other. Nocturnal shadow prowlers like Zoroark, Grimmsnarl, and Houndoom also disrupt its solitary midnight gallops.

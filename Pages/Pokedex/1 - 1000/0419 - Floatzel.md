@@ -13,3 +13,13 @@ Floatzel evolves from Buizel once its swimming endurance and flotation sac reach
 ### Evolutions
 
 Floatzel does not evolve further, representing the mature peak of its evolutionary line. Its expanded buoyancy sac enables it to carry stranded travelers safely back to shore while diving after agile marine prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Known for rescuing struggling swimmers with its buoyant neck sac, Floatzel patrols calm river basins built by Bibarel and shares deep channels peacefully with Golduck. Disciplined Samurott also respect Floatzel's speed and vigilance along coastal rivers.
+
+### Natural Enemies
+
+Rampaging Gyarados contest Floatzel's control over broad waterways, while towering Electivire make river crossings perilous during storms. Venomous Drapion also ambush Floatzel along swampy deltas.

@@ -13,3 +13,13 @@ Tentacruel evolves from Tentacool once its body expands to support up to eighty 
 ### Evolutions
 
 Tentacruel is the final stage of its evolutionary line and has no further evolutions. Mature individuals flash their crimson forehead orbs to coordinate hunting swarms across the ocean.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Commanding deep ocean reefs and nocturnal currents, Tentacruel occasionally shares abyssal trenches with Jellicent, Malamar, and Octillery, partitioning the dark water column with minimal overlap. Scavenging Krabby and Shellder often gather along the seabed beneath its hunting grounds.
+
+### Natural Enemies
+
+Tentacruel engages in brutal undersea clashes with Gyarados, Sharpedo, and Wailord over prime pelagic migration corridors. Electric ocean predators like Lanturn and Zapdos, as well as psychic marine rivals like Starmie, pose lethal threats to its sprawling tentacles.

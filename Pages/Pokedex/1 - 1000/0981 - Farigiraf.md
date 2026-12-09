@@ -13,3 +13,13 @@ Farigiraf evolves from Girafarig once the long-necked Pokémon masters the synch
 ### Evolutions
 
 Farigiraf is the final stage of the Girafarig evolutionary line and is not known to evolve further. Its hardened tail head now wraps protectively over its crown like a living helmet, allowing it to unleash fierce headbutts and seamless psychic barrages.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Farigiraf patrols open Paldean savannas with calm vigilance alongside Sawsbuck, Gogoat, and Espeon, using its synchronized twin brains to spot distant hazards well ahead of the herd. Its steady psychic awareness also reassures young Deerling and Skiddo grazing nearby.
+
+### Natural Enemies
+
+Protected by the hardened, armored cowl of its tail-head, Farigiraf repels ambush predators like Houndoom, Zoroark, and Weavile with bone-rattling headbutts. It also fends off swooping Honchkrow and Braviary that try to dive into its open grasslands.

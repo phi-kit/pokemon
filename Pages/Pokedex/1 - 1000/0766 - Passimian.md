@@ -13,3 +13,13 @@ Passimian has no pre-evolutions and is born into tightly knit troops of roughly 
 ### Evolutions
 
 Passimian does not evolve into another species. Rather than changing form, it sharpens its teamwork and athletic precision, wearing distinctive leaf markings to identify its troop.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Passimian troops thrive in bustling jungle canopies alongside athletic, social primates like Mankey, Primeape, and Ambipom, occasionally staging loud berry-tossing displays across neighboring trees. They also coexist amicably with Tropius, gathering fallen fruit from beneath its broad wings.
+
+### Natural Enemies
+
+Passimian troops harbor a fierce territorial feud with Oranguru, refusing to let the solitary sage command their forest trails. They also skirmish frequently with Crabrawler and Toucannon over the ripest highland berries, pelting rivals with coordinated volleys of hard fruit.

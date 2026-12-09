@@ -13,3 +13,13 @@ Naclstack evolves from Nacli once the small salt block gathers enough mineral ma
 ### Evolutions
 
 As Naclstack's crystalline deposits tower upward into massive, crenellated shoulders, it evolves into Garganacl. In that final form, its mineral reserves become pure enough to soothe wounds and cure ailments.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Naclstack patrols arid mesas alongside Lycanroc and Carkol, sharing rocky outcrops where its dry, salty aura keeps damp moss and rot at bay. It also tolerates Nosepass and Boldore in deep mineral caverns, respecting fellow stone-bodied sentinels.
+
+### Natural Enemies
+
+Naclstack hunts smaller prey like Sandshrew and Bramblin by spraying compressed pellets of salt that dehydrate them in moments. In turn, it faces fierce opposition from Excadrill, Hariyama, and Donphan, which can shatter its dense cubic hide.

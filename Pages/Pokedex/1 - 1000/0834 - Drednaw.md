@@ -17,3 +17,13 @@ Drednaw is fully evolved and does not evolve further. Its immense jaw power and 
 ### Alternative Forms
 
 When Gigantamaxed in Galar, Drednaw rises onto its hind legs as Gigantamax Drednaw. Its colossal shell towers like a rocky mountain fortress, and its extended head can crush boulders or unleash torrents capable of carving through cliffs.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drednaw tolerates sturdy, non-competing shoreline neighbors like Barbaracle and Crawdaunt, sharing boulder-strewn estuaries where each claims its own rocky ledge. Placid Slowbro basking in the shallows also avoid its wrath by never contesting its sunning rocks.
+
+### Natural Enemies
+
+Drednaw engages in ferocious territorial clashes with Gyarados and Feraligatr over deep river bends and lakefronts. Heavy-hitting land rivals like Conkeldurr and Rillaboom also challenge it when it lumbers onto forested banks to crush timber and stone.

@@ -13,3 +13,13 @@ Elekid is an infant base-stage Pokémon with no pre-evolution. Whirling its arms
 ### Evolutions
 
 Through natural maturation and battle experience, Elekid evolves into Electabuzz, gaining far greater electrical storage capacity. Electabuzz can then evolve into its final form, Electivire, when traded while holding an Electirizer.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crackling with restless energy, Elekid twirls its arms beneath storm clouds alongside Magnemite, Shinx, and Pachirisu, happily sharing ambient static during summer squalls. It also lingers near Mareep flocks on breezy hillsides, recharging effortlessly from their charged wool.
+
+### Natural Enemies
+
+Elekid's loud buzzing and habit of chewing on copper-rich rocks provoke territorial clashes with Geodude, Sandshrew, and Onix. When storm clouds clear and its charge runs low, opportunistic Houndour and Ekans try to corner it in rocky gullies.

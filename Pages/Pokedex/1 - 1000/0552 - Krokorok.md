@@ -13,3 +13,13 @@ Krokorok evolves from Sandile once the young reptile strengthens its jaws and ad
 ### Evolutions
 
 After honing its predatory instincts and formidable jaw strength, Krokorok evolves into Krookodile. Its crimson hide hardens and its snout widens into a vise capable of crushing solid steel.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hunting in small desert groups beneath moonlit skies, Krokorok occasionally benefits from sandstorms whipped up by Vibrava and Hippowdon, using the blinding grit to stalk unseen. Scavengers like Vullaby often trail its packs from a safe distance.
+
+### Natural Enemies
+
+Krokorok regularly battles territorial rivals such as Crustle, Scrafty, and Darmanitan for control of shaded canyon passes. Alert guardians like Herdier and Sigilyph also drive its hunting packs away from ancient ruins and oasis edges.

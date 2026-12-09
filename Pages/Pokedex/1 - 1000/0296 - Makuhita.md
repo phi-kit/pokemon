@@ -13,3 +13,13 @@ Makuhita is the first stage of its evolutionary line and has no pre-evolution. T
 ### Evolutions
 
 After enduring rigorous conditioning and countless bouts of strength, Makuhita evolves into Hariyama. Its compact, sturdy build expands into a towering, broad-palmed powerhouse capable of stopping a moving train with a single open-handed thrust.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Makuhita trains relentlessly in forested foothills alongside Meditite and Machop, slapping sturdy tree trunks in synchronized rhythm that strengthens all three young fighters. It also shares hearty meals of fallen berries with Munchlax after grueling afternoon workouts.
+
+### Natural Enemies
+
+Swooping Taillow and Medicham's sharper rivals like Kirlia frustrate Makuhita's straightforward charges with agile evasions and psychic bursts. Territorial Vigoroth and Primeape frequently interrupt its training clearings, eager to test the sturdy rookie's endurance.

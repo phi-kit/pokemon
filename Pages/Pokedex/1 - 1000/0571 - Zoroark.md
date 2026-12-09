@@ -17,3 +17,13 @@ Zoroark does not evolve any further. Whether in its shadowy Unovan form or its g
 ### Alternative Forms
 
 In ancient Hisui, Zoroark manifested as a Normal/Ghost-type regional variant called Hisuian Zoroark. Draped in flowing, spectral white fur tipped with crimson, it unleashes terrifying phantasms born of spiteful energy that inflict real physical wounds, yet it displays fierce compassion toward those it considers kin.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fiercely protective of its pack and forest dens, Zoroark shares quiet mutual respect with enigmatic woodland guardians like Absol, Ninetales, and Mienshao. In shadowed groves, it occasionally maintains a silent truce with fellow illusionists like Mismagius.
+
+### Natural Enemies
+
+Zoroark weaves terrifying phantom landscapes to drive off aggressive intruders like Liepard, Mandibuzz, and Braviary that threaten its hidden lairs. Territorial apex monsters such as Hydreigon and vigilant trackers like Stoutland also clash fiercely with it.

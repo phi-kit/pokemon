@@ -17,3 +17,13 @@ Corviknight does not evolve further, standing at the apex of its evolutionary li
 ### Alternative Forms
 
 When Gigantamaxed in Galar, Corviknight becomes Gigantamax Corviknight. The armored plates on its wings detach to form eight glowing crimson Blade Birds that orbit it independently, slicing through targets under its command.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Corviknight maintains a dignified coexistence with noble sky-dwellers like Braviary and Noctowl, dividing mountain thermals by day and night so their patrols rarely conflict. Peaceful highland flocks of Dubwool also welcome its towering shadow, knowing few land predators dare approach while it circles overhead.
+
+### Natural Enemies
+
+Tinkaton is Corviknight's most notorious bane, hurling heavy forged boulders skyward to knock it from the air wherever their ranges overlap. It also battles Skarmory for aerial supremacy over Galar's peaks and gives wide berth to voltage-crackling Toxtricity and Magnezone.

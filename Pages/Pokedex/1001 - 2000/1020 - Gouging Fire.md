@@ -13,3 +13,13 @@ Gouging Fire has no known pre-evolutions. A fearsome ancient Paradox Pokémon gl
 ### Evolutions
 
 Gouging Fire is not known to evolve into any other Pokémon. Erupting with searing volcanic plumes from its neck frill, this prehistoric powerhouse represents a complete, unchanging anomaly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Blazing with ancient volcanic might across the scorched ledges of Area Zero, Gouging Fire roams in fierce primal camaraderie with Walking Wake, Raging Bolt, and Slither Wing. Its crest of burning flames draws awestruck respect from native Entei and Volcarona.
+
+### Natural Enemies
+
+Gouging Fire charges headlong against futuristic adversaries like Iron Boulder, Iron Crown, and Iron Leaves whenever they intrude upon its thermal territory. It also overpowers rampaging canyon titans such as Tyranitar and Garchomp.

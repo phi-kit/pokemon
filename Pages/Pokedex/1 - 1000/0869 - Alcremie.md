@@ -17,3 +17,13 @@ Alcremie is fully evolved and does not evolve further. Its velvety cream and tre
 ### Alternative Forms
 
 Alcremie displays remarkable culinary diversity, appearing in nine distinct cream flavors—Vanilla Cream, Ruby Cream, Matcha Cream, Mint Cream, Lemon Cream, Salted Cream, Ruby Swirl, Caramel Swirl, and Rainbow Swirl—each adorned with whichever of the seven Sweets (Strawberry, Love, Berry, Clover, Flower, Star, or Ribbon) it held upon evolving. Furthermore, in Galar's Power Spots, any Alcremie can Gigantamax into Gigantamax Alcremie, perched atop a colossal, multi-tiered wedding cake glowing with cream-powered energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Alcremie thrives in the gracious company of Polteageist, Slurpuff, and Indeedee, creating tranquil woodland gatherings filled with sweet scents and calm cheer. Sylveon also frequently lingers near Alcremie, sharing its gentle affection.
+
+### Natural Enemies
+
+Gluttonous Greedent and Thievul relentlessly scheme to snatch Alcremie's sweet cream garnishes. Toxic marauders like Garbodor and Toxtricity also pose an acute threat to its delicate, pure-hearted nature.

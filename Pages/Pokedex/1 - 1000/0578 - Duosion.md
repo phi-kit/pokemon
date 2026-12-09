@@ -13,3 +13,13 @@ Duosion evolves from Solosis when the cellular Pokémon's mind splits into twin 
 ### Evolutions
 
 Through continued growth and harmonization of its psychic faculties, Duosion evolves into Reuniclus. Its protective fluid expands into a robust bipedal form with powerful, rock-crushing arms controlled by a unified intellect.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+When its twin brains align in harmony, Duosion shares focused telepathic stillness with Kadabra, Musharna, and Metang in secluded highlands. Quiet cave dwellers like Bronzor also coexist peacefully near its rocky perches.
+
+### Natural Enemies
+
+Duosion frequently clashes with its psychic counterpart Gothorita and territorial Beheeyem over high-altitude sanctuaries. Aggressive ambushers like Liepard and Krokorok also exploit moments when its divided brains disagree.

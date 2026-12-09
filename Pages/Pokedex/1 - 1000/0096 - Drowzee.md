@@ -13,3 +13,13 @@ Drowzee is a foundational first-stage psychic species with no known pre-evolutio
 ### Evolutions
 
 As Drowzee refines its hypnotic focus and matures, it adopts an upright posture and crafts a polished pendulum to amplify its soporific waves, evolving into Hypno.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wandering twilight thickets in search of pleasant dreams, Drowzee frequently shares quiet forest clearings with Munna, Abra, and Jigglypuff, benefiting from the drowsy atmosphere they cultivate. Nocturnal Oddish and Hoothoot also forage peacefully nearby.
+
+### Natural Enemies
+
+Drowzee is stalked through the dusk by dark-furred predators like Houndour, Murkrow, and Sneasel that resist its hypnotic pendulums. Aggressive woodland insects such as Scyther and Pinsir also overwhelm Drowzee before it can lull them to sleep.

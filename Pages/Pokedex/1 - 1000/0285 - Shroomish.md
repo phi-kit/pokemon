@@ -13,3 +13,13 @@ Shroomish is the first stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 With battle experience and physical growth, Shroomish evolves into Breloom, rising onto agile legs and gaining the Fighting type. Its short arms gain the remarkable ability to stretch like coiled springs when delivering rapid-fire punches.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shroomish clusters beneath damp, rotting logs alongside Paras and Morelull, breaking down fallen leaves and enriching the forest floor together. Quiet Seedot and Wurmple frequently shelter nearby, knowing predators hesitate to disturb Shroomish's toxic spore clouds.
+
+### Natural Enemies
+
+Foraging Swinub and Spoink root through the undergrowth in search of plump mushrooms, occasionally nudging Shroomish and triggering defensive bursts of noxious spores. Bold Taillow and Pikipek also probe the leaf litter whenever Shroomish emerges into a sunbeam.

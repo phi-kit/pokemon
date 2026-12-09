@@ -17,3 +17,13 @@ Kantonian Farfetch'd has no known evolution. However, the hardy Galarian Farfetc
 ### Alternative Forms
 
 In the Galar region, Farfetch'd adapted into the pure Fighting-type Galarian Farfetch'd to heft the region's massive, thick-stemmed leeks. Wielding its heavy stalk like a broadsword, this brave warrior trains constantly to earn its evolution into Sirfetch'd.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Farfetch'd nests in lush reed marshes where wild leeks flourish, sharing the wetlands peacefully with Psyduck, Poliwag, and Quagsire that never compete for its prized stalks. Gentle pollinators like Butterfree also frequent its marshy thickets.
+
+### Natural Enemies
+
+Because wild leeks are scarce and prized, Farfetch'd fiercely battles rival forage-thieves like Spearow, Murkrow, and Raticate over prime wetland patches. Larger aerial hunters such as Fearow and Pidgeotto also swoop down to challenge its stalk-wielding defense.

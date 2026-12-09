@@ -17,3 +17,13 @@ Snorlax has no further natural evolutions. Its ironclad stomach can safely diges
 ### Alternative Forms
 
 In Galar, Snorlax carrying the Gigantamax factor can become Gigantamax Snorlax. Rather than standing, it remains peacefully sprawled on its back as a towering tree and lush meadow of berry-dropped seeds sprout directly from its colossal belly, creating a living ecosystem atop its torso.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dozing peacefully across sunlit mountain meadows, Snorlax is beloved by gentle woodland neighbors like Pichu, Pikachu, Togepi, and Chansey, which often nap safely upon its warm, pillowy belly. Pollinators like Butterfree and Combee drift freely around it, knowing it only wakes to eat.
+
+### Natural Enemies
+
+Snorlax's gargantuan appetite brings it into frequent, roaring conflicts with territorial Ursaring, Beedrill swarms, and Vespiquen whenever it raids wild berry orchards and honey-laden trees. Aggressive alpine brawlers like Machamp and Primeape also clash with Snorlax when it blocks narrow mountain passes.

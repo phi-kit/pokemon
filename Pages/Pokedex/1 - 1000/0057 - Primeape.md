@@ -13,3 +13,13 @@ Primeape evolves from Mankey once its muscles bulk up and its hair-trigger tempe
 ### Evolutions
 
 Once thought to be the end of its lineage, Primeape can evolve further into Annihilape when it repeatedly unleashes the ghostly fury of Rage Fist in battle. Pushing its anger past its physical threshold shatters its mortal shackles, awakening spectral power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Consumed by relentless fury, Primeape rarely tolerates neighbors, yet it respects fellow martial mountain-dwellers like Machoke and Hariyama from a wary distance along shared alpine ridges. Scavenging Murkrow and Vullaby occasionally trail its rampages to gather scattered berries and nuts.
+
+### Natural Enemies
+
+Primeape routinely charges into brutal territorial clashes with Ursaring, Nidoking, and Tauros over highland passes and mountain springs. Calm psychic adversaries like Alakazam and Hypno also repel Primeape effortlessly whenever it encroaches on their wooded retreats.

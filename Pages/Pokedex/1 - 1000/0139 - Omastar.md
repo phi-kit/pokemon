@@ -13,3 +13,13 @@ Omastar evolves from Omanyte once its protective spiral shell expands to formida
 ### Evolutions
 
 Omastar is the final stage of its ancient lineage and has no further evolutions. Paleontologists believe its heavy, overgrown shell eventually slowed its hunting speed, contributing to its original extinction in primordial seas.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cruising primordial coastal reefs and deep kelp canyons, Omastar shares dark benthic ledges with Relicanth, Cradily, and Cloyster, using its sharp beak to crack open hard-shelled prey. Scavenging Krabby and Staryu often gather nearby to glean fragments left in its wake.
+
+### Natural Enemies
+
+Omastar maintains an ancient, bitter rivalry with Kabutops across deep marine shelves, clashing fiercely over prime reef hunting grounds. Massive aquatic titans like Gyarados, Poliwrath, and Carracosta, along with lightning-wielding Lanturn, pose deadly threats to its heavy shell.

@@ -13,3 +13,13 @@ Salandit is the base stage of its evolutionary line and has no pre-evolutions. C
 ### Evolutions
 
 Only female Salandit evolve into Salazzle, as males surrender nearly all the food they forage to the females and rarely receive enough nourishment to mature further. Well-fed females grow tall, sleek, and capable of weaving potent pheromone mists.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Salandit skulks through volcanic crevices alongside fellow opportunist scavengers like Houndour and Sneasel when their hunting targets do not overlap, quietly waiting for leftovers. It also slips past sluggish lava-dwellers like Slugma and Torkoal, using their warmth to incubate its toxic gases.
+
+### Natural Enemies
+
+Salandit preys ruthlessly on smaller island dwellers like Bounsweet, Cutiefly, and Pikipek, disorienting them with sweet-smelling venom before striking. In volcanic caves, it frequently flees larger territorial predators such as Gabite, Talonflame, and Turtonator that refuse to tolerate its thievery.

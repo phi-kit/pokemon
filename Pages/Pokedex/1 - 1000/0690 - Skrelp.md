@@ -13,3 +13,13 @@ Skrelp is the initial stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 After storing up virulent toxins and enduring the perils of deep coastal waters, Skrelp evolves into Dragalge. Its frayed kelp camouflage expands into sweeping, regal fronds imbued with draconic power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Skrelp drifts motionless among tangled kelp beds alongside Mareanie, Qwilfish, and Chinchou, relying on its ragged, seaweed-like fins to escape notice. It also shares shadowed reefs safely with Relicanth, feeding on the same drifting scraps of decayed algae.
+
+### Natural Enemies
+
+Keen-eyed predators like Clauncher, Pelipper, and Sharpedo probe kelp forests to flush Skrelp from its disguise. Territorial reef hunters such as Lanturn and Tentacruel also drive it out of shallow tide pools.

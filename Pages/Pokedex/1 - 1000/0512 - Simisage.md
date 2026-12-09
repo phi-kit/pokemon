@@ -13,3 +13,13 @@ Simisage evolves from Pansage when stimulated by a Leaf Stone. The gentle forest
 ### Evolutions
 
 Simisage does not evolve any further. Once the Leaf Stone unlocks its full botanical vigor, its physical development is complete.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fiery-tempered yet protective of its forest home, Simisage forms lively alliances with Simisear and Simipour when defending shared fruit groves from outside threats. It also respects nimble woodland neighbors like Leavanny and Sawsbuck that keep the forest canopy thriving.
+
+### Natural Enemies
+
+Simisage fiercely whips its thorny tail at aggressive woodland rivals such as Scolipede and Liepard whenever they encroach on its grove. Aerial predators like Braviary and Mandibuzz also provoke its explosive temper when they dive toward its treetop nests.

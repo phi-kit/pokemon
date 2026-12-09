@@ -17,3 +17,13 @@ Gallade does not evolve further through natural growth, standing as the noble bl
 ### Alternative Forms
 
 When holding a Galladite and resonating with a Trainer's Key Stone, Gallade undergoes Mega Evolution into Mega Gallade. Flowing cape-like plates unfurl from its shoulders and its arm blades sharpen to a crimson edge, embodying a knightly duelist at peak psychic acuity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Guided by strict courtesy and keen intuition, Gallade stands watch over mountain passes alongside honorable peers like Lucario, Mienshao, and steadfast Togekiss, extending its elbow blades only to shield the vulnerable.
+
+### Natural Enemies
+
+Ruthless bullies like Honchkrow and malevolent Spiritomb draw Gallade's swift, decisive intervention. Fierce martial rivals such as Infernape also test the precision of its blades in intense highland duels.

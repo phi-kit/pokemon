@@ -13,3 +13,13 @@ Arrokuda is the initial stage of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 Through fierce aquatic hunting and steady physical maturation, Arrokuda elongates into a sleek, torpedo-like predator and evolves into Barraskewda.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Arrokuda schools loosely near swift, open-water neighbors like Finizen and Remoraid, darting alongside them to herd tiny crustaceans into tight bait balls. It also uses the sheltered kelp beds around Lanturn as cover when resting after a heavy meal.
+
+### Natural Enemies
+
+Cramorant is Arrokuda's most notorious aerial predator, plunging from the sky to swallow slow, full-bellied individuals whole. Beneath the waves, voracious Sharpedo and Gyarados also slice through its shoals with terrifying speed.

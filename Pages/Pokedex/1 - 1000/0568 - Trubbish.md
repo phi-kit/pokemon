@@ -13,3 +13,13 @@ Trubbish is the initial stage of its evolutionary line and has no pre-evolution.
 ### Evolutions
 
 As Trubbish absorbs ever greater quantities of industrial refuse and toxins, it bursts out of its garbage-bag hide and evolves into Garbodor. Its bloated frame absorbs scrap metal and pipes into its limbs to fire noxious sludge.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from discarded refuse and industrial waste, Trubbish bonds naturally with fellow waste-loving Pokémon like Grimer, Koffing, and Gulpin in alleys and dumps. Streetwise Scraggy also tolerate its presence as a harmless fixture of urban backstreets.
+
+### Natural Enemies
+
+Trubbish is relentlessly chased out of parks and burrows by obsessive cleaners like Minccino, Cinccino, and Watchog. Predatory sludge-eaters like Muk also intimidate it, forcing it to flee into narrow drainpipes.

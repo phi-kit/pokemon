@@ -13,3 +13,13 @@ Lampent evolves from Litwick once its spectral flame swells and encases itself i
 ### Evolutions
 
 Lampent evolves into Chandelure when exposed to the shadowy resonance of a Dusk Stone. The sinister gem expands its lantern body into an ornate wrought-iron chandelier whose hypnotic flames burn the spirit rather than the flesh.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hovering silently near dim crossroads and forgotten manors, Lampent keeps eerie company with Cofagrigus, Haunter, and Dusclops as a fellow shepherd of wandering spirits. Misty nocturnal creatures like Murkrow also perch near its glass frame without fear.
+
+### Natural Enemies
+
+Lampent is fiercely opposed by compassionate healers like Audino and Blissey, as well as protective Stoutland, which drive it away from the sick and weary. Solar spirits like Larvesta and vigilant Absol also confront its ominous presence.

@@ -13,3 +13,13 @@ Mismagius evolves from Misdreavus when exposed to the eerie, shadowed radiance o
 ### Evolutions
 
 Mismagius does not evolve any further, standing as the fully realized zenith of the Misdreavus line. Its chant-like cries can inflict tormenting illusions or, on rare occasions, bestow unexpected happiness.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Weaving eerie incantations beneath crescent moons, Mismagius shares shadowed groves with mystical Delphox and Hatterene, trading arcane murmurs across the mist. Floating Chandelure often illuminate the ancient ruins where it gathers.
+
+### Natural Enemies
+
+Skeptical nocturnal guardians like Absol and Umbreon resist Mismagius's tormenting chants and drive it away from settlements. Ruthless Honchkrow bosses also clash with it whenever its illusions scatter their roosting flocks.

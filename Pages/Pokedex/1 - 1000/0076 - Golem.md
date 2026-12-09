@@ -17,3 +17,13 @@ Golem is the final stage of its evolutionary line and has no further evolutions.
 ### Alternative Forms
 
 Alolan Golem is a Rock- and Electric-type regional variant equipped with a massive electromagnetic rail-like outcrop upon its back. It fires electrically charged boulders at blinding speed, and if ammunition runs scarce, it has even been known to launch nearby Alolan Geodude.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shedding its rocky carapace once a year along volcanic slopes, Golem leaves behind mineral-rich husks eagerly sought by Onix, Aggron, and Aron, fostering an indirect ecological bond across jagged peaks. It also shares high mountain ridges peacefully with Machamp and Torkoal.
+
+### Natural Enemies
+
+Golem fiercely contests volcanic craters and canyon passes with Tyranitar, Rhydon, and Nidoking. Torrential water-users like Blastoise and Gyarados, as well as massive plant guardians like Venusaur, pose severe ecological threats to its dense stone armor.

@@ -13,3 +13,13 @@ Bastiodon evolves from Shieldon once its defensive plating thickens and fuses in
 ### Evolutions
 
 Bastiodon does not evolve further, serving as the immovable, fully mature culmination of its fossil lineage. When threatened, mature Bastiodon lock their shields side by side to guard their young.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Forming living fortresses in rugged highlands, Bastiodon herds peacefully coexist with Aggron and Aurorus, lending their immovable bulk to deter roaming predators. Stoic Metagross also traverse the same mineral-rich ridges without conflict.
+
+### Natural Enemies
+
+Rampardos is Bastiodon's most relentless adversary, slamming into its fortified face in thunderous territorial duels. Powerful Tyrantrum and aura-guided Lucario also test the limits of its defensive wall.

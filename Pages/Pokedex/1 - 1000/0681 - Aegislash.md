@@ -17,3 +17,13 @@ Aegislash is the final stage of its evolutionary line and has no further evoluti
 ### Alternative Forms
 
 In battle, Aegislash fluidly alternates between two distinct configurations through its Stance Change ability. In Shield Forme, it holds its gleaming buckler firmly in front of its body, forming a nearly impenetrable barrier that dulls incoming blows. When it strikes, it shifts into Blade Forme, swinging its shield aside to expose its razor-sharp edge and unleash devastating attacks at the cost of its guard.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Aegislash watches over ancient citadels alongside Golurk, Runerigus, and Chandelure, drawn to noble presences and enduring monuments of stone and iron. It also shares a solemn, unspoken kinship with Bronzong and Dusknoir in forgotten royal tombs.
+
+### Natural Enemies
+
+Powerful fire and shadow wielders such as Houndoom, Pyroar, and Hydreigon challenge Aegislash's impenetrable stance to claim its ruined strongholds. Earth-rending rivals like Excadrill and Tyranitar, as well as hammer-wielding Tinkaton, also clash fiercely with its spectral blade.

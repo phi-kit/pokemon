@@ -13,3 +13,13 @@ Flamigo has no known pre-evolutions. From hatching, it ties the base of its long
 ### Evolutions
 
 Flamigo is not known to evolve into any other Pokémon. Through a remarkable behavioral trait known as synchrony, entire flocks can launch coordinated strikes in perfect unison.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flamigo gathers in tightly synchronized flocks along tranquil Paldean lagoons alongside Pelipper, Swanna, and Ludicolo, standing on one leg to conserve energy in shallow waters. Its calm wading presence rarely disturbs nearby Lotad or Azumarill.
+
+### Natural Enemies
+
+When predators like Krookodile, Veluza, or Kilowattrel threaten the estuary, entire Flamigo flocks unleash perfectly timed strikes in unison to overwhelm the intruder. They also fiercely drive away Bombirdier and Honchkrow that attempt to raid their waterside nesting flats.

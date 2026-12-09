@@ -13,3 +13,13 @@ Solosis is the first stage of its evolutionary line and has no pre-evolution. Su
 ### Evolutions
 
 As Solosis matures and its psychic cells multiply, its brain divides cleanly in two and it evolves into Duosion. When both halves of its mind think in unison, its telekinetic output surges dramatically.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Protected by resilient cellular fluid, Solosis drifts calmly alongside resilient, thoughtful peers like Munna, Abra, and Audino, thriving even in harsh mountain winds. Gentle Baltoy also share dry, quiet ruins with it without friction.
+
+### Natural Enemies
+
+Solosis quietly competes with its psychic counterpart Gothita for calm, energy-rich glades. Hungry forest prowlers like Purrloin and Swoobat occasionally mistake its floating gel body for a soft fruit, only to be repelled by its telekinetic bursts.

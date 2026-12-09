@@ -13,3 +13,13 @@ Skuntank evolves from Stunky once the skunk Pokémon reaches full size and its c
 ### Evolutions
 
 Skuntank does not evolve further, standing as the mature endpoint of its evolutionary line. The longer it lets its noxious fluid ferment inside its belly, the more overpowering its defensive spray becomes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Claiming sprawling briar patches and wasteland hollows, Skuntank coexists comfortably with Weezing, Muk, and Garbodor, forming odor-shrouded strongholds that few outsiders dare approach.
+
+### Natural Enemies
+
+Large woodland alphas such as Ursaring, Houndoom, and Luxray frequently clash with Skuntank over prized carcasses, enduring its long-range tail spray to drive the stubborn scavenger away from their kills.

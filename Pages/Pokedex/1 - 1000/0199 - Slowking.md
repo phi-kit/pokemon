@@ -17,3 +17,13 @@ Slowking is a fully evolved Pokémon and does not evolve further. However, if th
 ### Alternative Forms
 
 In the Galar region, Galarian Slowpoke evolves into the Poison- and Psychic-type Galarian Slowking when crowned with a Galarica Wreath. The Shellder's bite reacts with the Galarica spices saturated in Slowpoke's brain, dramatically boosting the Shellder's intelligence until it takes control of its host and chants eerie, potent incantations.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Endowed with serene intellect, Slowking meditates on tidal outcrops alongside Xatu, Alakazam, and Milotic, quietly observing the ebb and flow of coastal ecosystems. Gentle Lapras and Mantine often pause near its rocky shelves, comforted by its calm, resonant voice.
+
+### Natural Enemies
+
+Oranguru is Slowking's most famous intellectual rival, with the two frequently engaging in solemn battles of wits along tropical shorelines. In the surf below, prowling Sharpedo, Gyarados, and Tentacruel test its composure whenever they encroach on its tide pools.

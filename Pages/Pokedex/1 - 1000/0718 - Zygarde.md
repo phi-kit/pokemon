@@ -17,3 +17,13 @@ Zygarde does not evolve into another species. Instead of traditional evolution, 
 ### Alternative Forms
 
 Zygarde manifests in three primary battle forms depending on the percentage of Zygarde Cells assembled around its Cores, often collected and housed using a specialized Zygarde Cube. Gathering 10% of its Cells yields the swift, canine-like Zygarde 10% Forme; uniting 50% produces the serpentine Zygarde 50% Forme that normally monitors Kalos from deep caverns. When an existential threat endangers the entire ecosystem, all Cells and Cores unite into the towering, humanoid Zygarde Complete Forme, radiating immense power capable of overwhelming even Xerneas and Yveltal.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Watching silently over the world's ecological order from deep caverns, Zygarde shares a quiet stewardship with Celebi, Shaymin, and Suicune, each preserving the vitality of land, forest, and water. Ancient guardians like Claydol, Golurk, and Trevenant also heed the subtle tremors that herald its emergence.
+
+### Natural Enemies
+
+Zygarde intervenes without hesitation whenever Yveltal's devastation or an unchecked surge from Xerneas throws nature out of balance. Cataclysmic disruptors such as Guzzlord, Eternatus, Groudon, and Kyogre likewise draw its overwhelming, order-restoring might.

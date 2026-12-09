@@ -13,3 +13,13 @@ Zangoose has no pre-evolution and does not belong to an evolving family. Bearing
 ### Evolutions
 
 Zangoose does not evolve into any other Pokémon. Its razor-sharp claws and lightning reflexes have been honed over centuries of fierce territorial clashes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Zangoose rarely lowers its guard, yet it maintains a quiet, mutual respect with sturdy grassland dwellers like Tauros and Dodrio that share its open savannas without mimicking serpents. On occasion, it allows observant Swellow to perch nearby, using their warning cries to track approaching danger.
+
+### Natural Enemies
+
+Zangoose and Seviper are locked in a legendary, generational blood feud; the mere scent of Seviper causes Zangoose's fur to bristle and drives it into an instant, claw-baring frenzy. Other serpentine intruders like Arbok and Silicobra also trigger its fierce, instinctive hostility.

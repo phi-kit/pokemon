@@ -13,3 +13,13 @@ Rowlet is the earliest stage of its evolutionary line and has no pre-evolutions.
 ### Evolutions
 
 As Rowlet matures and hones its silent flight and precision feather-throwing, it evolves into Dartrix. With further growth and mastery of nocturnal archery, Dartrix eventually reaches its final form as Decidueye.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rowlet often shares dense woodland canopies with nocturnal neighbors such as Hoothoot and Morelull, resting quietly among mossy boughs while daytime foragers are active. It also tolerates gentle nectar-seekers like Cutiefly and Comfey that flit through the same sun-dappled clearings without disturbing its slumber.
+
+### Natural Enemies
+
+Because Rowlet hunts silently from low branches, it frequently clashes with territorial canopy birds like Pikipek and Trumbeak over prime nesting hollows. On the forest floor, opportunistic predators such as Yungoos and Salandit ambush unwary fledglings that swoop down too slowly.

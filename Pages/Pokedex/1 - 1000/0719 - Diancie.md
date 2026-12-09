@@ -17,3 +17,13 @@ Diancie does not evolve into any other Pokémon. Its dazzling body already repre
 ### Alternative Forms
 
 When holding a Diancite and resonating with a Trainer's Key Stone, Diancie can undergo Mega Evolution into Mega Diancie. Its lower rocky mass sheds away to reveal a flowing, diamond-studded gown and brilliant floating ribbons of crystal, earning it the title of the Royal Pink Princess. In this radiant state, its speed and crystalline offenses surge dramatically, though its heavy rock defenses become lighter.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from a rare, radiant transformation, Diancie is cherished and escorted by loyal bands of Carbink deep within crystalline caverns. Above ground, its serene, luminous presence draws peaceful kinship from Gardevoir, Florges, and Clefable, while Gigalith guards its subterranean halls.
+
+### Natural Enemies
+
+Sableye stalks Diancie with obsessive greed, drawn by the dazzling pink diamonds it compresses from thin air. Heavy steel-wielding rivals such as Tinkaton, Aggron, Bisharp, and Scizor, along with venomous Salazzle, also threaten its crystalline radiance.

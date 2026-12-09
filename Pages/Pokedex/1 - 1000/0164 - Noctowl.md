@@ -13,3 +13,13 @@ Noctowl evolves from Hoothoot through natural growth and battle experience. Upon
 ### Evolutions
 
 Noctowl is a fully evolved Pokémon with no further evolutions. Its quiet intellect and silent hunting prowess mark the culmination of its line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Noctowl glides silently through moonlit woods in loose coexistence with Umbreon and Stantler, each keeping to its own stratum of the forest while sharing vigilance against poachers and intruders. It occasionally tolerates Xatu atop ancient cedar branches, respecting the other bird's quiet stillness.
+
+### Natural Enemies
+
+Noctowl is a relentless predator of Sentret, Rattata, and Pichu, using its soundless feathers to strike before they can reach their burrows. Its nocturnal dominion is fiercely contested by Honchkrow and Crobat, which clash with it over wooded hunting corridors.

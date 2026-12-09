@@ -13,3 +13,13 @@ Trapinch is the first stage of its evolutionary line and does not evolve from an
 ### Evolutions
 
 Once Trapinch matures after years of desert survival and battles, it undergoes a dramatic metamorphosis into Vibrava, shedding its heavy-jawed subterranean form to sprout vibrating wings and gain the Dragon type. Further growth eventually awakens Vibrava's final form, Flygon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Trapinch shares the sun-baked dunes with Sandshrew and Baltoy, digging its conical sand pits at respectful intervals so the desert floor remains stable for its burrowing neighbors. Opportunistic Silicobra occasionally lurk near the rim of abandoned Trapinch pits to shelter from midday heat.
+
+### Natural Enemies
+
+Unwary Nincada and Cacnea that tumble down the loose walls of Trapinch's pitfall become immediate prey for its crushing jaws. From above, swooping Mandibuzz and Swellow watch for Trapinch surfacing at dusk to dig a fresh den.

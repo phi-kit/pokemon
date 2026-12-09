@@ -13,3 +13,13 @@ Blitzle is the initial stage of its evolutionary family and does not evolve from
 ### Evolutions
 
 As Blitzle grows stronger and absorbs greater electrical charges from storm clouds, it evolves into Zebstrika. Its body becomes sleeker and far more tempestuous, enabling it to gallop at lightning speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Charging across sun-baked plains, Blitzle grazes peacefully alongside Deerling and Bouffalant, using its flashing mane to signal distant herd mates when storms roll in. Tiny Joltik occasionally ride unnoticed in its coat, sipping harmless static without slowing the energetic foal.
+
+### Natural Enemies
+
+Blitzle must outrun swift savanna predators like Liepard and Krokorok that ambush stragglers near watering holes. Aggressive territorial flyers like Unfezant and Braviary also dive at it when thunderstorms scatter its herd.

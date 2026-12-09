@@ -13,3 +13,13 @@ Venomoth evolves from Venonat upon completing its metamorphosis into a nocturnal
 ### Evolutions
 
 Venomoth is the adult final stage of its lineage and has no further evolutions. Mature individuals flutter silently toward bright lights at night, scattering potent scales with every wingbeat.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Venomoth flutters through humid night forests alongside Dustox, Butterfree, and Volbeat, drawn to nocturnal blooms and softly glowing clearings. Its spore-laden flights also help pollinate wandering Oddish and Gloom across dark woodland valleys.
+
+### Natural Enemies
+
+Venomoth is relentlessly pursued through the night sky by Noctowl, Golbat, and Honchkrow, which strike swiftly to avoid its toxic wing scales. Fire-lit predators like Houndoom and Magmar also incinerate its powdery clouds whenever it drifts too close to their lairs.

@@ -13,3 +13,13 @@ Spinda has no pre-evolution and does not belong to an evolving family. Walking w
 ### Evolutions
 
 Spinda does not evolve into any other Pokémon. Remarkably, the swirling crimson spots on its fur are unique to nearly every individual, with the odds of two Spinda sharing an identical pattern estimated at less than one in four billion.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spinda staggers amiably through ash-draped valleys alongside Swablu and Skitty, its unpredictable wobbling amusing gentle neighbors without ever provoking them. Calm Numel grazing along the same volcanic slopes pay no mind when a dizzy Spinda bumps harmlessly against their flanks.
+
+### Natural Enemies
+
+Predators like Skarmory and Mightyena often try to corner Spinda on the ash plains, though Spinda's baffling, erratic footwork frequently causes their lunges to miss completely. Stern brawlers like Hariyama and Breloom, however, quickly cut through its dizzying dance when it stumbles into their territory.

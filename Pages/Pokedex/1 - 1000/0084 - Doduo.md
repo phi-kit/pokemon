@@ -13,3 +13,13 @@ Doduo is a first-stage flightless bird species with no known pre-evolution. Born
 ### Evolutions
 
 Through sustained sprinting and physical maturation, one of Doduo's heads splits once more, evolving the bird into the three-headed Dodrio.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Doduo sprints across dry savannas alongside Ponyta, Tauros, and Girafarig, taking advantage of its twin heads to keep constant alternating watch for distant predators. Smaller grassland birds like Pidgey often trail behind its strides to snap up flushed insects.
+
+### Natural Enemies
+
+Flightless and exposed on open plains, Doduo is actively hunted by swift predators like Persian, Houndoom, and Fearow. Electric savanna prowlers such as Manectric and Raichu also easily outpace and corner solitary Doduo.

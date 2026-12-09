@@ -13,3 +13,13 @@ Sprigatito stands at the beginning of its evolutionary line, with no known pre-e
 ### Evolutions
 
 As Sprigatito matures and sharpens its agility through play and spirited bouts, it evolves into Floragato, standing upright and wielding a hidden vine capped with a hardened bud. With further refinement of its poise, sleight of hand, and botanical mastery, Floragato eventually evolves into Meowscarada, an enigmatic magician of the flora.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sprigatito often sunbathes in quiet meadows alongside Hoppip and Sunflora, sharing sunlit clearings where its sweet, therapeutic leaf-scent calms grazing neighbors. Its playful grooming habits also endear it to Fidough and Skitty, which frequently curl up near its fragrant fur during afternoon naps.
+
+### Natural Enemies
+
+Because its aromatic foliage attracts hungry herbivores and aggressive flyers, Sprigatito stays wary of Rookidee and Starly swooping into open pastures. It also fiercely guards its territory from Houndour and Yungoos, whose relentless pursuit disrupts its meticulous washing routines.

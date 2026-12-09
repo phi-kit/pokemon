@@ -13,3 +13,13 @@ Dusclops evolves from Duskull once the eerie wisp condenses into a completely ho
 ### Evolutions
 
 Dusclops evolves into Dusknoir when traded between Trainers while holding a Reaper Cloth. The eerie fabric channels transmissions from the spirit world, opening a ghostly maw across its torso and guiding it to escort lost souls home.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dusclops stands like a silent monolith in ancient burial mounds alongside Cofagrigus and Spiritomb, absorbing stray wisps of wandering energy into its hollow, bandaged core. Reclusive Claydol guarding nearby desert tombs occasionally share its timeless, motionless watch.
+
+### Natural Enemies
+
+Bold nocturnal marauders like Houndoom, Weavile, and Tyranitar refuse to be hypnotized by Dusclops's waving hands, shattering its eerie composure with relentless, shadowy assaults. Fierce psychic sentinels like Gardevoir and Metagross also keep Dusclops strictly confined to its forgotten hollows.

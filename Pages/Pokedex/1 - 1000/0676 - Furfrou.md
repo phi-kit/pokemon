@@ -17,3 +17,13 @@ Furfrou does not evolve into any other species. Its remarkable adaptability is e
 ### Alternative Forms
 
 While wild Furfrou wear a shaggy Natural Form, skilled groomers can style their dense coats into nine distinct trims: Heart Trim, Star Trim, Diamond Trim, Debutante Trim, Matron Trim, Dandy Trim, La Reine Trim, Kabuki Trim, and Pharaoh Trim. Trimming its coat not only alters Furfrou's silhouette and coloration with safe dyes, but also makes its movements noticeably swifter. Because its fur grows back naturally over time, a styled Furfrou gradually returns to its Natural Form unless regularly maintained.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Furfrou patrols estates and sunlit town squares alongside loyal canines such as Stoutland, Boltund, and Arcanine, sharing an instinct for vigilant guardianship. Its sleek, well-kept coat also puts it at ease around refined companions like Aromatisse and Floette.
+
+### Natural Enemies
+
+Sly nocturnal prowlers including Liepard, Thievul, and Zoroark routinely test Furfrou's perimeter in search of easy plunder. Aggressive pack rivals like Houndoom and Mightyena also bristle at its proud bearing along rural borders.

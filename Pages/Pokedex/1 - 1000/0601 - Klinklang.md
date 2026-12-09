@@ -13,3 +13,13 @@ Klinklang is the final stage of Klink's line, evolving from Klang once its red e
 ### Evolutions
 
 Klinklang does not evolve any further. Its self-sustaining clockwork core marks the apex of its mechanical lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spinning its high-energy red core at blistering speeds, Klinklang maintains a harmonious mechanical resonance with Magnezone, Metagross, and Golurk in magnetic caverns and ancient vaults. Ferrothorn and Galvantula also thrive undisturbed within its electric field.
+
+### Natural Enemies
+
+Klinklang fiercely repels subterranean titans like Excadrill, Gigalith, and Aggron whenever they disrupt the magnetic veins of its cavern. Blazing threats such as Heatmor, Volcarona, and Chandelure also pose lethal risks of overheating its core.

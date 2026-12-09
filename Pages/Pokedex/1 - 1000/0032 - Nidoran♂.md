@@ -13,3 +13,13 @@ Nidoran♂ is a first-stage species with no known pre-evolution. Even as a juven
 ### Evolutions
 
 As Nidoran♂ grows bolder and more combative through maturation, its horn thickens and its hide bristles with venom-laced spines, evolving into Nidorino. Exposure to a Moon Stone later triggers Nidorino's final evolution into Nidoking.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Alert and ears constantly swiveling, Nidoran♂ patrols grassland fringes alongside Nidoran♀, acting as an early sentinel while foraging near Ponyta and Doduo herds. It also coexists peacefully with Rattata and Sentret, whose nervous chatter helps signal approaching danger.
+
+### Natural Enemies
+
+Nidoran♂ is frequently stalked by Meowth, Ekans, and Pidgeotto, which try to strike from its blind spots before it can charge with its venomous horn. Territorial Mankey also harass young Nidoran♂ when their forest-edge territories overlap.

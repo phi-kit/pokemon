@@ -13,3 +13,13 @@ Totodile is a base-stage Pokémon with no pre-evolution. Energetic and fearless 
 ### Evolutions
 
 Through natural growth and battle experience, Totodile evolves into Croconaw, gaining a bulkier frame and rows of backward-slanted fangs. With further maturation, Croconaw evolves into its final form, the formidable Feraligatr.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Boisterous Totodile often splashes through shallow river bends alongside Buizel and Wooper, turning playful chases into cooperative foraging for water beetles. It also shares muddy basking banks with Corphish and Lotad, though its exuberant chomping occasionally tries their patience.
+
+### Natural Enemies
+
+Totodile's habit of snapping at anything that moves quickly earns retaliation from territorial Arbok and Seviper lurking in the reeds. Swooping Pelipper and Noctowl also watch the shallows closely, waiting to snatch unwary juveniles that venture too far from cover.

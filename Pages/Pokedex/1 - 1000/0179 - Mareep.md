@@ -13,3 +13,13 @@ Mareep is a base-stage Pokémon with no pre-evolution. Its fluffy wool continual
 ### Evolutions
 
 As Mareep matures and gains experience, it evolves into Flaaffy, shedding patches of wool to better insulate its rubbery skin. With further growth and battle experience, Flaaffy evolves into Ampharos, whose luminous tail serves as a beacon across vast distances.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mareep grazes in peaceful, crackling flocks alongside Miltank, Wooloo, and Skiddo, its static-charged wool discouraging biting insects from bothering the entire herd. Watchful Sentret often stand sentinel on nearby boulders, alerting the flock to approaching shadows.
+
+### Natural Enemies
+
+Houndour, Mightyena, and Luxio stalk the fringes of Mareep pastures, attempting to separate young stragglers from the static-shielded herd. Swooping Pidgeotto and Fearow also test the flock's defenses during dry summer afternoons.

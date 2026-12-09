@@ -17,3 +17,13 @@ Sliggoo evolves into Goodra only when it matures beneath falling rain or thick n
 ### Alternative Forms
 
 In the ancient Hisui region, Goomy evolved into Hisuian Sliggoo, a Dragon- and Steel-type regional variant. Iron-rich waters reacted with its skin to forge a heavy, metallic spiral shell across its back, slowing its movements and giving it a perpetually gloomy disposition while greatly boosting its resilience.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nearly blind and guided by its four waving feelers, Sliggoo trails slowly through misty swamps alongside Gastrodon, Ludicolo, and Politoed, sharing drenched reeds where its mucus never dries out. Castform drifting overhead in rain-cloud form often draws Sliggoo out to forage.
+
+### Natural Enemies
+
+Sliggoo's corrosive slime deters casual nibblers, yet frost-wielding predators such as Weavile, Froslass, and Abomasnow freeze its wet hide solid. Territorial dragons like Fraxure and sharp-eyed sylvan guardians like Florges also drive it from shared groves.

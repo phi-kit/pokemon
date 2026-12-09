@@ -13,3 +13,13 @@ Dodrio evolves from Doduo when a third head emerges, accompanied by three distin
 ### Evolutions
 
 Dodrio is the final stage of its evolutionary line and has no further evolutions. Its triple vigilance and blistering land speed make it an apex runner of open grasslands.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+With three vigilant heads scanning every horizon, Dodrio serves as an unofficial sentinel for grazing herds of Rapidash, Tauros, and Miltank across expansive steppes. Its tireless patrolling keeps smaller ambushers away from shared watering holes.
+
+### Natural Enemies
+
+Dodrio fiercely contests savanna supremacy with Braviary, Fearow, and Arcanine, kicking furiously whenever cornered. Insulated rock-dwellers like Rhydon and voltage-wielding Electabuzz also pose formidable threats across rocky prairie borders.

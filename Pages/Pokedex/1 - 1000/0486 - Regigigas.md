@@ -13,3 +13,13 @@ Regigigas is an ancient Legendary Pokémon with no pre-evolution. Legends claim 
 ### Evolutions
 
 Regigigas does not evolve into any other Pokémon. Though it slumbers for ages inside ancient temples like Snowpoint Temple, its titanic form remains unaltered across millennia.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Having sculpted its elemental kin from clay, ice, and magma after towing the continents into place, Regigigas shares an unbreakable ancient bond with Regirock, Regice, and Registeel.
+
+### Natural Enemies
+
+Other primordial shapers of earth and sea—specifically Groudon, Kyogre, and magma-born Heatran—disturb the continental balance Regigigas forged, rousing the sleeping colossus from its temple slumber.

@@ -13,3 +13,13 @@ Corphish is the base stage of its evolutionary line and has no pre-evolution. Or
 ### Evolutions
 
 Through fierce aquatic skirmishes and physical growth, Corphish evolves into Crawdaunt, gaining the Dark type along with a massive, scarred pair of pincers and an unruly, combative temperament.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Corphish's remarkable resilience allows it to thrive in murky ditches and brackish canals alongside Grimer and Wooper, scavenging fallen organic matter that other river species ignore. It shares rocky creek beds with quiet Krabby, though both keep a wary eye on each other's pincers.
+
+### Natural Enemies
+
+Fierce aquatic predators like Carvanha and Pelipper frequently target Corphish in clear streams, testing its hard shell with snapping jaws and crushing dives. Along grassy banks, territorial Breloom and Electrike swiftly drive the brash crustacean back into the water.

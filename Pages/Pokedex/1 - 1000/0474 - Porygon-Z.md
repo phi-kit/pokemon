@@ -13,3 +13,13 @@ Porygon-Z evolves from Porygon2—itself an upgraded evolution of the artificial
 ### Evolutions
 
 Porygon-Z does not evolve further, standing as the unstable, cutting-edge endpoint of the Porygon line. Researchers still debate whether its bizarre motions reflect a programming flaw or an alien mode of perception.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flickering erratically through electromagnetic fields and strange dimensional currents, Porygon-Z finds rare kinship among fellow anomalous entities like Rotom, Magnezone, and calculating Metagross.
+
+### Natural Enemies
+
+Solemn spirit-wardens like Dusknoir and chaotic Spiritomb clash with Porygon-Z whenever its erratic dimensional glitches bleed into the spirit realm. Sharp-minded Alakazam also struggle against its unpredictable, scrambled logic.

@@ -17,3 +17,13 @@ Zapdos has no known evolutions. As a Legendary avatar of lightning, it recharges
 ### Alternative Forms
 
 In Galar's Wild Area and Crown Tundra, a bellicose Fighting- and Flying-type regional variant called Galarian Zapdos races across rocky plains at nearly two hundred miles per hour. Though its wings have atrophied for flight, its immensely muscular legs deliver thunderous kicks capable of shattering a dump truck.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Riding towering thunderheads across open oceans and jagged peaks, Zapdos is trailed by storm-loving Electabuzz, Raichu, and Ampharos that gather beneath its wake to absorb stray lightning. Alongside its fellow elemental birds, it yields only to the ancient oceanic equilibrium maintained by Lugia.
+
+### Natural Enemies
+
+Zapdos fiercely battles Articuno and Moltres in sky-splitting territorial disputes whenever shifting pressure fronts drive their ranges together. Grounded alpine titans like Tyranitar, Garchomp, and Mamoswine also stand defiant against its roaring electrical tempests.

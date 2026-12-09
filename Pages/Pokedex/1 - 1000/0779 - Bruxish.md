@@ -13,3 +13,13 @@ Bruxish has no pre-evolutions and inhabits warm tropical seas from the start of 
 ### Evolutions
 
 Bruxish does not evolve into another species. Its thick, vivid scales shrug off even Mareanie spines as it grinds its teeth loudly to unleash paralyzing psychic waves.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bruxish is mostly solitary, yet it tolerates swift, non-threatening reef swimmers like Lumineon and Lanturn that keep well clear of its vibrating psychic range. Bottom-dwelling scavengers such as Relicanth also quietly trail behind it to feast on shattered shell fragments.
+
+### Natural Enemies
+
+Bruxish is the dreaded natural predator of Mareanie and Toxapex, crunching straight through their venomous spines with iron-hard teeth while shrugging off their poison. It also contests warm coastal reefs with aggressive hunters like Sharpedo, Golisopod, and Shellder.

@@ -13,3 +13,13 @@ Hippowdon evolves from Hippopotas once the desert-dwelling Pokémon grows into a
 ### Evolutions
 
 Hippowdon does not evolve further, representing the fully mature juggernaut of its evolutionary family. Its immense weight and swirling sandstorms make it a dominant force across arid regions.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Whipped into towering sandstorms by the ports along its back, Hippowdon's arid domain shelters burrowing Excadrill, dune-stalking Sandile, and soaring Flygon that thrive in the blinding grit.
+
+### Natural Enemies
+
+Short-tempered and fiercely territorial, Hippowdon clashes violently with rival sandstorm titan Tyranitar and aggressive Krookodile. Rain-summoning Bronzong also infuriate it by drenching its dry desert basins.

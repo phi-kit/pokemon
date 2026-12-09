@@ -13,3 +13,13 @@ Cubchoo is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 As Cubchoo endures harsh winters and masters the freezing power of its breath, it evolves into Beartic. Its slender frame expands into a towering polar juggernaut crowned with a jagged beard of solid icicles.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sniffling through snowy woodlands, Cubchoo tumbles playfully alongside Vanillite, Spheal, Snorunt, and Snom across frosty glades. Warm-hearted Darumaka and gentle Herdier occasionally comfort lost cubs during bitter winter gales.
+
+### Natural Enemies
+
+Cubchoo must steer clear of sneaky alpine predators like Sneasel and Weavile that stalk snowy trails. Aggressive snow-dwellers like Rufflet and hungry Liepard also force it to stay close to frozen thickets.

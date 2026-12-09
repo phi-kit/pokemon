@@ -13,3 +13,13 @@ Ursaring evolves from Teddiursa through natural maturation and battle experience
 ### Evolutions
 
 When exposed to a Peat Block beneath the light of a full moon, Ursaring evolves into Ursaluna, coating its massive frame in hardened peat and gaining the Ground type. Although Ursaluna was most common in the ancient Hisui region, an extraordinary, centuries-old specimen known as Bloodmoon Ursaluna was also discovered in the Timeless Woods of Kitakami.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Territorial Ursaring generally prefers solitude, yet it maintains a gruff tolerance for Donphan and Snorlax along broad mountain rivers where Basculin and Magikarp run thick. Small scavengers like Zigzagoon cautiously trail its foraging paths to collect berries shaken from tall trees.
+
+### Natural Enemies
+
+Ursaring wages fierce woodland wars against Primeape, Pangoro, and Beartic over prime berry thickets and winter hibernation caves. Angry swarms of Beedrill and Vespiquen also mob it relentlessly whenever it tears open hollow trees in search of honey.

@@ -13,3 +13,13 @@ Simipour evolves from Panpour upon resonating with a Water Stone. Favoring prist
 ### Evolutions
 
 Simipour does not evolve any further. Its Water Stone evolution marks the mature culmination of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drawn to pristine lakes and rushing rivers, Simipour maintains a harmonious bond with Simisage and Simisear, keeping their shared woodland borders lush and hydrated. It also coexists gracefully with Swanna and Lilligant along clear, flower-lined waterways.
+
+### Natural Enemies
+
+Simipour fiercely blasts away polluting intruders like Garbodor and Trubbish whenever their filth threatens its clean water sources. Territorial river predators such as Krookodile and Eelektross also force it to defend its favorite pools with high-pressure jets.

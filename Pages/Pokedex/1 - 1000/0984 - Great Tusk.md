@@ -13,3 +13,13 @@ Great Tusk has no known pre-evolutions. Classified as an ancient Paradox Pokémo
 ### Evolutions
 
 Great Tusk is not known to evolve into any other Pokémon. Its colossal tusks and armored hide embody a savage, primordial apex that requires no further transformation.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Stomping across the primordial floor of Area Zero, Great Tusk shares its ancient hunting grounds in rough coexistence with Slither Wing, Brute Bonnet, and Roaring Moon, united by the crater's primal energy. It tolerates tiny Glimmet drifting overhead without aggression.
+
+### Natural Enemies
+
+Great Tusk violently clashes with its futuristic counterpart Iron Treads whenever their rolling patrols intersect inside the Great Crater. Beyond the depths, its rampaging tusks also terrify native apex species such as Tyranitar, Baxcalibur, and Garchomp.

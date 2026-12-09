@@ -13,3 +13,13 @@ Cinccino evolves from Minccino through the catalyst of a Shiny Stone. Its lustro
 ### Evolutions
 
 Cinccino does not evolve any further. Its gleaming, oil-sheened pelt marks the completed perfection of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Coated in dust-repelling natural oil, Cinccino gravitates toward pristine, graceful companions like Lilligant, Swanna, Furfrou, and Audino. Together they keep woodland glades and sunlit meadows sparkling clean and welcoming.
+
+### Natural Enemies
+
+Cinccino harbors an intense rivalry with messy Pokémon like Garbodor, Muk, and Seismitoad, lashing out fiercely whenever grime threatens its immaculate fur. Prankster Whimsicott and unruly Scrafty also provoke its wrath by trashing its spotless nests.

@@ -13,3 +13,13 @@ Roserade evolves from Roselia when exposed to the luminous radiation of a Shiny 
 ### Evolutions
 
 Roserade does not evolve any further, standing as the elegant, fully blossomed zenith of its evolutionary family. Its masquerade-like foliage and hypnotic aroma mark its complete maturity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Roserade's intoxicating floral perfume draws grateful swarms of Vespiquen and Florges, maintaining lush, blooming clearings where few trespassers dare enter. Graceful Lilligant also flourish beside it, sharing sunlit glades in quiet harmony.
+
+### Natural Enemies
+
+Flame-bearing hunters such as Houndoom and Magmortar threaten Roserade's verdant sanctuaries, scorching its venomous thorny whips. Poison-resistant Crobat also dart through its twilight groves, unaffected by its toxic pollen.

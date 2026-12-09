@@ -13,3 +13,13 @@ Mothim evolves exclusively from male Burmy upon reaching maturity. Shedding the 
 ### Evolutions
 
 Mothim does not evolve further, representing the fully mature male endpoint of the Burmy family. Free of its former cloak, it spends its adult life drifting nomadically and raiding Combee hives for honey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flitting nocturnally from meadow to meadow, Mothim travels alongside migratory nectar-feeders such as Butterfree, Beautifly, and Vivillon. It rarely settles in one place, sharing blooming wildflowers peacefully with these fellow drifters.
+
+### Natural Enemies
+
+Because Mothim refuses to build its own nest and brazenly steals honey from Combee hives, it faces relentless pursuit from enraged Vespiquen swarms. It also clashes with lumbering Ursaring whenever both raid the same sweet-smelling tree hollows.

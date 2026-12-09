@@ -17,3 +17,13 @@ Lapras has no natural evolutions. Once driven close to extinction by overhunting
 ### Alternative Forms
 
 In the Galar region, Lapras infused with Gigantamax energy can become Gigantamax Lapras. Surrounded by a luminous ring of floating ice shards resembling a grand musical staff, it glides effortlessly through frozen seas as a towering, cruise-ship-sized vessel capable of transporting thousands.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Singing haunting, resonant melodies across icy northern seas, Lapras travels in gentle pods alongside Dewgong, Walrein, and Dragonair, guiding lost marine travelers through treacherous fog. Smaller coastal species like Seel, Corsola, and Staryu often gather safely in the calm wakes behind Lapras.
+
+### Natural Enemies
+
+Lapras must constantly stay vigilant against ruthless oceanic raiders such as Sharpedo, Gyarados, and Dhelmise that stalk solitary pods across deep trenches. Storm-charged Zapdos and territorial Beartic on pack ice also pose serious threats to its peaceful migrations.

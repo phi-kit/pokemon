@@ -13,3 +13,13 @@ Dracovish has no pre-evolutions, as it is restored from a mismatched combination
 ### Evolutions
 
 Dracovish does not evolve further. Despite its bizarre anatomy, its crushing bite and explosive sprinting speed represent its only form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dracovish patrols deep, ancient coastal trenches alongside Relicanth and Carracosta, sharing prehistoric hunting grounds far from bustling reefs. Graceful Milotic also slip past its territory peacefully by keeping to calmer surface waters.
+
+### Natural Enemies
+
+Dracovish engages in devastating underwater clashes with Gyarados, Sharpedo, and Drednaw, pitting its crushing prehistoric jaws against their ferocity. Agile Feraligatr also contest its favorite river mouths whenever it sprints along shallow bars.

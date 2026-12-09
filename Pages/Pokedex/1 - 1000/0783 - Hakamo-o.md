@@ -13,3 +13,13 @@ Hakamo-o evolves from Jangmo-o once the fledgling dragon develops the strength t
 ### Evolutions
 
 After rigorous solitary training and countless bouts against worthy rivals, Hakamo-o evolves into Kommo-o. Its body becomes cloaked in resonant, shimmering armor plates that ring like war drums.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hakamo-o echoes war cries through echoing gorges alongside dedicated martial Pokémon like Machoke, Lucario, and Falinks, respecting any rival that meets it head-on in fair combat. Armored canyon residents such as Lairon also coexist calmly near its training grounds.
+
+### Natural Enemies
+
+Hakamo-o aggressively tests its shedding scales against formidable predators like Gabite, Flygon, and Salamence, seeking ever tougher adversaries to temper its body. It remains fiercely wary of nimble fairy-aligned foes like Gardevoir and Togekiss that outmaneuver its heavy strikes.

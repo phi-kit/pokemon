@@ -13,3 +13,13 @@ Anorith is the revived initial stage of an ancient aquatic line and has no pre-e
 ### Evolutions
 
 Through growth and predatory experience, Anorith evolves into Armaldo, adapting its aquatic body to walk upright on dry land while hardening its shell into impenetrable stone armor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Anorith skims across warm, sun-dappled shallows alongside Kabuto and Corphish, using its undulating side wings to dart between submerged boulders in search of tiny shoreline prey. Quiet Staryu resting on the sandy floor rarely draw its attention.
+
+### Natural Enemies
+
+Territorial Crawdaunt and Carvanha patrol the same coastal rock pools, snapping at Anorith whenever it ventures away from the protective crevices of the reef. Overhead, sharp-eyed Pelipper and Wingull stoop whenever Anorith swims too close to the surface.

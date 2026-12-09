@@ -17,3 +17,13 @@ With growth and field experience, Zigzagoon evolves into Linoone, trading its er
 ### Alternative Forms
 
 In the Galar region, Zigzagoon appears in a distinct Dark- and Normal-type regional form known as Galarian Zigzagoon, sporting stark black-and-white fur and a bold, rowdy temperament. Researchers believe this restless Galarian population is actually the oldest, original form of the species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Zigzagoon's restless, zigzagging foraging trails inadvertently benefit Skitty and Sentret, as it noses beneath fallen logs and overturns stones to uncover hidden berries and grubs. Peaceful flocks of Taillow often follow behind it, plucking up insects stirred from the tall grass.
+
+### Natural Enemies
+
+Roving Poochyena and Meowth frequently ambush Zigzagoon to steal the shiny trinkets and berries it hoards in its cheek pouches. When cornered by swooping Swellow or Pidgeotto, Zigzagoon often resorts to playing dead until the predator loses interest.

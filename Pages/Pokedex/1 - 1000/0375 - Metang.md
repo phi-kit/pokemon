@@ -13,3 +13,13 @@ Metang evolves from Beldum through the remarkable magnetic fusion of two individ
 ### Evolutions
 
 When two Metang unite and synchronize their magnetic fields through seasoned battle experience, they fuse and evolve into Metagross. The resulting four-brain intellect rivals the fastest supercomputers ever built.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Metang cruises across high mountain plateaus alongside Magnezone and Aggron, using its twin linked brains and magnetic levitation to coordinate sweeping patrols over iron-rich valleys. Quiet Skarmory perched on the same storm-swept crags respect its unyielding aerial presence.
+
+### Natural Enemies
+
+Territorial mountain giants like Tyranitar, Camerupt, and Excadrill clash fiercely with Metang whenever it descends to hunt in rocky basins. Spectral ambushers like Gengar and Banette also slip past its physical armor to strike at its psychic core.

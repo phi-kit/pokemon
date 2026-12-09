@@ -13,3 +13,13 @@ Lillipup is the initial stage of its evolutionary line and has no pre-evolution.
 ### Evolutions
 
 Through steady growth and companionship, Lillipup evolves into Herdier. Its coat thickens dramatically, especially along its back, where a dense mantle of dark fur forms protective armor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Brave yet discerning, Lillipup quickly befriends gentle woodland neighbors like Audino, Minccino, and Deerling, using its sensitive facial whiskers to sense approaching weather or danger. It also plays amicably with Tepig and Pidove in quiet village outskirts.
+
+### Natural Enemies
+
+Lillipup carefully avoids overpowering predators like Liepard and Scolipede, wisely retreating rather than picking fights it cannot win. Mischievous Purrloin and territorial Scraggy also delight in taunting it from rooftops and alleyways.

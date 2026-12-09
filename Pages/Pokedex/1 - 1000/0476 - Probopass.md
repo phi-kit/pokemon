@@ -13,3 +13,13 @@ Probopass evolves from Nosepass when exposed to a potent special magnetic fieldâ
 ### Evolutions
 
 Probopass does not evolve further, representing the fully magnetized zenith of the Nosepass line. Radiating powerful electromagnetic waves in every direction, it commands its three Mini-Noses to scout and surround prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Guiding its three detached Mini-Noses with immense magnetic force, Probopass anchors itself along iron-rich mountains beside Magnezone, Aggron, and Metagross, humming in resonance with the earth's poles.
+
+### Natural Enemies
+
+Earth-shattering burrowers like Excadrill and boulder-hurling Rhyperior disrupt Probopass's carefully aligned magnetic fields, while aura-guided Lucario strike squarely through its heavy stone defenses.

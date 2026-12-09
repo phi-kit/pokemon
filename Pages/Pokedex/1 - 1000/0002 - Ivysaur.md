@@ -13,3 +13,13 @@ Ivysaur evolves from Bulbasaur once the seed on its back has soaked in enough so
 ### Evolutions
 
 When the bud on Ivysaur's back begins to emit a sweet, heady aroma and swells to the brink of blooming, the Pokémon is nearing its final evolution into Venusaur. Prolonged exposure to rich sunlight and seasoned maturity trigger the full unfurling of its massive flower.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As its budding flower swells with sweet nectar, Ivysaur attracts swarms of Beautifly, Butterfree, and Ribombee that help disperse its pollen across the woodland floor. It also shares damp, mossy groves peacefully with Bellsprout and Shroomish, which thrive in the mineral-rich earth surrounding its resting sites.
+
+### Natural Enemies
+
+Its rich floral aroma inevitably draws aggressive insectivores and herbivores such as Pinsir and Heracross looking to raid its sap. Territorial fire-dwellers like Magmar and roving Charmeleon are also dangerous rivals capable of scorching the dense thickets Ivysaur depends on.

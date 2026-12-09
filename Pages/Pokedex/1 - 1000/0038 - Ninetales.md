@@ -17,3 +17,13 @@ Ninetales is the final stage of its evolutionary line and has no further evoluti
 ### Alternative Forms
 
 Alolan Ninetales is an Ice- and Fairy-type regional variant revered as a sacred messenger of Alola's snowy mountains. Calm and majestic, it conjures fine ice crystals from its shimmering coat to shield itself and guide lost travelers safely off its mountain—though it is merciless to those who desecrate its home.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered across misty mountain ridges, Ninetales occasionally shares ancient wooded shrines with Absol, Lucario, and Gardevoir, all drawn to quiet places of deep natural energy. Smaller foxes and woodland grazers like Deerling and Stantler often shelter near its domain, safe from reckless hunters.
+
+### Natural Enemies
+
+Ninetales fiercely repels brazen territorial invaders such as Houndoom, Zoroark, and Weavile that attempt to claim its ancestral groves. Powerful rock and water rivals like Tyranitar, Gyarados, and Golduck also pose formidable threats when droughts force ranges to overlap.

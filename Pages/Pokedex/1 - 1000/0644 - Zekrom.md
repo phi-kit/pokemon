@@ -13,3 +13,13 @@ Zekrom is a Legendary Pokémon that does not evolve from any other species. Born
 ### Evolutions
 
 Zekrom does not evolve into any other Pokémon. Its lightning-generating tail already embodies peak Legendary power, though it can temporarily merge with Kyurem through the DNA Splicers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Embodying the thunderous pursuit of Ideals, Zekrom inspires deep awe among resolute guardians and visionaries such as Cobalion, Terrakion, Braviary, and Lugia. Its crackling aura empowers creatures that strive relentlessly to build a better world.
+
+### Natural Enemies
+
+Zekrom is bound in an ancient, sky-splitting rivalry with Reshiram, its twin of Truth, while both constantly guard against Kyurem, the hollow ice dragon that seeks to fuse with and consume their power. Ruthless agents of chaos like Hydreigon and Thundurus also clash against its righteous thunder.

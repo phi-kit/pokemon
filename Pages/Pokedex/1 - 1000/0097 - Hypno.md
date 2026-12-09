@@ -13,3 +13,13 @@ Hypno evolves from Drowzee once its psychic powers deepen and it masters the rhy
 ### Evolutions
 
 Hypno is the final stage of its evolutionary line and has no further evolutions. Mature individuals can put even wary observers to sleep in mere seconds, though some kindly Hypno assist insomniacs in clinics.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hypno haunts misty woodland borders alongside Musharna, Kadabra, and Noctowl, patrolling quiet twilight glades where unwary wanderers drift off to sleep. Eerie forest-dwellers like Haunter sometimes share the same foggy hollows in uneasy truce.
+
+### Natural Enemies
+
+Hypno is actively hunted and driven away by vigilant nocturnal protectors such as Arcanine, Houndoom, and Absol. Blade-wielding bugs like Scyther and shadowy ambushers like Gengar and Weavile also easily shatter its hypnotic focus.

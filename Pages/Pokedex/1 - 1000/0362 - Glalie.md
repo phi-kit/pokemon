@@ -17,3 +17,13 @@ Glalie is the final natural stage of its icy branch and does not evolve further.
 ### Alternative Forms
 
 When holding a Glalitite and resonating with a Trainer's Key Stone, Glalie undergoes Mega Evolution into Mega Glalie. Overflowing Mega energy violently shatters its lower jaw wide open, leaving it unable to close its mouth as relentless, subzero blizzards pour ceaselessly from its gaping maw.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Glalie roams howling blizzard peaks in icy tolerance of Abomasnow and Avalugg, thriving in subzero whiteouts where few other creatures can endure the freezing gales. Scavenging Sneasel sometimes trail behind Glalie to feast on frozen remnants left across the snowdrifts.
+
+### Natural Enemies
+
+Glalie ruthlessly freezes unwary mountain prey such as Vanillite and Spheal in solid ice, provoking fierce retaliation from protective Walrein and Mamoswine. Fiery titans like Blaziken and Camerupt, along with iron-clad Metagross, pose an overwhelming threat that can shatter its glacial armor.

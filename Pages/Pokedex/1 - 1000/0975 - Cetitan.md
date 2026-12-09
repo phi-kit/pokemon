@@ -13,3 +13,13 @@ Cetitan evolves from Cetoddle upon resonating with an Ice Stone, swelling into a
 ### Evolutions
 
 Cetitan is the final stage of its evolutionary line and does not evolve further. Drawing subzero energy into its central horn, it chills the surrounding air until snowstorms gather in its wake.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cetitan dominates the freezing peaks of Glaseado Mountain in peaceful coexistence with Abomasnow, Beartic, and Avalugg, carving wide paths through deep snowbanks that smaller alpine Pokémon use to travel. It also tolerates Frosmoth drifting near its frost-rimmed horn.
+
+### Natural Enemies
+
+Cetitan fiercely contests alpine ridges against territorial Baxcalibur and roaming Tyranitar, using its ice-coated horn to freeze the ground beneath rival titans. It also drives off Magmortar and Talonflame that venture too high into its subzero domain.

@@ -13,3 +13,13 @@ Bibarel evolves from Bidoof once the young rodent matures and adapts fully to li
 ### Evolutions
 
 Bibarel does not evolve further, serving as the fully matured master builder of its evolutionary line. Its sleek pelage and tireless dam construction represent its final stage of development.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bibarel's leak-proof dams of mud and gnawed timber transform rushing streams into calm ponds prized by Quagsire and Politoed. Swift Floatzel frequently patrol these newly formed basins, forming an unspoken partnership that keeps the waterways rich and peaceful.
+
+### Natural Enemies
+
+Massive river tyrants like Gyarados and Feraligatr resent Bibarel's dams blocking their hunting runs and frequently smash the structures apart. Hungry Ursaring also tear into Bibarel's lodges while raiding the ponds for trapped fish.

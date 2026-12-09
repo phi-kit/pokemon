@@ -17,3 +17,13 @@ Upon reaching maturity, Burmy undergoes a gender-divergent evolution. Female Bur
 ### Alternative Forms
 
 Burmy alters its appearance depending on the environment in which it last battled, weaving a Plant Cloak from forest leaves, a Sandy Cloak from desert grit and rock, or a Trash Cloak from urban insulation and scraps. Though these cloaks do not change Burmy's pure Bug typing, they directly determine the final form of a female that evolves into Wormadam.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clinging to twigs and rocky eaves, Burmy quietly shares wooded thickets with fellow camouflaged larvae like Pineco and Sewaddle. Peaceful Caterpie also graze nearby leaves without competing for the dead bark and moss Burmy weaves into its cloak.
+
+### Natural Enemies
+
+Sharp-eyed birds such as Starly, Taillow, and Spearow constantly peck apart Burmy's fragile cloak to reach the soft body hidden inside. Sudden gusts stirred up by passing Pidgeotto also strip away its protective covering.

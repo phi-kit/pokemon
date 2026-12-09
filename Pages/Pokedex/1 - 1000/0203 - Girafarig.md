@@ -13,3 +13,13 @@ Girafarig is a base-stage Pokémon with no pre-evolution. Even from birth, its t
 ### Evolutions
 
 When Girafarig masters the psychic move Twin Beam and continues to gain battle experience, it evolves into Farigiraf. The head and tail brains fuse into a synchronized partnership, with the hardened tail enclosing the neck like a protective hood that amplifies its psychic output tenfold.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Girafarig grazes across sunlit savannas alongside Stantler, Blitzle, and Gogoat, its ever-watchful tail head scanning the horizon while the main body lowers its neck to feed. Swablu and Pidgey sometimes perch along its back to pick off bothersome ticks.
+
+### Natural Enemies
+
+Ambush predators such as Liepard, Houndoom, and Pyroar stalk Girafarig from behind, only to be startled and bitten by the alert secondary brain on its tail. Territorial Tauros and Bouffalant also clash with it when dry-season watering holes shrink.

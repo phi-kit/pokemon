@@ -13,3 +13,13 @@ Spinarak is a base-stage Pokémon with no pre-evolution. Patient from birth, it 
 ### Evolutions
 
 As Spinarak matures and gains experience, it evolves into Ariados. Its body grows larger and more menacing, enabling it to spin silk from both its rear and its mouth to hunt actively at night.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spinarak weaves its patient snare webs in quiet forest understories, tolerating Venonat and Shroomish that forage beneath its threads without disturbing the silk. At night, it sometimes shares thorny thickets with Hoothoot, benefiting from the bird's tendency to scatter small insects toward its webs.
+
+### Natural Enemies
+
+Spinarak preys heavily on Ledyba, Cutiefly, and Caterpie, immobilizing them in tough silk until dusk falls. Conversely, it lives in constant danger of Taillow, Spearow, and Pineco, which pluck unwary spiders straight from their suspended lines.

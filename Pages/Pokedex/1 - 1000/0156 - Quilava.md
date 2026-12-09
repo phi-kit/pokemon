@@ -13,3 +13,13 @@ Quilava evolves from Cyndaquil after gaining sufficient maturity and combat conf
 ### Evolutions
 
 With further growth and seasoned battle experience, Quilava evolves into Typhlosion. In most regions it becomes a pure Fire-type capable of generating explosive heat shimmers, whereas Quilava that matured in the ancient Hisui region adapted to the local spiritual energy and evolved into Hisuian Typhlosion.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Quilava patrols arid ridges and volcanic foothills alongside Ponyta and Litleo, their combined heat discouraging larger intruders from encroaching on shared hunting grounds. It also tolerates Torkoal near thermal vents, resting beside the slower tortoise while its flame vents recharge.
+
+### Natural Enemies
+
+Territorial Golduck and Quagsire drive Quilava away from canyon rivers whenever drought forces it down to drink. In rocky gorges, it frequently clashes with Gligar and Onix, which ambush it from above or beneath the loose shale.

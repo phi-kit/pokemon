@@ -17,3 +17,13 @@ Lycanroc is the final stage of its evolutionary line and does not evolve further
 ### Alternative Forms
 
 Lycanroc appears in three distinct forms tied to the time of its evolution. Midday Form is swift and disciplined, Midnight Form is hunched and ferociously counterattack-driven, and the rare Dusk Form blends the calm focus of day with the burning intensity of night.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lycanroc hunts and patrols rugged ridges alongside similarly disciplined canyon dwellers like Arcanine and Lucario, respecting clear boundaries between neighboring territories. Calm highland grazers such as Gogoat and Mudsdale occasionally share its mountain passes without conflict when prey is plentiful.
+
+### Natural Enemies
+
+Lycanroc engages in fierce territorial duels with rival apex hunters like Krookodile, Houndoom, and Mightyena across sun-baked mesas and moonlit crags. Its midnight-prowling kin also provoke relentless brawls with powerhouse fighters such as Incineroar and Pangoro just for the thrill of combat.

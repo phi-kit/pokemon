@@ -13,3 +13,13 @@ Minun has no pre-evolution and remains in its compact, lively form throughout it
 ### Evolutions
 
 Minun does not evolve further. Alongside Plusle, its electric currents are even said to promote healthy blood circulation and soothe weary muscles when the pair perform together.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Minun shares an unbreakable ecological bond with Plusle, blending its negative currents with Plusle's positive sparks to create soothing showers of light that revitalize tired allies like Pikachu and Audino. Even shy Ralts will peek out from the brush to watch their joyful, synchronized routines.
+
+### Natural Enemies
+
+Opportunistic Meowth and Poochyena attempt to ambush Minun during heavy rainstorms, knowing it dislikes getting drenched and rushes to shelter beneath eaves or hollow logs. Burrowing Trapinch and Geodude also remain impervious to its sparks, driving Minun off rocky trails.

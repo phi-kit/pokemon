@@ -13,3 +13,13 @@ Obstagoon is a regional evolution unique to Galar, evolving from Galarian Linoon
 ### Evolutions
 
 Obstagoon is fully evolved and does not evolve further. Its booming vocal cords and defiant, arm-crossing counterstance mark the ultimate evolution of Galar's Zigzagoon line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Obstagoon bands together with rowdy, defiant alley-and-badland brawlers like Scrafty and Pangoro, respecting any creature bold enough to stand its ground and trade shouts. Boisterous Exploud also share its rocky canyons without backing down.
+
+### Natural Enemies
+
+Obstagoon clashes constantly with rival noise-makers like Toxtricity and silence-enforcers like Hatterene. Disciplined fighters like Machamp and Lucario also frequently break up its territorial blockades, while Boltund chases it away from upland pastures.

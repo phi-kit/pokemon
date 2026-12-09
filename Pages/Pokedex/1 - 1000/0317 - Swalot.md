@@ -13,3 +13,13 @@ Swalot evolves from Gulpin once its stretchy physiology and acidic stomach juice
 ### Evolutions
 
 Swalot is the final form of its evolutionary family and does not evolve further. Before swallowing large prey, it weakens its target by spraying toxic fluids from the pores dotting its pliable body.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swalot patrols overgrown marshes and forgotten hollows alongside Muk and Garbodor, acting as a tireless ecological recycler that swallows rotting timber and carrion whole. Scavenging Murkrow occasionally follow at a safe distance to pick over scraps dropped before Swalot's jaws close.
+
+### Natural Enemies
+
+Massive earth-shakers like Whiscash and Hippowdon contest the same swampy basins, effortlessly shrugging off Swalot's corrosive sprays while forcing it out of the mud. Fierce psychic hunters like Grumpig and Medicham also keep Swalot well clear of highland meadows.

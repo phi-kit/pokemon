@@ -13,3 +13,13 @@ Toxicroak evolves from Croagunk once its agile, opportunistic fighting style mat
 ### Evolutions
 
 Toxicroak does not evolve further, representing the fully developed peak of its evolutionary family. A mere scratch from its mature knuckle claws can incapacitate even formidable opponents.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Patrolling misty swamps with lethal venom dripping from its knuckle claws, Toxicroak shares murky territories peacefully with Seismitoad, Quagsire, and Muk, keeping rival intruders far from the mire.
+
+### Natural Enemies
+
+Sharp-eyed aerial hunters like Gliscor and Staraptor strike at Toxicroak from beyond the reach of its poisoned fists, while calculating Alakazam outmaneuver its sudden wetland ambushes.

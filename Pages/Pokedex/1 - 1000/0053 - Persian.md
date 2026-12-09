@@ -17,3 +17,13 @@ Persian is the final stage of its evolutionary branch and has no further evoluti
 ### Alternative Forms
 
 Alolan Persian is a Dark-type regional variant renowned for its plush, velvety coat and noticeably round face—a hallmark of Alolan aristocracy. Beneath its pampered exterior lies a cunning, ruthless fighter that toys with weaker opponents.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Aloof and calculating, Persian rarely keeps true companions, though it occasionally shares shadowed ridge territories with Liepard and Honchkrow when hunting over overlapping nocturnal grounds. Smaller scavengers like Poochyena sometimes trail behind it to claim scraps from its ambushes.
+
+### Natural Enemies
+
+Persian engages in vicious, high-stakes turf wars with Arcanine, Houndoom, and Primeape over woodland borders and hillside dens. Armored brawlers like Machoke and Rhydon also refuse to yield to Persian's stealthy strikes.

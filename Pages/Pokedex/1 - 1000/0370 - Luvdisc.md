@@ -13,3 +13,13 @@ Luvdisc has no pre-evolution and does not belong to an evolving family. Swimming
 ### Evolutions
 
 Luvdisc does not evolve further. Cherished by coastal romantics, legend holds that any couple fortunate enough to spot a wild Luvdisc together will be blessed with eternal love.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Luvdisc gathers in shimmering, heart-shaped schools across warm tropical reefs alongside Corsola, Alomomola, and Finneon, weaving through coral arches during the breeding season to turn the sea pink. Gentle Wailmer and Mantine drifting overhead provide welcome shade and shelter from reef sharks.
+
+### Natural Enemies
+
+Aggressive pelagic hunters like Sharpedo, Bruxish, and Pelipper slice straight through Luvdisc swarms, scattering the delicate fish into the tightest coral crevices. Swift Tentacruel trailing venomous tendrils across the reef also pose a constant danger at dusk.

@@ -13,3 +13,13 @@ Kleavor evolves from Scyther when the mantis is exposed to Black Augurite, a rar
 ### Evolutions
 
 Kleavor is a final branched evolution of Scyther and does not evolve further. Its heavy stone axes chip and sharpen through fierce clashes, becoming badges of honor among veteran warriors.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kleavor shares rugged, timber-lined foothills with sturdy rock-armored neighbors like Rhyperior, Gigalith, and Heracross, each carving out distinct territories without unnecessary bloodshed. Sudowoodo blending into its scarred tree trunks also escape its swinging axes.
+
+### Natural Enemies
+
+Kleavor regularly collides with heavy wetland and mountain rivals like Ursaluna, Empoleon, and Aggron, whose crushing blows can chip its prized stone axes. Fierce aquatic predators like Basculegion and Drednaw also drive it back from river crossings.

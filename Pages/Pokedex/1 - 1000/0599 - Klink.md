@@ -13,3 +13,13 @@ Klink is the initial stage of its evolutionary family and has no pre-evolution. 
 ### Evolutions
 
 As Klink's rotational energy builds through combat and maturation, a larger, central cog forms and it evolves into Klang. By altering its spinning direction, Klang communicates its emotions and launches its smaller minigear at foes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Interlocking its twin gears inside magnetic caverns, Klink hums in quiet harmony alongside Magnemite, Joltik, Tynamo, and Nosepass. Calm mineral dwellers like Roggenrola and Ferroseed also share its electrically charged vaults without friction.
+
+### Natural Enemies
+
+Klink's delicate gear alignment is constantly threatened by aggressive cavern diggers like Drilbur and Excadrill. Gem-seeking Sableye and fiery Heatmor also force it to spin rapidly and flee deeper into magnetic stone corridors.

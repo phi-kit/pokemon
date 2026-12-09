@@ -13,3 +13,13 @@ Skorupi is the first stage of its evolutionary line and has no pre-evolution. It
 ### Evolutions
 
 Through hardened survival and battle experience, Skorupi evolves into Drapion. Upon evolving, its insectoid traits give way to a brutal, heavily armored Dark/Poison frame with crushing pincers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lying motionless beneath arid sand for months on end, Skorupi shares sun-baked dune floors with Sandshrew, Trapinch, and Cacnea, waiting patiently to seize careless wanderers with its venomous tail.
+
+### Natural Enemies
+
+Aerial desert hunters such as Gligar, Vibrava, and Flygon spot Skorupi's protruding tail from aloft and swoop down to pluck it from its sandy ambush.

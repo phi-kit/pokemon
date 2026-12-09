@@ -17,3 +17,13 @@ Weezing is the final stage of its evolutionary line and has no further evolution
 ### Alternative Forms
 
 Galarian Weezing is a Poison- and Fairy-type regional variant crowned with towering stovepipe chimneys and billowing green mustache clouds. Rather than polluting the air, it inhales toxic industrial smog, metabolizes the pollutants for energy, and vents remarkably clean, purified air from its smokestacks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Weezing thrives in dense sulfurous bogs and abandoned ruins alongside Muk, Garbodor, and Arbok, purifying rotting garbage into swirling clouds of concentrated toxins. Acid-hardy Victreebel and Vileplume flourish in the murky lowlands beneath its drifting territory.
+
+### Natural Enemies
+
+Weezing faces relentless pressure from powerful psychic rivals like Alakazam, Gardevoir, and Metagross that keep its noxious haze from spreading into verdant forests. Storm-calling Pidgeot and Suicune also scatter its fumes whenever winds shift.

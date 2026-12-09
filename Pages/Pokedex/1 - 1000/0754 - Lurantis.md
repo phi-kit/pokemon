@@ -13,3 +13,13 @@ Lurantis evolves from Fomantis under the radiance of daytime sun, transforming t
 ### Evolutions
 
 Lurantis is the final stage of its evolutionary line and does not evolve further. Its sweeping petal-scythes slice through the air with razor-sharp solar beams.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lurantis maintains immaculate forest clearings alongside graceful plant dwellers like Lilligant, Tsareena, and Leavanny, relying on bright floral backdrops to sustain its petal-like camouflage. Pollinators such as Ribombee and Butterfree often flutter harmlessly around it, reinforcing its floral illusion.
+
+### Natural Enemies
+
+Lurantis uses its dazzling disguise to ambush careless insect and bird interlopers like Scyther, Pinsir, and Toucannon that mistake it for an ordinary blossom. Its heavy reliance on sunlight also makes it fiercely hostile toward Salazzle and Houndoom, whose scorched trails destroy the lush clearings it requires.

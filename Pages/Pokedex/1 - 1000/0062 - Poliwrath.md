@@ -13,3 +13,13 @@ Poliwrath evolves from Poliwhirl upon exposure to a Water Stone, packing its fra
 ### Evolutions
 
 Poliwrath is a final-stage evolution with no further stages. Mature individuals are renowned for swimming effortlessly across entire oceans using nothing but a powerful front crawl.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A powerhouse of both river and ocean currents, Poliwrath occasionally shares coastal surf zones with Blastoise, Machoke, and Floatzel, respecting their strength while patrolling deep channels. Smaller aquatic species like Goldeen and Marill thrive in the calm coves Poliwrath keeps free of raiders.
+
+### Natural Enemies
+
+Poliwrath engages in fierce aquatic brawls with Gyarados, Feraligatr, and Kingler over prime coastal fishing territories. High-voltage predators like Electabuzz and Zapdos, along with psychic masters such as Alakazam, are among its most dangerous natural foes.

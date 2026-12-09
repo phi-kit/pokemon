@@ -13,3 +13,13 @@ Heliolisk evolves from Helioptile upon absorbing the luminous energy of a Sun St
 ### Evolutions
 
 Heliolisk is the final stage of its evolutionary line and does not evolve further. A single Heliolisk flaring its frill under bright sun can generate enough power to illuminate a skyscraper.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Heliolisk sprints across arid flats in loose coexistence with Volcarona, Solrock, and Cacturne, thriving in the blazing sunlight that drives most other desert creatures underground. Its presence near basking Torkoal often warns the slow tortoise of approaching sandstorms.
+
+### Natural Enemies
+
+Apex desert predators including Krookodile, Flygon, and Hippowdon relentlessly pursue Heliolisk across dry basins, shrugging off its jolts with thick, earthy hides. Overhead, Braviary and Mandibuzz also swoop down whenever its sprint slows in the shade.

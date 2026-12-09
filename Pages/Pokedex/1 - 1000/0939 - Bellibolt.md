@@ -13,3 +13,13 @@ Bellibolt evolves from Tadbulb through the stimulating energy of a Thunder Stone
 ### Evolutions
 
 Bellibolt is the final stage of its evolutionary line and does not evolve further. Though its broad facial bumps resemble eyes, its true eyes are tiny beads tucked above its wide mouth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bellibolt lounges lazily along damp marshes and river deltas beside Clodsire and Quagsire, unbothered by rainstorms or thick mud. Its buoyant, cheerful temperament also makes it a tolerant neighbor to Azumarill and Slowbro sharing sunny lily-padded pools.
+
+### Natural Enemies
+
+Bellibolt unleashes jolting electrical discharges from its belly-dynamo whenever hungry Kilowattrel, Veluza, or Krookodile lunge at its false eye-bumps. It also drives off Barraskewda and Sharpedo that venture too far upriver into its calm hunting lagoons.

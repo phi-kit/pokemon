@@ -13,3 +13,13 @@ Durant does not evolve from any other Pokémon. Clad in gleaming steel armor for
 ### Evolutions
 
 Durant does not evolve into any other Pokémon. Its strength lies not in further metamorphosis, but in the seamless teamwork and ironclad defenses of its colony.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carving intricate steel-walled labyrinths beneath mountains, Durant coexists peacefully with quiet mineral dwellers like Ferroseed, Klink, and Carbink that do not threaten its nest architecture. Fellow armored insects like Escavalier occasionally respect its rigid discipline from afar.
+
+### Natural Enemies
+
+Durant's entire evolutionary arms race is defined by its mortal war against Heatmor—clad in iron armor to resist fiery tongues, entire colonies swarm in coordinated waves to drive the anteater from their tunnels. They also wage fierce underground turf wars against Excadrill, Galvantula, and Aggron.

@@ -13,3 +13,13 @@ Wigglytuff evolves from Jigglypuff upon contact with a Moon Stone, refining its 
 ### Evolutions
 
 Wigglytuff has no further evolutions. Mature individuals can inhale vast volumes of air to inflate their bodies to twenty times their normal size when startled or angered.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wigglytuff presides gently over lush hillside glades alongside Clefable, Blissey, and Togekiss, using its plush resilience and calming voice to maintain harmony among smaller meadow dwellers. Grazing Mareep and Wooloo often bed down near Wigglytuff for warmth and security.
+
+### Natural Enemies
+
+Wigglytuff is harassed by sharp-clawed raiders like Weavile, Persian, and Bisharp that seek to puncture its puffed-up posture. Loud, boisterous rivals like Exploud and toxic ambushers such as Muk and Weezing also threaten its tranquil meadow sanctuaries.

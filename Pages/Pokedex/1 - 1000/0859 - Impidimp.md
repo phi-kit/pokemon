@@ -13,3 +13,13 @@ Impidimp is the first stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 As Impidimp feeds on greater frustration and grows craftier through battle, it evolves into Morgrem. Continued maturation and dark cunning eventually cause Morgrem to evolve into Grimmsnarl.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Impidimp skulks through glowing mushroom woods alongside Sableye and Gastly, trading petty pranks and feeding on the frustration of lost travelers. Sly Nickit also occasionally trail in its wake to nab dropped food.
+
+### Natural Enemies
+
+Radiant, empathetic fairies like Sylveon and Togetic fiercely drive Impidimp away, starving it of the negative emotions it craves. Watchful Indeedee also actively clear it out of peaceful glades.

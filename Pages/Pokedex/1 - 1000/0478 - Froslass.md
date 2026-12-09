@@ -13,3 +13,13 @@ Froslass evolves exclusively from female Snorunt upon exposure to the shimmering
 ### Evolutions
 
 Froslass does not evolve further, representing the haunting, fully matured branch of the Snorunt family. Haunting snowbound peaks, it exhales breath at minus 58 degrees Fahrenheit to freeze favored travelers and display them in its icy lair.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting through blizzard-swept mountain passes, Froslass shares frozen, spectral haunts with Weavile, Alolan Ninetales, and Mismagius, haunting lonely trails with chilling grace.
+
+### Natural Enemies
+
+Territorial Abomasnow fiercely contest Froslass's snowy peaks, while flame-bearing Houndoom melt the frozen chambers where it displays its icy trophies. Aura-sensing Lucario also track it down to shatter its frozen traps.

@@ -13,3 +13,13 @@ Klawf has no known pre-evolutions. From hatching, it clings upside down to sheer
 ### Evolutions
 
 Klawf is not known to evolve into any other Pokémon. Though individuals that feed on rare Herba Mystica can grow to staggering Titan proportions, its standard biological lineage consists of a single stage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Perched upside down along Paldean canyon cliffs, Klawf maintains a silent truce with Lycanroc and Carbink, sharing steep mineral ledges without contesting their dens. Smaller scavengers like Nacli occasionally gather beneath its roosts to collect mineral dust dislodged during its climbs.
+
+### Natural Enemies
+
+Klawf ambushes passing prey such as Sandile, Yungoos, and Lechonk from overhead ledges, clamping down with immense shear force before retreating upward. In turn, it faces relentless pressure from Bombirdier, Corviknight, and Tinkatuff seeking its prized, regenerative claws.

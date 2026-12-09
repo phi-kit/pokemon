@@ -13,3 +13,13 @@ Treecko is the initial stage of its evolutionary line and does not evolve from a
 ### Evolutions
 
 Through seasoned battle experience and steady physical maturation, Treecko evolves into Grovyle, growing long leaf-like appendages that let it leap effortlessly between treetops. In time, a fully matured Grovyle can evolve further into Sceptile, becoming the undisputed guardian of its woodland territory.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Treecko shares the high forest canopy with Seedot and Shroomish, alerting them to approaching storms by sensing subtle shifts in air humidity through its sensitive tail. It also tolerates passing Beautifly and Ninjask, whose erratic flights stir up the small bark-dwelling insects Treecko prefers to stalk.
+
+### Natural Enemies
+
+Aggressive Taillow and Starly frequently swoop through the upper branches looking to snatch young Treecko from their sunning perches. On the forest floor, roving Poochyena and Ekans force the small gecko back into the highest boughs whenever it descends to drink.

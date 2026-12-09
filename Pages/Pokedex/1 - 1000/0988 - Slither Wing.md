@@ -13,3 +13,13 @@ Slither Wing has no known pre-evolutions. Classified as an ancient Paradox Poké
 ### Evolutions
 
 Slither Wing is not known to evolve into any other Pokémon. Its fiery, feathery wings and muscular forelegs represent a complete, prehistoric anomaly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crawling across sunlit stone ledges inside Area Zero, Slither Wing basks in ancient warmth alongside Great Tusk and Gouging Fire, radiating intense thermal energy from its plush, fiery wings. Its primordial presence is quietly respected by native Volcarona peering into the crater.
+
+### Natural Enemies
+
+Slither Wing locks into fierce territorial battles with its futuristic mirror Iron Moth, as well as Iron Thorns and Iron Treads encroaching on its sunlit cliffs. It also repels aggressive flyers like Talonflame and Salamence with scorching bursts of scale-fire.

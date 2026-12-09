@@ -13,3 +13,13 @@ Poipole is the first stage of its extra-dimensional evolutionary line and has no
 ### Evolutions
 
 When Poipole matures and masters the draconic power of Dragon Pulse, it evolves into Naganadel. Its small, playful body elongates into a swift, venom-loaded hornet-dragon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Playful and endlessly curious, Poipole bonds easily with lively, expressive Pokémon like Pikachu, Toxtricity, and Smeargle, giggling as it splatters glowing venom in artistic arcs. In its home dimension, it also coexists harmoniously with fellow Ultra Beasts such as Blacephalon and Stakataka.
+
+### Natural Enemies
+
+Poipole's mischievous venom sprays frequently irritate watchful island guardians like Tapu Koko, Tapu Lele, and Silvally whenever it strays through an Ultra Wormhole. Territorial predators such as Crobat, Salazzle, and Dragalge also snap at it when it trespasses into their caverns.

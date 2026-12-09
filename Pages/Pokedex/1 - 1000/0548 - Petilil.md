@@ -13,3 +13,13 @@ Petilil is the base stage of its evolutionary family and has no pre-evolution. F
 ### Evolutions
 
 When exposed to the radiant energy of a Sun Stone, Petilil evolves into Lilligant, blooming with an exquisitely fragrant crown blossom. In the mountainous terrain of ancient Hisui, exposure to a Sun Stone instead guided Petilil to evolve into Hisuian Lilligant, a nimble Grass/Fighting-type dancer.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Thriving only where soil is rich and water is pure, Petilil shares lush forest clearings with Cottonee, Swadloon, and Panpour, whose nutrient-rich water helps its leaves stay glossy. Gentle Deerling and Audino quietly graze near its sunlit patches.
+
+### Natural Enemies
+
+Petilil is frequently targeted by hungry forest pests like Venipede and Swoobat drawn to its bitter, revitalizing leaves. Messy intruders such as Trubbish and Garbodor also drive it away by fouling the pristine earth it depends upon.

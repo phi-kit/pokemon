@@ -17,3 +17,13 @@ When exposed to the radiant wavelengths of a Shiny Stone, Floette evolves into F
 ### Alternative Forms
 
 Like Flabébé, Floette appears in five natural color variants—Red, Yellow, Orange, Blue, and White Flower—matching the bloom it bonded with in youth. Ancient Kalosian legends also tell of a singular Eternal Flower Floette, cradling a dark, crimson-and-black blossom of a species long extinct; steeped in ageless vitality and wielding immense power, this unique Floette cannot evolve into Florges.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Floette dances through sunlit glades with Lilligant, Sunflora, and Butterfree, reviving drooping petals with gentle gusts of pollen-rich air. It often cooperates with Spritzee and Comfey to keep hidden woodland gardens vibrant through dry spells.
+
+### Natural Enemies
+
+Polluting creatures like Garbodor, Muk, and Weezing poison the soil of Floette's cherished flowerbeds, provoking its fierce indignation. Steel-shelled raiders such as Scizor and Corviknight also shred its blossoms when passing through meadowland.

@@ -17,3 +17,13 @@ Banette is the final natural stage of its evolutionary family and does not evolv
 ### Alternative Forms
 
 When holding a Banettite and resonating with a Trainer's Key Stone, Banette undergoes Mega Evolution into Mega Banette. Its immense pent-up malice bursts open zippers across its limbs and torso, unleashing massive clawed shadow hands and such overwhelming cursed power that even its own Trainer must stay vigilant.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Banette haunts misty woodland clearings and abandoned ruins alongside Mimikyu and Gengar, bonded by a shared, simmering resentment and a knack for unsettling midnight ambushes. Quiet Sableye prowling the same shadowy halls keep a wary, unspoken truce with the vengeful doll.
+
+### Natural Enemies
+
+Serene protectors like Gardevoir and Absol swiftly confront Banette whenever its cursed energy begins poisoning peaceful groves. Fierce nocturnal pack leaders such as Mightyena, Honchkrow, and Houndoom also tear into Banette without hesitation if it intrudes upon their hunting grounds.

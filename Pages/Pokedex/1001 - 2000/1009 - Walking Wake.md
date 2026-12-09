@@ -13,3 +13,13 @@ Walking Wake has no known pre-evolutions. An enigmatic ancient Paradox Pokémon 
 ### Evolutions
 
 Walking Wake is not known to evolve into any other Pokémon. Striding effortlessly across the surface of water on powerful bipedal legs, it remains a solitary, prehistoric marvel.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Striding across the crystal-clear pools of Area Zero, Walking Wake roams in primal fellowship with Gouging Fire and Raging Bolt, commanding the crater's ancient waters with majestic poise. Its mist-wreathed presence also draws quiet reverence from Suicune and Milotic.
+
+### Natural Enemies
+
+Walking Wake fiercely opposes futuristic anomalies such as Iron Leaves, Iron Boulder, and Iron Crown whenever their sharp, calculated patrols disturb its sacred springs. It also drives off aggressive aquatic rivals like Gyarados and Veluza.

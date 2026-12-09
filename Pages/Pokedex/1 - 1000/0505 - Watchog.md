@@ -13,3 +13,13 @@ Watchog evolves from Patrat once the scout Pokémon's instincts and territorial 
 ### Evolutions
 
 Watchog does not evolve into any other Pokémon. Its heightened night vision and glowing warning stripes mark the mature peak of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Standing upright with glowing stripes through the night, Watchog forms an effective neighborhood watch alongside Herdier and Audino, keeping nocturnal prowlers away from shared grasslands. Herd animals like Sawsbuck rely on its shrill warning cries to evade unseen ambushes.
+
+### Natural Enemies
+
+Watchog's bright warning patterns regularly draw the ire of nocturnal hunters like Liepard and Zoroark, which resent having their ambushes spoiled. Aggressive urban scavengers such as Scrafty and Garbodor also clash with it when encroaching on its meticulously patrolled burrows.

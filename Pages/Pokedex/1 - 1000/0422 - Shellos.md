@@ -17,3 +17,13 @@ Through steady growth along rocky shorelines and tidal flats, Shellos matures in
 ### Alternative Forms
 
 Shellos exhibits two distinct regional forms separated by the towering Mt. Coronet range: the pink-and-white West Sea form adapted to warmer western currents, and the blue-and-green East Sea form suited to colder eastern waters. Researchers note that diet and water temperature long ago shaped these two enduring coastal varieties.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clinging to tide-washed stones along eastern and western coasts, Shellos shares rocky tidal pools peacefully with Wooper, Corsola, and Pyukumuku. These slow-moving shore dwellers graze on algae together as the surf recedes.
+
+### Natural Enemies
+
+Opportunistic shorebirds like Wingull and Pelipper try to scoop up Shellos from exposed rocks, only to recoil from the harmless purple fluid it oozes when squeezed. Pinching Krabby also harass it along sandy mudflats.

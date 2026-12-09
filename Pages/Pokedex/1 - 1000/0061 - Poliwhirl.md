@@ -13,3 +13,13 @@ Poliwhirl evolves from Poliwag once its legs and arms fully develop, enabling it
 ### Evolutions
 
 Poliwhirl has two distinct evolutionary paths. Exposing it to a Water Stone triggers its transformation into the powerful, brawny Poliwrath, while exchanging it in a trade between trainers while it holds a King's Rock causes it to evolve into the regal, croaking Politoed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Poliwhirl patrols muddy riverbanks and misty marshes alongside Wartortle, Quagsire, and Marshtomp, sharing damp reed beds where its slick skin stays constantly hydrated. It also coexists peacefully with Slowpoke, taking advantage of the calm eddies around the larger Pokémon.
+
+### Natural Enemies
+
+Poliwhirl must evade swooping Fearow and Pelipper when venturing onto open flats to forage for insects. Electric marsh-hunters like Raichu and Electabuzz, as well as snapping Carnivine and Victreebel, pose lethal threats along overgrown swamp borders.

@@ -13,3 +13,13 @@ Starly is the foundational stage of its evolutionary family and has no pre-evolu
 ### Evolutions
 
 Through constant foraging, flight practice, and skirmishes, Starly matures into Staravia, growing a sweeping crest and a bolder, more territorial disposition. With sustained battle experience, Staravia eventually evolves into the fierce aerial predator Staraptor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Starly gathers in boisterous flocks across open fields, often foraging beside Pidgey and Taillow to overwhelm ground-dwelling insects by sheer numbers. Grazing Bidoof tolerate the noisy birds nearby, as Starly flocks scatter immediately at the first sign of a stalking predator.
+
+### Natural Enemies
+
+Stealthy meadow hunters like Shinx and Glameow constantly stalk Starly flocks from the tall grass, waiting for stragglers to separate from the group. Cunning Sneasel also raid their twilight roosts in orchard trees, while Starly itself relentlessly hunts Wurmple and Cherubi.

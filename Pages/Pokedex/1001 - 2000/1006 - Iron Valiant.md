@@ -13,3 +13,13 @@ Iron Valiant has no known pre-evolutions. Classified as a futuristic Paradox Pok
 ### Evolutions
 
 Iron Valiant is not known to evolve into any other Pokémon. Rumored in old expedition lore to be the creation of a visionary seeking the ultimate psychic warrior, it remains a singular, unchanging anomaly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Engineered as an apex futuristic sentinel, Iron Valiant patrols the deepest crystal chambers of Area Zero alongside Iron Jugulis, Iron Moth, and Iron Bundle. Its cold, disciplined bladework draws quiet, distant fascination from native Gallade and Gardevoir.
+
+### Natural Enemies
+
+Iron Valiant locks into blinding, high-speed duels with its primal rival Roaring Moon, as well as Flutter Mane and Scream Tail whenever ancient anomalies breach its sector. It also dispatches hostile Ceruledge and Kingambit without hesitation.

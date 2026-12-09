@@ -13,3 +13,13 @@ Politoed evolves from Poliwhirl—which itself evolves from Poliwag—when trade
 ### Evolutions
 
 Politoed is a fully evolved Pokémon and does not evolve further. The curled hair on its crown serves as a badge of leadership, summoning Poliwag and Poliwhirl from afar with its booming, resonant cries.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Politoed acts as a charismatic chorus leader over moonlit marshes, rallying Quagsire, Seismitoad, and Lombre into booming nocturnal symphonies that signal approaching rain. Peaceful Lotad and Surskit gather around its lily-pad thrones, basking in the humid air it favors.
+
+### Natural Enemies
+
+The resonant croaking of Politoed inevitably draws hungry Arbok, Seviper, and Noctowl gliding silently over the reeds. Territorial Crawdaunt and Electabuzz also disrupt its marshland gatherings, scattering the chorus into the dark water.

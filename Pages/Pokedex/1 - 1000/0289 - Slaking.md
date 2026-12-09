@@ -13,3 +13,13 @@ Slaking is the final evolution of Vigoroth, completing a remarkable cycle that b
 ### Evolutions
 
 Slaking stands at the end of its evolutionary line and does not evolve further. Despite being famed as the laziest Pokémon alive, it quietly stores immense muscular force that can flatten rivals in a single devastating strike.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slaking lounges beneath ancient fruit trees where Passimian and Tropius gather, passively tolerating smaller Pokémon like Skitty and Swablu that curl up against its massive, warm flank. Because few predators dare approach the sleeping titan, its clearing becomes an accidental haven for timid herbivores.
+
+### Natural Enemies
+
+Ambitious challengers like Hariyama and Pangoro occasionally test their might against a waking Slaking, only to learn how terrifying its brief bursts of power can be. Clever scavengers like Sableye and Weavile try to pilfer its piled fruit during its long stretches of immobility.

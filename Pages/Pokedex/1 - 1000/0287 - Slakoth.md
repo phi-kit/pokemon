@@ -13,3 +13,13 @@ Slakoth is the beginning of its evolutionary line and does not evolve from any o
 ### Evolutions
 
 Surprisingly, as Slakoth matures, its sluggishness erupts into boundless restlessness when it evolves into Vigoroth. Yet once Vigoroth grows even older and stronger, that frenetic energy subsides again as it evolves into the colossal, indolent Slaking.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slakoth drowses peacefully among the highest boughs alongside Komala and Seedot, its utter stillness reassuring other canopy sleepers that no threat is nearby. Gentle Tropius often allow Slakoth to rest in the shade of their broad leafy wings during the hottest afternoons.
+
+### Natural Enemies
+
+Opportunistic Murkrow and Aipom occasionally try to pester a sleeping Slakoth for the meager leaves within its reach, though its sheer lethargy often bores them into leaving. Stealthy arboreal hunters like Seviper and Ariados pose a real threat if they climb into its resting tree.

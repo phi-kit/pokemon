@@ -13,3 +13,13 @@ Cufant is the first stage of its evolutionary line and has no pre-evolutions. Or
 ### Evolutions
 
 As Cufant builds immense physical strength through arduous work and battle, its bright bronze body oxidizes into a weathered verdigris coat and it evolves into Copperajah.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cufant lumbers peacefully through quarries and rocky foothills alongside Mudbray, Phanpy, and Machoke, cheerfully hauling boulders side by side. Sturdy Roggenrola also share its dusty trails without fear.
+
+### Natural Enemies
+
+Fierce fire-wielders like Heatmor and Carkol threaten to blister Cufant's soft copper hide if it wanders near volcanic vents. Aggressive Excadrill and Sandaconda also drive it away from loose hillside burrows.

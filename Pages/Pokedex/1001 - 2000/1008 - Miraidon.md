@@ -17,3 +17,13 @@ Miraidon is not known to evolve into any other Pokémon. Instead of undergoing e
 ### Alternative Forms
 
 Miraidon reconfigures itself across five specialized operating modes. Ultimate Mode unleashes its full combat output with blazing electric horns and hovering thrusters, while Low-Power Mode conserves energy during peaceful travel. Depending on the terrain, it shifts smoothly into Drive Mode for rapid ground travel, Aquatic Mode with jet propulsion across water, and Glide Mode by extending energy membranes to soar across chasms.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered in futuristic accounts as the Iron Serpent, Miraidon glides effortlessly on crackling jets alongside Cyclizar, Iron Valiant, and Iron Treads through the shimmering strata of Area Zero. Its luminous energy circuits also harmonize with the crystalline aura of Terapagos.
+
+### Natural Enemies
+
+Miraidon fiercely contests territory against its primal counterpart Koraidon, illuminating the Great Crater with thunderous clashes whenever their paths cross. It also overpowers rampaging ancient predators like Great Tusk and Roaring Moon.

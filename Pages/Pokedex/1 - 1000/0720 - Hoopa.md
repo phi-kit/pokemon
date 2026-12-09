@@ -17,3 +17,13 @@ Hoopa does not evolve into any other species. Its playful, diminutive appearance
 ### Alternative Forms
 
 Hoopa exists in two dramatically different states: Hoopa Confined and Hoopa Unbound. Normally restrained as the mischievous Psychic- and Ghost-type Hoopa Confined, its true might was sealed long ago inside an artifact called the Prison Bottle. When the Prison Bottle is opened, Hoopa reclaims its colossal six-armed Psychic- and Dark-type form, Hoopa Unbound, whose massive rings can bend dimensions and summon legendary treasures—until the seal's lingering magic draws it back into its confined form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mischievous and unpredictable, Hoopa delights in pulling pranks alongside fellow tricksters and hoarders such as Sableye, Rotom, Zoroark, and Klefki, whisking away shiny curiosities through its golden rings. Mismagius and Mimikyu also revel in the surreal chaos it leaves behind.
+
+### Natural Enemies
+
+Cosmic guardians of space, time, and order—including Dialga, Palkia, Giratina, and Rayquaza—stand fiercely opposed to Hoopa's reckless dimensional rifts. Zygarde and watchful psychics like Alakazam and Gardevoir also strive to contain its spatial mischief.

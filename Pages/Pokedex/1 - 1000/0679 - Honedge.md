@@ -13,3 +13,13 @@ Honedge is the first stage of its evolutionary line and has no pre-evolutions. A
 ### Evolutions
 
 As Honedge sharpens its spectral edge through battle and experience, it splits and duplicates itself to evolve into Doublade. Later, when Doublade absorbs the eerie radiance of a Dusk Stone, it evolves into Aegislash.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Honedge drifts through ancient armories and moss-grown ruins alongside Litwick, Duskull, and Klefki, bound by a shared resonance with forgotten human relics. It often rests undisturbed beside Bronzor and Golurk, which guard the same weathered halls.
+
+### Natural Enemies
+
+Metal-craving Tinkatink and Tinkaton eagerly hunt Honedge to salvage its spectral steel, while Heatmor and Houndour threaten its cloth hilt with searing flames. Subterranean burrowers like Excadrill also shatter the ruins where it slumbers.

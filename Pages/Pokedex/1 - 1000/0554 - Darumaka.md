@@ -17,3 +17,13 @@ Unovan Darumaka matures naturally through vigorous growth and battle into Darman
 ### Alternative Forms
 
 In the snowy highlands of Galar, Darumaka adapted into a frosty Ice-type regional variant known as Galarian Darumaka. Over generations in subzero climates, its internal fire sac cooled and became a cold-producing organ, turning its coat snowy white and fueling playful snowball fights.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Radiating cozy warmth from its internal fire, Darumaka is warmly welcomed by chilly wanderers like Tepig, Pansear, and Cubchoo during frigid desert nights. Even gentle Audino and Deerling occasionally huddle near its resting rocks to share its soothing heat.
+
+### Natural Enemies
+
+Darumaka's boisterous energy frequently sparks scuffles with territorial Sandile, Scraggy, and Dwebble across rocky badlands. Cold-hearted hunters like Sneasel and aggressive water-dwellers like Tympole also douse its spirits whenever their territories meet.

@@ -13,3 +13,13 @@ Sandile is the first stage of its evolutionary line and has no pre-evolution. Dw
 ### Evolutions
 
 Through desert survival and combat maturation, Sandile evolves into Krokorok. Rising onto its hind legs, it gains sharper eyesight protected by a specialized membrane that lets it hunt even in the dead of night.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slipping beneath warm desert dunes, Sandile shares arid wastes peacefully with Trapinch and Cacnea, benefiting from the shifting sands they inhabit without directly competing for burrows. It also tolerates distant Maractus rooted near desert oases.
+
+### Natural Enemies
+
+Sandile frequently clashes with territorial desert neighbors like Darumaka, Scraggy, and Dwebble over sun-warmed hunting ridges. Swooping raptors such as Rufflet, Vullaby, and Archeops also force it to stay buried with only its eyes and snout exposed.

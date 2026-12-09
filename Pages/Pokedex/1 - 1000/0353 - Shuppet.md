@@ -13,3 +13,13 @@ Shuppet is the first stage of its evolutionary line and has no pre-evolution. Dr
 ### Evolutions
 
 As Shuppet absorbs deeper reserves of resentment and matures through spectral encounters, it evolves into Banette. Its simple cloth-like form condenses into a zipper-mouthed cursed doll driven by fierce vengeance.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shuppet drifts silently beneath the eaves of forgotten mountain shrines alongside Duskull and Phantump, feeding quietly on lingering sorrow and bitter thoughts carried on the midnight breeze. Nocturnal Murkrow perched on the same dark rooftops share its eerie vigils without conflict.
+
+### Natural Enemies
+
+Radiant, empathetic Pokémon like Gardevoir, Togetic, and Audino naturally repel Shuppet, their warm, joyful presence starving the little phantom of the dark emotions it craves. Fierce nocturnal hunters like Mightyena and Houndoom also snap at Shuppet whenever it drifts too close to their dens.

@@ -13,3 +13,13 @@ Cottonee is the initial stage of its evolutionary line and does not evolve from 
 ### Evolutions
 
 Cottonee evolves into Whimsicott when bathed in the warm radiance of a Sun Stone. The solar catalyst expands its cottony fleece into a lush, mischievous mane and grants it the power to slip through the tiniest cracks like a gust of wind.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting on sunlit breezes like tufts of living silk, Cottonee naturally gathers alongside Petilil, Sewaddle, and Deerling in quiet, flower-strewn meadows. Gentle Audino and Leavanny often shelter it when sudden gusts threaten to scatter its flock.
+
+### Natural Enemies
+
+When cornered by swooping predators like Pidove, Unfezant, or Purrloin, Cottonee sheds puffs of cotton as decoys to slip away. Scorching desert wanderers such as Darumaka and venomous Venipede also pose grave dangers to its delicate downy body.

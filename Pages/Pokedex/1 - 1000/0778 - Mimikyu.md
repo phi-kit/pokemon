@@ -17,3 +17,13 @@ Mimikyu does not evolve into another species. Rather than changing form through 
 ### Alternative Forms
 
 Mimikyu alternates between its upright Disguised Form and its slumped Busted Form. When a fierce attack strikes its cloth, the rag's makeshift neck snaps sideways to absorb the blow, leaving Mimikyu shaken until it can painstakingly repair its disguise.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mimikyu seeks quiet solidarity among fellow lonely or shadowy Pokémon like Banette, Shuppet, Sableye, and Phantump, lurking in dim woodlands and abandoned buildings where nobody pries beneath its rag. Gentle forest ghosts such as Gengar and Duskull also share its nocturnal haunts amicably.
+
+### Natural Enemies
+
+Driven by deep, aching envy of its sunny popularity, Mimikyu harbors an intense rivalry toward Pikachu and Raichu, reacting with sudden hostility whenever they cross paths. Aggressive dark hunters like Houndoom and Honchkrow also threaten it by tearing carelessly at its treasured disguise.

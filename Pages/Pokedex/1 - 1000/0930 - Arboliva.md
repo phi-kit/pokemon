@@ -13,3 +13,13 @@ Arboliva is the final form of the line that begins with Smoliv and matures throu
 ### Evolutions
 
 Arboliva stands at the end of its evolutionary line and is not known to evolve further. Its restorative oil and protective presence mark the full bloom of its botanical life cycle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Compassionate and serene, Arboliva showers soothing, nutrient-rich oil upon weakened Deerling, Skiddo, and Sawsbuck during dry seasons, acting as a guardian of arid groves. Florges and Bellossom frequently tend the wildflowers beneath its sweeping boughs in quiet harmony.
+
+### Natural Enemies
+
+When provoked by destructive intruders such as Pyroar, Scovillain, or rampaging Tauros, Arboliva sheds its calm demeanor and bombards them with high-velocity olives. It also drives away swarms of hungry Lokix and Heracross that threaten to defoliate its sanctuary.

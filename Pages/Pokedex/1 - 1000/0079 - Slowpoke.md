@@ -17,3 +17,13 @@ Kantonian Slowpoke branches into two distinct forms: through maturation (famousl
 ### Alternative Forms
 
 In the Galar region, generations of grazing on the spicy Galarica seeds along the Isle of Armor gave rise to the pure Psychic-type Galarian Slowpoke. Its tail and forehead carry a golden hue from the accumulated spice, and its vacant gaze occasionally sharpens with sudden flashes of intense focus.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slowpoke shares one of nature's most famous symbiotic bonds with Shellder, dangling its sweet tail into coastal waters where Shellder eagerly latch on to feed and anchor themselves. Along quiet riverbanks, Slowpoke also lounges peacefully beside Psyduck, Poliwag, and Squirtle.
+
+### Natural Enemies
+
+Because of its famously sluggish reflexes and prized tail, Slowpoke is relentlessly targeted by opportunistic predators such as Ekans, Meowth, and Sharpedo. Swooping hunters like Fearow and Honchkrow also harass Slowpoke whenever it dozes too far from deep water.

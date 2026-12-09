@@ -13,3 +13,13 @@ Accelgor evolves from Shelmet through the mutual trade exchange with Karrablast,
 ### Evolutions
 
 Accelgor does not evolve any further. Its fluid, ninja-like agility and high-velocity strikes represent the completed form of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Having shed its heavy shell to gain blinding ninja agility, Accelgor shares swift, disciplined camaraderie with fellow speedsters like Ninjask, Greninja, and Mienshao. Damp wetland guardians like Seismitoad also tolerate its misty, silent sprints.
+
+### Natural Enemies
+
+Accelgor is locked in an iconic, lifelong rivalry with Escavalier—the armored knight wearing the very shell it once abandoned—constantly outmaneuvering its heavy lances in blurred woodland duels. Dry desert heat from Darmanitan and predators like Braviary and Galvantula also threaten its moisture-dependent body.

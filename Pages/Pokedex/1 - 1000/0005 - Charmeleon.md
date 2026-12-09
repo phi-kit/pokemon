@@ -13,3 +13,13 @@ Charmeleon evolves from Charmander as the young lizard grows taller, develops sh
 ### Evolutions
 
 After tempering its body and internal furnace through arduous battles and continued maturation, Charmeleon sprouts great wings and evolves into Charizard. This dramatic transformation allows it to take to the skies and unleash scorching torrents of flame.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fierce and independent, Charmeleon rarely forms close bonds, yet it tolerates the presence of Magmar and Houndoom around geothermal fissures where all three hunt for mineral-rich prey. Scavengers like Vullaby and Murkrow often trail behind it from a safe distance, picking over the scorched remnants of its hunts.
+
+### Natural Enemies
+
+Charmeleon frequently locks into vicious territorial disputes with Gabite, Rhydon, and Graveler over sunlit rocky crags. Aquatic ambushers like Poliwrath and Golduck also pose severe hazards whenever Charmeleon descends into river canyons to drink.

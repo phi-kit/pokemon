@@ -13,3 +13,13 @@ Druddigon does not evolve from any other Pokémon. Warming its body by absorbing
 ### Evolutions
 
 Druddigon does not evolve into any other Pokémon. Its rugged, cave-dwelling draconic form is complete as a solitary apex predator.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Basking on sun-warmed cliff ledges to keep its cold-blooded body active, Druddigon shares rugged cavern complexes peacefully with Gabite, Noivern, and Golurk. Quiet mineral dwellers like Sableye also scuttle past its rocky perches without drawing its ire.
+
+### Natural Enemies
+
+Druddigon clashes savagely with Excadrill, Haxorus, and Archeops over sunlit cave entrances and narrow subterranean tunnels. Because bitter cold immobilizes it, icy predators like Beartic, Cryogonal, and Vanilluxe are among its most feared adversaries.

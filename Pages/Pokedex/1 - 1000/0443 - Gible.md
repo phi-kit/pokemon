@@ -13,3 +13,13 @@ Gible is the first stage of its evolutionary line and has no pre-evolution. Hatc
 ### Evolutions
 
 Through fierce foraging and combat experience, Gible matures into Gabite, growing sleeker limbs and a gleaming obsession with gemstones. With sustained battle mastery, Gabite eventually evolves into the supersonic apex predator Garchomp.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nesting in narrow cavern fissures warmed by geothermal vents, Gible shares arid canyon floors with fellow ambush burrowers like Trapinch, Sandile, and Larvitar, snapping up careless passersby.
+
+### Natural Enemies
+
+Because Gible despises the cold, wandering Sneasel and Snover easily drive it deep into its tunnels. Gliding Gligar also swoop down to snatch prey right out from under its snapping jaws.

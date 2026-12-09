@@ -17,3 +17,13 @@ Exposure to a Fire Stone triggers Kantonian Vulpix's evolution into the mystical
 ### Alternative Forms
 
 After migrating to the snowy peaks of Alola to escape competition, Vulpix adapted into the Ice-type Alolan Vulpix. Known locally as Keokeo, it breathes subzero frost from its mouth and forms gleaming ice crystals across its snowy white fur.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Vulpix often shares sunlit woodland clearings and hillside dens with Growlithe, Eevee, and Fennekin, engaging in playful chases while keeping watch for larger hunters. Its warm fur and gentle embers also attract chilly Butterfree and Beautifly on crisp autumn mornings.
+
+### Natural Enemies
+
+Young Vulpix is frequently targeted by larger forest predators such as Persian, Houndoom, and Pidgeotto, forcing it to rely on feigned injuries and flickering illusions to escape. Water-dwelling ambushers like Golduck and Poliwhirl also deter it from lingering near forest streams.

@@ -17,3 +17,13 @@ Vivillon is the final, adult stage of its evolutionary line and does not evolve 
 ### Alternative Forms
 
 Vivillon is celebrated by researchers for exhibiting twenty distinct wing patterns shaped by the climate, terrain, and atmospheric conditions of its birthplace. Eighteen regional patterns—including Meadow, Polar, Tundra, Continental, Garden, Elegant, Icy Snow, Modern, Marine, Archipelago, High Plains, Sandstorm, River, Monsoon, Savanna, Sun, Ocean, and Jungle—reflect habitats from frozen wastes to lush tropics. Two exceptionally rare patterns, the ornate Fancy Pattern and the striking Poké Ball Pattern, are prized oddities seldom witnessed in the wild.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Vivillon drifts across flower-strewn valleys alongside Butterfree, Ribombee, and Florges, pollinating wild blooms and scattering vibrant scales across the breeze. It also gathers nectar in peaceful harmony with Combee, Lilligant, and Sunflora.
+
+### Natural Enemies
+
+Swift aerial insectivores such as Swellow, Yanmega, and Talonflame pursue Vivillon through open meadows for its bright wings. Web-weaving hunters like Ariados and Galvantula also string traps across its favorite nectar corridors.

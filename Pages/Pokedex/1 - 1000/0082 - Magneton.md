@@ -13,3 +13,13 @@ Magneton evolves from Magnemite when three individuals bind together via powerfu
 ### Evolutions
 
 Exposing Magneton to the concentrated charge of a Thunder Stone—or training it within a special high-intensity magnetic field such as Mt. Coronet—rearranges its molecular structure, fusing the trio into the saucer-like Magnezone.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Generating intense magnetic fields that draw thunderclouds overhead, Magneton hovers above rocky plateaus alongside Electrode, Ampharos, and Probopass, amplifying shared electromagnetic currents. Steel-eating Aggron and Metang occasionally linger nearby to absorb stray mineral charge.
+
+### Natural Enemies
+
+Magneton's greatest natural foes are earth-shakers like Dugtrio, Rhydon, and Nidoking, whose seismic tremors disrupt its hovering formation. Scorching rivals such as Charizard, Magmar, and Arcanine also easily melt through its linked steel bodies.

@@ -13,3 +13,13 @@ Gogoat evolves from Skiddo once the gentle Mount Pokémon matures into a powerfu
 ### Evolutions
 
 Gogoat is the final evolution of its line and does not evolve further. Leading herds across rocky highlands, it relies on its broad horns and endurance to navigate treacherous slopes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gogoat leads highland herds across alpine ridges alongside Sawsbuck, Mudsdale, and Ampharos, using its keen sensitivity to guide travelers and livestock away from rockslides. In lower valleys, it shares sunlit clearings with Florges and Trevenant.
+
+### Natural Enemies
+
+Apex predators of the highlands and savannas, including Pyroar, Weavile, and Beartic, relentlessly challenge Gogoat's sturdy horns. Territorial clashes also erupt with Bouffalant and Braviary over prime mountain grazing ledges.

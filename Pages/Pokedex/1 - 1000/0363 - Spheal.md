@@ -13,3 +13,13 @@ Spheal is the initial stage of its evolutionary line and does not evolve from an
 ### Evolutions
 
 As Spheal matures and grows stronger in frigid polar seas, it evolves into Sealeo, developing a remarkably sensitive nose for balancing objects and testing new scents. Continued growth eventually leads Sealeo to evolve into the tusked herd leader Walrein.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spheal rolls gleefully across drifting ice floes alongside Seel, Piplup, and Wailmer, clapping its flippers in unison whenever the pod spots a rich shoal of fish beneath the pack ice. Gentle Lapras gliding through the polar channels often shelter young Spheal from rough surf.
+
+### Natural Enemies
+
+Prowling polar predators like Beartic, Sneasel, and Sharpedo stalk the edges of drifting floes looking to separate clumsy Spheal from its pod. Overhead, hungry Kilowattrel and Pelipper occasionally dive at solitary Spheal bobbing in open leads.

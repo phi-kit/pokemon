@@ -17,3 +17,13 @@ Mewtwo has no natural evolutions. As a unique genetic anomaly engineered for ult
 ### Alternative Forms
 
 Mewtwo can undergo two distinct Mega Evolutions when paired with specific Mega Stones: Mewtwonite X swells its physique into a towering Psychic- and Fighting-type powerhouse capable of crushing skyscrapers with its bare hands, whereas Mewtwonite Y streamlines its body into a compact, levitating form of pure Psychic brilliance that focuses its mind to unimaginable heights.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Haunting deep, secluded caverns far from civilization, Mewtwo forms almost no natural alliances, yet it occasionally grants silent sanctuary to displaced, mistreated wildlife like Absol, Lucario, and Gardevoir that seek refuge from conflict. Rarely, it shares an uneasy cosmic understanding with fellow psychic anomalies like Jirachi.
+
+### Natural Enemies
+
+Mewtwo harbors an intense, existential rivalry with its genetic progenitor Mew, clashing over the very nature of purpose and power whenever their paths cross. Extraterrestrial and apex psychic invaders such as Deoxys, Darkrai, and Tyranitar are met with overwhelming telekinetic hostility.

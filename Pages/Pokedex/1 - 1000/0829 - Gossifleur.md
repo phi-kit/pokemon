@@ -13,3 +13,13 @@ Gossifleur is the initial stage of its evolutionary line and has no pre-evolutio
 ### Evolutions
 
 Once Gossifleur absorbs abundant sunshine and matures through growth and battle, its bright petals give way to a plush crown of cotton and it evolves into Eldegoss.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gossifleur blooms brightest in meadows shared with Butterfree and Ribombee, whose gentle visits help carry its revitalizing pollen across wide valleys. Peaceful grazers like Wooloo also favor its sunlit hillsides, keeping taller weeds trimmed so it can bask freely.
+
+### Natural Enemies
+
+Gluttonous Skwovet and Greedent regularly uproot Gossifleur patches in search of sweet roots and seeds. Fiery Sizzlipede and careless Salandit also threaten its dry pollen tufts whenever they wander into sun-baked clearings.

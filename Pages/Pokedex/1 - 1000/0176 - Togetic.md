@@ -13,3 +13,13 @@ Togetic evolves from Togepi when the young Pokémon feels deep joy and forms a t
 ### Evolutions
 
 When exposed to the brilliant energy of a Shiny Stone, Togetic evolves into its final form, Togekiss. Its wings expand into a sleek, soaring silhouette said to appear only in peaceful lands free of strife.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Togetic drifts effortlessly over blossoming meadows, scattering sparkling joy-dust that invigorates Bellossom, Flabébé, and Comfey. It seeks out kind-hearted woodland dwellers like Blissey and Gardevoir, lingering in sanctuaries where peace and harmony prevail.
+
+### Natural Enemies
+
+Drawn away from regions plagued by strife, Togetic actively avoids quarrelsome Primeape, Houndoom, and Honchkrow whose harsh territoriality drains its vitality. Predatory Skarmory and Fearow also force it into dense mist whenever it crosses open mountain passes.

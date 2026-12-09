@@ -17,3 +17,13 @@ Machamp has no further natural evolutions. Having mastered every known martial a
 ### Alternative Forms
 
 In Galar, Machamp carrying the Gigantamax factor can become Gigantamax Machamp. Surging Dynamax energy courses through its glowing orange forearms, magnifying its punching force to the scale of a devastating bomb while letting it effortlessly lift massive cargo ships.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Standing atop windswept mountain crags, Machamp shares high-altitude ranges with Golem, Conkeldurr, and Lucario, bound by an unspoken warrior's code over the steepest peaks. Smaller rock-dwellers like Onix and Aggron generally give Machamp respectful clearance along shared cliff faces.
+
+### Natural Enemies
+
+Machamp fiercely contests alpine dominance with Tyranitar, Ursaring, and Salamence in thunderous battles that reshape entire ridges. Elusive psychic and spectral adversaries like Alakazam, Gengar, and Gardevoir remain its most frustrating and dangerous foes.

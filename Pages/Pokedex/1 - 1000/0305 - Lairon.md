@@ -13,3 +13,13 @@ Lairon evolves from Aron once the young ore-eater sheds its smaller shell and te
 ### Evolutions
 
 As Lairon grows larger and hardens its armor through countless territorial clashes, it evolves into Aggron. Rising upright onto massive hind legs, it claims an entire mountain as its personal domain.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lairon shares deep subterranean iron veins with Onix and Excadrill, tolerating their massive tunnels so long as they leave its preferred mineral springs undisturbed. Its thunderous territorial clashes occasionally send sparks cascading down shafts where appreciative Torkoal bask near the warmth.
+
+### Natural Enemies
+
+Rival iron-armored grazers like Bastiodon and Metang fiercely contest Lairon's mineral-rich mountain slopes, locking armored heads in spark-flying duels. Aggressive Hariyama and Machamp also challenge Lairon when it descends into lower foothills to feed on exposed iron deposits.

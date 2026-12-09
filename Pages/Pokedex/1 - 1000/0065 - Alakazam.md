@@ -17,3 +17,13 @@ Alakazam has no further natural evolutions. Having reached extraordinary mental 
 ### Alternative Forms
 
 When resonating with an Alakazite and a trainer's Key Stone, Alakazam undergoes Mega Evolution into Mega Alakazam. Abandoning all muscular strength in favor of pure psychic energy, it floats in a meditative pose surrounded by five levitating spoons and sees every detail of an opponent's life at a glance.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Alakazam rarely seeks company, yet it shares remote mountain plateaus and ancient ruins with Metagross, Gardevoir, and Slowking in silent intellectual coexistence. Subtle psychic species like Espeon and Xatu occasionally cross its domain without triggering territorial conflict.
+
+### Natural Enemies
+
+Alakazam's greatest natural adversaries are spectral and shadowy predators like Gengar, Weavile, and Tyranitar, whose dark auras disrupt its mental calculations. Relentless blade-wielding insects such as Scyther and Scizor also pose grave physical danger if they close the distance.

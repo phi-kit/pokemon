@@ -17,3 +17,13 @@ Deoxys does not evolve into any other Pokémon. Its malleable, DNA-like physiolo
 ### Alternative Forms
 
 Deoxys can freely reconfigure its cellular structure into four distinct Formes—Normal Forme, Attack Forme, Defense Forme, and Speed Forme—by resonating with cosmic radiation or touching special meteorites. Normal Forme balances its alien faculties; Attack Forme elongates its arms into razor-sharp, double-helical whips for devastating offense; Defense Forme broadens its torso into a thick, impenetrable dome; and Speed Forme streamlines its entire body into a sleek, lightning-fast silhouette built for blinding velocity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from an extraterrestrial virus mutated by a cosmic laser, Deoxys has few true earthly allies, yet strange cosmic wanderers like Elgyem, Beheeyem, and Minior resonate faintly with the auroral signals emitted from its crystalline chest. Observing Solrock and Lunatone occasionally track its silent passage across the night sky without hostility.
+
+### Natural Enemies
+
+Rayquaza is Deoxys's sworn stratospheric adversary, intercepting the alien intruder in cataclysmic, shape-shifting battles the moment it enters the ozone layer. On the rare occasions it descends toward polar auroras, territorial predators like Weavile, Gengar, and Tyranitar react to its uncanny presence with immediate aggression.

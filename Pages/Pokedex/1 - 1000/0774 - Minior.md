@@ -17,3 +17,13 @@ Minior does not evolve into another species. Its life cycle centers on the impac
 ### Alternative Forms
 
 Minior shifts between its rugged Meteor Form, encased in a dense rocky shell, and its vibrant Core Form once that outer armor shatters. Depending on the atmospheric particles it absorbed while forming, its radiant Core gleams in Red, Orange, Yellow, Green, Blue, Indigo, or Violet.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Minior drifts gracefully through the upper atmosphere alongside cosmic wanderers like Clefairy, Lunatone, Solrock, and Elgyem, absorbing high-altitude dust before descending toward the surface. Once its outer shell cracks on rare tranquil nights, gentle meadow Pokémon like Jigglypuff gather to admire its glowing core.
+
+### Natural Enemies
+
+High in the ozone layer, Minior is a primary food source for the sky dragon Rayquaza, which sweeps through drifting clusters to devour them whole. Lower in the atmosphere, swift aerial predators such as Swellow, Talonflame, and Braviary also snap at falling Minior before they can shield themselves.

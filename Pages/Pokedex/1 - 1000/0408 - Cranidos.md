@@ -13,3 +13,13 @@ Cranidos is an ancient Pokémon restored from a Skull Fossil and has no pre-evol
 ### Evolutions
 
 Through fierce combat and physical maturation, Cranidos evolves into Rampardos. Its cranial bone thickens into an unstoppable battering ram capable of shattering skyscrapers with a single charge.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+In primeval jungles and rugged badlands, Cranidos roams alongside fellow ancient browsers like Tropius and Archen, shattering deadwood that uncovers hidden grubs and berries. Young Tyrunt occasionally share its rocky canyons before growing too territorial.
+
+### Natural Enemies
+
+Cranidos shares an ancient, head-rattling rivalry with Shieldon, endlessly testing its iron-hard skull against the armored herbivore's face. Swooping Aerodactyl also prey upon careless Cranidos caught in open clearings.

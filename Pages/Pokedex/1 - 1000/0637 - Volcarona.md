@@ -13,3 +13,13 @@ Volcarona evolves from Larvesta after an arduous, fiery metamorphosis inside a f
 ### Evolutions
 
 Volcarona does not evolve any further. Its incandescent wings and solar majesty represent the radiant culmination of its lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered in ancient lore as a living replacement for the sun during ash-darkened winters, Volcarona is cherished by freezing woodland wildlife like Deerling, Audino, Lilligant, and Leavanny, whose lives its warm scales once saved. Solar spirits like Solrock and Ninetales also bask calmly in its radiant aura.
+
+### Natural Enemies
+
+Volcarona shares an elemental rivalry with its frosty nocturnal counterpart Frosmoth, as well as icy mountain titans like Beartic, Cryogonal, and Vanilluxe whose blizzards clash with its blazing scales. It also fiercely opposes life-draining Chandelure and destructive predators like Hydreigon and Tyranitar.

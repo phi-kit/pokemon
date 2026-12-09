@@ -17,3 +17,13 @@ Standard Sneasel evolves into Weavile when it gains battle experience at night w
 ### Alternative Forms
 
 In the rugged mountains of ancient Hisui, Sneasel adapted into a Fighting- and Poison-type regional variant known as Hisuian Sneasel. Unlike its pack-oriented Johto counterpart, Hisuian Sneasel is a solitary cliff climber with purple-and-white fur and curved, venom-laced claws that paralyze prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cunning Sneasel hunts in coordinated packs through snowy pine forests, occasionally trailing larger prowlers like Abomasnow and Glalie to scavenge what they leave behind. In dense twilight woods, it shares a wary, opportunistic truce with Murkrow when raiding shared foraging grounds.
+
+### Natural Enemies
+
+Sneasel is infamous for scaling trees under cover of darkness to raid the nests of Pidgey and Spearow, devouring eggs before the parents can drive it off. It also clashes violently with Zangoose, Delibird, and Ursaring over mountain caves and winter food caches.

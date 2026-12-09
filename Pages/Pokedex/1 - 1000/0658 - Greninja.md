@@ -17,3 +17,13 @@ Greninja does not evolve any further, standing as the complete form of its line.
 ### Alternative Forms
 
 Rare Greninja blessed with the Battle Bond phenomenon can undergo a remarkable resonance with a deeply trusted Trainer, assuming the form known as Ash-Greninja. In this heightened state, Greninja's markings shift to mirror its partner, its legs and reflexes surge with power, and it manifests a colossal Water Shuriken upon its back. Once the intense clash concludes and their synchronized fervor subsides, Greninja returns to its standard form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Greninja moves through moonlit marshes and waterfalls in quiet understanding with Accelgor, Ludicolo, and Golduck, sharing shadowed waterways without triggering territorial disputes. Its sudden strikes against invasive wetland predators often spare smaller amphibians like Quagsire from harm.
+
+### Natural Enemies
+
+Crackling hunters such as Electivire, Kilowattrel, and Galvantula pose an acute danger to Greninja whenever it surfaces in open water. Ferocious woodland brawlers like Chesnaught and Pangoro also clash violently with it along forested riverbanks.

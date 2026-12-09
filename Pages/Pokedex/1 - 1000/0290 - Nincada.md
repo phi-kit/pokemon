@@ -13,3 +13,13 @@ Nincada is the subterranean first stage of its unusual evolutionary line and has
 ### Evolutions
 
 When Nincada finally emerges from the soil and matures, it sheds its exoskeleton to evolve into the blindingly fast Ninjask. Under mysterious circumstances—when a Trainer has an open spot in their party and a spare Poké Ball on hand—the discarded husk itself awakens as the ghostly Shedinja.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nincada tunnels through tangled tree roots alongside Diglett and Sandshrew, sharing subterranean networks where the soil stays cool and moist. Above ground, its quiet presence near tree trunks goes undisturbed by peaceful Shroomish and Pineco.
+
+### Natural Enemies
+
+Keen-eared Trapinch and Excadrill hunt through the underground tunnels, ambushing Nincada before it can burrow deeper into the roots. When Nincada surfaces to molt, waiting Taillow and Kecleon strike swiftly from the brush.

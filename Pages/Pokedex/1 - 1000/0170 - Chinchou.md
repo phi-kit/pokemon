@@ -13,3 +13,13 @@ Chinchou is a base-stage Pokémon with no pre-evolution. Born in the dark depths
 ### Evolutions
 
 As Chinchou matures and gains experience in deep-sea currents or battle, it evolves into Lanturn. Its twin antennae merge into a single luminous dorsal lure capable of illuminating vast stretches of the ocean floor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Chinchou drifts through pitch-black ocean trenches alongside Finneon and Corsola, using the gentle glow of its twin antennae to signal safe currents and lure plankton. It also shares rocky seabed crevices with Shellder and Clamperl, relying on their hard shells as cover.
+
+### Natural Enemies
+
+Chinchou's bioluminescent lures attract fierce deep-sea predators like Sharpedo, Huntail, and Gorebyss that strike out of the gloom. It also competes with Frillish and Tentacool for drifting schools of tiny marine prey.

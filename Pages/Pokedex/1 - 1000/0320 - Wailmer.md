@@ -13,3 +13,13 @@ Wailmer is the initial stage of its evolutionary line and does not evolve from a
 ### Evolutions
 
 After consuming immense amounts of marine nourishment and maturing through oceanic journeys, Wailmer evolves into the gargantuan Wailord. Its playful, rounded form stretches into one of the largest Pokémon ever documented.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wailmer breaches playfully along sunlit beaches alongside Spheal and Mantine, bouncing on the sand and spouting towering plumes of seawater that delight coastal Wingull. Schools of Luvdisc often weave peacefully beneath its buoyant belly for shelter from reef sharks.
+
+### Natural Enemies
+
+Packs of Carvanha and prowling Sharpedo constantly probe the edges of Wailmer pods, trying to cut off young stragglers in deeper coves. Along rocky coastlines, hungry Tentacruel and electric hazards such as Lanturn startle the gentle whale back out to open water.

@@ -17,3 +17,13 @@ Castform does not evolve into any other Pokémon. Instead, its survival relies o
 ### Alternative Forms
 
 Castform automatically reshapes its cellular structure and typing in response to local weather conditions. Under harsh sunlight it becomes its Fire-type Sunny Form resembling a glowing sun; in heavy rain it shifts into its Water-type Rainy Form shaped like a glistening raindrop; and amidst hail or falling snow it transforms into its Ice-type Snowy Form cloaked in a frosty cloud.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Castform drifts effortlessly on shifting barometric currents alongside Cherrim, Wingull, and Swablu, transforming to mirror the sun, rain, or snow while signaling incoming weather fronts to the entire valley. Gentle Tropius and Snorunt alike welcome its presence as a living barometer.
+
+### Natural Enemies
+
+Aggressive sky predators like Swellow, Fearow, and Murkrow frequently chase Castform through squalls, attempting to knock the fragile weather spirit out of the air before it can shift forms. Bold brawlers like Breloom and Medicham also swat it aside whenever it hovers too low over woodland clearings.

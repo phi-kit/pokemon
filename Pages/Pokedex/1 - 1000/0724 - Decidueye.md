@@ -17,3 +17,13 @@ Decidueye is the final evolutionary stage of its line and does not evolve furthe
 ### Alternative Forms
 
 In ancient Hisui, Decidueye developed a regional form adapted to bitter winters, trading its ghostly stealth for rugged autumn-hued plumage and devastating martial kicks. Hisuian Decidueye stores air within its dense feathers for insulation and fights at close quarters as fiercely as it shoots from afar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Decidueye forms silent, mutually respectful partnerships with nocturnal forest guardians like Trevenant and Noctowl, patrolling overlapping twilight territories without encroaching on one another's hunting grounds. Smaller woodland dwellers such as Comfey and Bounsweet often shelter beneath its roosts, knowing few raiders dare approach its perch.
+
+### Natural Enemies
+
+Decidueye regularly contests high-canopy hunting lanes with aggressive raptors like Toucannon and Braviary, using stealth to outmaneuver their brute strength. It also wards off cunning nocturnal raiders such as Houndoom, Honchkrow, and Salazzle that threaten the equilibrium of its wooded domain.

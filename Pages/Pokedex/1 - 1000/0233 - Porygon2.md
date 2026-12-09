@@ -13,3 +13,13 @@ Porygon2 evolves from the artificial Pokémon Porygon when traded while holding 
 ### Evolutions
 
 When traded while holding a Dubious Disc—an unverified patch brimming with strange, unauthorized data—Porygon2 evolves into Porygon-Z. Intended to enable travel across alien dimensions, the erratic software instead causes Porygon-Z to move and behave in bizarre, unpredictable ways.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hovering smoothly through bustling research outposts and magnetically charged canyons, Porygon2 interacts curiously with Magnemite, Rotom, and Klink, exchanging rhythmic electronic pulses. It also observes calm, analytical companions like Metang and Alakazam with steady fascination.
+
+### Natural Enemies
+
+Unpredictable wild bursts from Jolteon, Electivire, and Zapdos can scramble Porygon2's delicate navigational equilibrium, forcing it to retreat. In rough terrain, aggressive Machamp and Heracross also mistake its smooth floating frame for an odd sparring target.

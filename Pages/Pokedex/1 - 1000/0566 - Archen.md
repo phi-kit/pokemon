@@ -13,3 +13,13 @@ Archen is the base stage of its evolutionary family and has no pre-evolution. Re
 ### Evolutions
 
 As Archen matures and strengthens its feathered wings, it evolves into Archeops. Though it still needs a brisk running start to become airborne, it attains true soaring flight and coordinates clever pack hunts.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+An ancestor of modern birds, Archen scrambles energetically through ancient canopies alongside fellow prehistoric peers like Tropius, Aerodactyl, and Tyrunt. In lush jungles, it occasionally tolerates nimble tree-dwellers like Pansage that stay above its hunting perches.
+
+### Natural Enemies
+
+Because Archen prefers running and gliding to true flight, it must dodge agile modern raptors like Tranquill, Rufflet, and Emolga. Ground ambushers such as Sandile and Venipede also snap at it whenever it leaps down to chase insects.

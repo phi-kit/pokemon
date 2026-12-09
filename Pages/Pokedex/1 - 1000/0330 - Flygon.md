@@ -13,3 +13,13 @@ Flygon is the final evolution of Trapinch, having matured from Vibrava once its 
 ### Evolutions
 
 Flygon stands at the summit of its evolutionary line and does not evolve further. Known in desert folklore as the Elemental Spirit of the Desert, the rhythmic beating of its wings echoes like a haunting melody through the sandstorms it summons.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Known as the Desert Spirit, Flygon whips up vast sandstorms that shield shy desert dwellers like Baltoy, Sandshrew, and Heliolisk from scorching midday winds and outside intruders. Its melodic, singing wingbeats occasionally harmonize with distant Altaria drifting high above the canyon rims.
+
+### Natural Enemies
+
+Apex desert dragons and predators like Garchomp and Krookodile fiercely contest Flygon's supremacy over the great dunes, turning sandstorms into howling battlegrounds. Frost-bringing wanderers such as Froslass and Weavile also represent a swift, lethal danger whenever Flygon strays toward highland passes.

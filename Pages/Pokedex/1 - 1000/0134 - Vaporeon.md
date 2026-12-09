@@ -13,3 +13,13 @@ Vaporeon evolves from Eevee upon exposure to a Water Stone, restructuring its ce
 ### Evolutions
 
 Vaporeon is a final-stage evolution of Eevee and has no further evolutions. Mature individuals sense approaching rain with their delicate fins and glide silently through pristine coastal waters.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Melting seamlessly into crystal-clear lakes and coastal coves, Vaporeon swims harmoniously alongside Lapras, Milotic, and Dewgong, guarding pristine shorelines from disruption. Smaller aquatic species like Horsea, Marill, and Goldeen thrive in the pure, calm waters Vaporeon inhabits.
+
+### Natural Enemies
+
+Vaporeon fiercely defends its serene lagoons against aggressive marine raiders such as Sharpedo, Gyarados, and Tentacruel. High-voltage shoreline predators like Electabuzz and Raichu, as well as dense swamp guardians like Victreebel, pose dangerous threats along river mouths.

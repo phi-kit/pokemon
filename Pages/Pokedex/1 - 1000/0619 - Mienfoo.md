@@ -13,3 +13,13 @@ Mienfoo is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 Through years of rigorous meditation and martial refinement, Mienfoo evolves into Mienshao. Long, flowing ribbons of fur grow from its forearms, which it cracks like whips at speeds too fast for the eye to follow.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Focusing intently on rapid martial drills in secluded mountain shrines, Mienfoo spars amicably with Riolu, Meditite, and Dewott, admiring any creature committed to self-discipline. Gentle Audino often tend to its bruised knuckles after grueling twilight sessions.
+
+### Natural Enemies
+
+Mienfoo despises underhanded brawlers like Scraggy and Purrloin, swiftly intercepting their cheap shots with fluid strikes. Aggressive territorial rivals such as Pawniard and Krokorok also frequently disrupt its tranquil mountain training.

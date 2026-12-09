@@ -13,3 +13,13 @@ Lunatone has no pre-evolution and is not part of an evolving family. First disco
 ### Evolutions
 
 Lunatone does not evolve into any other species. On nights of a full moon, its crimson eyes glow intensely, releasing psychic waves that can lull onlookers into a deep slumber.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lunatone orbits ancient meteor craters and moonlit plateaus in silent cosmic harmony with Solrock, balancing the nocturnal tides and lunar energy of their shared sanctuary. Reclusive Clefairy and Claydol also gather around Lunatone during full moons, basking in its eerie crimson glow.
+
+### Natural Enemies
+
+Aggressive subterranean dwellers like Sableye and Tyranitar intrude upon meteor craters seeking rare stardust and lunar rock, forcing Lunatone to unleash crushing psychic waves. Shadowy nocturnal marauders like Honchkrow and Banette also ambush Lunatone when cloud cover dims the moon.

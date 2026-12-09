@@ -13,3 +13,13 @@ Electivire evolves from Electabuzz—the grown form of the baby Pokémon Elekid�
 ### Evolutions
 
 Electivire does not evolve any further, serving as the powerhouse apex of the Elekid line. A single mature Electivire generates enough electricity to power an entire metropolis for a full year.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crackling with enough raw voltage to illuminate entire valleys, Electivire thrives during mountain thunderstorms alongside fellow storm-runners like Raichu, Manectric, and hovering Magnezone.
+
+### Natural Enemies
+
+Electivire shares a fierce, elemental rivalry with Magmortar wherever volcanic peaks meet stormy ridges. Massive earth-armored titans like Rhyperior and Hippowdon also thwart its ferocious charges by grounding its twin-tail discharges.

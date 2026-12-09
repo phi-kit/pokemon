@@ -13,3 +13,13 @@ Nidoran♀ is a foundational first-stage species with no known pre-evolution. Do
 ### Evolutions
 
 Through steady growth and battle experience, Nidoran♀ matures into Nidorina, losing its early fragility in favor of sturdy hides and protective instincts. Exposure to a Moon Stone later transforms Nidorina into the formidable Nidoqueen.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nidoran♀ grazes cautiously across open savannas alongside Nidoran♂, Deerling, and Skiddo, relying on shared vigilance to spot stalking predators early. It also favors meadow edges inhabited by Oddish and Chansey, where tender herbs and safe burrows are plentiful.
+
+### Natural Enemies
+
+Despite its venomous barbs, Nidoran♀ is targeted by swift hunters like Pidgeotto, Persian, and Houndour that attempt to isolate it from its warren. Serpentine predators such as Ekans and Arbok also raid its shallow burrows under cover of darkness.

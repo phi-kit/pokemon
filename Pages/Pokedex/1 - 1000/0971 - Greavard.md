@@ -13,3 +13,13 @@ Greavard has no known pre-evolutions, said in folklore to be born from the linge
 ### Evolutions
 
 When Greavard matures beneath the quiet cover of night, its flickering spirit candle condenses into a solemn stone monument upon its head, causing it to evolve into Houndstone.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Affectionate and eager for company, Greavard pops joyfully out of the earth to follow friendly travelers, Growlithe, and Fidough, unaware that its ghostly aura slowly drains their stamina. It plays safely without harm alongside fellow spirits like Litwick, Phantump, and Mimikyu.
+
+### Natural Enemies
+
+Greavard whimpers and burrows hastily underground whenever aggressive predators like Houndoom, Mightyena, and Honchkrow stalk the moonlit plains. It also avoids Murkrow flocks that swoop down to peck at the flickering candle protruding from its buried head.

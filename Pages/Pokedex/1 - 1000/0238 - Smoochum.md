@@ -13,3 +13,13 @@ Smoochum is an infant base-stage Pokémon with no pre-evolution. Deeply curious,
 ### Evolutions
 
 As Smoochum matures and gains battle experience, it evolves into Jynx. Its rhythmic swaying matures into a hypnotic dance, and its psychic and icy powers grow far more refined.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Curious Smoochum explores snowy pine glades alongside Snorunt, Cleffa, and Spheal, testing unfamiliar berries and icicles with its sensitive lips while keeping close to warm-hearted companions. Gentle Delibird and Chansey often watch over it during chilly winter mornings.
+
+### Natural Enemies
+
+Smoochum's fascination with its own reflection in frozen ponds leaves it distracted and vulnerable to prowling Sneasel, Houndour, and Glalie. Mischievous Murkrow also swoop down to startle it whenever it pauses to groom its face by icy streams.

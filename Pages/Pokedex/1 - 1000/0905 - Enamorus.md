@@ -17,3 +17,13 @@ Enamorus does not evolve into any other Pokémon. Its divine role as a bringer o
 ### Alternative Forms
 
 When exposed to the mystical Reveal Glass, Enamorus shifts between its two Legendary formes. In its cloud-riding Incarnate Forme, it gracefully dispenses spring winds and punishes those who disrespect life; in its Therian Forme, it takes on the armored, serpentine-tailed visage of a softshell turtle, gliding down from the clouds with heightened defensive resolve to watch over the land.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As the Herald of Spring, Enamorus flies in ancient seasonal harmony with the other Forces of Nature—Landorus, Tornadus, and Thundurus—bringing fresh life across the sea once winter recedes. Benevolent life-bringers like Shaymin and Xerneas also welcome its blooming winds.
+
+### Natural Enemies
+
+Enamorus fiercely opposes harbingers of endless frost and decay such as Kyurem, Articuno, and Yveltal, whose bitter chill or blight resists spring's return. Territorial winter giants like Abomasnow and Glastrier also clash with it along thawing mountain passes.

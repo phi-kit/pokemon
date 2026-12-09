@@ -13,3 +13,13 @@ Capsakid stands at the beginning of its evolutionary line, with no known pre-evo
 ### Evolutions
 
 When exposed to the searing elemental resonance of a Fire Stone, Capsakid evolves into Scovillain. Its spicy chemicals ignite into true flame, and a second, fiercely aggressive red head sprouts beside its original green one.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Capsakid basks in blistering desert sunlight alongside Sunflora, Cacnea, and Numel, soaking up intense solar rays to supercharge the spicy chemicals inside its body. Its shed baby teeth are eagerly avoided by most grazers, leaving it undisturbed near calm Torkoal.
+
+### Natural Enemies
+
+Capsakid fiercely snaps at Sandile, Salandit, and Murkrow that try to pluck it from arid scrubland, delivering a searing bite that leaves predators reeling. It also scrambles away from Donphan and Silicobra rumbling through its sunny basking patches.

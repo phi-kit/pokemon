@@ -13,3 +13,13 @@ Vibrava evolves from Trapinch in a striking transformation that trades brute bit
 ### Evolutions
 
 As Vibrava's wings strengthen and its draconic power matures, it evolves into Flygon. Its fully developed wings allow it to soar effortlessly across vast deserts while kicking up blinding sandstorms.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Vibrava skims low over arid canyons alongside Gligar and Claydol, using the resonant hum of its immature wings to signal clear air corridors over the dunes. It also tolerates passing Sigilyph, both navigating the shifting desert thermals without clashing.
+
+### Natural Enemies
+
+Ice-chilled mountain winds and wandering Glalie or Sneasel descending from nearby peaks pose a mortal threat to Vibrava's fragile, heat-dependent wings. Territorial Cacturne also fire volleys of thorny needles whenever Vibrava hovers too close to their desert oases.

@@ -13,3 +13,13 @@ Escavalier evolves from Karrablast through the extraordinary mutual trade exchan
 ### Evolutions
 
 Escavalier does not evolve any further. Its knightly carapace and relentless jousting speed represent the final stage of its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clad in stolen armor and charging with twin lances, Escavalier commands grudging respect from honorable armored warriors like Sirfetch'd, Samurott, and Cobalion. It occasionally shares wooded clearings calmly with noble Sawsbuck.
+
+### Natural Enemies
+
+Escavalier shares a legendary, lifelong rivalry with Accelgor—the shell-less ninja born from the very Shelmet whose armor it claimed—constantly testing its heavy jousting thrusts against Accelgor's blinding speed. It also duels armored peers like Scizor, Bisharp, and Durant, and fears fiery Heatmor.

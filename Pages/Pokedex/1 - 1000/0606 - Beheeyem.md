@@ -13,3 +13,13 @@ Beheeyem evolves from Elgyem once its extraterrestrial psychic faculties reach f
 ### Evolutions
 
 Beheeyem does not evolve any further. Its mysterious, memory-altering intellect represents the completed form of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flashing its tri-colored fingers to converse in silent code, Beheeyem shares solemn cosmic kinship with Clefable, Magnezone, Gothitelle, and Claydol beneath clear desert skies. Ancient guardians like Sigilyph also tolerate its quiet nocturnal vigils.
+
+### Natural Enemies
+
+Beheeyem is feared across pastures and badlands for rewriting the memories of prey like Dubwool and startling desert hunters like Krookodile and Mandibuzz. Rival psychics like Reuniclus and cunning dark predators like Zoroark fiercely resist its telepathic intrusions.

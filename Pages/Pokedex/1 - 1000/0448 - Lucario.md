@@ -17,3 +17,13 @@ Lucario does not evolve further through natural means, standing as the fully rea
 ### Alternative Forms
 
 When holding a Lucarionite in harmony with a Trainer's Key Stone, Lucario undergoes Mega Evolution into Mega Lucario. Overflowing aura stains parts of its fur black and red, heightening its combative instincts and empowering its strikes to merciless intensity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sensing the aura of living beings from over half a mile away, Lucario shares high mountain sanctuaries with honorable martial peers like Infernape, Gallade, and Mienshao, honing its focus through disciplined sparring.
+
+### Natural Enemies
+
+Malicious entities like Spiritomb radiate corrupt auras that Lucario instinctively confronts, while cunning Alakazam and fierce Houndoom test its composure in high-stakes territorial clashes.

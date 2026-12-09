@@ -13,3 +13,13 @@ Thwackey evolves from Grookey once the young chimpanzee develops keen rhythmic p
 ### Evolutions
 
 When Thwackey attains complete command over tempo and harmony within its forest troop, it evolves into Rillaboom. Its two drumsticks are then joined by a massive stump drum that channels verdant power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Thwackey often keeps company with Bellossom and Lurantis in dense forest clearings, where its rapid dual-stick percussion harmonizes with their swaying movements and invigorates surrounding foliage. It also tolerates Chatot perched nearby, using the bird's vocal mimicry to sharpen its own sense of tempo.
+
+### Natural Enemies
+
+Territorial woodland rivals such as Scyther and Pinsir clash frequently with Thwackey when its loud drumming echoes across their hunting grounds. Fiery intruders like Centiskorch and Houndoom also provoke aggressive defensive displays whenever they scorch its favorite undergrowth.

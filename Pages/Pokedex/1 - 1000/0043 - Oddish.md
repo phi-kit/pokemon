@@ -13,3 +13,13 @@ Oddish is a first-stage botanical species with no known pre-evolution. During th
 ### Evolutions
 
 Through steady nutrient absorption and maturation, Oddish sprouts a drooling blossom atop its head and evolves into Gloom. From there, its lineage branches: a Leaf Stone transforms Gloom into Vileplume, whereas a Sun Stone awakens the sunlit dancer Bellossom.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Oddish buries itself in fertile forest loam alongside Bulbasaur, Bellsprout, and Paras, absorbing moonlight together before wandering across damp woodland trails. Nocturnal pollinators like Venomoth and Dustox frequently visit its sprouting leaves under cover of darkness.
+
+### Natural Enemies
+
+During the day, foraging Pidgey, Spearow, and Rattata often mistake Oddish's exposed leaves for ordinary weeds and try to uproot it. Nocturnal predators such as Zubat, Murkrow, and Ekans also pursue wandering Oddish across moonlit meadows.

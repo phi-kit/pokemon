@@ -13,3 +13,13 @@ Grubbin is the larval first stage of its evolutionary line and has no pre-evolut
 ### Evolutions
 
 As Grubbin gathers enough nourishment and prepares for metamorphosis, it encases itself in a boxy, conductive shell and evolves into Charjabug. When exposed to a Thunder Stone or an intense natural magnetic field, Charjabug sheds its cocoon to emerge as Vikavolt.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Grubbin instinctively burrows near electric Pokémon such as Pikachu, Togedemaru, and Electabuzz, relying on their crackling presence to deter swooping bird predators. It also shares root-tangled soil peacefully with Nincada and Joltik, quietly sipping sap from tree roots.
+
+### Natural Enemies
+
+Grubbin is a prime target for sharp-beaked avian hunters like Pikipek, Trumbeak, and Fletchling, which pry it out of soft earth and rotting logs. Ground-prowling insectivores such as Yungoos and Salandit also dig up its shallow tunnels whenever it strays too far from electric shelter.

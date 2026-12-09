@@ -13,3 +13,13 @@ Dondozo has no known pre-evolutions. Though immense and gluttonous, it lacks str
 ### Evolutions
 
 Dondozo is not known to evolve into any other Pokémon. Rather than evolving, it thrives through a famous symbiotic partnership with Tatsugiri, deferring to the tiny dragon's tactical commands while lending its colossal strength in return.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Massive yet simple-minded, Dondozo shares a celebrated symbiotic partnership with Tatsugiri, allowing the clever smaller Pokémon to shelter inside its cavernous mouth and issue tactical commands during hunts. Outside of feeding hours, it lounges peacefully near Slowbro and Lapras in the calm bays of Casseroya Lake.
+
+### Natural Enemies
+
+Directed by its tactical partner, Dondozo overpowers rival lake predators such as Veluza, Gyarados, and Barraskewda that encroach on its feeding grounds. It also lashes out with towering waves at Kilowattrel and Dragonite swooping too low over its watery territory.

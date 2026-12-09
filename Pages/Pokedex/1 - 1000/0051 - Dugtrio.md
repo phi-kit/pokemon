@@ -17,3 +17,13 @@ Dugtrio is the final stage of its evolutionary line and has no further evolution
 ### Alternative Forms
 
 Alolan Dugtrio is a regional variant adorned with flowing locks of gleaming golden metallic whiskers revered in Alolan folklore as incarnations of the earth's deity. Taking even a single fallen strand out of Alola is said by locals to invite misfortune.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carving deep subterranean corridors, Dugtrio often shares vast underground strata with Excadrill, Sandslash, and Onix, maintaining parallel tunnel systems that rarely collapse into one another. Surface dwellers like Nidoking and Marowak frequently repurpose Dugtrio's abandoned shafts as sheltered dens.
+
+### Natural Enemies
+
+Dugtrio fiercely defends its subterranean labyrinth against rival excavators such as Rhydon, Tyranitar, and Krookodile. Flood-bringing aquatic predators like Poliwrath and Golduck also force Dugtrio to evacuate lowland riverbanks during heavy rains.

@@ -17,3 +17,13 @@ Through swift galloping and physical maturation, Kantonian Ponyta's fiery mane b
 ### Alternative Forms
 
 Exposed for generations to the overflowing life energy of Galar's Glimwood Tangle, Ponyta transformed into the Psychic-type Galarian Ponyta. Its pastel mane absorbs ambient aura and shimmers brightly, while its small horn possesses soothing healing power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ponyta races across sunlit grasslands alongside Blitzle, Mudbray, and Doduo, using collective speed and sharp hooves to deter roving pack hunters. It also grazes comfortably near Mareep and Growlithe along open meadow borders.
+
+### Natural Enemies
+
+Young Ponyta must outrun swift savanna predators such as Houndoom, Persian, and Fearow that attempt to isolate foals from the herd. Sudden rainstorms summoned by Politoed or ambushes from river-dwelling Golduck also threaten its fiery mane.

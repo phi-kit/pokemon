@@ -13,3 +13,13 @@ Teddiursa is a base-stage Pokémon with no pre-evolution. Recognizable by the gl
 ### Evolutions
 
 As Teddiursa matures and gains battle experience, it evolves into the towering Ursaring. Under the light of a full moon, Ursaring can further evolve into Ursaluna when exposed to a Peat Block—a transformation historically rooted in the peatlands of ancient Hisui.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Teddiursa spends sunny afternoons trailing sweet scents alongside Munchlax, Pancham, and Skwovet, eagerly sharing fallen berries and honeycomb scraps beneath towering pines. Gentle Butterfree and Bellossom tolerate its sticky paws so long as it leaves their flowerbeds intact.
+
+### Natural Enemies
+
+Teddiursa's obsession with honey brings it into constant, stinging conflict with Combee, Vespiquen, and Beedrill guarding their woodland hives. When it wanders too far from its den, prowling Houndour and Sneasel attempt to steal its carefully blended nectar.

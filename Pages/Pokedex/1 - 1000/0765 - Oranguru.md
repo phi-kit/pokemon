@@ -13,3 +13,13 @@ Oranguru has no pre-evolutions and spends its entire life as a solitary, contemp
 ### Evolutions
 
 Oranguru does not evolve into another species. Its remarkable intellect allows it to calm unruly Pokémon, tend to injured forest dwellers, and even mimic the tactics of skilled Trainers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Oranguru meditates high in ancient jungle canopies alongside calm, contemplative neighbors like Komala, Slowking, and Drampa, occasionally brewing herbal remedies for injured woodland Pokémon. It also shares quiet stretches of deep forest with Noctowl and Trevenant without territorial friction.
+
+### Natural Enemies
+
+Oranguru shares a well-known, frosty rivalry with Passimian troops, who bristle at Oranguru's solitary authority and refuse to tolerate its meddling near their berry groves. It also uses clever psychic misdirection to drive away disruptive intruders such as Salazzle and Weavile.

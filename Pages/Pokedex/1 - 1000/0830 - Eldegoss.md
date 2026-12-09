@@ -13,3 +13,13 @@ Eldegoss evolves from Gossifleur when the flowering sprout finishes blooming and
 ### Evolutions
 
 Eldegoss is fully evolved and has no further evolutions. Its buoyant cotton crown and nourishing seeds represent the complete flowering of its life cycle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Eldegoss drifts gracefully over pastures inhabited by Dubwool and Gogoat, shedding soft, nutrient-rich cotton seeds that enrich the grass they graze upon. Pollinators like Florges and Cherrim also thrive in its wake, turning barren slopes into thriving flowerbeds.
+
+### Natural Enemies
+
+Aggressive fire-users like Centiskorch and Houndoom pose a constant hazard to Eldegoss's highly flammable cotton crown. Swooping Corvisquire also tear at its fluffy head tufts to line their cliffside nests.

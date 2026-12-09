@@ -17,3 +17,13 @@ Dudunsparce is the final stage of the Dunsparce evolutionary line and does not e
 ### Alternative Forms
 
 Dudunsparce develops in two rare structural variations: the common Two-Segment Form and the remarkably scarce Three-Segment Form. Aside from the extra abdominal segment that grants the Three-Segment Form greater length and slightly heavier mass, both forms share the same gentle demeanor and subterranean tunneling prowess.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dudunsparce drills vast, smooth subterranean labyrinths with its hardened tail, generously sharing its finished tunnels with Diglett, Dugtrio, and Orthworm. Its calm, steady burrowing also creates safe underground shelters for wandering Sandshrew and Gligar.
+
+### Natural Enemies
+
+When subterranean bullies like Excadrill, Steelix, or Krookodile try to collapse or seize its tunnels, Dudunsparce inhales deeply and blasts them backward with concussive shockwaves. Near cave mouths, it also wards off prowling Weavile and Sableye.

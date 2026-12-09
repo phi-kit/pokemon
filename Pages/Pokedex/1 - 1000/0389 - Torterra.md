@@ -13,3 +13,13 @@ Torterra is the culminating stage of the Turtwig line, evolving from Grotle afte
 ### Evolutions
 
 Torterra does not evolve any further, standing as the fully realized apex of its evolutionary family. Its mature form is so vast and stable that smaller Pokémon often nest in the tree upon its back for their entire lives.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Acting as a roaming sanctuary, Torterra hosts entire generations of small birds like Starly and Swablu that build nests within the branches of its back-tree. Arboreal foragers such as Pachirisu also shelter in its shade, warning the slow-moving giant of distant disturbances.
+
+### Natural Enemies
+
+Bitter mountain dwellers like Abomasnow and Mamoswine clash fiercely with Torterra when winter snows push them into the same valleys, as their freezing blasts wither its living foliage. Swift Weavile packs also harry its flanks whenever it migrates near alpine passes.

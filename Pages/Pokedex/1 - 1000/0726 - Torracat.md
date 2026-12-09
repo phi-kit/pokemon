@@ -13,3 +13,13 @@ Torracat evolves from Litten as the kitten's aloof demeanor gives way to a bold,
 ### Evolutions
 
 With continued combat experience and physical maturation, Torracat evolves into Incineroar. The fiery throat bell shifts downward into a blazing belt of flames around its waist as it adopts an upright, brawling stance.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Torracat thrives alongside spirited spars with fiery mountain dwellers like Growlithe and Houndour, testing its reflexes in brief, roughhousing bouts that rarely turn truly hostile. It also shares volcanic foothill trails amicably with Mudbray, stepping lightly around the sturdy pack beasts.
+
+### Natural Enemies
+
+Torracat fiercely defends its hunting turf from rival ambush predators such as Persian, Liepard, and Lycanroc, using the blazing bell at its throat to intimidate challengers. Larger aquatic bullies like Sharpedo and Gyarados also force it inland whenever it prowls too close to rocky surf.

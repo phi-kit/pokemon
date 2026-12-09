@@ -13,3 +13,13 @@ Helioptile is the initial stage of its evolutionary line and has no pre-evolutio
 ### Evolutions
 
 Helioptile evolves into Heliolisk when exposed to the radiant energy of a Sun Stone. The stone's concentrated solar power dramatically expands its neck frill, turning it into a dazzling, high-output generator.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Helioptile basks on sun-scorched dunes alongside Maractus, Sunflora, and Torkoal, fanning out its frills to absorb radiant energy without competing for scarce desert food. It also shares rocky outcrops peacefully with Sandshrew during the hottest midday hours.
+
+### Natural Enemies
+
+Desert ambush predators such as Trapinch, Sandile, and Mandibuzz constantly scan the open sand for Helioptile lingering too long in the sun. Fierce burrowers like Diggersby and Excadrill also collapse its shallow dune shelters.

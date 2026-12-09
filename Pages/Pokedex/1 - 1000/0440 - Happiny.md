@@ -13,3 +13,13 @@ Happiny is the baby stage of its evolutionary family and has no pre-evolution. F
 ### Evolutions
 
 When a Happiny carries an Oval Stone under the light of day, its nurturing instincts awaken and it evolves into Chansey. With deep friendship and heartfelt devotion to its Trainer, Chansey can then evolve a final time into Blissey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Proudly cradling a smooth white stone in its belly pouch, Happiny wanders gentle meadows alongside Cleffa, Igglybuff, and Togepi, often gifting polished pebbles to companions it trusts.
+
+### Natural Enemies
+
+Greedy egg-raiders like Murkrow, Sneasel, and Ekans frequently ambush Happiny, mistaking its treasured white stone for a nutritious egg and causing the gentle youngster to flee in tears.

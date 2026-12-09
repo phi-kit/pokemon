@@ -17,3 +17,13 @@ Stunfisk does not evolve into any other Pokémon. Whether lurking in muddy Unova
 ### Alternative Forms
 
 In the Galar region, Stunfisk adapted to iron-rich mud by developing into a Ground/Steel-type regional variant known as Galarian Stunfisk. Its body hardened into jagged, metallic jaws disguised with a Poké Ball-like red lure on its lip, snapping shut like a bear trap on anything that brushes against it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Burying its flat body in muddy tidal flats, Stunfisk coexists peacefully with Palpitoad, Seismitoad, Quagsire, and Gastrodon, sharing rich estuarine silt without conflict. Slow-moving Shelmet also drift safely past its camouflaged hide.
+
+### Natural Enemies
+
+Stunfisk unleashes startling jolts of electricity at heavy-footed wading predators like Krookodile, Basculin, and Carracosta whenever they step on its ambush spot. Sharp-eyed shoreline birds such as Swanna and Pelipper also force it to stay buried deep in the muck.

@@ -13,3 +13,13 @@ Quaxwell evolves from Quaxly after the earnest duckling strengthens its lower bo
 ### Evolutions
 
 As Quaxwell perfects its dazzling choreography and builds explosive strength in its legs, it evolves into Quaquaval. Upon reaching this final stage, vibrant tail feathers unfurl behind it like an exotic carnival fan.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Quaxwell trains its tireless footwork along tide-swept beaches alongside Meditite and Mienshao, mirroring their disciplined rhythms in the wet sand. It also cooperates with Brionne and Buizel in coastal currents, exchanging swift chases that keep their swimming form sharp.
+
+### Natural Enemies
+
+Quaxwell frequently spars with Crabrawler and Passimian when those boisterous rivals mock its posture or crowd its favorite shoreline training flats. It also wards off Sharpedo and Veluza that venture too close to the shallow coves where it practices.

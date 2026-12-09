@@ -17,3 +17,13 @@ Electrode is the final stage of its evolutionary line and has no further evoluti
 ### Alternative Forms
 
 Hisuian Electrode is an Electric- and Grass-type regional variant whose surface resembles an apricorn shell. When provoked, it unleashes massive electrical blasts equivalent to twenty lightning strikes directly from the vent atop its head.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting along storm fronts and high-voltage ridges, Electrode often gathers with Magneton, Ampharos, and Manectric to soak up lightning from passing squalls. Steel-bodied Klinklang and Magnezone also tolerate Electrode's booming bursts along remote windswept plateaus.
+
+### Natural Enemies
+
+Electrode's explosive territorial displays are shrugged off by heavily insulated ground-dwellers like Dugtrio, Rhydon, and Nidoking, which fiercely contest its rocky pastures. Apex predators such as Tyranitar and Garchomp also charge straight through its electrical arcs.

@@ -17,3 +17,13 @@ As Rattata matures through foraging and survival experience, its frame thickens 
 ### Alternative Forms
 
 In the Alola region, competition with Yungoos drove Rattata to adopt a nocturnal, urban lifestyle, giving rise to Alolan Rattata. This regional variant features sleek black fur, upturned whiskers, and a sharp nose tuned for seeking out high-quality fresh food in bustling cities.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Adaptable and social, Rattata frequently shares urban alleys and meadow burrows with Zigzagoon, Bidoof, and Sentret, exploiting the same scattered food caches. It also scavenges quietly in the wake of Snorlax and Tauros, nibbling on crushed berries and dropped grain.
+
+### Natural Enemies
+
+Rattata is a staple prey species for feline and avian hunters alike, especially Meowth, Persian, Pidgeotto, and Noctowl. Serpentine ambushers such as Ekans and Seviper also raid Rattata warrens relentlessly throughout the night.

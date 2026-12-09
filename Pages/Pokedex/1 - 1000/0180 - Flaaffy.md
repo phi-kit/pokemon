@@ -13,3 +13,13 @@ Flaaffy evolves from Mareep through natural maturation and battle experience. St
 ### Evolutions
 
 Through continued growth and combat experience, Flaaffy evolves into Ampharos. Shedding the last of its wool, it develops a sleek body and a glowing orb on its tail tip that shines like a lighthouse.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flaaffy guards the outer edges of highland pastures with Gogoat and Tauros, using its glowing tail orb to guide wandering grazers back together at dusk. It also shares windswept hillsides with Pachirisu and Electrike, which are untroubled by the static clinging to its remaining fleece.
+
+### Natural Enemies
+
+Pack hunters like Houndoom and Manectric test Flaaffy's resolve along mountain meadows, though its rubbery skin insulates it from rival jolts. Aggressive Ursaring and Rhydon also clash with herds when competing for rich alpine forage.

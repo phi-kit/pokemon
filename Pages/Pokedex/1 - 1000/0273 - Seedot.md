@@ -13,3 +13,13 @@ Seedot is the initial stage of its evolutionary line and has no pre-evolution. R
 ### Evolutions
 
 After absorbing enough nutrients and gaining experience in woodland skirmishes, Seedot evolves into Nuzleaf, sprouting limbs and a single leaf atop its head. Exposing a Nuzleaf to a Leaf Stone triggers its final evolution into the mystical forest guardian Shiftry.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Seedot hangs motionless among the oak boughs beside Pineco and Slakoth, mimicking a harmless acorn to wait out the midday heat in quiet safety. When it drops to the forest floor to polish its glossy shell, it often shares the shaded roots with Shroomish.
+
+### Natural Enemies
+
+Pidgey and Taillow routinely peck at dangling Seedot, mistaking them for real nuts until the startled Pokémon tumbles free and scurries away. On the ground, foraging Skwovet and Zigzagoon constantly try to stash Seedot away in their winter burrows.

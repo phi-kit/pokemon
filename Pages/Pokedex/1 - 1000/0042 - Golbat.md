@@ -13,3 +13,13 @@ Golbat evolves from Zubat once it matures into a voracious nocturnal flier with 
 ### Evolutions
 
 Though many wild Golbat never change further, a Golbat that cultivates deep trust and affection with its trainer undergoes a remarkable evolution into Crobat, converting its legs into a second pair of wings for silent, blindingly fast flight.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Golbat hunts through twilight canyons alongside Noivern, Swoobat, and Ariados, sharing subterranean roosts where few daylight predators dare enter. Scavenging Poochyena and Sableye sometimes linger near Golbat caverns to feed on weakened prey left behind.
+
+### Natural Enemies
+
+Golbat frequently clashes with Noctowl, Gliscor, and Honchkrow over nocturnal hunting corridors above forests and marshes. Powerful cave-dwellers like Onix, Rhydon, and Machoke also drive Golbat away when it attempts to drain their vitality.

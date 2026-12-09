@@ -13,3 +13,13 @@ Kabuto is a revived prehistoric first-stage species with no known pre-evolution.
 ### Evolutions
 
 Through aquatic maturation and adaptation toward shallow coastal waters, Kabuto rises onto slender legs and develops twin scythe-like forearms, evolving into Kabutops.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Scuttling silently across sandy seabeds and hidden tidal caves, Kabuto shares dark benthic flats with Anorith, Shellder, and Relicanth, using the glowing eyes on its back to watch for overhead movement. Armored Corsola reefs provide shelter while it waits in ambush.
+
+### Natural Enemies
+
+Kabuto competes fiercely with Omanyte for reef space and is relentlessly hunted by crushing shoreline predators such as Kingler, Pelipper, and Sharpedo. Grass-rooted coastal ambushers and voltage-wielding Chinchou also threaten Kabuto in shallow tide pools.

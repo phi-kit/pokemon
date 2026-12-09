@@ -17,3 +17,13 @@ Goodra is the final stage of its evolutionary line and does not evolve further. 
 ### Alternative Forms
 
 Hisuian Goodra, a Dragon- and Steel-type regional form from ancient Hisui, evolved from Hisuian Sliggoo and carries a colossal, coiled iron shell on its back. Far more possessive and easily wounded by loneliness than Kalosian Goodra, it can retract its soft body entirely inside its metallic fortress when threatened or sulking.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Warmhearted and deeply affectionate, Goodra splashes through rain-soaked marshes with Politoed, Pelipper, and Lapras, welcoming drenched travelers and small amphibians alike with exuberant, gooey hugs. It also thrives beside Ludicolo and Quagsire during monsoon seasons.
+
+### Natural Enemies
+
+Glacial predators such as Weavile, Mamoswine, and Beartic pose severe threats to Goodra when winter freezes over its wetlands. Proud territorial rivals like Salamence, Gardevoir, and Grimmsnarl also clash with it when their forest borders overlap.

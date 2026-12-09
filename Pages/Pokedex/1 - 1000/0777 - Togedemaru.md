@@ -13,3 +13,13 @@ Togedemaru has no pre-evolutions and is born with a long, lightning-rod spine al
 ### Evolutions
 
 Togedemaru does not evolve into another species. When startled, it curls into a bristling, electrified sphere and rolls away at dazzling speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Togedemaru huddles eagerly beside fellow electric rodents like Pikachu, Dedenne, and Emolga, soaking up stray sparks to recharge its metallic quills. It also shares burrow edges peacefully with Grubbin and Charjabug, creating a crackling perimeter that keeps birds away.
+
+### Natural Enemies
+
+Togedemaru curls into a lightning-charged sphere to repel terrestrial hunters like Yungoos, Gumshoos, and Sandile that mistake it for defenseless prey. Swooping raptors such as Talonflame and Fearow also regret diving at it once its electrified spines bristle upright.

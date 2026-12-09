@@ -13,3 +13,13 @@ Diggersby evolves from Bunnelby once the young Digging Pokémon develops immense
 ### Evolutions
 
 Diggersby is the final stage of its evolutionary line and does not evolve further. Satisfied with its tremendous digging strength, it often rests inside the vast burrows it carves out.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Diggersby loosens compacted earth and clears boulders alongside Sandslash and Mudsdale, opening fresh subterranean passages and fertile clearings across rural valleys. Smaller burrowers like Greedent and Dugtrio often occupy the spacious chambers it leaves behind.
+
+### Natural Enemies
+
+Heavy subterranean rivals such as Excadrill and Steelix fiercely contest Diggersby's claim to rich underground veins. Above ground, apex predators like Pyroar, Corviknight, and Abomasnow challenge its immense ear strength when territories overlap.

@@ -17,3 +17,13 @@ Landorus does not evolve into any other Pokémon. Like its peers, its power mani
 ### Alternative Forms
 
 Through the power of the Reveal Glass, Landorus transforms between its cloud-riding Incarnate Forme and its quadrupedal, beast-like Therian Forme. In Therian Forme, it prowls across the land and sky with ferocious physical strength, intimidating foes before striking down with seismic force.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered across Unova as the Guardian of the Fields, Landorus enriches barren soil and shares a deep, nurturing bond with Virizion, Lilligant, Sawsbuck, and Shaymin. Grateful meadow dwellers like Audino and Leavanny flourish wherever its fertile winds pass.
+
+### Natural Enemies
+
+Landorus tirelessly hunts down and punishes Tornadus and Thundurus whenever their reckless storms and lightning ruin the harvests and woodlands below. Polluting or earth-scarring forces such as Garbodor and Hydreigon also draw its stern tectonic wrath.

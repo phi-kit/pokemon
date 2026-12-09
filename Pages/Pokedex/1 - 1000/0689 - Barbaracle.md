@@ -13,3 +13,13 @@ Barbaracle evolves from Binacle when the twin shore-dwellers multiply into seven
 ### Evolutions
 
 Barbaracle is the final stage of its evolutionary line and has no further evolutions. Together, its seven minds coordinate ferocious, multi-angled strikes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Barbaracle dominates rocky breakwaters and sea caves in quiet tolerance with Kingler, Drednaw, and Crustle, forming a formidable barrier against encroaching open-ocean raiders. Smaller tide-pool dwellers like Starmie and Slowbro shelter safely behind its jagged stone limbs.
+
+### Natural Enemies
+
+Heavyweight coastal bruisers such as Machamp, Conkeldurr, and Clawitzer routinely clash with Barbaracle over prime rocky shoals. Ravenous Sharpedo and dive-bombing Kilowattrel also harry its seven-limbed frame whenever it wades into deep surf.

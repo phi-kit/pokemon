@@ -13,3 +13,13 @@ Regidrago is an ancient Legendary titan with no pre-evolutions. Legend tells tha
 ### Evolutions
 
 Regidrago does not evolve further. Its dense draconic core and massive jaw-like arms remain eternally unchanged.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shaped from crystallized dragon energy by Regigigas, Regidrago stands in ancient fellowship with Regieleki, Regirock, Regice, and Registeel. Elder dragons like Goodra and Kommo-o also sense its primeval resonance from afar without hostility.
+
+### Natural Enemies
+
+Radiant sylvan guardians like Zacian, Xerneas, and Hatterene effortlessly nullify Regidrago's surging draconic breath. Frigid polar titans like Mamoswine and Alolan Ninetales also threaten to fracture its crystalline energy shell.

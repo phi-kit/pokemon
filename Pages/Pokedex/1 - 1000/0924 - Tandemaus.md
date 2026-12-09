@@ -13,3 +13,13 @@ Tandemaus has no known pre-evolutions, beginning its life as an inseparable pair
 ### Evolutions
 
 As Tandemaus shares journeys and overcomes trials together, it evolves into Maushold in a curiously quiet fashion—observers rarely witness the exact moment the transformation occurs, simply noticing that young ones have joined the pair.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tandemaus scavenges twigs, moss, and fallen cloth alongside Skwovet and Bunnelby, politely yielding scraps while working in seamless synchronized pairs. It also shelters near Dachsbun and Cinccino, drawn to tidy, warm hollows free of larger predators.
+
+### Natural Enemies
+
+Small and vulnerable in open fields, Tandemaus constantly evades Meowth, Yungoos, and Murkrow, which target its neatly gathered nesting stores. It also flees from Ekans and Seviper slithering into the crevices where it builds its cozy burrows.

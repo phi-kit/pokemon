@@ -17,3 +17,13 @@ Cherrim does not evolve any further, standing as the fully matured blossom of it
 ### Alternative Forms
 
 Cherrim shifts between two distinct forms in response to sunlight. Under normal or cloudy skies, it remains in its docile Overcast Form wrapped tightly in purple petals; when bathed in intense sunlight, it bursts open into its vibrant pink Sunshine Form, radiating cheerfulness and bolstering the strength of nearby allies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shy and folded tight under gray skies, Cherrim bursts into radiant bloom in direct sunlight, dancing happily alongside Sunflora, Bellossom, and nectar-sipping Ribombee. Its sudden floral fragrance invigorates the entire meadow.
+
+### Natural Enemies
+
+Frost-bringing dwellers like Snover and Abomasnow are natural foes of Cherrim, blanketing the sky in hail and forcing its petals tightly shut. Sharp-eyed Staraptor also dive toward its bright crimson blooms when it opens in exposed fields.

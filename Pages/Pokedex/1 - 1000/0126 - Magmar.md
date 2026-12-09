@@ -13,3 +13,13 @@ Magmar evolves from the ember-breathing Magby once its internal body temperature
 ### Evolutions
 
 When Magmar is exchanged in a trade between trainers while holding a Magmarizer, its forearms reshape into twin volcanic cannons capable of launching scorching fireballs, evolving it into Magmortar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Basking inside simmering volcanic craters, Magmar shares geothermal vents peacefully with Torkoal, Slugma, and Rhydon, thriving in heat few other living creatures can endure. Cinder-loving Houndoom occasionally patrol the outer slopes of its lava fields in mutual respect.
+
+### Natural Enemies
+
+Magmar maintains a bitter, longstanding rivalry with Electabuzz whenever their highland territories collide, erupting into dazzling clashes of fire and lightning. Torrential aquatic apexes like Blastoise, Gyarados, and Poliwrath are also deadly threats if Magmar ventures near coastal cliffs.

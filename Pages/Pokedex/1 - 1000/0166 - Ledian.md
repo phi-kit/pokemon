@@ -13,3 +13,13 @@ Ledian evolves from Ledyba after maturing and honing its agility through experie
 ### Evolutions
 
 Ledian is a fully evolved Pokémon and does not evolve any further. It spends its adult life scattering glowing powder as it glides beneath clear, starry skies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ledian draws strength from starlight, gathering atop clear highland ridges alongside Clefairy, Volbeat, and Illumise in radiant nocturnal displays. It scatters glowing dust over sleeping meadows, inadvertently guiding lost Poliwag and Oddish safely back to sheltered ponds.
+
+### Natural Enemies
+
+Nocturnal hunters such as Noctowl, Ariados, and Murkrow stalk Ledian beneath the forest canopy, targeting it whenever cloud cover dims the stars. During dawn retreats, Talonflame and Fearow also pursue it across open valleys.

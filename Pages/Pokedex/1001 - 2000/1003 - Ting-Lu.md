@@ -13,3 +13,13 @@ Ting-Lu has no known pre-evolutions. Among the Legendary Treasures of Ruin, it a
 ### Evolutions
 
 Ting-Lu is not known to evolve into any other Pokémon. Simply lowering its heavy head splits the earth into bottomless fissures, marking it as a timeless geological calamity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shaped by centuries of ancient fear poured into a ritual vessel, Ting-Lu wanders fractured highlands in dark resonance with Wo-Chien, Chien-Pao, and Chi-Yu. Somber earth-spirits like Runerigus and Claydol occasionally drift silently in the wake of its tremors.
+
+### Natural Enemies
+
+Ting-Lu splits the earth with catastrophic fissures, sparking fierce opposition from highland protectors like Garganacl, Hippowdon, and Tyranitar. Water-borne guardians such as Palafin and Dondozo also dread its landslides choking Paldean rivers and lakes.

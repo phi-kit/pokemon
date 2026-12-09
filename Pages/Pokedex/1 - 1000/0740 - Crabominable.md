@@ -13,3 +13,13 @@ Crabominable evolves from Crabrawler after enduring the subzero heights of icy m
 ### Evolutions
 
 Crabominable is the final stage of its evolutionary line and does not evolve further. Its frozen pincers strike with avalanche force, sending blasts of sleet across the mountain slopes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Having climbed into snowy peaks, Crabominable shares frozen ridges with hardy alpine giants like Mamoswine and Avalugg, each enduring blizzards without encroaching on the other's foraging grounds. It also tolerates Snorunt and Bergmite that shelter in the lee of its massive ice-encrusted claws.
+
+### Natural Enemies
+
+Crabominable frequently brawls with dominant mountain predators such as Abomasnow, Beartic, and Weavile, unleashing reckless haymakers that trigger localized avalanches. Territorial flyers like Braviary and Glalie also clash with it whenever it climbs too close to their high-altitude nests.

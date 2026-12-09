@@ -13,3 +13,13 @@ Pangoro evolves from Pancham after the scrappy cub grows up under the influence 
 ### Evolutions
 
 Pangoro is the final stage of its evolutionary line and has no further evolutions. Towering and heavy-handed, it uses its formidable strength to protect the weak from tormentors.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Though gruff and short-tempered, Pangoro acts as a fierce protector of gentle woodland dwellers like Skiddo, Pichu, and Deerling, refusing to tolerate cruelty in its territory. It shares grudging respect with fellow heavyweights such as Bewear, Ursaring, and Rillaboom.
+
+### Natural Enemies
+
+Pangoro harbors a notorious, bruising rivalry with Obstagoon, engaging in thunderous shouting matches and brawls over territory. It also mercilessly drives out bullies and gang leaders like Scrafty, Krookodile, and Honchkrow whenever they encroach on its woods.

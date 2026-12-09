@@ -13,3 +13,13 @@ Fletchling is the initial stage of its evolutionary line and has no pre-evolutio
 ### Evolutions
 
 As Fletchling strengthens its wings and awakens a fiery sac within its belly through flight and skirmishes, it evolves into Fletchinder. With further aerial mastery and intensifying flames, Fletchinder evolves into Talonflame.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fletchling perches peacefully in sunlit orchards beside Bellossom, Sunflora, and Flabébé, singing melodic calls while clearing leaf-chewing pests from the blossoms. It also roosts near Gogoat herds, plucking stray insects stirred up by their hooves.
+
+### Natural Enemies
+
+Fiercely territorial over its nesting boughs, Fletchling routinely clashes with rival songbirds such as Pidgey, Starly, and Rookidee. Larger ambush predators like Liepard, Ekans, and Murkrow also raid its low-hanging nests whenever its guard drops.

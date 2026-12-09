@@ -13,3 +13,13 @@ Mantyke is the baby stage of its evolutionary line and has no pre-evolution. Fri
 ### Evolutions
 
 When Mantyke grows and battles alongside a Remoraid, the symbiotic bond triggers its evolution into Mantine. Upon maturing, its wingspan widens dramatically, allowing it to leap gracefully above the waves.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Friendly and curious, Mantyke glides along warm ocean currents in close harmony with schools of Remoraid that dart beneath its broad fins. Gentle Wailmer and reef-dwelling Corsola also welcome its playful visits.
+
+### Natural Enemies
+
+Predatory Sharpedo patrol the outer reefs where Mantyke practices leaping from the waves, while crackling Chinchou and Lanturn drive it away from deeper currents with sudden underwater shocks.

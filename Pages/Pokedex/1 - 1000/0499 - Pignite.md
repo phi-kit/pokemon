@@ -13,3 +13,13 @@ Pignite evolves from Tepig as its body grows heavier and its internal fire burns
 ### Evolutions
 
 After tempering its fighting spirit and stoking its inner blaze to its peak, Pignite evolves into Emboar. Its body expands into a towering powerhouse wreathed in a blazing beard of fire.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Driven by a hearty appetite and fighting spirit, Pignite bonds with earnest, hardworking companions such as Gurdurr and Herdier while roaming rocky foothills. It also shares warm resting spots with Darumaka, appreciating a fellow creature that thrives on crackling internal heat.
+
+### Natural Enemies
+
+Pignite frequently butts heads with stubborn territorial rivals like Krokorok and Palpitoad over prime foraging grounds near warm springs. Unruly brawlers such as Scrafty also provoke it into fiery shoving matches whenever their paths cross in rugged canyons.

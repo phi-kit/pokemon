@@ -13,3 +13,13 @@ Turtonator has no pre-evolutions and hatches directly with a rugged, sulfur-coat
 ### Evolutions
 
 Turtonator does not evolve into another species. It disguises itself among scorched boulders, waiting to detonate its spiked shell with explosive force the instant a predator strikes it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Turtonator basks calmly on sulfur-rich volcanic slopes alongside heat-loving neighbors like Torkoal, Camerupt, and Magmar, nibbling mineral deposits in peaceful silence. Hardy rock dwellers such as Geodude and Roggenrola also share its steaming ledges without triggering its explosive carapace.
+
+### Natural Enemies
+
+Turtonator disguises itself as a boulder to blast unwary predators and scavengers like Salandit, Salazzle, and Gabite that step onto its spiky shell. It also shares a longstanding territorial friction with Drampa whenever volcanic foothills border misty mountain peaks.

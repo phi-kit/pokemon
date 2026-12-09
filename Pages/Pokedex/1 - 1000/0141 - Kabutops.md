@@ -13,3 +13,13 @@ Kabutops evolves from Kabuto once its armored body streamlines for high-speed sw
 ### Evolutions
 
 Kabutops is the final stage of its prehistoric lineage and has no further evolutions. Fossil evidence suggests it was beginning to transition from an aquatic predator to a land hunter before ancient climate shifts intervened.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slicing effortlessly through coastal surf and dark abyssal canyons, Kabutops occasionally shares deep-water hunting territories with Armaldo, Sharpedo, and Floatzel, respecting swift fellow marine predators. Smaller reef scavengers like Remoraid sometimes trail its lightning-fast strikes.
+
+### Natural Enemies
+
+Kabutops wages a primordial rivalry with Omastar for dominance over ancient coastal reefs, slashing fiercely at its opponent's heavy shell. Powerful brawlers and aquatic giants like Poliwrath, Gyarados, and Venusaur along lush shores remain its most formidable natural enemies.

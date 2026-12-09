@@ -13,3 +13,13 @@ Morelull is the earliest stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 As Morelull gathers enough forest sustenance and its bioluminescence intensifies, it evolves into Shiinotic. Its glowing cap expands into a wide, hypnotic canopy that lures lost travelers deeper into the woods.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Morelull drifts along damp forest floors at night beside fellow fungal and nocturnal Pokémon such as Foongus, Phantump, and Hoothoot, sharing rotting logs rich in nutrients. Its softly pulsing spores even help guide lost woodland critters like Rowlet through pitch-black undergrowth.
+
+### Natural Enemies
+
+Morelull must constantly relocate to avoid aggressive predators like Yungoos, Salandit, and Ariados that track its glowing cap through the dark. When threatened, it bursts into blinding flashes to disorient hunters such as Murkrow and Paras before scuttling to fresh roots.

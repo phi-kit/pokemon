@@ -17,3 +17,13 @@ Florges is the final stage of its evolutionary line and has no further evolution
 ### Alternative Forms
 
 Florges manifests in five floral color forms—Red Flower, Yellow Flower, Orange Flower, Blue Flower, and White Flower—faithfully reflecting the color of the blossom it held as a Flabébé and Floette. Though its capabilities remain the same across varieties, each Florges tends to surround itself with gardens that complement its own radiant petals.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Florges cultivates vast, centuries-old flower sanctuaries where Vivillon, Ribombee, Bellossom, and Shaymin gather in safety. Its verdant domains often border the deep woods of Trevenant, forming an unbroken refuge for gentle herbivores like Gogoat.
+
+### Natural Enemies
+
+Florges unleashes devastating waves of floral energy against encroaching polluters like Garbodor, Weezing, and Salazzle that taint its soil. Fire-wielding invaders such as Pyroar and Houndoom, as well as metal-clawed Scizor, are driven relentlessly from its borders.

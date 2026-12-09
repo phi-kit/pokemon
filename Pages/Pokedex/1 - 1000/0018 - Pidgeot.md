@@ -17,3 +17,13 @@ Pidgeot has no further natural evolutions. Having attained supersonic flight and
 ### Alternative Forms
 
 Through the power of a Pidgeotite, Pidgeot can Mega Evolve into Mega Pidgeot. Its wingspan and radiant crest expand dramatically, and its strengthened chest musculature lets it sustain relentless, razor-sharp gusts without fatigue.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Soaring above coastal plains and lakeshores, Pidgeot occasionally hunts in loose coordination with Braviary and Staraptor during massive seasonal migrations of Magikarp. Its presence above open fields indirectly protects grazing Mareep and Ponyta by driving away smaller harassing pests.
+
+### Natural Enemies
+
+Pidgeot's main aerial rivals are Fearow, Skarmory, and Honchkrow, with whom it engages in breathtaking high-speed dogfights for sky supremacy. When diving low over lakes to snatch Magikarp, it must also beware of ambushing Gyarados and Golduck.

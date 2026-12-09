@@ -13,3 +13,13 @@ Applin is the first stage of a branching evolutionary line and has no pre-evolut
 ### Evolutions
 
 Applin's evolution depends entirely on the specialty fruit it is given. Exposure to a Tart Apple causes it to evolve into the nimble Flapple, while a Sweet Apple transforms it into the gentle Appletun. Offering it a Syrupy Apple from Kitakami instead triggers its evolution into Dipplin, which can later evolve into Hydrapple upon mastering the move Dragon Cheer.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Applin hides quietly among orchard boughs alongside Cherubi and Combee, whose buzzing presence helps mask its scent from keen-eyed predators. Gentle Tropius also tolerate Applin nesting among the fruit clusters hanging from their necks.
+
+### Natural Enemies
+
+Hungry bird Pokémon like Rookidee, Corvisquire, and Pidove are Applin's greatest terror, forcing it to tuck itself tight inside its hollowed apple whenever shadows pass overhead. Foraging Skwovet also inadvertently endanger it by trying to hoard its shell.

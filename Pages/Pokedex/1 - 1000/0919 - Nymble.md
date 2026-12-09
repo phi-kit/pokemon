@@ -13,3 +13,13 @@ Nymble has no known pre-evolutions and serves as the starting point of its evolu
 ### Evolutions
 
 As Nymble matures and tempers its fighting spirit through fierce survival in grasslands and rocky hills, it evolves into Lokix. Its folded hind limbs grow into powerful spring-loaded legs capable of devastating, armored leaps.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nymble hops through tall Paldean grasslands alongside Kricketot and Hoppip, scattering swiftly at the first rustle of wind to confuse watching eyes. It also forages peacefully near Petilil and Smoliv, nibbling tender shoots without disturbing their sunlit patches.
+
+### Natural Enemies
+
+Agile birds like Starly, Fletchling, and Squawkabilly constantly flush Nymble from the grass to snatch it mid-leap. It also stays well clear of Yungoos and Ekans, which coil patiently along meadow paths waiting for the tiny insect to land.

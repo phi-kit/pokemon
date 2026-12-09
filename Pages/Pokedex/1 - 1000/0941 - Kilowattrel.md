@@ -13,3 +13,13 @@ Kilowattrel evolves from Wattrel after the coastal seabird masters harnessing hi
 ### Evolutions
 
 Kilowattrel is the final stage of its evolutionary line and does not evolve further. Riding jet streams with effortless grace, it can cover hundreds of miles in a single day.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kilowattrel soars effortlessly across open seas alongside Pelipper and Braviary, using high-altitude tailwinds to scout distant shoals across the horizon. It also shares stormy offshore crags with Magnemite flocks drawn to the crackling static of its inflated throat sac.
+
+### Natural Enemies
+
+Kilowattrel hunts swift marine prey like Barraskewda, Veluza, and Clauncher, plunging from thunderheads with blinding speed. Its dominance of the coastal skies brings it into frequent territorial clashes with Talonflame, Corviknight, and Bombirdier.

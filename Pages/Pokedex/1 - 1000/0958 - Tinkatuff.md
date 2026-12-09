@@ -13,3 +13,13 @@ Tinkatuff evolves from Tinkatink once the young smith masters tempering harder m
 ### Evolutions
 
 When Tinkatuff accumulates enough high-grade scrap to forge an enormous, intricately reinforced hammer, it evolves into Tinkaton. In this final stage, it swings the massive weight with effortless glee.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tinkatuff gathers in boisterous scrap-pile camps where Klefki and Mawile occasionally trade discarded hinges and loose bolts without sparking a fight. Its fearless energy also wins grudging amusement from Riolu and Hawlucha training near rocky canyons.
+
+### Natural Enemies
+
+Tinkatuff aggressively raids packs of Pawniard and Bisharp to strip their bladed armor, melting down the pilfered steel to forge a heavier, deadlier hammer. It also clashes fiercely with Bronzor, Lairon, and Revavroom whenever it spots high-grade metal worth claiming.

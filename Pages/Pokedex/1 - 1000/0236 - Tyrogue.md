@@ -13,3 +13,13 @@ Tyrogue is an infant base-stage Pokémon with no pre-evolution. Brimming with re
 ### Evolutions
 
 As Tyrogue matures through rigorous training and battle experience, its evolution branches according to its physical development: it becomes Hitmonlee if its offensive striking power surpasses its defense, Hitmonchan if its defensive resilience surpasses its offense, or Hitmontop if its offensive and defensive strengths are perfectly balanced.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spirited Tyrogue trains tirelessly along rocky mountain trails alongside Machop, Makuhita, and Riolu, testing its balance and stamina in friendly sparring bouts from sunrise to dusk. Patient Meditite and Mienfoo often share its cliffside clearings, offering disciplined focus.
+
+### Natural Enemies
+
+Tyrogue's habit of challenging any stronger passerby quickly brings it into bruising encounters with Primeape, Granbull, and Heracross. Opportunistic Fearow and Gligar also swoop down on exhausted juveniles resting after long mountain drills.

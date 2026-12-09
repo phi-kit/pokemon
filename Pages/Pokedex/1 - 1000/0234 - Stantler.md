@@ -13,3 +13,13 @@ Stantler is a base-stage Pokémon with no pre-evolution. Its intricately curved 
 ### Evolutions
 
 When Stantler repeatedly channels its signature move Psyshield Bash with agile mastery through rigorous battle, it evolves into Wyrdeer. Once widespread in the frigid ancient Hisui region, this evolution grows a thick, insulating beard and powerful psychic orbs set into its antlers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Stantler grazes peacefully through misty autumn woodlands alongside Deerling, Sawsbuck, and Gogoat, using the subtle illusions from its branching antlers to mask the entire herd from distant danger. Noctowl often perches in the trees above its bedding grounds, offering quiet nocturnal vigilance.
+
+### Natural Enemies
+
+Stantler's coveted antlers and swift stride draw relentless pursuit from Houndoom, Mightyena, and Luxray across forested valleys. During the rut, it also locks antlers with Tauros and Bouffalant whenever their upland meadows overlap.

@@ -13,3 +13,13 @@ Brionne evolves from Popplio as the energetic sea lion grows more expressive and
 ### Evolutions
 
 As Brionne's voice deepens into an enchanting soprano and its control over shimmering water balloons matures, it evolves into Primarina. This final metamorphosis grants it command over symphonic, moonlit melodies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Brionne readily joins synchronized water dances with graceful swimmers like Dewgong, Milotic, and Gorebyss, learning new currents and rhythmic leaps from older ocean travelers. Its cheerful performances also draw curious onlookers such as Finneon and Alomomola, which weave safely through its shimmering bubble curtains.
+
+### Natural Enemies
+
+Brionne is frequently targeted by territorial reef hunters like Bruxish and Toxapex, whose jagged teeth and venomous spines disrupt its buoyant displays. Relentless open-water pursuers such as Sharpedo and Tentacruel also force Brionne to retreat into shallow lagoons for safety.

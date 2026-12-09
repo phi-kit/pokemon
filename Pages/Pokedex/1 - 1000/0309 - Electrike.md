@@ -13,3 +13,13 @@ Electrike is the first stage of its evolutionary line and does not evolve from a
 ### Evolutions
 
 As Electrike builds up greater electrical reserves and matures through high-speed chases and battles, it evolves into Manectric. Its coat shifts to a vivid blue and yellow, and its mane rises like a crackling lightning rod.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Electrike sprints across windswept plains alongside Ponyta and Blitzle, racing ahead of gathering squalls as static electricity crackles across their coats. It also shares grassy hillsides peacefully with Plusle and Minun, soaking in the ambient charge they playfully trade.
+
+### Natural Enemies
+
+Packs of Poochyena and Zigzagoon are routinely driven out of tall-grass hunting grounds by Electrike's blistering speed and sudden jolts. Ground-dwelling ambushers like Sandshrew and Trapinch, however, shrug off its sparks and snap at its paws when it dashes over sandy flats.

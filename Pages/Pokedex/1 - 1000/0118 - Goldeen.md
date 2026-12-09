@@ -13,3 +13,13 @@ Goldeen is a first-stage freshwater species with no known pre-evolution. Admired
 ### Evolutions
 
 Through seasonal upstream migrations and physical maturation, Goldeen develops a larger, drill-like horn and richer calico coloration, evolving into Seaking.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding through clear freshwater rivers and lily-choked lakes, Goldeen swims in graceful schools alongside Finneon, Marill, and Poliwag, sharing calm eddies rich in aquatic moss. Gentle riverbank dwellers like Slowpoke and Psyduck rarely disturb its swift, darting shoals.
+
+### Natural Enemies
+
+Goldeen's shimmering fins make it an irresistible target for diving Pidgeotto, Fearow, and Pelipper scanning open waters. Underwater predators like Golduck, Carvanha, and Krabby also ambush Goldeen along rocky stream beds.

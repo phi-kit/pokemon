@@ -13,3 +13,13 @@ Litwick is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 As Litwick absorbs more spiritual vitality and grows stronger, it evolves into Lampent. Taking the silhouette of a Victorian streetlamp, it drifts silently around hospitals and quiet towns awaiting wandering souls.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flickering with an inviting pale flame in dim corridors, Litwick drifts quietly alongside fellow dusk-dwelling spirits like Yamask, Duskull, and Frillish. Shadowy pests such as Zorua occasionally trail its faint glow through foggy woods.
+
+### Natural Enemies
+
+Litwick is warily shunned and driven off by protective woodland Pokémon like Herdier, Audino, and Munna, which sense how its deceptive light silently drains life energy. Keen-eyed nocturnal hunters like Noctowl also break its luring trance.

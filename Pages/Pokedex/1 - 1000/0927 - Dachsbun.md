@@ -13,3 +13,13 @@ Dachsbun evolves from Fidough once the young pup's pliant dough-like coat harden
 ### Evolutions
 
 Dachsbun is the final stage of its evolutionary line and does not evolve further. The rich, comforting scent wafting from its baked body even encourages nearby crops to flourish.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dachsbun's rich, wheat-blossom fragrance nurtures nearby farmland, earning it warm companionship from Sunflora, Gogoat, and Arboliva across rolling Paldean pastures. It even welcomes Torkoal and Growlithe during chilly evenings, as gentle ambient heat only makes its golden crust smell sweeter.
+
+### Natural Enemies
+
+Dachsbun fiercely guards rural settlements and young livestock against Mabosstiff rivals and roaming Houndoom packs. It also confronts Revavroom and Muk when their oily, choking fumes threaten to taint the crisp, fertile valleys where it roams.

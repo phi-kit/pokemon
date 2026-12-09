@@ -13,3 +13,13 @@ Lokix evolves from Nymble once the agile grasshopper develops a hardened carapac
 ### Evolutions
 
 Lokix is the final stage of its evolutionary line and is not known to evolve further. When pressed in battle, it unfolds its third pair of legs into a Showdown Mode stance, pushing its natural power to the utmost limit.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lokix roams rocky brushlands in a respectful, distant alliance with Scizor and Heracross, occasionally joining forces to drive much larger interlopers out of forested ravines. It also shares dusk hunting hours with Weavile, respecting any predator capable of matching its sudden burst of speed.
+
+### Natural Enemies
+
+Lokix fiercely contests highland territory with Hawlucha and Falinks, locking into rapid-fire skirmishes when their patrols cross paths. It also avoids Talonflame and Corviknight, whose aerial dominance leaves its devastating spring-loaded kicks little room to land.

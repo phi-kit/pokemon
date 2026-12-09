@@ -13,3 +13,13 @@ Donphan evolves from Phanpy through natural growth and battle experience. Upon m
 ### Evolutions
 
 Donphan is a fully evolved Pokémon and does not evolve further. Within wild herds, the length and luster of a Donphan's tusks signify its standing and years of experience.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Donphan curls into a rumbling wheel to carve broad trails through mountain scrub, unintentionally clearing paths that Stantler, Gogoat, and Rhyhorn follow to reach highland meadows. It shares a sturdy, quiet coexistence with Ursaring and Torkoal across rocky foothills.
+
+### Natural Enemies
+
+Donphan clashes head-on with Rhydon, Aggron, and Copperajah when competing for iron-rich clay pits and terraced cliffs. In rugged ravines, territorial Tyranitar and Excadrill also challenge its rolling charges, shaking the hillsides with thunderous impacts.

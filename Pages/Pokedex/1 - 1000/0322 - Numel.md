@@ -13,3 +13,13 @@ Numel is the first stage of its evolutionary line and does not evolve from any o
 ### Evolutions
 
 As Numel matures and its internal volcanic chamber grows hotter through rugged travels and battles, it evolves into Camerupt. Its single hump divides into twin volcanic craters formed from fused bone.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Numel trudges patiently up ash-dusted volcanic trails alongside Torkoal and Slugma, sharing the soothing geothermal vents that keep the magma simmering inside its hump. Gentle Spinda wandering the lower slopes occasionally walk beside Numel, relying on its steady, unhurried pace.
+
+### Natural Enemies
+
+Sudden downpours and territorial Marshtomp or Quagsire in lowland valleys quickly chill Numel's magma, leaving the sluggish camel vulnerable and lethargic. Aggressive Sandslash and Trapinch along the arid foothills also nip at its hooves when it drifts into their burrows.

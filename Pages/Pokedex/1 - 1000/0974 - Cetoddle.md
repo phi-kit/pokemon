@@ -13,3 +13,13 @@ Cetoddle is the earliest stage of its evolutionary line, with no known pre-evolu
 ### Evolutions
 
 When exposed to the frigid crystalline energy of an Ice Stone, Cetoddle evolves into Cetitan. Its blubber thickens immensely, and a massive horn on its upper jaw becomes infused with freezing power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Descended from sea-dwelling ancestors that migrated onto Glaseado Mountain, Cetoddle lumbers cheerfully through snowdrifts alongside Snover, Spheal, and Cubchoo. Its thick, insulated blubber lets it lounge comfortably near Avalugg and Delibird during freezing blizzards.
+
+### Natural Enemies
+
+Cetoddle stays alert for swift highland hunters like Sneasel, Weavile, and Glalie prowling the snowy timberline. Lower down the mountain slopes, it also retreats quickly from Pyroar and Houndoom whose fiery ambushes melt its icy shelter.

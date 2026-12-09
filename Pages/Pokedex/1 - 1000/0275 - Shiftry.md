@@ -13,3 +13,13 @@ Shiftry is the final evolutionary form of Seedot, brought forth when a Nuzleaf a
 ### Evolutions
 
 Shiftry does not evolve further, serving as the sovereign apex of its woodland lineage. With a single sweep of its broad leafy fans, it can whip up howling winter gales capable of flattening wooden cottages.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shiftry perches atop millennium-old trees as a feared woodland guardian, sharing an unspoken bond with Trevenant and Noctowl in keeping outsiders away from sacred groves. Its sweeping gusts scatter winged seeds far across the valley, unintentionally aiding the spread of Hoppip and Jumpluff.
+
+### Natural Enemies
+
+Boisterous Ludicolo and territorial Sceptile frequently clash with Shiftry where dense mountain forests meet lush river valleys. Fire-wielding marauders like Houndoom and Magmortar are Shiftry's mortal foes, as its dry leafy fans are perilously vulnerable to wildfire.

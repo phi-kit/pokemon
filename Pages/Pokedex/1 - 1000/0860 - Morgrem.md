@@ -13,3 +13,13 @@ Morgrem evolves from Impidimp once the mischievous imp develops sharper deceptio
 ### Evolutions
 
 When Morgrem's muscular power surges and its hair wraps around its entire frame like fibrous armor, it evolves into Grimmsnarl. Its sly trickery is then backed by overwhelming brute force.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Morgrem prowls gloomy forest trails in loose alliance with Mismagius and Zoroark, using feigned humility and dark illusions to ambush unwary passersby. Mischievous Banette also haunt the same overgrown ruins without conflict.
+
+### Natural Enemies
+
+Vigilant guardians like Gallade, Gardevoir, and Hattrem see straight through Morgrem's deceitful bows and swiftly expel it from woodland sanctuaries. Fierce Lucario also sense its malicious aura from afar and confront it without hesitation.

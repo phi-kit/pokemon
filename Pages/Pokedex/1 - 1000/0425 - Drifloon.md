@@ -13,3 +13,13 @@ Drifloon is the first stage of its evolutionary line and has no pre-evolution. F
 ### Evolutions
 
 As Drifloon gathers additional spectral energy and matures through experience, it expands into Drifblim. Its balloon-like body swells dramatically, granting it the lift to carry people and Pokémon high into the twilight sky.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting aimlessly on evening breezes, Drifloon often congregates near misty crossroads alongside Gastly and Phantump, bobbing gently in the drafts they stir up. Mischievous Misdreavus also float beside it to startle wandering forest travelers.
+
+### Natural Enemies
+
+Sharp-beaked birds like Murkrow and Staravia pose a constant hazard to Drifloon's fragile, gas-filled body. It also shares a quiet nocturnal rivalry with Duskull, as both specters haunt the same lonely twilight lanes in search of wandering spirits.

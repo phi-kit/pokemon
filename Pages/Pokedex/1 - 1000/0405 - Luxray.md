@@ -13,3 +13,13 @@ Luxray is the final evolution of Shinx, advancing from Luxio after its mane full
 ### Evolutions
 
 Luxray does not evolve further, representing the fully mature peak of its evolutionary family. Its gleaming golden eyes and crackling black mane signify complete mastery over its electric power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Using its piercing x-ray vision to watch over its territory, Luxray occasionally shares stormy savanna borders with Manectric and Zebstrika, both of which respect its keen sight. Alert Jolteon also trail the edge of Luxray's range during summer thunderstorms.
+
+### Natural Enemies
+
+Massive sand-armored predators like Hippowdon and Krookodile are natural nemeses of Luxray, enduring its electrical fury while snapping back with crushing jaws. Silent Gliscor also duel it over rocky canyon overlooks.

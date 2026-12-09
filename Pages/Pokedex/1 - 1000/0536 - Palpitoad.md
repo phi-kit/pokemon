@@ -13,3 +13,13 @@ Palpitoad evolves from Tympole once the tadpole develops sturdy legs and a large
 ### Evolutions
 
 Through continued growth and mastery of seismic vibrations, Palpitoad evolves into Seismitoad. Its body swells into a heavy, powerful amphibian studded with bulbous glands that amplify its punches with shockwaves.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Thriving both on muddy shores and in deep ponds, Palpitoad coexists comfortably with Stunfisk, Quagsire, and Foongus across damp wetlands. Its resonant croaking blends harmoniously with Politoed choruses during warm rainy evenings.
+
+### Natural Enemies
+
+Palpitoad clashes fiercely with territorial wetland predators like Krokorok, Basculin, and Dewott over prime hunting pools. Aggressive swamp insects such as Whirlipede also provoke it whenever they encroach on its muddy basking banks.

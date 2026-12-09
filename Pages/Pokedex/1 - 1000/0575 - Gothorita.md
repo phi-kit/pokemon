@@ -13,3 +13,13 @@ Gothorita evolves from Gothita once the young psychic awakens its connection to 
 ### Evolutions
 
 With further psychic maturation and cosmic attunement, Gothorita evolves into Gothitelle. Its vision expands across vast gulfs of space and time, enabling it to glimpse the distant future in the alignment of stars.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drawing power from starlight and marking constellations with pebbles, Gothorita shares serene night skies with Clefable, Espeon, and Musharna. Quiet nocturnal observers like Noctowl also perch nearby without disturbing its celestial rituals.
+
+### Natural Enemies
+
+Gothorita contests moonlit ridges with its psychic counterpart Duosion and mysterious Elgyem. Nocturnal ambushers like Liepard and Chandelure also threaten its trance-like meditations, prompting swift psychic retaliation.

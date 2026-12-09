@@ -13,3 +13,13 @@ Jumpluff is the final stage of the evolutionary line beginning with Hoppip and p
 ### Evolutions
 
 Jumpluff is a fully evolved Pokémon and has no further evolutions. Once all of its cotton spores have been carried away by the breeze, its life cycle draws naturally to a close.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carried across entire oceans by seasonal trade winds, Jumpluff travels high above the clouds alongside Altaria, Drifblim, and Swablu, scattering cottony spores across distant islands. Where it touches down to rest, Bellossom and Florges welcome the hardy seeds it leaves behind.
+
+### Natural Enemies
+
+Fierce aerial predators such as Skarmory, Braviary, and Talonflame shred Jumpluff's buoyant cotton puffs if it drifts too close to mountain crags. Freezing squalls summoned by Articuno or Abomasnow also weigh down its spores, grounding it in hostile terrain.

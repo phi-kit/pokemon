@@ -17,3 +17,13 @@ Moltres has no known evolutions. As a Legendary embodiment of flame, it heals it
 ### Alternative Forms
 
 In Galar's Isle of Armor and Crown Tundra, a sinister Dark- and Flying-type regional variant known as Galarian Moltres unleashes a billowing aura of malevolent crimson energy that mimics roaring flames. Arrogant and imposing, its psychic-sapping glare drains the willpower of anyone who dares cross its path.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Heralding the arrival of early spring as it crosses volcanic ranges, Moltres brings revitalizing warmth to Torkoal, Rapidash, and Ninetales sheltering through bitter mountain winters. Like Articuno and Zapdos, it respects the overarching oceanic balance presided over by Lugia.
+
+### Natural Enemies
+
+Moltres locks into blistering aerial rivalries with Articuno and Zapdos whenever their ancient territories intersect across remote archipelagos. Oceanic leviathans such as Gyarados, Kyogre, and rock-armored Tyranitar represent its fiercest natural adversaries.

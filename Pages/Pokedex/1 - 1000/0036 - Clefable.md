@@ -13,3 +13,13 @@ Clefable evolves from Clefairy upon exposure to a Moon Stone, awakening acute se
 ### Evolutions
 
 Clefable has no further natural evolutions. Reclusive by nature, mature individuals dwell deep in quiet mountains and dance across moonlit lakes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clefable glides silently across remote mountain lakes in the company of Lunatone, Cresselia, and Wigglytuff, preserving the stillness of sacred alpine sanctuaries. Shy forest spirits like Ninetales and Absol occasionally cross its path with quiet mutual respect.
+
+### Natural Enemies
+
+Clefable avoids aggressive mountain raiders such as Gengar, Honchkrow, and Weavile, which disrupt its moonlit rituals and covet its secluded peaks. Metallic and venomous intruders like Aggron and Nidoking also drive Clefable deeper into untouched mountain ranges.

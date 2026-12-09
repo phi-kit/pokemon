@@ -13,3 +13,13 @@ Fidough stands at the start of its evolutionary line, with no known pre-evolutio
 ### Evolutions
 
 As Fidough matures and absorbs warmth from sunny meadows or bustling kitchens, its elastic hide bakes into a golden, fragrant crust, causing it to evolve into Dachsbun.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fidough trots happily near villages and sunlit grain fields alongside Appletun and Alcremie, where the warm, yeasty aroma of its breath attracts cheerful company. It also plays gently with Pichu and Lillipup, puffing up its soft cheeks only in harmless surprise.
+
+### Natural Enemies
+
+Its delectable, bakery-sweet scent draws hungry prowlers such as Houndour, Meowth, and Murkrow, which trail Fidough hoping for an easy meal. It also retreats from Salandit and Ekans, whose acrid venom ruins the delicate yeast-rich air it relies on.

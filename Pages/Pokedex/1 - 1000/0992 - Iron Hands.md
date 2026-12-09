@@ -13,3 +13,13 @@ Iron Hands has no known pre-evolutions. Classified as a futuristic Paradox Poké
 ### Evolutions
 
 Iron Hands is not known to evolve into any other Pokémon. Its hyper-charged chassis and devastating electromagnetic strikes represent a fixed, anomalous design.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hovering heavily over the rocky basins of Area Zero, Iron Hands stands in stoic, silent formation alongside Iron Thorns and Iron Treads, acting as an unyielding sentinel of the futuristic anomalies. Its disciplined posture even draws wary intrigue from passing Hariyama and Lucario.
+
+### Natural Enemies
+
+Iron Hands delivers thunderous, shockwave-inducing palm strikes against primal titans like Brute Bonnet, Great Tusk, and Slither Wing whenever they charge its perimeter. It also crushes aggressive challengers such as Annihilape and Tyranitar.

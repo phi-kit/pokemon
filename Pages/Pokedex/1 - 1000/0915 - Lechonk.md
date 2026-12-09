@@ -13,3 +13,13 @@ Lechonk has no known pre-evolutions, marking the start of its evolutionary line.
 ### Evolutions
 
 As Lechonk matures on a diet of rich wild greens and develops a refined coat, it evolves into Oinkologne. Depending on whether the Lechonk is male or female, this evolution diverges markedly in both build and aromatic character.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Guided by its remarkably keen nose, Lechonk roots through Paldean woodlands alongside Greedent and Skwovet, uncovering hidden truffles and sweet herbs that benefit nearby foragers. It also grazes peacefully near Mareep and Gogoat, relying on their calm herds for safety in open pastures.
+
+### Natural Enemies
+
+Because Lechonk's fragrant, herb-fed scent is unmistakable, predators such as Houndour, Shinx, and Maschiff constantly stalk the edges of its foraging trails. It also flees in a panic from Staravia and Talonflame, dashing blindly into thorny brush to escape aerial dives.

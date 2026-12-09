@@ -13,3 +13,13 @@ Grookey is the first stage of its evolutionary line and has no pre-evolutions. I
 ### Evolutions
 
 As Grookey matures through spirited rhythmic play and battle, its stick-tapping sharpens into disciplined percussion, causing it to evolve into Thwackey. With further growth and mastery of dual-stick drumming, Thwackey ultimately evolves into Rillaboom.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Grookey thrives alongside pollen-scattering flora dwellers such as Gossifleur and Flabébé, whose wildflowers visibly brighten whenever it taps out a rhythm with its stick. It also shares sunlit woodland canopies peacefully with Cherubi, trading rhythmic drumming that encourages lush leaf growth for sweet fallen berries.
+
+### Natural Enemies
+
+Careless ember-scatterers like Salandit and Sizzlipede are fierce nuisances to Grookey, as their sparks threaten the mossy groves it works to revitalize. Overhead, sharp-eyed Rookidee frequently swoop down to snatch the smooth drumming twigs it prizes.

@@ -17,3 +17,13 @@ Zamazenta does not evolve further. Its indomitable defensive spirit is timeless 
 ### Alternative Forms
 
 In its resting state, Zamazenta takes its Hero of Many Battles form. When it holds the ancient Rusted Shield, it draws the relic's metal into its body to assume its Crowned Shield form, encasing its front in an impenetrable crimson-and-gold buckler strong enough to deflect any blow.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Zamazenta fights in seamless harmony alongside Zacian, forming an unbreakable twin bulwark that shields Galar's wilds and valleys from ruin. Steadfast protectors like Calyrex, Lucario, and Terrakion also honor its resolute vigilance.
+
+### Natural Enemies
+
+Eternatus stands as Zamazenta's ultimate nemesis, pitting apocalyptic alien energy against the wolf's impenetrable iron shield. Chaotic destroyers like Yveltal and Guzzlord also provoke its unwavering defensive charge.

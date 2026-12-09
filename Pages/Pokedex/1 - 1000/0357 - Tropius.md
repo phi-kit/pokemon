@@ -13,3 +13,13 @@ Tropius has no pre-evolution and stands alone in its evolutionary lineage. Livin
 ### Evolutions
 
 Tropius does not evolve into any other Pokémon. Flapping the broad, leafy fronds sprouting from its back, it glides gracefully over rainforest canopies and generously shares its ripening fruit with local children.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tropius is a beloved benefactor of tropical jungles, generously sharing the sweet, banana-like fruit growing from its neck with gentle Swablu, Skitty, and Pichu that gather beneath its shade. Majestic Sceptile and Altaria often patrol the same towering canopies, protecting the fruiting groves it nurtures.
+
+### Natural Enemies
+
+Frost-bringing wanderers like Glalie, Weavile, and Abomasnow pose a devastating threat whenever cold mountain gales sweep down into Tropius's warm valleys. Aggressive sky tyrants such as Salamence and Talonflame also raid its sunlit canopy, scattering the smaller herbivores it shelters.

@@ -13,3 +13,13 @@ Turtwig is the earliest stage of its evolutionary line and has no pre-evolution.
 ### Evolutions
 
 Through steady growth, nourishment from sunlight, and battle experience, Turtwig matures into Grotle as its shell hardens and twin bushes take root along its back. With further seasoning and endurance, Grotle eventually reaches its final form, Torterra, a towering Pokémon capable of carrying a living woodland ecosystem upon its shell.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Turtwig thrives along quiet lake margins where it shares sunlit shallows with Lotad and Surskit, soaking up moisture to keep the soil on its back damp and fertile. Gentle pond dwellers like Poliwag often graze beside it among the reeds, alerting one another when shadows pass overhead.
+
+### Natural Enemies
+
+Flocks of Starly and Spearow frequently dive at Turtwig to peck at the tender, nutrient-rich sprout growing from its crown. Along wooded shorelines, opportunistic Murkrow also harass young Turtwig for the moist berries and shoots gathered in their territories.

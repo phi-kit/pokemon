@@ -13,3 +13,13 @@ Incineroar evolves from Torracat, which originally matured from Litten. Its jour
 ### Evolutions
 
 Incineroar is the final stage of its evolutionary line and does not evolve further. Its blazing waist flames and overpowering grappling techniques mark the pinnacle of its growth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Despite its brash demeanor, Incineroar earns the quiet respect of honorable brawlers like Machamp and Hawlucha, occasionally engaging in loud, theatrical displays of strength that settle territorial disputes without lasting harm. Young or timid Pokémon such as Rockruff and Stufful are surprisingly safe around it, as Incineroar prefers challenging worthy opponents.
+
+### Natural Enemies
+
+Incineroar clashes violently with dominant apex fighters like Pangoro, Bewear, and Krookodile whenever their rugged territories overlap. It also harbors an intense rivalry with aggressive canyon hunters such as Lycanroc and Kommo-o, turning cliffside encounters into explosive contests of dominance.

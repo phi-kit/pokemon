@@ -17,3 +17,13 @@ Standard Hoennian Linoone does not evolve further, remaining a swift, straight-l
 ### Alternative Forms
 
 Galarian Linoone is a Dark- and Normal-type regional variant recognizable by its black-and-white coat, star-marked forehead, and long, taunting tongue. Reckless and confrontational, it routinely headbutts opponents head-on to provoke fights.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Linoone shares open meadows with Furret and Dodrio, relying on their heightened watchfulness while it darts along straight, well-worn game trails. Near shallow streams, its lightning-fast dashes into the water sometimes scatter small fish toward waiting Pelipper downstream.
+
+### Natural Enemies
+
+Agile predators like Manectric and Liepard exploit Linoone's inability to turn sharply at full speed, cutting off its straight-line escape routes across the plains. Territorial Zangoose and Arbok also clash with Linoone whenever it barrels blindly into their hunting thickets.

@@ -17,3 +17,13 @@ When Pichu develops a deep bond of trust and affection with its Trainer, it evol
 ### Alternative Forms
 
 A singular variant known as Spiky-eared Pichu was once documented near Johto's Ilex Forest, distinguished by three jagged tufts on its left ear. Researchers observed that this unique individual had traveled through time alongside Celebi, a temporal anomaly that left it unable to evolve into Pikachu.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Playful Pichu gathers in woodland glades with Togepi, Pachirisu, and Sentret, touching tails with companions to share tiny static sparks as a sign of affection. Adult Butterfree and Chansey often linger nearby, keeping a gentle watch over its clumsy electric antics.
+
+### Natural Enemies
+
+Because Pichu's own jolts frequently startle it into dropping its guard, it is an easy mark for prowling Meowth, Ekans, and Rattata. Overhead, Spearow and Noctowl watch forest clearings closely for lone juveniles straying from their families.

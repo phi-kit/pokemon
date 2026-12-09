@@ -13,3 +13,13 @@ Carnivine has no known pre-evolution. It begins life already equipped with stron
 ### Evolutions
 
 Carnivine does not evolve into any other Pokémon. Hanging patiently from marshland branches like a swaying plant, it remains in this ambush-ready form throughout its entire life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hanging motionlessly from marshland branches with its jaws wide open, Carnivine shares dense, humid swamps with Victreebel, Tangela, and sluggish Quagsire, letting its sweet saliva lure wandering insects.
+
+### Natural Enemies
+
+Swift, agile flyers like Yanmega and Crobat easily evade Carnivine's snapping jaws and shred its vines, while fire-breathing Houndoom force it to retreat deep into waterlogged thickets.

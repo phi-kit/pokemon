@@ -13,3 +13,13 @@ Stoutland is the final form of Lillipup, evolving from Herdier once its coat and
 ### Evolutions
 
 Stoutland does not evolve any further. Revered for its wisdom and warmth, it represents the completed pinnacle of its canine lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Renowned for braving blizzards to rescue stranded travelers and wildlife, Stoutland earns the deep trust of mountain and woodland Pokémon like Audino, Sawsbuck, and Braviary. Even shy winter spirits such as Vanillish and Cryogonal rarely impede its noble rescue patrols.
+
+### Natural Enemies
+
+In the frozen mountains, Stoutland frequently stands between vulnerable wildlife and relentless apex hunters like Beartic and Weavile. Across temperate plains, it also clashes with cunning Liepard and ferocious Hydreigon that prey upon isolated herds.

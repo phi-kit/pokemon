@@ -13,3 +13,13 @@ Quagsire evolves from standard Water- and Ground-type Wooper through natural gro
 ### Evolutions
 
 Quagsire is a fully evolved Pokémon and does not evolve further. Its laid-back nature and slippery resilience serve it well in muddy riverbeds.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Unflappable Quagsire drifts lazily through muddy river bends alongside Slowbro, Swampert, and Gastrodon, shrugging off bumped hulls and tumbling rocks with serene indifference. Small fish like Barboach and Finneon shelter near its broad tail while it rests with its jaws agape.
+
+### Natural Enemies
+
+Though few creatures bother trying to rattle Quagsire, aggressive Feraligatr and Crawdaunt occasionally drive it from deep nesting pools. Overgrown tangles of Victreebel and Tangrowth along marsh edges also pose a hazard if it wanders absentmindedly onto dry banks.

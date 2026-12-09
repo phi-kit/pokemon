@@ -17,3 +17,13 @@ Necrozma does not evolve through traditional growth. Tormented by the absence of
 ### Alternative Forms
 
 Using the N-Solarizer, Necrozma fuses with Solgaleo to become Dusk Mane Necrozma; using the N-Lunarizer, it fuses with Lunala to become Dawn Wings Necrozma. When either fused form channels the dazzling power of Ultranecrozium Z through Ultra Burst, Necrozma reclaims its true, blinding draconic majesty as Ultra Necrozma.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Consumed by agony over its lost radiance, Necrozma keeps no true friends, though prism-bodied or crystalline Pokémon like Diancie, Carbink, and Sableye occasionally gather near its dormant lairs drawn by refracted light. In ages past, Poipole and Naganadel revered it as a luminous benefactor before darkness overtook it.
+
+### Natural Enemies
+
+Necrozma relentlessly hunts Solgaleo and Lunala across worlds, attempting to fuse with them and drain every drop of their solar and lunar brilliance. Its light-stealing rampages also unite Tapu Koko, Tapu Lele, Tapu Bulu, Tapu Fini, Silvally, and Zygarde in fierce opposition.

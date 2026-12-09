@@ -13,3 +13,13 @@ Alomomola does not evolve from any other Pokémon. Drifting gently along open oc
 ### Evolutions
 
 Alomomola does not evolve into any other Pokémon. Its compassionate, restorative nature defines its complete life cycle across the seas.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting across open seas to cradle wounded aquatic life in its healing membrane, Alomomola is deeply cherished by Lapras, Wailord, Corsola, and Swanna. Along coastal shores, it shares a gentle kinship with fellow healers Audino and Samurott.
+
+### Natural Enemies
+
+Alomomola must constantly evade ruthless ocean predators like Sharpedo, Jellicent, and Eelektross that prey upon the injured sea creatures it tries to save. Aggressive deep-sea hunters such as Gyarados and Carracosta also scatter its peaceful currents.

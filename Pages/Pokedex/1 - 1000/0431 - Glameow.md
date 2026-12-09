@@ -13,3 +13,13 @@ Glameow is the first stage of its evolutionary line and has no pre-evolution. Kn
 ### Evolutions
 
 Through natural growth and assertive territorial behavior, Glameow evolves into Purugly. Its slender frame broadens dramatically, and it cinches its twin-tipped tail tightly around its waist to appear even more imposing.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Capricious and proud, Glameow lounges along sunlit alleys and forest fringes beside fellow felines like Meowth and Skitty, tolerating their company as long as its personal space is respected. Graceful Delcatty also share its favored sunny ledges.
+
+### Natural Enemies
+
+Glameow relentlessly stalks smaller woodland prey like Pachirisu and Buneary, twitching its coiled tail to mesmerize them before pouncing. Territorial Growlithe also bark it out of shared courtyards and hedgerows.

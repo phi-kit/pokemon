@@ -13,3 +13,13 @@ Zubat is a foundational first-stage species with no known pre-evolution. Born wi
 ### Evolutions
 
 Through nocturnal foraging and battle maturation, Zubat grows larger wings and wide, fanged jaws to evolve into Golbat. If Golbat later develops an unshakable bond of trust and friendship with a trainer, it evolves once more into the four-winged Crobat.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Zubat roosts by the hundreds in pitch-black caverns alongside Woobat, Noibat, and Geodude, sharing damp ceilings while their ultrasonic echoes map the subterranean maze. Cave-floor scavengers like Paras and Diglett benefit from the nutrient-rich droppings beneath Zubat colonies.
+
+### Natural Enemies
+
+When emerging at dusk to hunt, Zubat swarms are ambushed at cave mouths by waiting Noctowl, Pidgeotto, and Murkrow. Inside caverns, territorial Onix, Sableye, and Ariados also snatch low-flying Zubat from the air.

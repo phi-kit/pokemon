@@ -13,3 +13,13 @@ Lileep is the revived first stage of an ancient evolutionary line and has no pre
 ### Evolutions
 
 As Lileep matures and adapts to modern oceans, it evolves into Cradily. Shedding its stationary disguise, it develops a stout, movable base and an extendable neck capable of ambushing prey across shallow coastal reefs.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lileep anchors itself to warm, sunlit seafloor reefs alongside Corsola and Mareanie, swaying its petal-like tentacles in harmony with the swaying kelp and coral polyps. Peaceful Relicanth drifting through the deeper trenches occasionally pass above its rocky perch undisturbed.
+
+### Natural Enemies
+
+Unwary Remoraid and Finneon that mistake Lileep's waving tentacles for harmless sea anemones are swiftly ensnared and swallowed whole. Armored bottom-feeders like Crawdaunt and Cloyster, however, crush Lileep's stony stalk if they stumble upon its camouflage.

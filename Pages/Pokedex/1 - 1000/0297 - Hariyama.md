@@ -13,3 +13,13 @@ Hariyama evolves from Makuhita once the young grappler tempers its muscles and e
 ### Evolutions
 
 Hariyama is the final stage of its evolutionary line and does not evolve further. Proud yet honorable, it loves testing its open-handed thrusts against worthy rivals and massive boulders alike.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hariyama respects honorable strength above all else, frequently engaging in spirited, non-lethal shoving matches with Machamp and Snorlax along broad mountain trails. Smaller alpine travelers like Spinda and Swablu often cross treacherous passes safely in its wake, as few predators dare approach the towering grappler.
+
+### Natural Enemies
+
+Rampaging Exploud and Aggron trigger fierce territorial clashes when their deafening roars or iron-crushing rampages threaten Hariyama's training ridges. Psychic guardians like Medicham and Gardevoir also easily outmaneuver its direct palm thrusts when disputes arise over quiet valleys.

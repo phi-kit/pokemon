@@ -13,3 +13,13 @@ Fuecoco is the earliest stage of its evolutionary line, having no known pre-evol
 ### Evolutions
 
 As Fuecoco grows and its internal fire sac swells with excess thermal energy, it evolves into Crocalor, whose overflowing embers gather into a glowing nest atop its head. Once Crocalor's fiery spirit and vocal resonance reach full maturity, it evolves into Skeledirge, accompanied by a living bird of flame.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Easygoing and perpetually hungry, Fuecoco wanders sun-baked orchard paths alongside Lechonk and Greedent, happily trailing behind them to scavenge fallen berries. It also basks comfortably on warm flagstones next to Torkoal and Helioptile, soaking up ambient heat through its square belly scales.
+
+### Natural Enemies
+
+Fuecoco's slow reflexes make it an easy mark for opportunistic hunters like Murkrow and Bombirdier, which snatch berries right out of its open jaws. It also scrambles away from Buizel and Wingull near riverbanks, as sudden splashes quickly douse its drifting head-sparks.

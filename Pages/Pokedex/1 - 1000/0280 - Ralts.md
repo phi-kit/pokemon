@@ -13,3 +13,13 @@ Ralts is the base stage of its evolutionary line and has no pre-evolution. Shy a
 ### Evolutions
 
 As Ralts grows more attuned to the feelings of its Trainer and gains battle experience, it evolves into Kirlia. From there, Kirlia's path branches: natural maturation leads to Gardevoir, while exposing a male Kirlia to a Dawn Stone awakens its chivalrous evolution into Gallade.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ralts gravitates toward gentle, joyful Pokémon like Togepi, Skitty, and Plusle, basking in the warm emotional aura they naturally radiate across quiet glades. It also shelters near peaceful Altaria, whose soft humming calms its hyper-sensitive horns.
+
+### Natural Enemies
+
+Malicious tricksters like Sableye and Shuppet distress Ralts with their heavy, brooding emotions, forcing the timid Pokémon to teleport away immediately. Predatory Poochyena and Murkrow also flush Ralts from the tall grass whenever they sense its vulnerable presence.

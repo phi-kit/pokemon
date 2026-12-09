@@ -13,3 +13,13 @@ Cosmog is the earliest stage of its cosmic evolutionary line and has no pre-evol
 ### Evolutions
 
 As Cosmog gathers light from the world around it, its gaseous form condenses into a dense, star-cradling shell, evolving into Cosmoem. Eventually, Cosmoem awakens in a blaze of celestial brilliance to become either Solgaleo or Lunala.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting innocently like a puff of starlight, Cosmog is gently watched over by Alola's guardians Tapu Koko and Tapu Lele, as well as starry companions like Clefairy and Jirachi. Curious, gentle meadow Pokémon such as Cutiefly and Comfey also flutter peacefully around its gaseous form.
+
+### Natural Enemies
+
+Fragile and easily startled, Cosmog is relentlessly hunted by Necrozma, which seeks to harvest the boundless light slumbering within its tiny frame. Opportunistic island predators like Spearow and Yungoos also snap at it when it drifts too low over open trails.

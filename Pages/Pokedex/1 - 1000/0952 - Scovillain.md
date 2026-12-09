@@ -13,3 +13,13 @@ Scovillain evolves from Capsakid through the catalytic warmth of a Fire Stone. T
 ### Evolutions
 
 Scovillain is the final stage of its evolutionary line and does not evolve further. Its dual-headed fury and scorching breath represent the peak of its botanical combustion.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Unpredictable and scorching hot, Scovillain rarely keeps close company, though it occasionally shares blistering volcanic scrublands with Magmortar, Camerupt, and Torkoal that endure its blazing breath. In sun-drenched badlands, it also tolerates Cacturne patrolling neighboring cactus ridges.
+
+### Natural Enemies
+
+Driven into constant fury by its own fiery spice, Scovillain violently attacks rival desert dominators like Krookodile, Hippowdon, and Tyranitar on sight. It also scorches grazing Arboliva and Gogoat whenever its wandering rampages spill out of the arid wastes.

@@ -13,3 +13,13 @@ Perrserker is a regional evolution that emerges from Galarian Meowth. Centuries 
 ### Evolutions
 
 Perrserker is the final stage of Galarian Meowth's evolutionary line and does not evolve further. Its metallic helmet-like fur and retractable dagger claws represent the zenith of its combative heritage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Perrserker respects disciplined, iron-willed warriors like Falinks and Bisharp, occasionally forming uneasy maritime or highland alliances against larger foes. Armored Escavalier also earn its gruff nod during border patrols.
+
+### Natural Enemies
+
+Perrserker harbors an intense rivalry with sleek, stealthy felines like Liepard and Weavile, scorning their hit-and-run tactics in favor of head-on claw clashes. Heavy-fisted Machamp and fiery Coalossal also test its hardened iron fur in fierce brawls.

@@ -13,3 +13,13 @@ Rufflet is the base stage of its evolutionary family and has no pre-evolution. F
 ### Evolutions
 
 Through courageous battles and relentless aerial training, Rufflet evolves into Braviary, a noble guardian of the skies. In the frigid northern skies of ancient Hisui, Rufflet instead evolved into Hisuian Braviary, a solitary Psychic/Flying-type hunter.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fearless even as a fledgling, Rufflet bonds with spirited, brave youngsters like Riolu, Lillipup, and Axew along windswept mountain crags. Noble adult protectors like Stoutland often keep a quiet eye on its reckless flights.
+
+### Natural Enemies
+
+Rufflet eagerly challenges much larger foes and holds an instinctive rivalry with Vullaby over cliffside perches and desert prey. Aggressive canyon dwellers like Sandile, Archeops, and Pawniard also frequently test its bold talons.

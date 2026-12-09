@@ -13,3 +13,13 @@ Azumarill evolves from Marill—which itself evolves from Azurill—through natu
 ### Evolutions
 
 Azumarill is a fully evolved Pokémon with no further evolutions. Its keen underwater hearing and protective air bubbles mark the pinnacle of its aquatic line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Azumarill uses its acute hearing to detect distant currents and submerged threats, warning nearby Quagsire, Slowpoke, and Ducklett to seek shelter before flash floods arrive. It readily forms air bubbles around drowning land-dwellers like Sentret or Buneary, ferrying them safely to shore.
+
+### Natural Enemies
+
+In deep lakes and broad rivers, Azumarill clashes fiercely with Feraligatr, Sharpedo, and Gyarados to defend its sheltered coves. Along marshy edges, electric hunters such as Jolteon and Luxray also pose a sharp hazard.

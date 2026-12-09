@@ -17,3 +17,13 @@ When a Gimmighoul succeeds in amassing a vast hoard of 999 Gimmighoul Coins, the
 ### Alternative Forms
 
 Gimmighoul is encountered in two distinct forms: Chest Form and Roaming Form. Chest Form lurks inside a heavy antique treasure chest, projecting ghostly energy to compel travelers to drop coins into its hoard while relying on the chest's sturdy lid for defense. Roaming Form travels lightly on its own with a single coin strapped to its back, darting away at startling speed the instant anyone draws near.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sly and patient, Gimmighoul lingers around abandoned watchtowers and ancient ruins alongside Sableye, Yamask, and Klefki, silently admiring fellow collectors of gleaming relics. It rarely harms passing Meowth as long as they drop stray coins nearby.
+
+### Natural Enemies
+
+Gimmighoul drains the vitality of unsuspecting wanderers and fiercely resents thieves like Murkrow, Honchkrow, and Sneasel that attempt to pry coins straight from its chest. It also flees from Houndoom and Mabosstiff patrolling near ruined plazas.

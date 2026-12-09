@@ -13,3 +13,13 @@ Milotic evolves from Feebas once the plain fish's dormant beauty is awakened thr
 ### Evolutions
 
 Milotic is the final stage of its evolutionary line and does not evolve further. Widely celebrated as the most beautiful of all Pokémon, it rises from the depths of clear lakes to calm raging conflicts with soothing waves of gentle energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Milotic glides through crystal-clear mountain lakes as a living embodiment of serenity, calming the raging hearts of wild Gyarados and Salamence with its iridescent scales and soothing aura. Gentle Lapras, Altaria, and Luvdisc are naturally drawn to its pristine waters, turning its lake into a haven of peace.
+
+### Natural Enemies
+
+High-voltage hunters like Lanturn and Manectric patrolling stormy lakefronts disrupt Milotic's tranquil domain, their crackling discharges piercing its graceful defenses. Territorial Ludicolo and Sceptile along overgrown river deltas also occasionally challenge Milotic when seasonal floods shift their borders.

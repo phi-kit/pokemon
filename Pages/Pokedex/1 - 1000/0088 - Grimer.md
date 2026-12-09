@@ -17,3 +17,13 @@ As Grimer absorbs larger quantities of industrial waste and matures, its viscous
 ### Alternative Forms
 
 Imported to Alola to tackle urban garbage problems, Grimer adapted into the Poison- and Dark-type Alolan Grimer. Its diet of solid refuse crystallized toxins inside its body into fang-like shards along its mouth, yet remarkably, its skin emits virtually no foul odor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from stagnant estuaries and muddy industrial runoff, Grimer oozes peacefully alongside Koffing, Trubbish, and Gulpin, thriving on the same toxic detritus that repels almost all other wildlife. Poison-tolerant Gloom and Ekans occasionally linger near its boggy flats.
+
+### Natural Enemies
+
+Grimer is actively purged from clean waterways by psychic and earth-moving guardians such as Golduck, Alakazam, and Sandslash. Scavenging Mudbray and Dugtrio also bury Grimer colonies beneath fresh soil to reclaim fertile riverbanks.

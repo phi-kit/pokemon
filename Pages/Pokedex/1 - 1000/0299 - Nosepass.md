@@ -13,3 +13,13 @@ Nosepass is the base stage of its evolutionary line and has no pre-evolution. It
 ### Evolutions
 
 Nosepass evolves into Probopass when bathed in intense geomagnetic fields—such as those found in Mt. Coronet, Chargestone Cave, or Vast Poni Canyon—or when exposed to the electrical charge of a Thunder Stone. This transformation awakens three tiny satellite units known as Mini-Noses that orbit its body.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nosepass anchors itself magnetically along iron-rich cliff faces beside Magnemite and Roggenrola, its motionless compass-like stance helping migrating flocks of Swablu and Taillow orient themselves on overcast days. Peaceful Aron often graze on loose ore fragments scattered around its stony base.
+
+### Natural Enemies
+
+Territorial Graveler and Excadrill frequently collide with Nosepass while tunneling through magnetic veins, trying to pry the stubborn monolith loose from the rock. Heavyweight brawlers like Hariyama and Machoke also test their strength by attempting to budge it from its northern alignment.

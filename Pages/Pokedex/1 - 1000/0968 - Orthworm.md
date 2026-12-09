@@ -13,3 +13,13 @@ Orthworm has no known pre-evolutions. Dwelling beneath arid deserts, it tunnels 
 ### Evolutions
 
 Orthworm is not known to evolve into any other Pokémon. When threatened, it erupts from the sand and lashes out with the retractable, hair-like iron appendages tucked along its segmented flanks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Orthworm burrows smoothly through arid Paldean desert soil alongside Excadrill, Onix, and Sandslash, aerating mineral-rich earth as it feeds on iron ore. It also shares quiet subterranean chambers with Carbink and Sableye without disturbing their crystal veins.
+
+### Natural Enemies
+
+Because its gleaming metallic hide is rich in refined iron, Orthworm is constantly stalked by Tinkaton and Tinkatuff hoping to pry loose plates for their hammers. Above ground, it whips its sudden, punching tendrils at Krookodile and Hippowdon competing for desert dunes.

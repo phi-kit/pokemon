@@ -13,3 +13,13 @@ Exeggcute is a foundational first-stage botanical species with no known pre-evol
 ### Evolutions
 
 Exposing Exeggcute to a Leaf Stone triggers its evolution into the towering Exeggutor. In the year-round tropical sunshine of Alola, that same Leaf Stone awakens dormant genetic traits, producing the dramatically elongated Alolan Exeggutor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Huddling telepathically in sunlit jungle clearings, Exeggcute shares warm tropical soil with Tropius, Oddish, and Comfey, basking together beneath tall palm fronds. Pollinators like Butterfree and Combee frequently drift over its clustered seeds without disturbing them.
+
+### Natural Enemies
+
+Because Exeggcute resembles a clutch of ripe eggs, it is relentlessly raided by Pidgeotto, Ekans, and Crabrawler looking for an easy meal. Nocturnal hunters such as Murkrow, Sneasel, and Scyther also attempt to scatter its synchronized cluster.

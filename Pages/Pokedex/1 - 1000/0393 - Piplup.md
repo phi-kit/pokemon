@@ -13,3 +13,13 @@ Piplup is the initial stage of its evolutionary line and has no pre-evolution. D
 ### Evolutions
 
 As Piplup grows stronger through swimming and battle, it evolves into Prinplup, shedding its juvenile down for tougher feathers and powerful, club-like wings. With further maturity and hardened resolve, Prinplup evolves into the regal Empoleon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Though notoriously proud, Piplup shares frigid coastal rookeries with playful Spheal and Seel, diving alongside them through icy kelp beds for small fish. Coastal Wingull also trail its fishing runs, snapping up scraps churned to the surface.
+
+### Natural Enemies
+
+Predatory Sharpedo patrol the deeper coves where Piplup dives, forcing the small swimmer onto jagged ice floes for safety. Territorial Walrein and wandering Glalie also drive young Piplup away from prime resting beaches.

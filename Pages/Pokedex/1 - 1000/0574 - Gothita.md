@@ -13,3 +13,13 @@ Gothita is the initial stage of its evolutionary family and does not evolve from
 ### Evolutions
 
 As Gothita grows older and attunes its mind to distant starlight, it evolves into Gothorita. Its hypnotic influence deepens, allowing it to manipulate sleeping beings and arrange pebbles to mirror the constellations.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Staring intently at invisible energies, Gothita feels at ease beside calm, perceptive Pokémon like Munna, Ralts, and Clefairy in quiet twilight clearings. Gentle Audino often watches over it when it becomes lost in starry contemplation.
+
+### Natural Enemies
+
+Gothita clashes subtly with its psychic counterpart Solosis over quiet, starlit sanctuaries. Shadowy pests like Purrloin and Litwick also disrupt its fragile focus, forcing it to unleash defensive psychic pulses.

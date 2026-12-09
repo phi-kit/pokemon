@@ -13,3 +13,13 @@ Misdreavus is a base-stage Pokémon with no pre-evolution. Mischievous by nature
 ### Evolutions
 
 When exposed to the eerie energy of a Dusk Stone, Misdreavus evolves into Mismagius. Its ghostly form lengthens into a wizard-like mantle, granting it the ability to weave incantations that inflict torments or bestow unexpected happiness.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Misdreavus floats through mist-shrouded groves and abandoned shrines alongside Gastly, Shuppet, and Yamask, bonding over a shared delight in eerie midnight echoes. Its glowing necklace pearls occasionally attract curious Volbeat and Clefairy wandering through moonlit woods.
+
+### Natural Enemies
+
+Misdreavus delights in startling sleeping Hoothoot, Sentret, and Rattata with sudden shrieks, absorbing their fright before vanishing into the trees. Steadfast guardians like Noctowl, Umbreon, and Houndoom have little patience for its pranks and swiftly chase it from their territories.

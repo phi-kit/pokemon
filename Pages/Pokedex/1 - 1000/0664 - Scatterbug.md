@@ -13,3 +13,13 @@ Scatterbug is the larval first stage of its evolutionary line and has no pre-evo
 ### Evolutions
 
 After foraging on leaves and growing plump enough to spin a protective shroud, Scatterbug evolves into Spewpa. Once its metamorphosis inside that tough cocoon is complete, Spewpa emerges as Vivillon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Scatterbug feeds quietly on forest foliage alongside Caterpie and Wurmple, relying on sheer numbers and dense undergrowth to stay hidden. Its habit of regulating body temperature with fine powder lets it share shaded leaf litter with Morelull and Oddish.
+
+### Natural Enemies
+
+Small insectivorous birds such as Fletchling, Pidgey, and Starly relentlessly patrol the forest canopy to snatch Scatterbug from exposed branches. Ground-prowling Ariados and Ekans also stalk it along mossy tree trunks.

@@ -13,3 +13,13 @@ Deino is the first stage of its evolutionary line and has no pre-evolution. Comp
 ### Evolutions
 
 Through fierce survival and arduous growth, Deino evolves into Zweilous. Its body sprouts a second head, and the two heads constantly bicker over food and territory while prowling dark mountain caverns.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Blind and navigating entirely by biting its surroundings, Deino rarely forms gentle bonds, though sturdy young mountain dragons like Axew and Bagon occasionally tolerate its clumsy, nipping curiosity. Thick-shelled Roggenrola endure its exploratory bites without panic.
+
+### Natural Enemies
+
+Deino's reckless biting quickly provokes fierce retaliation from territorial cave dwellers like Drilbur, Boldore, and Pawniard. Swooping mountain raptors such as Rufflet and Vullaby also harass it whenever it wanders out of dark caverns.

@@ -13,3 +13,13 @@ Gliscor evolves from Gligar when the gliding scorpion Pokémon matures under the
 ### Evolutions
 
 Gliscor does not evolve further, standing as the fully matured nocturnal predator of the Gligar line. Riding even the faintest breeze, it can circle the globe without a single flap of its wings before swooping down to strike.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Riding canyon updrafts without a single audible wingbeat, Gliscor shares shadowed cliff roosts and moonlit hunting trails with silent Crobat, Noivern, and cunning Weavile.
+
+### Natural Enemies
+
+Gliscor engages in bitter, high-speed canyon rivalries with Garchomp over jagged cliffside nests. Freezing alpine giants like Mamoswine and Abomasnow also pose grave danger, stiffening its delicate gliding membranes in heavy blizzards.

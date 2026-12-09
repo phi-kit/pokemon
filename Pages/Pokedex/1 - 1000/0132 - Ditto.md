@@ -13,3 +13,13 @@ Ditto is a singular, amorphous species with no known pre-evolution. Composed of 
 ### Evolutions
 
 Ditto has no known evolutions. Its evolutionary specialization lies entirely in its unmatched cellular plasticity, allowing it to briefly become almost any other creature—though transforming purely from memory often leaves subtle flaws.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Blending effortlessly into almost any ecosystem, Ditto frequently coexists alongside Eevee, Smeargle, and Zoroark, playfully mimicking their forms while sharing quiet woodland clearings and caves. Gentle meadow dwellers like Chansey and Jigglypuff rarely mind its harmless transformations.
+
+### Natural Enemies
+
+When caught off guard before it can transform—or while sleeping disguised as an ordinary stone—Ditto is targeted by keen-eyed hunters such as Noctowl, Houndoom, and Persian. Psychic observers like Alakazam and Espeon also effortlessly see through its cellular mimicry.

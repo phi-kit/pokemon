@@ -17,3 +17,13 @@ Gourgeist is the final stage of its evolutionary line and does not evolve furthe
 ### Alternative Forms
 
 Gourgeist retains the exact size class of the Pumpkaboo it evolved from, appearing in Small Size, Average Size, Large Size, and Super Size varieties. Small Size Gourgeist favor brisk speed, whereas Super Size Gourgeist possess greater bulk and raw physical power, and are even known to mimic the cries of children to lure victims astray.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+On moonless nights, Gourgeist weaves haunting choruses through darkened towns and forests alongside Chandelure, Mismagius, and Dusknoir. Banette and Trevenant also share its shadowed haunts, undisturbed by the eerie curses carried on its song.
+
+### Natural Enemies
+
+Fierce nocturnal rivals including Houndoom, Honchkrow, and Weavile clash violently with Gourgeist over darkened hunting grounds. Blazing Pyroar and swooping Braviary also tear through its tangled, hairlike arms whenever it ventures into open clearings.

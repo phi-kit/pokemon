@@ -13,3 +13,13 @@ Staryu is a foundational first-stage marine species with no known pre-evolution.
 ### Evolutions
 
 When exposed to the shimmering power of a Water Stone, Staryu fuses into a double-star geometry and awakens potent psychic abilities, evolving into Starmie.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Illuminating coastal tide pools at night with its pulsing red core, Staryu clusters peacefully alongside Corsola, Shellder, and Horsea, feeding on microscopic plankton carried by incoming waves. Gentle swimmers like Lapras and Seel often glide over its glowing shoals.
+
+### Natural Enemies
+
+During low tide, exposed Staryu are relentlessly pecked at and carried off by Lumineon, Pelipper, and Wingull—though Staryu can regenerate lost limbs if its core survives. Underwater crunchers like Krabby and Carvanha also regularly prey upon it.

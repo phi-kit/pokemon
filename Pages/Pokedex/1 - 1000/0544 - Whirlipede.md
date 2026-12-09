@@ -13,3 +13,13 @@ Whirlipede evolves from Venipede when the centipede's shell hardens into a spike
 ### Evolutions
 
 Once Whirlipede accumulates sufficient vigor and strength, it bursts from its curled posture and evolves into Scolipede. Its body stretches into an imposing, horse-sized centipede capable of charging at blistering speeds.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Curling into a spiked, armored wheel while conserving energy, Whirlipede tolerates quiet subterranean and forest-floor neighbors like Ferroseed, Amoonguss, and Dwebble. It rests undisturbed near dark thickets frequented by Zorua.
+
+### Natural Enemies
+
+Whirlipede barrels violently into forest rivals such as Swadloon, Servine, and Palpitoad whenever its resting hollows are disturbed. Heavy predators like Krokorok and Unfezant also attempt to crack its tough carapace.

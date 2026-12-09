@@ -13,3 +13,13 @@ Magnezone evolves from Magneton—the tri-linked evolution of Magnemite—when e
 ### Evolutions
 
 Magnezone does not evolve any further, standing as the culminating form of the Magnemite line. Though some researchers once attempted to induce yet another transformation, Magnezone remains the ultimate realization of its magnetic evolution.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Humming through mountain skies on powerful electromagnetic currents, Magnezone shares magnetic peaks peacefully with Probopass, Klinklang, and Metagross, exchanging silent pulses across the crags.
+
+### Natural Enemies
+
+Insulated earth-burrowers like Excadrill and soaring Garchomp disrupt Magnezone's patrol routes, shrugging off its crackling discharges. Blazing Magmortar also overheat its metallic hull whenever their mountain territories overlap.

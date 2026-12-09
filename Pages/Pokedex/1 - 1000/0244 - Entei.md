@@ -13,3 +13,13 @@ Entei is a Legendary Pokémon with no known pre-evolution. Johto folklore recoun
 ### Evolutions
 
 As a Legendary Pokémon, Entei does not evolve into any other form. Myth holds that a new volcano erupts somewhere in the world whenever Entei's fiery roar echoes across the land.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Entei races across volcanic ridges in steadfast brotherhood with Raikou and Suicune, carrying the living ember of Ho-Oh's resurrection across the continent. Solitary volcano dwellers such as Heatran, Torkoal, and Arcanine yield respectfully as its roaring passage stirs distant craters.
+
+### Natural Enemies
+
+Whenever Entei's volcanic fury threatens to ignite ancient forests, guardians like Virizion, Meganium, and Kyogre's torrential squalls rise to halt its blaze. Proud highland titans including Tyranitar, Aggron, and Rhydon also bristle at its booming roars.

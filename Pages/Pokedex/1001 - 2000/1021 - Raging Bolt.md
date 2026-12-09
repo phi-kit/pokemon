@@ -13,3 +13,13 @@ Raging Bolt has no known pre-evolutions. An enigmatic ancient Paradox Pokémon d
 ### Evolutions
 
 Raging Bolt is not known to evolve into any other Pokémon. Firing bolts of lightning downward from the swirling thunderhead around its neck, it remains fixed in this awe-inspiring primordial form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Towering above the storm-wreathed cliffs of Area Zero, Raging Bolt strides in primordial harmony with Walking Wake, Gouging Fire, and Sandy Shocks, calling down thunderbolts from the fur ringing its neck. Its ancient crackling aura resonates distantly with wild Raikou.
+
+### Natural Enemies
+
+Raging Bolt unleashes devastating lightning strikes against futuristic rivals such as Iron Crown, Iron Boulder, and Iron Jugulis patrolling the upper crater. It also drives off Corviknight and Kilowattrel that stray into its thundercloud territory.

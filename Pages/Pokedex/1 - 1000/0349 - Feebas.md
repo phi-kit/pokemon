@@ -13,3 +13,13 @@ Feebas is the humble first stage of its evolutionary line and does not evolve fr
 ### Evolutions
 
 Feebas undergoes one of the most breathtaking transformations in the natural world when it evolves into Milotic. This metamorphosis occurs either when its inner beauty and grace are nurtured to their absolute peak, or when it is traded between Trainers while holding a shimmering Prism Scale.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Feebas clusters in dense, weed-choked river eddies alongside Magikarp and Barboach, surviving in murky waters so overgrown that flashier aquatic species avoid them entirely. Peaceful Lotad drifting overhead cast thick shadows that keep Feebas hidden from the sunlit surface.
+
+### Natural Enemies
+
+Because Feebas is famously shabby and unappetizing, most hunters like Sharpedo ignore it, yet indiscriminate feeders such as Whiscash and Pelipper still gulp down whole shoals by accident. Territorial Carvanha also nip at Feebas whenever it drifts out of the tangled river weeds.

@@ -13,3 +13,13 @@ Bellsprout is a first-stage botanical species with no known pre-evolution. Slend
 ### Evolutions
 
 As Bellsprout absorbs nutrients and matures, its body broadens into a suspended pitcher-like bell, evolving into Weepinbell. Exposure to a Leaf Stone later transforms Weepinbell into the voracious Victreebel.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bellsprout roots itself in fertile, sun-dappled forest soil alongside Oddish, Bulbasaur, and Shroomish, swaying gently to blend into dense fern patches. Pollinators like Butterfree and Combee occasionally visit its outer leaves, though they remain cautious around its snapping mouth.
+
+### Natural Enemies
+
+Slender and easily uprooted, Bellsprout is targeted by foraging Pidgey, Spearow, and Rattata whenever it pulls its roots free to walk. Fire-breathing scrubland hunters like Vulpix and Charmander also pose severe hazards to its dry leafy stalks.

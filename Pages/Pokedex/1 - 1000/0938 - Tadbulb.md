@@ -13,3 +13,13 @@ Tadbulb is the starting point of its evolutionary line, with no known pre-evolut
 ### Evolutions
 
 When exposed to the concentrated electrical resonance of a Thunder Stone, Tadbulb undergoes a rapid transformation into Bellibolt. Its supple body expands into a round, dynamo-like form capable of discharging powerful jolts.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tadbulb bobs peacefully along reeds and calm riverbanks beside Poliwag, Lotad, and Paldean Wooper, flashing its tail rhythmically to signal safe currents. Its soft, glowing light also guides nocturnal travelers like Chinchou through murky freshwater shallows.
+
+### Natural Enemies
+
+Because its bright blinking warns of danger, sharp-eyed hunters like Wattrel, Wingull, and Flamigo frequently swoop down to snatch Tadbulb from the water's surface. Beneath the waterline, it also darts away from Barboach and Arrokuda hunting near muddy beds.

@@ -13,3 +13,13 @@ Ninjask evolves from Nincada the moment the subterranean cicada breaks free of i
 ### Evolutions
 
 Ninjask does not evolve further, representing the living, winged adult stage of Nincada. Its discarded shell, however, can mysteriously take on an eerie life of its own as Shedinja during the moment of evolution.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ninjask zips between sap-heavy oaks alongside Heracross and Beautifly, its high-pitched buzzing filling the summer canopy as they share the sweet tree resin. Its dazzling speed also distracts aerial predators away from slower woodland neighbors like Ledian.
+
+### Natural Enemies
+
+Sharp-eyed Swellow and Yanmega push their wings to the limit trying to intercept Ninjask in midair, leading to blistering dogfights through the trees. Near rocky cliffs, Aerodactyl and Skarmory easily withstand its frantic strikes and drive it from the skies.

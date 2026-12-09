@@ -17,3 +17,13 @@ Hatterene is fully evolved and does not evolve further. Its devastating psychic 
 ### Alternative Forms
 
 When Gigantamaxed in Galar, Hatterene transforms into Gigantamax Hatterene. Towering like an ethereal forest witch clad in luminous pink hair and swirling mist, its psychic energy surges so intensely that its mere presence can cause headaches from miles away.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hatterene tolerates only the calmest, most restrained forest spirits such as Gardevoir, Shiinotic, and Musharna, sharing mist-shrouded groves where silence reigns supreme. Gentle Indeedee also move peacefully near its domain without stirring its wrath.
+
+### Natural Enemies
+
+Boisterous, high-energy species like Toxtricity, Exploud, and Rillaboom are Hatterene's most despised intruders, drawing devastating psychic fury the moment their noise echoes into its forest. Malicious Grimmsnarl also wage bitter turf wars against it in shadowed thickets.

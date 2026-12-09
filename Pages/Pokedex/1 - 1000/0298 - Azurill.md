@@ -13,3 +13,13 @@ Azurill is the baby first stage of its evolutionary family and does not evolve f
 ### Evolutions
 
 When an Azurill forms a deep bond of friendship and trust with its Trainer, it evolves into the Water- and Fairy-type Marill. From there, a seasoned Marill can continue maturing into the powerful Azumarill.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Azurill bounces joyfully along sunny riverbanks alongside Pichu, Lotad, and Wooper, sharing the nutrient-rich spray of waterfalls and calm shallow pools. Gentle Pelipper occasionally scoop tired Azurill into their bills to ferry them across swollen currents after summer storms.
+
+### Natural Enemies
+
+Sly Poochyena and Zigzagoon stalk the sandy shallows hoping to grab Azurill's buoyant, nutrient-packed tail before it can bounce away. Overhead, sharp-eyed Wingull and Carvanha lurking near the drop-off pose constant hazards whenever it splashes too far from the reeds.

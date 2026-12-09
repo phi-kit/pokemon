@@ -13,3 +13,13 @@ Huntail evolves from Clamperl when traded while holding a Deep Sea Tooth, sheddi
 ### Evolutions
 
 Huntail is the final stage of its evolutionary branch and does not evolve further. Lurking in pitch-black ocean trenches, it wiggles its luminous, fish-shaped tail to lure unsuspecting prey straight into its gaping jaws.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Huntail patrols the pitch-black abyssal trenches alongside Relicanth and Lanturn, using the glowing, fish-shaped lure at the tip of its tail to navigate the crushing depths where sunlight never reaches. Quiet Dragalge drifting through deep kelp forests keep a respectful distance from its prowling grounds.
+
+### Natural Enemies
+
+Unwary deep-water fish like Lumineon and Luvdisc are drawn straight into Huntail's snapping jaws by its deceptive tail lure. When Huntail ascends toward twilight reefs, apex oceanic hunters like Sharpedo, Gyarados, and Dhelmise fiercely contest its territory.

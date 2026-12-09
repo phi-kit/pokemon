@@ -13,3 +13,13 @@ Sylveon evolves from Eevee, the notoriously adaptable Evolution Pokémon whose u
 ### Evolutions
 
 Sylveon is a final evolutionary branch of Eevee and does not evolve further. Its ribbon-like appendages wrap gently around its Trainer's arm, radiating calming waves that quell hostility.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sylveon wanders sunlit meadows and woodland paths alongside Gardevoir, Togekiss, and Audino, draping its ribbonlike feelers around nervous creatures to wash away hostility. It also brings calm to herds of Florges and Altaria whenever storms unsettle the valley.
+
+### Natural Enemies
+
+When rampaging dragons such as Hydreigon, Salamence, and Haxorus tear through peaceful valleys, Sylveon steps forward to quell their fury with dazzling, ribbon-guided strikes. Venomous Salazzle, noxious Weezing, and steel-clawed Scizor, however, fiercely resist its soothing aura.

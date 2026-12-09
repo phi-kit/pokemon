@@ -17,3 +17,13 @@ Rillaboom is fully evolved and does not evolve further. Its commanding presence 
 ### Alternative Forms
 
 In regions steeped in Galar's Power Spot energy, Rillaboom can undergo Gigantamaxing to become Gigantamax Rillaboom. In this colossal state, its stump drum grows into an entire forest-sized drum kit made of living wood and foliage, allowing its thunderous beats to shake the earth across vast distances.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rillaboom commands deep respect among forest guardians like Trevenant and Zarude, cooperating with them to shield old-growth timberlands from outside encroachment. Gentle meadow grazers such as Eldegoss and Gogoat often gather near its drumming stumps, drawn to the revitalizing vigor its resonant beats stir in the soil.
+
+### Natural Enemies
+
+Noise-averse forest predators like Hatterene violently resent Rillaboom's thunderous drumming, leading to explosive territorial skirmishes along woodland borders. It also fiercely confronts destructive fire-breathers like Magmortar and Coalossal whenever their heat threatens to dry out its canopy.

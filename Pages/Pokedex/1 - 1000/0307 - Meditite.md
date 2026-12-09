@@ -13,3 +13,13 @@ Meditite is the base stage of its evolutionary line and has no pre-evolution. Pr
 ### Evolutions
 
 Through steadfast mental discipline and physical refinement, Meditite evolves into Medicham. Its honed sixth sense enables it to read an opponent's intentions before a strike is even thrown.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Meditite meditates atop misty mountain ledges alongside Makuhita and Riolu, sharing long hours of silent endurance training in the thin alpine air. Peaceful Chimecho drifting on the ridge breezes often linger nearby, their soft chimes deepening Meditite's focus.
+
+### Natural Enemies
+
+Boisterous Vigoroth and Mankey constantly disrupt Meditite's trance with loud brawling, forcing the ascetic fighter to relocate to steeper, quieter crags. Swooping Swellow and Murkrow also try to snatch the single berry Meditite rations for itself each day.

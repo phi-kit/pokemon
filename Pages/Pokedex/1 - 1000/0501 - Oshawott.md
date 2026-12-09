@@ -13,3 +13,13 @@ Oshawott is the base stage of its evolutionary line and has no pre-evolution. Fr
 ### Evolutions
 
 Through disciplined practice and growing confidence in combat, Oshawott evolves into Dewott. Its frame becomes leaner and more hydrodynamic, and it gains a second scalchop to wield in dual-blade techniques.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Playful and diligent along riverbanks, Oshawott often practices its shell-handling near curious Panpour and gentle Ducklett, sharing sunny stones along calm creeks. It also welcomes the helpful presence of Audino, which patches up the minor scrapes Oshawott earns during clumsy sparring.
+
+### Natural Enemies
+
+Aggressive freshwater fish like Basculin frequently snap at Oshawott's tail and try to chase it out of prime hunting eddies. Sneaky shoreline scavengers such as Purrloin and Sandile also attempt to steal the prized scalchop from its belly when it naps.

@@ -13,3 +13,13 @@ Steenee evolves from Bounsweet, gaining lively legs and a protective leafy crown
 ### Evolutions
 
 When Steenee hones its footwork and masters the forceful Stomp technique, it evolves into Tsareena. Its playful kicks transform into haughty, devastating strikes fit for a queen.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Steenee dances energetically through jungle groves alongside lively companions like Bellossom, Oricorio, and Lilligant, using its tough calyx to deflect stray branches as it twirls. It also shares sunlit clearings comfortably with Comfey and Ribombee, lending its lively spirit to the grove.
+
+### Natural Enemies
+
+Steenee actively fends off persistent avian predators like Toucannon and Trumbeak that once hunted it in its youth, swatting them away with brisk kicks and slapping leaves. Sneaky forest raiders such as Salandit and Murkrow also provoke its fiery temper whenever they try to snatch berries from its turf.

@@ -13,3 +13,13 @@ Pecharunt has no known pre-evolutions. A diminutive, peach-shelled Mythical Pok√
 ### Evolutions
 
 Pecharunt is a Mythical Pok√©mon and is not known to evolve into any other species. Retreating inside its hard outer shell to feign innocence or weep for sympathy, it remains eternally unchanged.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cunning and manipulative, Pecharunt binds Okidogi, Munkidori, and Fezandipiti to its will using its toxic Binding Mochi, treating the trio as devoted retainers to fulfill its every selfish craving. It occasionally lures greedy scavengers like Murkrow with sweet, poisoned treats.
+
+### Natural Enemies
+
+Pecharunt is the bitter arch-nemesis of Ogerpon, having orchestrated the ambush on Oni Mountain to seize her treasured masks before being struck down into a long slumber. Vigilant Kitakami guardians such as Ninetales, Milotic, and Sinistcha also despise its corrupting influence.

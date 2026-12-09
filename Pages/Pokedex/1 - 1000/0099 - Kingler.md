@@ -17,3 +17,13 @@ Kingler has no further natural evolutions. Mature individuals patrol tidal flats
 ### Alternative Forms
 
 In the Galar region, Kingler infused with Gigantamax energy can become Gigantamax Kingler. Its massive claw grows even more colossal, and a thick beard of intensely alkaline foam cascades from its mouth, capable of dissolving obstacles and foes alike.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kingler rules rocky tidal ledges alongside Crawdaunt, Cloyster, and Octillery, using its colossal pincer to crack open hard-shelled prey whose scraps sustain smaller shoreline scavengers. Hardy coastal dwellers like Dewgong generally pass its shoals in mutual respect.
+
+### Natural Enemies
+
+Kingler fiercely clashes with Poliwrath, Sharpedo, and Gyarados over prime rocky reefs and estuary mouths. High-voltage shoreline predators such as Electabuzz and Raichu, as well as swooping Braviary, pose serious threats when Kingler ventures onto open sandbars.

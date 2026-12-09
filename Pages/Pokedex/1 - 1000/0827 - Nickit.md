@@ -13,3 +13,13 @@ Nickit is the first stage of its evolutionary line and has no pre-evolutions. Cl
 ### Evolutions
 
 As Nickit grows bolder and refines its stealth and cunning through wild encounters or training, it evolves into Thievul. Its lanky stature and sharper instincts turn it into a seasoned nocturnal prowler.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nickit often trails behind mischievous woodland tricksters like Zorua and Impidimp, taking advantage of the distractions they weave to slip into unattended burrows. It also shares moonlit hedgerows with Purrloin, each respecting the other's silent footwork.
+
+### Natural Enemies
+
+Alert herding dogs like Yamper and Growlithe are Nickit's sworn bane, sniffing through its tail-swept tracks and chasing it far from farmsteads and pastures. Furious Skwovet also pelt it with hard shells whenever they catch it raiding their berry caches.

@@ -13,3 +13,13 @@ Buzzwole has no pre-evolutions. Categorized as Ultra Beast UB-02 Absorption, it 
 ### Evolutions
 
 Buzzwole does not evolve. It swells its translucent muscles by siphoning energy with its diamond-hard proboscis, flexing dramatically as a form of alien communication.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Buzzwole flexes boastfully across Ultra Jungle, occasionally tolerating fellow towering Ultra Beasts like Xurkitree and Stakataka so long as they do not interrupt its theatrical poses. Proud local brawlers such as Machamp and Conkeldurr sometimes watch its displays from afar with wary fascination.
+
+### Natural Enemies
+
+Buzzwole clashes explosively with Alola's defenders including Tapu Koko, Tapu Bulu, and Silvally whenever it emerges from a wormhole. Even among wild islanders, it has been famously matched in brute strength by Bewear, while Zeraora darts in to disrupt its rampages.

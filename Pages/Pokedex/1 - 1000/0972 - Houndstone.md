@@ -13,3 +13,13 @@ Houndstone evolves from Greavard during the nocturnal hours, trading the playful
 ### Evolutions
 
 Houndstone is the final stage of its evolutionary line and does not evolve further. It spends its days resting peacefully beneath cemetery soil, leaving only its gravestone-like crest visible above the earth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fiercely loyal and dignified, Houndstone keeps quiet night vigil over ancient burial grounds alongside Dusknoir, Cofagrigus, and Chandelure, respecting the stillness of the departed. It also watches protectively over gentle nocturnal neighbors like Umbreon and Mabosstiff.
+
+### Natural Enemies
+
+Houndstone erupts into terrifying fury against any trespasser—especially Sableye, Sneasel, or Zoroark—that dares to touch or mock the stone marker atop its head. It also drives off Houndoom and Krookodile packs that disturb the peaceful hollows where it rests.

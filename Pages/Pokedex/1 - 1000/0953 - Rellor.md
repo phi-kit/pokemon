@@ -13,3 +13,13 @@ Rellor is the starting stage of its evolutionary line, with no known pre-evoluti
 ### Evolutions
 
 After rolling its mud ball across vast distances side by side with a patient partner, Rellor channels enough latent psychic power into the sphere to evolve into Rabsca. In this astonishing transformation, the sphere itself awakens as the true vessel of its mind.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Single-mindedly rolling its prized mud ball across Paldean deserts, Rellor shares sandy flats peacefully with Trapinch, Sandshrew, and Hippopotas, ignoring everything except its precious sphere. It also takes brief shelter near Cacturne during bitter desert nights.
+
+### Natural Enemies
+
+Rellor fiercely defends its mud ball from curious thieves like Sableye, Murkrow, and Sandile that mistake the compact sphere for buried food or treasure. It also flees from Bombirdier and Braviary swooping low over open dunes.

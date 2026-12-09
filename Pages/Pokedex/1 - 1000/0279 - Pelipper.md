@@ -13,3 +13,13 @@ Pelipper evolves from Wingull once the seabird develops the heft and wing streng
 ### Evolutions
 
 Pelipper is fully matured and does not evolve into any other species. Skimming just above the wave crests, it dips its vast lower bill into the surf to gather food in a single sweeping scoop.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pelipper serves as a vital courier of the open coast, gently carrying small, exhausted Pokémon like Pichu, Azurill, and Wishiwashi safely inside its capacious bill during rough swells. Schools of Finneon often swim beneath its shadow, feeding on scraps that spill from its pouch.
+
+### Natural Enemies
+
+Opportunistic Cramorant and Kilowattrel harass Pelipper in midair, attempting to force the heavy seabird to disgorge its haul of fish. Out at sea, predatory Sharpedo and Tentacruel lunge from beneath the waves whenever Pelipper rests on the water's surface.

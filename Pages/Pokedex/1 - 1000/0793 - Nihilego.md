@@ -13,3 +13,13 @@ Nihilego has no pre-evolutions. Known as Ultra Beast UB-01 Symbiont, it drifts o
 ### Evolutions
 
 Nihilego does not evolve. Though its movements uncannily echo those of a young girl, it survives by latching onto hosts and flooding their minds with potent neurotoxins.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting like a glassy jellyfish from Ultra Deep Sea, Nihilego shows no true loyalty, though it occasionally floats undisturbed beside fellow wormhole travelers like Xurkitree and Celesteela. Its shimmering, translucent bell also vaguely echoes deep-sea drifters like Jellicent and Tentacruel that share its eerie stillness.
+
+### Natural Enemies
+
+Nihilego latches parasitically onto powerful hosts, drawing fierce retaliation from Alola's guardians Tapu Koko, Tapu Lele, and Tapu Fini as well as Silvally. Celestial protectors like Solgaleo and Lunala also drive it back through wormholes to stop its neurotoxins from spreading.

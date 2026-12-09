@@ -13,3 +13,13 @@ Lugia is a Legendary Pokémon with no known pre-evolution. Revered across Johto 
 ### Evolutions
 
 As a Legendary Pokémon, Lugia does not evolve into any other form. A gentle flutter of its massive wings can blow apart houses, yet it is also known to calm forty-day tempests with its presence.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slumbering in the abyssal trenches of the Whirl Islands, Lugia serves as the ancient calmer of storms, maintaining a solemn, restraining harmony with Articuno, Zapdos, and Moltres whenever their elemental fury threatens the seas. Pods of Lapras, Wailord, and Mantine migrate peacefully beneath its protective shadow.
+
+### Natural Enemies
+
+When Articuno, Zapdos, and Moltres fall into cataclysmic discord, Lugia must rise from the depths to quell their destructive clashes by force. Deep-sea leviathans such as Kyogre and rampaging Gyarados also disrupt the oceanic balance Lugia strives to keep tranquil.

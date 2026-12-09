@@ -13,3 +13,13 @@ Tranquill evolves from Pidove as the young pigeon builds endurance and navigatio
 ### Evolutions
 
 With further growth and mastery of high-speed flight, Tranquill evolves into Unfezant. Upon evolving, males sprout flamboyant, sweeping facial wattles to intimidate rivals, while females develop streamlined plumage built for superior aerial agility.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Believed to nest in deep, peaceful forests free of strife, Tranquill coexists harmoniously with Leavanny, Sawsbuck, and Swanna along quiet woodland lakes. Its keen sense of direction also helps migrating flocks of Cottonee and Deerling navigate safely through dense timber.
+
+### Natural Enemies
+
+Tranquill remains constantly wary of ruthless aerial predators like Mandibuzz and Archeops that patrol the upper canopy. Venomous ambushers such as Whirlipede and Galvantula also pose serious threats whenever it descends to forage on the forest floor.

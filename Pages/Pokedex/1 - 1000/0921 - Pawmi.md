@@ -13,3 +13,13 @@ Pawmi is the first stage of its evolutionary line, with no known pre-evolutions.
 ### Evolutions
 
 As Pawmi gains balance and strengthens its electrical discharge, it evolves into Pawmo, rising onto two feet to strike with rapid palm blows. After walking great distances side by side with a trusted partner in the open air, Pawmo evolves into Pawmot.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pawmi huddles for warmth and reassurance with Pichu and Pachirisu along sunny hillsides, rubbing its cheek sacs gently to share small sparks of static. It also travels cautiously near Fidough and Mareep, finding safety in the company of gentle, social neighbors.
+
+### Natural Enemies
+
+Timid and easily startled, Pawmi bolts into burrows whenever Murkrow or Kilowattrel casts a shadow over the grassy slopes. It also fears Diglett and Sandile, whose sudden emergence from soft soil triggers its frantic defensive jolts.

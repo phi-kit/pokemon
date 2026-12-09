@@ -13,3 +13,13 @@ Azelf is a Legendary Lake Guardian with no pre-evolution. Revered in Sinnoh lege
 ### Evolutions
 
 Azelf does not evolve into any other Pokémon. Slumbering in the tranquil depths of Lake Valor, it preserves the balance of resolve throughout the world in its unchanging form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Guarding the depths of Lake Valor, the Being of Willpower stands in unbroken unity with Uxie and Mesprit, inspiring resolute aura-keepers like Lucario to persevere against overwhelming odds.
+
+### Natural Enemies
+
+Whenever the cosmic titans Dialga and Palkia clash in world-shaking fury, or Giratina tears open the veil of distortion, Azelf rises with its siblings to bind their rampage and protect the resolve of the living.

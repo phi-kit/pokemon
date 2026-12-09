@@ -17,3 +17,13 @@ Rotom does not evolve into any other Pokémon. Rather than growing into a new sp
 ### Alternative Forms
 
 Rotom can possess five specialized household appliances, transforming both its silhouette and its secondary typing: Heat Rotom inside a microwave oven (Electric/Fire), Wash Rotom inside a washing machine (Electric/Water), Frost Rotom inside a refrigerator (Electric/Ice), Fan Rotom inside an electric fan (Electric/Flying), and Mow Rotom inside a lawnmower (Electric/Grass). It can slip freely back into its pure Electric/Ghost plasma body whenever it vacates the device.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Zipping invisibly through electrical currents to inhabit humming motors, mischievous Rotom delights in trading sparks and pranks with Porygon-Z, Pikachu, and hovering Magnezone.
+
+### Natural Enemies
+
+Solemn Dusknoir and rival haunt-dwellers like Gengar clash with Rotom over abandoned estates, while shadowy Umbreon stalk its glowing plasma form through darkened corridors.

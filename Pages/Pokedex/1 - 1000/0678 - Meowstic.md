@@ -17,3 +17,13 @@ Meowstic is the final stage of its evolutionary line and does not evolve further
 ### Alternative Forms
 
 Meowstic exhibits striking male and female forms that differ in both appearance and psychic specialization. Male Meowstic have predominantly deep blue fur with white accents and excel at defensive, protective, and supportive psychic techniques. Female Meowstic reverse this palette—featuring mostly white fur with blue markings and curled ear tufts—and channel a far more aggressive, offensive brand of telekinesis.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Meowstic maintains poised, silent partnerships with Gardevoir, Gothitelle, and Hatterene, projecting calm psychic wards around secluded groves and ruins. Male and female kin alike also cooperate with Alakazam and Espeon to detect distant disturbances.
+
+### Natural Enemies
+
+Cunning dark-furred hunters such as Zoroark, Liepard, and Houndoom exploit Meowstic's mental focus with sudden feints and ambushes. Territorial tricksters like Honchkrow, Weavile, and Sableye also disrupt its tranquil domains.

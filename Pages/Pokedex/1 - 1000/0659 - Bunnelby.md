@@ -13,3 +13,13 @@ Bunnelby is the starting stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 After tirelessly excavating earth and strengthening its ears through both labor and battle, Bunnelby evolves into Diggersby. Its ears grow into massive, muscular appendages strong enough to hoist boulders.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bunnelby shares sprawling meadow warrens with Pachirisu, Furret, and Skwovet, digging deep escape tunnels that shelter the whole community from sudden squalls. Its constant soil-turning also aerates roots for grazing Skiddo and Flabébé.
+
+### Natural Enemies
+
+Swooping predators like Talonflame, Braviary, and Corviknight constantly scan open pastures for Bunnelby venturing away from its burrow entrance. On the ground, Arbok, Lycanroc, and Mightyena stalk its tunnels at dusk.

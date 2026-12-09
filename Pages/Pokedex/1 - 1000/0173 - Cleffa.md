@@ -13,3 +13,13 @@ Cleffa is an infant base-stage Pokémon with no pre-evolution. Shaped like a tin
 ### Evolutions
 
 When Cleffa forms a close, affectionate bond of friendship with its Trainer, it evolves into Clefairy. Exposed to the lunar radiation of a Moon Stone, Clefairy can then evolve into its final form, Clefable.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drawn to meteor-strewn highlands, Cleffa dances through starlit clearings with Igglybuff, Togepi, and Minior, celebrating clear nights in joyous, swirling circles. It also enjoys the quiet protection of Lunatone and Solrock resting along the same alpine craters.
+
+### Natural Enemies
+
+Cleffa's small stature and nocturnal curiosity make it vulnerable to swooping Murkrow, Sneasel, and Zubat patrolling mountain rims. Houndour packs roaming the foothills also force Cleffa to retreat deep into hidden rocky fissures before dawn.

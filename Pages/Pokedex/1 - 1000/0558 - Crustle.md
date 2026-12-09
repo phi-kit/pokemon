@@ -13,3 +13,13 @@ Crustle evolves from Dwebble once the hermit crab matures enough to hoist an eno
 ### Evolutions
 
 Crustle does not evolve any further. Its monumental stamina and fortress-like boulder mark the culmination of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carrying massive slabs of compacted earth on its back, Crustle tolerates slow, armored neighbors like Torkoal, Shuckle, and Bastiodon that rarely contest its rocky migration paths. In dry canyons, it occasionally shares distant cliffs with Golurk.
+
+### Natural Enemies
+
+Crustle fights savage territorial battles against Rhyperior, Gigalith, and Krookodile, slamming its massive stone slab into rivals until one yields the desert ridge. Heavy hitters like Conkeldurr and Excadrill also shatter its hard-won boulders during disputes.

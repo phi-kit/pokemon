@@ -13,3 +13,13 @@ Clefairy evolves from the star-shaped Cleffa once the tiny Pokémon builds a dee
 ### Evolutions
 
 When exposed to the lunar energy of a Moon Stone, Clefairy evolves into Clefable, gaining keener hearing and a more ethereal, moonlit grace.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+In quiet moonlit mountain valleys, Clefairy gathers to dance alongside Jigglypuff, Lunatone, and Minior, drawn together by lunar cycles and meteoric stone deposits. Gentle cave-dwellers like Chansey and Audino also share its hidden alpine grottos without conflict.
+
+### Natural Enemies
+
+Shy and easily startled, Clefairy is hunted by nocturnal cave predators such as Golbat, Sneasel, and Sableye that stalk its moonlit clearings. Opportunistic Murkrow and Persian also try to corner solitary Clefairy drawn out by bright full moons.

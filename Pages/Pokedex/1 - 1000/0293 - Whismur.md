@@ -13,3 +13,13 @@ Whismur is the base stage of its evolutionary line and does not evolve from any 
 ### Evolutions
 
 As Whismur grows bolder and develops greater lung capacity through experience, it evolves into Loudred, whose speaker-like ears can topple wooden structures. Further maturation turns Loudred into Exploud, a living pipe organ of thunderous sound.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Whismur huddles in quiet cave alcoves alongside Chingling and Jigglypuff, finding comfort in soft, rhythmic hums that keep its anxious cries at bay. Gentle Zubat roosting high above the same caverns rarely disturb the timid burrower.
+
+### Natural Enemies
+
+Startled by the slightest scrape of claws, Whismur is frequently cornered by cave-prowling Sableye and Zubat's larger cousins like Golbat, though its panicked wails often trigger rockfalls that save it. Outside cave mouths, Poochyena and Electrike chase it right back into the dark.

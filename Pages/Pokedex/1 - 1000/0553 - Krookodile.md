@@ -13,3 +13,13 @@ Krookodile is the final form of Sandile, evolving from Krokorok once its desert 
 ### Evolutions
 
 Krookodile does not evolve any further. As an apex predator of arid wastelands, it represents the ultimate stage of its crocodilian lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As an apex predator of the dunes, Krookodile shares a famous ecological synergy with Flygon, letting the dragon whip up blinding sandstorms so Krookodile can ambush disoriented prey beneath the grit. Opportunistic Mandibuzz also circle overhead to clean up after its hunts.
+
+### Natural Enemies
+
+Krookodile clashes violently with rival desert titans like Hippowdon, Crustle, and Garchomp over vast canyon territories. Along river deltas and ruins, it also faces fierce resistance from Seismitoad, Sigilyph, and Golurk.

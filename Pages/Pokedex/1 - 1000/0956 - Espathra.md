@@ -13,3 +13,13 @@ Espathra evolves from Flittle once the tiny levitating chick develops long, swif
 ### Evolutions
 
 Espathra is the final stage of its evolutionary line and does not evolve further. Radiating psychic waves from the gaps between its colorful frills, it commands the open plains with unmatched speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Espathra strides proudly across arid plains alongside Dodrio and Rapidash, sharing vast open sprint lanes where speed rules supreme. It also maintains a cool, distant respect for Gardevoir and Medicham, fellow wielders of keen psychic focus.
+
+### Natural Enemies
+
+Fiercely territorial and quick to immobilize trespassers with its mesmerizing gaze, Espathra relentlessly chases down Krookodile, Houndoom, and Luxray that cross its desert flats. It also battles Scovillain and Braviary over high vantage points overlooking the badlands.

@@ -13,3 +13,13 @@ Pansage is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 Pansage does not mature naturally into its next stage; instead, exposure to the verdant radiation of a Leaf Stone triggers its evolution into Simisage. The transformation awakens a fiery, rebellious temperament alongside a lush pompadour of thorny foliage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Generous with the stress-relieving leaves sprouting from its head, Pansage shares forest canopies peacefully with its elemental counterparts Pansear and Panpour, as well as gentle Audino. It also cooperates with Sewaddle and Emolga to gather ripe fruit from high branches.
+
+### Natural Enemies
+
+Pansage must constantly watch for venomous forest prowlers like Venipede and Purrloin that climb into its roosting trees. Swooping Unfezant and hungry Joltik also harass it whenever it ventures onto exposed limbs to sunbathe.

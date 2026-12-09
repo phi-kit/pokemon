@@ -13,3 +13,13 @@ Falinks is a standalone species with no pre-evolutions. It operates from the sta
 ### Evolutions
 
 Falinks does not evolve into any other Pokémon. Its strength comes not from individual transformation, but from unbreakable teamwork and synchronized battle formations.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Falinks marches in mutual respect alongside structured, martial species like Bisharp, Escavalier, and Passimian, admiring their teamwork and formation discipline. Perrserker also occasionally guards the same rocky passes without friction.
+
+### Natural Enemies
+
+Towering solitary bruisers like Corviknight, Duraludon, and Coalossal frequently scatter Falinks's tight phalanx with sheer weight and force. Psychic powerhouses like Hatterene also disrupt the brass leader's commands from afar.

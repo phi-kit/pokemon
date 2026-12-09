@@ -13,3 +13,13 @@ Fomantis is the first stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 When a well-nourished Fomantis matures while soaking in bright daytime sunlight, it evolves into Lurantis. Its leaves blossom into vivid petal-like blades that mimic a dazzling orchid.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fomantis basks motionless in sun-drenched groves beside peaceful floral Pokémon like Petilil, Comfey, and Cutiefly, blending seamlessly into the undergrowth while photosynthesizing. At dusk, it occasionally forages near gentle nocturnal neighbors like Morelull without conflict.
+
+### Natural Enemies
+
+Fomantis's sweet, leafy scent attracts hungry herbivores and avian predators such as Trumbeak, Toucannon, and Swellow, forcing it to slash wildly with its sickle arms before fleeing. Fire-wielding prowlers like Salandit also ruin its sunlit resting spots, compelling it to abandon groves where they nest.

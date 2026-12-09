@@ -13,3 +13,13 @@ Pyukumuku has no pre-evolutions and settles onto white sandy beaches from the st
 ### Evolutions
 
 Pyukumuku does not evolve into another species. It relies on its slippery protective mucus and its surprising ability to launch its fist-like innards at intruders to defend its home.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pyukumuku clings contentedly to calm tidal flats alongside fellow slow-moving reef residents like Slowpoke, Corsola, and Pincurchin, rarely budging from a favorite sunlit rock. Its thick, slick mucus even deters parasites from bothering nearby Shellder.
+
+### Natural Enemies
+
+Pyukumuku is frequently harassed by hungry coastal hunters like Wingull, Pelipper, and Bruxish, though most recoil in shock when it launches its fist-shaped innards to punch them away. Invasive coral eaters such as Mareanie also jostle it for prime tidepool perches.

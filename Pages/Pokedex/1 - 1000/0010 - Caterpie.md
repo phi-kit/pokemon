@@ -13,3 +13,13 @@ Caterpie is a foundational larval species with no known pre-evolution. Newly hat
 ### Evolutions
 
 After consuming vast quantities of leaves and growing quickly, Caterpie sheds its skin and encases itself in a hardened shell to evolve into Metapod. Once its internal transformation completes, it emerges from that chrysalis as Butterfree.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Caterpie shares the leafy understory with fellow foliage-grazers like Oddish and Bellsprout, blending quietly into the greenery while feeding on fallen sprouts. Gentle forest-dwellers such as Paras and Venonat occasionally forage beside it without conflict, as their diets rarely overlap.
+
+### Natural Enemies
+
+Caterpie sits near the base of the woodland food web and is relentlessly hunted by Pidgey, Spearow, and Taillow from the canopy above. Ground-prowling predators like Rattata and Ekans also eagerly snap up any Caterpie caught crossing open forest trails.

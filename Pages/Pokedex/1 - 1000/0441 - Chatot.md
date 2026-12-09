@@ -13,3 +13,13 @@ Chatot has no known pre-evolution. It hatches with a naturally agile tongue shap
 ### Evolutions
 
 Chatot does not evolve into any other Pokémon. Its musical-note crest and clever vocal mimicry represent its complete, lifelong adaptation for evading predators and communicating with its flock.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Perched atop sunlit canopy limbs, Chatot delights in trading melodies and mimicking the calls of Kricketune and Jigglypuff. Expressive Smeargle also linger beneath its roosts, fascinated by its lively vocal displays.
+
+### Natural Enemies
+
+Silent predators like Weavile and swift Staraptor strike before Chatot can mimic an intimidating roar to scare them off. Keen-eared Luxio also see through its vocal disguises in the forest.

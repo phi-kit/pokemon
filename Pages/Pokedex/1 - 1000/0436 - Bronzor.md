@@ -13,3 +13,13 @@ Bronzor is the first stage of its evolutionary line and has no pre-evolution. Ar
 ### Evolutions
 
 As Bronzor matures and its latent psychic resonance deepens over time, it evolves into Bronzong. Its disc-like body reshapes into an ancient, hollow bronze bell revered in folklore as a bringer of rain.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting silently through ancient burial chambers and crumbling temples, Bronzor shares shadowed stone halls peacefully with Baltoy, Claydol, and Sigilyph. Together they stand motionless for centuries like forgotten relics.
+
+### Natural Enemies
+
+Gem-and-mineral hunters like Sableye and Mawile chip away at Bronzor's polished metallic surface when they encounter it in dark caverns. Flame-breathing Houndour also prowl ancient ruins, overheating its bronze body.

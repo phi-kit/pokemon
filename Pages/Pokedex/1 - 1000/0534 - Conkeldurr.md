@@ -13,3 +13,13 @@ Conkeldurr is the final form of Timburr, evolving from Gurdurr via the energy ex
 ### Evolutions
 
 Conkeldurr does not evolve any further. Rather than relying purely on brute force, it channels centrifugal momentum through its twin pillars with unmatched mastery.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Credited with teaching ancient builders how to mix concrete, Conkeldurr enjoys deep camaraderie with mighty peers like Machamp, Hariyama, and Mudsdale. It also shares a quiet mutual respect with Throh and Sawk, admiring their unyielding devotion to physical mastery.
+
+### Natural Enemies
+
+Conkeldurr's immense strength draws constant territorial challenges from Gigalith, Excadrill, and Haxorus in rugged mountain valleys. It also violently drives off destructive intruders like Tyranitar and Krookodile whenever they threaten the rocky passes it inhabits.

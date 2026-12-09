@@ -13,3 +13,13 @@ Gulpin is the initial stage of its evolutionary line and does not evolve from an
 ### Evolutions
 
 As Gulpin grows larger and its cavernous appetite intensifies through experience, it evolves into Swalot. Its expandable maw widens dramatically, enabling it to swallow whole objects as large as an automobile tire in a single gulp.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gulpin oozes slowly along compost-rich forest edges and mossy trails alongside Grimer and Trubbish, breaking down fallen fruit and organic debris that few other species can digest. Peaceful Shroomish often sprout near its resting spots, thriving on the nutrient-dense soil left behind.
+
+### Natural Enemies
+
+Fastidious Psychic guardians like Kirlia and Chimecho recoil from Gulpin's pungent digestive gases, driving it away from pristine glades with sharp bursts of energy. Aggressive Zangoose and Linoone also bat Gulpin aside whenever it tries to swallow their cached berries whole.

@@ -17,3 +17,13 @@ Zacian does not evolve into any other Pokémon. Its immense martial prowess is i
 ### Alternative Forms
 
 Zacian normally appears in its Hero of Many Battles form, bearing ancient scars across its fur. When entrusted with the legendary Rusted Sword, it absorbs the artifact's metallic essence and transforms into its Crowned Sword form, sheathing itself in gleaming golden armor and wielding a colossal blade capable of cleaving through even Gigantamax foes in a single flash.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Zacian shares an inseparable, legendary bond with Zamazenta, standing blade-to-shield beside its sibling whenever Galar faces calamity. Noble guardians like Calyrex and Cobalion also regard the crowned wolf with deep, ancient reverence.
+
+### Natural Enemies
+
+Eternatus is Zacian's sworn cosmic adversary, having once plunged the skies into the Darkest Day before being sealed away by its blade. Destructive marauders like Yveltal and rampaging Hydreigon also draw its immediate, decisive fury.

@@ -13,3 +13,13 @@ Runerigus evolves from Galarian Yamask after the haunted spirit endures grave in
 ### Evolutions
 
 Runerigus is fully evolved and does not evolve further. Its floating, carved stone fragments and vengeful energy represent the complete manifestation of its ancient grudge.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Runerigus stands silent vigil over ancient monoliths alongside Claydol, Golurk, and Stonjourner, uniting to preserve forgotten stone circles from decay. Spiritomb bound to neighboring shrines also leave its carved slabs undisturbed.
+
+### Natural Enemies
+
+Relic-hunting Sableye and burrowing Excadrill constantly provoke Runerigus's curse by chipping at or tunneling beneath its rune-etched stones. Bold Thievul and Gengar also clash with it when rummaging through ruined vaults.

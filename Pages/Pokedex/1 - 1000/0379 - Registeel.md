@@ -13,3 +13,13 @@ Registeel is a Legendary titan with no pre-evolution. Tempered over tens of thou
 ### Evolutions
 
 Registeel does not evolve into any other Pokémon. Scholars still debate what powers its glowing core, as it has never been observed consuming food or water across millennia of slumber.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Registeel endures within hollow subterranean chambers forged by Regigigas, maintaining an eternal, unspoken resonance with its fellow titans Regirock and Regice. Deep-dwelling mineral guardians like Bronzong and Aggron sense the mysterious, hollow metal of its body from miles away and yield its ancient tomb in silence.
+
+### Natural Enemies
+
+Earth-shattering rivals like Groudon, Tyranitar, and Camerupt unleash searing heat and tectonic force capable of testing even Registeel's pressure-hardened metallic shell. Martial masters like Blaziken and Hariyama have also been known to challenge the ancient sentinel when its sealed doors open.

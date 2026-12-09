@@ -13,3 +13,13 @@ Wartortle evolves from Squirtle as the young turtle matures, gaining a tougher s
 ### Evolutions
 
 Through years of growth and disciplined combat experience, Wartortle's frame expands dramatically and twin pressurized water cannons emerge from its carapace, completing its evolution into Blastoise.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wartortle patrols deep river bends alongside Golduck and Buizel, cooperating loosely to herd schools of Magikarp and Goldeen into shallow eddies. Its mossy, algae-dusted shell often provides a mobile refuge for tiny Clobbopus and Surskit navigating swift currents.
+
+### Natural Enemies
+
+Larger aquatic hunters like Gyarados, Sharpedo, and Feraligatr fiercely contest Wartortle's favorite fishing pools. Electric shoreline foragers such as Electabuzz and Raichu also pose a severe threat whenever Wartortle surfaces near rocky marshes.

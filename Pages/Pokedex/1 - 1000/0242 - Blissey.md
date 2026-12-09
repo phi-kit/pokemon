@@ -13,3 +13,13 @@ Blissey evolves from Chansey—which itself evolves from Happiny when it grows d
 ### Evolutions
 
 Blissey is a fully evolved Pokémon and does not evolve further. Sharing a single bite of its soft, fluffy egg is said to bring warmth and kindness to anyone who tastes it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Radiating boundless empathy, Blissey wanders peaceful forests and meadows alongside Audino, Wigglytuff, and Comfey, sensing injured creatures from afar and sharing its nutrient-rich eggs to restore their strength. Gentle herds of Miltank and Sawsbuck welcome it as a cherished guardian.
+
+### Natural Enemies
+
+The prized eggs carried in Blissey's pouch attract ruthless egg-thieves like Sneasel, Seviper, and Ekans lurking in the undergrowth. Aggressive Honchkrow and Houndoom also attempt to bully it off forest trails, forcing nearby woodland allies to rally in its defense.

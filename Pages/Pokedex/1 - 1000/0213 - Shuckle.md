@@ -13,3 +13,13 @@ Shuckle is a standalone Pokémon with no known pre-evolution. It shelters its so
 ### Evolutions
 
 Shuckle does not evolve into any other Pokémon. Instead of growing larger, it spends its life fermenting stored Berries inside its shell into nutritious juices and dissolving rocks with acidic fluids from its toes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tucked motionless beneath mossy boulders, Shuckle shares damp crevices with Paras, Morelull, and Dunsparce, peacefully fermenting stored berries into sweet, restorative juice. Friendly Combee and Butterfree occasionally sip droplets from its shell openings without disturbing its rest.
+
+### Natural Enemies
+
+The delicious berry juice brewing inside Shuckle's shell attracts persistent raids from Munchlax, Teddiursa, and Greedent attempting to shake it loose. Heavy-jawed predators like Tyrantrum and Aggron also try to crack its rock-hard shell, though few succeed.

@@ -13,3 +13,13 @@ Porygon is a unique first-stage artificial species with no known pre-evolution. 
 ### Evolutions
 
 Exchanging Porygon in a trade between trainers while it holds an Upgrade installs advanced software that smooths its polygonal body and enables autonomous learning, evolving it into Porygon2. If Porygon2 is later traded while holding an unverified Dubious Disc, corrupted dimensional software rewrites its code once more into the erratic Porygon-Z.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting between electromagnetic relay towers and quiet metallic ruins, Porygon occasionally shares humming static fields with Magnemite, Rotom, and Klink, drawn to clean resonant pulses. Curious psychic observers like Metang and Unown sometimes hover nearby in silent fascination.
+
+### Natural Enemies
+
+Porygon is disrupted by erratic, high-energy brawlers like Primeape, Machoke, and Sawk that smash through the tranquil structures it inhabits. Mischievous spectral intruders such as Haunter and Sableye also interfere with its precise crystalline equilibrium.

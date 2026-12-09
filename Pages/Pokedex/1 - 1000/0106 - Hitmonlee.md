@@ -13,3 +13,13 @@ Hitmonlee evolves from the tirelessly training Tyrogue when the young fighter's 
 ### Evolutions
 
 Hitmonlee is a final-stage martial artist with no further evolutions. Sharing its Tyrogue lineage with Hitmonchan and Hitmontop, it dedicates its mature life solely to perfecting every conceivable kicking technique.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Training tirelessly atop remote mountain ledges, Hitmonlee shares rocky sparring plateaus with Machoke, Mienshao, and Sawk, respecting disciplined martial neighbors that never ambush from behind. Hardy alpine grazers like Skiddo safely navigate its steep crags.
+
+### Natural Enemies
+
+Hitmonlee frequently tests its elastic kicking prowess in fierce territorial rivalries against Medicham, Hariyama, and Primeape. High-flying raptors like Braviary and psychic masters such as Alakazam exploit openings whenever Hitmonlee leaps into midair.

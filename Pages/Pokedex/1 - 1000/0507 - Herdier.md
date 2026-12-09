@@ -13,3 +13,13 @@ Herdier evolves from Lillipup as the pup matures into a dependable guardian. Its
 ### Evolutions
 
 After further maturation and enduring harsh conditions alongside its allies, Herdier evolves into Stoutland. Its fur grows into a voluminous, insulating cloak capable of shielding both itself and stranded travelers from freezing blizzards.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Loyal and dependable, Herdier works naturally alongside Watchog and Sawsbuck to keep open pastures and forest trails safe from prowling threats. Its thick coat and steady temperament also make it a comforting companion for skittish Audino and lost Cubchoo.
+
+### Natural Enemies
+
+Herdier fiercely confronts prowling Liepard and packs of Pawniard that attempt to raid the clearings it guards. In rocky hills, it also clashes with territorial Krokorok and unruly Scrafty whenever they try to intimidate smaller Pokémon.

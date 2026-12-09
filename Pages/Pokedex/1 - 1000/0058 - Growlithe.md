@@ -17,3 +17,13 @@ Regardless of its regional form, Growlithe evolves into Arcanine upon exposure t
 ### Alternative Forms
 
 In ancient Hisui, Growlithe developed into the Fire- and Rock-type Hisuian Growlithe. Longer, insulating fur shields it from harsh mountain cold, and a sharp horn of igneous rock sprouts from its forehead, though it rarely charges recklessly due to the horn's fragile tip.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Loyal and vigilant, Growlithe frequently patrols grassy hills and woodland edges alongside Vulpix, Herdier, and Ponyta, using its sharp bark to alert neighboring grazers to stalking threats. It also shares sunlit clearings peacefully with Eevee and Chansey.
+
+### Natural Enemies
+
+Growlithe fiercely defends its den against prowling Meowth, Ekans, and Houndour that attempt to encroach on its pack's territory. Aggressive river-dwellers like Poliwhirl and Golduck also deter Growlithe from lingering too close to deep streams.

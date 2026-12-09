@@ -13,3 +13,13 @@ Arctovish has no pre-evolutions, having been pieced together from a Fossilized F
 ### Evolutions
 
 Arctovish does not evolve further. Its freezing skin and awkwardly angled head remain unchanged throughout its life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Arctovish glides calmly through subzero seas alongside Lapras, Dewgong, and Aurorus, thriving in polar currents where its icy breath freezes prey in place. Sturdy Walrein also share its deep glacial channels without conflict.
+
+### Natural Enemies
+
+Predatory Sharpedo and eerie Dhelmise ambush Arctovish from murky kelp beds, targeting its awkwardly angled head. Electric sea dwellers like Lanturn and Magnezone also disrupt its icy hunting grounds along rocky coasts.

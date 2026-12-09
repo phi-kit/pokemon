@@ -17,3 +17,13 @@ Kantonian Voltorb matures through electrical buildup and battle experience into 
 ### Alternative Forms
 
 In ancient Hisui, Voltorb existed as the Electric- and Grass-type Hisuian Voltorb. Crafted with a wood-grain exterior and a tiny hole atop its head brimming with seeds, this cheerful yet excitable variant discharges static shocks whenever it becomes overjoyed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rolling across storm-swept grasslands and iron-rich plateaus, Voltorb often clusters alongside Magnemite, Pikachu, and Foongus—the latter sharing its uncanny knack for disguising itself in tall grass. Electric grazers like Mareep also coexist safely near its resting grounds.
+
+### Natural Enemies
+
+Startled easily into violent discharges, Voltorb is targeted by ground-insulated hunters such as Diglett, Sandshrew, and Ekans that shrug off its shocks. Curious avian scavengers like Murkrow and Spearow also frequently peck at resting Voltorb, triggering chaotic territorial skirmishes.

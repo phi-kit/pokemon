@@ -17,3 +17,13 @@ Pumpkaboo evolves into Gourgeist when it is traded, the transfer igniting its sp
 ### Alternative Forms
 
 Pumpkaboo naturally occurs in four distinct size varieties: Small Size, Average Size, Large Size, and Super Size. Smaller Pumpkaboo dart swiftly through the twilight air, while the rarer Super Size individuals are noticeably heavier, sturdier, and said to ferry the spirits of larger souls to the afterlife.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pumpkaboo drifts through autumn twilight alongside Litwick, Duskull, and Mimikyu, using the soft glow from its belly to guide lost spirits safely toward the afterlife. It also haunts pumpkin patches and misty groves in quiet harmony with Trevenant.
+
+### Natural Enemies
+
+Nocturnal hunters like Murkrow, Houndour, and Sneasel disrupt Pumpkaboo's solemn errands, snapping at its glowing stem. Swift fiery birds such as Fletchinder and Talonflame also scatter its gatherings over autumn fields.

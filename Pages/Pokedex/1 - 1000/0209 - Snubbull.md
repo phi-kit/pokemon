@@ -13,3 +13,13 @@ Snubbull is a base-stage Pokémon with no pre-evolution. Despite its scowling fa
 ### Evolutions
 
 As Snubbull matures and gains battle experience, it evolves into Granbull. Its lower jaw widens dramatically with heavy fangs, giving it a fearsome appearance that belies its gentle, easily startled nature.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Despite its fierce scowl, Snubbull is affectionate and playful, often trotting through village outskirts and meadows alongside Skitty, Furfrou, and Jigglypuff. Gentle Audino and Miltank easily see past its gruff bark, welcoming it into sunny afternoon naps.
+
+### Natural Enemies
+
+Snubbull's startling bark accidentally sends timid Rattata, Sentret, and Meowth fleeing in panic, sparking noisy alley chases. Larger territorial canines like Houndour and Mightyena sometimes take its bluster as a real challenge, forcing Snubbull to beat a hasty retreat.

@@ -13,3 +13,13 @@ Reshiram is a Legendary Pokémon that does not evolve from any other species. Un
 ### Evolutions
 
 Reshiram does not evolve into any other Pokémon. Its incandescent turbine tail already commands flames fierce enough to reshape the world's atmosphere, though it can be temporarily absorbed by Kyurem through the DNA Splicers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Embodying the blazing pursuit of Truth, Reshiram commands solemn reverence from noble, radiant beings like Victini, Volcarona, Cobalion, and Ho-Oh. Those who champion honesty and harmony find steadfast warmth beneath its vast white wings.
+
+### Natural Enemies
+
+Reshiram shares an eternal, world-shaking philosophical and elemental rivalry with Zekrom, its counterpart of Ideals, while both must remain ever vigilant against Kyurem, the frozen shell that hungers to absorb them and reclaim its lost wholeness. Destructive dark titans like Hydreigon also recoil from its searing flare.

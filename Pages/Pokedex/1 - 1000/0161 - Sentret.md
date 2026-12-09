@@ -13,3 +13,13 @@ Sentret is a base-stage Pokémon with no pre-evolution. Watchful and nervous, it
 ### Evolutions
 
 As Sentret matures and gains experience surviving in the wild or battling alongside a Trainer, it evolves into Furret. Its body stretches into a long, nimble form ideal for weaving through narrow burrows.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Perpetually watchful Sentret often shares open meadows with Mareep and Buneary, acting as an early-warning sentry whose tail-thumps alert the entire clearing to danger. It also cooperates with Pidgey foraging on the ground, trading alarm cries for shared awareness of approaching shadows.
+
+### Natural Enemies
+
+Sentret is a primary prey species for silent nocturnal hunters like Noctowl and Murkrow, which swoop down the moment a lookout nods off. On the ground, Ekans and Meowth stalk its shallow grass nests, forcing colonies to stay constantly alert.

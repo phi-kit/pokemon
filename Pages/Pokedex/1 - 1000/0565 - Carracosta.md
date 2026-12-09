@@ -13,3 +13,13 @@ Carracosta evolves from Tirtouga once the ancient sea turtle reaches full maturi
 ### Evolutions
 
 Carracosta does not evolve any further. Its formidable amphibious frame represents the apex of its prehistoric species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A prehistoric juggernaut of deep trenches and rocky shores, Carracosta shares vast ocean currents calmly with Lapras, Relicanth, and Wailord, respecting creatures too mighty or serene to bother. Fellow ancient survivors like Armaldo occasionally share coastal hunting ledges with it.
+
+### Natural Enemies
+
+Carracosta crushes the shells of rivals and prey like Crustle, Cloyster, and Omastar, while waging fierce territorial wars against Samurott, Jellicent, and Sharpedo. Along brackish river mouths, its crushing jaws also clash with Seismitoad and Eelektross.

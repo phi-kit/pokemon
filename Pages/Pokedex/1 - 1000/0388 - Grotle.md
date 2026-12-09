@@ -13,3 +13,13 @@ Grotle evolves from Turtwig once the young Pokémon has absorbed enough sunlight
 ### Evolutions
 
 As Grotle continues to mature and harden through battle and harsh environments, it evolves into its final stage, Torterra. Upon evolving, its mossy carapace expands into a massive, continental shell crowned by a full-grown tree and jagged stones.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Knowing the hidden locations of pure forest springs, Grotle willingly ferries smaller woodland creatures like Pachirisu and Buneary on its leafy back to drink. In return, foraging Skwovet and Pachirisu help disperse the sweet nuts that ripen on its bushes across the forest floor.
+
+### Natural Enemies
+
+Territorial Houndoom and restless Vigoroth pose serious threats to Grotle, either scorching the living shrubs on its shell or bullying it away from prized springs. Aggressive Mankey troops also raid its canopy for the nutritious nuts growing along its back.

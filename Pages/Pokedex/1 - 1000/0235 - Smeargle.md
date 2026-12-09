@@ -13,3 +13,13 @@ Smeargle is a standalone Pokémon with no pre-evolution. From youth, it secretes
 ### Evolutions
 
 Smeargle does not evolve into any other Pokémon. Instead, it refines its artistic instincts across its lifetime, marking its territory with unique symbols and sketching techniques observed from other Pokémon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Artistic Smeargle wanders sunlit groves and coastal cliffs alongside Grafaiai, Mr. Mime, and Jigglypuff, exchanging playful territorial markings and exuberant gestures. Peaceful Bellossom and Sunflora often serve as unwitting muses as Smeargle paints vibrant patterns across mossy stones.
+
+### Natural Enemies
+
+Smeargle's habit of splashing bright tail-fluid onto boulders and tree trunks frequently infuriates territorial Primeape, Ursaring, and Houndour. Sneaky Meowth and Murkrow also harass it, trying to steal the colorful berries it crushes for pigment.

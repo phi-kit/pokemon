@@ -13,3 +13,13 @@ Charcadet has no known pre-evolutions, entering the world when a fierce, determi
 ### Evolutions
 
 Charcadet's evolutionary path diverges sharply depending on the ancient armor it dons. When exposed to a suit of Auspicious Armor steeped in noble deeds, it evolves into Armarouge; when clad in Malicious Armor saturated with lingering grudges, it evolves into Ceruledge.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Driven by an earnest fighting spirit, Charcadet trains tirelessly in rocky scrublands alongside Riolu and Mankey, drawn to any companion that values courage and fair combat. It also warms itself near Growlithe and Torkoal, feeding its inner embers on shared campfires and sun-baked stones.
+
+### Natural Enemies
+
+Charcadet refuses to back down from bullies like Houndour, Murkrow, and Pawniard, even when severely outmatched in size or numbers. It also stays fiercely on guard against Gastly and Shuppet, whose chilling presence threatens to sap the fierce charcoal flame inside its chest.

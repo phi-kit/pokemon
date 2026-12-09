@@ -17,3 +17,13 @@ Copperajah is the final stage of its evolutionary line and does not evolve furth
 ### Alternative Forms
 
 In Galar's Power Spots, Copperajah can undergo Gigantamaxing to become Gigantamax Copperajah. Rising onto its hind legs into a massive, fortress-like silhouette, its trunk expands into an enormous steel-crushing appendage capable of flattening entire mountainsides.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Copperajah works in quiet harmony with powerhouse neighbors like Donphan, Mudsdale, and Conkeldurr, reshaping rocky slopes and clearing landslide paths together. Gigalith also share its mountain quarries with mutual respect.
+
+### Natural Enemies
+
+Copperajah clashes heavily with territorial quarry rivals like Duraludon and Coalossal, whose intense heat and metallic resilience test its immense trunk strength. Fiery Centiskorch and burrowing Excadrill also contest its mineral-rich ridges.

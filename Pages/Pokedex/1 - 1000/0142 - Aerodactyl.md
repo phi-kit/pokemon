@@ -17,3 +17,13 @@ Aerodactyl has no natural evolutions. Even in the modern era, its ferocious aeri
 ### Alternative Forms
 
 When holding an Aerodactylite and resonating with a trainer's Key Stone, Aerodactyl undergoes Mega Evolution. Jagged spikes of solid stone erupt across its body—a transformation many paleontologists believe restores Aerodactyl's true, untamed appearance from the dinosaur age, though the surging power leaves it perpetually irritable.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Soaring over jagged volcanic peaks and windswept prehistoric cliffs, Aerodactyl occasionally tolerates fellow sky-lords like Skarmory, Archeops, and Braviary along vast canyon updrafts. High-altitude rock-dwellers such as Golem and Onix generally stay clear of its cliffside eyries.
+
+### Natural Enemies
+
+Fierce and territorial, Aerodactyl violently contests mountain skies with Charizard, Dragonite, and Salamence over prime alpine hunting ranges. Storm-wielding Zapdos and crushing aquatic titans like Blastoise and Gyarados along sea cliffs are among its deadliest adversaries.

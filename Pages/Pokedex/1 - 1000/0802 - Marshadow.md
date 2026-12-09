@@ -17,3 +17,13 @@ Marshadow does not evolve. By absorbing the techniques of countless master fight
 ### Alternative Forms
 
 When Marshadow pours its full fighting spirit into a decisive strike, its dusky cowl and fist flames ignite into a luminous emerald-green glow, revealing the hidden intensity normally veiled in shadow.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slipping silently into the shadows of dedicated martial artists, Marshadow studies the refined techniques of Lucario, Machamp, Mienshao, and Urshifu without ever disturbing their training. It also respects sacred sky guardians like Ho-Oh, watching over honorable challengers from the dark.
+
+### Natural Enemies
+
+Marshadow emerges from hiding to confront corrupt or shadowy rivals such as Gengar, Spiritomb, Zoroark, and Yveltal whenever they abuse darkness to harm the innocent. It also clashes with Necrozma when unnatural eclipses distort the shadows it calls home.

@@ -13,3 +13,13 @@ Munna is the first stage of its evolutionary family and does not evolve from any
 ### Evolutions
 
 Munna evolves into Musharna when bathed in the lunar resonance of a Moon Stone. This celestial catalyst deepens its slumber and dramatically expands the clouds of Dream Mist billowing from its forehead.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Floating gently above sleeping creatures to nibble on their dreams, Munna shares peaceful nighttime sanctuaries with Audino, Clefairy, and Jigglypuff. Its soothing presence is welcomed by skittish Deerling and Minccino, which sleep far more soundly when Munna drifts nearby.
+
+### Natural Enemies
+
+Munna flees from malevolent nightmare-bringers like Darkrai and soul-draining Litwick, whose dark energies sour the sweet dreams it depends on. Predatory prowlers such as Purrloin and Liepard also force it to stay hidden in overgrown ruins by day.

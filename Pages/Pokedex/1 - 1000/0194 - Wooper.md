@@ -17,3 +17,13 @@ Through natural maturation and battle experience, standard Wooper evolves into Q
 ### Alternative Forms
 
 In the Paldea region, Wooper adapted into a Poison- and Ground-type regional variant known as Paldean Wooper after losing territorial disputes over freshwater habitats. Forced to live in muddy bogs, it developed a thick, toxic mucus coating and hardened gill-like appendages, ultimately evolving into Clodsire instead of Quagsire.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Easygoing Wooper waddles happily through cool mudflats alongside Marill, Mudkip, and Slowpoke, coating its skin in protective slime as it forages for aquatic moss. At night, it sleeps half-submerged near Poliwag and Lotad, untroubled by chilly marsh mists.
+
+### Natural Enemies
+
+In shallow pools, Wooper must watch for snapping Corphish, Carvanha, and Ekans lurking among the cattails. Swooping Pelipper and Noctowl also target it on land, though its stinging mucous film often convinces predators to drop it quickly.

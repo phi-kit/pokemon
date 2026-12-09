@@ -13,3 +13,13 @@ Rhyhorn is a foundational first-stage armored species with no known pre-evolutio
 ### Evolutions
 
 Through rugged endurance and physical maturation, Rhyhorn rises onto its hind legs as the drill-horned Rhydon. Exchanging Rhydon in a trade between trainers while it holds a Protector later armors it further into the boulder-launching Rhyperior.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Charging blindly across rocky savannas, Rhyhorn travels alongside Tauros, Donphan, and Graveler, inadvertently clearing dense thornbrush paths that smaller grazers use to reach water. Ground-burrowing Sandshrew often shelter in the deep trenches its hooves carve.
+
+### Natural Enemies
+
+Rhyhorn routinely collides in stubborn territorial clashes with Nidorino, Machoke, and Nidoking over rocky hillside salt licks. River-dwelling Poliwhirl and Golduck, as well as vine-snaring Tangela, pose grave hazards whenever Rhyhorn charges near lush wetlands.

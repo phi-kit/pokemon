@@ -17,3 +17,13 @@ Genesect does not evolve into any other Pokémon. Its resurrected, weaponized ch
 ### Alternative Forms
 
 Genesect's dorsal cannon accepts four specialized energy cassettes known as Drives—the Burn Drive, Chill Drive, Douse Drive, and Shock Drive—each tinting the cannon's glowing core and altering the elemental affinity of its signature Techno Blast. Equipping the Burn Drive imbues its beam with searing Fire, the Chill Drive with frigid Ice, the Douse Drive with surging Water, and the Shock Drive with crackling Electric power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revived from an ancient fossil and altered with cybernetic weaponry, Genesect is an isolated relic that forms no warm alliances, though it shares a cold, silent recognition with fellow prehistoric apex arthropods like Kabutops and Armaldo, as well as ancient constructs like Golurk.
+
+### Natural Enemies
+
+Feared as an unnatural apex predator, Genesect triggers instinctive hostility from modern insect titans like Volcarona, Scolipede, Scizor, Escavalier, and Durant colonies. It also shares a tense, legendary ideological clash with Mewtwo, another bio-engineered powerhouse struggling with its unnatural origin.

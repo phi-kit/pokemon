@@ -13,3 +13,13 @@ Sealeo evolves from Spheal once its round body lengthens and its whiskers sharpe
 ### Evolutions
 
 Through seasoned polar survival and physical maturation, Sealeo evolves into Walrein. Its thick coat of blubber deepens and two colossal, glacier-shattering tusks erupt from its jaws.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sealeo balances slippery coastal fish and even playful Spinda or smooth drift-ice blocks on its sensitive nose alongside Dewgong and Lapras, sharing bustling rookeries on sun-warmed sea cliffs. Calm Wailmer migrating past polar bays frequently breach beside Sealeo pods.
+
+### Natural Enemies
+
+Massive polar hunters like Beartic and territorial Glalie contest the prime ice shelves where Sealeo hauls out to rest and nurse its young. Beneath the waves, electric Lanturn and swift Sharpedo ambush Sealeo when it dives deep to forage.

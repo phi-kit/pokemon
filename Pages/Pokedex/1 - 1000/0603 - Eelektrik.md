@@ -13,3 +13,13 @@ Eelektrik evolves from Tynamo once the tiny fish grows into a sinuous, predatory
 ### Evolutions
 
 Eelektrik evolves into Eelektross only when stimulated by the crackling surge of a Thunder Stone. The electric mineral awakens muscular arms and a cavernous maw, allowing it to haul itself onto dry land and hunt along shorelines.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Using the glowing spots along its flanks to stun prey, Eelektrik shares deep coastal caverns calmly with Lanturn, Klang, and Galvantula. Nocturnal cave spirits like Boldore also keep their distance without provoking conflict.
+
+### Natural Enemies
+
+Eelektrik clashes fiercely with territorial coastal swimmers like Carracosta, Palpitoad, and Frillish over prime rocky tidepools. Aggressive predators such as Sharpedo and Krokorok also contest the murky estuaries where it hunts.

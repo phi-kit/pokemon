@@ -13,3 +13,13 @@ Iron Thorns has no known pre-evolutions. A futuristic Paradox Pokémon resemblin
 ### Evolutions
 
 Iron Thorns is not known to evolve into any other Pokémon. Remarkably calm and calculating compared to its biological lookalike, it relies on devastating electrical surges rather than evolutionary growth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Prowling the jagged ledges of Area Zero with calm, calculating poise, Iron Thorns shares high-voltage territories with Iron Hands and Iron Treads, avoiding needless brawls while guarding its crystalline cliffs. It occasionally observes native Tyranitar from afar with impassive curiosity.
+
+### Natural Enemies
+
+Iron Thorns discharges crackling electromagnetic surges to repel primal rivals like Great Tusk, Sandy Shocks, and Slither Wing whenever they breach its rocky domain. It also overpowers rampaging Garchomp and Baxcalibur that challenge its territory.

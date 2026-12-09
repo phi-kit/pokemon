@@ -17,3 +17,13 @@ Kyogre does not evolve into any other Pokémon. Even in its standard form, its m
 ### Alternative Forms
 
 When Kyogre absorbs natural energy through the ancient Blue Orb, it undergoes Primal Reversion into Primal Kyogre—reclaiming the true, overwhelming oceanic majesty it possessed in primeval times. Its body swells and illuminates with radiant cyan energy channels, summoning a Primordial Sea whose torrential downpour extinguishes even the fiercest flames.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kyogre slumbers in the deepest oceanic trenches as the primordial sovereign of the seas, its rain-summoning presence indirectly nourishing vast pods of Wailord, Lapras, and Milotic across the open oceans. Ancient sea guardians like Lugia and Manaphy respect its abyssal domain from afar.
+
+### Natural Enemies
+
+Kyogre is locked in an apocalyptic, cataclysmic rivalry with Groudon, their primal clashes flooding continents and boiling oceans until Rayquaza descends from the ozone layer to quell their fury. Even mighty marine titans like Gyarados flee in terror whenever Kyogre's torrential squalls gather.

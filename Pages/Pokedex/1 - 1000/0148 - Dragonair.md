@@ -13,3 +13,13 @@ Dragonair evolves from Dratini once its serpentine body grows gracefully long an
 ### Evolutions
 
 After years of serene maturation and channeling vast atmospheric energy, Dragonair sheds its slender serpentine form to evolve into the winged, bipedal Dragonite, trading its ethereal silhouette for unmatched aerial speed and strength.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Commanding gentle rain and mist around sacred mountain lakes, Dragonair glides harmoniously alongside Milotic, Lapras, and Altaria, bringing nourishing rainfall to arid valleys below. Mystical guardians like Ninetales and Suicune occasionally cross its mist-shrouded waters in quiet reverence.
+
+### Natural Enemies
+
+Dragonair fiercely defends its pristine lakes against rampaging Gyarados, Salamence, and Tyranitar that threaten to despoil its waters. Frigid alpine predators such as Weavile, Mamoswine, and Articuno also pose grave dangers whenever freezing winds sweep its sanctuaries.

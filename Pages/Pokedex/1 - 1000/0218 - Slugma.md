@@ -13,3 +13,13 @@ Slugma is a base-stage Pokémon with no pre-evolution. Composed of molten magma,
 ### Evolutions
 
 Through natural maturation and battle experience, Slugma evolves into Magcargo. Part of its cooling exterior solidifies into a swirling, fragile rocky shell that vents scorching flames from beneath its cracks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Slugma glides slowly across volcanic slag fields alongside Torkoal, Numel, and Magby, keeping its molten body moving in shared geothermal basins where the ground never cools. Heat-loving Litwick and Carkol also linger near its glowing trails for warmth.
+
+### Natural Enemies
+
+Sudden downpours or splashes from wandering Quagsire, Golduck, and Politoed can rapidly harden Slugma's outer crust, leaving it vulnerable. Territorial Onix and Graveler also crush through its basalt ledges, forcing it to retreat deeper into active craters.

@@ -13,3 +13,13 @@ Leafeon evolves from Eevee when Eevee's famously adaptable genetic code resonate
 ### Evolutions
 
 Leafeon does not evolve any further, standing as a fully realized verdant branch of Eevee's diverse evolutionary tree. Peaceful and sun-loving, it purifies the air around it as it naps in sunlit clearings.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Basking in dappled forest clearings to perform quiet photosynthesis, Leafeon purifies the air around peaceful glades alongside Shaymin, Roserade, and Lilligant, preferring serene coexistence over conflict.
+
+### Natural Enemies
+
+Flame-breathing Houndoom and steel-sheared Scizor pose severe dangers to Leafeon's leafy tail and ears, while diving Staraptor disrupt its sunlit naps whenever it ventures too close to forest edges.

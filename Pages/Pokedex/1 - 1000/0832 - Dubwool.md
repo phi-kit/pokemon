@@ -13,3 +13,13 @@ Dubwool evolves from Wooloo after steady growth and experience harden its wool i
 ### Evolutions
 
 Dubwool is the final form of its evolutionary line and does not evolve further. Its majestic horns and dense, woven fleece signify full adulthood.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dubwool shares a deep, time-honored bond with Boltund and Stoutland, standing firm with its curved horns while its herding allies flank approaching threats. Gentle meadow companions like Eldegoss and Gogoat also graze safely within the perimeter of a Dubwool herd.
+
+### Natural Enemies
+
+Thievul and Obstagoon regularly test the perimeter of Dubwool territories, though both think twice before facing a charging alpha ram. Fierce nocturnal predators like Grimmsnarl and Lycanroc also stalk highland flocks during foggy nights.

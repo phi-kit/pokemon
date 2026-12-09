@@ -17,3 +17,13 @@ Cramorant does not evolve into any other Pokémon. Its gluttonous diving instinc
 ### Alternative Forms
 
 When Cramorant dives underwater during battle using Surf or Dive, it surfaces with prey lodged in its beak, triggering one of two temporary forms. When energetic and healthy, it assumes its Gulping Form with a struggling Arrokuda caught in its throat; when weakened and desperate, it shifts into its Gorging Form after accidentally scooping up a crackling Pikachu instead, firing whichever catch it holds at any attacker that strikes it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cramorant loosely trails behind surfacing Wailmer and Mantyke, taking advantage of the schools of small fish they drive toward the ocean surface. Placid coastal loungers like Slowpoke and Pyukumuku also share its rocky coves without drawing its clumsy dives.
+
+### Natural Enemies
+
+Arrokuda and Pikachu are Cramorant's most infamous adversaries—Arrokuda is its favorite prey to gulp down whole, while Pikachu is frequently swallowed by mistake and delivers a furious jolt from inside its beak. Rival seabirds like Pelipper and Wingull also squabble noisily with it over coastal fishing shoals.

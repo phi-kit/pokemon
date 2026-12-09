@@ -13,3 +13,13 @@ Pincurchin is a standalone species with no pre-evolutions. It clings to rocky sh
 ### Evolutions
 
 Pincurchin does not evolve further. Its defensive spikes and steady bioelectric discharges serve it well throughout its entire coastal life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pincurchin shares calm tidal flats and rocky tidepools peacefully with Pyukumuku and Snom, all three grazing quietly on algae and frost without ever contesting space. Gentle Shellos also glide around its electrified spines unharmed.
+
+### Natural Enemies
+
+Hungry shorebirds like Cramorant and Pelipper occasionally mistake Pincurchin for an easy snack, only to recoil from its crackling needles. Heavy shoreline brawlers like Drednaw and Grapploct also threaten to crush it during turbulent tides.

@@ -13,3 +13,13 @@ Pawmot is the culmination of the line beginning with Pawmi and continuing throug
 ### Evolutions
 
 Pawmot is the final stage of its evolutionary line and does not evolve further. Its fluffy coat stores vast static reserves, making it a dependable protector in times of crisis.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pawmot is prized among mountain and meadow dwellers alike, often coming to the aid of injured Mareep, Deerling, and Audino with its gentle, revitalizing electrical shocks. It also spars amicably with Mienshao and Lucario, honing its reflexes along windswept ridges.
+
+### Natural Enemies
+
+Pawmot stands firm against aggressive predators like Krookodile, Hippowdon, and Donphan whenever their heavy stomping threatens the burrows of smaller woodland Pokémon. It also clashes with Luxray over high-elevation clearings charged with mountain static.

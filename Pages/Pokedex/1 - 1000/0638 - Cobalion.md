@@ -13,3 +13,13 @@ Cobalion is a Legendary Pokémon that does not evolve from any other species. Po
 ### Evolutions
 
 Cobalion does not evolve into any other Pokémon. Its stoic, unwavering form is timeless and complete.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As the steadfast leader of the Swords of Justice, Cobalion fights in unbreakable unity alongside its sworn comrades Terrakion and Virizion, as well as their devoted apprentice Keldeo. Gentle forest creatures like Deerling, Sawsbuck, and Audino shelter safely beneath its iron resolve.
+
+### Natural Enemies
+
+Cobalion stands fearlessly against destructive forces that threaten wild habitats, clashing directly with Kyurem, Hydreigon, and Tyranitar. Rampaging storm deities like Tornadus and Thundurus also draw the swift judgment of its sacred blade.

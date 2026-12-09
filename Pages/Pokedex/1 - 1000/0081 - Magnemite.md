@@ -13,3 +13,13 @@ Magnemite is a first-stage electromagnetic species with no known pre-evolution. 
 ### Evolutions
 
 When three Magnemite link together through surging magnetic resonance and maturation, they evolve into Magneton. Magneton can then evolve further into Magnezone when exposed to a Thunder Stone or bathed in the intense geomagnetic field of sites like Mt. Coronet.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drawn to electromagnetic veins and storm-swept cliffs, Magnemite drifts in humming clusters alongside Voltorb, Klink, and Pikachu, sharing stray currents to stay aloft. In mountainous iron fields, it also coexists peacefully with Nosepass and Aron.
+
+### Natural Enemies
+
+Magnemite is fiercely targeted by ground-dwelling predators like Diglett, Sandshrew, and Trapinch, which short-circuit its magnetic levitation if it dips too low. Fire-breathing mountain hunters such as Magmar and Houndour also overheat its metallic chassis.

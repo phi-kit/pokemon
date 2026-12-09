@@ -13,3 +13,13 @@ Cherubi is the first stage of its evolutionary line and has no pre-evolution. It
 ### Evolutions
 
 As Cherubi matures, it steadily absorbs the nutrients stored in its smaller bud until the sphere shrivels away, triggering its evolution into Cherrim. Once evolved, its body folds into a protective purple petal cloak awaiting bright sunshine.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Basking in sun-drenched clearings to swell its nutrient-rich second berry, Cherubi thrives alongside pollinators like Combee and fellow sun-lovers like Sunflora and Budew. Their shared meadows buzz with gentle activity throughout spring.
+
+### Natural Enemies
+
+Because Cherubi's plump auxiliary berry is irresistibly sweet, flocks of Starly, Staravia, and Spearow relentlessly swoop down to peck at it, forcing Cherubi to flee into dense undergrowth.

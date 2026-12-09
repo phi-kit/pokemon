@@ -13,3 +13,13 @@ Iron Boulder has no known pre-evolutions. Classified as a futuristic Paradox Pok
 ### Evolutions
 
 Iron Boulder is not known to evolve into any other Pokémon. Cleaving through solid rock with high-energy blades projected from its twin horns, it stands as a finished, futuristic anomaly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Advancing with unstoppable precision along the crystalline canyons of Area Zero, Iron Boulder operates in tight tactical formation with Iron Crown and Iron Leaves. Its gleaming, horn-projected energy blades also draw cautious appraisal from native Terrakion.
+
+### Natural Enemies
+
+Iron Boulder cleaves through primal rivals such as Gouging Fire, Raging Bolt, and Great Tusk whenever their raw strength threatens its futuristic patrol routes. It also shatters the rocky defenses of Garganacl and Tyranitar.

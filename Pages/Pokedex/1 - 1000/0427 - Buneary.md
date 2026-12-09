@@ -13,3 +13,13 @@ Buneary is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 When a Buneary overcomes its wariness and develops deep friendship and heartfelt trust toward its Trainer, it evolves into Lopunny. Its cautious posture transforms into graceful poise and astonishing leg strength.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Keeping one ear tightly coiled for sudden danger, Buneary forages across sunlit clearings beside watchful Pachirisu and Skwovet. Gentle Deerling herds also share its woodland meadows, bolting together at the slightest rustle in the brush.
+
+### Natural Enemies
+
+Stealthy predators such as Glameow, Shinx, and Sneasel constantly stalk Buneary through the undergrowth, forcing it to unleash powerful ear-springs to escape. Swooping Staravia also hunt the young rabbit in open fields.

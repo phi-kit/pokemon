@@ -13,3 +13,13 @@ Dragonite evolves from Dragonair once its immense draconic energy matures into a
 ### Evolutions
 
 Dragonite has no further natural evolutions. Despite its fearsome strength, mature Dragonite are famously kindhearted, earning the title of sea incarnate for guiding shipwrecked sailors safely to shore.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Patrolling vast ocean expanses to guide shipwrecked travelers and lost pods back to shore, Dragonite shares benevolent sky and sea lanes with Lapras, Altaria, and Lugia. Gentle coastal species like Pelipper and Wingull often ride the steady tailwinds of its soaring flights.
+
+### Natural Enemies
+
+Dragonite fiercely confronts rampaging oceanic and alpine apexes such as Gyarados, Salamence, and Tyranitar whenever they threaten coastal settlements or migration routes. Freezing legends like Articuno and ruthless ice hunters such as Weavile and Mamoswine remain its sharpest natural foes.

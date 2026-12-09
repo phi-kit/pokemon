@@ -17,3 +17,13 @@ Red-Striped and Blue-Striped Basculin do not evolve further. However, the gentle
 ### Alternative Forms
 
 Basculin occurs in three distinct forms distinguished by the colored stripe along its flank: Red-Striped Form, Blue-Striped Form, and White-Striped Form. Red-Striped and Blue-Striped Basculin share a bitter rivalry across Unova's rivers, whereas White-Striped Basculin possesses a milder temperament and a unique spiritual bond with its fallen schoolmates that unlocks evolution into Basculegion.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Notoriously belligerent and quick to snap, Basculin forms virtually no gentle friendships, though it occasionally swims in rough parallel with opportunistic scavengers like Carvanha and Crawdaunt when schooling through turbulent rivers. Bottom-dwelling Stunfisk stay buried out of its way, avoiding conflict.
+
+### Natural Enemies
+
+Basculin wages constant territorial brawls against rival river predators such as Samurott, Seismitoad, and Barraskewda over prime rapids. Above the surface, keen-eyed hunters like Swanna, Braviary, and Krookodile routinely plunge in to snatch it from shallow eddies.

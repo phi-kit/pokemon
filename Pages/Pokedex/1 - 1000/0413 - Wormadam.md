@@ -17,3 +17,13 @@ Wormadam does not evolve any further, remaining in its permanently cloaked adult
 ### Alternative Forms
 
 Wormadam exists in three permanent forms dictated by the cloak it wore as a Burmy: Plant Cloak (Bug/Grass), Sandy Cloak (Bug/Ground), and Trash Cloak (Bug/Steel). Each cloak reshapes both its natural defenses and its elemental affinities to suit forest canopies, arid caves, or city structures.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Having permanently fused its cloak into its body, Wormadam blends into forest, desert, or urban niches alongside armored neighbors like Forretress and Crustle. Industrious Leavanny also tolerate its quiet presence in leafy canopies.
+
+### Natural Enemies
+
+Predatory Staravia and flame-breathing Houndour readily pierce or ignite Wormadam's leafy and sandy cloaks. Hungry Heatmor also prowl forest edges looking to tear open its protective shell.

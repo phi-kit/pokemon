@@ -13,3 +13,13 @@ Glimmet is the first stage of its evolutionary line, with no known pre-evolution
 ### Evolutions
 
 As Glimmet accumulates richer crystalline deposits deep within mineral-laden craters, it evolves into Glimmora. Its protective petals unfold outward, revealing a gleaming, venomous core that resonates strongly with Terastal energy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Glimmet clings silently to the crystalline ceilings of deep Paldean caverns alongside Carbink, Diancie, and Sableye, absorbing mineral nutrients directly from luminous rock walls. Deep inside Area Zero, it drifts peacefully near Terapagos's radiant energy veins.
+
+### Natural Enemies
+
+Glimmet scatters clouds of toxic crystalline pollen whenever tunneling predators like Excadrill, Dugtrio, and Steelix shake loose its cave perches. It also wards off hungry Noibat and Zubat that mistake its glowing, flower-like petals for edible cavern fruit.

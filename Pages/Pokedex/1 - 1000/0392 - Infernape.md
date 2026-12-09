@@ -13,3 +13,13 @@ Infernape is the final evolution of Chimchar, advancing from Monferno after achi
 ### Evolutions
 
 Infernape does not evolve further, representing the pinnacle of its evolutionary line. Its crown of inextinguishable fire and unique four-limbed martial art mark it as a fully mature warrior.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Disciplined and fierce in mountain combat, Infernape holds a deep mutual respect for fellow martial wanderers like Lucario and Mienshao, occasionally testing its agility against them on high ridges. It also shares sunlit volcanic slopes with Blaziken without sparking needless territory wars.
+
+### Natural Enemies
+
+Formidable coastal rulers like Empoleon and psychic tacticians like Alakazam are among the few rivals capable of matching Infernape's blinding speed or extinguishing its relentless assault. Keen-bladed Gallade also clash with it when their patrols intersect in the highlands.

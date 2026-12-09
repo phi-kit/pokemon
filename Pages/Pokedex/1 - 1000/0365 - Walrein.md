@@ -13,3 +13,13 @@ Walrein is the final evolutionary form of Spheal, having matured from Sealeo int
 ### Evolutions
 
 Walrein stands at the pinnacle of its evolutionary family and does not evolve further. Cloaked in impenetrable layers of insulating blubber that deflect even fierce bites, it fearlessly defends its pod from any Arctic predator.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Walrein acts as the unyielding matriarch and defender of polar rookeries, smashing through thick drift ice with its colossal tusks to carve safe swimming lanes for Dewgong, Lapras, and Empoleon. Smaller coastal birds like Wingull flock behind its icebreaking path to snatch exposed fish.
+
+### Natural Enemies
+
+Apex tundra and marine predators like Beartic, Abomasnow, and Gyarados clash violently with Walrein over rich Arctic hunting channels, leaving shattered floes in their wake. Fierce brawlers like Hariyama and electric titans like Magnezone also pose grave threats along rocky sub-polar shores.

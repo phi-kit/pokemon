@@ -13,3 +13,13 @@ Amaura is the initial stage of its ancient evolutionary line and has no pre-evol
 ### Evolutions
 
 As Amaura grows and refines its freezing breath beneath the cold stillness of nighttime, it evolves into Aurorus. Its modest crystal sails lengthen into shimmering, aurora-like fins along its neck.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Amaura wanders quiet snowy valleys alongside Snover, Spheal, and Snom, thriving in crisp, tranquil air untouched by volcanic heat. Its shimmering, aurora-like sails also draw peaceful company from Cryogonal and Lapras along frozen lakeshores.
+
+### Natural Enemies
+
+Young Amaura is a prime target for ancient predators like Tyrunt and modern pack hunters such as Sneasel and Houndour. Heavy rock-crushers like Graveler and Machoke also threaten its delicate crystal-studded neck.

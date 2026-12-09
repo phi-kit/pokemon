@@ -13,3 +13,13 @@ Cutiefly is the earliest stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 As Cutiefly matures and masters the art of kneading nectar and pollen into soothing spheres, it evolves into Ribombee. Its delicate scarf-like fluff helps shield it from sudden showers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cutiefly hovers in shimmering clouds alongside floral companions like Comfey, Flabébé, and Oricorio, sensing the warm emotional auras of blossoming meadows and joyful Pokémon. It also perches fearlessly near gentle giants such as Drampa and Tropius, drawn to their serene vitality.
+
+### Natural Enemies
+
+Cutiefly's tiny size makes it vulnerable to agile insect hunters like Pikipek, Ariados, and Yanma that patrol the edges of sunlit clearings. It also flees swiftly from irritable or volatile Pokémon like Salandit and Yungoos, whose agitated auras signal imminent danger.

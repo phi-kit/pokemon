@@ -13,3 +13,13 @@ Clauncher is the first stage of its evolutionary line and has no pre-evolutions.
 ### Evolutions
 
 As Clauncher molts and builds internal pressure through aquatic skirmishes, it evolves into Clawitzer. Its oversized claw transforms into a colossal, cannon-like appendage capable of launching water shells that shatter boulders.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clauncher scuttles across sunlit coral reefs alongside Horsea, Staryu, and Corsola, using its oversized pincer to crack open shellfish while leaving the reef's delicate corals intact. Remoraid often trail behind it to snap up stray fragments blasted loose by its water jets.
+
+### Natural Enemies
+
+Clauncher's favorite pastime of shooting down low-flying Wingull and Pelipper makes it a bitter target for coastal seabirds. Beneath the waves, it constantly skirmishes with Skrelp, Lanturn, and Carvanha over sheltered rocky crevices.

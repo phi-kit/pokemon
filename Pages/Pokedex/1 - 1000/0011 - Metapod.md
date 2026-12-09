@@ -13,3 +13,13 @@ Metapod evolves from Caterpie once the caterpillar has stored sufficient nutrien
 ### Evolutions
 
 Although largely immobile while inside its shell, Metapod rapidly restructures its cells until it is ready to break free and evolve into Butterfree. Even modest growth and quiet endurance bring this metamorphosis to swift completion.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Virtually immobile while preparing for metamorphosis, Metapod relies on dense colonies of Kakuna and Silcoon clustered in the same shady hollows for safety in numbers. Symbiotic moss-carriers like Bulbasaur and Tangela sometimes rest beneath the branches where Metapod hangs, inadvertently deterring smaller egg-thieves.
+
+### Natural Enemies
+
+Bird Pokémon such as Pidgeotto, Spearow, and Pikipek routinely hammer at Metapod's outer casing with their sharp beaks to reach the soft body inside. Hungry Rattata and Mankey also knock Metapod from low branches in hopes of cracking its shell on the roots below.

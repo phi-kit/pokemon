@@ -13,3 +13,13 @@ Baxcalibur is the culmination of the line that starts with Frigibax and matures 
 ### Evolutions
 
 Baxcalibur is the final stage of its evolutionary line and does not evolve further. Capable of freezing lava solid with its cryogenic breath, it reigns as an apex dragon of frigid peaks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+An apex sovereign of the frozen peaks, Baxcalibur tolerates only the hardiest ice-dwelling giants like Avalugg, Abomasnow, and Cetitan along the outer edges of its glacial domain. Its colossal icy aura also attracts hovering Cryogonal during howling blizzards.
+
+### Natural Enemies
+
+Baxcalibur dives blade-first to shatter challengers like Tyranitar, Archaludon, and Salamence that dare encroach on its high-altitude territory. It also clashes violently with Garchomp and Hydreigon over dominance of Paldea's loftiest mountain ridges.

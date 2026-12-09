@@ -13,3 +13,13 @@ Raboot evolves from Scorbunny after extensive running and combat harden its legs
 ### Evolutions
 
 Once Raboot perfects its kicking technique and learns to ignite pebbles with pinpoint accuracy, it evolves into Cinderace. This final transformation unlocks explosive agility and effortless control over blazing strikes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Raboot finds quiet camaraderie with focused, nimble hunters like Riolu and Mienfoo, often training its footwork along the same rocky hillsides and wind-swept ridges. It also coexists calmly with Hitmonlee, both appreciating disciplined agility over noisy confrontation.
+
+### Natural Enemies
+
+Cunning pack hunters like Thievul and Liepard stalk Raboot along scrubland trails, trying to steal the berries it kicks down from high branches. Heavy riverbank bruisers such as Drednaw and Swampert also force it to retreat whenever it ventures too close to marshy terrain.

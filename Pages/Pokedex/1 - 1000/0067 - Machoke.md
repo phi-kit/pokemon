@@ -13,3 +13,13 @@ Machoke evolves from Machop once its physique grows so immensely strong that it 
 ### Evolutions
 
 When Machoke experiences the transformative energy exchange of a trade between trainers, it evolves into Machamp, sprouting a second pair of muscular arms that dramatically multiply its grappling and striking mastery.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Machoke roams rugged alpine passes alongside Graveler, Hariyama, and Primeape, occasionally competing in non-lethal displays of boulder-tossing endurance. Its clearing of rockslides indirectly aids traveling Rapidash and Tauros herds traversing narrow canyons.
+
+### Natural Enemies
+
+Machoke regularly locks into fierce territorial grapples with Rhydon, Ursaring, and Nidoking over prime mountain caves. Cunning aerial and psychic rivals such as Alakazam, Braviary, and Hypno also outflank Machoke across exposed ridges.

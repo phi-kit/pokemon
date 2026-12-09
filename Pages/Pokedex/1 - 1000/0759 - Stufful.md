@@ -13,3 +13,13 @@ Stufful is the earliest stage of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 As Stufful grows in size and harnesses its overwhelming physical power, it evolves into Bewear. Its affectionate urges become even more hazardous as its towering frame gains bone-crushing strength.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Stufful toddles near gentle forest neighbors like Comfey, Bounsweet, and Teddiursa, enjoying quiet company so long as nobody attempts to hug or pet its soft fur. Wise woodland elders such as Oranguru and Drampa often keep a watchful eye over stray cubs from nearby clearings.
+
+### Natural Enemies
+
+Because Stufful lashes out with astonishing force when startled, curious troublemakers like Yungoos, Salandit, and Passimian quickly learn to give it wide berth. Larger forest predators such as Krookodile and Houndoom still occasionally test their luck against lone cubs, only to scatter in panic when an adult approaches.

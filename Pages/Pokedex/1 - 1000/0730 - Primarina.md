@@ -13,3 +13,13 @@ Primarina evolves from Brionne, which begins life as Popplio. Each stage refines
 ### Evolutions
 
 Primarina is the final evolutionary stage of its line and does not evolve further. Its shimmering voice and glowing water spheres represent the fullest flowering of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Primarina's moonlit melodies harmonize naturally with fellow oceanic songstresses like Lapras and Milotic, guiding migrating pods safely past treacherous shoals. Gentle reef dwellers such as Alomomola and Corsola often gather near its singing rocks, comforted by the protective resonance of its voice.
+
+### Natural Enemies
+
+Primarina uses its explosive acoustic bubbles to repel predatory sea monsters like Gyarados, Sharpedo, and Dhelmise that intrude upon its coastal sanctuaries. It also clashes with discordant rivals such as Bruxish and Toxapex, whose harsh psychic waves and toxins foul the serene waters it favors.

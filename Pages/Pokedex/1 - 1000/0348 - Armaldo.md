@@ -13,3 +13,13 @@ Armaldo evolves from Anorith as the ancient hunter transitions from shallow preh
 ### Evolutions
 
 Armaldo is the final form of its fossilized lineage and does not evolve further. Protected by dense rocky armor plating, it dives back into the surf whenever it wishes to skewer marine prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Armaldo prowls rugged basalt coastlines alongside Kabutops and Aggron, respecting their formidable armor as it patrols the rocky boundary between land and sea. Hardy Skarmory nesting on the sheer cliffs above occasionally scavenge leftover shells cracked open by Armaldo's massive claws.
+
+### Natural Enemies
+
+Heavyweight marine titans like Swampert, Gyarados, and Walrein fiercely contest the rich coastal fishing shelves where Armaldo wades in to hunt. Armored boulder-smashers such as Tyranitar and Metagross also clash violently with Armaldo along seaside crags.

@@ -13,3 +13,13 @@ Toucannon evolves from Trumbeak, which itself grows from Pikipek. The transforma
 ### Evolutions
 
 Toucannon is the final stage of its evolutionary line and does not evolve further. Mature pairs often form lifelong bonds and fiercely guard their forest territories.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Toucannon commands wide respect among highland flock birds like Swellow and Fearow, often sharing thermal updrafts while surveying sprawling jungle canopies. Peaceful berry growers such as Tropius and Lilligant indirectly benefit from its presence, as Toucannon's superheated beak deters destructive swarms.
+
+### Natural Enemies
+
+Toucannon is a formidable predator of Bounsweet, Steenee, and Grubbin, though it often meets stiff resistance from protective Tsareena that kick back with surprising force. It also battles rival canopy overlords like Braviary, Salazzle, and Passimian whenever fruit groves grow scarce.

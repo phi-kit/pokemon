@@ -13,3 +13,13 @@ Spearow is a first-stage bird Pokémon with no known pre-evolution. Small and sc
 ### Evolutions
 
 Through vigorous aerial skirmishes and steady physical growth, Spearow develops a long neck, broad wingspan, and soaring stamina, evolving into Fearow.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Combative and noisy, Spearow flocks rarely make true friends, though they occasionally mob larger threats alongside Murkrow and Taillow when defending shared scrubland roosts. They also trail behind grazing Doduo and Ponyta to snap up insects kicked up from the dry grass.
+
+### Natural Enemies
+
+Spearow maintains a bitter, constant rivalry with Pidgey and Pidgeotto over nesting trees and insect-rich clearings. Egg-raiding Ekans and stealthy Persian also target Spearow roosts whenever the flock settles down for the night.

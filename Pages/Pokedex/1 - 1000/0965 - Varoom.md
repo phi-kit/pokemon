@@ -13,3 +13,13 @@ Varoom has no known pre-evolutions, originating when a mysterious, toxic entity 
 ### Evolutions
 
 As Varoom ingests more iron-rich rock and expands its mechanical chassis with additional cylinders, it evolves into Revavroom. Its rattling exhaust deepens into a thunderous, multi-cylinder roar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Varoom clings to mineral-rich canyon walls alongside Roggenrola, Aron, and Carkol, rumbling softly as it absorbs iron ore to fuel its internal combustion. Its metallic clatter also attracts curious Magnemite drifting near rocky outcrops.
+
+### Natural Enemies
+
+Varoom constantly clashes with Tinkatink and Tinkatuff, which covet its sturdy steel casing as prime raw material for their hammers. Along dusty canyon trails, it also revs furiously to fend off Sandile, Donphan, and Excadrill.

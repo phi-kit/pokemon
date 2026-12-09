@@ -13,3 +13,13 @@ Flutter Mane has no known pre-evolutions. Recorded in old Area Zero expedition l
 ### Evolutions
 
 Flutter Mane is not known to evolve into any other Pokémon. Drifting through twilight like a spectral pterosaur, its ancient form neither matures from nor transforms into any other species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding like a phantom across the twilight cliffs of Area Zero, Flutter Mane drifts in haunting harmony with Scream Tail and Roaring Moon, drawn to the crater's swirling temporal anomalies. Its spectral aura also resonates with roaming Spiritomb and Chandelure.
+
+### Natural Enemies
+
+Flutter Mane relentlessly harries futuristic anomalies like Iron Valiant, Iron Bundle, and Iron Jugulis, weaving through their beams to strike with ancient spectral malice. It also drives away nocturnal predators such as Hydreigon and Gengar.

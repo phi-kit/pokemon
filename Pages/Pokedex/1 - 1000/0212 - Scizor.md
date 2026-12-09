@@ -17,3 +17,13 @@ Scizor does not undergo any further permanent evolution. Its eye-patterned pince
 ### Alternative Forms
 
 When holding a Scizorite and resonating with a Trainer's Key Stone, Scizor can temporarily undergo Mega Evolution into Mega Scizor. Its pincers elongate into serrated, vise-like blades with terrifying shredding force, though the surplus energy causes its body to begin melting from internal heat if a battle drags on too long.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Disciplined and swift, Scizor patrols forested mountain trails in cool mutual respect with Lucario, Gallade, and Skarmory, valuing precision and territorial order. It occasionally rests near Steelix-carved iron ledges, cooling its crimson armor in shaded alpine streams.
+
+### Natural Enemies
+
+Scizor clashes intensely with Heracross, Pinsir, and Vikavolt over prime sap-rich trees and highland hunting grounds. Its greatest elemental hazard comes from fire-wielding adversaries like Magmar, Talonflame, and Houndoom, whose scorching flames threaten to overheat its steel carapace.

@@ -13,3 +13,13 @@ Flittle has no known pre-evolutions, marking the start of its evolutionary line.
 ### Evolutions
 
 As Flittle matures and its psychic aura expands into vivid, hypnotic plumage, it evolves into Espathra. Its newfound height and dazzling speed allow it to sprint across arid steppes while immobilizing foes with a single gaze.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flittle bobs playfully above sun-warmed scrublands alongside Spoink, Hoppip, and Ralts, using its hovering grace to scout patches of sweet wild berries. It also shares open grassy ridges with Deerling, exchanging swift psychic pulses when danger looms.
+
+### Natural Enemies
+
+Because Flittle guards its favorite berries with surprising ferocity, it constantly clashes with Skwovet, Murkrow, and Yungoos trying to pilfer its stash. Overhead, it stays vigilant against Talonflame and Staravia diving across the open plains.

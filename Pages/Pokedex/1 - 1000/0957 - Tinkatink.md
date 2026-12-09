@@ -13,3 +13,13 @@ Tinkatink is the earliest stage of its evolutionary line, with no known pre-evol
 ### Evolutions
 
 As Tinkatink refines its smithing craft and gathers sturdier ore—often raiding Pawniard and Bisharp packs for superior steel—it evolves into Tinkatuff. With even greater strength and ambition to build a colossal, hundred-kilogram weapon, Tinkatuff eventually evolves into Tinkaton.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tinkatink lingers near rocky outcrops and human-adjacent scrap yards alongside Ralts and Klefki, fascinated by shiny scraps and sturdy trinkets it can hammer into shape. It occasionally watches friendly Machop and Timburr from afar, mimicking their rhythmic swinging motions.
+
+### Natural Enemies
+
+Small and easily bullied before its forging skills mature, Tinkatink frequently has its handmade iron rattle stolen by metal-eating predators like Aron, Orthworm, and Varoom. It also scrambles away from Pawniard and Sneasel that jeer at and scatter its carefully gathered scrap piles.

@@ -13,3 +13,13 @@ Iron Jugulis has no known pre-evolutions. Rumored in sensational journals to res
 ### Evolutions
 
 Iron Jugulis is not known to evolve into any other Pokémon. Emotionless and relentlessly destructive, it unleashes concentrated energy beams from its three metallic heads without ever changing form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cruising high through the misty upper atmosphere of Area Zero, Iron Jugulis flies in cold, calculated sweeps alongside Iron Moth and Iron Valiant, projecting unblinking dark energy beams across the abyss. It occasionally tolerates Hydreigon circling the crater rim from a respectful distance.
+
+### Natural Enemies
+
+Iron Jugulis ruthlessly bombards primal aerial rivals like Roaring Moon, Flutter Mane, and Scream Tail to assert dominance over the crater's airspace. It also drives off Corviknight and Braviary that stray too deep into the fog.

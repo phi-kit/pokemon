@@ -13,3 +13,13 @@ Dewgong evolves from Seel once its body develops a sleek, thermal-insulated coat
 ### Evolutions
 
 Dewgong is the final stage of its evolutionary line and has no further evolutions. Mature individuals sleep atop floating ice floes by day and hunt effortlessly through freezing currents at night.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dewgong swims gracefully through frigid polar currents alongside Lapras, Walrein, and Milotic, forming loose migratory pods that travel vast distances beneath northern auroras. Smaller ice-floe dwellers like Spheal and Snorunt often shelter in the calm wakes Dewgong creates.
+
+### Natural Enemies
+
+Dewgong fiercely evades apex oceanic predators like Gyarados, Sharpedo, and Dhelmise when crossing deeper subpolar trenches. On pack ice, territorial Beartic and storm-riding Zapdos represent its most dangerous adversaries.

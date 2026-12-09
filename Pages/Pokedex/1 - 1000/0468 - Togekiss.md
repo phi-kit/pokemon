@@ -13,3 +13,13 @@ Togekiss evolves from Togetic—which hatches and matures through friendship fro
 ### Evolutions
 
 Togekiss does not evolve any further, representing the serene, fully realized culmination of the Togepi line. Said to appear only where strife is absent, it showers blessings and kindness over tranquil lands.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shunning all lands tainted by strife, Togekiss glides gracefully over serene valleys alongside Gardevoir, Blissey, and Cresselia, showering peaceful woodlands with quiet blessings and restorative breezes.
+
+### Natural Enemies
+
+Bringers of malice, nightmares, and senseless destruction such as Spiritomb, Darkrai, and rampaging Hydreigon repel Togekiss entirely, driving it to defend tranquil sanctuaries with swift, dazzling gusts.

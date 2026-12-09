@@ -13,3 +13,13 @@ Vikavolt evolves from Charjabug, which originally began life as Grubbin. Exposur
 ### Evolutions
 
 Vikavolt is the final evolutionary stage of its line and does not evolve further. Its colossal mandibles focus surging electricity into dazzling beams during midair dogfights.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Vikavolt zips effortlessly through forest canopies alongside agile electric flyers and gliders like Emolga and Zapdos's lesser cousins such as Kilowattrel, thriving in storm-charged air. It also coexists calmly with nocturnal pollinators like Mothim and Venomoth that steer clear of its high-voltage flight paths.
+
+### Natural Enemies
+
+Vikavolt engages in fierce aerial and treetop rivalries with powerhouse beetles like Pinsir and Heracross, dueling over prime sap-rich trees and sunlit clearings. It also blasts territorial predators such as Scizor and Toucannon with focused electric beams whenever they challenge its supremacy in the canopy.

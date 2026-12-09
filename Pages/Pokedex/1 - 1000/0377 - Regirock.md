@@ -13,3 +13,13 @@ Regirock is a Legendary golem with no pre-evolution. Ancient legends recount tha
 ### Evolutions
 
 Regirock does not evolve into any other Pokémon. Whenever its stony frame is chipped or damaged in battle, it simply searches the terrain for fresh boulders and fuses them seamlessly into its body to repair itself.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Regirock stands as an ancient, living monument sculpted by Regigigas, sharing a timeless, silent bond with its sibling titans Regice and Registeel across their sealed sanctuaries. Desert dwellers like Claydol and Baltoy that wander near its sunken ruins instinctively revere its immobile, stony vigilance.
+
+### Natural Enemies
+
+Destructive mountain titans like Tyranitar, Aggron, and Metagross occasionally trespass upon Regirock's desert tomb, provoking earth-rending clashes where Regirock simply repairs its shattered body with fresh boulders. Powerful torrent-summoners like Swampert and Sceptile also threaten its ancient stone frame.

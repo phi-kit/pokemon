@@ -13,3 +13,13 @@ Pheromosa has no pre-evolutions. Designated Ultra Beast UB-02 Beauty, it emerges
 ### Evolutions
 
 Pheromosa does not evolve. Its delicate appearance belies lightning-fast kicks and an overwhelming pheromone aura that leaves almost any adversary stunned in awe.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pheromosa glides across Ultra Desert with aloof elegance, showing faint tolerance only for sleek, fastidious beings like Milotic, Gardevoir, and Kartana that do not offend its senses. In its home realm, it moves effortlessly past fellow desert Ultra Beasts without friction.
+
+### Natural Enemies
+
+Pheromosa's blazing speed and hypnotic pheromones provoke immediate resistance from Tapu Koko, Tapu Lele, and Silvally whenever it crosses into Alola. Surprisingly, Bewear also stands fearless against its lightning kicks, matching its alien agility with sheer, immovable power.

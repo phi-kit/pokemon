@@ -13,3 +13,13 @@ Chimchar is the first stage of its evolutionary line and has no pre-evolution. E
 ### Evolutions
 
 With agile training and combative experience, Chimchar evolves into Monferno, gaining a longer tail flame and vibrant facial markings that signal its fiery spirit. Through disciplined mastery of martial arts and intense battles, Monferno ultimately evolves into Infernape.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Agile and endlessly curious, Chimchar often shares rocky cliffside foraging grounds with Aipom and Mankey, trading alarm cries when larger predators approach. In wooded foothills, it playfully spars and trades berries with nimble Pachirisu among the upper branches.
+
+### Natural Enemies
+
+Cliff-dwelling Gligar silently glide down to ambush Chimchar on narrow ledges, while sharp-eyed Spearow dive at it when its tail flame flickers low. Cold-taloned Sneasel also stalk Chimchar at dusk when the young climber extinguishes its fire to sleep.

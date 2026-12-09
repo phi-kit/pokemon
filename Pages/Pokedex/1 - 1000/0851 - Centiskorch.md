@@ -17,3 +17,13 @@ Centiskorch is the final stage of its evolutionary line and does not evolve furt
 ### Alternative Forms
 
 In Galar's Power Spots, Centiskorch can Gigantamax into Gigantamax Centiskorch. Its body stretches to an astonishing length with scores of glowing heat radiators along its underside, radiating furnace-like waves that warp the air around it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Centiskorch shares scorching volcanic fissures and coal-rich caverns with Coalossal and Volcarona, thriving in extreme heat that keeps rivals away. Heatmor also crosses paths with it amicably while hunting in sun-baked badlands.
+
+### Natural Enemies
+
+Scolipede is Centiskorch's sworn natural enemy, sparking brutal, venomous battles whenever the two giant arthropods cross trails in forest or scrubland. Armored coastal titans like Golisopod and Crustle also fiercely contest its rocky dens.

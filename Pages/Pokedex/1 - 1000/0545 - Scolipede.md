@@ -13,3 +13,13 @@ Scolipede is the final stage of Venipede's line, evolving from Whirlipede after 
 ### Evolutions
 
 Scolipede does not evolve any further. Its towering, venomous frame stands at the apex of its evolutionary family.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+An aggressive apex arthropod of deep forests, Scolipede keeps few true friends, though it shares an uneasy nocturnal truce with Liepard and Drapion along mutually respected hunting borders. Scavengers like Garbodor occasionally linger near its territory to feast on leftovers.
+
+### Natural Enemies
+
+Scolipede wages a legendary, relentless territorial war against Centiskorch, clashing violently whenever their domains intersect. It also mercilessly hunts woodland Pokémon like Leavanny, Sawsbuck, and Serperior, and fiercely contests cavern borders with Galvantula.

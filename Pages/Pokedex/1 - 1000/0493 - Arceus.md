@@ -17,3 +17,13 @@ Arceus does not evolve into any other Pokémon. As the primordial Architect stan
 ### Alternative Forms
 
 By holding any of the seventeen Elemental Plates—Flame, Splash, Zap, Meadow, Icicle, Fist, Toxic, Earth, Sky, Mind, Insect, Stone, Spooky, Draco, Dread, Iron, or Pixie—Arceus shifts its hue and elemental typing to match that Plate's domain, returning to its pure Normal form when holding none. In ancient Hisuian lore, the fabled Legend Plate even allows Arceus to embody every type at will in the heat of battle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Having shaped the universe from nothingness with its thousand arms, Arceus watches over the cosmic order maintained by its creations Dialga and Palkia, alongside the Lake Guardians such as Uxie that shepherd mortal wisdom.
+
+### Natural Enemies
+
+Arceus once banished the violent Giratina to the Distortion World to preserve universal harmony, and its tranquil cosmos stands opposed to chaotic, alien forces like Deoxys and Eternatus that threaten the balance of creation.

@@ -13,3 +13,13 @@ Jolteon evolves from Eevee upon exposure to a Thunder Stone, turning its soft fu
 ### Evolutions
 
 Jolteon is a final-stage evolution of Eevee and has no further evolutions. Its lightning-fast reflexes and crackling lungs generate an audible hum of static electricity whenever it breathes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sprinting across storm-swept highlands, Jolteon occasionally runs alongside Manectric, Raichu, and Ampharos, drawing crackling static from gathering thunderclouds. Swift savanna runners like Rapidash and Zebstrika also share its windswept plains in wary respect.
+
+### Natural Enemies
+
+Jolteon's bristling electrical needles are shrugged off by heavily armored earth-dwellers like Dugtrio, Sandslash, and Rhydon, which fiercely contest its rocky burrows. Apex alpine predators such as Garchomp and Tyranitar also pose overwhelming natural threats.

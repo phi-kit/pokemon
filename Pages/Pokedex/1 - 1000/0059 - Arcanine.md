@@ -17,3 +17,13 @@ Arcanine is the final stage of its evolutionary line and has no further evolutio
 ### Alternative Forms
 
 Hisuian Arcanine is a Fire- and Rock-type regional variant whose flowing mane and tail glow with volcanic embers. Despite its heavier, stone-armored build, it darts nimbly around foes while wrapping its fangs in roaring fire.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swift as the wind across open steppes, Arcanine runs alongside Rapidash, Ninetales, and Lucario in unspoken mutual respect across vast highland prairies. Herds of Mareep and Deerling often graze near Arcanine's patrol routes, safe from marauding pack hunters.
+
+### Natural Enemies
+
+Arcanine regularly confronts apex territorial invaders such as Houndoom, Persian, and Tyranitar to defend its sweeping mountain ranges. Powerful aquatic rivals like Gyarados and Blastoise also contest its dominance whenever Arcanine patrols coastal cliffs.

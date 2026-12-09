@@ -13,3 +13,13 @@ Cacnea is the initial stage of its evolutionary line and does not evolve from an
 ### Evolutions
 
 Through desert endurance and fierce skirmishes, Cacnea evolves into Cacturne, growing tall, gaunt, and gaining the Dark type as it adopts an eerie nocturnal hunting routine.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cacnea thrives in arid badlands alongside Maractus and Sandshrew, sharing the scarce dew that condenses on desert stones at dawn. Its bright yellow blossom occasionally attracts hardy desert Beautifly and Cutiefly that pollinate the dunes after rare cloudbursts.
+
+### Natural Enemies
+
+Hungry Trapinch and Darumaka prowl the dry scrublands looking to uproot Cacnea for the precious water stored inside its prickly body. Swooping Fearow and Talonflame also strike from above, carefully avoiding its thorny arms as they dive.

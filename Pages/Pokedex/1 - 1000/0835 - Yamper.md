@@ -13,3 +13,13 @@ Yamper is the base stage of its evolutionary line and has no pre-evolutions. Ene
 ### Evolutions
 
 Through vigorous running, herding work, and battle experience, Yamper's compact body lengthens into a sleek runner's frame and it evolves into Boltund.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Yamper is a natural guardian to Wooloo and Mareep, bounding tirelessly around grazing herds to keep every lamb within sight. It also plays amicably with Scorbunny and Growlithe along sunlit country lanes.
+
+### Natural Enemies
+
+Sly Nickit and Purrloin are Yamper's chief rivals around pastures and barnyards, darting through hedgerows to bait the puppy into frantic chases. Aggressive Skwovet also drop acorns from overhanging boughs whenever it barks beneath their trees.

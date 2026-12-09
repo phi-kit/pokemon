@@ -13,3 +13,13 @@ Rolycoly is the first stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 As Rolycoly accumulates heat and mineral mass through growth and combat, it evolves into Carkol. When Carkol's internal furnace reaches blazing intensity, it evolves once more into Coalossal.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rolycoly rolls peacefully through dark mine shafts alongside Roggenrola and Geodude, sharing mineral-rich tunnels and warm thermal vents. It also trails behind Torkoal, absorbing stray cinders dropped along volcanic paths.
+
+### Natural Enemies
+
+Burrowing rivals like Excadrill and Diglett frequently collapse Rolycoly's favorite coal seams while excavating their own tunnels. Damp cavern dwellers such as Wooper and Shellos also force it to retreat whenever underground streams flood its tracks.

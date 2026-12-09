@@ -13,3 +13,13 @@ Umbreon is one of the eight evolutions of Eevee, emerging when Eevee shares a de
 ### Evolutions
 
 Umbreon is a fully evolved Pokémon and does not evolve further. Its nocturnal instincts and defensive poise represent a complete adaptation to darkness.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Umbreon prowls moonlit forest trails in quiet harmony with Noctowl, Absol, and Lunatone, its glowing golden rings pulsing softly as it watches over nocturnal clearings. It also tolerates Murkrow perched in the high boughs, reading the birds' restless caws for signs of intruders.
+
+### Natural Enemies
+
+Umbreon fiercely defends its dark hunting grounds from encroaching Houndoom, Mightyena, and Lycanroc, using venomous sweat and shadow-drenched ambushes to repel pack rivals. By day, territorial Primeape and Heracross may drive it from its shaded sleeping hollows.

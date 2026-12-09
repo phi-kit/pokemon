@@ -13,3 +13,13 @@ Luxio evolves from Shinx once the cub develops sharper claws and the ability to 
 ### Evolutions
 
 Through continued growth and mastery of its bioelectric energy, Luxio evolves into Luxray, its final stage. Its eyes gain the extraordinary power to see straight through solid walls in search of prey or endangered packmates.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hunting in coordinated prides across windswept plains, Luxio shares crackling territory peacefully with Manectric and Jolteon, recognizing each other's electrical scent marks. Fast-running Zebstrika herds also coexist along the outer grasslands.
+
+### Natural Enemies
+
+Insulated earth-dwellers like Sandslash and Dugtrio ignore Luxio's charged claws and ambush pride members from hidden tunnels. Swooping Gliscor also harass Luxio packs across rocky badlands.

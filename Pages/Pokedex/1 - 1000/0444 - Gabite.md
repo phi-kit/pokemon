@@ -13,3 +13,13 @@ Gabite evolves from Gible once the young land shark develops longer, finned arms
 ### Evolutions
 
 Through rigorous battle experience and physical maturation, Gabite evolves into Garchomp, its final form. Its frame streamlines into a jet-like silhouette capable of tearing across skies and mountains at blinding speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hoarding gleaming stones inside deep mountain caves, Gabite maintains rough territorial truces with fellow canyon dwellers like Vibrava, Krokorok, and Pupitar along shared rocky ridges.
+
+### Natural Enemies
+
+Gem-eating Sableye are Gabite's most detested foes, constantly sneaking into its lair to devour its prized treasures and sparking ferocious cave battles. Gliding Gliscor and freezing Weavile also contest its mountain passes.

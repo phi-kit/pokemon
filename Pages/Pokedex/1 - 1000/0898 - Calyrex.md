@@ -17,3 +17,13 @@ Calyrex does not evolve into any other Pokémon. Its regal form and capacity to 
 ### Alternative Forms
 
 Using the woven Reins of Unity, Calyrex can fuse with either of its loyal Legendary steeds to unlock its true sovereign might. Mounted atop Glastrier, it becomes Ice Rider Calyrex, wielding devastating glacial strength; mounted atop Spectrier, it becomes Shadow Rider Calyrex, commanding blinding speed and overwhelming spectral power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As the King of Bountiful Harvests, Calyrex shares its deepest bonds with its faithful steeds Glastrier and Spectrier, uniting their strength to protect the Crown Tundra. Gentle nature spirits like Shaymin, Celebi, and Eldegoss also bloom vibrantly in its presence.
+
+### Natural Enemies
+
+Blight-bringing forces like Eternatus and Yveltal stand in direct opposition to Calyrex's mission of healing and abundance. Ruthless cold-weather predators like Weavile and fiery woodland ravagers like Centiskorch also threaten the verdant valleys it restores.

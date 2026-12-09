@@ -13,3 +13,13 @@ Timburr is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 Once Timburr builds enough strength to outgrow wooden beams, it evolves into Gurdurr. Its physique grows broader and more sinewy, and it trades its timber for a heavy steel girder.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Always hoisting squared timber to build its strength, Timburr shares forested work sites harmoniously with hardworking Machop, Makuhita, and Herdier. It also respects industrious Sewaddle and Leavanny, carefully avoiding trees that shelter their leafy nests.
+
+### Natural Enemies
+
+Timburr's prized wooden beams are often gnawed on by mischievous Scraggy or scorched by careless Darumaka, sparking heated brawls. Territorial woodland rivals like Venipede and Krokorok also challenge it whenever it ventures into rough terrain for heavier lumber.

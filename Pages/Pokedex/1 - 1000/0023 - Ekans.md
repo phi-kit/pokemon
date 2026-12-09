@@ -13,3 +13,13 @@ Ekans is a first-stage serpentine species with no known pre-evolution. Young Eka
 ### Evolutions
 
 As Ekans gains length, venom potency, and predatory experience, its neck flares into a broad hood marked with menacing patterns, marking its evolution into Arbok.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ekans often shares sun-baked rocky crevices and dry grass hollows with Sandshrew and Geodude, retreating into their abandoned burrows during the heat of midday. It also coexists peacefully alongside Koffing and Grimer in overgrown wastelands where few other predators venture.
+
+### Natural Enemies
+
+Because Ekans relentlessly raids the nests of Pidgey and Spearow for eggs, adult Pidgeotto and Fearow aggressively dive-bomb it on sight. Swift mammalian hunters like Zangoose, Persian, and Primeape also prey upon Ekans in open savannas.

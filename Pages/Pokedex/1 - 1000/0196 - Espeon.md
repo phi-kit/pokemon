@@ -13,3 +13,13 @@ Espeon is one of the eight evolutions of Eevee, emerging when Eevee shares a dee
 ### Evolutions
 
 Espeon is a fully evolved Pokémon and does not evolve further. The glowing crimson orb on its forehead radiates intense psychic power whenever it concentrates.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Attuned to the subtlest shifts in air currents, Espeon suns itself on tranquil ruins alongside Xatu, Gardevoir, and Solrock, absorbing golden daylight through the gem on its forehead. It also shares peaceful wooded clearings with Alakazam and Bellossom, sensing approaching weather long before it breaks.
+
+### Natural Enemies
+
+Nocturnal hunters such as Houndoom, Honchkrow, and Absol frequently cross paths with Espeon at twilight, sparking tense standoffs over contested ridges. Cunning Weavile and Zoroark also attempt to outwit its precognitive instincts with sudden feints.

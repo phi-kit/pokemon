@@ -13,3 +13,13 @@ Chi-Yu has no known pre-evolutions. One of the Legendary Treasures of Ruin, it a
 ### Evolutions
 
 Chi-Yu is not known to evolve into any other Pokémon. Swimming gracefully through seas of molten rock that it melts on contact, its blazing Legendary form undergoes no evolution.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kindled by the consuming envy of an ancient kingdom, Chi-Yu swims through molten rock in eerie, solitary harmony with the other Treasures of Ruin—Wo-Chien, Chien-Pao, and Ting-Lu—while drawing mesmerized Chandelure and Magcargo toward its glowing beads.
+
+### Natural Enemies
+
+Chi-Yu's scorching flames melt boulders into rivers of lava, forcing coastal and alpine guardians like Lapras, Palafin, and Baxcalibur to oppose its fiery wake. Terrified woodland dwellers such as Arboliva and Sawsbuck flee miles ahead of its searing heat.

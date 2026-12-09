@@ -13,3 +13,13 @@ Dottler evolves from Blipbug when the inquisitive larva enters a pupal phase to 
 ### Evolutions
 
 When Dottler's dormant psychic abilities finish awakening inside its armored casing, it breaks free and evolves into Orbeetle. Its once-immobile form gives way to effortless hovering and vast intellect.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nearly immobile inside its heavy shell, Dottler relies on the quiet cover of woodland neighbors like Morelull and Phantump, whose dim, spore-lit groves deter casual intruders. Calm Hattrem also tolerate its presence, appreciating its hushed, steady psychic hum.
+
+### Natural Enemies
+
+Resourceful Corvisquire attempt to crack Dottler's geometric shell by dropping stones from above. Prowling Thievul and aggressive Centiskorch also try to pry it loose from the undergrowth while it cannot flee.

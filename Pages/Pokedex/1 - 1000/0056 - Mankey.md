@@ -13,3 +13,13 @@ Mankey is a foundational first-stage primate species with no known pre-evolution
 ### Evolutions
 
 Through relentless brawling and physical growth, Mankey matures into the perpetually furious Primeape. If Primeape later channels its signature Rage Fist repeatedly until its wrath transcends the limits of its mortal body, it undergoes a haunting evolution into Annihilape.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Though notoriously hair-trigger, Mankey troops sometimes share high fruit canopies with Aipom and Passimian during abundant autumn harvests, chattering loudly to warn the treetops of approaching predators. They also tolerate foraging Butterfree and Beedrill around the outer branches of their groves.
+
+### Natural Enemies
+
+Mankey constantly provokes territorial squabbles with Ekans, Meowth, and Spearow flocks over orchard trees and cliffside caves. Larger woodland predators like Arbok, Persian, and Ursaring frequently drive unruly Mankey troops deep into the upper branches.

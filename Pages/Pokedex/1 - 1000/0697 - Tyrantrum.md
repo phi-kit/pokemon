@@ -13,3 +13,13 @@ Tyrantrum evolves from Tyrunt once the petulant ancient predator reaches maturit
 ### Evolutions
 
 Tyrantrum is the final stage of its evolutionary line and has no further evolutions. With jaws strong enough to shear through thick metal plates, nothing in its ancient ecosystem could challenge it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A towering remnant of primordial ecosystems, Tyrantrum tolerates only hardy ancient peers like Aerodactyl, Armaldo, and Bastiodon that keep a respectful distance from its kills. Carrion-eaters such as Mandibuzz circle high above its canyon territories, waiting patiently for it to finish feeding.
+
+### Natural Enemies
+
+Tyrantrum is the classic ancient adversary of Aurorus, testing its bone-crushing jaws against the sauropod's freezing barriers. In modern highlands, apex titans like Tyranitar, Garchomp, and Mamoswine fiercely contest its claim to undisputed sovereignty.

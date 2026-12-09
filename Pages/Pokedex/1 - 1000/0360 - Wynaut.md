@@ -13,3 +13,13 @@ Wynaut is the playful baby stage of its evolutionary line and has no pre-evoluti
 ### Evolutions
 
 As Wynaut matures through playful sparring and battle experience, it evolves into Wobbuffet. Though it grows much taller and adopts a stoic, patient posture, it retains its predecessor's unyielding knack for enduring blows and returning them twofold.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wynaut bounds playfully through sunlit orchards alongside Togepi, Pichu, and Skitty, bumping gently against its companions in joyful games that build its uncanny resilience. Peaceful Tropius and Snorlax occasionally share fallen sweet fruit with the perpetually smiling little traveler.
+
+### Natural Enemies
+
+Cunning orchard raiders like Poochyena, Sableye, and Murkrow frequently try to snatch ripe berries away from Wynaut, though its sudden, stubborn counter-shoves often send bullies tumbling backward. Hungry Ariados lurking in the fruit trees also ambush solitary Wynaut at dusk.

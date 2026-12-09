@@ -13,3 +13,13 @@ Frogadier evolves from Froakie as the Bubble Frog Pokémon sharpens its reflexes
 ### Evolutions
 
 Once Frogadier masters swift movement and silent ambushes through sustained training, it evolves into Greninja. Its fluffy collar of bubbles gives way to a long, scarf-like tongue and razor-sharp water weaponry.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Frogadier leaps across misty bamboo groves and canyon streams in silent truce with Ninjask and Sceptile, respecting each other's agility and high-canopy routes. It occasionally hunts in loose tandem with Floatzel, herding schools of river fish into narrow eddies.
+
+### Natural Enemies
+
+Sharp-eyed raptors like Talonflame and Luxray ambush Frogadier when it pauses on high branches to survey its territory. Venomed ambushers such as Seviper and Galvantula also contest its damp ravines, using paralytic threads and fangs to slow its acrobatics.

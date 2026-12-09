@@ -13,3 +13,13 @@ Croagunk is the earliest stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 With gritty battle experience and physical maturation, Croagunk evolves into Toxicroak. Its vocal sac swells into a prominent throat pouch that intensifies its toxins as they surge down to its knuckle claws.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Inflating its toxic cheek sacs with eerie, rhythmic croaks, Croagunk lurks along murky marsh edges alongside Palpitoad, Wooper, and Poliwag, thriving in stagnant wetlands few others enjoy.
+
+### Natural Enemies
+
+Rival bog ambushers like Skorupi and Ekans compete with Croagunk for damp hunting hollows, while darting Yanma swoop over the reeds to harass it from above.

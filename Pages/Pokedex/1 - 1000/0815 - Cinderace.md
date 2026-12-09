@@ -17,3 +17,13 @@ Cinderace is the final form of its line and does not evolve any further. Its fie
 ### Alternative Forms
 
 When exposed to Dynamax energy in Galar, Cinderace can assume its Gigantamax form, Gigantamax Cinderace. Perched atop a gigantic, blazing fireball infused with its own fighting spirit, its ears lengthen dramatically and its flaming kicks can scorch the horizon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cinderace forms natural partnerships with swift, high-stamina plains dwellers like Boltund and Lucario, coordinating to drive trespassers away from shared upland territories. It also occasionally spars in friendly displays of agility with Blaziken across sunlit mesas.
+
+### Natural Enemies
+
+Cinderace frequently locks horns with territorial swamp and river apexes like Drednaw and Feraligatr, whose sudden water blasts extinguish its flaming pebble volleys. Desert ambushers like Hippowdon and Sandaconda also counter its blazing rushes by kicking up choking walls of sand.

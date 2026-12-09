@@ -17,3 +17,13 @@ Gyarados has no further natural evolutions. Mature individuals roam stormy seas 
 ### Alternative Forms
 
 Resonating with a Gyaradosite triggers Mega Evolution into Mega Gyarados, awakening ruthless Dark-type energy while transforming its body into a streamlined, jet-propelled leviathan. Water blasts from the lateral vents along its flanks at supersonic velocity, letting it cleave straight through towering ocean waves.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+An apex tempest of both sea and sky, Gyarados rarely tolerates companions, though it occasionally respects the wide migration lanes of Dragonite, Milotic, and Lapras across open oceans. Opportunistic Remoraid and Wingull sometimes trail far behind its wake to scavenge stunned fish.
+
+### Natural Enemies
+
+Gyarados engages in cataclysmic territorial battles with Tyranitar along jagged coastlines and clashes fiercely with Wailord, Sharpedo, and Blastoise for oceanic supremacy. High-voltage predators like Zapdos, Lanturn, and Electabuzz are the few foes capable of swiftly felling its rampage.

@@ -13,3 +13,13 @@ Forretress evolves from Pineco through natural maturation and battle experience.
 ### Evolutions
 
 Forretress is a fully evolved Pokémon with no further evolutions. Its true inner body remains concealed behind its iron plates throughout its adult life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Armored Forretress anchors itself to massive trunks in quiet tolerance of Trevenant, Ferrothorn, and Shuckle, forming a formidable fortress of bark and steel in deep woodlands. Small burrowing creatures like Nincada shelter beneath its roots, safely shielded by its imposing shell.
+
+### Natural Enemies
+
+Wildfire-sparking Magmar, Torkoal, and Houndoom are Forretress's most dangerous adversaries, as intense heat quickly overwhelms its tightly sealed plating. It also fends off persistent Heatmor and Heracross trying to pry open its armored seams.

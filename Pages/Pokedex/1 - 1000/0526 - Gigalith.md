@@ -13,3 +13,13 @@ Gigalith is the final stage of Roggenrola's lineage, evolving from Boldore throu
 ### Evolutions
 
 Gigalith does not evolve any further. Its monumental, crystalline physique is the ultimate expression of its geological evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A towering pillar of solar-absorbing stone, Gigalith coexists steadily with patient cave guardians like Golurk, Ferrothorn, and Klinklang. Smaller subterranean Pokémon such as Woobat often shelter behind its massive bulk during underground tremors.
+
+### Natural Enemies
+
+Gigalith engages in earth-shaking territorial battles against Excadrill, Crustle, and Aggron over mineral-rich mountain hearts. Mighty martial brawlers like Conkeldurr also test their strength against its crystalline hide, triggering thunderous cave-ins.

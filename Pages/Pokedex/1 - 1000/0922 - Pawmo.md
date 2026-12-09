@@ -13,3 +13,13 @@ Pawmo evolves from Pawmi once the young rodent learns to stand upright and chann
 ### Evolutions
 
 When Pawmo travels far on foot alongside a devoted companion—enduring long treks together across field and trail—its bond and stamina trigger evolution into Pawmot. In that final stage, its paws can discharge enough electricity to jolt fallen allies back to consciousness.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pawmo travels in cooperative foraging groups that readily mingle with Raichu and Dedenne, exchanging crisp warning chirps across sunlit hills. It also forms friendly bonds with Lucario and Riolu, eagerly mimicking their balanced stance and swift palm-strike drills.
+
+### Natural Enemies
+
+Pawmo defends its colony vigorously against Houndour and Lycanroc, unleashing rapid electric palm-strikes to deter pack raids. It also stays wary of Dugtrio and Krokorok, which ambush from beneath the earth where its static footing is weakest.

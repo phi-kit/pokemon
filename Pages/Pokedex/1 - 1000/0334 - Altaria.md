@@ -17,3 +17,13 @@ Altaria is the final natural form of its evolutionary line and does not evolve f
 ### Alternative Forms
 
 When holding an Altarianite and resonating with a Trainer's Key Stone, Altaria undergoes Mega Evolution into Mega Altaria. Its plumage puffs into an extraordinarily lush, shimmering coat of cloud-like feathers, and its Flying typing shifts to Fairy as its resonant singing voice grows even more enchanting.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Altaria glides effortlessly through high cloud banks alongside Togekiss and Dragonite, wrapping weary skyward travelers in its downy wings and humming clear soprano melodies that soothe entire mountain valleys. Peaceful alpine neighbors such as Chimecho and Gardevoir gather below its soaring flight paths.
+
+### Natural Enemies
+
+Frost-breathing predators like Glalie, Weavile, and Abomasnow shatter Altaria's tranquil cloud sanctuaries, freezing its soft plumage in bitter gales. Aggressive sky tyrants like Salamence and Skarmory also contest the lofty thermals where Altaria prefers to sing.

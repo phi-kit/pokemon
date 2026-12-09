@@ -13,3 +13,13 @@ Weepinbell evolves from Bellsprout once its stem thickens into a hollow, acid-fi
 ### Evolutions
 
 When exposed to the verdant energy of a Leaf Stone, Weepinbell evolves into Victreebel, expanding its cavernous mouth and brewing sweet, honey-scented digestive acid to lure larger prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hanging silently from jungle boughs, Weepinbell shares the humid understory with Gloom, Tangela, and Carnivine, all relying on dense foliage and sweet aromas to thrive. Hardy poison-resistant scavengers like Venonat and Skorupi sometimes linger beneath its branch to feed on dropped scraps.
+
+### Natural Enemies
+
+Weepinbell's hanging silhouette makes it a frequent target for swooping Fearow, Pidgeotto, and Scyther that slice its vine-like stem in midflight. Fire-starting predators like Charmeleon and Houndour also scorch its jungle perches whenever ranges overlap.

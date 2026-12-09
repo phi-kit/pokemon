@@ -17,3 +17,13 @@ Morpeko does not evolve further. Instead of growing into a new stage, its life r
 ### Alternative Forms
 
 Because its bioelectric glands burn calories at an astonishing pace, Morpeko alternates continuously between two forms during battle. When well-fed, it stays cheerful in its bright golden Full Belly Mode; as soon as hunger strikes, its hormones spike and its fur darkens into purple-black Hangry Mode, turning its demeanor ferocious and infusing its signature Aura Wheel with Dark-type malice.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+When full and content, Morpeko shares sunny meadows amicably with fellow electric rodents like Pikachu, Dedenne, and Pachirisu. It also lingers gratefully near Eldegoss, roasting the nourishing seeds that drift down to the grass.
+
+### Natural Enemies
+
+Seed-thieving Skwovet, Greedent, and Thievul are Morpeko's bitterest foes, as stealing even a single pocketed seed instantly triggers its ravenous, ferocious Hangry rampage. Predatory Corvisquire also quickly learn to avoid it when its fur turns dark.

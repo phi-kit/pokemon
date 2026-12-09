@@ -13,3 +13,13 @@ Tangela is a first-stage botanical species with no known pre-evolution. Conceali
 ### Evolutions
 
 When Tangela awakens its primal heritage by mastering the move Ancient Power and continues to mature, its vines surge in mass and extend into towering, whip-like arms, evolving it into Tangrowth.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wrapped in a dense tangle of blue vines, Tangela dwells in humid forest thickets alongside Oddish, Bellsprout, and Paras, using its writhing foliage to shelter tiny woodland creatures from sudden downpours. Pollinators like Butterfree and Combee frequently nestle among its leafy tendrils.
+
+### Natural Enemies
+
+Tangela's dry vines make it fiercely vulnerable to fire-breathing hunters such as Vulpix, Growlithe, and Charmeleon. Blade-limbed insects like Scyther and Pinsir, as well as icy Sneasel, also shred its tangled camouflage to drive it from shady groves.

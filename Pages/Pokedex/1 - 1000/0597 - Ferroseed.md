@@ -13,3 +13,13 @@ Ferroseed is the initial stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 After absorbing vast quantities of iron-rich minerals and growing in strength, Ferroseed evolves into Ferrothorn. Three long, spiny feelers unfurl from its flattened metallic hull, allowing it to crawl across cave roofs and crush boulders.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wedging its steel spikes into cavern ceilings to absorb rich minerals, Ferroseed shares quiet subterranean vaults with Roggenrola, Klink, and Carbink. Its motionless posture rarely disturbs roosting Woobat or drifting Tynamo nearby.
+
+### Natural Enemies
+
+Ferroseed fires volleys of metal needles when startled by reckless tunnelers like Drilbur and Excadrill. Intense heat from roaming Heatmor, Darumaka, or Larvesta poses an immediate peril, forcing it to roll swiftly into deeper stone crevices.

@@ -13,3 +13,13 @@ Grumpig evolves from Spoink once it replaces its single white pearl with lustrou
 ### Evolutions
 
 Grumpig is the final stage of its evolutionary line and does not evolve further. The glistening black pearls it wears are prized as lucky charms, though Grumpig guards them fiercely with potent psychic waves.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Grumpig performs hypnotic, rhythmic steps in quiet mountain clearings alongside Mr. Mime and Chimecho, weaving resonant psychic ripples that calm restless alpine herds. It also shares forested ridges peacefully with Girafarig, respecting one another's subtle mental boundaries.
+
+### Natural Enemies
+
+Shadowy ambushers like Absol, Mightyena, and Banette easily resist Grumpig's psychic dances, closing in swiftly to disrupt its focus. Greedy Sableye also lurk along its woodland trails, eyeing the gleaming black pearls embedded across Grumpig's forehead and torso.

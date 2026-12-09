@@ -17,3 +17,13 @@ Camerupt does not evolve further, representing the fully grown stage of its volc
 ### Alternative Forms
 
 When holding a Cameruptite and synchronizing with a Trainer's Key Stone, Camerupt can Mega Evolve into Mega Camerupt. Its twin humps fuse into a single gigantic, actively boiling volcano upon its back, cloaked in shaggy, heat-resistant fur that channels relentless magma bursts.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Camerupt inhabits scorching volcanic calderas alongside Magcargo and Torkoal, creating a blazing highland community where molten vents warm the surrounding cliffs for generations. Hardy Skarmory sometimes nest on the jagged basalt spires overlooking Camerupt's smoking pastures.
+
+### Natural Enemies
+
+Sea-dwelling titans like Swampert, Gyarados, and Milotic represent Camerupt's greatest natural hazards, capable of quenching its erupting humps in clouds of scalding steam. Territorial Tyranitar and Rhydon also clash violently with Camerupt over prime caldera grazing grounds.

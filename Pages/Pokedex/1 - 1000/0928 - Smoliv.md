@@ -13,3 +13,13 @@ Smoliv is the first stage of its evolutionary line, with no known pre-evolutions
 ### Evolutions
 
 As Smoliv basks in the sun and grows more generous with its harvest, it evolves into Dolliv, bearing twin fruits that yield a sweeter, aromatic oil. With further maturation into a towering guardian of the grove, Dolliv evolves into Arboliva.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Smoliv roots quietly in sun-drenched olive groves alongside Sunflora and Petilil, sharing dry, breezy terraces where sunlight is abundant. It also tolerates Combee and Cutiefly fluttering nearby, as they never disturb the precious oil ripening atop its head.
+
+### Natural Enemies
+
+Startled easily by sudden shadows, Smoliv sprays bitter, astringent oil at Fletchling, Rookidee, and Skwovet that try to pluck the plump fruit from its crown. It also flees from Lechonk and Deerling browsing too enthusiastically through its terraced groves.

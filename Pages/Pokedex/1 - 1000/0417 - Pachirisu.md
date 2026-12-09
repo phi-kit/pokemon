@@ -13,3 +13,13 @@ Pachirisu has no known pre-evolution. It is a standalone species whose young are
 ### Evolutions
 
 Pachirisu does not evolve into any other Pokémon. Its nimble stature and static-charged fur are already ideally suited for darting through forest treetops and caching electrified berries.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Storing static-charged berries inside hollow trees, Pachirisu shares arboreal canopies amicably with Emolga and Dedenne, occasionally rubbing cheeks with passing Pikachu to exchange crackling sparks. Gentle Grotle also tolerate Pachirisu nesting in their bushes.
+
+### Natural Enemies
+
+Tree-climbing hunters like Glameow and Sneasel stalk Pachirisu along high branches to raid its hidden berry hoards. Swooping Staravia also ambush the small rodent whenever it dashes across open forest clearings.

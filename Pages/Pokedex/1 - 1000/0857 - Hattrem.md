@@ -13,3 +13,13 @@ Hattrem evolves from Hatenna once the sensitive spirit begins actively silencing
 ### Evolutions
 
 When Hattrem's psychic power reaches an overwhelming intensity, it cloaks itself in a towering veil of hair and evolves into Hatterene. It then retreats to deep, silent forests to guard its solitude.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hattrem keeps quiet company with Shiinotic and Gardevoir beneath dimly lit canopies, valuing their composed presence and shared distaste for chaos. Serene Audino and Blissey also pass through its woods unharmed.
+
+### Natural Enemies
+
+Noisy brawlers like Loudred, Morgrem, and Obstagoon immediately provoke Hattrem's hair-braid strikes whenever their shouting shatters the forest hush. Aggressive Toxtricity also trigger fierce psychic reprisals along woodland edges.

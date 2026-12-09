@@ -13,3 +13,13 @@ Milcery is the first stage of its evolutionary line and has no pre-evolutions. F
 ### Evolutions
 
 Milcery evolves into Alcremie when it holds a specialty Sweet—a Strawberry, Love, Berry, Clover, Flower, Star, or Ribbon Sweet—and its Trainer performs a celebratory spinning dance. The time of day, spin direction, and duration of the whirl all blend together to determine the final flavor of Alcremie's whipped cream.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Milcery drifts happily through sunlit meadows alongside Swirlix and Fidough, sharing sweet aromas that draw cheerful pollinators. Gentle Indeedee also look after shy Milcery, shielding them from harsh winds.
+
+### Natural Enemies
+
+Sweet-toothed Skwovet and Munchlax frequently try to lick or swallow Milcery whole, forcing it to scatter in clouds of fragrant cream. Grimy Trubbish and Toxel also spoil the fresh air it needs to stay whipped and buoyant.

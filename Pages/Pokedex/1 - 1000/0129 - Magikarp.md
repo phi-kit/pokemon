@@ -13,3 +13,13 @@ Magikarp is a foundational first-stage fish species with no known pre-evolution.
 ### Evolutions
 
 Against all expectations, a Magikarp that endures relentless hardship and matures—celebrated in ancient folklore as leaping over a towering waterfall—undergoes one of nature's most dramatic transformations, shedding its frail scales to evolve into the ferocious, serpentine Gyarados.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Splashing endlessly in rivers, ponds, and coastal shallows, Magikarp travels in massive, resilient schools alongside Feebas, Goldeen, and Poliwag, relying on sheer numbers to survive in even the murkiest waters. Calm Slowpoke basking along the shore often provide quiet eddies where Magikarp can rest.
+
+### Natural Enemies
+
+Magikarp is the primary prey of countless predators—most notably diving Pidgeotto, Pidgeot, Fearow, and Pelipper that pluck it straight from the surface. Beneath the waves, Golduck, Sharpedo, and Tentacool relentlessly thin its schools day and night.

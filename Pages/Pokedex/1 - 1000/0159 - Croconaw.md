@@ -13,3 +13,13 @@ Croconaw evolves from Totodile as it matures and strengthens its jaws through fr
 ### Evolutions
 
 After gaining further battle experience and physical maturity, Croconaw evolves into Feraligatr. Its limbs thicken with dense muscle, allowing it to sprint across land with surprising bursts of speed despite its massive bulk.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Croconaw hunts along forested riverbanks in loose tolerance of Floatzel and Lombre, flushing schools of Magikarp and Barboach toward the shallows where all can feed. Slowpoke lounging on half-submerged rocks provide convenient lookouts, alerting Croconaw when larger predators stir upstream.
+
+### Natural Enemies
+
+Aggressive Krokorok and Crawdaunt fiercely contest Croconaw's claim to prime mudflats and overhanging roots. Along wooded tributaries, it also locks jaws with Electabuzz and Jolteon that come to the water's edge to hunt stunned fish.

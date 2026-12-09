@@ -13,3 +13,13 @@ Brambleghast evolves from Bramblin after the spectral tumbleweed journeys extens
 ### Evolutions
 
 Brambleghast is the final stage of its evolutionary line and does not evolve further. Opening its dense tangle of twigs to engulf prey, it drains vitality before drifting onward with the desert breeze.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Brambleghast haunts windswept badlands alongside Cacturne and Mandibuzz, patrolling desolate dunes where few living plants survive. It also shares eerie midnight silences with Cofagrigus and Spiritomb amid ruined desert monoliths.
+
+### Natural Enemies
+
+Brambleghast ambushes wandering prey such as Donphan, Tauros, and Mudsdale by unfurling its tangled branches to envelop them and drain their vitality. In turn, it flees from Volcarona, Talonflame, and Pyroar, whose searing flames reduce its dry husk to ash.

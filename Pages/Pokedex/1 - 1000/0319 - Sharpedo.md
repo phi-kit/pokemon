@@ -17,3 +17,13 @@ Sharpedo is the final natural stage of its evolutionary family and does not evol
 ### Alternative Forms
 
 When holding a Sharpedonite and resonating with a Trainer's Key Stone, Sharpedo undergoes Mega Evolution into Mega Sharpedo. Its snout elongates into a wicked, saw-toothed blade lined with protruding spikes, while glowing yellow battle scars trace its hide as its jet propulsion surges to terrifying speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sharpedo is a solitary apex cruiser of the open sea, though swift Remoraid and Finneon occasionally draft in its hydro-dynamic wake to feed on leftover fragments from its high-speed hunts. It maintains a wary, mutual avoidance with sleek Floatzel along coastal drop-offs.
+
+### Natural Enemies
+
+Sharpedo relentlessly stalks pods of Wailmer and Wailord, though the giant whales retaliate in force to drive the oceanic brute away. Along tropical reefs, Bruxish and Dhelmise meet Sharpedo's torpedo charges with psychic pulses and crushing anchors, while Lanturn's blinding flashes disrupt its ambushes.

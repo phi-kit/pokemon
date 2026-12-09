@@ -13,3 +13,13 @@ Skiddo is the first stage of its evolutionary line and has no pre-evolutions. On
 ### Evolutions
 
 As Skiddo grows sturdier from mountain climbs, sunlight, and steady companionship, it evolves into Gogoat. Its sprouting horns lengthen and curve gracefully, enabling it to sense a rider's feelings with remarkable clarity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Skiddo grazes across misty hillsides and village pastures alongside Mareep, Wooloo, and Deerling, basking in sunlight to nourish the leaves sprouting along its back. Its calm temperament also makes it a welcome neighbor to Flabébé and Combee.
+
+### Natural Enemies
+
+Pack predators such as Houndoom, Mightyena, and Lycanroc stalk mountain slopes hoping to separate young Skiddo from the herd. High-flying Braviary and fiery Litleo also scatter grazing bands across rocky pastures.

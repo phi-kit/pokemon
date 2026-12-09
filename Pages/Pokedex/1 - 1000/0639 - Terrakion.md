@@ -13,3 +13,13 @@ Terrakion is a Legendary Pokémon that does not evolve from any other species. L
 ### Evolutions
 
 Terrakion does not evolve into any other Pokémon. Its immense, boulder-crushing might requires no further transformation.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wielding mountain-shattering strength solely to shield the vulnerable, Terrakion stands shoulder to shoulder with its sworn companions Cobalion, Virizion, and young Keldeo. Mountain dwellers like Conkeldurr, Sawsbuck, and Stoutland deeply revere its unwavering courage.
+
+### Natural Enemies
+
+Terrakion charges headlong into battle against relentless destroyers like Kyurem, Hydreigon, and Tyranitar whenever they threaten wild sanctuaries. Destructive tempest spirits such as Tornadus and Thundurus also provoke its earth-splitting fury.

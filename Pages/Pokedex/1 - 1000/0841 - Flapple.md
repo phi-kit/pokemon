@@ -17,3 +17,13 @@ Flapple is a final branched evolution of Applin and does not evolve further. Its
 ### Alternative Forms
 
 Through the Gigantamax phenomenon in Galar, Flapple can become Gigantamax Flapple. Its body swells into a gigantic, dripping apple-shaped citadel overflowing with intensely tart nectar, sharing a remarkably similar silhouette to Gigantamax Appletun.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Flapple flutters through sunlit orchards alongside Butterfree and Ribombee, feeding on tart fruit juices while leaving floral nectar untouched. It also roosts peaceably near Tsareena, whose stern presence keeps ground-dwelling fruit thieves at bay.
+
+### Natural Enemies
+
+Aerial hunters like Corvisquire, Talonflame, and Honchkrow relentlessly pursue Flapple through the treetops, forcing it to spit blinding sour acid in midair to escape. Hungry Greedent also shake branches violently to dislodge resting Flapple.

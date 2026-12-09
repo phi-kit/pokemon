@@ -13,3 +13,13 @@ Sewaddle is the base stage of its evolutionary line and has no pre-evolution. Up
 ### Evolutions
 
 As Sewaddle grows and prepares for metamorphosis, it weaves a dense leafy cloak around its entire body and evolves into Swadloon. Protected from the chill, it enters a quiet, contemplative phase on the forest floor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Chewing leaves into cozy hoods, Sewaddle thrives peacefully alongside Cottonee, Petilil, and Snivy in lush forest canopies. Gentle Pokémon like Deerling and Audino carefully step around its leafy shelters on the woodland floor.
+
+### Natural Enemies
+
+Sewaddle is a prime target for hungry forest birds like Pidove and Unfezant, as well as aggressive bugs like Venipede. Gliding Emolga also raid its leafy branches for tender buds, forcing it to hide motionless beneath broad foliage.

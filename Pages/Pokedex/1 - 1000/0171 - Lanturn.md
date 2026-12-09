@@ -13,3 +13,13 @@ Lanturn evolves from Chinchou through natural maturation and battle experience. 
 ### Evolutions
 
 Lanturn is a fully evolved Pokémon with no further evolutions. Its blinding light can be glimpsed from the ocean surface even when it swims miles below.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Known as the deep-sea star, Lanturn illuminates dark abyssal plains where Relicanth and Horsea shelter from larger ambush hunters. It occasionally travels in loose, glowing shoals with Wailmer and Mantine, lighting the murk for migrating pods.
+
+### Natural Enemies
+
+Lanturn and Lumineon are fierce ecological rivals, competing directly over glowing lures to attract Starmie and other deep-water prey. Massive predators such as Gyarados, Sharpedo, and Dhelmise also converge on its radiant beacon, forcing Lanturn to flash blinding discharges to escape.

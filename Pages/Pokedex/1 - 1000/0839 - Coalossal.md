@@ -17,3 +17,13 @@ Coalossal is fully evolved and does not evolve further. Its furnace-like torso a
 ### Alternative Forms
 
 Exposed to Gigantamax energy in Galar, Coalossal transforms into Gigantamax Coalossal. The coal heap on its back swells into a colossal blazing stove-mountain burning at extreme temperatures, illuminating the sky like a living volcano.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Coalossal shares volcanic calderas and deep coal veins with Torkoal and Gigalith, forming a quiet alliance of heat-forged giants that ward off mountain intruders. Fire-loving Centiskorch also bask in the searing radiant warmth it leaves behind in cavern chambers.
+
+### Natural Enemies
+
+Coalossal clashes fiercely with subterranean titans like Steelix and Excadrill over rich ore deposits, and it is deeply threatened by water-wielding river guardians like Drednaw and Seismitoad. Mountain rivals such as Tyranitar and Duraludon also contest its high rocky ridges.

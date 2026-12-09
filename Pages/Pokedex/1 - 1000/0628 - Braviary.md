@@ -17,3 +17,13 @@ Braviary does not evolve any further. Both its fiery Unovan form and its mystic 
 ### Alternative Forms
 
 In the ancient Hisui region, Braviary manifested as a Psychic/Flying-type regional variant known as Hisuian Braviary. Migrating alone across icy northern expanses, it infuses its eerie battle cries with psychic shockwaves and uses heightened sixth-sense vision to spot prey beneath frozen lakes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Celebrated as a valiant warrior of the skies who fights tirelessly for its friends, Braviary shares deep camaraderie with Stoutland, Sawsbuck, Lucario, and Staraptor. Gentle meadow dwellers like Audino and Swanna feel safe beneath its sweeping patrol.
+
+### Natural Enemies
+
+Braviary is locked in an iconic aerial rivalry with Mandibuzz, clashing furiously over mountain skies to protect weakened wildlife from the scavenger's clutches. It also boldly confronts apex sky threats like Hydreigon, Archeops, and Tornadus.

@@ -13,3 +13,13 @@ Charmander is an initial-stage species with no known pre-evolution. From the mom
 ### Evolutions
 
 Through vigorous combat experience and physical maturation, Charmander's fiery nature intensifies until it evolves into the fiercely competitive Charmeleon. In time, Charmeleon's smoldering power culminates in its transformation into the winged Charizard.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Young Charmander often warm themselves beside rocky vents inhabited by Torkoal and Slugma, benefiting from the steady ambient heat during chilly mountain nights. In volcanic foothills, they sometimes forage near Growlithe, whose keen sense of smell helps both species avoid larger predators.
+
+### Natural Enemies
+
+Rain-heralding Pokémon like Poliwag and Wingull are naturally avoided by Charmander, as a sudden drenching can dangerously weaken its tail flame. Larger alpine hunters such as Pidgeotto, Fearow, and Gligar routinely stalk solitary Charmander along exposed ridges.

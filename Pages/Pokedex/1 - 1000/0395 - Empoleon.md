@@ -13,3 +13,13 @@ Empoleon evolves from Prinplup and represents the final stage of the Piplup line
 ### Evolutions
 
 Empoleon does not evolve any further, standing as the sovereign, fully grown form of its species. Its blade-like flippers and crowned crest mark the height of its aquatic and metallic adaptation.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ruling the freezing northern seas with regal composure, Empoleon shares pack-ice hunting grounds peacefully with Lapras and Dewgong, respecting their gentle migrations. Pods of Walrein often yield the outer floes to Empoleon's blade-edged wings, benefiting from the ice channels it carves.
+
+### Natural Enemies
+
+Relentless challengers such as Infernape and Machamp test Empoleon's pride along rugged coastal cliffs, while towering Electivire threaten it whenever storms drive the emperor inland. Aggressive Gyarados also contest its supremacy over deep-water fishing straits.

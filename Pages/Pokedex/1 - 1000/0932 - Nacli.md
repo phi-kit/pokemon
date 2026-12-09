@@ -13,3 +13,13 @@ Nacli begins its evolutionary line with no known pre-evolutions. Formed deep wit
 ### Evolutions
 
 As Nacli accumulates denser mineral layers and hardens its crystalline core, it evolves into Naclstack, gaining a four-legged, rock-salt frame. Over time, further crystallization and immense geological compression cause Naclstack to evolve into Garganacl.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nacli tumbles through dry canyons and coastal salt flats alongside Roggenrola and Geodude, leaving behind fine trails of mineral salt that grazing Gogoat and Mudbray eagerly lick. Its peaceful disposition also makes it welcome around Torkoal resting near warm rock seams.
+
+### Natural Enemies
+
+Nacli must constantly evade Machop and Timburr, which pry loose chunks of its mineral body for strength training or seasoning. Near damp caves and riverbanks, it also flees from Buizel and Shellos, whose splashing water rapidly dissolves its salty crust.

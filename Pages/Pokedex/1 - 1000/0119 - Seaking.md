@@ -13,3 +13,13 @@ Seaking evolves from Goldeen once it grows strong enough to swim straight up roa
 ### Evolutions
 
 Seaking is the final stage of its evolutionary line and has no further evolutions. Mature individuals patrol clear mountain streams with striking crimson-and-black scales.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Leaping boldly up roaring waterfalls each autumn, Seaking shares brisk mountain rivers with Floatzel, Wartortle, and Basculin, carving out pebble nests along cold gravel shoals. Its fierce guarding of spawning bends inadvertently shields smaller Poliwag and Barboach downstream.
+
+### Natural Enemies
+
+Seaking fiercely rams invasive aquatic rivals such as Gyarados, Poliwrath, and Golduck that attempt to raid its spawning rapids. Swooping raptors like Braviary and Pidgeot, along with shoreline Electabuzz, routinely hunt Seaking during its upstream migrations.

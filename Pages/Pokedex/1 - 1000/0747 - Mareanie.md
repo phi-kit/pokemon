@@ -13,3 +13,13 @@ Mareanie is the earliest stage of its evolutionary line and has no pre-evolution
 ### Evolutions
 
 As Mareanie grows and its toxic secretions thicken, it evolves into Toxapex. Its expanded body forms a fortress-like dome of twelve spiked legs to shield it from chilly deep-sea currents.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mareanie drifts along coral floors beside hardy bottom-dwellers like Pyukumuku and Shellder, rarely bothering armored neighbors that lack the delicate branches it craves. It also tolerates shadowy reef scavengers such as Skrelp and Tentacool that share the same rocky overhangs.
+
+### Natural Enemies
+
+Mareanie is notorious for preying greedily on Corsola, snapping off and devouring the coral branches growing from its victim's head. In turn, Mareanie is hunted mercilessly by Bruxish, whose powerful jaws and tough hide shrug off its venomous spines.

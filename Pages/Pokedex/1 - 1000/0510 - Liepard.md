@@ -13,3 +13,13 @@ Liepard evolves from Purrloin once the mischievous feline matures into a poised 
 ### Evolutions
 
 Liepard does not evolve into any other Pokémon. Its velvet coat and razor-sharp reflexes represent the full flowering of its line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Solitary and graceful, Liepard rarely forms close bonds, though it occasionally shares shadowed forest borders with Zoroark and Scolipede under an unspoken truce of mutual avoidance. Scavengers like Mandibuzz sometimes trail behind it from afar, hoping to claim scraps from its swift hunts.
+
+### Natural Enemies
+
+Liepard maintains a bitter, relentless territorial rivalry with Thievul over prime hunting grounds, clashing whenever their nocturnal patrols intersect. It is also fiercely opposed by Stoutland and Watchog, which tirelessly guard woodland clearings against its silent raids.

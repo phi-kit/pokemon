@@ -13,3 +13,13 @@ Tapu Bulu has no pre-evolutions. Known as the guardian deity of Ula'ula Island, 
 ### Evolutions
 
 Tapu Bulu does not evolve. Though slow to anger and fond of tranquil groves, it strikes with seismic fury when its sacred ruins are disturbed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tapu Bulu, the stalwart guardian of Ula'ula Island, works in quiet tandem with Tapu Koko, Tapu Lele, and Tapu Fini to preserve Alola's natural balance. Forest elders like Trevenant, Shaymin, and Tropius thrive in the sudden bursts of lush vegetation that sprout from its ringing footsteps.
+
+### Natural Enemies
+
+Tapu Bulu uproots entire trees to batter back invading Ultra Beasts like Celesteela, Guzzlord, and Kartana whenever they despoil the wilderness. It also harbors deep hostility toward Necrozma and reckless fire-starters like Salazzle or Houndoom that scorch sacred groves.

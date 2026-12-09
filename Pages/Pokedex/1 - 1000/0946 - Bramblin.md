@@ -13,3 +13,13 @@ Bramblin has no known pre-evolutions, born when a wandering soul unable to pass 
 ### Evolutions
 
 When Bramblin travels across great stretches of open ground rolling side by side with a steadfast companion, its restless spirit gathers mass and evolves into Brambleghast. Its tangled branches thicken into a sprawling, eerie thicket.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swept along arid Paldean canyons by shifting desert winds, Bramblin drifts loosely beside Cacnea and Sandshrew, rarely lingering long enough to compete for scarce shelter. Its restless, wandering spirit also draws quiet sympathy from Phantump and Duskull drifting through dry gullies.
+
+### Natural Enemies
+
+Bramblin dreads sudden gusts that hurl it into the jaws of hungry Sandile, Silicobra, and Salandit waiting along canyon floors. It also steers clear of Pyroar and Carkol, whose dry sparks can ignite its brittle, tangled twigs in an instant.

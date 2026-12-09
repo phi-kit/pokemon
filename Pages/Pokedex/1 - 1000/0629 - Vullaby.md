@@ -13,3 +13,13 @@ Vullaby is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 Once Vullaby's wings grow broad enough to ride desert thermals, it evolves into Mandibuzz. Circling high above arid canyons, it adorns itself with carefully chosen bones to build its nest and attract mates.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Still unable to fly far, Vullaby scavenges cautiously behind desert predators like Sandile, Krokorok, and Houndour, collecting discarded bones to shield its fragile hindquarters. Tough badland misfits like Scraggy occasionally tolerate its presence near rocky dens.
+
+### Natural Enemies
+
+Vullaby clashes bitterly with Rufflet whenever their cliffside ranges overlap, resenting the eaglet's brash aggression. Protective desert Pokémon like Maractus, Cubone, and Herdier also fiercely drive it away from their burrows and young.

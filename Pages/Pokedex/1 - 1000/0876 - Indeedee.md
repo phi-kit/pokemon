@@ -17,3 +17,13 @@ Indeedee does not evolve into any other Pokémon. Its empathetic instincts and p
 ### Alternative Forms
 
 Indeedee exhibits distinct male and female forms that differ in appearance, disposition, and battle style. Male Indeedee have upward-curving horns, a proud and composed bearing, and specialize in offensive psychic power while serving as diligent valets; female Indeedee have downward-curving horns, a warm nurturing nature, and excel at protective, supportive techniques while caring for allies and young.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Indeedee flourishes beside compassionate, nurturing companions like Chansey, Audino, and Alcremie, feeding on the warm gratitude that circulates through their peaceful gatherings. Calm Hattrem and Sylveon also welcome its attentive presence.
+
+### Natural Enemies
+
+Spiteful emotion-feeders like Impidimp, Morgrem, and Grimmsnarl are Indeedee's natural opposites, sowing distress that weakens it. Mischievous Gengar and Thievul also raid the quiet clearings it tends.

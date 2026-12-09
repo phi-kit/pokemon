@@ -13,3 +13,13 @@ Joltik is the first stage of its evolutionary family and has no pre-evolution. T
 ### Evolutions
 
 Once Joltik absorbs ample electrical nourishment and matures, it evolves into Galvantula. Now fully capable of generating its own voltage, it weaves electrified silk webs to ensnare flying prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Unable to generate its own electricity, Joltik forms a quirky, harmless symbiosis with furry, static-rich Pokémon like Yamper, Boltund, Stoutland, and Zebstrika, clinging to their coats to sip stray sparks. In Chargestone Cave, it also shares mineral walls with Klink and Tynamo.
+
+### Natural Enemies
+
+Joltik is relentlessly hunted by sharp-beaked birds like Pidove and Tranquill whenever it leaves its electrified webs. Underground tunnelers like Drilbur and territorial Venipede also crush its delicate silken nests.

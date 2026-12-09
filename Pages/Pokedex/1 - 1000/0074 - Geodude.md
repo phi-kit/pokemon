@@ -17,3 +17,13 @@ Through years of rocky wear and battle maturation, Geodude grows legs and an ext
 ### Alternative Forms
 
 In the Alola region, Geodude adapted into the Rock- and Electric-type Alolan Geodude. Its body is composed of magnetized stone coated in iron-sand eyebrows that discharge sharp jolts of electricity whenever it is stepped on or bumped.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Blending effortlessly into mountain scree, Geodude shares rocky hillsides with Roggenrola, Machop, and Zubat, tumbling down slopes together during dry-season rockfalls. Its mineral-rich resting ledges are also peacefully shared with Sandshrew and Onix.
+
+### Natural Enemies
+
+Because Geodude often looks like an ordinary boulder, territorial Rhyhorn and Donphan frequently ram it aside without hesitation. Water-wielding canyon dwellers like Poliwhirl and Golduck, along with grass-rooted Bellsprout, easily erode its rocky hide.

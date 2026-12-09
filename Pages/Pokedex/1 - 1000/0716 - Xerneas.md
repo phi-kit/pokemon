@@ -17,3 +17,13 @@ Xerneas does not evolve into any other Pokémon. Its boundless vital aura is alr
 ### Alternative Forms
 
 Xerneas shifts between two distinct states known as Neutral Mode and Active Mode. While resting or wandering peacefully in Neutral Mode, its towering antlers glow a calm, muted blue. The moment it enters battle or channels its life-giving power, it enters Active Mode, causing the crystalline segments of its horns to blaze in seven brilliant rainbow hues.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+As the radiant embodiment of eternal life, Xerneas awakens dormant forests in deep harmony with Shaymin, Celebi, and Virizion, spreading lush vitality across scarred lands. Florges and Trevenant flourish in its wake, while Zygarde quietly monitors the thriving balance it restores.
+
+### Natural Enemies
+
+Xerneas stands in eternal opposition to Yveltal, whose life-draining wings undo everything the Life Pokémon nurtures. World-devouring anomalies such as Eternatus, Guzzlord, and Necrozma also provoke its dazzling, protective wrath.

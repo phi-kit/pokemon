@@ -13,3 +13,13 @@ Swoobat evolves from Woobat through unwavering friendship and mutual devotion. I
 ### Evolutions
 
 Swoobat does not evolve into any other Pokémon. Its heightened psychic resonance and mastery of sound waves represent its fully realized form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Emitting joyous ultrasonic waves that lift the spirits of nearby creatures, Swoobat is warmly welcomed by Clefable, Audino, and Boldore throughout echoing mountain caves. Even skittish Musharna occasionally drift near cavern entrances to bask in its uplifting resonance.
+
+### Natural Enemies
+
+Swoobat's acoustic courtship displays are rudely shattered by aggressive subterranean rivals like Excadrill and Druddigon. Territorial cave predators such as Crobat and Galvantula also compete fiercely with it for prime roosting vaults.

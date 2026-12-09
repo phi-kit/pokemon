@@ -13,3 +13,13 @@ Brute Bonnet has no known pre-evolutions. An enigmatic ancient Paradox Pokémon 
 ### Evolutions
 
 Brute Bonnet is not known to evolve into any other Pokémon. Combining the traits of a dinosaur-like predator with spore-bearing caps, it stands as a solitary temporal anomaly.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Lumbering through the shadowed mossy hollows of Area Zero, Brute Bonnet shares damp ancient clearings with Great Tusk and Slither Wing, scattering thick prehistoric spores that mark their mutual territory. It also rests peacefully beside glowing Glimmora near the crater's floor.
+
+### Natural Enemies
+
+Brute Bonnet lashes out brutally at mechanized rivals such as Iron Hands, Iron Moth, and Iron Thorns that trample its ancient fungal groves. It also overwhelms curious explorers like Corviknight and Volcarona with blinding bursts of toxic spores.

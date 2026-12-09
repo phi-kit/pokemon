@@ -13,3 +13,13 @@ Overqwil evolves from Hisuian Qwilfish once the spiked sea dweller masters its t
 ### Evolutions
 
 Overqwil is fully evolved and does not evolve further. Its savage temperament and lance-like venom quills represent the ultimate form of Hisui's Qwilfish line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Overqwil lurks among venomous reefs and murky seabeds alongside Toxapex, Tentacruel, and Dragalge, forming a hazardous toxic ecosystem that few outsiders dare penetrate. Grimy Alolan Muk also drift through its polluted inlets without friction.
+
+### Natural Enemies
+
+Known as the Sea Fiend, Overqwil clashes violently with swift river-and-sea titans like Basculegion and Gyarados. Mud-dwelling Gastrodon and Whiscash also shrug off its poisonous spikes and drive it away from coastal shallows.

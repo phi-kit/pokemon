@@ -13,3 +13,13 @@ Munkidori has no known pre-evolutions. Originally a clumsy, dull-witted creature
 ### Evolutions
 
 Munkidori is a Legendary Pokémon and does not evolve further. Keeping a safe distance from physical brawls, it orchestrates dizzying telekinetic barrages fueled by the toxins stimulating its mind.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Empowered with keen psychic cunning by Pecharunt's Binding Mochi, Munkidori schemes continuously alongside Okidogi and Fezandipiti, plotting ambushes from safe high vantage points. Its toxic chain keeps it fiercely devoted to Pecharunt's selfish ambitions.
+
+### Natural Enemies
+
+Munkidori harbors a venomous grudge against Ogerpon, relentlessly hurling psychic insults and toxic blasts from afar whenever she confronts the trio. It also torments peaceful Kitakami residents like Politoed, Yanmega, and Noctowl.

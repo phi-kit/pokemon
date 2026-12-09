@@ -17,3 +17,13 @@ Oinkologne is the final stage of its evolutionary line and does not evolve furth
 ### Alternative Forms
 
 Oinkologne exhibits pronounced sexual dimorphism between its Male and Female forms. The Male form bears a dark, glossy coat with bold markings and exudes a captivating, musky perfume to assert dominance and charm companions. The Female form has a softer brown hide, emits a delicate floral fragrance that soothes those nearby, and is noticeably nimbler and more watchful.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Oinkologne commands respect across lush berry groves, where Combee and Flabébé are drawn to the rich, floral perfume wafting from its glossy coat. It also shares tranquil meadows with Arboliva and Gogoat, whose thriving flora supplies the aromatic herbs that sustain its scent.
+
+### Natural Enemies
+
+Oinkologne aggressively charges Mightyena and Houndoom that attempt to raid its territory, using its dense muscular bulk to shield weaker meadow dwellers. It also clashes with Ursaring and Pangoro over prime truffle beds deep within forested valleys.

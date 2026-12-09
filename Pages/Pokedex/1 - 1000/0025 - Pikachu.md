@@ -17,3 +17,13 @@ When exposed to the radiant energy of a Thunder Stone, Pikachu evolves into Raic
 ### Alternative Forms
 
 Certain rare Pikachu in Galar can tap into Gigantamax energy to become Gigantamax Pikachu, swelling in stature while storing immense electrical power in its elongated, glowing tail. Additionally, unusually talented individuals such as Cosplay Pikachu and Partner Pikachu have been observed wearing distinctive outfits or exhibiting heightened agility and unique techniques.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Social and observant, Pikachu often forages for roasted berries alongside Pachirisu, Emolga, and Togedemaru, sharing small static charges to revive tired companions. Gentle forest dwellers like Butterfree and Eevee also welcome Pikachu into sunlit clearings for the lively vigilance it brings.
+
+### Natural Enemies
+
+Pikachu must constantly watch the skies for Pidgeotto, Fearow, and Murkrow, which try to snatch solitary individuals before they can discharge electricity. Ground-dwelling predators like Ekans, Arbok, and Sandslash—insulated against electrical shocks—are among its most dangerous natural foes.

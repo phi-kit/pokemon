@@ -13,3 +13,13 @@ Fraxure evolves from Axew once its jaws and tusks harden into formidable cutting
 ### Evolutions
 
 After tempering its strength and surviving countless battles, Fraxure evolves into Haxorus. Clad in gleaming golden scales, it develops colossal, axe-like tusks capable of cleaving thick steel beams without dulling.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Proud of tusks that never regrow once broken, Fraxure shares quiet respect with disciplined river and mountain trainees like Dewott, Mienfoo, and Gurdurr. It occasionally tolerates calm cave neighbors like Boldore that stay clear of its sharpening stones.
+
+### Natural Enemies
+
+Fraxure wages fierce, relentless territorial battles against Bisharp and packs of Pawniard over smooth river boulders used to hone their respective tusks and blades. Aggressive mountain rivals like Druddigon and Krokorok also frequently provoke its wrath.

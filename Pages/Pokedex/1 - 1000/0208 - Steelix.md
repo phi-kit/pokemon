@@ -17,3 +17,13 @@ Steelix does not undergo any further permanent evolution. Its colossal steel jaw
 ### Alternative Forms
 
 When holding a Steelixite and resonating with a Trainer's Key Stone, Steelix can temporarily undergo Mega Evolution into Mega Steelix. Immense energy crystallizes parts of its iron frame into shimmering hexagonal gems while metallic debris orbits its neck in a powerful magnetic ring.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tunneling miles beneath the crust, Steelix carves vast subterranean highways that Excadrill, Dugtrio, and Carbink later inhabit to forage for exposed ore. Slow-moving Coalossal and Gigalith occasionally share its deep geothermal caverns, feeding on the rich minerals it unearths.
+
+### Natural Enemies
+
+Steelix wages earth-shattering territorial battles against Aggron, Tyranitar, and Rhydon whenever their subterranean mining veins intersect. Near volcanic vents, Magmortar and Camerupt also challenge its dominance over superheated iron deposits.

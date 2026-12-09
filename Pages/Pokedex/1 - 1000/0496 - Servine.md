@@ -13,3 +13,13 @@ Servine evolves from Snivy once the young Grass Snake Pokémon has honed its spe
 ### Evolutions
 
 With further growth and mastery over solar energy and aristocratic bearing, Servine evolves into Serperior. During this final metamorphosis, its limbs recede almost entirely as its body elongates into a regal, commanding serpent.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding effortlessly through dense foliage, Servine often shares shaded forest canopies with Leavanny and Sawsbuck, benefiting from the calm, balanced woodlands they maintain. It occasionally exchanges wary nods with Cottonee drifting through the sunlit boughs above its territory.
+
+### Natural Enemies
+
+Aggressive aerial hunters like Tranquill and Mandibuzz force Servine to stay low among the shadows to avoid being spotted from above. It also despises messy intruders like Trubbish and Whirlipede, whose grime and venom tarnish the pristine leaves it takes pride in.

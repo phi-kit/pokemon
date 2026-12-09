@@ -13,3 +13,13 @@ Phione is a Mythical Pokémon with no pre-evolution. Uniquely among Mythical spe
 ### Evolutions
 
 Despite its direct lineage from Manaphy, Phione never evolves into Manaphy or any other Pokémon. Though it shares an uncanny affinity for open oceans and always returns to its birthplace, its biological development remains permanently distinct.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Inflating the buoyant sac on its head to drift in shimmering pods across warm ocean currents, Phione travels peacefully alongside gentle Lapras, colorful Finneon, and reef-building Corsola.
+
+### Natural Enemies
+
+Predatory Sharpedo and stinging Tentacruel stalk Phione's drifting groups in open waters, while tempestuous deep-sea currents stirred by Kyogre threaten to scatter them far from their native seas.

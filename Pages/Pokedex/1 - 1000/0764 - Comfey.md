@@ -13,3 +13,13 @@ Comfey has no pre-evolutions and emerges already trailing its flexible, flower-g
 ### Evolutions
 
 Comfey does not evolve into another species. Its floral rings never wither while attached to its vine, making it a cherished healer in clinics and tropical gardens alike.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Comfey drifts across flower-strewn glades alongside Cutiefly, Ribombee, and Flabébé, weaving fragrant blossoms onto its vine to soothe stressed or wounded neighbors. Forest dwellers like Bounsweet, Rockruff, and Stufful readily accept its calming presence, knowing its floral aroma eases pain.
+
+### Natural Enemies
+
+Comfey avoids aggressive fire and poison species such as Salandit, Salazzle, and Ariados, whose scorching flames and toxins wilt the delicate flowers attached to its vine. Boisterous berry thieves like Trumbeak and Yungoos also scatter its favorite blooms when rummaging through clearings.

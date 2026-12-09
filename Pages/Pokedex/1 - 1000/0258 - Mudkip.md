@@ -13,3 +13,13 @@ Mudkip is the first stage of its evolutionary line and does not evolve from any 
 ### Evolutions
 
 As Mudkip grows stronger in muddy riverbanks and coastal marshes, it evolves into Marshtomp, gaining the Ground type and sturdy hind legs for bipedal movement. Continued maturation eventually leads Marshtomp to evolve into the towering Swampert.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mudkip thrives in tranquil marshes alongside Lotad and Wooper, using the sensitive fin on its head to detect ripples and warn its neighbors of approaching danger. When burrowing into cool riverbed silt to sleep, it often rests near peaceful Barboach that share the same muddy banks.
+
+### Natural Enemies
+
+Hungry Wingull and Pelipper patrol shallow estuaries to scoop up unwary Mudkip venturing into open water. Along the reedy shore, lurking Carvanha and Corphish snap at the small amphibian whenever it swims too far from the safety of the mudflats.

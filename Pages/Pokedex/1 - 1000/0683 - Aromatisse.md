@@ -13,3 +13,13 @@ Aromatisse evolves from Spritzee when the Perfume Pokémon is traded while carry
 ### Evolutions
 
 Aromatisse is the final stage of its evolutionary line and does not evolve further. It can weave everything from soothing floral notes to overwhelming odors that disorient rivals in battle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Aromatisse fills misty gardens and twilight salons with intoxicating scents that harmonize with the blooms of Florges, Lilligant, and Roserade. It also shares sweet-scented foraging grounds with Slurpuff and Alcremie without competition.
+
+### Natural Enemies
+
+Foul-smelling rivals such as Skuntank, Weezing, and Garbodor wage constant olfactory warfare against Aromatisse, turning tranquil clearings acrid. Venomous Salazzle and steel-plated Scizor also pose grave hazards to its buoyant, feathered frame.

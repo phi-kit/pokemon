@@ -13,3 +13,13 @@ Weedle is a first-stage larval Pokémon with no known pre-evolution. It begins l
 ### Evolutions
 
 Once Weedle has consumed enough forest leaves to fuel metamorphosis, it spins a protective casing around itself and evolves into Kakuna. Shortly afterward, the pupa matures into the swift, aggressive Beedrill.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Weedle grazes in the deep leaf litter alongside Caterpie and Wurmple, relying on its venomous head stinger to discourage shared predators from disturbing their feeding patch. It is often tolerated near the roots of Oddish and Shroomish, where damp foliage stays abundant.
+
+### Natural Enemies
+
+Sharp-eyed avian hunters like Pidgey, Spearow, and Starly deftly snatch Weedle from behind to avoid its barbed horn. Forest mammals such as Rattata, Zigzagoon, and Meowth also prey on solitary Weedle wandering away from dense brambles.

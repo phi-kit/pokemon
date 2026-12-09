@@ -17,3 +17,13 @@ Oricorio does not evolve into another species. Rather than undergoing traditiona
 ### Alternative Forms
 
 Oricorio shifts among four distinct styles depending on the island nectar it sips. Red Nectar transforms it into the fiery Baile Style, Yellow Nectar into the electric Pom-Pom Style, Pink Nectar into the psychic Pa'u Style, and Purple Nectar into the ghostly Sensu Style.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Oricorio flits gracefully through flower meadows alongside gentle nectar-drinkers like Cutiefly, Ribombee, and Comfey, its rhythmic dances stirring pollen across the island blooms. Its varied regional forms also mingle comfortably with Butterfree and Beautifly in vibrant sunlit gardens.
+
+### Natural Enemies
+
+Oricorio's bright plumage and constant dancing attract keen-eyed predators such as Salandit, Talonflame, and Sneasel, forcing it to dart rapidly between dense hedges. Territorial meadow grazers like Tauros and Bouffalant also scatter its feeding grounds when stampeding through flowerbeds.

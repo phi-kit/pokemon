@@ -13,3 +13,13 @@ Rockruff is the base stage of its evolutionary line and has no pre-evolutions. P
 ### Evolutions
 
 As Rockruff matures and its wild instincts awaken, it leaves to howl beneath the sky and evolves into Lycanroc. Sunlight shapes it into Midday Form, moonlight into Midnight Form, while rare Rockruff with an unshakable Own Tempo spirit bathed in twilight rays become Dusk Form.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rockruff bonds naturally with sociable plains and foothill dwellers such as Growlithe, Yamper, and Mudbray, greeting trusted neighbors by rubbing the sharp stones on its collar against them. It also learns tracking instincts while roaming near watchful herd guardians like Stoutland.
+
+### Natural Enemies
+
+As Rockruff grows bolder with age, it frequently tangles with territorial scrappers like Yungoos, Houndour, and Salandit over rocky dens and prey trails. Overhead raptors such as Braviary and Mandibuzz also target solitary pups that wander too far from their pack's rocky ridge.

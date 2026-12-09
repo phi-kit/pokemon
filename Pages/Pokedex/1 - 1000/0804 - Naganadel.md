@@ -13,3 +13,13 @@ Naganadel evolves from Poipole once the mischievous Ultra Beast awakens the anci
 ### Evolutions
 
 Naganadel is the final stage of its evolutionary line and does not evolve further. Its twin wing-like membranes propel it at blinding speed as it fires searing poison needles from its stinger.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Naganadel soars gracefully across Ultra Megalopolis, maintaining a quiet, ancient reverence for luminous beings like Volcarona and Diancie that recall the lost light of its home world. It also glides peacefully beside swift aerial allies such as Noivern and Dragapult in high-altitude skies.
+
+### Natural Enemies
+
+Fiercely protective of its hive, Naganadel unleashes adhesive, glowing venom against intruders like Tapu Koko, Tapu Fini, and Silvally whenever wormholes open near its territory. It also harbors deep, sorrowful conflict with Necrozma, whose dark transformation dimmed its ancestral skies.

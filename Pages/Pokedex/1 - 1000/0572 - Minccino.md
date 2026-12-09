@@ -13,3 +13,13 @@ Minccino is the base stage of its evolutionary line and has no pre-evolution. Me
 ### Evolutions
 
 Minccino evolves into Cinccino when exposed to the radiant luster of a Shiny Stone. The gem's brilliance stimulates specialized glands that coat its silken white fur in a sleek, dust-repelling oil.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Obsessed with sweeping away every speck of dust, Minccino makes fast friends with neat, gentle neighbors like Audino, Pidove, and Lillipup. It happily grooms the soft coats of Deerling and Cottonee in sunlit forest glades.
+
+### Natural Enemies
+
+Minccino cannot abide filthy or chaotic intruders, furiously chasing off Trubbish, Grimer, and muddy Tympole with its fluffy tail. Sly thieves like Purrloin and mischievous Whimsicott also drive it to distraction by scattering mess across its tidy den.

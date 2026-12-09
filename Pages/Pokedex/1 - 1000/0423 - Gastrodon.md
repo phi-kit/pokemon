@@ -17,3 +17,13 @@ Gastrodon does not evolve further, representing the fully grown stage of its evo
 ### Alternative Forms
 
 Like Shellos, Gastrodon appears in two regional forms divided by Mt. Coronet: the brown-and-pink West Sea form and the blue-and-green East Sea form. Each form retains the distinct markings and crest shape inherited from its juvenile habitat.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding slowly across muddy estuaries and shallow bays, Gastrodon shares peaceful coastal waters with Quagsire and Lapras. Nesting Pelipper often wade near its kelp beds, snapping up small crustaceans flushed out by Gastrodon's slow grazing.
+
+### Natural Enemies
+
+Aggressive pincer-bearing predators like Kingler and Crawdaunt frequently nip at Gastrodon's soft, shell-less body, though its sticky purple mucus usually forces them to retreat. Roaming Sharpedo also drive it back into muddy shallows whenever it ventures too far offshore.

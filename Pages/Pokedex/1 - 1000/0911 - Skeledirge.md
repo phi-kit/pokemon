@@ -13,3 +13,13 @@ Skeledirge descends from Fuecoco and Crocalor, carrying forward the gentle warmt
 ### Evolutions
 
 Skeledirge is the final evolutionary stage of its line and does not evolve further. Its soaring songs and blistering flames represent the full realization of its fiery lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Skeledirge's solemn, soul-soothing ballads draw Chandelure and Marowak to gather quietly around its resting sites, where its gentle flame-bird brings peace to restless spirits. It also shares ancient stone ruins with Volcarona and Coalossal, maintaining a calm balance of warmth across the highlands.
+
+### Natural Enemies
+
+Skeledirge confronts aggressive predators such as Krookodile and Tyranitar when their rampages disturb the serene territories where it sings. It also clashes with Houndoom and Gengar, whose malicious haunting disrupts the restorative harmony of its blazing melodies.

@@ -13,3 +13,13 @@ Remoraid is a base-stage Pokémon with no pre-evolution. Using its dorsal fin as
 ### Evolutions
 
 Through natural maturation and battle experience, Remoraid undergoes one of the most dramatic anatomical transformations among Pokémon, evolving into Octillery. Shedding its fish-like form, it develops suction-cupped tentacles and a cannon-like mouth that blasts pressurized ink and water.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Remoraid maintains one of the ocean's most iconic symbiotic bonds with Mantine, clinging firmly beneath its broad fins to feed on drifting scraps while gaining safety from open-water hunters. In calmer lagoons, it also swims alongside Finneon and Chinchou, sharing shelter among swaying kelp.
+
+### Natural Enemies
+
+When separated from Mantine's protection, Remoraid is swiftly targeted by Pelipper, Wingull, and Sharpedo patrolling sunlit swells. Its pressurized water jets help it knock down hovering Yanma and Masquerain, though larger predators like Gyarados remain a constant threat.

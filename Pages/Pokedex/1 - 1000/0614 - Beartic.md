@@ -13,3 +13,13 @@ Beartic evolves from Cubchoo once the bear cub grows strong enough to freeze its
 ### Evolutions
 
 Beartic does not evolve any further. Its frost-forged weaponry and commanding winter presence complete its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Freezing its own breath into razor-sharp ice fangs and claws, Beartic shares vast frozen seas calmly with Lapras and Walrein when fish are plentiful. Solitary winter spirits like Cryogonal occasionally drift near its icy hunting ridges without conflict.
+
+### Natural Enemies
+
+Beartic clashes fiercely with Stoutland when the loyal rescue hound intervenes to protect stranded mountain wildlife from its hunts. It also battles rival northern titans like Abomasnow, Mamoswine, and Ursaring, and fiercely avoids fiery Darmanitan and Volcarona.

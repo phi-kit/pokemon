@@ -13,3 +13,13 @@ Floragato evolves from Sprigatito after the young grass cat develops stronger hi
 ### Evolutions
 
 Through continued discipline, theatrical flair, and deepened mastery of its pollen-filled flower bombs, Floragato evolves into Meowscarada. In that final stage, its vine-whipping dexterity blossoms into seamless illusions and floating floral trickery.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Floragato travels woodland edges in loose understanding with Breloom and Roselia, trading alerts whenever larger predators approach dense thickets. Its nimble acrobatics and vine-whipping skill also draw curious admiration from Aipom, which occasionally share high canopy perches with it.
+
+### Natural Enemies
+
+Proud and quick to retaliate when slighted, Floragato clashes regularly with Scyther and Shiftry over prime forest hunting lanes. It also avoids Talonflame and Pyroar, whose scorching ambushes can easily singe the hardened bud tied to its vine.

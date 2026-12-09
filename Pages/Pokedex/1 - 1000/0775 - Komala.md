@@ -13,3 +13,13 @@ Komala has no pre-evolutions and enters the world already fast asleep. From the 
 ### Evolutions
 
 Komala does not evolve into another species. Even while eating, traveling, or battling, it remains locked in a tranquil slumber, its expressions shifting gently with its dreams.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Komala slumbers peacefully in high eucalyptus canopies alongside tranquil forest companions like Oranguru, Slakoth, and Tropius, never once waking to disturb its neighbors. Gentle pollinators such as Comfey and Cutiefly often rest near its cradling log, comforted by its steady breathing.
+
+### Natural Enemies
+
+Because Komala appears perpetually asleep, opportunistic predators like Toucannon, Salandit, and Ariados occasionally creep along its branch expecting an easy meal—only to be swatted away by its surprisingly forceful sleep-swings. Territorial climbers such as Weavile and Passimian also jostle its roosting trees.

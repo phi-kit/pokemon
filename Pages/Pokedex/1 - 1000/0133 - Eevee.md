@@ -17,3 +17,13 @@ Eevee holds the widest branching evolution tree of any known Pokémon, with eigh
 ### Alternative Forms
 
 In Galar, Eevee bearing the Gigantamax factor can become Gigantamax Eevee, its neck ruff expanding into an irresistibly plush, cloud-like collar whose soothing scent enraptures foes. Rare Partner Eevee have also been documented exhibiting extraordinary adaptability and specialized elemental techniques without evolving.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Adaptable and curious, Eevee forages across sunlit meadows and forest edges alongside Pikachu, Vulpix, and Growlithe, sharing berry thickets and playful chases. Gentle woodland neighbors such as Chansey, Butterfree, and Deerling often welcome Eevee into their peaceful clearings.
+
+### Natural Enemies
+
+Small and energetic, Eevee must stay alert for swooping predators like Pidgeotto, Fearow, and Murkrow scanning open pastures. Cunning ground hunters such as Meowth, Ekans, and Houndour also stalk solitary Eevee venturing too far from sheltered dens.

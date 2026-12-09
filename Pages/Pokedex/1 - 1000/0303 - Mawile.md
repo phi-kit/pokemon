@@ -17,3 +17,13 @@ Mawile does not evolve further through natural growth or items. Despite its smal
 ### Alternative Forms
 
 By holding a Mawilite and synchronizing with a Trainer's Key Stone, Mawile can Mega Evolve into Mega Mawile. Surging energy splits its rear appendage into two colossal, independently snapping jaws that thrash fiercely with terrifying ferocity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mawile shares shadowed cave mouths and rugged ravines with quiet Aron and Clefairy, rarely bothering neighbors that see through its coy demeanor and keep a respectful distance. In dim mountain tunnels, it sometimes crosses paths peacefully with Bronzor, both drawn to mineral-rich vaults.
+
+### Natural Enemies
+
+Mawile and Sableye share an intense subterranean rivalry, frequently clashing over prime ambush ledges where unwary cavern wanderers pass. Deceived foragers like Spinda and Zigzagoon quickly learn to flee Mawile's deceptively gentle gaze before its massive rear jaws snap shut.

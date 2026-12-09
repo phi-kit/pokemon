@@ -13,3 +13,13 @@ Boltund evolves from Yamper once the lively pup develops the internal electrical
 ### Evolutions
 
 Boltund is the final stage of its evolutionary line and does not evolve further. Its ability to run nonstop for days on end marks the pinnacle of its athletic line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Boltund forms an unbreakable protective partnership with Dubwool and Stoutland, patrolling vast upland ranges at blinding speed to keep herds secure. It also runs in friendly tandem with Cinderace and Manectric across open moorland.
+
+### Natural Enemies
+
+Thievul is Boltund's sworn natural enemy, triggering relentless high-speed pursuits across fields and ravines the moment its scent is caught. Territorial brawlers like Obstagoon and Mightyena also clash fiercely with Boltund over woodland edges.

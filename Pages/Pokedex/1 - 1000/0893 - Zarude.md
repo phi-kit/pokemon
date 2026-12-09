@@ -17,3 +17,13 @@ Zarude does not evolve into any other Pokémon. Its vine-sprouting limbs and for
 ### Alternative Forms
 
 A rare individual known as Dada Zarude is recognized by the pink cloth cape wrapped around its neck, bearing a distinctive symbol linked to Celebi. Though identical in combat capability to other Zarude, this individual left its pack to raise a human child in the Forest of Okoya, cherishing the scarf as a keepsake of its bond.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Deep within dense jungles, Zarude shares the towering canopy with fellow primate and woodland guardians like Rillaboom, Oranguru, and Passimian, respecting their established territories. It also shows rare, quiet reverence toward Celebi whenever the forest spirit drifts through its trees.
+
+### Natural Enemies
+
+Armored insectoid predators like Scizor, Pinsir, and Heracross fiercely contest Zarude's jungle groves, slicing through its grasping vines. Fiery trespassers like Centiskorch and Salazzle also trigger immediate, coordinated pack assaults.

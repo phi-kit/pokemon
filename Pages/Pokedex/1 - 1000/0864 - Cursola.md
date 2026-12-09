@@ -13,3 +13,13 @@ Cursola evolves from Galarian Corsola once the sorrowful, bleached coral overflo
 ### Evolutions
 
 Cursola is the final evolution of Galarian Corsola and does not evolve further. Its translucent, ectoplasmic branches drift freely in the air, embodying the full awakening of its ghostly power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cursola drifts silently across bleached, sunken reefs alongside fellow oceanic specters like Dhelmise and Jellicent, sharing the hushed gloom of forgotten seabeds. Chandelure lingering near coastal lighthouses also resonate with its eerie ectoplasmic glow.
+
+### Natural Enemies
+
+Mareanie and Toxapex—relentless predators of living reef corals—trigger Cursola's chilling spectral wrath whenever they venture near its ghostly branches. Rampaging Sharpedo and Gyarados also shatter its brittle stone core if they collide in open water.

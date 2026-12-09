@@ -17,3 +17,13 @@ Venusaur represents the final natural stage of its evolutionary line and has no 
 ### Alternative Forms
 
 When holding a Venusaurite and resonating with a trainer's Key Stone, Venusaur can undergo Mega Evolution, causing its back flower to grow so massive that additional foliage and a secondary forehead blossom sprout to support its surging energy. In the Galar region, certain Venusaur infused with Gigantamax energy can assume a Gigantamax form whose colossal petals canopy its entire body and scatter vast clouds of potent pollen.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A mature Venusaur serves as a keystone guardian of ancient forests, emitting a soothing fragrance that calms nearby Deerling, Oddish, and Chikorita during seasonal migrations. Swarms of Combee, Butterfree, and Vivillon gather around its colossal blossom, forming a thriving canopy ecosystem that helps spread lush vegetation in its wake.
+
+### Natural Enemies
+
+Few woodland creatures dare challenge Venusaur directly, though apex aerial predators like Charizard and Braviary will fiercely contest its sunlit clearings. Lumbering herbivores such as Aggron and territorial Nidoking also clash with Venusaur when foraging ranges overlap during dry summers.

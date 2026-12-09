@@ -13,3 +13,13 @@ Darkrai is a Mythical Pokémon with no pre-evolution. Appearing on moonless nigh
 ### Evolutions
 
 Darkrai does not evolve into any other Pokémon. Though feared in folklore for the terrifying dreams it brings, it harbors no malice and simply retreats into darkness when left undisturbed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Retreating to lonely, moonless islands to avoid harming the innocent, Darkrai is tolerated only by shadow-dwelling nocturnal entities like Gengar, Mismagius, and Umbreon that are untroubled by its eerie gloom.
+
+### Natural Enemies
+
+Cresselia is Darkrai's eternal nemesis, countering its defensive nightmares with purifying lunar light, while peace-seeking Togekiss and emotion-guarding Mesprit actively oppose its encroaching shadows.

@@ -13,3 +13,13 @@ Exploud is the final evolutionary stage of Whismur, having matured from Loudred 
 ### Evolutions
 
 Exploud does not evolve any further, standing as the thunderous climax of its acoustic lineage. In ancient times, people are said to have used its distant howls to communicate across mountain valleys.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Exploud communicates over vast mountain ranges with other booming titans like Tyranitar and Noivern, using resonant low-frequency roars to establish clear boundaries without needless bloodshed. In quieter moods, its whistle-like tones occasionally guide lost Spinda and Swablu back down from foggy peaks.
+
+### Natural Enemies
+
+Stoic alpine brawlers such as Machamp and Hariyama meet Exploud's earth-shaking bellows head-on, clashing in thunderous duels that echo through entire valleys. Territorial Aggron also fiercely evict Exploud whenever its sonic blasts fracture their prized iron-rich mountainsides.

@@ -13,3 +13,13 @@ Ariados evolves from Spinarak through natural growth and battle experience. Rath
 ### Evolutions
 
 Ariados is a fully evolved Pokémon with no further evolutions. Its venomous mandibles and dual silk glands represent the peak of its species' development.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Ariados roams moonlit branches alongside Murkrow and Crobat, forming an informal guild of night hunters that divide the canopy into distinct foraging lanes. It also leaves stray silk trails that tiny Joltik and Venipede occasionally use to navigate dense undergrowth.
+
+### Natural Enemies
+
+Ariados actively stalks Ledyba, Butterfree, and Rattata, tagging quarry with a single strand of silk to track them back to their nests. Territorial Beedrill swarms and prowling Liepard are its fiercest foes, tearing through its hunting grounds without hesitation.

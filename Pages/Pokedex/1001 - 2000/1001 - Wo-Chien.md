@@ -13,3 +13,13 @@ Wo-Chien has no known pre-evolutions. As one of the Legendary Treasures of Ruin,
 ### Evolutions
 
 Wo-Chien is not known to evolve into any other Pokémon. Sealed away in antiquity to protect Paldea's forests from withering, its ruinous form is eternal and unchanging.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born from ancient Paldean grudges inscribed on wooden tablets, Wo-Chien keeps no true friends, though its withering aura resonates distantly with fellow Treasures of Ruin—Chien-Pao, Ting-Lu, and Chi-Yu—as well as vengeful spirits like Spiritomb and Trevenant.
+
+### Natural Enemies
+
+Wherever Wo-Chien slithers, lush forests wither to dry husks, provoking desperate resistance from woodland guardians like Arboliva, Gogoat, and Florges. Fire-wielding defenders such as Volcarona and Talonflame also rally to drive its blighted moss back from fertile valleys.

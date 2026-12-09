@@ -13,3 +13,13 @@ Xurkitree has no pre-evolutions. Known as Ultra Beast UB-03 Lighting, it crosses
 ### Evolutions
 
 Xurkitree does not evolve. It plants its wire-like limbs into the ground like a tree to drink up electricity, discharging dazzling million-volt surges into the sky.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Xurkitree roots itself near crackling energy hubs in Ultra Plant, drawing curious electric companions like Electivire, Magnezone, and Vikavolt that bask in the residual static radiating from its cables. Fellow Ultra Beasts such as Buzzwole and Celesteela also pass by it without conflict.
+
+### Natural Enemies
+
+When Xurkitree drains entire power grids and thunderstorms, it draws the wrath of Tapu Koko, Zeraora, and Silvally, which strike swiftly to sever its energy siphon. Territorial storm legends like Raikou and Zapdos also contest the skies wherever its towering silhouette appears.

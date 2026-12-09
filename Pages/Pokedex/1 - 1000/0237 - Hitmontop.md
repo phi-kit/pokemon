@@ -13,3 +13,13 @@ Hitmontop evolves from the infant Pokémon Tyrogue when the youngster matures wi
 ### Evolutions
 
 Hitmontop is a fully evolved Pokémon and does not evolve further. Its spinning martial artistry lets it deflect incoming blows while retaliating from every angle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Spinning effortlessly on its horn, Hitmontop practices synchronized footwork in highland plateaus alongside Mienshao, Gallade, and Hawlucha, admiring their fluid agility. It also shares calm cliffside sanctuaries with Medicham and Lucario, honing its dizzying balance.
+
+### Natural Enemies
+
+Hitmontop's swirling, kicking style puts it in fierce competition with Primeape, Machamp, and Sawk for prime mountain training grounds. Swooping Skarmory and Braviary also try to disrupt its spinning momentum from above, forcing sharp acrobatic counters.

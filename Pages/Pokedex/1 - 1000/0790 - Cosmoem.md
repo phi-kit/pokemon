@@ -13,3 +13,13 @@ Cosmoem evolves from Cosmog as the gossamer nebula collapses inward into an impo
 ### Evolutions
 
 Once Cosmoem has stored enough cosmic radiance, its shell bursts open in a radiant awakening, evolving into either the solar emissary Solgaleo or the lunar emissary Lunala depending on the celestial influence surrounding it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Motionless within its dense cosmic shell, Cosmoem is quietly shielded by guardian deities such as Tapu Bulu and Tapu Fini, as well as astral wanderers like Cresselia and Espeon. Peaceful nocturnal Pokémon like Clefable sometimes gather around it, drawn to the soft radiance pulsing inside.
+
+### Natural Enemies
+
+Cosmoem's immense stored starlight acts like a beacon for Necrozma, which stalks it relentlessly to consume its luminous core. Extradimensional predators such as Nihilego and Guzzlord also gravitate toward its rift-warping aura if left unguarded.

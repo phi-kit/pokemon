@@ -13,3 +13,13 @@ Cacturne evolves from Cacnea once the arid cactus Pokémon adapts to conserving 
 ### Evolutions
 
 Cacturne is the final stage of its evolutionary family and does not evolve further. Groups of Cacturne are infamous for silently trailing exhausted desert travelers through the dark until they can no longer walk.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cacturne stands motionless like a weathered desert spire alongside Claydol and Maractus by day, conserving moisture beneath the merciless sun. At night, silent packs of Cacturne occasionally cross paths with Mandibuzz, both patiently shadowing exhausted desert wanderers.
+
+### Natural Enemies
+
+Swift, fiery predators like Talonflame and Houndoom shatter Cacturne's nocturnal ambushes, turning its dry, spiny hide against it in blinding flashes of heat. Territorial Flygon and Krookodile also drive Cacturne packs away from prized desert oases.

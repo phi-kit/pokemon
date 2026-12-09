@@ -13,3 +13,13 @@ Dunsparce is a base-stage Pokémon with no pre-evolution. Shy and reclusive, it 
 ### Evolutions
 
 After mastering the move Hyper Drill and gaining further battle experience, Dunsparce evolves into Dudunsparce. Its body elongates into a sturdier segmented form—most commonly a Two-Segment Form, though exceptionally rare individuals develop a longer Three-Segment Form—capable of plowing straight through bedrock.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shy Dunsparce carves intricate, labyrinthine burrows beneath quiet hills, often sharing subterranean passages with Diglett and Sandshrew without conflict. It occasionally rests beside slow, harmless cave neighbors like Shuckle and Wobbuffet deep below the frost line.
+
+### Natural Enemies
+
+Dunsparce flees in a frantic tail-drill whenever Ekans, Arbok, or Gligar intrude upon its hillside clearings. Above ground, keen-eyed Fearow and Noctowl swoop down the instant it emerges into open sunlight to bask.

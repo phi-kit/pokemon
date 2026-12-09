@@ -13,3 +13,13 @@ Pidove is the base stage of its evolutionary line and has no pre-evolution. Comm
 ### Evolutions
 
 Through regular flight and natural maturation, Pidove evolves into Tranquill. Its wings grow broader and stronger, and it gains an unerring sense of direction that lets it return to its Trainer from anywhere.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sociable and trusting, Pidove gathers in bustling flocks alongside Patrat, Minccino, and Deerling in sunny parks and forest edges, sharing scattered seeds without fuss. Gentle Audino often watches over fledgling Pidove that tumble from low branches.
+
+### Natural Enemies
+
+Because Pidove is easily distracted, it falls frequent prey to stealthy hunters like Purrloin, Liepard, and Galvantula. Larger raptors such as Braviary and Mandibuzz also scatter its flocks whenever they sweep across open meadows.

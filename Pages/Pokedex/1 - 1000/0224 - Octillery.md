@@ -13,3 +13,13 @@ Octillery evolves from Remoraid through natural growth and battle experience, as
 ### Evolutions
 
 Octillery is a fully evolved Pokémon and does not evolve further. It nests inside seafloor crevices and rocky dens, cloaking its escape in pitch-black ink whenever cornered.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Octillery wedges itself into rocky seabed crevices alongside Clamperl, Shellder, and Relicanth, borrowing abandoned dens and keeping the surrounding reef clear of intrusive scavengers. It occasionally tolerates Starmie resting nearby, sharing quiet nocturnal hunting grounds.
+
+### Natural Enemies
+
+Octillery fiercely contests deep kelp caves with Grapploct, Malamar, and Huntail, blasting thick clouds of blinding ink to cover its escape when outmatched. Voracious Sharpedo and Gyarados also patrol its rocky shelves, forcing it to stay camouflaged until dusk.

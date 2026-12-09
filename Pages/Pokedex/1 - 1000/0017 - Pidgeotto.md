@@ -13,3 +13,13 @@ Pidgeotto evolves from Pidgey once the young bird develops stronger wings, sharp
 ### Evolutions
 
 Through extensive flight endurance and seasoned combat experience, Pidgeotto matures into Pidgeot, growing magnificent, glossy plumage and chest muscles powerful enough to whip up hurricane-force winds.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pidgeotto shares the high forest canopy with Noctowl and Swellow during overlapping patrol shifts, keeping woodland rodent populations in check across broad territories. Scavenging Zigzagoon and Poochyena sometimes shadow its hunting flights to claim dropped scraps from the forest floor.
+
+### Natural Enemies
+
+Pidgeotto frequently clashes in midair with Spearow flocks and rival Fearow over prime nesting cliffs and hunting meadows. Tree-climbing predators like Arbok, Persian, and Weavile also pose constant dangers to its elevated nests.

@@ -13,3 +13,13 @@ Kadabra evolves from Abra once its dormant psychic energy surges into conscious 
 ### Evolutions
 
 When Kadabra undergoes the energy exchange of a trade between trainers, its neural capacity expands dramatically and it evolves into Alakazam, wielding twin spoons and an intellect rivaling a supercomputer.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Radiating eerie alpha waves through misty forests, Kadabra occasionally meditates near Medicham, Xatu, and Hypno in remote sanctuaries far from noisy crowds. Quiet nocturnal observers like Noctowl often perch nearby, unbothered by its intense psychic focus.
+
+### Natural Enemies
+
+Kadabra is hunted by dark-dwelling ambushers such as Haunter, Houndoom, and Sneasel, which strike from shadows where psychic foresight is clouded. Aggressive insects like Scyther and Pinsir also rush Kadabra relentlessly in dense woodland brush.

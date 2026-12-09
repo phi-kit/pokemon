@@ -17,3 +17,13 @@ Squawkabilly is not known to evolve into any other Pokémon. Rather than relying
 ### Alternative Forms
 
 Squawkabilly appears in four distinct plumage varieties—Green, Blue, Yellow, and White—with flocks strictly segregated by feather color. Green-plumaged flocks are the most numerous and boldly claim bustling town centers, Blue flocks are fiercely competitive rivals, Yellow flocks are especially aggressive, and the rarest White flocks rely on tight teamwork to hold their territory.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Squawkabilly flocks occasionally perch near human-frequented rooftops and plazas alongside Murkrow and Wingull, uniting briefly whenever a generous food source appears. Within bustling groves, they also maintain a noisy truce with Chatot, trading sharp territorial calls at dawn.
+
+### Natural Enemies
+
+Fiercely clannish even among neighboring avians, Squawkabilly constantly brawls with Staravia, Talonflame, and Bombirdier over prime roosting eaves and orchard trees. It also harasses Meowth and Persian from the air whenever those feline hunters stalk beneath its perches.

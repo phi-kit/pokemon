@@ -13,3 +13,13 @@ Espurr is the initial stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 Once Espurr gains sufficient maturity and emotional restraint to safely unfurl its ear organs, it evolves into Meowstic. Depending on whether it is male or female, its plumage and psychic discipline diverge sharply upon evolution.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Quiet and watchful, Espurr tends to linger near calm, empathic neighbors such as Indeedee, Musharna, and Audino, whose gentle presence helps it keep its immense telekinetic power sealed beneath its ears. It also shares hushed alleyways peacefully with Skitty.
+
+### Natural Enemies
+
+Startling predators like Liepard, Houndour, and Murkrow pose a grave danger to Espurr, as sudden ambushes can force its ears open in panic. Shadowy stalkers such as Sableye and stealthy Weavile also unsettle its fragile composure.

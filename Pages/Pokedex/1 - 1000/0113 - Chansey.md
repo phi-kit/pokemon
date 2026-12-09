@@ -13,3 +13,13 @@ Chansey evolves from the cheerful, pebble-carrying Happiny when the young Pokém
 ### Evolutions
 
 If Chansey cultivates a profound bond of trust and affection with its trainer, its nurturing empathy blossoms further and it evolves into Blissey, whose radiant eggs are said to bring happiness to anyone who takes a single bite.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Beloved across peaceful meadows and quiet valleys, Chansey travels alongside Audino, Clefairy, and Jigglypuff, offering its nutritious eggs to nurse injured woodland neighbors back to health. Gentle herds of Deerling, Miltank, and Eevee often graze close to Chansey's sunlit glades.
+
+### Natural Enemies
+
+Because its eggs are so prized and nourishing, Chansey is relentlessly stalked by cunning egg-thieves like Ekans, Sneasel, and Meowth. Aggressive brawlers such as Primeape and Machoke also occasionally harass solitary Chansey in hopes of stealing its pouch treasures.

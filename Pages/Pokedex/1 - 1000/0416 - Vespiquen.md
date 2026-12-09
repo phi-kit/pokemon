@@ -13,3 +13,13 @@ Vespiquen evolves exclusively from female Combee once they mature into hive roya
 ### Evolutions
 
 Vespiquen does not evolve any further, standing as the sovereign, fully developed matriarch of its species. Through intricate pheromones, it directs its colony in both foraging and battle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Commanding her vast colony through intricate pheromones, Vespiquen nurtures blooming meadows alongside Lilligant, Bellossom, and Florges, whose rich pollen sustains her grubs. Gentle nectar-loving Ribombee also thrive in the lush gardens her swarm defends.
+
+### Natural Enemies
+
+Massive Ursaring are Vespiquen's fiercest enemies, enduring stinging counterattacks to tear open honey-laden nests. Thieving Mothim and flame-tongued Heatmor also draw the swift wrath of her defensive commands.

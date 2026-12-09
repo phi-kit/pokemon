@@ -13,3 +13,13 @@ Larvitar is a base-stage Pokémon with no pre-evolution. Born deep underground, 
 ### Evolutions
 
 Once Larvitar has consumed enough earth and gained battle experience, it evolves into Pupitar, encasing itself in a rock-hard pressurized shell. After enduring a long metamorphosis and further combat, Pupitar bursts free as the towering Tyranitar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born deep underground, Larvitar steadily chews its way toward the surface alongside mineral-eaters like Aron, Roggenrola, and Nosepass, sharing rich subterranean strata. Once above ground, it tolerates quiet cliff-dwellers like Cubone and Phanpy so long as its soil supply lasts.
+
+### Natural Enemies
+
+Larvitar's voracious appetite for mountains of dirt collapses the carefully dug tunnels of Diglett, Sandshrew, and Drilbur, sparking frantic underground turf wars. Above ground, swooping Gligar and Skarmory test its rocky hide before it can retreat into caves.

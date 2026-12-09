@@ -13,3 +13,13 @@ Spewpa evolves from Scatterbug as the young insect wraps itself in a dense, rugg
 ### Evolutions
 
 When the internal transformation reaches completion through resilience and growth, Spewpa sheds its sheltered husk and evolves into Vivillon. Its newly unfurled wings immediately display vibrant, climate-shaped patterns.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tucked deep within hollow logs and thorny brambles, Spewpa endures its dormant stage alongside Metapod and Kakuna, insulated by damp moss. It benefits indirectly from the vigilance of Trevenant and Florges, whose presence keeps larger marauders out of the grove.
+
+### Natural Enemies
+
+Hungry raptors and forest birds including Fletchinder, Pidgeotto, and Murkrow repeatedly peck at Spewpa, though its bristling, steel-hard fur often blunts their beaks. Persistent predators like Houndour and Heracross still try to pry it from its hiding spots.

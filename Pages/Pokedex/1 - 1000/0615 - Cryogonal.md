@@ -13,3 +13,13 @@ Cryogonal does not evolve from any other Pokémon. Born deep within freezing sto
 ### Evolutions
 
 Cryogonal does not evolve into any other Pokémon. Its crystalline body and chains of subzero ice represent a complete, self-contained winter phenomenon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Born inside frigid storm clouds, Cryogonal drifts silently across wintry peaks alongside Vanilluxe, Froslass, and Frosmoth, thriving in subzero solitude. Quiet glacial dwellers like Glalie also share its frozen mountain passes without hostility.
+
+### Natural Enemies
+
+Because warm weather turns its crystalline body into vapor, Cryogonal flees from or fiercely freezes blazing foes like Volcarona, Darmanitan, Heatmor, and Chandelure. Aggressive rock-shattering mountain dwellers like Conkeldurr and Tyranitar also threaten its fragile lattice.

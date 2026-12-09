@@ -17,3 +17,13 @@ Silvally is the final stage of its evolutionary line and does not evolve further
 ### Alternative Forms
 
 Through its specialized RKS System, Silvally alters its cellular structure and elemental typing whenever a Memory disc is inserted into the drive on its head. Across seventeen distinct Memory discs—from Fire and Water to Dragon and Fairy—its crest, cheeks, and glowing eyes shift color to match its new affinity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Freed from its mask, Silvally stands as a resolute ally to Alola's guardians such as Tapu Koko, Tapu Lele, and Solgaleo, patrolling wild frontiers to keep ecological balance intact. Noble companions like Lucario and Absol readily fight beside it when alien threats emerge.
+
+### Natural Enemies
+
+Engineered specifically as a beast-slaying guardian, Silvally fiercely confronts invading Ultra Beasts including Nihilego, Buzzwole, Pheromosa, Kartana, and Guzzlord. It also stands unyielding against Necrozma whenever the light-starved titan tears open rifts above the islands.

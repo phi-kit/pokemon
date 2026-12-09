@@ -13,3 +13,13 @@ Nidoking evolves from Nidorino upon contact with a Moon Stone, transforming its 
 ### Evolutions
 
 Nidoking has no further evolutions. Its formidable horn, crushing tail, and raw ferocity mark the zenith of its biological development.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Nidoking rules rocky steppes and cavernous hills alongside Nidoqueen, forming one of the most formidable defensive partnerships in the wild. Ground-dwellers like Dugtrio and Graveler often inhabit the fractured ridges beneath its territory, thriving on the overturned earth left in its wake.
+
+### Natural Enemies
+
+Nidoking engages in earth-shaking territorial clashes with Rhydon, Tyranitar, and Ursaring over cavern mouths and mineral veins. Powerful aquatic and ice-wielding adversaries like Blastoise, Gyarados, and Lapras also drive Nidoking back when it ventures too close to coastal cliffs.

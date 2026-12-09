@@ -13,3 +13,13 @@ Bouffalant does not evolve from any other Pokémon. Roaming wide grasslands in p
 ### Evolutions
 
 Bouffalant does not evolve into any other Pokémon. Its stout, charging physique is already perfectly suited to life on the plains.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Grazing proudly across sweeping open prairies, Bouffalant shares vast grasslands harmoniously with Sawsbuck, Gogoat, and Girafarig, so long as newcomers respect herd boundaries. Watchful Watchog on the prairie fringes also alert its herd to distant storms.
+
+### Natural Enemies
+
+Bouffalant maintains a classic, thunderous plains rivalry with Tauros, clashing head-on in earth-shaking charges to prove whose herd rules the grasslands. Hot-tempered Zebstrika, territorial Conkeldurr, and prowling Krookodile also draw its devastating headbutts.

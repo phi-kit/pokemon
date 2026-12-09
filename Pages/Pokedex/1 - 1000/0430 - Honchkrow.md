@@ -13,3 +13,13 @@ Honchkrow evolves from Murkrow upon exposure to the dark energy of a Dusk Stone.
 ### Evolutions
 
 Honchkrow does not evolve further, serving as the undisputed leader of its evolutionary family. A single deep cry from a mature Honchkrow can summon a flock of over a hundred Murkrow to do its bidding in the dead of night.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Commanding the night skies with deep, resonant cries, Honchkrow maintains uneasy partnerships with ground-bound nocturnal hunters like Houndoom and Mightyena, flushing prey out of cover for one another. Packs of Weavile also respect its darkened timberline roosts.
+
+### Natural Enemies
+
+Silent Noctowl and iron-feathered Corviknight fiercely contest Honchkrow's dominion over nocturnal airspaces. Enigmatic Mismagius also disrupt its disciplined flocks with disorienting chants and phantom illusions.

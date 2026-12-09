@@ -13,3 +13,13 @@ Okidogi has no known pre-evolutions. Once a small, timid Pokémon yearning for p
 ### Evolutions
 
 Okidogi is a Legendary Pokémon and is not known to evolve into any other species. Swinging its heavy poisonous chain like a club, it relies on overwhelming brute strength forged by its transformed physique.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Transformed into a hulking brawler by Pecharunt's Binding Mochi, Okidogi marches in sinister lockstep with Munkidori and Fezandipiti across the hills of Kitakami. Bound by its glowing toxic chain, it obeys Pecharunt's every whim with brute devotion.
+
+### Natural Enemies
+
+Okidogi is a bitter, notorious enemy of Ogerpon, having raided Oni Mountain alongside its cohorts to steal her cherished masks. It also bullies local Kitakami defenders such as Ursaring, Kommo-o, and Milotic whenever they challenge its toxic reign.

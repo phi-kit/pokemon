@@ -13,3 +13,13 @@ Vanillish evolves from Vanillite once the icy Pokémon enlarges its crystalline 
 ### Evolutions
 
 When two Vanillish bodies fuse together in the radiant chill of morning sunlight, it evolves into Vanilluxe. Sporting twin frosty heads, it can swallow water and clouds to conjure violent blizzards at will.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Thriving in snowy mountain ranges, Vanillish shares crystalline peaks peacefully with Cryogonal, Froslass, and Snover. Stoutland patrolling blizzard trails often navigate safely alongside its hovering frost clouds.
+
+### Natural Enemies
+
+Vanillish must evade scorching rivals like Darmanitan, Heatmor, and Lampent whose intense flames threaten to vaporize its icy body. Fierce tundra predators such as Weavile and Beartic also scatter its chilly gatherings.

@@ -13,3 +13,13 @@ Yanmega evolves from Yanma once the swift dragonfly Pokémon awakens dormant pre
 ### Evolutions
 
 Yanmega does not evolve further, standing as the formidable adult apex of the Yanma line. Even the shockwaves from its takeoff can uproot mature trees, making it a terrifying aerial hunter.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Thundering over broad marshes with wingbeats powerful enough to splinter trees, Yanmega shares wide aerial hunting ranges with swift Scyther, Ninjask, and canyon-gliding Flygon.
+
+### Natural Enemies
+
+Fierce predatory birds like Staraptor and Talonflame fiercely contest Yanmega's command of open wetland skies, while silent nocturnal Crobat ambush it whenever twilight settles over the reeds.

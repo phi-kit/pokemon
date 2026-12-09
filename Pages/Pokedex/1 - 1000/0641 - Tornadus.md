@@ -17,3 +17,13 @@ Tornadus does not evolve into any other Pokémon. Rather than evolving, it shift
 ### Alternative Forms
 
 Tornadus alternates between its cloud-riding Incarnate Forme and its avian Therian Forme when reflected in the mystical Reveal Glass. In Therian Forme, it spreads sweeping green wings to soar faster than the wind, harnessing atmospheric currents with heightened speed and regenerative vigor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Racing across the sky at blinding speeds atop fierce cyclones, Tornadus keeps almost no lasting allies, though wild storm-riders like Kilowattrel and Pelipper occasionally draft along the distant outer edges of its gales without provoking its temper.
+
+### Natural Enemies
+
+Tornadus is locked in a tempestuous, destructive rivalry with Thundurus, tearing across Unova in violent squalls until Landorus intervenes to punish them both and restore calm. Skyward protectors like Braviary, Rayquaza, and the Swords of Justice also oppose its reckless gales.

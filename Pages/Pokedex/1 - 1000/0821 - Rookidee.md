@@ -13,3 +13,13 @@ Rookidee is the first stage of its evolutionary line and has no pre-evolutions. 
 ### Evolutions
 
 As Rookidee endures tough clashes and sharpens its aerial reflexes, it evolves into Corvisquire. Continued battle seasoning and growth eventually cause Corvisquire to evolve into Corviknight.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rookidee perches peaceably alongside small meadow dwellers like Wooloo and Gossifleur, picking stray insects off their fleece and petals without causing harm. It also occasionally flocks with Fletchling on the outskirts of hedgerows when food is plentiful.
+
+### Natural Enemies
+
+Fiercely brave for its size, Rookidee constantly picks midair squabbles with Pidove and Starly over nesting branches. On the ground, prowling Nickit and Sizzlipede wait beneath low shrubs to ambush overconfident Rookidee that dive too close.

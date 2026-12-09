@@ -13,3 +13,13 @@ Crocalor evolves from Fuecoco once the young fire croc's internal heat outgrows 
 ### Evolutions
 
 When Crocalor's fiery crown egg hatches with vital energy and its booming cries mature into haunting melodies, it evolves into Skeledirge. This final transformation binds its immense heat with spectral resonance.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crocalor frequents volcanic foothills and warm scrublands where Numel and Magcargo graze, lending its resonant, gravelly vocalizations to warn smaller heat-lovers of approaching storms. It also shares sunny rocky ledges with Salandit, which feed on insects flushed out by its fiery nest-hat.
+
+### Natural Enemies
+
+Crocalor fiercely defends the fiery egg balanced atop its head from thieves like Sneasel and Sableye, which mistake the glowing sphere for a prized gem. Along arid canyon floors, it also butts heads with Sandile and Lycanroc over shaded dens.

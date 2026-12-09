@@ -13,3 +13,13 @@ Revavroom evolves from Varoom once the single-cylinder scrap Pokémon builds a s
 ### Evolutions
 
 Revavroom is the final stage of its evolutionary line and does not evolve further. By mixing toxic gas with crushed minerals inside its roaring cylinders, it charges forward like an unstoppable juggernaut.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revavroom rumbles across desolate scrap-strewn badlands alongside Magnezone, Klinklang, and Skarmory, forming loud, metallic territories that deter casual wanderers. It also tolerates Salazzle and Muk lingering near toxic waste vents where its exhaust fumes settle.
+
+### Natural Enemies
+
+Revavroom fiercely defends its iron-rich hide from raiding Tinkaton and Tinkatuff looking to harvest its cylinders for hammer plating. It also clashes violently with Excadrill, Donphan, and Mudsdale whenever its deafening exhaust disturbs canyon burrows.

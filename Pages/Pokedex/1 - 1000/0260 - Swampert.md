@@ -17,3 +17,13 @@ Swampert stands at the end of its evolutionary path and does not evolve further.
 ### Alternative Forms
 
 When holding a Swampertite and resonating with a Trainer's Key Stone, Swampert undergoes Mega Evolution into Mega Swampert. Its upper body swells with colossal muscle mass, enabling it to deliver devastating blows and surge forward at startling speed whenever heavy rain falls.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swampert serves as a stalwart sentinel of coastal deltas, sensing approaching typhoons with its fins and piling massive boulders into makeshift breakwaters that shelter Pelipper, Ludicolo, and Gastrodon alike. Smaller marsh dwellers gather behind its stone barriers whenever violent storms roll in from the sea.
+
+### Natural Enemies
+
+Apex riverine and forest titans like Sceptile and Feraligatr challenge Swampert for dominance over the richest estuaries. Farther upstream, rampaging Gyarados and territorial Whiscash trigger earth-shaking clashes that reshape entire riverbanks.

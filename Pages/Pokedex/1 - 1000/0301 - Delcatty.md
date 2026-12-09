@@ -13,3 +13,13 @@ Delcatty evolves from Skitty when bathed in the energy of a Moon Stone. Shedding
 ### Evolutions
 
 Delcatty is the final stage of its evolutionary line and does not evolve further. Disliking confrontation, it simply strolls away to find a softer, quieter napping spot whenever another Pokémon tries to claim its territory.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Delcatty maintains a cool, selective harmony with Persian and Glameow in quiet woodland clearings, each respecting the other's fastidious grooming spots without ever forming lasting packs. Peaceful Altaria and Chimecho also share its preferred tranquil hollows, valuing the same serene, undisturbed atmosphere.
+
+### Natural Enemies
+
+Rather than fighting territorial intruders like Mightyena or Zangoose, Delcatty simply abandons its den the moment loud rivals arrive, refusing to sully its fur in a brawl. Persistent Linoone and Liepard that encroach on its sunny ledges are met with a brief, haughty hiss before Delcatty relocates.

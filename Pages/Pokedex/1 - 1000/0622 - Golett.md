@@ -13,3 +13,13 @@ Golett is the first stage of its evolutionary family and has no pre-evolution. S
 ### Evolutions
 
 As the ancient power within Golett intensifies through battle and awakening, it evolves into Golurk. Expanding into a towering automaton, it seals its cracked chest with a protective band to prevent its boundless internal energy from running wild.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sculpted from clay by an ancient civilization to protect people and Pokémon, Golett keeps faithful watch alongside Sigilyph, Baltoy, and Yamask inside forgotten desert ruins. Gentle Audino and Herdier also trust its quiet, tireless devotion.
+
+### Natural Enemies
+
+Golett stands firm against tomb-raiding intruders like Sandile, Krokorok, and Sableye whenever they try to loot its ancient halls. Reckless cavern diggers such as Drilbur also anger it by cracking the sacred walls it was built to defend.

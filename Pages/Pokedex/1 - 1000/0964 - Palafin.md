@@ -17,3 +17,13 @@ Palafin is the final stage of its evolutionary line and does not evolve further.
 ### Alternative Forms
 
 Palafin shifts between its modest Zero Form and its awe-inspiring Hero Form. In Zero Form, it resembles a gentle Finizen distinguished only by a chest heart, keeping its strength concealed; however, when allies cry out for help, it slips out of sight to transform into Hero Form, awakening ancient oceanic power and immense muscular might capable of lifting a cruise ship with a single fin.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Palafin secretly watches over open oceans alongside Lapras, Wailord, and Alomomola, rushing out of sight to transform before rescuing drowning Pokémon and stranded travelers. Its quiet heroism earns deep, unspoken gratitude from gentle reef dwellers like Corsola and Gorebyss.
+
+### Natural Enemies
+
+In its formidable heroic form, Palafin confronts ocean tyrants such as Gyarados, Sharpedo, and Dragalge whenever their rampages endanger coastal sanctuaries. It also intercepts predatory Veluza and Tentacruel hunting near nursery coves.

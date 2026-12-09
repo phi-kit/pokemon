@@ -17,3 +17,13 @@ Articuno has no known evolutions. As a Legendary guardian of frost, it represent
 ### Alternative Forms
 
 In Galar's Crown Tundra, a fierce Psychic- and Flying-type regional variant known as Galarian Articuno roams the frozen peaks. Coldly calculating and aloof, it floats effortlessly using telekinesis and fires piercing psychic beams from its eyes that freeze targets solid as if encased in ice.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding through shimmering blizzards atop the highest glacial peaks, Articuno is revered by cold-adapted guardians like Lapras, Dewgong, and Abomasnow, whose winter sanctuaries flourish beneath its falling snow. In times of ecological upheaval, it answers the harmonizing call of Lugia over the northern seas.
+
+### Natural Enemies
+
+Articuno engages in cataclysmic territorial clashes with Zapdos and Moltres whenever their elemental domains collide over storm-swept islands. Volcanic titans such as Heatran, Tyranitar, and Charizard also fiercely contest the frozen mountain borders Articuno patrols.

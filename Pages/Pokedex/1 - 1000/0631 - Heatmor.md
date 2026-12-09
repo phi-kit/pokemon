@@ -13,3 +13,13 @@ Heatmor does not evolve from any other Pokémon. Drawing air through a vent in i
 ### Evolutions
 
 Heatmor does not evolve into any other Pokémon. Its specialized flame-tongue anatomy is fully mature as a natural predator of armored insects.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Venting superheated air from its tail to fuel its fiery tongue, Heatmor shares sun-scorched crags peacefully with fellow heat-lovers like Darmanitan, Magmar, and Torkoal. Scavengers like Mandibuzz occasionally trail it through rocky canyons to feast on scorched remains.
+
+### Natural Enemies
+
+Heatmor is locked in Unova's most famous predator-prey war against Durant, relentlessly melting through their steel carapaces with its blazing tongue while dodging their furious counter-swarms. It also clashes with territorial cavern dwellers like Excadrill, Ferrothorn, and Klinklang.

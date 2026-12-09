@@ -13,3 +13,13 @@ Dewott evolves from Oshawott after dedicated training refines the otter Pokémon
 ### Evolutions
 
 Once Dewott achieves true mastery of its martial arts, it evolves into Samurott, adopting a quadrupedal stance armored in heavy shells and wielding twin seamitars sheathed in its forelegs. In the ancient Hisui region, Dewott exposed to that land's harsh environment instead evolved into Hisuian Samurott, a ruthless Water/Dark-type warrior.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Disciplined and focused, Dewott shares quiet coastal training grounds with Mienfoo and Fraxure, respecting any creature that dedicates itself to sharpening its natural craft. It also coexists peacefully with Swanna along mist-shrouded lakes where both hunt without encroaching on one another.
+
+### Natural Enemies
+
+Dewott frequently spars in earnest against territorial river dwellers like Palpitoad and Basculin that disrupt its focused drills. Ambushes by Liepard and Krokorok along overgrown banks also force it to remain constantly vigilant with both scalchops ready.

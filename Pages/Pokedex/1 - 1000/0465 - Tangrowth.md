@@ -13,3 +13,13 @@ Tangrowth evolves from Tangela once the vine-wrapped Pokémon awakens its primor
 ### Evolutions
 
 Tangrowth does not evolve further, marking the fully grown culmination of the Tangela line. Its lush vines regenerate rapidly if severed and grow so densely in warm seasons that even its eyes disappear beneath the foliage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Blending seamlessly into ancient summer woodlands like a colossal shrub, Tangrowth shares sunlit old-growth sanctuaries with Torterra, Venusaur, and Tropius, letting its regenerating vines shelter small forest dwellers.
+
+### Natural Enemies
+
+Blade-pincered Scizor slice relentlessly through Tangrowth's sprawling vines, while fire-slinging Magmortar and frost-clawed Weavile force it to retreat deep into humid, overgrown hollows.

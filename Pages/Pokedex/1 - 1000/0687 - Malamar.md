@@ -13,3 +13,13 @@ Malamar evolves from Inkay after the young cephalopod reaches sufficient maturit
 ### Evolutions
 
 Malamar is the final stage of its evolutionary line and does not evolve further. Wielding the strongest hypnotic abilities of any Pokémon, it bends foes to its will with pulsing waves of light.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A cunning and unsettling denizen of deep waters and shadowy coves, Malamar forms uneasy, opportunistic alliances with Tentacruel, Jellicent, and Spiritomb to control dark sea trenches. It also manipulates unsuspecting shoals of Lumineon and Octillery to flush prey toward its tentacles.
+
+### Natural Enemies
+
+Fierce oceanic rivals like Sharpedo, Gyarados, and Dragalge resist Malamar's hypnotic flashes with sheer ferocity. Along coastal cliffs and marshes, buzzing predators such as Vikavolt, Yanmega, and Scizor shred its undulating mantle whenever it ventures ashore.

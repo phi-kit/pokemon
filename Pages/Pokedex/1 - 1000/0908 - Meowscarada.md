@@ -13,3 +13,13 @@ Meowscarada is the culmination of the line that begins with Sprigatito and progr
 ### Evolutions
 
 Meowscarada represents the final stage of its evolutionary line and is not known to evolve further. Its mastery over reflective fur and explosive pollen buds marks the peak of its natural development.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Meowscarada weaves through moonlit groves alongside Zoroark and Roserade, forming a quiet mutual respect with fellow masters of misdirection and floral craft. It also tolerates Murkrow perched in the upper boughs, using their noisy warnings to time its sleight-of-hand ambushes.
+
+### Natural Enemies
+
+Meowscarada despises blunt, destructive intruders like Weavile and Scizor that slash through its carefully staged flower-bomb traps before they can detonate. It also remains intensely territorial toward Persian and Liepard, refusing to share twilight hunting grounds with rival felines.

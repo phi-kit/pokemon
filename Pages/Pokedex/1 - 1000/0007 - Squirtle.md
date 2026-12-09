@@ -13,3 +13,13 @@ Squirtle is a first-stage species with no known pre-evolution. Shortly after hat
 ### Evolutions
 
 As Squirtle grows stronger through aquatic training and seasoned experience, its shell thickens and furry ears and tail emerge, marking its evolution into Wartortle. With continued longevity and maturation, Wartortle ultimately evolves into the heavily armored Blastoise.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+In clear freshwater streams and coastal coves, Squirtle travels in loose schools alongside Poliwag, Psyduck, and Marill, pooling their alertness against shoreline predators. It also shares sun-warmed riverbanks with Slowpoke, taking shelter near the larger Pokémon while basking.
+
+### Natural Enemies
+
+Young Squirtle must stay wary of swooping hunters like Fearow and Pelipper, which try to snatch them before they can retreat into their shells. On land, snapping predators such as Ekans and Meowth frequently ambush stragglers venturing too far from the water's edge.

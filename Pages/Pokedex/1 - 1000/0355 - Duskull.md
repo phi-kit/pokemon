@@ -13,3 +13,13 @@ Duskull is the initial stage of its evolutionary line and does not evolve from a
 ### Evolutions
 
 As Duskull matures and deepens its bond with the spirit world, it evolves into Dusclops, trading its wispy cloak for a hollow, bandage-wrapped body. When a Dusclops is later traded while holding a Reaper Cloth, it undergoes a final spectral ascension into Dusknoir.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Duskull weaves silently through mist-shrouded pine forests alongside Shuppet, Litwick, and Misdreavus, passing effortlessly through thick trunks as its single crimson eye flickers in the dark. Nocturnal Hoothoot perched in the canopy rarely stir as the quiet spirit floats by.
+
+### Natural Enemies
+
+Sharp-eyed nocturnal predators like Mightyena, Sableye, and Honchkrow relentlessly pursue Duskull through the undergrowth, unfazed by its eerie floating mask. Bright-spirited woodland guardians such as Kirlia and Delcatty also drive Duskull away from sunlit clearings.

@@ -17,3 +17,13 @@ Wishiwashi does not evolve into another species. Instead of growing larger indiv
 ### Alternative Forms
 
 Wishiwashi switches between its diminutive Solo Form and its colossal School Form. When cornered, its eyes gleam with a watery SOS that summons countless allies into a unified, leviathan-like formation feared even by Gyarados.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+In its lone state, Wishiwashi shelters among dense reefs beside peaceful swimmers like Corsola, Finneon, and Alomomola, relying on their numbers to blend into the coral. When united in its towering schooling form, smaller fish Pokémon such as Luvdisc and Chinchou swim safely in its wake.
+
+### Natural Enemies
+
+Solitary Wishiwashi are relentlessly hunted by Wingull, Pelipper, and Carvanha, which snap them up near the surface before they can signal for help. Yet once schooled together, Wishiwashi turns the tables on apex sea predators like Gyarados, Sharpedo, and Toxapex, driving even the fiercest ocean terrors into retreat.

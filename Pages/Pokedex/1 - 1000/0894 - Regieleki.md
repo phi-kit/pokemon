@@ -13,3 +13,13 @@ Regieleki is an ancient Legendary titan with no pre-evolutions. Sealed away in t
 ### Evolutions
 
 Regieleki does not evolve further. Its crackling frame and insulating rings are timeless constructs rather than growing biological stages.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Forged from pure electrical energy by Regigigas, Regieleki shares an ancient kinship with Regirock, Regice, Registeel, and Regidrago, harmonizing within sealed sanctuaries across the world. High-voltage marvels like Zeraora also observe its crackling arcs with wary awe.
+
+### Natural Enemies
+
+Earth-shaping guardians like Landorus, Garchomp, and Zygarde completely ground Regieleki's blinding discharges, checking its runaway surges whenever it escapes its ruins. Heavy desert titans like Hippowdon also resist its lightning effortlessly.

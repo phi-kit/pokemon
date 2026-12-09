@@ -17,3 +17,13 @@ Tyranitar does not undergo any further permanent evolution. Its earth-shattering
 ### Alternative Forms
 
 When holding a Tyranitarite and resonating with a Trainer's Key Stone, Tyranitar can temporarily undergo Mega Evolution into Mega Tyranitar. Overflowing Mega Evolution energy splits open its back to reveal glowing crimson vents and towering dorsal spikes, driving it into a relentless, destructive frenzy governed purely by instinct.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Few creatures dare linger near Tyranitar, yet hardy scavengers like Sableye, Aron, and Mandibuzz trail its mountain-shattering rampages to feast on unearthed gems and scattered prey. In remote volcanic ranges, it occasionally tolerates Coalossal and Gigalith that stay clear of its path.
+
+### Natural Enemies
+
+Tyranitar and Duraludon are bitter mountain rivals, engaging in earth-shaking clashes across rugged crags whenever they meet. It also wages devastating territorial battles against Aggron, Garchomp, and Steelix, reshaping entire valleys in its quest for undisputed supremacy.

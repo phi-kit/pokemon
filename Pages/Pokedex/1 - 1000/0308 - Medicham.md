@@ -17,3 +17,13 @@ Medicham does not evolve further, marking the perfected natural form of its medi
 ### Alternative Forms
 
 When holding a Medichamite and channeling its Trainer's Key Stone, Medicham can Mega Evolve into Mega Medicham. Its concentrated willpower materializes as glowing, ethereal extra arms of psychic energy that amplify both its focus and its striking power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Medicham practices fluid, dance-like forms in secluded highland shrines alongside Mienshao and Lucario, exchanging wordless gestures of discipline across the snow-dusted peaks. Gentle Gardevoir and Altaria occasionally share the same serene valleys, drawn by the calm aura of its meditation.
+
+### Natural Enemies
+
+Cunning spectral ambushers like Sableye and Gengar exploit the quiet mountain ruins Medicham favors, striking from blind spots that test even its heightened sixth sense. Aggressive aerial hunters like Staraptor and Talonflame also dive upon Medicham when it crosses open ridges.

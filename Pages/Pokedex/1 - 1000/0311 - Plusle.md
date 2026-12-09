@@ -13,3 +13,13 @@ Plusle has no pre-evolution and does not belong to an evolving family. Energetic
 ### Evolutions
 
 Plusle does not evolve into any other Pokémon. Though solitary in evolutionary terms, it shares a natural synergy with Minun, as their complementary electrical currents invigorate one another in battle.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Plusle is inseparable from its natural counterpart Minun, weaving sparkling electric pompoms in synchronized harmony that invigorates nearby companions like Pachirisu and Skitty. Together, their cheerful displays lift the spirits of entire woodland clearings after exhausting storms.
+
+### Natural Enemies
+
+Grumpy subterranean dwellers like Diglett and Sandslash are irritated by Plusle's bright, crackling antics, bursting from the soil to scatter the energetic rodent. Sly Murkrow and Poochyena also try to isolate a lone Plusle whenever it strays from Minun's side.

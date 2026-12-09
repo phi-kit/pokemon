@@ -13,3 +13,13 @@ Phanpy is a base-stage Pokémon with no pre-evolution. Despite its compact size,
 ### Evolutions
 
 As Phanpy matures and gains battle experience, it evolves into Donphan. Its hide thickens into a rugged, tread-like armor band, and its stubby tusks grow into heavy, prized ivory blades.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Energetic Phanpy gathers along sandy riverbanks at dawn with Mudbray, Cubone, and Rhyhorn, playfully spraying water with its trunk to wash off dried dust. Gentle Miltank and Ponyta often share the same watering holes, watching indulgently as Phanpy rolls across the grass.
+
+### Natural Enemies
+
+Despite its surprising strength, young Phanpy must stay alert for Ekans, Houndour, and Gligar prowling dry canyon slopes. Along wide rivers, aggressive Croconaw and Krokorok also snap at unwary juveniles that linger too long in the shallows.

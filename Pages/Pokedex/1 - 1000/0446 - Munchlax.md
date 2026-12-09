@@ -13,3 +13,13 @@ Munchlax is the baby stage of its evolutionary line and has no pre-evolution. Bo
 ### Evolutions
 
 When a Munchlax is raised with deep friendship, care, and abundant nourishment, it evolves into Snorlax. Its restless foraging gives way to immense bulk and legendary, uninterrupted slumbers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Stuffing fallen fruits beneath its shaggy coat for later, Munchlax ambles peacefully through lush orchards beside fellow heavy eaters like Skwovet, Gulpin, and Slakoth.
+
+### Natural Enemies
+
+Thieving Murkrow and brazen Purugly constantly raid the food Munchlax hides in its fur and forgets about. Massive Ursaring also chase the young glutton away from prime berry groves.

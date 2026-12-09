@@ -13,3 +13,13 @@ Poochyena is the base stage of its evolutionary line and does not evolve from an
 ### Evolutions
 
 As Poochyena matures and learns the discipline of pack hunting through regular skirmishes, it evolves into Mightyena. Its shaggy gray coat deepens and thickens, and its nervous bravado gives way to calm, coordinated loyalty toward a skilled leader.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Poochyena scavenges the fringes of tall grass in loose proximity to Zigzagoon and Nickit, capitalizing on the commotion those nimble foragers create when flushing small prey from the brush. It also follows the distant trails of Houndour packs to claim leftover scraps after a larger hunt.
+
+### Natural Enemies
+
+Spunky Taillow and territorial Electrike fiercely chase Poochyena away from nesting clearings, nipping at its heels until the pup retreats in a panic. When it gets overly bold and bites at larger quarry, a single kick from Nuzleaf or Combusken sends it yelping into the undergrowth.

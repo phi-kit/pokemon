@@ -13,3 +13,13 @@ Hitmonchan evolves from Tyrogue when the young brawler's defensive guard and res
 ### Evolutions
 
 Hitmonchan is a final-stage specialist with no further evolutions. Alongside its sibling evolutions Hitmonlee and Hitmontop, it channels its lifelong discipline into boxing mastery, needing only brief pauses between relentless combinations.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Honing its lightning-fast combinations in quiet canyon hollows, Hitmonchan maintains a respectful coexistence with Machoke, Throh, and Lucario along shared mountain trails. Swift mountain runners like Rapidash often pass its ledges without conflict.
+
+### Natural Enemies
+
+Hitmonchan engages in intense martial rivalries with Primeape, Conkeldurr, and Toxicroak over secluded highland training grounds. Elusive psychic adversaries like Alakazam and swooping aerial hunters such as Pidgeot and Talonflame also pose sharp natural threats.

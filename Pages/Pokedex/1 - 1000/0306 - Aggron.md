@@ -17,3 +17,13 @@ Aggron has reached the culmination of its natural evolutionary family and does n
 ### Alternative Forms
 
 When holding an Aggronite and resonating with a Trainer's Key Stone, Aggron undergoes Mega Evolution into Mega Aggron. Shedding its Rock typing to become a pure Steel-type fortress, it encases itself in gleaming, massively reinforced white armor capable of shrugging off devastating impacts.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Aggron fiercely tends the entire mountain it claims as home, replanting uprooted saplings and hauling rich soil after landslides to restore the slopes shared by Altaria, Skarmory, and Swablu. Smaller cavern dwellers like Geodude and Nosepass thrive under its formidable stewardship.
+
+### Natural Enemies
+
+Aggron and Tyranitar are legendary alpine rivals, erupting into earth-shattering battles whenever Tyranitar's destructive rampages scar the ridges Aggron painstakingly protects. Rampaging Excadrill and Garchomp that tear through its subterranean iron veins are met with merciless, horn-first charges.

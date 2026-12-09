@@ -17,3 +17,13 @@ Avalugg is the final stage of its evolutionary line and has no further evolution
 ### Alternative Forms
 
 In ancient Hisui, Bergmite evolved into Hisuian Avalugg, an Ice- and Rock-type regional variant whose lower jaw is reinforced with massive stone plates and twin icy plows. Though smaller in overall footprint than Kalosian Avalugg, Hisuian Avalugg can smash effortlessly through thick bedrock and snowdrifts with its rugged, glacial prow.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting through polar seas like a living glacier, Avalugg offers a broad, flat refuge where Walrein, Empoleon, and Eiscue rest between deep dives. Lapras and Abomasnow also navigate calmly beside its colossal wake during winter migrations.
+
+### Natural Enemies
+
+Explosive fire-breathers such as Magmortar, Pyroar, and Arcanine can fracture Avalugg's dense glacial hull with sustained heat. Immensely strong rivals including Machamp, Conkeldurr, and Copperajah also test their might against its frozen armor along rocky coastlines.

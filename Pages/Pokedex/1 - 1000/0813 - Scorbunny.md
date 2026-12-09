@@ -13,3 +13,13 @@ Scorbunny is the initial form of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 Through constant running, rigorous training, and heated battles, Scorbunny's athletic stamina deepens and it evolves into Raboot. As Raboot hones its footwork and fiery composure even further, it evolves into Cinderace.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Scorbunny shares open meadows and rolling hills with energetic runners like Yamper and Eevee, often racing alongside them across sunlit pastures without malice. It also gets along well with Passimian, mimicking their agile footwork while kicking pebbles across clearings.
+
+### Natural Enemies
+
+Ambush predators of the tall grass such as Nickit and Sandaconda frequently try to trip up or corner reckless Scorbunny during its sprints. Near riverbanks, snapping Chewtle and aggressive Floatzel drive it back from the water's edge whenever its heated footpads hiss against wet mud.

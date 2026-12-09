@@ -13,3 +13,13 @@ Goomy is the initial stage of its evolutionary line and has no pre-evolutions. O
 ### Evolutions
 
 As Goomy endures battles and toughens its gelatinous skin, it evolves into Sliggoo—or, in the mineral-rich waters of ancient Hisui, into Hisuian Sliggoo. When Sliggoo subsequently matures amid a natural rainstorm or dense fog, it evolves into Goodra.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fragile and moisture-dependent, Goomy hides beneath damp fallen leaves alongside Wooper, Lotad, and Shellos, thriving in mossy shade where the air stays humid. Gentle wetland dwellers like Politoed and Quagsire often linger nearby, keeping harsher interlopers away.
+
+### Natural Enemies
+
+Because Goomy is small and slow, woodland birds like Talonflame, Pidgeotto, and Murkrow eagerly swoop down to snatch it whenever rain clears. Cold-clawed Sneasel and hungry Ekans also hunt it along muddy creek banks.

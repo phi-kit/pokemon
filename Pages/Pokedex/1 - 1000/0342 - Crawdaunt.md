@@ -13,3 +13,13 @@ Crawdaunt evolves from Corphish once the hardy crustacean grows larger, toughens
 ### Evolutions
 
 Crawdaunt is the final stage of its evolutionary line and does not evolve further. Veteran Crawdaunt whose shells are covered in countless battle scars are feared across local waterways, though they grow temporarily cautious right after molting.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crawdaunt is notoriously pugnacious and drives nearly every neighbor from its pond, yet it occasionally tolerates armored Kingler and Golisopod along wide coastal deltas where mutual strength enforces an uneasy truce. Scavenging Wingull sometimes hover overhead to snatch scraps flung from its violent disputes.
+
+### Natural Enemies
+
+Territorial Swampert, Whiscash, and Gyarados meet Crawdaunt's reckless pincer-waving challenges head-on, erupting into mud-flinging brawls across riverbanks. Swift electric hunters like Manectric and Lanturn also exploit its brash aggression whenever it ventures into shallow estuaries.

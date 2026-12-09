@@ -13,3 +13,13 @@ Roselia evolves from Budew when the small bud Pokémon develops a deep bond of f
 ### Evolutions
 
 Roselia can evolve further into Roserade when exposed to the radiant brilliance of a Shiny Stone. This transformation lengthens its form into a masked, cape-draped duelist concealing venomous thorny whips beneath its bouquets.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Roselia thrives beside crystal-clear springs alongside Beautifly, Combee, and Ribombee, offering sweet, fragrant nectar from its dual blossoms in exchange for broad pollination across the valley. Gentle Deerling also graze near its flowerbeds, avoiding its thorny stems with practiced grace.
+
+### Natural Enemies
+
+Hungry Grimer and Koffing that foul clean streams are despised by Roselia, as tainted water dulls the vibrant colors of its blooms. Bold Taillow and fire-breathing Numel also pose serious hazards, either plucking at its buds or scorching the lush meadows it inhabits.

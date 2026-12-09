@@ -13,3 +13,13 @@ Woobat is the initial stage of its evolutionary family and does not evolve from 
 ### Evolutions
 
 Woobat evolves into Swoobat when it forms a deep, heartfelt bond of trust and affection with its Trainer. The emotional warmth awakens its dormant psychic faculties and elongates its wings and tail.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Leaving heart-shaped nostril marks on cavern walls, Woobat roosts cheerfully alongside Clefairy, Roggenrola, and Zubat in echoing grottoes. Its gentle ultrasonic chirps rarely disturb peaceful cave dwellers like Audino seeking shelter from mountain storms.
+
+### Natural Enemies
+
+Woobat is frequently ensnared by the electrified silk webs of Joltik and Galvantula strung across narrow tunnel ceilings. Fierce cavern hunters such as Drilbur, Archeops, and Scolipede also force its colonies to relocate deeper underground.

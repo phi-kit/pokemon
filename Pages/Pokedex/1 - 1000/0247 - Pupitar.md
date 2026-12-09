@@ -13,3 +13,13 @@ Pupitar evolves from Larvitar after devouring vast quantities of soil and gainin
 ### Evolutions
 
 Through prolonged maturation and intense battle experience, Pupitar sheds its shell and evolves into Tyranitar. Its immense armored body emerges fully formed, capable of reshaping mountains and burying rivers in a single rampage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Encased in a shell as hard as bedrock, Pupitar rockets through mountain passes in rough coexistence with Graveler, Lairon, and Boldore, bouncing harmlessly off their stony frames. Deep cavern dwellers like Carbink and Sableye shelter behind the landslides it accidentally triggers.
+
+### Natural Enemies
+
+Pupitar's explosive, gas-propelled flights wreak havoc on the nests of Skarmory, Fearow, and Aerodactyl perched along canyon cliffs. Territorial Rhydon and Donphan also ram it head-on whenever its reckless tumbling disturbs their rocky territories.

@@ -17,3 +17,13 @@ When exposed to a specialized Metal Alloy crafted at Blueberry Academy, Duraludo
 ### Alternative Forms
 
 In Galar, Duraludon can harness Power Spot energy to Gigantamax into Gigantamax Duraludon. Its metallic body stretches skyward into an immense, glowing skyscraper-like tower with resilient armor tough enough to withstand earthquakes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Duraludon maintains a cool, distant truce with fellow steel-bodied peak dwellers like Metagross, Magnezone, and Skarmory, each claiming separate ledges across windswept crags. Corviknight also glides past its rocky spires without provoking a clash.
+
+### Natural Enemies
+
+Tyranitar is Duraludon's legendary mountain rival, with the two titans locked in constant, earth-shaking battles for dominance over the same rocky highlands. Aggron, Coalossal, and Garchomp also frequently contest its mineral-rich cliffs.

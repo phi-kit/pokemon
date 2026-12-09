@@ -13,3 +13,13 @@ Finneon is the first stage of its evolutionary line and has no pre-evolution. Ni
 ### Evolutions
 
 Through growth and graceful adaptation to deeper ocean currents, Finneon evolves into Lumineon. Its tail fins expand into sweeping, luminous wings that glitter like stars along the dark seabed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Fluttering its twin butterfly-shaped tail fins through sunlit reefs, Finneon schools gracefully alongside Luvdisc, Corsola, and Horsea, absorbing sunlight by day so its markings glow vividly after dusk.
+
+### Natural Enemies
+
+Whenever Finneon leaps gracefully above the waves, swooping Wingull and Pelipper dive to snatch it from midair. In deeper waters, patrolling Sharpedo track its luminous fins through the gloom.

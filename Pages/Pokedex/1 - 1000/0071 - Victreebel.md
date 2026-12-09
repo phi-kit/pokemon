@@ -13,3 +13,13 @@ Victreebel evolves from Weepinbell upon exposure to a Leaf Stone, completing its
 ### Evolutions
 
 Victreebel is the final stage of its evolutionary line and has no further evolutions. Mature colonies are said to gather deep in uncharted rainforests where their sweet aroma fills the canopy.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Deep within steamy jungle basins, Victreebel forms vast colonies alongside Vileplume, Parasect, and Amoonguss, creating a tangled botanical labyrinth few outsiders dare enter. Acid-tolerant swamp dwellers like Muk and Quagsire move safely through its territory without triggering its ambush instincts.
+
+### Natural Enemies
+
+Victreebel faces fierce threats from flame-wielding apex predators such as Charizard, Magmar, and Talonflame that burn away its jungle canopies. Armored aerial hunters like Skarmory and Braviary also tear through its vines from above to raid its nesting clearings.

@@ -13,3 +13,13 @@ Arctibax evolves from Frigibax once the young ice dragon develops stronger limbs
 ### Evolutions
 
 When Arctibax's dorsal blade grows massive and its cryo-thermal core reaches peak intensity, it evolves into Baxcalibur. In this towering final form, it propels itself headlong like a living glacial spear.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Arctibax patrols frozen alpine ledges in calm coexistence with Abomasnow, Frosmoth, and Beartic, using its frigid breath to keep its mountain hollows locked in deep winter. Smaller frost-dwellers like Cryogonal occasionally drift near its icy caverns.
+
+### Natural Enemies
+
+Arctibax fiercely guards its jagged territory against rival alpine hunters such as Weavile, Mamoswine, and Cetitan. It also drives off Magmortar and Talonflame that attempt to thaw the glacial passes where it hunts.

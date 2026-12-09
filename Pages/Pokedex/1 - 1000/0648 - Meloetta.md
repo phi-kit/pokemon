@@ -17,3 +17,13 @@ Meloetta does not evolve into any other Pokémon. Instead of evolving, it expres
 ### Alternative Forms
 
 Meloetta shifts seamlessly between its Normal/Psychic Aria Forme and its Normal/Fighting Pirouette Forme whenever it performs its ancient melody, Relic Song. In Aria Forme, its flowing green hair resembles musical staves as it casts melodic psychic waves; in Pirouette Forme, its hair coils into a fiery crimson updo as it leaps into dazzling, martial dance strikes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Weaving enchanting melodies and graceful dances that calm troubled hearts, Meloetta harmonizes effortlessly with musical and artistic souls like Kricketune, Primarina, Gardevoir, Lilligant, and Victini. Peaceful woodland listeners like Audino and Deerling gather in rapt silence whenever it sings.
+
+### Natural Enemies
+
+Meloetta's delicate harmonies are painfully disrupted by ear-splitting, chaotic noisemakers and destroyers like Exploud, Noivern, Hydreigon, and Thundurus. Merciless hunters such as Genesect and Liepard also force it to slip quietly out of sight.

@@ -17,3 +17,13 @@ Solgaleo is the final stage of its cosmic evolutionary line and does not evolve 
 ### Alternative Forms
 
 When unleashing its full cosmic might, Solgaleo enters its Radiant Sun phase, illuminating its third eye and bathing its golden mane in blazing solar light. Its immense energy can also be absorbed by Necrozma via the N-Solarizer to create Dusk Mane Necrozma.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered as the emissary of the sun, Solgaleo stands in sacred alliance with Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini to safeguard Alola from cosmic upheaval. Radiant legends and solar spirits such as Ho-Oh, Volcarona, and Espeon also resonate harmoniously with its blazing aura.
+
+### Natural Enemies
+
+Solgaleo's foremost adversary is Necrozma, which relentlessly hunts the sun-devouring lion to seize and absorb its blinding light. It also confronts marauding Ultra Beasts like Nihilego, Buzzwole, and Guzzlord whenever they tear through dimensional rifts into its skies.

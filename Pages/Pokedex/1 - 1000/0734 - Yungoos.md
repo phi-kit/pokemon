@@ -13,3 +13,13 @@ Yungoos is the base stage of its evolutionary line and has no pre-evolutions. Dr
 ### Evolutions
 
 When a well-fed, mature Yungoos is bathed in the bright light of daytime, it evolves into Gumshoos. Its frantic pacing gives way to patient, methodical stakeouts along familiar trails.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Yungoos rarely forms warm bonds, yet it tolerates diurnal grassland neighbors like Mudbray and Tauros, darting through the brush they trample to flush out small prey. Along coastal meadows, it occasionally shares sunlit trails with Rockruff without sparking a fight, provided neither covets the same meal.
+
+### Natural Enemies
+
+Introduced to Alola specifically to curb overpopulation, Yungoos relentlessly hunts Alolan Rattata across fields and alleys during daylight hours. Its bad temper also leads to frequent scrapes with Pikipek, Salandit, and Togedemaru whenever their foraging routes intersect.

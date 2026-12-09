@@ -13,3 +13,13 @@ Machop is a first-stage humanoid species with no known pre-evolution. Even as a 
 ### Evolutions
 
 Through relentless physical conditioning and battle maturation, Machop bulks up into the powerhouse Machoke. Exchanging Machoke in a trade between trainers then unlocks its four-armed final form, Machamp.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Tirelessly lifting boulders along rocky foothills, Machop often trains beside Geodude, Makuhita, and Tyrogue, sharing steep scree slopes where heavy stones are plentiful. Hardy mountain grazers like Skiddo and Rhyhorn coexist peacefully near its training ledges.
+
+### Natural Enemies
+
+Machop is frequently harassed from above by swooping Pidgeotto, Fearow, and Gligar that exploit its focus on earthbound feats of strength. Psychic woodland dwellers like Kadabra and Drowzee also easily outmaneuver Machop when it wanders into forested valleys.

@@ -13,3 +13,13 @@ Pidgey is an initial-stage avian species with no known pre-evolution. Young Pidg
 ### Evolutions
 
 As Pidgey gains flight stamina and territorial confidence through maturation, it evolves into the larger and more assertive Pidgeotto. Continued growth and aerial mastery eventually lead to its final form, Pidgeot.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Pidgey flocks often forage across open grasslands alongside Sentret and Bidoof, exchanging sharp alarm calls whenever a shadow passes overhead. They also follow plowing Tauros and Miltank herds, snapping up insects flushed from the tall grass by the heavy hooves.
+
+### Natural Enemies
+
+Nesting Pidgey are prime targets for egg-stealing Ekans and Arbok, which slither silently up branches under cover of dusk. Larger raptors like Spearow, Fearow, and Murkrow also harass Pidgey flocks to steal their hard-won forage.

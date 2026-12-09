@@ -13,3 +13,13 @@ Swellow evolves from Taillow once the plucky young bird builds the endurance and
 ### Evolutions
 
 Swellow is the final form of its evolutionary family and does not evolve further. Circling high above the clouds, it spots distant prey and plunges downward at blinding speed to snatch it without ever missing.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swellow patrols high above sunlit savannas in loose aerial harmony with Pidgeot and Braviary, respecting distinct altitude bands while scanning the plains below. When circling over forests, its sharp shadow scatters pests away from the fruit-bearing branches tended by Tropius.
+
+### Natural Enemies
+
+Wurmple and Silcoon live in constant dread of Swellow's blinding dives, which pluck them from the canopy in an instant. Along rugged cliffs and stormy coasts, Kilowattrel and Manectric pose lethal threats that can ground even the swiftest Swellow.

@@ -13,3 +13,13 @@ Glaceon evolves from Eevee when exposed to the biting, crystalline aura of an Ic
 ### Evolutions
 
 Glaceon does not evolve further, representing the frost-adapted culmination of its branch in the Eevee family. By sharply lowering its internal temperature, it freezes surrounding moisture into glittering diamond dust.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Freezing the moisture in alpine air into sparkling flurries of diamond dust, Glaceon roams hushed winter peaks alongside Froslass, Alolan Ninetales, and coastal Dewgong.
+
+### Natural Enemies
+
+Blazing mountain dwellers like Magmortar and Infernape melt Glaceon's crystalline defenses on sight, while aggressive Weavile packs frequently try to drive the solitary ice dweller out of prime snowfields.

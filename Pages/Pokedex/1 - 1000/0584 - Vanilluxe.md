@@ -13,3 +13,13 @@ Vanilluxe is the final form of Vanillite, evolving from Vanillish when twin icy 
 ### Evolutions
 
 Vanilluxe does not evolve any further. Its twin-headed blizzard mastery marks the frigid culmination of its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Summoning swirling blizzards when both heads agree, Vanilluxe shares high frozen summits calmly with Cryogonal, Frosmoth, and Abomasnow. In deep winter, even solitary Lapras swim peacefully beneath the snowfalls it conjures over icy bays.
+
+### Natural Enemies
+
+Vanilluxe clashes violently with fiery titans like Volcarona, Darmanitan, and Chandelure that shatter its frigid mountain sanctuaries. Aggressive ice-shattering foes like Conkeldurr and Tyranitar also provoke its blinding snowstorms.

@@ -13,3 +13,13 @@ Wobbuffet evolves from the infant Pokémon Wynaut through natural maturation and
 ### Evolutions
 
 Wobbuffet is a fully evolved Pokémon and does not evolve further. It devotes its entire life to shielding its mysterious, eye-marked black tail from harm.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Secretive Wobbuffet hides its dark tail inside quiet cave alcoves, coexisting peacefully with Dunsparce, Shuckle, and Geodude that never bother to look behind it. At dusk, it occasionally emerges alongside Clefairy and Jigglypuff in moonlit clearings where no predators stir.
+
+### Natural Enemies
+
+Because Wobbuffet will never strike first, aggressive hunters like Houndour, Sneasel, and Arbok often lunge at it—only to be sent reeling by its astonishing counterforce. Persistent Sableye and Murkrow that try to peek at its hidden tail provoke an immediate, furious defense.

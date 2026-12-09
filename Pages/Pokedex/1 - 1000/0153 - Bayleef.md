@@ -13,3 +13,13 @@ Bayleef evolves from Chikorita once the young Grass-type has grown sufficiently 
 ### Evolutions
 
 Through continued maturation and battle experience, Bayleef evolves into Meganium. The curled buds around its neck unfurl into a massive, vibrant pink flower that radiates soothing energy capable of calming hostile opponents.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+The invigorating, spicy fragrance radiating from Bayleef's neck buds rallies tired travelers and energetic woodland grazers such as Stantler and Gogoat. Flocks of Swablu and Bellossom often gather around its resting groves to enjoy the revitalizing scent carried on the morning breeze.
+
+### Natural Enemies
+
+Because its spicy aroma stimulates aggression in nearby rivals, Bayleef frequently draws territorial challenges from Houndour and Primeape. Staravia and Fearow also harry it from above, attempting to snatch the aromatic shoots curling around its neck.

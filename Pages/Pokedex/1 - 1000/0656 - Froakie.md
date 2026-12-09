@@ -13,3 +13,13 @@ Froakie is the foundational stage of its evolutionary line and has no pre-evolut
 ### Evolutions
 
 Through agile leaps and disciplined combat practice, Froakie hones its speed and evolves into Frogadier. As Frogadier perfects its stealth and aquatic precision, it ultimately evolves into Greninja.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Froakie clings to mossy river stones alongside Politoed and Lotad, blending its springy foam into the churning whitewater of woodland streams. It also shares reed beds with Surskit, silently snatching stray insects while keeping watch for ripples on the surface.
+
+### Natural Enemies
+
+Swooping coastal birds like Pelipper and Kilowattrel patrol Froakie's ponds from above, eager to pluck it from exposed lily pads. Serpentine marsh predators such as Arbok and Ekans also stalk the shallows, forcing Froakie to leap away behind a burst of bubbles.

@@ -13,3 +13,13 @@ Mime Jr. is the baby stage of its evolutionary line and has no pre-evolution. Na
 ### Evolutions
 
 After honing its observational talent enough to master the move Mimic, Mime Jr. evolves into Mr. Mime. In the frosty climate of the Galar region, however, it adapts into Galarian Mr. Mime, which can subsequently mature even further into Mr. Rime.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Playfully copying the gestures and expressions of everyone it meets, Mime Jr. thrives in lively clearings alongside fellow performers and mimics like Smeargle, Chatot, and Spinda.
+
+### Natural Enemies
+
+Cunning predators such as Murkrow, Sneasel, and Houndour rarely fall for Mime Jr.'s frantic pantomime, forcing the tiny mimic to bolt into thorny undergrowth for safety.

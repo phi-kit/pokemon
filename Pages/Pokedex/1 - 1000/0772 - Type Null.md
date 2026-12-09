@@ -13,3 +13,13 @@ Type: Null has no pre-evolutions, as it is a synthetic Pokémon engineered by th
 ### Evolutions
 
 When Type: Null forms a deep, unwavering bond of trust with a partner, it summons the resolve to shatter its heavy control mask and evolve into Silvally. Freed from its restraint, its true speed and adaptability awaken.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bound by its heavy control mask, Type: Null gravitates toward perceptive, compassionate guardians like Absol, Lucario, and Gardevoir that sense its restrained nature without fear. Quiet wilds dwellers such as Lycanroc and Braviary also recognize its noble bearing from a distance.
+
+### Natural Enemies
+
+Even while restrained, Type: Null reacts with primal hostility toward extradimensional intruders like Nihilego, Buzzwole, and Pheromosa, instinctively bracing to confront them. Aggressive territorial predators such as Krookodile and Houndoom also provoke its latent ferocity when they corner it.

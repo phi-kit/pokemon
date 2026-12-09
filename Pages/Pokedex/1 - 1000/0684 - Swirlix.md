@@ -13,3 +13,13 @@ Swirlix is the initial stage of its evolutionary line and has no pre-evolutions.
 ### Evolutions
 
 Swirlix evolves into Slurpuff when it is traded while holding a Whipped Dream. Absorbing that decadent confection during the exchange transforms its wispy cotton fur into a dense, pastry-like form with a keen nose.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Swirlix bounces through berry groves and orchard edges alongside Milcery, Combee, and Spritzee, guided by a nose keen enough to sniff out ripe fruit from afar. Its sticky, cotton-like fur often carries sweet pollen that benefits Bellossom and Flabébé.
+
+### Natural Enemies
+
+Gluttonous foragers such as Munchlax, Gulpin, and Skwovet relentlessly chase Swirlix to steal its sugary hoards or nibble at its sweet-smelling fluff. Predatory Durant and Salandit also harass it whenever it lingers near fallen fruit.

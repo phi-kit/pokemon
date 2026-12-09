@@ -17,3 +17,13 @@ Palkia does not evolve into any other Pokémon. Dwelling in the rifts between pa
 ### Alternative Forms
 
 When resonating with the Lustrous Globe, Palkia transforms into its Origin Forme, taking on a soaring, centaur-like silhouette that echoes the majesty of its Creator. In this form, its ability to warp and rend spatial dimensions becomes unfathomably vast.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Stabilizing the vast fabric of space with every breath, Palkia reveres Arceus above all, shares distant cosmic kinship with star-born Jirachi, and heeds the calming presence of Mesprit when its realm grows turbulent.
+
+### Natural Enemies
+
+Palkia wages reality-shattering battles against Dialga along the borders of time and space, fiercely repels Giratina's incursions from the Distortion World, and intercepts extraterrestrial intruders like Deoxys.

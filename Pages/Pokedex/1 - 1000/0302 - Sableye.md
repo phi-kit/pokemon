@@ -17,3 +17,13 @@ Sableye does not evolve into any other Pokémon. Its eerie, gem-encrusted body r
 ### Alternative Forms
 
 When resonating with a Trainer's Key Stone while holding a Sablenite, Sableye undergoes Mega Evolution into Mega Sableye. The small ruby embedded in its chest swells into an enormous, gleaming crimson gemstone that it wields as an impenetrable shield against nearly any attack.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sableye skulks through the deepest subterranean galleries alongside Zubat and Duskull, sharing the pitch-black stillness where few surface dwellers ever venture. It occasionally tolerates nearby Roggenrola, whose rocky hides harbor flecks of stray minerals it can nibble without a fight.
+
+### Natural Enemies
+
+Carbink is Sableye's most coveted prey, relentlessly hunted through crystal caverns for the sparkling gems embedded in its body, though Gabite often swoops in to contest the same prized quarry. Sableye also wages bitter turf wars with Mawile over the darkest cave alcoves, trading ambushes in the gloom.

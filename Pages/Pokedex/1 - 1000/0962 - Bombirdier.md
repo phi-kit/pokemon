@@ -13,3 +13,13 @@ Bombirdier has no known pre-evolutions. From youth, it gathers shed chest feathe
 ### Evolutions
 
 Bombirdier is not known to evolve into any other Pokémon. Delighting in the loud crash of falling debris, it relies on keen aerial agility and mischievous precision throughout its adult life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Bombirdier occasionally perches along high mountain crags near Honchkrow and Mandibuzz, sharing a morbid amusement in watching chaos unfold below their cliffs. It also tolerates Murkrow scavenging the remnants of whatever it shatters from the sky.
+
+### Natural Enemies
+
+Known for delighting in loud crashes, Bombirdier relentlessly drops boulders from its chest-feather apron onto unsuspecting Klawf, Nacli, and Gogoat wandering beneath canyon cliffs. Its reckless aerial harassment also sparks fierce skyward battles with Corviknight, Braviary, and Talonflame.

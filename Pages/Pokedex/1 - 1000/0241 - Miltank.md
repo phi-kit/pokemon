@@ -13,3 +13,13 @@ Miltank is a standalone Pokémon with no pre-evolution. Raised on lush pastures,
 ### Evolutions
 
 Miltank does not evolve into any other Pokémon. Its vitality peaks after raising young, when the milk it produces becomes especially restorative.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Miltank grazes across lush green pastures in close, protective companionship with Tauros, Bouffalant, and Mareep, providing rich, nourishing milk that sustains young calves and weary woodland neighbors alike. Gentle Chansey and Gogoat often share its sun-drenched meadows.
+
+### Natural Enemies
+
+Packs of Houndour, Mightyena, and Lycanroc frequently prowl pasture borders hoping to cut off stragglers, only to be battered back by Miltank's rolling charges. Hungry Ursaring and Munchlax also sneak into its valleys in search of spilled milk and sweet clover.

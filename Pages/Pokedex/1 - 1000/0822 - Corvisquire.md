@@ -13,3 +13,13 @@ Corvisquire evolves from Rookidee after countless fearless skirmishes temper its
 ### Evolutions
 
 With further maturity and aerial dominance, Corvisquire develops gleaming steel plumage and evolves into Corviknight. Upon this change, it becomes the undisputed ruler of Galar's skies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clever Corvisquire sometimes cooperates loosely with Murkrow along rocky crags, both using dropped pebbles and twigs to pry beetles from crevices. It also watches over upland pastures frequented by Yamper, scavenging small pests flushed from the grass.
+
+### Natural Enemies
+
+Corvisquire faces bitter aerial competition from Skarmory and Swellow over the sharpest cliffside roosts. Ground-based predators like Thievul and Luxio also lie in wait whenever it descends to collect shiny stones.

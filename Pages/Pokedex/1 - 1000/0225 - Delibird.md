@@ -13,3 +13,13 @@ Delibird is a standalone Pokémon with no pre-evolution. Nesting on sheer, frigi
 ### Evolutions
 
 Delibird does not evolve into any other Pokémon. Famous for sharing its stored provisions with stranded mountaineers, it remains nimble and resourceful throughout its life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Generous Delibird carries bundles of berries in its rolled tail, freely sharing food with lost travelers and friendly tundra dwellers like Spheal, Snorunt, and Cubchoo. It also nests along icy coastal cliffs in cheerful harmony with Piplup and Eiscue.
+
+### Natural Enemies
+
+Delibird's bulging food sack makes it a prime target for thieving Sneasel, Murkrow, and Glalie lurking along snowy ridges. Overhead, predatory Braviary and Skarmory also pursue it across frozen valleys, forcing Delibird to hurl spare provisions to distract them.

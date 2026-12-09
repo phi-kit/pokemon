@@ -13,3 +13,13 @@ Quilladin evolves from Chespin after the young Spiny Nut Pokémon builds up its 
 ### Evolutions
 
 Through rigorous sparring and body-slamming practice that toughens its shell, Quilladin evolves into Chesnaught. Upon reaching this final stage, its compact husk expands into broad, spiked shielding capable of withstanding massive impacts.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Quilladin shares sunlit woodland clearings with Deerling and Skiddo, relying on their keen senses to spot approaching danger while it grazes on tender shoots. It often spars playfully with Bunnelby and Pachirisu, bolstering the resilience of its thick outer shell.
+
+### Natural Enemies
+
+Aggressive woodland predators like Pyroar and Ursaring test the durability of Quilladin's spiny armor when competing for fertile clearings. Swarming Durant and fire-breathing Houndoom also pose severe threats, forcing it to retreat into dense brambles.

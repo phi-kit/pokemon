@@ -13,3 +13,13 @@ Dustox is the final evolutionary stage of Cascoon, having begun life as a Wurmpl
 ### Evolutions
 
 Dustox does not evolve any further, spending its adult life fluttering through moonlit woodlands and strips of streetlamp light. Its antennae act like radar to locate fresh leaves to feed upon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dustox gathers around glowing nocturnal clearings alongside Venomoth and Illumise, drawn together by the soft luminescence of night-blooming flora and bioluminescent moss. It also shares dark forest canopies with Zubat, avoiding competition by feeding solely on tender leaves and sap.
+
+### Natural Enemies
+
+Noctowl and Crobat rule the midnight airways and hunt Dustox relentlessly, braving its clouds of toxic scales to snatch it from the air. In coastal woodlands, Masquerain and Dustox occasionally cross paths at dusk and drive one another off with frantic gusts.

@@ -13,3 +13,13 @@ Iron Treads has no known pre-evolutions. Identified as a futuristic Paradox Pok√
 ### Evolutions
 
 Iron Treads is not known to evolve into any other Pok√©mon. Built like an autonomous, high-speed cybernetic juggernaut, its mechanical frame undergoes no biological evolution.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Rolling with mechanical precision along the lower research paths of Area Zero, Iron Treads coordinates silently with Iron Bundle, Iron Hands, and Iron Moth, scanning the crystalline strata with cold efficiency. It also ignores native Magnezone that match its humming frequency.
+
+### Natural Enemies
+
+Iron Treads collides head-on with its primal counterpart Great Tusk, carving deep trenches into the crater floor during their relentless territorial duels. It also repels Sandy Shocks, Tyranitar, and Garganacl that obstruct its rolling transit routes.

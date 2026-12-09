@@ -17,3 +17,13 @@ Sandslash is the final stage of its evolutionary line and has no further evoluti
 ### Alternative Forms
 
 Alolan Sandslash is a regional variant whose dorsal quills are encased in thick, jagged icicles and whose hooked claws allow it to scale vertical glaciers effortlessly. It slices through deep snowbanks at blinding speed, kicking up freezing clouds of powder to ambush prey.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sandslash shares jagged canyon floors with Marowak, Dugtrio, and Donphan, maintaining an unspoken territorial respect as each excavates different strata of earth. Small desert scavengers like Silicobra often shelter in the cool, deep dens Sandslash leaves behind.
+
+### Natural Enemies
+
+Sandslash regularly clashes with Tyranitar, Krookodile, and Flygon over prime oasis-edge hunting grounds. Heavy rain-bringers like Politoed and aggressive water-dwellers such as Golduck also drive Sandslash away from desert rivers whenever seasonal floods arrive.

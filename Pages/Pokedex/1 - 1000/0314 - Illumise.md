@@ -13,3 +13,13 @@ Illumise has no pre-evolution and does not belong to a multi-stage evolutionary 
 ### Evolutions
 
 Illumise does not evolve further. Among its peers, an Illumise capable of choreographing the most elaborate aerial light displays earns the deepest admiration.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Illumise choreographs vast evening light displays by guiding flocks of Volbeat with its sweet, alluring aroma, turning quiet forest lakes into glowing sanctuaries shared with Beautifly and Dustox. Gentle Bellossom sometimes sway along the shoreline beneath the swirling trails of light.
+
+### Natural Enemies
+
+Sharp-eyed Murkrow and Ariados are drawn to the very fragrance Illumise uses to direct its partners, laying silken traps or diving from the shadowed canopy to ambush it. Territorial Ninjask also buzz aggressively through its twilight clearings when dusk arrives late.

@@ -13,3 +13,13 @@ Whiscash evolves from Barboach once the slippery mudfish matures into a fiercely
 ### Evolutions
 
 Whiscash is the final stage of its evolutionary family and does not evolve further. Voracious and nearly nocturnal, it swallows anything that moves near its muddy domain whole.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Whiscash claims sprawling marsh lakes where smaller mud-dwellers like Quagsire and Gastrodon coexist peacefully along the fringes, avoiding the deep center it fiercely guards. Its uncanny sensitivity to subterranean tremors occasionally warns riverside Swampert and Ludicolo of approaching quakes.
+
+### Natural Enemies
+
+Verdant wetland rivals like Ludicolo and Tangrowth pose a serious hazard to Whiscash, draining its vigor before it can trigger an earth-shaking tantrum. Predatory Gyarados and Crawdaunt that trespass into its prized lake provoke colossal, mud-churning brawls.

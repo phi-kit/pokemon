@@ -13,3 +13,13 @@ Delphox evolves from Braixen, tracing its origins back to the diminutive Fenneki
 ### Evolutions
 
 Delphox is the final stage of its evolutionary line and has no further evolutions. Its psychic foresight and command over blazing flames have reached their full natural potential.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Delphox dwells in secluded groves where it shares mystic vigilance with Gardevoir, Hatterene, and Ninetales, reading shifting currents of wind and flame to foresee approaching calamities. It also shelters timid forest spirits like Spritzee beneath its blazing aura during winter freezes.
+
+### Natural Enemies
+
+Swift aquatic stalkers like Greninja and Floatzel can snuff out Delphox's swirling vortexes of fire before its foresight takes hold. Cunning nocturnal predators such as Houndoom, Krookodile, and Tyranitar also invade its quiet sanctuaries to challenge its mastery.

@@ -13,3 +13,13 @@ Rhydon evolves from Rhyhorn once its brain expands slightly and its hind legs st
 ### Evolutions
 
 When Rhydon is exchanged in a trade between trainers while holding a Protector, its rugged hide fuses with heavy orange armor plates and its palms hollow into pressurized launchers, evolving it into Rhyperior.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Armored against molten rock and jagged scree, Rhydon shares volcanic calderas with Magmar, Torkoal, and Aggron, tolerating fellow heavyweights across vast mineral basins. Smaller cave-dwellers like Geodude and Aron feed on the ore veins exposed by its spinning drill horn.
+
+### Natural Enemies
+
+Rhydon engages in earth-shattering turf battles with Tyranitar, Nidoking, and Onix over prime mountain caves. Powerful aquatic and botanical apexes such as Blastoise, Gyarados, and Venusaur remain its most dangerous ecological foes.

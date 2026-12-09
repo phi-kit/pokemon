@@ -13,3 +13,13 @@ Boldore evolves from Roggenrola when its subterranean energy core swells beyond 
 ### Evolutions
 
 Boldore evolves into Gigalith when it undergoes the intense energetic exchange of a trade between Trainers. This surge compresses its crystalline lattice and fuses its core into a solar-absorbing furnace capable of unleashing devastating beams.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Glowing with leaked orange crystal energy, Boldore illuminates pitch-black tunnels for cave-dwelling neighbors like Swoobat, Ferroseed, and Carbink. It also shares subterranean aquifers calmly with Tynamo and Klink, respecting the quiet rhythm of deep caverns.
+
+### Natural Enemies
+
+Boldore clashes bitterly with Excadrill and Conkeldurr, whose relentless digging and heavy blows fracture its precious crystal growths. Territorial cave dragons like Druddigon also drive it from sun-warmed cavern mouths.

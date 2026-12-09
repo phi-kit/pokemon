@@ -13,3 +13,13 @@ Popplio is the earliest stage of its evolutionary line and has no pre-evolutions
 ### Evolutions
 
 Through diligent practice and natural maturation, Popplio evolves into the graceful, dance-loving Brionne. Once Brionne refines both its choreography and its resonant voice, it evolves into Primarina.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Popplio delights in playful surf alongside sociable coastal swimmers like Spheal and Buizel, bouncing salt-spray balloons back and forth across calm coves. It also shares sunlit sandbars peacefully with Corsola and Pyukumuku, practicing its acrobatics without disturbing the quiet tidepool residents.
+
+### Natural Enemies
+
+Popplio must stay vigilant against swift marine predators such as Carvanha and Sharpedo that patrol the deeper drop-offs beyond its coves. Overhead, opportunistic seabirds like Pelipper and Kilowattrel sometimes dive after distracted juveniles resting near the water's surface.

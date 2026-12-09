@@ -13,3 +13,13 @@ Throh does not evolve from any other Pokémon. Born with an innate instinct for 
 ### Evolutions
 
 Throh does not evolve into any other Pokémon. Instead of undergoing metamorphosis, it pursues lifelong perfection of its throwing techniques against towering foes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dedicated to mastering the art of throwing larger foes, Throh respects disciplined martial companions like Conkeldurr, Machamp, and Mienshao, sharing mountain trails without hostility. It also tolerates quiet alpine grazers such as Sawsbuck that watch its training from afar.
+
+### Natural Enemies
+
+Throh is locked in an iconic, lifelong martial rivalry with Sawk, constantly clashing in mountain clearings to prove whether its judo throws surpass Sawk's karate strikes. Territorial heavyweights like Bouffalant and Beartic also frequently test its throwing grip.

@@ -17,3 +17,13 @@ Ogerpon is not known to evolve into any other Pokémon. Its remarkable versatili
 ### Alternative Forms
 
 Ogerpon shifts its elemental typing and aura by donning four treasured masks: its signature Teal Mask of pure greenery, the aqua-infused Wellspring Mask, the blazing Hearthflame Mask, and the steadfast Cornerstone Mask. When Terastallizing while wearing any of these four masks, the mask expands into a radiant, crystalline visage that dramatically amplifies that mask's elemental aspect.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Playful, curious, and deeply kind beneath her fearsome masks, Ogerpon befriends gentle Kitakami woodland dwellers such as Furret, Vulpix, and Swadloon around the quiet slopes of Oni Mountain. Her joyous festivals also draw admiring Ribombee and Chimecho.
+
+### Natural Enemies
+
+Ogerpon holds an unyielding, righteous enmity toward Pecharunt and its treacherous trio—Okidogi, Munkidori, and Fezandipiti—who ambushed her and stole her cherished masks long ago. She fiercely drives them and any cruel raiders like Honchkrow away from her mountain home.

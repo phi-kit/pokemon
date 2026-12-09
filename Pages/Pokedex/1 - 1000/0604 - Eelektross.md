@@ -13,3 +13,13 @@ Eelektross is the final evolution of Tynamo, transforming from Eelektrik through
 ### Evolutions
 
 Eelektross does not evolve any further. Its Thunder Stone transformation represents the apex of its amphibious electrical lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hauling itself onto shorelines with powerful arms, Eelektross commands wary respect from deep-sea loners like Lanturn, Malamar, and Dragalge, which steer clear of its coastal raids. Inside magnetic caverns, it occasionally shares distant ledges with Klinklang.
+
+### Natural Enemies
+
+Eelektross wages ferocious battles along rocky shores and river mouths against Seismitoad, Carracosta, and Jellicent over coastal supremacy. In open waters, apex predators like Gyarados and Sharpedo fiercely challenge its relentless hunting runs.

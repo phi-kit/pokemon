@@ -13,3 +13,13 @@ Wimpod is the timid first stage of its evolutionary line and has no pre-evolutio
 ### Evolutions
 
 After enduring countless narrow escapes and accumulating strength, Wimpod sheds its cowardly habits and evolves into Golisopod. Its soft shell hardens into gleaming, diamond-tough battle armor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Wimpod acts as nature's coastal janitor, scavenging damp beaches and tidal rocks alongside quiet bottom-feeders like Pyukumuku, Krabby, and Corphish. By clearing away rotting seaweeds and debris, it keeps shorelines clean for gentle neighbors such as Corsola and Shellder.
+
+### Natural Enemies
+
+Skittish and quick to bolt, Wimpod is relentlessly pursued by sharp-eyed coastal hunters like Wingull, Pelipper, and Yungoos whenever it ventures onto open sand. It also steers wide of predatory traps laid by Sandygast and Mareanie along the tideline.

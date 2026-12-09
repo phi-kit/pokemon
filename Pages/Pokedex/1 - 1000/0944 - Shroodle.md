@@ -13,3 +13,13 @@ Shroodle is the initial stage of its evolutionary line, with no known pre-evolut
 ### Evolutions
 
 As Shroodle matures and its specialized diet enriches the pigments and potency of its venom, it evolves into Grafaiai. Its fingers lengthen, allowing it to paint vibrant, luminescent territorial markings onto forest trunks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Mellow by nature, Shroodle scurries through twilight forests alongside Impidimp and Phantump, nibbling sweet berries that enrich the venomous ink on its sharp front teeth. It also nests quietly near Foongus, benefiting from the toxic spores that deter casual browsers.
+
+### Natural Enemies
+
+Shroodle leaves pungent bite-marks on tree trunks to warn off prowling Meowth, Shinx, and Yungoos before they can corner it in the undergrowth. When startled by diving Murkrow or Staravia, it retaliates with a numbing nip before vanishing into hollow roots.

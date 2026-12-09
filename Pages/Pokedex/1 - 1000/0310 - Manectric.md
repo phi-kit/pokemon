@@ -17,3 +17,13 @@ Manectric is the final stage of its evolutionary line and does not evolve furthe
 ### Alternative Forms
 
 When holding a Manectite and resonating with a Trainer's Key Stone, Manectric undergoes Mega Evolution into Mega Manectric. An enormous, jagged mane shaped like a thunderbolt erupts across its back, surging with so much electrical energy that even Manectric struggles to contain its blistering speed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Manectric gathers beneath looming thunderheads alongside Jolteon and Luxray, drawing crackling energy from storm clouds while coordinating wide, sweeping hunts across the savanna. High above, migrating flocks of Kilowattrel ride the same electrical fronts without interfering.
+
+### Natural Enemies
+
+Packs of Mightyena and Houndoom fiercely contest Manectric's territory, staging ferocious twilight battles across the plains whenever hunting ranges overlap. Armored earth-shakers like Camerupt and Donphan easily withstand its lightning bolts and trample through its packs.

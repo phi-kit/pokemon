@@ -13,3 +13,13 @@ Purrloin is the base stage of its evolutionary family and does not evolve from a
 ### Evolutions
 
 As Purrloin grows sleeker and more cunning through experience, it evolves into Liepard. Its stride lengthens into a silent, predatory prowl, and its claws become far sharper and more formidable.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Opportunistic and sly, Purrloin occasionally shadows mischievous Pokémon like Zorua and Whimsicott, taking advantage of the distractions they create to pilfer unattended berries. It also tolerates quiet nocturnal neighbors like Woobat that stay well out of its hunting paths.
+
+### Natural Enemies
+
+Purrloin is constantly chased off by vigilant Watchog and protective Herdier whenever it sneaks near their shared foraging grounds. It also incurs the wrath of Minccino and Pidove, whose tidy nests and food stashes it shamelessly ransacks.

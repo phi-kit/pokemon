@@ -17,3 +17,13 @@ Kantonian Sandshrew evolves into Sandslash through physical maturation and diggi
 ### Alternative Forms
 
 Driven into snowy mountains by volcanic eruptions in ancient Alola, Sandshrew adapted into the Ice- and Steel-type Alolan Sandshrew. Its hide hardened into an igloo-like shell of steel coated in frost, trading the ability to roll into a tight ball for exceptional durability and sliding speed across ice.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sandshrew thrives in arid dunes alongside Trapinch, Phanpy, and Diglett, occasionally reusing their sprawling tunnel networks to escape blistering midday heat. Desert-dwelling Cacnea and Maractus also provide welcome shade and moisture-rich shelter near its burrows.
+
+### Natural Enemies
+
+Even curled into an armored ball, Sandshrew is hunted by sharp-beaked Fearow, Braviary, and Mandibuzz that try to drop it onto hard rocks from above. Burrow-raiding Ekans and swift Houndour also ambush Sandshrew when it surfaces at dusk to forage for insects.

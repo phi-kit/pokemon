@@ -13,3 +13,13 @@ Chandelure is the final stage of Litwick's lineage, evolving from Lampent throug
 ### Evolutions
 
 Chandelure does not evolve any further. Its soul-consuming chandelier form marks the spectral culmination of its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Waving its haunting violet flames in decrepit mansions, Chandelure shares spectral sanctuaries peacefully with Cofagrigus, Gengar, Dusknoir, and Jellicent. Fellow twilight mystics like Mismagius also drift calmly through its shadowed halls.
+
+### Natural Enemies
+
+Chandelure is deeply feared and opposed by life-giving guardians such as Volcarona, Audino, Musharna, and Victini, whose vitality it hungers to consume. Noble protectors like Stoutland and Absol also rally against its soul-burning blaze.

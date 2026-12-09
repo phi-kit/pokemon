@@ -13,3 +13,13 @@ Archeops evolves from Archen once the ancient feathered reptile develops broader
 ### Evolutions
 
 Archeops does not evolve any further. Its vibrant plumage and agile frame mark the completed stage of its ancient lineage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Hunting in coordinated packs across ancient skies and crags, Archeops shares a fierce prehistoric kinship with Aerodactyl and Tyrantrum, respecting their raw predatory prowess. Scavengers like Mandibuzz sometimes shadow its flocks from a cautious distance.
+
+### Natural Enemies
+
+Archeops clashes bitterly with dominant modern sky rulers like Braviary and Unfezant over high cliffside rookeries. On rocky ground, aggressive rivals such as Krookodile, Druddigon, and Excadrill fiercely contest its canyon hunting trails.

@@ -17,3 +17,13 @@ Basculegion is the final stage of White-Striped Basculin's evolutionary line and
 ### Alternative Forms
 
 Basculegion manifests in distinct male and female forms that reflect both appearance and combat temperament. Male Basculegion bear fiery crimson markings and channel the fierce wrath of their accompanying spirits into crushing physical strikes, whereas female Basculegion display tranquil pale-white fins and weave ghostly resentment into potent special attacks.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Powered by the lingering spirits of its fallen kin, Basculegion swims in solemn harmony with Milotic, Lapras, and Jellicent along misty rivers and coastal currents. Reverent spectral dwellers like Dhelmise also share deep estuaries with it undisturbed.
+
+### Natural Enemies
+
+Basculegion fiercely confronts ruthless aquatic marauders like Gyarados, Sharpedo, and Overqwil that prey upon river shoals. Voltage-crackling shore hunters like Luxray and Electivire also pose a grave hazard whenever it leaps up waterfalls.

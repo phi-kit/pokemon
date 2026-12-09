@@ -17,3 +17,13 @@ Standard Johto Corsola does not evolve any further. However, the Ghost-type Gala
 ### Alternative Forms
 
 In the Galar region, sudden ancient climate shifts wiped out local reefs and gave rise to Galarian Corsola, a bleached-white Ghost-type regional variant. Resembling dead coral strewn across old seafloors, it curses anyone who accidentally kicks it and drains the vitality of living creatures before eventually evolving into Cursola.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Corsola forms vibrant living reefs in warm tropical seas, providing essential shelter for Luvdisc, Finneon, Horsea, and Clamperl among its branching pink coral. Gentle Lapras and Mantine glide carefully around its colonies, keeping larger reef-wreckers at bay.
+
+### Natural Enemies
+
+Mareanie and Toxapex are Corsola's most relentless natural predators, trailing its colonies to feast directly on the regenerating coral branches atop its head. Warming ocean currents and aggressive Sharpedo or Bruxish also damage its fragile shallow-water sanctuaries.

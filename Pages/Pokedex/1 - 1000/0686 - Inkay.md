@@ -13,3 +13,13 @@ Inkay is the first stage of its evolutionary line and has no pre-evolutions. It 
 ### Evolutions
 
 Inkay undergoes a bizarre evolution into Malamar only when it matures while turned completely upside down. Inverting its body aligns its nervous system and light organs in a way that unlocks its potent hypnotic powers.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Inkay drifts through dim coastal waters alongside Lanturn, Finneon, and Chinchou, mingling its rhythmic bioluminescence with their gentle sea-glow. It occasionally shelters among drifting Jellicent tentacles where larger surface predators hesitate to dive.
+
+### Natural Enemies
+
+Swift marine hunters such as Sharpedo, Clawitzer, and Pelipper regularly target Inkay before its flashing light patterns can disorient them. Coastal scavengers like Wingull and Ariados along tidal rocks also snap at it when it rises to the surface.

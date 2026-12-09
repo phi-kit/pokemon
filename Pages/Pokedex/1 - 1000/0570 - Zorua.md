@@ -17,3 +17,13 @@ As Zorua matures and sharpens its mastery over phantasmal illusions, it evolves 
 ### Alternative Forms
 
 In the ancient Hisui region, Zorua existed as a Normal/Ghost-type regional variant known as Hisuian Zorua. Driven into harsh, snowy mountains by fearful humans, perished Zorua were reborn through bitter malice, projecting chilling illusions that sap the vigor of those they terrify.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Timid yet clever, Zorua disguises itself to travel safely alongside gentle woodland creatures like Deerling, Audino, and Vulpix, learning their habits while staying hidden. Mischievous sprites like Purrloin and Cottonee occasionally play brief tricks with it in twilight woods.
+
+### Natural Enemies
+
+Zorua flees immediately from sharp-nosed trackers like Herdier, Stoutland, and Watchog that can sniff right through its illusions. Ruthless forest predators like Liepard and Scolipede also force it to stay perpetually guarded.

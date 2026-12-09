@@ -13,3 +13,13 @@ Beautifly is the final stage of one branch of Wurmple's family, emerging from a 
 ### Evolutions
 
 Beautifly is fully matured and does not evolve further. Despite its delicate, colorful appearance, it possesses a surprisingly aggressive streak when defending its favorite flower beds.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Beautifly drifts from meadow to meadow alongside Butterfree and Roselia, pollinating sprawling wildflower fields as it sips sweet nectar with its coiled proboscis. It also shares sunlit glades with Sunflora, whose broad blossoms provide both nourishment and warm resting spots.
+
+### Natural Enemies
+
+Despite its delicate appearance, Beautifly is fiercely territorial and clashes violently with Combee and Ribombee over prime flower patches. Overhead, swift Swellow and Yanmega stoop from the sky to snatch Beautifly mid-flight.

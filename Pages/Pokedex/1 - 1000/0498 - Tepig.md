@@ -13,3 +13,13 @@ Tepig is the first stage of its evolutionary family and does not evolve from any
 ### Evolutions
 
 Through vigorous training and hearty nourishment, Tepig evolves into Pignite. Its internal furnace intensifies during this growth, prompting it to rise onto two sturdy legs and adopt a brawler's stance.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cheerful and food-motivated, Tepig happily forages for fallen berries alongside Lillipup and Pansear, gladly roasting tough fruit with sparks from its snout to share. It also enjoys the gentle company of Audino, which often tends to Tepig when it overeats or singes its own nose.
+
+### Natural Enemies
+
+Cunning thieves like Purrloin and Scraggy routinely try to snatch freshly roasted berries right out from under Tepig's snout. In damp riverbanks, territorial Tympole and Basculin splash it with chilly water to drive it away from lush shoreline bushes.

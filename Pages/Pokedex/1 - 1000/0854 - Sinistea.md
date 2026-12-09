@@ -17,3 +17,13 @@ Sinistea evolves into Polteageist when presented with a matching vessel to inhab
 ### Alternative Forms
 
 Sinistea exists in two subtle forms based on the porcelain cup it inhabits: the common Phony Form, which dwells in a mass-produced forgery, and the rare Antique Form, which occupies a genuine heirloom teacup bearing an authenticity stamp beneath its base.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sinistea drifts quietly through dim manor ruins and mossy shrines alongside Litwick and Phantump, sharing dusty alcoves far from sunlight. Playful Milcery also occasionally linger near its hiding spots, drawn by the faint aroma of steeped herbs.
+
+### Natural Enemies
+
+Inquisitive Nickit and Sableye frequently shatter Sinistea's treasured teacups while pawing through abandoned antiques. Fierce Houndour and Murkrow also spook it from its shelving whenever they prowl old ruins.

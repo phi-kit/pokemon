@@ -13,3 +13,13 @@ Ambipom evolves from Aipom once the mischievous monkey Pokémon hones its dexter
 ### Evolutions
 
 Ambipom does not evolve any further, standing as the fully mature culmination of the Aipom line. With dual tails so skilled it rarely needs its actual hands, it effortlessly cracks nuts and forms intricate linked rings with its troop.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Expressing trust by linking its twin tails into tight rings, Ambipom shares high forest canopies with Passimian and Oranguru, trading peeled nuts and fruits across the treetops. Nimble Mankey troops also forage along the same sun-dappled boughs.
+
+### Natural Enemies
+
+Cunning Weavile packs and roost-raiding Honchkrow flocks constantly contest Ambipom's favorite fruiting trees at twilight. Coiling Arbok also ambush it along thick branches when its hands are preoccupied with grooming its tails.

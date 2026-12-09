@@ -13,3 +13,13 @@ Mesprit is a Legendary Lake Guardian with no pre-evolution. Born alongside Uxie 
 ### Evolutions
 
 Mesprit does not evolve into any other Pokémon. Though its physical form rests deep beneath Lake Verity, its spirit wanders freely across the skies of Sinnoh.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting playfully above Lake Verity, the Being of Emotion remains deeply linked to Uxie and Azelf, while gentle spirits like Togekiss are naturally drawn to the warmth and empathy it radiates.
+
+### Natural Enemies
+
+Darkrai's suffocating nightmares, Spiritomb's ancient malice, and Giratina's distorted rage poison the pure emotions Mesprit gifted to living beings, making them its natural adversaries.

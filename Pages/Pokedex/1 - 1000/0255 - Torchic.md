@@ -13,3 +13,13 @@ Torchic is the foundational stage of its evolutionary line and has no pre-evolut
 ### Evolutions
 
 With dedicated training and steady growth, Torchic evolves into Combusken, developing powerful legs suited for swift, fiery kicks. With further discipline and combat mastery, Combusken eventually matures into the formidable martial artist Blaziken.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Torchic huddles closely with gentle pasture dwellers like Mareep and Skitty during chilly evenings, sharing the comforting warmth radiating from its internal flame sac. It also scratches alongside Pidove and Taillow in sunlit clearings to uncover fallen berries and tender shoots.
+
+### Natural Enemies
+
+Sly Poochyena and Zigzagoon stalk stray Torchic whenever they wander too far from cover, hoping to startle the chick before it can unleash a burst of sparks. Overhead, sharp-eyed Wingull and Murkrow watch for lone hatchlings crossing open meadows.

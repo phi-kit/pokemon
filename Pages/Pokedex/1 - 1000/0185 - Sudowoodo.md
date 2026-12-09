@@ -13,3 +13,13 @@ Sudowoodo evolves from the infant Pokémon Bonsly after the youngster masters th
 ### Evolutions
 
 Sudowoodo is a fully evolved Pokémon and does not evolve further. It spends its adult life standing rigidly along forest paths, fleeing only when rain threatens to expose its rocky nature.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sudowoodo stands motionless among groves of Trevenant, Exeggutor, and Abomasnow, blending into the woodland silhouette while gaining quiet shelter from passing storms. Pineco often mistakenly clings to its rocky branches, a harmless partnership Sudowoodo patiently endures.
+
+### Natural Enemies
+
+Sudowoodo panics at the slightest splash of water, fleeing immediately whenever playful Marill, Politoed, or Squirtle approach its clearing. Sharp-eyed Machoke and Conkeldurr also expose its disguise effortlessly, testing its sturdy stone frame in rough wrestling bouts.

@@ -13,3 +13,13 @@ Kartana has no pre-evolutions. Identified as Ultra Beast UB-04 Blade, this paper
 ### Evolutions
 
 Kartana does not evolve. Though light enough to flutter on a breeze, every crease of its origami-like body is honed sharp enough to cleave steel towers in a single silent stroke.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kartana drifts like a razor-sharp origami leaf through Ultra Forest, occasionally crossing paths peacefully with disciplined blade-wielders like Scyther, Gallade, and Bisharp that admire its precision. Fellow Ultra Beasts such as Celesteela and Pheromosa also give its paper-thin edges a respectful berth.
+
+### Natural Enemies
+
+Because Kartana slices effortlessly through steel towers and ancient trees alike, Tapu Bulu, Tapu Lele, and Silvally mobilize swiftly to contain its passage. Fire-wielding islanders such as Talonflame, Salazzle, and Turtonator also pose an immediate hazard to its papery body.

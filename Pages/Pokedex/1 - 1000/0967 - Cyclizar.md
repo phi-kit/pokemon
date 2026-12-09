@@ -13,3 +13,13 @@ Cyclizar has no known pre-evolutions. It has lived alongside humanity since anci
 ### Evolutions
 
 Cyclizar is not known to evolve into any other Pokémon. Researchers have noted intriguing structural echoes between Cyclizar and the enigmatic Paradox Pokémon Koraidon and Miraidon, though no direct evolutionary link connects them.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Friendly and swift, Cyclizar has traveled alongside Paldean communities, Mudsdale, and Gogoat since ancient times, welcoming the warmth of riders and companions against its cool scales. Across sunlit meadows, it also races playfully beside Rapidash and Zebstrika.
+
+### Natural Enemies
+
+Although gentle by nature, Cyclizar sprints away from or whips its tail at relentless highland hunters such as Houndoom, Lycanroc, and Talonflame. Deep in rugged mountain passes, it also stays well clear of territorial Salamence and Baxcalibur.

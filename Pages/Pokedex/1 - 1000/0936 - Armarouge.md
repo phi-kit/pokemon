@@ -13,3 +13,13 @@ Armarouge evolves from Charcadet upon donning the Auspicious Armor, a storied re
 ### Evolutions
 
 Armarouge is a final evolutionary stage and does not evolve further. It fights with unyielding honor, fusing its pauldrons into a blazing cannon to confront formidable foes head-on.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Guided by a strict code of honor, Armarouge stands shoulder to shoulder with Gallade, Lucario, and Gardevoir to defend sacred ruins and vulnerable travelers. Its warm, righteous presence also reassures Falinks and Aegislash, which recognize the noble warrior spirit forged into its ancient armor.
+
+### Natural Enemies
+
+Armarouge is locked in an eternal, bitter rivalry with Ceruledge, clashing whenever its honorable blaze meets the vengeful resentment of spectral blades. It also confronts merciless predators such as Houndoom, Spiritomb, and Hydreigon whenever they prey upon the weak.

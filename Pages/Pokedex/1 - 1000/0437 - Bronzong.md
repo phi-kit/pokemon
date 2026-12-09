@@ -13,3 +13,13 @@ Bronzong evolves from Bronzor once its metallic shell and telekinetic power reac
 ### Evolutions
 
 Bronzong does not evolve any further, representing the fully realized form of its ancient lineage. Some specimens have slumbered beneath the earth for over two millennia without losing their psychic vigor.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Revered since ancient times as a bringer of bountiful harvests, Bronzong summons life-giving rain clouds that draw grateful Politoed, Castform, and Pelipper from miles around. Its booming resonance heralds lush seasons across parched valleys.
+
+### Natural Enemies
+
+Drought- and sandstorm-bringing titans like Tyranitar, Hippowdon, and Ninetales clash violently with Bronzong whenever their arid domains collide with its rain-soaked portals.

@@ -13,3 +13,13 @@ Tentacool is a first-stage marine species with no known pre-evolution. Composed 
 ### Evolutions
 
 As Tentacool matures in deeper waters, its twin tentacles multiply into a sweeping array of venomous appendages and its orb grows brighter, marking its evolution into Tentacruel.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Drifting in shimmering coastal currents, Tentacool travels in massive blooms alongside Frillish, Staryu, and Wingull, riding tidal swells across open bays. Its venomous tendrils inadvertently shelter tiny Finneon and Horsea that dart safely through the drifting swarm.
+
+### Natural Enemies
+
+Despite its stinging tentacles, Tentacool is preyed upon by thick-skinned marine hunters like Lanturn, Pelipper, and Sharpedo. Voltage-wielding coastal raiders such as Electabuzz and Raichu also scatter Tentacool blooms along rocky beaches.

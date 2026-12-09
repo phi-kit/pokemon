@@ -17,3 +17,13 @@ Kyurem does not evolve into any other Pokémon. Instead of evolving, it reclaims
 ### Alternative Forms
 
 When the ancient artifact known as the DNA Splicers is used, Kyurem undergoes Absofusion to reunite with either Reshiram or Zekrom. Merging with Reshiram produces White Kyurem, blazing with searing truth-forged flames that melt away its icy shell; merging with Zekrom creates Black Kyurem, crackling with overwhelming electrical energy driven by fierce ideals.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+A hollow, frozen husk waiting endlessly for a hero to fill its void, Kyurem endures bitter solitude in glacial chasms, sharing at most a silent, distant coexistence with mindless subzero crystals like Cryogonal that survive its lethal chill.
+
+### Natural Enemies
+
+Kyurem hungers relentlessly to absorb Reshiram or Zekrom to restore the single primordial dragon it once was, placing it in eternal conflict with both. It is also fiercely opposed by Cobalion, Terrakion, Virizion, and Keldeo, who bravely defend the frozen wilds from its encroaching ice.

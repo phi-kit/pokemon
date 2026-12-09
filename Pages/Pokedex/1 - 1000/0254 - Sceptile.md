@@ -17,3 +17,13 @@ Sceptile has reached the pinnacle of its natural evolutionary line and does not 
 ### Alternative Forms
 
 When bonded deeply with a Trainer bearing a Key Stone and holding a Sceptilite, Sceptile can undergo Mega Evolution into Mega Sceptile. This temporary awakening grants it the Dragon type alongside Grass, reinforces its armored crest, and transforms its massive conifer-like tail into a detachable projectile it can regrow at will.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Sceptile acts as the undisputed steward of deep tropical jungles, nurturing the massive trees where Tropius roosts and scattering the nutrient-rich seeds on its back to revitalize the groves frequented by Shiftry and Breloom. Peaceful flocks of Altaria often rest in the tallest crowns under its silent protection.
+
+### Natural Enemies
+
+Apex predators like Salamence and Haxorus occasionally descend into Sceptile's wooded domain, provoking ferocious territorial duels across the treetops. Fire-breathing intruders such as Charizard and Magmar are met with immediate hostility, as a single stray ember threatens the entire forest.

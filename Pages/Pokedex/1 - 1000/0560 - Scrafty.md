@@ -13,3 +13,13 @@ Scrafty evolves from Scraggy after countless skirmishes toughen its skull and le
 ### Evolutions
 
 Scrafty does not evolve any further. Its armored shed-skin hood and bone-shattering kicks represent the mature peak of its line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Leading rough-and-tumble gangs across rocky wastes and city fringes, Scrafty maintains an uneasy camaraderie with fellow tough streetwise Pokémon like Toxicroak, Garbodor, and Pangoro when confronting common outsiders. Zoroark occasionally weaves illusions near its turf without conflict.
+
+### Natural Enemies
+
+Scrafty fiercely defends its claimed territory against Krookodile, Liepard, and Stoutland, delivering ruthless kicks to any rival that crosses its border. Disciplined martial artists like Mienshao and Sawk also despise its underhanded brawling tactics.

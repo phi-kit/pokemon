@@ -13,3 +13,13 @@ Dwebble is the initial stage of its evolutionary line and has no pre-evolution. 
 ### Evolutions
 
 As Dwebble grows larger and stronger, it abandons small pebbles for a massive slab of stratified bedrock and evolves into Crustle. Carrying this colossal geological shelter on its back strengthens its legs tremendously.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Carving cozy homes from boulders using acidic secretions, Dwebble coexists quietly with Shuckle, Torkoal, and Nosepass across stony hillsides and dry coastal cliffs. It occasionally shares sheltered rock crevices with Roggenrola when both are resting.
+
+### Natural Enemies
+
+Dwebble fiercely defends its stone shell from opportunistic predators like Krokorok, Scraggy, and Mandibuzz that try to pry it loose. Territorial cave dwellers such as Boldore and Drilbur also clash with it over the sturdiest desert boulders.

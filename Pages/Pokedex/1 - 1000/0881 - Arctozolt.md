@@ -13,3 +13,13 @@ Arctozolt has no pre-evolutions, having been revived from the unlikely pairing o
 ### Evolutions
 
 Arctozolt does not evolve into any other Pokémon. Its quirky blend of icy hindquarters and spark-producing upper body undergoes no further transformation.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Arctozolt shivers peacefully across glacial flats alongside Abomasnow, Glaceon, and Eiscue, whose frigid presence keeps the ice on its upper body comfortably preserved. Playful Rotom also hover nearby, intrigued by the static its shivering generates.
+
+### Natural Enemies
+
+Swift, aggressive hunters like Weavile and Lucario exploit Arctozolt's sluggish gait across snowy plains. Intense heat-radiators like Coalossal and Magmortar also force it to flee deep into frozen caverns.

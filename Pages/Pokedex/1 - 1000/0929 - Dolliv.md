@@ -13,3 +13,13 @@ Dolliv evolves from Smoliv once the shy sprout develops a taller, leafy form and
 ### Evolutions
 
 When Dolliv's canopy thickens and its compassionate spirit deepens, it evolves into Arboliva. In this final stage, it spreads wide boughs heavy with revitalizing olives capable of nourishing barren soil.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dolliv generously shares its fresh, aromatic olive oil with traveling Gogoat, Florges, and Audino, fostering peaceful sanctuaries along sunlit Paldean hillsides. Its thriving branches also provide welcome shade for small pollinators like Ribombee and Butterfree.
+
+### Natural Enemies
+
+Dolliv turns fiercely defensive when greedy scavengers like Greedent, Murkrow, and Squawkabilly strip its branches without restraint. It also avoids Pyroar and Houndoom, whose fiery presence risks igniting the rich oils stored inside its fruit.

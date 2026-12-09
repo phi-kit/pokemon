@@ -13,3 +13,13 @@ Zeraora has no pre-evolutions. This Mythical thunderclap predator lacks an inter
 ### Evolutions
 
 Zeraora does not evolve. Running as swiftly as a bolt of lightning, it tears through the air on magnetic currents while its fur bristles with blinding blue arcs.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Racing like a bolt of lightning across stormy plateaus, Zeraora shares a silent kinship with swift electric guardians like Raikou, Tapu Koko, and Jolteon. Disciplined wilderness fighters such as Lucario and Luxray also earn its respect when protecting fragile habitats.
+
+### Natural Enemies
+
+Zeraora relentlessly battles rampaging Ultra Beasts—most notably Guzzlord, Buzzwole, and Xurkitree—tearing into them with electrified claws to save devastated lands. It also drives off destructive apex bullies like Tyranitar, Krookodile, and Houndoom that terrorize peaceful valleys.

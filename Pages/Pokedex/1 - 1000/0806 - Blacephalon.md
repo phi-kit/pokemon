@@ -13,3 +13,13 @@ Blacephalon has no pre-evolutions. Known as Ultra Beast UB Burst, this whimsical
 ### Evolutions
 
 Blacephalon does not evolve. It prances up to startled onlookers and casually detaches its own head to detonate it in a blinding firework display, stealing their vitality in the confusion.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dazzling and erratic, Blacephalon prances through twilight clearings alongside theatrical or spectral Pokémon like Chandelure, Mr. Mime, and Gengar, sharing a flair for eerie spectacle. Other whimsical Ultra Beasts such as Poipole and Xurkitree occasionally linger near its firework displays.
+
+### Natural Enemies
+
+Because Blacephalon detonates its own head to startle prey and drain their vitality, Tapu Lele, Tapu Fini, and Silvally move swiftly to banish it back into the Ultra Wormhole. Water-wielding guardians like Primarina and Milotic also douse its explosive sparks before they ignite coastal towns.

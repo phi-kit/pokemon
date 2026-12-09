@@ -13,3 +13,13 @@ Celebi is a Mythical Pokémon with no known pre-evolution. Revered as the Voice 
 ### Evolutions
 
 As a Mythical Pokémon, Celebi does not evolve into any other form. Wherever it passes, lush grass and blossoming trees spring to life, and it is said to leave behind a gleaming egg carried from the future.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Gliding through time to nurture ancient woods, Celebi shares a timeless kinship with forest guardians such as Shaymin, Trevenant, and Virizion, bringing vibrant spring blossoms wherever it lingers. Gentle woodland dwellers like Meganium, Bellossom, and Deerling flourish in the verdant shrines it protects.
+
+### Natural Enemies
+
+Celebi fiercely opposes forces that ravage old-growth forests or twist the flow of nature, clashing with destructive wildfires sparked by Entei or Houndoom packs as well as space-warping disturbances from Palkia and Dialga. Rampaging Tyranitar and Scolipede swarms tearing through sacred groves also draw its swift, restorative intervention.

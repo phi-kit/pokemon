@@ -13,3 +13,13 @@ Galvantula evolves from Joltik after outgrowing its reliance on borrowed static 
 ### Evolutions
 
 Galvantula does not evolve any further. Its mastery of electrified webs and ambush tactics represents the mature peak of its arachnid line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Weaving glowing traps of electrified silk across caverns and forest eaves, Galvantula shares Chargestone Cave peacefully with Klinklang, Ferrothorn, and Eelektrik, each occupying distinct niches. Fellow web-spinners like Ariados keep to separate canopies to avoid conflict.
+
+### Natural Enemies
+
+Galvantula preys upon flying cave and woodland dwellers like Swoobat, Unfezant, and Emolga, ensnaring them in paralyzed webs. It also wages fierce turf wars against Excadrill, Scolipede, and Durant colonies over prime subterranean corridors.

@@ -13,3 +13,13 @@ Combusken evolves from Torchic as its internal flame intensifies and its physiqu
 ### Evolutions
 
 Once Combusken refines its fighting spirit and learns to channel its blazing heat through both limbs and instincts, it evolves into Blaziken. This final stage towers over its predecessor and can clear a thirty-story building in a single bound.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Combusken often trains along rocky riverbanks and hillsides alongside Makuhita and Meditite, pushing its stamina and kicking cadence in unspoken sparring rivalries that sharpen all three species. It also shares sunlit scrublands peacefully with Electrike, whose blistering sprints match its own relentless conditioning.
+
+### Natural Enemies
+
+Territorial Primeape and Zangoose frequently take Combusken's loud, spirited cries as a direct challenge, sparking bruising brawls across the foothills. In damp ravines, ambush predators like Marshtomp and Quagsire quickly douse its fiery momentum.

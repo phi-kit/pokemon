@@ -13,3 +13,13 @@ Victini is a Mythical Pokémon that does not evolve from any other species. Anci
 ### Evolutions
 
 Victini does not evolve into any other Pokémon. Its body already generates an infinite supply of fiery, energizing power that it shares with trusted allies, leaving no further biological stage to attain.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Victini radiates boundless warmth and vitality, naturally drawing gentle, altruistic Pokémon like Audino and Meloetta to its hidden sanctuaries. When it trusts steadfast guardians such as Cobalion or Lilligant, it shares surges of invigorating energy that embolden them during times of crisis.
+
+### Natural Enemies
+
+Because its endless inner fire is coveted across the land, Victini is relentlessly pursued by domineering apex predators like Hydreigon and ruthless hunters such as Genesect. It also flees the draining presence of Chandelure, whose spectral flames seek to siphon away its radiant life force.

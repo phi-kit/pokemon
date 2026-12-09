@@ -13,3 +13,13 @@ Ceruledge evolves from Charcadet after claiming the Malicious Armor, a cursed ve
 ### Evolutions
 
 Ceruledge is a final evolutionary stage and does not evolve further. Willing to strike from the shadows without hesitation, it drains the vitality of opponents with its blazing spectral swords.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Shrouded in lingering grudges, Ceruledge keeps silent company with Chandelure, Dusknoir, and Banette amid forgotten battlefields and shadowed ruins. It also shares a cold, unspoken understanding with Weavile and Zoroark, fellow nocturnal stalkers that strike without hesitation.
+
+### Natural Enemies
+
+Ceruledge harbors an intense, consuming enmity toward Armarouge, despising its honorable restraint and seeking every chance to cut through its armored defense. It also cuts down interfering guardians such as Gallade, Lucario, and Gardevoir that attempt to bar its relentless pursuit.

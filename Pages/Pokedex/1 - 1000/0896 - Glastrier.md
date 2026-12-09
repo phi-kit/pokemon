@@ -17,3 +17,13 @@ Glastrier does not evolve into any other Pokémon. Its belligerent strength and 
 ### Alternative Forms
 
 While Glastrier has no independent alternate form, it can unite with the Legendary monarch Calyrex through the mystical Reins of Unity. Bound together, Glastrier serves as the frost-armored mount for Ice Rider Calyrex, combining its ferocious chill with Calyrex's regal intellect.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Though fiercely proud in the wild, Glastrier forms a legendary partnership with Calyrex, lending its overwhelming icy might to the Crown Tundra's monarch. Cold-hardy giants like Mamoswine, Abomasnow, and Avalugg also weather its freezing aura without flinching.
+
+### Natural Enemies
+
+Spectrier is Glastrier's bitterest rival steed, with the two proud stallions clashing over dominance across the snowy Crown Tundra. Blazing volcanic titans like Heatran and Volcarona, as well as disciplined Lucario, also challenge its icy hooves.

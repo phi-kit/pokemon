@@ -13,3 +13,13 @@ Dewpider is the base stage of its evolutionary line and has no pre-evolutions. B
 ### Evolutions
 
 As Dewpider matures and its hydro-bubble grows tougher and more buoyant, it evolves into Araquanid. Its slender legs lengthen into towering stilts capable of striding swiftly over ponds and marshes.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Dewpider shares tranquil freshwater ponds and reed beds with fellow water-skimmers like Surskit and Poliwag, hunting tiny surface morsels while keeping its air bubble intact. It also rests peacefully among floating Lotad pads, using their broad leaves as shade from the midday heat.
+
+### Natural Enemies
+
+Dewpider clashes regularly with Surskit's larger rivals and agile pond predators such as Yanma, Basculin, and Corphish over submerged hunting stones. On land, swooping birds like Wingull and Pikipek try to puncture its fragile water bubble before it can retreat beneath the surface.

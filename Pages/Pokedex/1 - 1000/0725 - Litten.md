@@ -13,3 +13,13 @@ Litten is the base stage of its evolutionary line and has no pre-evolutions. Fro
 ### Evolutions
 
 As Litten grows stronger and its internal flames intensify, it evolves into Torracat, developing a fiery bell-like sac at its throat. Upon reaching full physical maturity and fierce fighting spirit, Torracat evolves into Incineroar.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Litten keeps a guarded distance from most Pokémon, though it occasionally shares sunlit ledges and dry rock crevices with quiet felines like Meowth and Glameow. It also tolerates warm-bodied companions such as Torkoal, curling up nearby to absorb lingering embers during cool island nights.
+
+### Natural Enemies
+
+Litten bristles immediately when confronted by boisterous pack hunters like Rockruff and Yungoos, arching its back and igniting shed furballs to keep them at bay. Coastal scavengers such as Wingull and Krabby also provoke its ire whenever they attempt to steal fish it has dragged ashore.

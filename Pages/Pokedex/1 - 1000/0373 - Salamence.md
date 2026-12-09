@@ -17,3 +17,13 @@ Salamence stands at the summit of its natural evolutionary line and does not evo
 ### Alternative Forms
 
 When holding a Salamencite and resonating with a Trainer's Key Stone, Salamence undergoes Mega Evolution into Mega Salamence. Its twin wings fuse into a colossal, razor-sharp crimson crescent blade, and it tucks its forelegs into its streamlined armored vest to slice through the air at supersonic speed—though the overwhelming rush of power can make it dangerously aggressive.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Salamence rules the high mountain skies as a proud, solitary tyrant, yet it maintains a distant, mutual acknowledgment with fellow draconic sovereigns like Dragonite and Flygon across vast aerial borders. High-soaring Braviary and Skarmory sometimes ride the distant thermal wakes it leaves behind.
+
+### Natural Enemies
+
+Frost-wielding predators like Glalie, Weavile, and Mamoswine represent Salamence's greatest natural foil, capable of freezing its crimson wings mid-dive. When its fiery temper flares, fierce territorial battles erupt against Metagross, Garchomp, and Altaria across entire mountain ranges.

@@ -13,3 +13,13 @@ Furret evolves from Sentret through natural maturation and battle experience. It
 ### Evolutions
 
 Furret is a fully evolved Pokémon and does not evolve further. Its remarkable agility and slender build serve it well throughout its adult life.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Furret's narrow, winding tunnel networks occasionally intersect with those of Diglett and Zigzagoon, forming shared underground escape routes beneath rolling plains. It also maintains friendly terms with Linoone and Pachirisu, exchanging forage scraps near the edges of hedgerows.
+
+### Natural Enemies
+
+Rattata and Raticate are among Furret's most bitter rivals, frequently raiding its dens and sparking high-speed chases through tall grass. Above ground, Pidgeot and Arbok remain constant threats, forcing Furret to slip into crevices too narrow for either predator to follow.

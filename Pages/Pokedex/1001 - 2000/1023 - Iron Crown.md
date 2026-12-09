@@ -13,3 +13,13 @@ Iron Crown has no known pre-evolutions. A futuristic Paradox Pokémon echoing th
 ### Evolutions
 
 Iron Crown is not known to evolve into any other Pokémon. Launching razor-sharp beams of radiant energy from its luminous S-shaped horns, it undergoes no evolutionary transformation.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Standing in poised, analytical command over Area Zero's metallic strata, Iron Crown coordinates seamlessly with Iron Boulder, Iron Leaves, and Iron Valiant. Its luminous psychic blades also resonate faintly with the disciplined bearing of native Cobalion.
+
+### Natural Enemies
+
+Iron Crown slices cleanly through primal challengers like Raging Bolt, Walking Wake, and Roaring Moon with calculated, unerring strikes. It also subdues aggressive native sovereigns such as Kingambit and Baxcalibur.

@@ -17,3 +17,13 @@ Lilligant does not evolve into any other Pokémon. Whether blooming as the seren
 ### Alternative Forms
 
 In the ancient Hisui region, Lilligant appeared as a regional variant known as Hisuian Lilligant, a Grass/Fighting-type Pokémon with slender, muscular legs honed by traversing snowy peaks. Moving with the poised grace of a ballerina, it delivers devastating spinning kicks while its crown emits an invigorating fragrance that rallies allies.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Exuding a calming floral fragrance that soothes weary minds, Lilligant flourishes alongside its meadow counterpart Whimsicott, as well as Leavanny, Audino, and Swanna. Even proud guardians like Serperior and Virizion respect the serene beauty of its sunlit groves.
+
+### Natural Enemies
+
+Lilligant must guard its prized blossom from jealous or destructive woodland threats like Scolipede, Liepard, and Mandibuzz. Intense heat from roaming Darmanitan or Volcarona can wilt its delicate petals, forcing it to seek cool, shaded sanctuaries.

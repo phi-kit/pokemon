@@ -13,3 +13,13 @@ Torkoal has no pre-evolution and stands alone in its evolutionary line. Dwelling
 ### Evolutions
 
 Torkoal does not evolve into any other Pokémon. If its internal fire ever begins to fade, it grows sluggish and listless until it can refuel its furnace with fresh coal.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Torkoal bunkers down inside abandoned coal seams and volcanic tunnels alongside Carkol, Slugma, and Numel, sharing the rich veins of fuel that keep its internal furnace glowing. Its drifting plumes of soot-scented smoke even alert nearby Aron to freshly exposed mineral beds.
+
+### Natural Enemies
+
+Aggressive Excadrill and Graveler frequently bulldoze through Torkoal's coal-rich caverns, forcing the tortoise to retreat into its shell behind billowing screens of black smoke. Downhill near hot springs, territorial Golduck and Swampert swiftly douse its fiery defenses.

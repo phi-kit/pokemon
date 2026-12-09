@@ -13,3 +13,13 @@ Chikorita is a base-stage Pokémon with no known pre-evolution. It hatches direc
 ### Evolutions
 
 As Chikorita matures and gains battle experience, it evolves into Bayleef, developing a ring of curled, spicy leaves around its neck. With further growth and seasoned combat, Bayleef eventually reaches its final form as Meganium, a towering Pokémon whose breath can revive withered flora.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Chikorita basks in sunlit clearings alongside Sunflora and Hoppip, sharing warm meadows where the soothing aroma of its head leaf calms nearby herbivores. It also maintains a gentle rapport with Butterfree and Beautifly, which are drawn to the sweet herbal scent it emits while resting.
+
+### Natural Enemies
+
+The fragrant leaf atop Chikorita's head makes it a frequent target for hungry Pidgeotto and Spearow swooping over open grasslands. It also steers clear of Venonat and Paras, whose acidic spores and nibbling mandibles can quickly damage its tender foliage.

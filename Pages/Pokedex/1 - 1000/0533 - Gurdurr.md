@@ -13,3 +13,13 @@ Gurdurr evolves from Timburr after tireless lifting and physical conditioning. P
 ### Evolutions
 
 Gurdurr evolves into Conkeldurr when subjected to the potent energetic resonance of a trade between Trainers. This surge matures it into a seasoned master builder capable of swinging twin concrete pillars with effortless grace.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Proudly wielding heavy steel girders, Gurdurr bonds with fellow disciplined laborers and martial trainees such as Machoke, Throh, and Sawk. It also cooperates peacefully with Boldore and Klink near rocky quarries where sturdy girders and stone abound.
+
+### Natural Enemies
+
+Gurdurr frequently clashes with stubborn rivals like Pignite, Excadrill, and Crustle over prime mountain training grounds. Cunning urban troublemakers such as Scrafty and Liepard also taunt its pride by attempting to steal or trip its steel beam.

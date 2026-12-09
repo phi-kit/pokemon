@@ -13,3 +13,13 @@ Poliwag is a first-stage amphibian species with no known pre-evolution. Newly ha
 ### Evolutions
 
 As Poliwag grows sturdy legs and arms through aquatic maturation, it evolves into Poliwhirl. From Poliwhirl, the lineage splits: a Water Stone produces the muscular Poliwrath, while an energy exchange during a trade while holding a King's Rock awakens the melodious Politoed.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Poliwag gathers in clear, weed-choked ponds alongside Squirtle, Psyduck, and Lotad, using its translucent skin to blend into the rippling shallows while grazing on algae. Gentle dragonflies like Yanma and Surskit skim safely above its pools without disturbing the tadpoles.
+
+### Natural Enemies
+
+Vulnerable on land and small in the water, Poliwag is eagerly hunted by Pidgey, Wingull, and Spearow swooping low over pond margins. Underwater ambushers such as Krabby, Tentacool, and Ekans along the bank also prey heavily on solitary Poliwag.

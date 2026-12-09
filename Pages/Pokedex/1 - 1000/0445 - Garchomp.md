@@ -17,3 +17,13 @@ Garchomp does not evolve further through natural growth, standing as the apex pr
 ### Alternative Forms
 
 When holding a Garchompite and linked to a Trainer's Key Stone, Garchomp undergoes Mega Evolution into Mega Garchomp. Excess energy melts its forelimbs into massive crimson scythes, driving it into a terrifying, destructive rampage.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Soaring at jet-like speeds across desert mountains, Garchomp shares vast arid borders with apex titans like Tyranitar, Flygon, and Hippowdon, each respecting the other's hunting range during swirling sandstorms.
+
+### Natural Enemies
+
+Garchomp wages legendary aerial turf wars against Salamence high above jagged peaks, while agile Gliscor relentlessly contest its canyon roosts. Cunning Weavile packs also ambush Garchomp whenever winter blizzards force it down from the ridges.

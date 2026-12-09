@@ -13,3 +13,13 @@ Sandy Shocks has no known pre-evolutions. As an ancient Paradox Pokémon emergin
 ### Evolutions
 
 Sandy Shocks is not known to evolve into any other Pokémon. Aggressive and fiercely charged with ancient electromagnetism, it remains a singular temporal phenomenon.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Crackling with untamed prehistoric magnetism, Sandy Shocks stalks the mineral-rich slopes of Area Zero alongside Great Tusk and Raging Bolt, drawing iron sand from the earth to fortify its stride. It also attracts wild Magnezone mesmerized by its archaic electromagnetic pulse.
+
+### Natural Enemies
+
+Sandy Shocks unleashes jagged arcs of lightning against futuristic rivals such as Iron Treads, Iron Thorns, and Iron Hands whenever their metallic frames disrupt its magnetic field. It also drives off Garchomp and Excadrill burrowing near its iron-sand dunes.

@@ -13,3 +13,13 @@ Starmie evolves from Staryu upon exposure to a Water Stone, developing a second 
 ### Evolutions
 
 Starmie is the final stage of its evolutionary line and has no further evolutions. Spinning its geometric body like a high-speed propeller, it glides effortlessly through ocean depths and channels psychic energy from its core.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Emitting faint radio waves toward the night sky from deep reefs, Starmie shares quiet ocean trenches with Lanturn, Lapras, and Slowbro, forming a luminous nocturnal reef network. Smaller star-gazing species like Clefairy and Lunatone are sometimes observed near the shores where Starmie surfaces.
+
+### Natural Enemies
+
+Starmie fiercely repels abyssal predators such as Sharpedo, Tentacruel, and Malamar that attempt to shatter its jewel-like core. High-voltage marine hunters like Zapdos and dark-water ambushers like Crawdaunt also pose severe threats across open bays.

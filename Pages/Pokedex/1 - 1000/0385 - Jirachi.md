@@ -13,3 +13,13 @@ Jirachi is a Mythical Pokémon with no pre-evolution. Encased in a protective cr
 ### Evolutions
 
 Jirachi does not evolve into any other Pokémon. According to timeless folklore, any heartfelt wish written upon the paper-like tags fluttering from its head will be granted when it stirs from its celestial slumber.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Jirachi awakens for seven brief days each millennium beneath the light of a passing comet, welcomed in hushed wonder by celestial watchers like Clefable, Lunatone, and Solrock. Benevolent guardians such as Cresselia and Altaria quietly watch over its crystalline slumber during the long centuries between awakenings.
+
+### Natural Enemies
+
+Covetous shadow-dwellers like Sableye, Gengar, and Darkrai are drawn to the immense cosmic energy radiating from Jirachi's awakening, forcing it to unleash defensive blasts of starlight even in its sleep. Fierce subterranean titans like Tyranitar and Metagross can also inadvertently threaten its secluded resting caverns.

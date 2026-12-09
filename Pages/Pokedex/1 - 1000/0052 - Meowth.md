@@ -17,3 +17,13 @@ Kantonian Meowth matures through streetwise experience into the sleek Persian. A
 ### Alternative Forms
 
 Meowth exhibits remarkable regional adaptability: Alolan Meowth is a haughty Dark-type variant bred by Alolan royalty, while Galarian Meowth is a fierce, bearded Steel-type variant shaped by seafaring clans until parts of its body turned to iron. Additionally, Kantonian Meowth imbued with Gigantamax energy can become Gigantamax Meowth, stretching its torso skyward while its glowing forehead coin radiates immense wealth and power.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Clever and nocturnal, Meowth prowls moonlit alleys and scrubland edges alongside Murkrow, Glameow, and Purrloin, united by a shared obsession with shiny trinkets and dropped scraps. It sometimes shadows wandering Snorlax or Rattata trails to scavenge unattended food caches.
+
+### Natural Enemies
+
+Meowth routinely tangles with territorial Growlithe, Houndour, and Mankey over prime urban rooftops and woodland foraging paths. Larger nocturnal hunters like Noctowl, prowling Houndoom, and swooping Fearow also chase Meowth from open clearings.

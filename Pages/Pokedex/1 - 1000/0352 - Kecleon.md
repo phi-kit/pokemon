@@ -13,3 +13,13 @@ Kecleon has no pre-evolution and remains a solitary species throughout its life.
 ### Evolutions
 
 Kecleon does not evolve further. In addition to camouflaging itself to ambush passing insects with its long, sticky tongue, its body shifts its very elemental type to match the last attack directed at it.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Kecleon blends seamlessly into dense jungle boughs alongside Nuzleaf and Sudowoodo, sharing a quiet appreciation for camouflage and patience among the mossy trunks. Peaceful Slakoth drowsing on neighboring limbs rarely notice—or mind—the chameleon creeping silently past.
+
+### Natural Enemies
+
+Sharp-eyed predators like Swellow, Absol, and Lucario easily spot the unchangeable crimson zigzag stripe across Kecleon's belly, ruining its ambush in an instant. Agile brawlers like Breloom and Blaziken also overwhelm Kecleon before its shifting hide can adapt.

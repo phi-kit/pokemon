@@ -13,3 +13,13 @@ Cascoon evolves from Wurmple when the larva conceals itself beneath fallen leave
 ### Evolutions
 
 When its internal metamorphosis reaches completion, Cascoon splits open its hardened casing and evolves into Dustox. The newly emerged moth takes to the night skies, drawn irresistibly to bright city lights.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Cascoon conceals itself beneath fallen leaves and hollow logs alongside Spinarak and Venonat, benefiting from the dim, undisturbed undergrowth those nocturnal neighbors favor. Its muted purple silk blends seamlessly beside patches of Shroomish sheltering in the same damp rot.
+
+### Natural Enemies
+
+Sharp-beaked Noctowl and Murkrow rummage through the nocturnal leaf litter, striking at any Cascoon whose silk catches the moonlight. Opportunistic Poochyena and Zigzagoon also nose under rotting logs, though Cascoon remembers every injury it endures.

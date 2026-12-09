@@ -13,3 +13,13 @@ Hippopotas is the first stage of its evolutionary line and has no pre-evolution.
 ### Evolutions
 
 Through steady growth and survival in harsh deserts, Hippopotas evolves into Hippowdon. Its body expands to immense proportions, enabling it to whip up blinding sandstorms from the ports along its back.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Submerging itself in warm desert sand with only its eyes peeking out, Hippopotas travels in small herds alongside Sandile, Trapinch, and Cacnea, sweating fine sand grains that keep its hide dry.
+
+### Natural Enemies
+
+Predatory Cacturne stalk slow-moving Hippopotas across moonlit dunes, while swooping Gligar and Flygon strike from above before it can sink completely beneath the sand.

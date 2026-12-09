@@ -13,3 +13,13 @@ Greedent evolves from Skwovet once its small frame can no longer contain its imm
 ### Evolutions
 
 Greedent is the final stage of its evolutionary line and does not evolve further. Its sturdy build and boundless capacity for storing snacks mark its full maturity.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Greedent tolerates placid, fruit-bearing giants like Tropius and Abomasnow, lingering beneath their branches to scoop up every fallen berry it can stuff into its tail. It occasionally shares winter burrows with Munchlax, though both keep a wary eye on their respective caches.
+
+### Natural Enemies
+
+Thievul regularly raid Greedent's hidden berry larders, relying on speed to outrun the furious squirrel once its theft is discovered. Aggressive foraging rivals like Ursaring and Snorlax also clash with Greedent whenever a bumper berry grove cannot satisfy them all.

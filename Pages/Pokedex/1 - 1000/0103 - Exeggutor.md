@@ -17,3 +17,13 @@ Exeggutor is the final stage of its evolutionary line and has no further evoluti
 ### Alternative Forms
 
 Alolan Exeggutor is a Grass- and Dragon-type regional variant revered by Alolans as Exeggutor's true, ancestral form. Stretching over thirty-five feet skyward, it gains a fourth independent head on its tail to guard its rear while swinging its colossal neck like a battering ram.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Towering over tropical groves like a living grove of palms, Exeggutor provides breezy canopy shade for Tropius, Bellossom, and Comfey while its fallen fruit nourishes smaller forest grazers. Swarms of Butterfree and Vivillon often roost safely among its high fronds.
+
+### Natural Enemies
+
+Exeggutor is fiercely targeted by scythe-limbed insects like Scyther, Pinsir, and Heracross that slice at its sturdy trunk to reach its sweet sap. Fire-breathing rivals such as Charizard and Magmar, as well as icy Weavile, pose severe threats to its tropical groves.

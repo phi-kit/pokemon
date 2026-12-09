@@ -13,3 +13,13 @@ Emboar is the final evolution of Tepig, maturing from Pignite after mastering bo
 ### Evolutions
 
 Emboar does not evolve into any other Pokémon. Its mastery of flame-wreathed brawling represents the culmination of its evolutionary line.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Deeply loyal to those it considers comrades, Emboar stands shoulder to shoulder with stalwart protectors like Stoutland and Conkeldurr to defend mountain passes from rampaging threats. It also shares a boisterous mutual respect with Darmanitan, occasionally competing in friendly tests of fiery endurance.
+
+### Natural Enemies
+
+Emboar clashes violently with proud, aggressive rivals such as Samurott and Seismitoad when coastal or marshland territories overlap. Ruthless apex predators like Krookodile and Hydreigon also draw its blazing fury whenever they threaten weaker wildlife under its protection.

@@ -13,3 +13,13 @@ Magcargo evolves from Slugma as it matures and accumulates intense volcanic heat
 ### Evolutions
 
 Magcargo is a fully evolved Pokémon and does not evolve further. Its molten core and hardened volcanic shell mark the mature stage of its species.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Radiating intense volcanic heat, Magcargo shares molten caldera ledges with Magmortar, Camerupt, and Coalossal, thriving in superheated zones few other species can endure. Smaller fire-dwellers like Litleo and Houndour occasionally warm themselves near its glowing shell during freezing mountain nights.
+
+### Natural Enemies
+
+Heavy-bodied ground and water dwellers such as Rhydon, Donphan, and Blastoise easily shatter Magcargo's brittle, cooled-lava shell in territorial disputes. It also avoids misty mountain passes patrolled by Milotic and Lapras, whose chilling spray dims its internal flames.

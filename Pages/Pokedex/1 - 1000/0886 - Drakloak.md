@@ -13,3 +13,13 @@ Drakloak evolves from Dreepy once the tiny phantom gains enough strength and vel
 ### Evolutions
 
 Through continued aerial mastery and battle seasoning, Drakloak evolves into Dragapult. Its sleek head broadens into a stealth-wing silhouette with hollow horns designed to launch twin Dreepy at supersonic speeds.
+
+## Natural Allies & Enemies
+
+### Natural Allies
+
+Instinctively nurturing, Drakloak gets along warmly with caring species like Kangaskhan, Chansey, and Indeedee, occasionally even cradling small, willing companions atop its head if it feels restless. Gentle Lapras also welcome its gliding shadow over quiet lakes.
+
+### Natural Enemies
+
+Sharp-clawed hunters like Weavile and Grimmsnarl actively stalk Drakloak through dusk-lit marshes, trying to ambush it from cover. Fierce Hatterene and territorial Hydreigon also drive it away from dense forest canopies.
