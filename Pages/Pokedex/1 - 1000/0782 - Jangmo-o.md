@@ -1,6 +1,6 @@
 # #0782 Jangmo-o
 
-![Jangmo-o](../1%20-%201000%20(Images)/0782.jpg)
+![Jangmo-o](../../../Images/0782.jpg)
 
 Forged by harsh canyon winds, Jangmo-o trains relentlessly on rocky cliffs and refuses ever to turn its back on a rival. It strikes the heart-shaped scale on its forehead against stones and fellow Jangmo-o alike, both to harden its armor and to signal challenges. Canyon travelers say the echoing metallic clacks sound like miniature war drums, inspiring folklore that ancient Alolan warriors modeled their codes of honor after this proud, unyielding dragon.
 

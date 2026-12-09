@@ -1,6 +1,6 @@
 # #0591 Amoonguss
 
-![Amoonguss](../1%20-%201000%20(Images)/0591.jpg)
+![Amoonguss](../../../Images/0591.jpg)
 
 Towering silently over shadowy bogs, Amoonguss sways its twin Poké Ball-capped arms in a slow, hypnotic dance meant to entice unsuspecting prey within striking range. Though its oversized disguise rarely fools seasoned Trainers, startled woodland creatures still wander straight into its suffocating clouds of slumbering spores. Competitive lore celebrates this deceptive fungus as a master of redirection, drawing every reckless blow toward itself while allies strike unchecked. Old marsh tales warn hikers never to follow swaying red-and-white lights through fog.
 

@@ -1,6 +1,6 @@
 # #0078 Rapidash
 
-![Rapidash](../1%20-%201000%20(Images)/0078.jpg)
+![Rapidash](../../../Images/0078.jpg)
 
 Capable of galloping at 150 miles per hour after just ten strides, Rapidash races across plains with its fiery mane streaming like a comet's tail. Competitive by nature, it instinctively chases speeding trains or rival Pokémon, its hooves barely grazing the ground as its flames flare brighter with every surge of speed. Courier guilds pass down legends of Rapidash outrunning lightning storms along Kanto's highways, leaving charred hoofprints that glow until dawn. Only the steadiest riders can stay astride once it hits full stride.
 

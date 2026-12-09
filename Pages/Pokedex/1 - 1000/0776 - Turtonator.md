@@ -1,6 +1,6 @@
 # #0776 Turtonator
 
-![Turtonator](../1%20-%201000%20(Images)/0776.jpg)
+![Turtonator](../../../Images/0776.jpg)
 
 Inhabiting active volcanoes, Turtonator feeds on sulfur and molten minerals that accumulate as a volatile, explosive crust across its spiked carapace. Because its armored back detonates violently at the slightest physical shock—a signature defense known as Shell Trap—it must expel excess fire and fumes through its nostrils and vulnerable belly port. Alolan mountaineers pass down cautionary tales of travelers mistaking slumbering Turtonator for slag boulders, fueling local folklore that certain calderas are living minefields guarding ancient volcanic craters.
 

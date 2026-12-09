@@ -1,6 +1,6 @@
 # #0509 Purrloin
 
-![Purrloin](../1%20-%201000%20(Images)/0509.jpg)
+![Purrloin](../../../Images/0509.jpg)
 
 Purrloin disarms wary targets by batting its emerald eyes and performing clumsy, adorable tricks, only to swipe valuables the instant their guard drops. Its thefts are rarely driven by hunger; the mischievous feline simply delights in watching flustered victims search empty pockets. Streetlore across Castelia City warns tourists never to smile back at a stray Purrloin perched on a café awning. If cornered, it bristles with razor claws and slips cleanly into narrow shadow-strewn alleys.
 
