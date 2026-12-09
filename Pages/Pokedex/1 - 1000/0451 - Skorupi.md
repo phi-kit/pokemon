@@ -1,3 +1,5 @@
 # #0451 Skorupi
 
+![Skorupi](../1%20-%201000%20(Images)/0451.jpg)
+
 Buried beneath arid sands with only its twin tail-claws poised above the dunes, Skorupi waits motionless for unsuspecting prey to wander within striking range. Once it latches on with its pincers, it injects a virulent neurotoxin and refuses to let go until the venom takes hold, enduring up to a year without food in harsh deserts. Desert nomads whisper that sudden cold snaps render these ambushers sluggish as stone, turning the feared stalkers into slumbering relics beneath the frost.
