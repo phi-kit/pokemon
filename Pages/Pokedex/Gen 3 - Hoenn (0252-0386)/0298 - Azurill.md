@@ -1,6 +1,6 @@
 # #0298 Azurill
 
-![Azurill](../../../Images/0298.jpg)
+![Azurill](../../../Images/gen3/0298.jpg)
 
 Tethered to a bouncy tail brimming with essential nutrients, tiny Azurill slings its orb like a lasso to catapult itself over thirty feet through the air or bob effortlessly atop rushing streams. When startled near riverbanks, it hurls that buoyant tail toward threats while letting out piercing cries for nearby Marill. Longtime Pokédex scholars still fondly recall an old biological quirk in which some female Azurill mysteriously shifted gender upon evolving—a quirk quietly smoothed over in modern records. Today, children simply delight in watching flocks bounce like rubber balls.
 

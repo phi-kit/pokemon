@@ -1,6 +1,6 @@
 # #0174 Igglybuff
 
-![Igglybuff](../../../Images/0174.jpg)
+![Igglybuff](../../../Images/gen2/0174.jpg)
 
 Squishy and buoyant as a warm marshmallow, Igglybuff rolls and bounces relentlessly down hillsides once it builds momentum, unable to brake until it bumps into something soft. Because its delicate vocal cords are still immature, singing for too long leaves its throat hoarse, prompting it to gargle cold, clear spring water. Nursery lore claims mothers sing lullabies beside wild Igglybuff hollows, teaching the bouncy puffs gentle melodies before their voices mature. Whenever it tumbles safely into clover, a faint sweet scent lingers in the breeze.
 

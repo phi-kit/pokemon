@@ -1,6 +1,6 @@
 # #0655 Delphox
 
-![Delphox](../../../Images/0655.jpg)
+![Delphox](../../../Images/gen6/0655.jpg)
 
 Gazing deeply into the flame atop its wooden wand, Delphox enters a serene trance that sharpens its psychic sight to glimpse events yet to unfold. With a flick of its fur-draped arm, it hurls telekinetic vortices scorching at over five thousand degrees. Completing Kalos's mythic mage archetype, Delphox embodies centuries of quiet scholarship rather than brute force. Old Kalosian mystics whisper that elder Delphox read the rise and fall of kingdoms inside a single drifting ember.
 

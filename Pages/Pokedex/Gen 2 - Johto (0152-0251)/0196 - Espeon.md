@@ -1,6 +1,6 @@
 # #0196 Espeon
 
-![Espeon](../../../Images/0196.jpg)
+![Espeon](../../../Images/gen2/0196.jpg)
 
 Bound to its trainer by deep daytime trust, Espeon’s velvety lavender fur is so acutely sensitive that it reads minute shifts in air currents to foresee weather and incoming attacks. The crimson gem upon its forehead glows softly as it unleashes psychic waves, while its forked tail quivers whenever it anticipates an opponent’s next move. Johto legends pair it with Umbreon as twin reflections of sunlit devotion and moonlit vigilance. Whispered tales claim an Espeon can sense its partner’s silent worries long before they are spoken.
 

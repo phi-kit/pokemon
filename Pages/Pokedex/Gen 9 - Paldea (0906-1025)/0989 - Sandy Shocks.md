@@ -1,6 +1,6 @@
 # #0989 Sandy Shocks
 
-![Sandy Shocks](../../../Images/0989.jpg)
+![Sandy Shocks](../../../Images/gen9/0989.jpg)
 
 Striding across Area Zero's rocky slopes on spindly legs formed from magnetized iron sand, Sandy Shocks resembles a savage, ancient Magneton. Jarring bolts and horseshoe magnets jut from its three fused spheres, crackling with wild ground-born static whenever intruders approach. Skeptical scholars marvel at how a supposedly ten-thousand-year-old creature sports metallic screws, joking that natural lodestones somehow dreamed up modern machinery ahead of schedule. When it unleashes violent sandstorms charged with electricity, no compass within miles can point true north.
 

@@ -1,6 +1,6 @@
 # #0971 Greavard
 
-![Greavard](../../../Images/0971.jpg)
+![Greavard](../../../Images/gen9/0971.jpg)
 
 Buried up to the flickering ghostly candle atop its skull, Greavard waits patiently in graveyards and moonlit fields for someone to notice its lonely whimper. The moment a traveler shows it a flicker of kindness, this overly affectionate pup leaps up for belly rubs while unwittingly draining their life force. Caretakers say you should never pet one for too long without snacks on hand, yet ghost-type trainers still call it the sweetest hazard in Paldea.
 

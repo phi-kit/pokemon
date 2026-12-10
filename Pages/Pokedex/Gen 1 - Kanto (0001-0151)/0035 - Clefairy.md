@@ -1,6 +1,6 @@
 # #0035 Clefairy
 
-![Clefairy](../../../Images/0035.jpg)
+![Clefairy](../../../Images/gen1/0035.jpg)
 
 Shy by day inside the echoing caverns of Mount Moon, Clefairy emerges on nights of the full moon to link hands and dance in luminous rings. Absorbing lunar light through the wings on its back lets it float effortlessly above mossy clearings as spectators watch in hushed awe. Astral theorists have long whispered that Clefairy arrived aboard an ancient meteoroid, pointing to its starlike silhouette and uncanny reverence for Moon Stones.
 

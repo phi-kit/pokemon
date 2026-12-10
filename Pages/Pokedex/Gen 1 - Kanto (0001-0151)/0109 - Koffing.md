@@ -1,6 +1,6 @@
 # #0109 Koffing
 
-![Koffing](../../../Images/0109.jpg)
+![Koffing](../../../Images/gen1/0109.jpg)
 
 Buoyed by volatile, lighter-than-air toxins swirling inside its thin hide, Koffing drifts lazily around landfills and industrial vents while gorging on rotting refuse. Whenever temperature rises or a foe startles it, the skull-marked sac swells visibly, venting noxious fumes that bring tears to the eyes before threatening a violent explosion. Urban ecologists view its hazard emblem as nature’s own chemical warning label, born from Kanto’s rapid smokestack era just like feral Grimer.
 

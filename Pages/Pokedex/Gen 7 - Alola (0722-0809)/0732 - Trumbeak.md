@@ -1,6 +1,6 @@
 # #0732 Trumbeak
 
-![Trumbeak](../../../Images/0732.jpg)
+![Trumbeak](../../../Images/gen7/0732.jpg)
 
 By bending its supple beak, Trumbeak modulates over a hundred distinct trumpet calls, forming raucous flocks capable of drowning out coastal surf. It swallows Berries whole and hoards their hard seeds in its throat pouch, firing rapid-fire volleys whenever predators intrude. Naturalists observe that its shrill fanfares summon nearby Pikipek whenever rich orchards are discovered. According to rural Alolan lore, rival flocks occasionally settle border disputes with thunderous dawn brass duels rather than physical clashes.
 

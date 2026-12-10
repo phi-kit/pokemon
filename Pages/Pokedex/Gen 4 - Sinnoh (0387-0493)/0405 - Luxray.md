@@ -1,6 +1,6 @@
 # #0405 Luxray
 
-![Luxray](../../../Images/0405.jpg)
+![Luxray](../../../Images/gen4/0405.jpg)
 
 When Luxray's golden irises ignite, its X-ray vision pierces thick walls and dense undergrowth, letting the apex feline track hidden prey or lost cubs. Sustaining that power drains vast bio-electricity, forcing it to sleep away long afternoons. Observers often wonder why so shadowy a hunter lacks the Dark typing, theorizing its black pelt instead traps solar heat to recharge between sprints. To travelers lost in northern fog, those luminous eyes appear as a guardian's lantern.
 

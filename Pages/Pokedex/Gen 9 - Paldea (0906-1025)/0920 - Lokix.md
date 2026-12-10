@@ -1,6 +1,6 @@
 # #0920 Lokix
 
-![Lokix](../../../Images/0920.jpg)
+![Lokix](../../../Images/gen9/0920.jpg)
 
 Normally stalking rocky scrublands upright on two legs, Lokix unfolds its folded third pair of limbs to enter relentless Showdown Mode. Once anchored in that high-power stance, this Bug/Dark fighter unleashes blistering Axe Kicks capable of overwhelming larger foes, though the surge rapidly drains its stamina. Young trainers across Paldea revere it like a masked tokusatsu hero, trading painted wooden figurines modeled after Lokix's dramatic, scarved silhouette.
 
