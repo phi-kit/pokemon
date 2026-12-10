@@ -1,6 +1,6 @@
 # Pokemon
 
-AI based Pokemon Pokedex entries.
+AI based Pokemon Pokedex entries. Played around with auto AI generated images for the Pokdex entries, but not all images look like it matches the actual Pokemon. Will have to re-render each entry with actual training data if I want to get more accurate images.
 
 ## License
 
