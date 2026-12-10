@@ -33,3 +33,14 @@ Fierce woodland predators like Luxio and Weavile ambush Staravia whenever it swo
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Staravia exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Staravia gains Intimidate as its standard Ability, lowering opposing Pokémon's Attack by one stage upon entering battle. Its Hidden Ability is Reckless, a Rare offensive trait that increases the damage of recoil-inducing attacks by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Brave Bird** *(Uncommon)* — A reckless 120-power Flying-type dive that inflicts one-third of the damage dealt back onto the user.
+- **Final Gambit** *(Rare)* — The user faints to deal fixed Fighting-type damage equal to its remaining HP.

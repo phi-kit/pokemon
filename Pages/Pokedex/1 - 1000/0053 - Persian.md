@@ -35,3 +35,15 @@ Persian engages in vicious, high-stakes turf wars with Arcanine, Houndoom, and P
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Persian relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Persian possesses Limber (Uncommon, granting immunity to paralysis) and Technician (Uncommon, boosting moves of 60 base power or less by 50%). Its Hidden Ability is Unnerve (Uncommon), while Alolan Persian gains the Rare Fur Coat, which halves all physical damage taken.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Pay Day** *(Rare)* — Scatters gleaming coins at the opponent for 40 base Normal damage, boosted by Technician, while generating bonus money post-battle.
+- **Power Gem** *(Uncommon)* — Fires an 80-power special Rock beam from its forehead jewel, giving Persian rare special coverage.
+- **Parting Shot** *(Rare)* — Available to Alolan Persian; lowers the target's Attack and Special Attack by one stage before immediately switching out.

@@ -32,3 +32,14 @@ Dewpider clashes regularly with Surskit's larger rivals and agile pond predators
 - **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
 
 As a dual **Water / Bug**-type Pokémon, Dewpider exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dewpider possesses the Rare line-exclusive Ability Water Bubble alongside the Hidden Ability Water Absorb. Water Bubble halves incoming Fire-type damage, grants immunity to burns, and doubles the power of Dewpider's Water-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Liquidation** *(Uncommon)* — A Water-type physical attack with a 20% chance to lower the target's Defense, dealing enormous damage when doubled by Water Bubble.
+- **Spider Web** *(Rare)* — A Bug-type status move that ensnares the target in sticky silk, preventing it from switching out or fleeing.

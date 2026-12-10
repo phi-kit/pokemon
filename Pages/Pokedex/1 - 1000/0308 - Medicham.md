@@ -36,3 +36,15 @@ Cunning spectral ambushers like Sableye and Gengar exploit the quiet mountain ru
 - **Resistances (0.5×):** Fighting, Rock
 
 As a dual **Fighting / Psychic**-type Pokémon, Medicham exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Fighting**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Rock**. On the downside, it must stay cautious against **Flying**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Medicham—and Mega Medicham—possesses Pure Power (Unique to Meditite and Medicham), doubling its physical Attack stat and granting Mega Medicham one of the highest effective Attack stats in Pokémon history. Its Hidden Ability is Telepathy (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Uncommon)* — A devastating 130-power Fighting-type strike that hits with absurd force under Pure Power, risking crash damage on a miss.
+- **Zen Headbutt** *(Uncommon)* — Focuses psychic energy into its forehead for Psychic-type physical damage with a 20% flinch chance.
+- **Acupressure** *(Rare)* — Applies pressure to a key point to sharply raise one random stat of the user or an ally by two stages.

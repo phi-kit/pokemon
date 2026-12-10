@@ -32,3 +32,14 @@ Pack hunters like Houndoom and Manectric test Flaaffy's resolve along mountain m
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Flaaffy exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flaaffy retains Static to punish contact moves and the Uncommon Hidden Ability Plus for cooperative Special Attack amplification in multi-battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Guard** *(Rare)* — Buffers its body with dense wool to raise Defense by three stages in a single turn.
+- **Power Gem** *(Uncommon)* — Fires a sparkling ray of Rock-type light from the glowing orb on its tail.

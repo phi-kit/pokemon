@@ -38,3 +38,15 @@ Scizor clashes intensely with Heracross, Pinsir, and Vikavolt over prime sap-ric
 - **Immunities (0×):** Poison
 
 As a dual **Bug / Steel**-type Pokémon, Scizor exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Ice**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. Its primary defensive hazard is a glaring 4× weakness to **Fire** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scizor has Swarm and the Rare Ability Technician, which boosts the power of moves with 60 base power or less by 50%. Its Uncommon Hidden Ability, Light Metal, halves its weight to reduce Low Kick and Grass Knot damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bullet Punch** *(Uncommon)* — A signature Technician-boosted +1 priority Steel-type punch that strikes first with devastating reliability.
+- **Dual Wingbeat** *(Uncommon)* — Strikes the foe twice with 40-power Flying blows, each boosted to 60 power by Technician to break sashes and Substitutes.
+- **Bug Bite** *(Uncommon)* — Bites the target with Technician-amplified Bug damage while stealing and consuming any Berry the target holds.

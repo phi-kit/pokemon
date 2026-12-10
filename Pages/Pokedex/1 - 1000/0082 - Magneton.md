@@ -35,3 +35,14 @@ Magneton's greatest natural foes are earth-shakers like Dugtrio, Rhydon, and Nid
 - **Immunities (0×):** Poison
 
 As a dual **Electric / Steel**-type Pokémon, Magneton exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magneton retains the Rare Magnet Pull to trap and eliminate opposing Steel-types, Sturdy (Uncommon), and the Rare Hidden Ability Analytic, which powers up attacks by 30% when moving last or hitting a switching foe.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tri Attack** *(Rare)* — Fires a tri-elemental 80-power special blast with a 20% chance to inflict burn, freeze, or paralysis.
+- **Zap Cannon** *(Rare)* — Unleashes a massive 120-power Electric orb at 50% accuracy that guarantees paralysis whenever it hits.

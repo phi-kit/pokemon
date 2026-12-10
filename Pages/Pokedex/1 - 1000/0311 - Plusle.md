@@ -32,3 +32,15 @@ Grumpy subterranean dwellers like Diglett and Sandslash are irritated by Plusle'
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Plusle exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Plusle's standard Ability is Plus (Uncommon), boosting its Special Attack by 50% when paired with an ally possessing Plus or Minus. Its Hidden Ability, Lightning Rod (Uncommon), absorbs Electric-type moves to raise its Special Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Helping Hand** *(Uncommon)* — Cheers on an ally with +5 priority, increasing the power of that teammate's attack by 50% for the turn.
+- **Nasty Plot** *(Uncommon)* — Stimulates its brain with clever schemes to sharply raise its Special Attack by two stages.
+- **Baton Pass** *(Rare)* — Switches out while passing its accumulated Special Attack or Agility boosts to a teammate.

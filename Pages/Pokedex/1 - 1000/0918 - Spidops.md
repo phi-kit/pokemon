@@ -32,3 +32,15 @@ Spidops remains locked in bitter territorial conflict with Scyther and Kleavor, 
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Spidops exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spidops has Insomnia as its standard Ability and Stakeout (Rare) as its Hidden Ability. Stakeout punishes opponents attempting to switch out against its traps by doubling damage against incoming foes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Silk Trap** *(Unique)* — Spidops's signature protective move shields it from incoming attacks and lowers the Speed of any foe that makes direct contact by one stage.
+- **Sticky Web** *(Rare)* — Sets an entry hazard of sticky silk on the opponent's side of the field that drops the Speed of grounded switch-ins.
+- **First Impression** *(Rare)* — A powerful +2 priority Bug-type strike that only succeeds on the very first turn Spidops is in battle.

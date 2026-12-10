@@ -34,3 +34,14 @@ Brave Breloom and Vigoroth refuse to be intimidated by Nuzleaf's unsettling flut
 - **Immunities (0×):** Psychic
 
 As a dual **Grass / Dark**-type Pokémon, Nuzleaf exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nuzleaf carries Chlorophyll (Uncommon) for sun-boosted Speed or Early Bird (Uncommon) for rapid sleep recovery. Its Hidden Ability, Pickpocket (Rare), pilfers the held item of any foe that hits it with a contact attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Extrasensory** *(Uncommon)* — Attacks the foe with a strange, unseen Psychic-type force that has a 10% chance to cause flinching.
+- **Razor Wind** *(Uncommon)* — Whips up a whirlwind on the first turn and unleashes blades of wind with an elevated critical-hit rate on the second.

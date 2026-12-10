@@ -32,3 +32,15 @@ Suicune relentlessly drives away toxic polluters such as Muk, Weezing, and Garbo
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Suicune exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Suicune has Pressure, which pairs brilliantly with its immense bulk to stall opponents out of PP, alongside the Uncommon Hidden Ability Inner Focus to prevent flinching.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that instantly knocks out non-Ice targets in a single hit if it lands.
+- **Tailwind** *(Uncommon)* — Summons the north wind to double its entire team's Speed for four turns.
+- **Mirror Coat** *(Rare)* — Uses Suicune's massive Special Defense to absorb a special hit and return double the damage.

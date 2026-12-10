@@ -37,3 +37,15 @@ Braviary is locked in an iconic aerial rivalry with Mandibuzz, clashing furiousl
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Braviary exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Braviary upgrades Hustle into the Rare Hidden Ability Defiant (boosting Attack by two stages whenever a foe lowers its stats), alongside Keen Eye and the Uncommon Sheer Force. Defiant makes Braviary a potent counter to Intimidate in doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Brave Bird** *(Uncommon)* — A heroic 120-power Flying-type crash driven by Braviary's 123 base Attack and Defiant boosts.
+- **Superpower** *(Uncommon)* — Crushes Rock- and Steel-type counters with 120-power Fighting damage at the cost of Attack and Defense drops.
+- **Tailwind** *(Uncommon)* — Doubles the Speed of Braviary's entire team for four turns, reinforcing its doubles utility.

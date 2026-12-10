@@ -35,3 +35,15 @@ Massive Ursaring are Vespiquen's fiercest enemies, enduring stinging counteratta
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Vespiquen exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vespiquen has Pressure as its standard Ability, an Uncommon trait usually reserved for Legendaries that forces foes to expend two PP per move targeting it. Its Hidden Ability is Unnerve, an Uncommon Ability that prevents opposing Pokémon from eating their held Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Attack Order** *(Unique)* — Vespiquen's signature offensive move; summons its grubs to strike for 90 physical Bug-type power with a high critical-hit ratio.
+- **Defend Order** *(Unique)* — Vespiquen's signature defensive move; calls its underlings to form a living shield that raises both Defense and Special Defense by one stage.
+- **Heal Order** *(Unique)* — Vespiquen's signature recovery move; commands its grubs to tend to its wounds, restoring half of its maximum HP.

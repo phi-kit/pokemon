@@ -34,3 +34,15 @@ Toedscruel wraps its ten tough tentacles around greedy intruders like Ursaring, 
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Grass**-type Pokémon, Toedscruel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Ground** and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Flying**, and **Bug** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Toedscruel exclusively carries Mycelium Might (Unique to its line). Although this causes its status moves to move last, it enables guaranteed disruption that bypasses defensive Abilities such as Magic Bounce, Insomnia, and Good as Gold.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — Reliably puts non-Grass targets to sleep with 100% accuracy, overriding Ability immunities via Mycelium Might.
+- **Earth Power** *(Uncommon)* — Makes the ground erupt beneath the target for 90-power special Ground-type damage with a 10% chance to lower Special Defense.
+- **Power Whip** *(Uncommon)* — Lashes the foe with its tendrils for 120-power physical Grass-type damage.

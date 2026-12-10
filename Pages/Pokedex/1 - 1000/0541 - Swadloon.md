@@ -34,3 +34,14 @@ Because Swadloon crawls slowly in its leafy cloak, it is vulnerable to probing p
 - **Quad Resistances (0.25×):** Grass, Ground
 
 As a dual **Bug / Grass**-type Pokémon, Swadloon exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swadloon swaps Swarm for Leaf Guard (preventing status conditions in harsh sunlight) alongside Chlorophyll and the Uncommon Hidden Ability Overcoat. Its leaf cloak reflects Overcoat's protective barrier against spores and hail/sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sticky Web** *(Rare)* — Lays a silk entry hazard that slows incoming grounded opponents by one Speed stage.
+- **Razor Leaf** *(Uncommon)* — Slices opposing foes with sharp leaves that carry an elevated critical-hit ratio.

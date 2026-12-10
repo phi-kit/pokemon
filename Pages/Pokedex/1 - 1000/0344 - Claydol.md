@@ -33,3 +33,15 @@ Relentless desert tyrants like Krookodile and Tyranitar smash straight through t
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Psychic**-type Pokémon, Claydol exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Fighting**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fighting**, **Poison**, **Psychic**, and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Claydol's sole Ability is Levitate (Uncommon), giving it a valuable Ground immunity and allowing it to switch in cleanly to clear hazards with Rapid Spin.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cosmic Power** *(Uncommon)* — Raises both Defense and Special Defense by one stage to reinforce Claydol's already sturdy bulk.
+- **Earth Power** *(Uncommon)* — Erupts the ground beneath the foe for reliable Ground-type special damage with a 10% Special Defense drop chance.
+- **Trick Room** *(Uncommon)* — Twists dimensions for five turns so that slower Pokémon move before faster ones.

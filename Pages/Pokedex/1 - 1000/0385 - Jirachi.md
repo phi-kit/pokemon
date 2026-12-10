@@ -34,3 +34,15 @@ Covetous shadow-dwellers like Sableye, Gengar, and Darkrai are drawn to the imme
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Psychic**-type Pokémon, Jirachi exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Jirachi's sole Ability is Serene Grace (Rare), which doubles the probability of secondary effects on its attacks—turning Iron Head into a notorious 60% flinch machine and boosting Body Slam's paralysis rate to 60%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Doom Desire** *(Unique)* — Jirachi's signature 140-power Steel-type attack that gathers intense light and strikes the target's position two turns later.
+- **Wish** *(Rare)* — Channels Jirachi's wish-granting lore to restore 50% of its max HP to whichever Pokémon occupies its slot on the next turn.
+- **Healing Wish** *(Rare)* — Jirachi faints to fully restore the HP and status of the next ally switching in.

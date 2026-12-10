@@ -32,3 +32,14 @@ Predatory Sharpedo patrol the deeper coves where Piplup dives, forcing the small
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Piplup exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Piplup's standard Ability is Torrent, an Uncommon Water-starter Ability that strengthens Water-type moves by 50% at one-third HP or less. Its Hidden Ability is Competitive (formerly Defiant), an Uncommon trait that sharply raises Special Attack by two stages whenever an opponent lowers one of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bubble Beam** *(Uncommon)* — Sprays a pressurized stream of bubbles at the target with a 10% chance of lowering its Speed by one stage.
+- **Whirlpool** *(Uncommon)* — Traps the opponent inside a violent vortex of water for four to five turns, dealing residual damage each turn.

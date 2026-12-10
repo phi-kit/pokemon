@@ -33,3 +33,14 @@ Wurmple and Caterpie are Taillow's staple quarry, though bold Taillow frequently
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Taillow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Taillow's standard Ability is Guts (Uncommon), which boosts its Attack by 50% when afflicted with a status condition and ignores the Burn Attack penalty. Its Hidden Ability, Scrappy (Rare), allows its Normal- and Fighting-type moves to hit Ghost-type Pokémon and blocks Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Endeavor** *(Uncommon)* — Cuts the target's HP down to match the user's current HP, turning low-health situations into sudden comebacks.
+- **Brave Bird** *(Uncommon)* — Tucks in its wings and dives at reckless speed for massive Flying-type damage, inflicting one-third recoil damage on the user.

@@ -33,3 +33,14 @@ Sneasel, Ekans, and Murkrow frequently mistake Togepi for an unguarded bird egg,
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Togepi exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Togepi possesses Hustle, trading 20% physical accuracy for 50% more Attack, and the Rare Ability Serene Grace, which doubles the chance of secondary move effects. Its Uncommon Hidden Ability, Super Luck, raises its critical-hit ratio by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metronome** *(Rare)* — Waggles its stubby arms to randomly trigger nearly any attack or status move in existence.
+- **Ancient Power** *(Uncommon)* — Strikes with prehistoric Rock-type force, carrying a 10% chance—doubled to 20% by Serene Grace—to boost all five primary stats.

@@ -34,3 +34,14 @@ Haunter fiercely avoids dark-adapted nocturnal hunters such as Houndoom, Weavile
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Poison**-type Pokémon, Haunter exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Poison** and **Bug**, and 0.5× resistance against **Grass** and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Haunter's sole Ability is Levitate (Uncommon), floating above the ground to avoid all Ground-type moves and grounded entry hazards.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Destiny Bond** *(Rare)* — Takes down the opposing Pokémon with it if Haunter is knocked out before its next action.
+- **Dream Eater** *(Uncommon)* — Devours a sleeping target's dreams for 100 base Psychic damage while healing for half the damage dealt.

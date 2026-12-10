@@ -32,3 +32,14 @@ Houndour, Mightyena, and Luxio stalk the fringes of Mareep pastures, attempting 
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Mareep exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mareep has Static as its standard Ability, risking paralysis on physical attackers. Its Uncommon Hidden Ability, Plus, increases its Special Attack by 50% when paired in battle with an ally possessing Plus or Minus.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Spore** *(Uncommon)* — Releases clingy cotton-like spores that harshly lower the target's Speed by two stages.
+- **Cotton Guard** *(Rare)* — Wraps itself in thick, insulating fleece to drastically boost its Defense by three full stages.

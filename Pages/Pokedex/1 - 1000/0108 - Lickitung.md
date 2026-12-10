@@ -31,3 +31,14 @@ Lickitung's clumsy stride makes it a target for agile brawlers such as Primeape,
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Lickitung relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lickitung has Own Tempo (Uncommon, blocking confusion and Intimidate) and Oblivious (Uncommon, blocking infatuation, Taunt, and Intimidate). Its Hidden Ability is Cloud Nine, a Rare trait that suppresses all active weather effects.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rollout** *(Uncommon)* — A five-turn escalating Rock attack that doubles in power with each consecutive hit and triggers Lickitung's evolution into Lickilicky.
+- **Belly Drum** *(Rare)* — Sacrifices half its max HP to immediately raise Attack to +6 stages.

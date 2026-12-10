@@ -32,3 +32,14 @@ Timid and easily startled, Pawmi bolts into burrows whenever Murkrow or Kilowatt
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Pawmi exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pawmi has Static, which may paralyze attackers on contact, and Natural Cure, which heals status conditions upon switching out. Its Hidden Ability, Iron Fist (Uncommon), boosts the power of punching moves by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nuzzle** *(Uncommon)* — Rubs its electrified cheeks against the target to deal light Electric-type damage with a guaranteed 100% chance of paralysis.
+- **Spark** *(Uncommon)* — Throws an electrically charged tackle at the target that carries a 30% chance to inflict paralysis.

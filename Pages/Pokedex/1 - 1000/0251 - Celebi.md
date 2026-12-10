@@ -33,3 +33,15 @@ Celebi fiercely opposes forces that ravage old-growth forests or twist the flow 
 - **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
 
 As a dual **Psychic / Grass**-type Pokémon, Celebi exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Celebi possesses the Uncommon Ability Natural Cure as its sole Ability, instantly cleansing any status condition whenever it switches out of battle and reflecting its timeless, restorative nature.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heal Bell** *(Uncommon)* — Chimes a crystalline forest bell to cure status ailments across the entire party.
+- **Perish Song** *(Rare)* — Sings an ethereal forest melody that forces all Pokémon on the field to faint after three turns unless they switch.
+- **Future Sight** *(Uncommon)* — Reaches across time to schedule a 120-power Psychic strike two turns later.

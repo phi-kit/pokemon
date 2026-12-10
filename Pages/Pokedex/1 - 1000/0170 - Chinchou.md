@@ -33,3 +33,14 @@ Chinchou's bioluminescent lures attract fierce deep-sea predators like Sharpedo,
 - **Quad Resistances (0.25×):** Steel
 
 As a dual **Water / Electric**-type Pokémon, Chinchou exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, **Flying**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Steel** and 0.5× resistance against **Fire**, **Water**, **Ice**, and **Flying**. On the downside, it must stay cautious against **Grass** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chinchou possesses the Uncommon Ability Volt Absorb, healing 25% HP when hit by Electric-type moves, and Illuminate, which prevents accuracy drops. Its Uncommon Hidden Ability, Water Absorb, similarly converts incoming Water-type attacks into HP recovery.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Signal Beam** *(Uncommon)* — Fires a sinister, flashing beam of light from its antennae with a 10% chance to confuse the target.
+- **Electro Ball** *(Uncommon)* — Hurls a crackling orb of electricity whose power scales higher the faster the user is relative to the target.

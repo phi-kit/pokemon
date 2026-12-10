@@ -33,3 +33,14 @@ Grumpy Crawdaunt and Golduck have no patience for Lombre's pranks, chasing the p
 - **Quad Resistances (0.25×):** Water
 
 As a dual **Water / Grass**-type Pokémon, Lombre exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Water** and 0.5× resistance against **Ground** and **Steel**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lombre retains both rain-focused Abilities, Swift Swim (Uncommon) and Rain Dish (Uncommon), making it thrive in wet weather. Its Hidden Ability, Own Tempo (Uncommon), protects it from confusion and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fake Out** *(Uncommon)* — A +3 priority Normal-type slap that only works on the user's first turn out, guaranteeing a flinch on non-immune targets.
+- **Hydro Pump** *(Uncommon)* — Blasts the opponent with a high-pressure torrent of water for heavy Water-type special damage.

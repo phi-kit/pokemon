@@ -36,3 +36,15 @@ In its formidable heroic form, Palafin confronts ocean tyrants such as Gyarados,
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Palafin exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Palafin exclusively possesses the signature Ability Zero to Hero (Unique). When Palafin switches out of battle, it transforms into its massively stronger Hero Form for the rest of the match, skyrocketing its Attack to 160.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Jet Punch** *(Unique)* — Palafin's signature +1 priority Water-type punching attack boasts a hefty 60 base power, hitting with astonishing force in Hero Form.
+- **Wave Crash** *(Uncommon)* — Shrouds itself in water and slams into the target for 120-power Water-type damage at the cost of one-third recoil.
+- **Flip Turn** *(Uncommon)* — Deals Water-type damage and pivots out immediately, smoothly triggering Zero to Hero on turn one.

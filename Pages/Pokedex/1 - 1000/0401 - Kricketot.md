@@ -32,3 +32,14 @@ Sharp-eyed insectivores like Starly and Taillow home in on Kricketot's resonant 
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Kricketot exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kricketot has Shed Skin as its standard Ability, giving it a 30% chance each turn to cure itself of status conditions. Its Hidden Ability is Run Away, which guarantees escape from wild Pokémon battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bug Bite** *(Uncommon)* — Bites the target and immediately consumes any held Berry, gaining its effect for the user.
+- **Struggle Bug** *(Uncommon)* — Resists with a Bug-type attack that hits all opposing Pokémon and lowers their Special Attack by one stage.

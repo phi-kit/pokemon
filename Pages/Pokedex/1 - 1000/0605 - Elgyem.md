@@ -32,3 +32,14 @@ Elgyem triggers blinding headaches to drive off curious desert predators like Sa
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Elgyem exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Elgyem features the Uncommon Telepathy (blocking damage from allied spread moves) and Synchronize, plus the Rare Hidden Ability Analytic. Because Elgyem is very slow, Analytic routinely grants a 30% power boost to its Psychic attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Simple Beam** *(Rare)* — Fires a mysterious psychic beam that overwrites the target's ability with Simple, doubling all stat changes applied to it.
+- **Synchronoise** *(Rare)* — Unleashes a 120-power Psychic-type shock wave that only damages Pokémon sharing a type with the user.

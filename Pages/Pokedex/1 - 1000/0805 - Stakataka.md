@@ -35,3 +35,14 @@ Stakataka reacts with crushing force when disturbed, clashing heavily with Tapu 
 - **Immunities (0×):** Poison
 
 As a dual **Rock / Steel**-type Pokémon, Stakataka exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Stakataka has the Rare Ultra Beast Ability Beast Boost. With careful stat tuning, Stakataka can boost either its towering Defense or its formidable Attack after each knockout.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gyro Ball** *(Uncommon)* — A Steel-type physical attack that deals maximum damage thanks to Stakataka's extraordinarily low Speed.
+- **Trick Room** *(Uncommon)* — A Psychic-type field move that turns Stakataka's sluggish Speed into an overwhelming first-strike advantage.

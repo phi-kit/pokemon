@@ -31,3 +31,14 @@ Ursaring wages fierce woodland wars against Primeape, Pangoro, and Beartic over 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Ursaring relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ursaring wields two status-driven Abilities: the Uncommon Guts (+50% Attack when statused) and Quick Feet (+50% Speed when statused). Its Uncommon Hidden Ability, Unnerve, prevents opponents from eating held Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hammer Arm** *(Uncommon)* — Swings its massive bear paw down for 100-power Fighting damage while lowering its own Speed.
+- **Facade** *(Uncommon)* — Doubles to 140 base power when the user is burned, poisoned, or paralyzed, synergizing ruthlessly with Guts.

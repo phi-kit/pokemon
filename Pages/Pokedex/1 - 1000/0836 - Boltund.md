@@ -32,3 +32,15 @@ Thievul is Boltund's sworn natural enemy, triggering relentless high-speed pursu
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Boltund exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Boltund has Strong Jaw (Uncommon) as its standard Ability, empowering all of its biting moves by 50%. Its Hidden Ability, Competitive (Uncommon), sharply boosts its Special Attack by two stages whenever any of its stats are lowered by an opponent.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Electrify** *(Rare)* — An Electric-type status move that turns the target's chosen move for the turn into an Electric-type attack if Boltund acts first.
+- **Thunder Fang** *(Uncommon)* — An Electric-type bite boosted to 97.5 effective power by Strong Jaw, with a 10% chance each to paralyze or flinch.
+- **Psychic Fangs** *(Rare)* — A Strong Jaw-boosted Psychic-type bite that shatters Light Screen, Reflect, and Aurora Veil.

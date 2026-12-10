@@ -37,3 +37,14 @@ Decidueye regularly contests high-canopy hunting lanes with aggressive raptors l
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Grass / Ghost**-type Pokémon, Decidueye exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Decidueye features Overgrow alongside its Rare Hidden Ability Long Reach, shared only with Rowlet and Dartrix. Long Reach converts all of Decidueye's attacks into non-contact moves, letting it ignore Rocky Helmet, Static, and Baneful Bunker's poisoning effect.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spirit Shackle** *(Unique)* — Decidueye's signature Ghost-type physical attack that stitches the target's shadow to the ground, preventing it from switching out or fleeing.
+- **Leaf Blade** *(Uncommon)* — A high-power Grass-type slashing attack with an elevated critical-hit ratio.

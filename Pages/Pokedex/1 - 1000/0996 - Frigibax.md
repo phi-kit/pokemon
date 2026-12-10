@@ -32,3 +32,14 @@ Because Frigibax prefers undisturbed subzero hollows, it snaps sharply at prowli
 - **Resistances (0.5×):** Water, Electric, Grass
 
 As a dual **Dragon / Ice**-type Pokémon, Frigibax exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Fighting**, **Rock**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Frigibax introduces the signature Ability Thermal Exchange (Unique to its evolutionary line), which raises Attack by one stage when hit by a Fire-type move and grants total immunity to burns. Its Hidden Ability, Ice Body, restores HP in snow.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Claw** *(Uncommon)* — Slashes the target with sharp claws for accurate 80-power physical Dragon-type STAB damage.
+- **Ice Fang** *(Uncommon)* — Bites with cold-infused fangs for Ice-type damage with 10% chances to freeze or flinch.

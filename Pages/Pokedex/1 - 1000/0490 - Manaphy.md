@@ -32,3 +32,15 @@ Ferocious deep-sea predators like Sharpedo, Huntail, and rampaging Gyarados thre
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Manaphy exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Manaphy's sole Ability is Hydration, an Uncommon weather trait that cures all status conditions at the end of each turn in rain—enabling instant wake-ups from Rest. It has no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tail Glow** *(Rare)* — One of the rarest setup moves in the series; gazes at flashing lights to drastically raise Manaphy's Special Attack by three stages in a single turn.
+- **Heart Swap** *(Rare)* — Originally Manaphy's signature move; uses psychic power to swap all active stat changes between Manaphy and the target.
+- **Take Heart** *(Rare)* — Shared exclusively with Phione; cures the user's status conditions while boosting both Special Attack and Special Defense by one stage.

@@ -32,3 +32,15 @@ Swift aquatic stalkers like Greninja and Floatzel can snuff out Delphox's swirli
 - **Resistances (0.5×):** Fire, Grass, Ice, Fighting, Psychic, Steel, Fairy
 
 As a dual **Fire / Psychic**-type Pokémon, Delphox exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Poison**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Fighting**, **Psychic**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Delphox wields Blaze as its standard ability, strengthening its Fire-type spells when weakened. Its Hidden Ability is the Rare Magician, enabling it to steal the opponent's held item on any damaging hit if Delphox is not currently holding an item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mystical Fire** *(Rare)* — Originally Delphox's signature Generation 6 move, breathing a special, hot fire that deals Fire-type damage and is guaranteed to lower the target's Special Attack by one stage.
+- **Future Sight** *(Uncommon)* — Focuses psychic energy to unleash a powerful delayed Psychic-type strike two turns later, punishing switch-ins and pressuring defensive cores.
+- **Magic Room** *(Uncommon)* — Establishes a five-turn mystical zone that suppresses the effects of every Pokémon's held item.

@@ -37,3 +37,15 @@ Fierce and territorial, Aerodactyl violently contests mountain skies with Chariz
 - **Immunities (0×):** Ground
 
 As a dual **Rock / Flying**-type Pokémon, Aerodactyl exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Bug**. On the downside, it must stay cautious against **Water**, **Electric**, **Ice**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Aerodactyl has Rock Head (Rare, negating recoil) and Pressure (Rare, forcing foes to spend 2 PP per move targeting it), plus Unnerve (Uncommon) as its Hidden Ability. Mega Aerodactyl gains Tough Claws, an Uncommon offensive Ability boosting all contact moves by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dual Wingbeat** *(Uncommon)* — Strikes twice for 40 base Flying damage per hit, receiving a 30% contact boost from Mega Aerodactyl's Tough Claws.
+- **Sky Drop** *(Rare)* — Carries the target into the sky on turn one—immobilizing it—before slamming it down for 60 base Flying damage on turn two.
+- **Stone Edge** *(Uncommon)* — Unleashes a high-crit 100-power physical Rock strike.

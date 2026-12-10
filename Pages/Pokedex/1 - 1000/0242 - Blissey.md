@@ -31,3 +31,15 @@ The prized eggs carried in Blissey's pouch attract ruthless egg-thieves like Sne
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Blissey relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Blissey features the Uncommon Ability Natural Cure, shedding status conditions upon switching out, and the Rare Ability Serene Grace, doubling secondary effect chances. Its Uncommon Hidden Ability, Healer, can cure allies' status conditions in doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Soft-Boiled** *(Rare)* — Exclusive to the Chansey line, restores 50% of Blissey's staggering 255 base HP in a single turn.
+- **Healing Wish** *(Rare)* — Sacrifices Blissey to fully restore the HP and cure all status conditions of the incoming teammate.
+- **Seismic Toss** *(Uncommon)* — Inflicts fixed damage equal to Blissey's level, bypassing its low Attack stat to reliably chip foes.

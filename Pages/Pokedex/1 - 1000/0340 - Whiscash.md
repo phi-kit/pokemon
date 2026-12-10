@@ -33,3 +33,15 @@ Verdant wetland rivals like Ludicolo and Tangrowth pose a serious hazard to Whis
 - **Immunities (0×):** Electric
 
 As a dual **Water / Ground**-type Pokémon, Whiscash exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Whiscash retains Oblivious and Anticipation (Uncommon) alongside Hidden Ability Hydration (Uncommon), which lets it abuse full-healing Rest instantly during rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Dance** *(Uncommon)* — Boosts both Attack and Speed by one stage each, turning bulky Whiscash into a surprise physical sweeper.
+- **Fissure** *(Rare)* — Triggers a massive earthquake that scores an instant one-hit KO upon connecting.
+- **Muddy Water** *(Uncommon)* — Washes over foes with muddy water that may drop their accuracy.

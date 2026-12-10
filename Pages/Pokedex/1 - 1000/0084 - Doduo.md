@@ -33,3 +33,14 @@ Flightless and exposed on open plains, Doduo is actively hunted by swift predato
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Doduo exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Doduo has Run Away and Early Bird (Uncommon, halving the number of turns spent asleep). Its Hidden Ability is Tangled Feet, an Uncommon trait that doubles evasion while confused.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drill Peck** *(Rare)* — Spins its sharp beaks like a drill for 80 base physical Flying damage with 100% accuracy.
+- **Jump Kick** *(Rare)* — Leaps into a 100-power Fighting kick, though missing causes the user to crash for half its max HP.

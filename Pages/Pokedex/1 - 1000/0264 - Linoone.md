@@ -35,3 +35,14 @@ Agile predators like Manectric and Liepard exploit Linoone's inability to turn s
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Linoone relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Linoone shares Pickup and Gluttony (Uncommon), making it notorious for triggering 50%-HP healing Berries immediately after setting up Belly Drum. Its Hidden Ability, Quick Feet (Uncommon), provides a 50% Speed boost under status ailments.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Cuts half of Linoone's HP to boost its Attack to maximum, pairing infamously with Gluttony and priority moves.
+- **Extreme Speed** *(Rare)* — A blisteringly fast +2 priority Normal-type charge (obtainable via special events/egg inheritance in older generations) that outpaces nearly every other move.

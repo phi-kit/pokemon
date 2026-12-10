@@ -32,3 +32,14 @@ Petilil is frequently targeted by hungry forest pests like Venipede and Swoobat 
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Petilil exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Petilil has Chlorophyll (doubling Speed in harsh sunlight) and the Uncommon ability Own Tempo (preventing confusion and Intimidate), with Leaf Guard as its Hidden Ability. Own Tempo directly sets up its signature confusion-free Petal Dance strategy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — A mystical dance that simultaneously raises Special Attack, Special Defense, and Speed by one stage each.
+- **Entrainment** *(Rare)* — Dances to overwrite the opponent's ability with Petilil's own, disrupting ability-dependent threats.

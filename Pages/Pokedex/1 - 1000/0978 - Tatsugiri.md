@@ -37,3 +37,15 @@ Tatsugiri plays dead near the waterline to lure in greedy avian hunters like Kil
 - **Quad Resistances (0.25×):** Fire, Water
 
 As a dual **Dragon / Water**-type Pokémon, Tatsugiri exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tatsugiri features the signature Ability Commander (Unique): in Double Battles alongside an allied Dondozo, Tatsugiri dives into Dondozo's mouth, raising all five of Dondozo's stats by two stages while becoming untargetable. Its Hidden Ability, Storm Drain (Uncommon), redirects Water moves and raises Special Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Draco Meteor** *(Uncommon)* — Summons meteors for 130-power special Dragon-type STAB damage, harshly lowering Tatsugiri's Special Attack afterward.
+- **Muddy Water** *(Uncommon)* — Hits all opposing Pokémon with a 90-power Water-type wave that has a 30% chance to lower accuracy.
+- **Nasty Plot** *(Uncommon)* — Stimulates its cunning brain to sharply raise its Special Attack by two stages.

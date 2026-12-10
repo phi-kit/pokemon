@@ -33,3 +33,14 @@ Piloswine charges blindly at anything that threatens its foraging grounds, clash
 - **Immunities (0×):** Electric
 
 As a dual **Ice / Ground**-type Pokémon, Piloswine exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Ground**, **Flying**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fire**, **Water**, **Grass**, **Fighting**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Piloswine combines Oblivious and Snow Cloak with the Uncommon Hidden Ability Thick Fat, drastically improving its bulk against Fire- and Ice-type attackers.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ancient Power** *(Uncommon)* — Attacks with prehistoric rock power carrying a 10% omni-boost chance and enabling evolution into Mamoswine.
+- **Icicle Crash** *(Uncommon)* — Pummels the foe with heavy icicles for 85 base power and a 30% chance to flinch.

@@ -33,3 +33,14 @@ Houndour packs relentlessly harry Mareep, Stantler, and Sentret along pasture bo
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Fire**-type Pokémon, Houndour exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Houndour has the Uncommon Ability Early Bird and Flash Fire, which absorbs Fire-type moves to supercharge its own flames. Its Uncommon Hidden Ability, Unnerve, stops foes from consuming Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Inferno** *(Rare)* — Blasts the foe with an intense, low-accuracy jet of fire that always inflicts a burn upon hitting.
+- **Sucker Punch** *(Uncommon)* — Ambushes an attacking foe with +1 priority Dark-type damage.

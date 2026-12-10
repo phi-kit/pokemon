@@ -32,3 +32,15 @@ Blazing volcanic titans like Groudon, Camerupt, and Blaziken challenge the absol
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Regice exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Regice features Clear Body (Uncommon) to block stat drops against its towering 200 base Special Defense. Its Hidden Ability, Ice Body (Uncommon), restores 1/16 of its max HP every turn during hail or snow.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Blizzard** *(Uncommon)* — Calls forth a howling 110-power Ice-type storm that hits all opposing foes and bypasses accuracy checks in snow or hail.
+- **Zap Cannon** *(Rare)* — Blasts the target with an Electric-type cannon that guarantees paralysis upon connecting.
+- **Lock-On** *(Uncommon)* — Ensures the user's next attack—such as Zap Cannon or Blizzard—cannot miss.

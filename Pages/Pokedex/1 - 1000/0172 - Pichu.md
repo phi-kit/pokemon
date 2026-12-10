@@ -36,3 +36,14 @@ Because Pichu's own jolts frequently startle it into dropping its guard, it is a
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Pichu exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pichu's standard Ability is Static, giving contact attackers a 30% chance of paralysis. Its Uncommon Hidden Ability, Lightning Rod, draws in all Electric-type attacks and converts them into a one-stage Special Attack boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Volt Tackle** *(Rare)* — A signature Electric-type charge unique to the Pikachu line that deals 120 base power damage with one-third recoil and a 10% paralysis chance.
+- **Nasty Plot** *(Uncommon)* — Stimulates the brain with mischievous thoughts to sharply raise the user's Special Attack by two stages.

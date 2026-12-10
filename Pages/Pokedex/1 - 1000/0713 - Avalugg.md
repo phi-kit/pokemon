@@ -36,3 +36,15 @@ Explosive fire-breathers such as Magmortar, Pyroar, and Arcanine can fracture Av
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Avalugg exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Avalugg possesses Own Tempo and Ice Body (gradually healing in Hail or Snow) as standard abilities. Its Hidden Ability is Sturdy, compensating for its low Special Defense by guaranteeing survival against any single full-HP hit.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Avalanche** *(Uncommon)* — Strikes late with -4 priority for Ice-type STAB damage that doubles to 120 base power whenever Avalugg is hit by the target first.
+- **Recover** *(Uncommon)* — Regenerates 50% of Avalugg's maximum HP, pairing with its colossal physical Defense to wall physical attackers indefinitely.
+- **Skull Bash** *(Uncommon)* — Tucks in its head on turn one to boost Defense by one stage, then slams the target on turn two for 130-base-power Normal-type damage.

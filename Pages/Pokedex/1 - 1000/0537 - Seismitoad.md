@@ -33,3 +33,14 @@ Seismitoad wages earth-shaking territorial battles against Krookodile, Carracost
 - **Immunities (0×):** Electric
 
 As a dual **Water / Ground**-type Pokémon, Seismitoad exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Seismitoad has Swift Swim, Poison Touch (an Uncommon ability adding a 30% poison chance to contact moves), and the Uncommon Hidden Ability Water Absorb. Swift Swim fuels rain sweeping, whereas Water Absorb makes it a premier defensive check to Water-types.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Unleashes a spread wave of churning muddy water that damages all foes and may lower their accuracy.
+- **Drain Punch** *(Uncommon)* — A physical Fighting-type punch that restores HP and can trigger Poison Touch on contact.

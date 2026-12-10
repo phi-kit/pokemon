@@ -34,3 +34,14 @@ Sudden downpours and territorial Marshtomp or Quagsire in lowland valleys quickl
 - **Immunities (0×):** Electric
 
 As a dual **Fire / Ground**-type Pokémon, Numel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Ice**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Water** attacks (4×) and must also watch out for **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Numel has Oblivious or Simple (Rare), an extraordinary Ability that doubles the effect of every stat change—turning Curse or Amnesia into massive boosts. Its Hidden Ability, Own Tempo (Uncommon), prevents confusion and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lava Plume** *(Uncommon)* — Erupts with scorching magma that hits every adjacent Pokémon and carries a 30% chance to burn.
+- **Earth Power** *(Uncommon)* — Makes the ground beneath the foe erupt for Ground-type special damage with a 10% chance to lower Special Defense.

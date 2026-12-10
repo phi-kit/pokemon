@@ -32,3 +32,14 @@ Territorial woodland rivals such as Scyther and Pinsir clash frequently with Thw
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Thwackey exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Thwackey retains Overgrow as its standard Ability, empowering its Grass-type attacks in a pinch. Its Hidden Ability, Grassy Surge (Rare), sets Grassy Terrain immediately on switch-in, boosting Grass moves by 30% and halving the damage of Earthquake, Bulldoze, and Magnitude.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Grassy Glide** *(Uncommon)* — A Grass-type physical strike that moves with increased priority on Grassy Terrain, pairing seamlessly with Grassy Surge.
+- **Double Hit** *(Uncommon)* — Strikes the target twice in one turn using its two drumsticks, breaking Focus Sashes and Substitutes.

@@ -37,3 +37,15 @@ Tornadus is locked in a tempestuous, destructive rivalry with Thundurus, tearing
 - **Immunities (0×):** Ground
 
 As a pure **Flying**-type Pokémon, Tornadus exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tornadus Incarnate has the Rare Prankster (giving +1 priority to Tailwind, Rain Dance, and Taunt) and the Rare Hidden Ability Defiant, while Tornadus Therian gains the Uncommon Regenerator, healing one-third of its HP on switch-out. Both forms rank among the strongest Flying-type supporters and pivots.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bleakwind Storm** *(Unique)* — Tornadus's signature 100-power Flying-type spread tempest that hits all opposing Pokémon with a 30% chance to lower Speed and never misses in rain.
+- **Hurricane** *(Uncommon)* — A ferocious 110-power Flying-type windstorm with a 30% confusion chance and perfect accuracy in rain.
+- **Tailwind** *(Uncommon)* — Doubles team Speed for four turns—executed with +1 priority by Incarnate Tornadus's Prankster.

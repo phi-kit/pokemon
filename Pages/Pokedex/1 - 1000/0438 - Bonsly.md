@@ -32,3 +32,14 @@ Water-splashing shoreline creatures like Buizel, Poliwag, and Wingull send Bonsl
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Bonsly exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bonsly has Sturdy, blocking OHKO moves and ensuring survival with 1 HP from full health, and Rock Head, an Uncommon Ability that prevents recoil damage from moves like Double-Edge and Head Smash. Its Hidden Ability is Rattled, an Uncommon trait that boosts Speed by one stage when hit by Bug-, Dark-, or Ghost-type moves or Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mimic** *(Rare)* — Copies the last move used by the target until switching out, serving as Bonsly's evolution requirement into Sudowoodo.
+- **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that hits first if the opponent selects an attacking move.

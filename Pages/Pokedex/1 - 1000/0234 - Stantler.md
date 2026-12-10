@@ -31,3 +31,15 @@ Stantler's coveted antlers and swift stride draw relentless pursuit from Houndoo
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Stantler relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Stantler has Intimidate and the Uncommon Ability Frisk, revealing the target's held item on switch-in. Its Uncommon Hidden Ability, Sap Sipper, grants immunity to Grass moves and boosts Attack by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshield Bash** *(Rare)* — Cloaks itself in psychic energy to slam the foe while raising its Defense by one stage, triggering evolution into Wyrdeer.
+- **Me First** *(Rare)* — Steals and executes the target's intended attacking move at 1.5x power if Stantler moves first.
+- **Role Play** *(Uncommon)* — Mimics the target completely, copying the opponent's Ability onto itself.

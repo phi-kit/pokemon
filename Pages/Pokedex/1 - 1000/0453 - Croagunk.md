@@ -34,3 +34,14 @@ Rival bog ambushers like Skorupi and Ekans compete with Croagunk for damp huntin
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Poison / Fighting**-type Pokémon, Croagunk exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Rock**, and **Dark**. However, it is severely vulnerable to **Psychic** attacks (4×) and must also watch out for **Ground** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Croagunk has Anticipation, an Uncommon Ability that alerts it to dangerous super-effective moves, and Dry Skin, a Rare Ability that grants Water immunity and heals HP in rain or from Water moves while increasing Fire damage taken. Its Hidden Ability is Poison Touch, a Rare trait giving contact moves a 30% chance to poison.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sucker Punch** *(Uncommon)* — Ambush strike with +1 priority that hits for 70 Dark-type damage if the target is preparing an attack.
+- **Drain Punch** *(Uncommon)* — An energy-draining 75-power Fighting-type punch that restores HP equal to half the damage dealt.

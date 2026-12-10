@@ -37,3 +37,14 @@ Zorua flees immediately from sharp-nosed trackers like Herdier, Stoutland, and W
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Zorua exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zorua possesses the Rare signature ability Illusion (exclusive to the Zorua and Zoroark line), causing it to enter battle disguised as the last unfainted Pokémon in its trainer's party. The disguise remains intact until Zorua takes direct damaging hits.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Night Daze** *(Rare)* — The signature Dark-type special attack of Zorua's line, unleashing a pitch-black shock wave with a 40% chance to lower the target's accuracy.
+- **Foul Play** *(Uncommon)* — Exploits the opponent's own Attack stat for Dark-type physical damage, catching fooled foes off guard.

@@ -33,3 +33,15 @@ Dedenne's cheeky habit of siphoning electricity from Magnezone and Electabuzz fr
 - **Immunities (0×):** Dragon
 
 As a dual **Electric / Fairy**-type Pokémon, Dedenne exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Flying**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Electric**, **Fighting**, **Flying**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dedenne has Pickup and the Uncommon Cheek Pouch as standard abilities, with Cheek Pouch restoring 33% of its maximum HP whenever it eats a Berry. Its Hidden Ability is the Uncommon Plus, boosting its Special Attack by 50% if an ally has Plus or Minus.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nuzzle** *(Rare)* — Introduced in Generation 6, this Electric-type contact move nuzzles the target with electrified cheeks to guarantee paralysis while bypassing Taunt.
+- **Parabolic Charge** *(Rare)* — Discharges an Electric-type shockwave hitting all adjacent Pokémon and restoring Dedenne's HP by half of the total damage dealt.
+- **Play Rough** *(Uncommon)* — Strikes with a physical Fairy-type tackle that has a 10% chance to reduce the target's Attack stat.

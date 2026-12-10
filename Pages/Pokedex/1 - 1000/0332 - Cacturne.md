@@ -34,3 +34,15 @@ Swift, fiery predators like Talonflame and Houndoom shatter Cacturne's nocturnal
 - **Immunities (0×):** Psychic
 
 As a dual **Grass / Dark**-type Pokémon, Cacturne exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cacturne retains Sand Veil (Uncommon) to thrive in desert storms and Water Absorb (Uncommon) as its Hidden Ability to absorb Water moves for HP recovery.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Needle Arm** *(Rare)* — Swings barbed, thorny arms for physical Grass-type damage carrying a 30% flinch rate.
+- **Spiky Shield** *(Rare)* — Blocks incoming attacks for a turn and punishes contact attackers with sharp thorn damage.
+- **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that compensates for Cacturne's low Speed.

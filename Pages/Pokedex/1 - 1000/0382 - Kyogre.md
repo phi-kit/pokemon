@@ -36,3 +36,15 @@ Kyogre is locked in an apocalyptic, cataclysmic rivalry with Groudon, their prim
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Kyogre exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kyogre's standard Ability is Drizzle (Rare), summoning rain upon entry to supercharge its Water-type attacks. Primal Kyogre upgrades this to Primordial Sea (Unique), creating heavy rain that completely nullifies all Fire-type attacks and blocks normal weather changes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Origin Pulse** *(Unique)* — Kyogre's signature 110-power Water-type spread move, blasting all opposing foes with countless beams of abyssal blue light.
+- **Water Spout** *(Rare)* — A 150-power Water-type deluge at full HP that reaches terrifying power under Drizzle or Primordial Sea.
+- **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that scores an instant one-hit knockout if it connects.

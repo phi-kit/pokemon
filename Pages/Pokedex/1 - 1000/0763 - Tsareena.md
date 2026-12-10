@@ -32,3 +32,14 @@ Tsareena mercilessly kicks away invading predators like Toucannon, Salazzle, and
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Tsareena exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tsareena has Leaf Guard, the Unique Ability Queenly Majesty, and the Uncommon Hidden Ability Sweet Veil. Queenly Majesty blocks opposing Pokémon from targeting Tsareena or its allies with increased-priority moves like Fake Out, Extreme Speed, and Grassy Glide.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Trop Kick** *(Unique)* — Tsareena's signature Grass-type physical kick that deals strong damage and reliably lowers the target's Attack stat by one stage.
+- **High Jump Kick** *(Uncommon)* — A devastating Fighting-type knee strike that deals heavy recoil damage to Tsareena if it misses or is blocked.

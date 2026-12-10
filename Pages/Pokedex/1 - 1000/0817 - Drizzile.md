@@ -32,3 +32,14 @@ Boisterous wetland rivals such as Seismitoad and Barraskewda routinely ruin Driz
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Drizzile exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drizzile possesses Torrent as its standard Ability and Sniper (Uncommon) as its Hidden Ability. Sniper amplifies critical-hit damage by an extra 50%, rewarding high-crit-rate tactics.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tearful Look** *(Rare)* — Distracts the opponent with watery eyes, dropping both Attack and Special Attack by one stage.
+- **U-turn** *(Uncommon)* — A Bug-type physical attack that deals damage and immediately switches Drizzile out for a teammate.

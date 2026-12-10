@@ -31,3 +31,15 @@ Cunning Weavile packs and roost-raiding Honchkrow flocks constantly contest Ambi
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Ambipom relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ambipom has Technician, an Uncommon offensive Ability that boosts moves of 60 base power or less by 50%, and Pickup for scavenging items. Its Hidden Ability is Skill Link, a Rare Ability that guarantees multi-strike moves like Fury Swipes and Tail Slap always hit the maximum number of times.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Double Hit** *(Rare)* — Slams the target twice with its twin tails for 35 power per hit—boosted by Technician to 105 total power—and serves as Aipom's evolution trigger.
+- **Fake Out** *(Uncommon)* — A +3 priority slap that only works on the user's first turn out, guaranteeing a flinch and gaining a 50% boost from Technician.
+- **Last Resort** *(Rare)* — A massive 140-power Normal-type attack that can only be used after every other move in the user's moveset has been used in battle.

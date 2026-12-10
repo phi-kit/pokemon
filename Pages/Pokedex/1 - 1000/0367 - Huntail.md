@@ -32,3 +32,15 @@ Unwary deep-water fish like Lumineon and Luvdisc are drawn straight into Huntail
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Huntail exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Huntail has Swift Swim (Uncommon), doubling its Speed in rain, and Hidden Ability Water Veil (Uncommon), which prevents it from ever being burned—protecting its physical Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Sharply boosts Attack, Special Attack, and Speed by two stages each at the cost of lowering defenses.
+- **Baton Pass** *(Rare)* — Switches out while passing its massive Shell Smash stat boosts directly to a teammate.
+- **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike to finish off faster foes.

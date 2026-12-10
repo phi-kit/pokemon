@@ -36,3 +36,15 @@ Mewtwo harbors an intense, existential rivalry with its genetic progenitor Mew, 
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Mewtwo exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mewtwo's standard Ability is Pressure (Rare, forcing opposing moves to consume 2 PP) and its Hidden Ability is Unnerve (Uncommon, blocking enemy Berries). Its Mega Evolutions gain Steadfast (Mega Mewtwo X, Uncommon) or Insomnia (Mega Mewtwo Y, Uncommon, granting sleep immunity).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psystrike** *(Unique)* — Mewtwo's signature 100-power special Psychic attack that calculates damage using the target's physical Defense stat, obliterating special walls like Blissey.
+- **Aura Sphere** *(Rare)* — Fires an 80-power special Fighting blast of aura that never misses, covering Dark- and Steel-type counters.
+- **Recover** *(Uncommon)* — Restores 50% of Mewtwo's max HP on demand, fueling Calm Mind and Nasty Plot setups.

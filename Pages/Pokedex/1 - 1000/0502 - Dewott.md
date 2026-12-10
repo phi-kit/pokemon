@@ -32,3 +32,14 @@ Dewott frequently spars in earnest against territorial river dwellers like Palpi
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Dewott exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dewott pairs the standard ability Torrent with the Uncommon Hidden Ability Shell Armor, protecting it from critical hits. Its disciplined dual-scalchop fighting style makes it a reliable physical Water-type attacker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Razor Shell** *(Uncommon)* — A swift physical Water-type slash using Dewott's twin scalchops that has a 50% chance to reduce the target's Defense by one stage.
+- **Aqua Jet** *(Uncommon)* — Lunges at blinding speed to deliver a priority Water-type strike that always moves first within its bracket.

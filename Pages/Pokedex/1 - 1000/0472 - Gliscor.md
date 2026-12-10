@@ -34,3 +34,15 @@ Gliscor engages in bitter, high-speed canyon rivalries with Garchomp over jagged
 - **Immunities (0×):** Electric, Ground
 
 As a dual **Ground / Flying**-type Pokémon, Gliscor exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Fighting**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ground** and 0.5× resistance against **Fighting**, **Poison**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gliscor has Hyper Cutter, protecting its Attack from drops, and Sand Veil, an Uncommon Ability boosting evasion in sandstorms. Its Hidden Ability is Poison Heal, a Rare and premier Ability that turns poison into healing—restoring 1/8 of its maximum HP every turn instead of dealing damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Guillotine** *(Rare)* — Snaps vicious pincers onto the target for an instant one-hit knockout if the attack connects.
+- **Acrobatics** *(Uncommon)* — An agile Flying-type strike whose base power doubles from 55 to 110 when the user holds no item.
+- **Crabhammer** *(Rare)* — Pounds the target with a heavy pincer for 100 physical Water-type power and an elevated critical-hit ratio.

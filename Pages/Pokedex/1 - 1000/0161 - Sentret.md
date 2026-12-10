@@ -31,3 +31,14 @@ Sentret is a primary prey species for silent nocturnal hunters like Noctowl and 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Sentret relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sentret has the standard Abilities Run Away and Keen Eye, allowing guaranteed escapes from wild battles or preventing accuracy drops. Its Uncommon Hidden Ability, Frisk, reveals the opponent's held item upon entering battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Follow Me** *(Rare)* — Draws the attention of all opposing Pokémon in Double Battles, forcing single-target moves to strike the user instead.
+- **Super Fang** *(Uncommon)* — Chomps down with sharp incisors to slice away exactly half of the target's remaining HP regardless of defenses.

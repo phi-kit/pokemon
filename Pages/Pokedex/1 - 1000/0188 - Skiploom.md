@@ -35,3 +35,14 @@ Chilly gusts from Snover and Sneasel force Skiploom's flower shut, sending it tu
 - **Immunities (0×):** Ground
 
 As a dual **Grass / Flying**-type Pokémon, Skiploom exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skiploom combines Chlorophyll and Leaf Guard with the Uncommon Hidden Ability Infiltrator, enabling its rapid disruption moves to penetrate opposing Substitutes and barriers.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Memento** *(Rare)* — Faints itself to harshly lower the target's Attack and Special Attack by two stages each, creating setup space for allies.
+- **Acrobatics** *(Uncommon)* — Strikes with nimble aerial agility, doubling from 55 to 110 base power when the user holds no item.

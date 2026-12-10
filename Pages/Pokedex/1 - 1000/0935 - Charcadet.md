@@ -32,3 +32,14 @@ Charcadet refuses to back down from bullies like Houndour, Murkrow, and Pawniard
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Charcadet exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Charcadet has Flash Fire (Uncommon), granting immunity to Fire-type attacks while powering up its own Fire moves when hit. Its Hidden Ability, Flame Body (Uncommon), carries a 30% chance to burn foes that make physical contact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Clear Smog** *(Uncommon)* — Hurls a clump of special mud that never misses and resets all of the target's stat changes back to zero.
+- **Lava Plume** *(Uncommon)* — Unleashes an inferno of scarlet flames against all adjacent Pokémon with a 30% chance to inflict a burn.

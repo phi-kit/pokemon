@@ -35,3 +35,15 @@ Heatran clashes violently with Magmortar over supremacy in volcanic calderas, wh
 - **Immunities (0×):** Poison
 
 As a dual **Fire / Steel**-type Pokémon, Heatran exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, and **Dragon**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water** and **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Heatran's standard Ability is Flash Fire, an Uncommon Ability that grants complete immunity to Fire-type moves and boosts its own Fire-type attacks by 50% once triggered. Its Hidden Ability is Flame Body, giving contact attackers a 30% chance to be burned.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Magma Storm** *(Unique)* — Heatran's signature move; traps the target inside a swirling 100-power vortex of molten fire for four to five turns, dealing 1/8 max HP damage each turn.
+- **Earth Power** *(Uncommon)* — Erupts the ground beneath the opponent for 90 special Ground-type coverage damage with a 10% chance to lower Special Defense.
+- **Lava Plume** *(Uncommon)* — Engulfs all adjacent Pokémon in an 80-power plume of magma with a 30% chance to inflict burns.

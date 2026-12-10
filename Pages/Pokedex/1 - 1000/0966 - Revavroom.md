@@ -35,3 +35,15 @@ Revavroom fiercely defends its iron-rich hide from raiding Tinkaton and Tinkatuf
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Poison**-type Pokémon, Revavroom exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy**, and 0.5× resistance against **Normal**, **Ice**, **Flying**, **Rock**, **Dragon**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Revavroom has Overcoat (Uncommon), blocking powder moves and weather chip damage. Its Hidden Ability, Filter (Rare), reduces damage taken from super-effective attacks—most notably its 4x Ground weakness—by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spin Out** *(Unique)* — Revavroom's signature 100-power Steel-type attack slams the target with furiously spinning tires, harshly lowering Revavroom's own Speed by two stages.
+- **Shift Gear** *(Rare)* — Rotates its mechanical parts to raise Attack by one stage and sharply boost Speed by two stages in a single turn.
+- **Gunk Shot** *(Uncommon)* — Launches toxic refuse for 120-power Poison-type physical damage with a 30% chance to poison.

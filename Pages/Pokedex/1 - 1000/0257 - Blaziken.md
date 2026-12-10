@@ -37,3 +37,15 @@ Fierce aerial hunters such as Talonflame and Staraptor dive at Blaziken when it 
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Fire / Fighting**-type Pokémon, Blaziken exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Blaziken's standard Ability is Blaze, while its Hidden Ability—and its Mega Evolution's sole Ability—is Speed Boost (Rare), which increases its Speed by one stage at the end of every turn. Combined with its massive Attack, Speed Boost makes Blaziken one of the most feared sweepers in battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Blaze Kick** *(Rare)* — Originally Blaziken's signature move, this fiery martial-arts kick deals strong Fire-type physical damage with a high critical-hit ratio and a 10% chance to burn.
+- **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack that engulfs the target in an immense fiery explosion, requiring the user to recharge next turn.
+- **Sky Uppercut** *(Rare)* — A leaping Fighting-type uppercut that hits airborne foes executing Fly or Bounce.

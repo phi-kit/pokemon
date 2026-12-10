@@ -32,3 +32,14 @@ Swift woodland stalkers like Purrloin and Swoobat frequently attempt to ambush S
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Snivy exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Snivy's standard ability is Overgrow, which powers up Grass-type moves when its HP drops below one-third. Its Rare Hidden Ability, Contrary, inverts all stat stage changes so that self-inflicted stat drops become boosts instead.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Tornado** *(Uncommon)* — A Grass-type special attack that whips up a sharp vortex of leaves around the target with a 30% chance to lower its accuracy.
+- **Leaf Storm** *(Rare)* — Unleashes a ferocious storm of leaves for massive special damage that normally sharply lowers the user's Special Attack, but instead sharply raises it when paired with Contrary.

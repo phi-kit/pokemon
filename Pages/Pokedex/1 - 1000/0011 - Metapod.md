@@ -32,3 +32,14 @@ Bird Pokémon such as Pidgeotto, Spearow, and Pikipek routinely hammer at Metapo
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Metapod exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Metapod's sole Ability is Shed Skin, an Uncommon status-cleansing trait that gives it a 30% chance at the end of each turn to cure itself of paralysis, poison, burn, sleep, or freeze.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Iron Defense** *(Uncommon)* — Hardens the surface of its carapace to sharply raise its Defense stat by two stages.
+- **Electroweb** *(Uncommon)* — Entangles targets in a charged web via Move Tutor, dealing Electric damage while reducing their Speed.

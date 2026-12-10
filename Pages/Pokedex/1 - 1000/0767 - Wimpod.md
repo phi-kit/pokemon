@@ -32,3 +32,14 @@ Skittish and quick to bolt, Wimpod is relentlessly pursued by sharp-eyed coastal
 - **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
 
 As a dual **Bug / Water**-type Pokémon, Wimpod exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wimpod possesses the Unique Ability Wimp Out, exclusive to itself. When Wimpod's HP drops to half or less, it automatically flees from wild battles or switches out in trainer battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Struggle Bug** *(Uncommon)* — A Bug-type special attack that hits all opposing Pokémon and lowers their Special Attack by one stage.
+- **Sand Attack** *(Uncommon)* — A Ground-type status move that kicks sand in the opponent's face to lower its accuracy.

@@ -33,3 +33,15 @@ Rabsca unleashes disorienting psychic waves to repel aggressive desert hunters l
 - **Quad Resistances (0.25×):** Fighting
 
 As a dual **Bug / Psychic**-type Pokémon, Rabsca exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, **Psychic**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Fighting** and 0.5× resistance against **Grass**, **Ground**, and **Psychic**. On the downside, it must stay cautious against **Fire**, **Flying**, **Bug**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rabsca has Synchronize, which passes burn, paralysis, or poison back onto the foe that inflicted it. Its Hidden Ability, Telepathy (Rare), protects it from being damaged by its allies' spread moves in Double Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Revival Blessing** *(Rare)* — A remarkably rare healing move shared only with Pawmot that revives a fainted party member with half of its maximum HP.
+- **Trick Room** *(Uncommon)* — Creates a bizarre area for five turns in which slower Pokémon move first, playing directly to Rabsca's low Speed.
+- **Cosmic Power** *(Uncommon)* — Absorbs mystical power from space to raise both Defense and Special Defense by one stage each.

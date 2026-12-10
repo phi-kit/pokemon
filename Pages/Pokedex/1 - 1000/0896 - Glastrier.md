@@ -36,3 +36,15 @@ Spectrier is Glastrier's bitterest rival steed, with the two proud stallions cla
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Glastrier exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Glastrier possesses only one Ability, Chilling Neigh (Unique). Whenever Glastrier knocks out an opposing Pokémon, its Attack stat immediately increases by one stage, allowing it to snowball rapidly under Trick Room.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Icicle Crash** *(Uncommon)* — An 85-power Ice-type physical strike with a 30% chance to flinch.
+- **High Horsepower** *(Uncommon)* — A 95-power Ground-type physical kick that covers Steel- and Fire-types.
+- **Close Combat** *(Uncommon)* — A 120-power Fighting-type strike that punishes opposing Steel- and Ice-types.

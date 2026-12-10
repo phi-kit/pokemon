@@ -37,3 +37,15 @@ Beedrill fiercely defends its woodland nests against honey-thieving Ursaring, Sn
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Beedrill exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Beedrill possesses Swarm (Uncommon, boosting Bug moves by 50% at low HP) and the Hidden Ability Sniper (Rare, increasing critical-hit damage from 1.5x to 2.25x). Mega Beedrill gains Adaptability, a Rare Ability that raises Same-Type Attack Bonus from 1.5x to 2x.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Twineedle** *(Unique)* — Beedrill's classic signature move that strikes twice with twin stingers for 25 base Bug damage per hit, each carrying a 20% chance to poison.
+- **Fell Stinger** *(Rare)* — Stabs the target for 50 base Bug damage; if this attack knocks out the foe, the user's Attack rises drastically by three stages.
+- **Drill Run** *(Uncommon)* — Spins like a drill to deal 80 base Ground damage with an increased critical-hit ratio, synergizing well with Sniper.

@@ -34,3 +34,14 @@ Ribombee fiercely avoids damp, storm-bringing predators and opportunistic hunter
 - **Immunities (0×):** Dragon
 
 As a dual **Bug / Fairy**-type Pokémon, Ribombee exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass**, **Ground**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Fire**, **Poison**, **Flying**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ribombee retains Honey Gather, Shield Dust, and the Uncommon Hidden Ability Sweet Veil. Shield Dust makes it immune to Fake Out flinches and secondary stat drops, while Sweet Veil shields allies from sleep in Double Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Pollen Puff** *(Rare)* — Ribombee's signature-style Bug-type special move that either explodes on foes for high damage or restores 50% of an ally's maximum HP.
+- **Quiver Dance** *(Rare)* — A premier Bug-type setup move that simultaneously raises Special Attack, Special Defense, and Speed by one stage.

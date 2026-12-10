@@ -32,3 +32,14 @@ Fastidious Psychic guardians like Kirlia and Chimecho recoil from Gulpin's punge
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Gulpin exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gulpin features Liquid Ooze (Rare), which causes HP-draining moves like Giga Drain and Leech Seed to damage the attacker instead of healing it, or Sticky Hold (Uncommon), preventing its held item from being stolen or knocked off. Its Hidden Ability is Gluttony (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gastro Acid** *(Uncommon)* — Hurls stomach acid at the foe to suppress and nullify its Ability for as long as it remains on the field.
+- **Belch** *(Rare)* — A massive 120-power Poison-type special attack that can only be used after the user has consumed a Berry in battle.

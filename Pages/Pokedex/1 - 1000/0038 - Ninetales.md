@@ -36,3 +36,15 @@ Ninetales fiercely repels brazen territorial invaders such as Houndoom, Zoroark,
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Ninetales exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ninetales retains Flash Fire (Uncommon) and the Rare Hidden Ability Drought, which summons harsh sunlight on switch-in to power up Fire attacks and weaken Water moves. Alolan Ninetales gains the Rare Hidden Ability Snow Warning, summoning snow on entry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nasty Plot** *(Uncommon)* — Stimulates the brain with dark thoughts to sharply raise Special Attack by two stages.
+- **Inferno** *(Rare)* — Scorches the opponent with 100-power flames that always leave a burn if they connect.
+- **Aurora Veil** *(Rare)* — Used by Alolan Ninetales in snow to halve both physical and special damage taken by its team for five turns.

@@ -33,3 +33,14 @@ Packs of Manectric and Houndoom fiercely contest the same savannas and twilight 
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Mightyena exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mightyena features Intimidate to lower foes' Attack on entry or Quick Feet (Uncommon) to surge in Speed when statused. Its Hidden Ability, Moxie (Uncommon), increases its Attack by one stage every time it knocks out an opposing Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sucker Punch** *(Uncommon)* — A swift Dark-type priority strike that punishes attacking foes before they can act.
+- **Crunch** *(Uncommon)* — Bites down with dark-infused fangs, dealing strong Dark-type damage with a 20% chance to lower the target's Defense.

@@ -35,3 +35,15 @@ Scrafty fiercely defends its claimed territory against Krookodile, Liepard, and 
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Fighting**-type Pokémon, Scrafty exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Rock** and **Ghost**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Fighting** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scrafty combines Shed Skin, the Uncommon Moxie, and the premier Hidden Ability Intimidate. Intimidate plus its high bulk make Scrafty a staple doubles Fake Out disruptor, while Shed Skin supports bulky Bulk Up or Dragon Dance sets.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Uncommon)* — A soaring 130-power Fighting-type strike that hits tremendously hard at the risk of severe crash damage on a miss.
+- **Drain Punch** *(Uncommon)* — Restores half of the Fighting-type damage dealt, extending Scrafty's impressive longevity.
+- **Dragon Dance** *(Uncommon)* — Raises Scrafty's Attack and Speed by one stage each, turning it into a dangerous late-game sweeper.

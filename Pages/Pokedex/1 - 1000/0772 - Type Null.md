@@ -31,3 +31,14 @@ Even while restrained, Type: Null reacts with primal hostility toward extradimen
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Type Null relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Type: Null has the Uncommon Ability Battle Armor, which completely shields it from critical hits. This reliable defensive trait pairs well with Eviolite to make Type: Null an unusually durable Normal-type tank.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crush Claw** *(Uncommon)* — A Normal-type physical slashing attack with a 50% chance to lower the target's Defense by one stage.
+- **Tri Attack** *(Uncommon)* — A Normal-type special beam with a 20% chance to burn, freeze, or paralyze the opponent.

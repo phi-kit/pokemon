@@ -39,3 +39,14 @@ Because Geodude often looks like an ordinary boulder, territorial Rhyhorn and Do
 - **Immunities (0×):** Electric
 
 As a dual **Rock / Ground**-type Pokémon, Geodude exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Geodude has Rock Head (Rare, preventing recoil damage from recoil moves) and Sturdy (Uncommon, preventing one-hit KOs from full HP by leaving it at 1 HP). Its Hidden Ability is Sand Veil (Uncommon), raising evasion in sandstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Double-Edge** *(Uncommon)* — A reckless 120-power Normal tackle whose one-third recoil is completely negated by Rock Head.
+- **Explosion** *(Rare)* — Detonates with 250 base Normal power to hit every adjacent Pokémon, fainting the user in the process.

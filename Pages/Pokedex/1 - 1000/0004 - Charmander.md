@@ -32,3 +32,14 @@ Rain-heralding Pokémon like Poliwag and Wingull are naturally avoided by Charma
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Charmander exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Charmander's standard Ability is Blaze, an Uncommon starter Ability that powers up Fire-type attacks by 50% when HP drops below one-third. Its Hidden Ability is Solar Power, a Rare trait that boosts Special Attack by 50% in harsh sunlight at the cost of one-eighth max HP per turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — Cloaks the user in fire for a reckless 120-power charge that deals recoil damage, thaws the user if frozen, and may inflict a burn.
+- **Inferno** *(Rare)* — Engulfs the target in an intense firestorm with 100 base power and 50% accuracy that guarantees a burn whenever it connects.

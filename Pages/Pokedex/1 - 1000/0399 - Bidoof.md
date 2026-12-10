@@ -31,3 +31,14 @@ Because Bidoof moves slowly on land, it is a frequent target for meadow predator
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Bidoof relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bidoof has Simple, a Rare Ability that doubles the effect of all stat changes applied to it, and Unaware, an Uncommon Ability that ignores the opponent's stat boosts when attacking or defending. Its Hidden Ability is Moody, a Rare trait that sharply raises one random stat by two stages and lowers another by one at the end of every turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Super Fang** *(Uncommon)* — Chomps down with sharp incisors to halve the target's current HP regardless of defensive stats.
+- **Curse** *(Uncommon)* — Raises Attack and Defense while lowering Speed—an effect doubled to +2 Attack and +2 Defense when paired with Simple.

@@ -33,3 +33,14 @@ When interlopers threaten those under its care, Mabosstiff erupts with terrifyin
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Mabosstiff exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mabosstiff has Intimidate (Uncommon) and Guard Dog (Rare), which raises its Attack by one stage instead of lowering it when Intimidated and blocks forced switching. Its Hidden Ability, Stakeout (Rare), doubles damage against newly switched-in foes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Comeuppance** *(Rare)* — Retaliates with greater force against the foe that last damaged Mabosstiff that turn, dealing 1.5x the damage received.
+- **Jaw Lock** *(Rare)* — Clamps onto the target with Dark-type power, trapping both Pokémon on the field.

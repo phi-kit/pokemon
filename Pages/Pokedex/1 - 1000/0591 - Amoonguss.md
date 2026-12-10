@@ -33,3 +33,15 @@ Amoonguss is frequently driven out or uprooted by territorial tunnelers like Exc
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Amoonguss exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Amoonguss pairs Effect Spore with its defining Uncommon Hidden Ability Regenerator. Combined with its bulky stats and Grass/Poison typing, Regenerator makes Amoonguss one of the most resilient defensive pivots and doubles supporters ever created.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — The premier 100%-accurate sleep move in Pokémon, allowing Amoonguss to neutralize threats effortlessly.
+- **Rage Powder** *(Rare)* — Redirects opposing single-target moves toward Amoonguss in doubles, shielding fragile allies while they set up.
+- **Pollen Puff** *(Rare)* — A versatile 90-power Bug-type projectile that damages enemies when targeted at foes, or restores 50% max HP when fired at an ally.

@@ -36,3 +36,15 @@ Cinderace frequently locks horns with territorial swamp and river apexes like Dr
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Cinderace exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cinderace's standard Ability is Blaze, boosting Fire-type attacks at low HP. Its signature Hidden Ability, Libero (Rare, shared only with its pre-evolutions), changes Cinderace's type to match the move it uses once per switch-in, granting universal STAB coverage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Pyro Ball** *(Unique)* — Cinderace's signature 120-power Fire-type physical strike that ignites a pebble and kicks it at the foe, carrying a 10% chance to inflict a burn.
+- **Court Change** *(Unique)* — A signature Normal-type status move that swaps all field effects—such as Stealth Rock, Spikes, Reflect, Light Screen, and Tailwind—between both sides of the battlefield.
+- **High Jump Kick** *(Uncommon)* — A devastating 130-power Fighting-type knee strike that deals half of the user's max HP in crash damage if it misses.

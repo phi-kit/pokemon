@@ -32,3 +32,15 @@ Larger pack hunters such as Houndoom and Mightyena readily chase solitary Fennek
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Fennekin exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fennekin features Blaze as its standard ability, boosting Fire-type move power by 50% when its HP falls to one-third or less. Its Hidden Ability is the Rare Magician, which steals the target's held item whenever Fennekin lands a damaging attack while holding no item of its own.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshock** *(Uncommon)* — Materializes a peculiar psychic wave that uses Fennekin's Special Attack stat but calculates damage against the target's physical Defense.
+- **Magic Room** *(Uncommon)* — Creates a bizarre space for five turns in which all Pokémon's held items lose their effects.
+- **Will-O-Wisp** *(Uncommon)* — Launches a sinister bluish-white flame that inflicts a burn on the target, halving its physical attack output and dealing residual damage each turn.

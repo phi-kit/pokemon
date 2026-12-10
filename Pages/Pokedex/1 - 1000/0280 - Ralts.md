@@ -34,3 +34,14 @@ Malicious tricksters like Sableye and Shuppet distress Ralts with their heavy, b
 - **Immunities (0×):** Dragon
 
 As a dual **Psychic / Fairy**-type Pokémon, Ralts exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ralts can have Synchronize (Uncommon), passing burn, paralysis, or poison back to the foe that inflicted it, or Trace (Uncommon), which copies an opposing Pokémon's Ability upon switching in. Its Hidden Ability, Telepathy (Uncommon), protects it from damage dealt by allies' spread moves in Double Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Magical Leaf** *(Uncommon)* — Scatters curious shimmering leaves that pursue the target and never miss.
+- **Future Sight** *(Uncommon)* — Focuses psychic energy to strike the target's position with a powerful Psychic-type blast two turns later.

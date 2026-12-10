@@ -37,3 +37,15 @@ Houndoom clashes viciously with Arcanine, Mightyena, and Umbreon for supremacy o
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Fire**-type Pokémon, Houndoom exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Houndoom features Early Bird, Flash Fire, and the Uncommon Hidden Ability Unnerve. When Mega Evolved, it gains the Uncommon Ability Solar Power, boosting its Special Attack by 50% in harsh sunlight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Inferno** *(Rare)* — Scorches the target with 100-power hellfire that guarantees a burn if it lands.
+- **Nasty Plot** *(Uncommon)* — Schemes darkly to sharply boost its Special Attack by two stages.
+- **Destiny Bond** *(Uncommon)* — Drags the opponent down with it if Houndoom is knocked out before its next move.

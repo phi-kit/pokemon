@@ -38,3 +38,15 @@ Dialga is locked in cataclysmic territorial clashes with Palkia whenever their o
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Dragon**-type Pokémon, Dialga exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, **Dragon**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Flying**, **Psychic**, **Bug**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dialga's standard Ability is Pressure, an Uncommon Legendary-staple trait that forces opponents to spend two PP per move targeting it. Its Hidden Ability is Telepathy, a Rare Double-Battle Ability that protects Dialga from taking damage from its allies' spread attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Roar of Time** *(Unique)* — Dialga's signature move; blasts the target with a temporal distortion of 150 special Dragon-type power so intense that the user must recharge the next turn.
+- **Flash Cannon** *(Uncommon)* — Gathers light energy and releases it for 80 special Steel-type STAB damage with a 10% chance to lower Special Defense.
+- **Aura Sphere** *(Rare)* — Fires an unerring 80-power Fighting-type blast of aura that never misses.

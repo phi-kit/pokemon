@@ -32,3 +32,14 @@ Timburr's prized wooden beams are often gnawed on by mischievous Scraggy or scor
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Timburr exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Timburr features Guts (boosting Attack by 50% when statused) and the Uncommon ability Sheer Force (boosting moves with secondary effects by 30% while removing those effects). Its Uncommon Hidden Ability, Iron Fist, raises the power of punching moves by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drain Punch** *(Uncommon)* — A Fighting-type punch that drains energy from the target, healing the user for half of the damage dealt.
+- **Dynamic Punch** *(Uncommon)* — A wild 100-power punch that always confuses the target if it lands, further boosted by Iron Fist.

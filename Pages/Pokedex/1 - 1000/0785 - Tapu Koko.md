@@ -33,3 +33,14 @@ Tapu Koko fiercely intercepts extradimensional invaders such as Buzzwole, Pherom
 - **Immunities (0×):** Dragon
 
 As a dual **Electric / Fairy**-type Pokémon, Tapu Koko exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Flying**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Electric**, **Fighting**, **Flying**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tapu Koko has the Rare Ability Electric Surge and the Hidden Ability Telepathy. Electric Surge automatically summons Electric Terrain upon entering battle, preventing grounded Pokémon from sleeping and boosting Electric-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nature's Madness** *(Rare)* — A Fairy-type special attack shared exclusively by Alola's four guardian deities that cuts the target's remaining HP in half.
+- **Discharge** *(Uncommon)* — An Electric-type spread special attack amplified by Electric Terrain with a 30% chance to paralyze.

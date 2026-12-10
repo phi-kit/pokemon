@@ -32,3 +32,14 @@ Krabby is relentlessly hunted along open beaches by Wingull, Pelipper, and Fearo
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Krabby exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Krabby has Hyper Cutter (Uncommon, preventing Attack drops) and Shell Armor (Uncommon, blocking critical hits). Its Hidden Ability is Sheer Force, a Rare offensive trait boosting moves with secondary effects by 30% while removing those effects and Life Orb recoil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crabhammer** *(Rare)* — The Krabby line's iconic signature move: a 100-power physical Water slam with an elevated critical-hit ratio.
+- **Guillotine** *(Rare)* — Snaps massive pincers for a one-hit knockout if its 30% accuracy hits.

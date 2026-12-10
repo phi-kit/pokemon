@@ -37,3 +37,15 @@ Zoroark weaves terrifying phantom landscapes to drive off aggressive intruders l
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Zoroark exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zoroark is renowned for its Rare signature ability Illusion, letting it impersonate the final Pokémon in its party to bait Psychic-type moves or force panicked switches. Its Hisuian form shares Illusion while boasting the unique Normal/Ghost typing with three immunities.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Night Daze** *(Rare)* — Zoroark's signature 85-power Dark-type shock wave that carries a generous 40% chance to lower the target's accuracy.
+- **Nasty Plot** *(Uncommon)* — Sharply raises Zoroark's Special Attack by two stages—often freely while the opponent tries to counter its Illusion disguise.
+- **Sucker Punch** *(Uncommon)* — A priority Dark-type strike that punishes opponents attempting to break Zoroark's Illusion with a direct attack.

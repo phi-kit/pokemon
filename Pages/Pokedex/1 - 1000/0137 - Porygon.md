@@ -31,3 +31,15 @@ Porygon is disrupted by erratic, high-energy brawlers like Primeape, Machoke, an
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Porygon relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Porygon has Trace (Uncommon, copying an opponent's Ability on entry) and Download (Rare, raising Attack or Special Attack by one stage depending on which opposing defense is lower). Its Hidden Ability is Analytic, a Rare trait boosting attack power by 30% when moving last.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Conversion** *(Unique)* — Exclusive to the Porygon line: changes the user's typing to match the type of the first move in its moveset.
+- **Conversion 2** *(Unique)* — Exclusive to the Porygon line: shifts the user's type to one that resists or is immune to the last attack used against it.
+- **Tri Attack** *(Rare)* — Fires an 80-power Normal beam with a 20% chance to burn, freeze, or paralyze.

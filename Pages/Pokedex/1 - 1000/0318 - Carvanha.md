@@ -33,3 +33,14 @@ Territorial Crawdaunt and Floatzel fiercely defend their river bends against inv
 - **Immunities (0×):** Psychic
 
 As a dual **Water / Dark**-type Pokémon, Carvanha exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Carvanha's standard Ability is Rough Skin (Uncommon), inflicting 1/8 of the attacker's max HP whenever it is hit by a contact move. Its Hidden Ability, Speed Boost (Rare), raises its Speed by one stage at the end of every turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crunch** *(Uncommon)* — Clamps down with razor-sharp fangs for strong Dark-type damage and a 20% Defense-drop chance.
+- **Aqua Jet** *(Uncommon)* — Lunges at blinding speed with +1 priority for Water-type physical damage.

@@ -33,3 +33,14 @@ Oranguru shares a well-known, frosty rivalry with Passimian troops, who bristle 
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Psychic**-type Pokémon, Oranguru exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Oranguru has Inner Focus, Telepathy, and the Rare Hidden Ability Symbiosis. Telepathy lets it avoid damage from its ally's spread moves, while Symbiosis passes Oranguru's held item to an ally the moment that ally consumes its own item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Instruct** *(Unique)* — Oranguru's signature Psychic-type status move that commands the target—typically an ally in Double Battles—to immediately reuse its last executed move.
+- **Trick Room** *(Uncommon)* — A Psychic-type field move that reverses turn order for five turns so slower Pokémon act first.

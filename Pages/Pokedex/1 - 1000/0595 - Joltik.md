@@ -32,3 +32,14 @@ Joltik is relentlessly hunted by sharp-beaked birds like Pidove and Tranquill wh
 - **Resistances (0.5×):** Electric, Grass, Fighting, Steel
 
 As a dual **Bug / Electric**-type Pokémon, Joltik exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Joltik boasts the Uncommon Compound Eyes (boosting move accuracy by 30%) and Unnerve (preventing foes from eating Berries), with Swarm as its Hidden Ability. Compound Eyes makes Thunder remarkably reliable.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Electroweb** *(Uncommon)* — Originally introduced with Joltik's line, ensnaring opposing Pokémon in an electric net that deals damage and lowers Speed.
+- **Sticky Web** *(Rare)* — Weaves an entry hazard across the opposing side of the field that lowers the Speed of grounded switch-ins.

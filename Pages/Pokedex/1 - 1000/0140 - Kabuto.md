@@ -34,3 +34,14 @@ Kabuto competes fiercely with Omanyte for reef space and is relentlessly hunted 
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Water**-type Pokémon, Kabuto exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kabuto has Swift Swim (Uncommon, doubling Speed in rain) and Battle Armor (Uncommon, blocking critical hits). Its Hidden Ability is Weak Armor (Uncommon), boosting Speed by two stages when struck by a physical attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rapid Spin** *(Uncommon)* — Clears entry hazards from the user's side while raising Speed by one stage.
+- **Aqua Jet** *(Uncommon)* — Lunges with +1 priority for 40 base physical Water damage.

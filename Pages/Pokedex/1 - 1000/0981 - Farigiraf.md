@@ -33,3 +33,15 @@ Protected by the hardened, armored cowl of its tail-head, Farigiraf repels ambus
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Psychic**-type Pokémon, Farigiraf exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Farigiraf introduces the signature Ability Armor Tail (Unique), which blocks opposing priority moves from targeting Farigiraf or its allies. It also has Cud Chew (Rare), allowing it to eat a consumed Berry a second time on the next turn, and the Hidden Ability Sap Sipper (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Twin Beam** *(Unique)* — Signature to Girafarig and Farigiraf, this Psychic-type special attack fires two mystical beams from its eyes in a single turn.
+- **Trick Room** *(Uncommon)* — Reverses turn order for five turns, strongly protected from Fake Out disruption by Armor Tail.
+- **Hyper Voice** *(Uncommon)* — Unleashes a resounding Normal-type sound wave that hits all opposing Pokémon and bypasses Substitute.

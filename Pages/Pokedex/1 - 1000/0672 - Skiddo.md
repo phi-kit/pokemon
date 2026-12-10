@@ -32,3 +32,15 @@ Pack predators such as Houndoom, Mightyena, and Lycanroc stalk mountain slopes h
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Skiddo exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skiddo has the Uncommon Sap Sipper as its standard ability, granting immunity to Grass-type moves while raising its Attack by one stage when hit by one. Its Hidden Ability is the Rare Grass Pelt—exclusive to the Skiddo and Gogoat line—which boosts its Defense stat by 50% on Grassy Terrain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Leech** *(Rare)* — Drains energy with its horns to inflict physical Grass-type damage while restoring half of the damage dealt as HP.
+- **Milk Drink** *(Rare)* — Restores up to half of Skiddo's maximum HP on demand, providing dependable recovery in battle.
+- **Leaf Blade** *(Uncommon)* — Slashes the target with a sharp leaf-like strike for 90-base-power Grass-type damage and a heightened critical-hit ratio.

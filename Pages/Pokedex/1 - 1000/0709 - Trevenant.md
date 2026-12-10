@@ -33,3 +33,15 @@ Trevenant mercilessly traps and punishes creatures that burn, fell, or ravage it
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Grass**-type Pokémon, Trevenant exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Trevenant possesses Natural Cure and Frisk as standard abilities. Its Hidden Ability is the Rare Harvest, allowing it to repeatedly recycle consumed Berries like Sitrus or Lum Berries every turn with a 50% chance (guaranteed in sunlight).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Forest's Curse** *(Rare)* — The Phantump line's signature move, cursing the target with an additional Grass type alongside its original types.
+- **Horn Leech** *(Rare)* — Strikes for 75-base-power physical Grass-type STAB damage and recovers 50% of the damage inflicted as HP.
+- **Phantom Force** *(Rare)* — Disappears on the first turn and ambushes the target on the second turn for 90-base-power Ghost-type damage, bypassing protective barriers like Protect.

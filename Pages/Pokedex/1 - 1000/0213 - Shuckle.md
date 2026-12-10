@@ -32,3 +32,15 @@ The delicious berry juice brewing inside Shuckle's shell attracts persistent rai
 - **Resistances (0.5×):** Normal, Poison
 
 As a dual **Bug / Rock**-type Pokémon, Shuckle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shuckle carries Sturdy and Gluttony as standard Abilities. Its Rare Hidden Ability, Contrary, inverts all stat changes—turning Shell Smash into a massive Defense and Special Defense booster rather than a drop.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Trick** *(Rare)* — Swaps the user's Attack and Defense stats, temporarily turning Shuckle's legendary 230 base Defense into catastrophic offensive power.
+- **Power Split** *(Rare)* — Averages the user's abysmal Attack and Special Attack with the target's, crippling heavy hitters.
+- **Sticky Web** *(Rare)* — Weaves a speed-lowering web hazard across the opposing side of the field.

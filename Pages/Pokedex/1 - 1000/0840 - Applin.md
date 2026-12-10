@@ -34,3 +34,14 @@ Hungry bird Pokémon like Rookidee, Corvisquire, and Pidove are Applin's greates
 - **Quad Resistances (0.25×):** Water, Electric, Grass
 
 As a dual **Grass / Dragon**-type Pokémon, Applin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Applin features Ripen (Rare, exclusive to the Applin family), which doubles the effect of any Berry it consumes—such as healing double HP or granting +2 stat boosts. It also has Gluttony (Uncommon) and its Hidden Ability Bulletproof (Uncommon), blocking ball and bomb attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Astonish** *(Uncommon)* — A Ghost-type physical surprise attack with a 30% chance to make the target flinch.
+- **Rollout** *(Uncommon)* — A five-turn Rock-type attack that doubles in power with each consecutive hit.

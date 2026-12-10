@@ -32,3 +32,15 @@ Because warm weather turns its crystalline body into vapor, Cryogonal flees from
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Cryogonal exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cryogonal's sole ability is the Uncommon Levitate, granting it immunity to Ground-type moves, Spikes, and Toxic Spikes. Combined with its massive 135 base Special Defense, Levitate makes it an agile special wall and Rapid Spinner.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — Chills the opponent with Ice-type energy that uniquely strikes Water-type Pokémon for super-effective damage.
+- **Sheer Cold** *(Rare)* — Unleashes an absolute-zero blast capable of an instant one-hit knockout.
+- **Rapid Spin** *(Uncommon)* — Spins away entry hazards on Cryogonal's side of the field while raising its already high Speed by one stage.

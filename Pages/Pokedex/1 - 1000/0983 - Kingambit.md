@@ -34,3 +34,15 @@ Kingambit wages relentless turf wars against Tinkaton, whose giant hammer threat
 - **Immunities (0×):** Poison, Psychic
 
 As a dual **Dark / Steel**-type Pokémon, Kingambit exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Psychic** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Ghost**, **Dragon**, **Dark**, and **Steel**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire** and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kingambit introduces the signature Ability Supreme Overlord (Unique), granting a 10% cumulative boost to its Attack and Special Attack for each fainted ally in its party (up to 50%). It also has Defiant (Rare) and the Hidden Ability Pressure.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Kowtow Cleave** *(Unique)* — Kingambit's signature 85-power Dark-type slashing attack feigns a bow before striking with guaranteed accuracy, never missing.
+- **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority Dark-type power if the foe selects an attack, turning Kingambit into a lethal late-game cleaner.
+- **Iron Head** *(Uncommon)* — Slams the target with its steel-hard head for 80-power Steel-type damage and a 30% flinch chance.

@@ -32,3 +32,14 @@ Terrakion charges headlong into battle against relentless destroyers like Kyurem
 - **Resistances (0.5×):** Normal, Fire, Poison, Bug, Rock, Dark
 
 As a dual **Rock / Fighting**-type Pokémon, Terrakion exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, **Psychic**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Terrakion carries the Rare ability Justified, raising its formidable 129 base Attack by one stage each time it takes a Dark-type hit. Paired with a fast Beat Up partner like Whimsicott, Terrakion can immediately jump to +4 Attack and sweep with Rock Slide.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sacred Sword** *(Rare)* — The signature 90-power Fighting-type sword slash of the Swords of Justice, completely ignoring the opponent's Defense boosts.
+- **Close Combat** *(Uncommon)* — Unleashes a devastating 120-power Fighting-type assault at the cost of lowering Terrakion's defenses.

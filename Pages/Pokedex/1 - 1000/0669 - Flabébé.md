@@ -37,3 +37,15 @@ Toxic urban and marshland wanderers like Skuntank, Grimer, and Koffing wilt the 
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Flabébé exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flabébé's standard ability is the Rare Flower Veil, which prevents allied Grass-type Pokémon from having their stats lowered or being afflicted with status conditions. Its Hidden Ability is the Rare Symbiosis, which immediately passes Flabébé's held item to an ally after that ally consumes its own item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Misty Terrain** *(Rare)* — Blankets the ground in mist for five turns, shielding grounded Pokémon from status conditions and halving incoming Dragon-type damage.
+- **Aromatherapy** *(Uncommon)* — Releases a soothing floral scent that cures all status conditions afflicting Flabébé and its entire party.
+- **Moonblast** *(Uncommon)* — Channels lunar energy into a 95-base-power Fairy-type blast with a 30% chance to lower the target's Special Attack.

@@ -32,3 +32,14 @@ Tyrogue's habit of challenging any stronger passerby quickly brings it into brui
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Tyrogue exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tyrogue has the Uncommon Ability Guts (+50% Attack when statused) and Steadfast (+1 Speed upon flinching). Its standard Hidden Ability is Vital Spirit, preventing sleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fake Out** *(Uncommon)* — Strikes first with +3 priority on its first turn in battle to guarantee a flinch.
+- **Rapid Spin** *(Uncommon)* — Spins to clear entry hazards and raise Speed by one stage.

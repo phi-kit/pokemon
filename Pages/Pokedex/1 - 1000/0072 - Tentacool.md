@@ -32,3 +32,14 @@ Despite its stinging tentacles, Tentacool is preyed upon by thick-skinned marine
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
 
 As a dual **Water / Poison**-type Pokémon, Tentacool exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tentacool has Clear Body (Uncommon, preventing opponents from lowering its stats) and Liquid Ooze (Rare, causing HP-draining moves like Giga Drain and Leech Seed to damage the attacker instead of healing them). Its Hidden Ability is Rain Dish (Uncommon), healing HP each turn in rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic Spikes** *(Uncommon)* — Scatters poison traps on the opposing side that poison grounded Pokémon switching in.
+- **Acid Armor** *(Uncommon)* — Liquefies its cellular structure to sharply raise Defense by two stages.

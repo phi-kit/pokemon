@@ -35,3 +35,15 @@ Dragonite fiercely confronts rampaging oceanic and alpine apexes such as Gyarado
 - **Immunities (0×):** Ground
 
 As a dual **Dragon / Flying**-type Pokémon, Dragonite exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dragonite's standard Ability is Inner Focus (Uncommon, preventing flinch and Intimidate). Its Hidden Ability is Multiscale, a Rare premier defensive Ability (shared only with Lugia) that halves all direct damage taken whenever Dragonite is at full HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Extreme Speed** *(Rare)* — Dragonite's signature sweeping tool: an 80-power Normal attack with +2 priority that becomes devastating after Dragon Dance boosts.
+- **Dragon Dance** *(Rare)* — Safely boosts Attack and Speed by one stage while Multiscale protects Dragonite from being one-shot.
+- **Outrage** *(Uncommon)* — Unleashes a 120-power physical Dragon rampage for two to three turns before confusing the user.

@@ -31,3 +31,14 @@ Watchog's bright warning patterns regularly draw the ire of nocturnal hunters li
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Watchog relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Watchog has Illuminate (which raises accuracy and prevents accuracy drops in modern games) and Keen Eye, alongside the Rare Hidden Ability Analytic. Analytic grants a 30% power boost when moving last, rewarding patient counterattacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Super Fang** *(Uncommon)* — Chomps the target with glowing-cheek fury to halve its remaining HP in a single bite.
+- **Retaliate** *(Uncommon)* — A Normal-type physical attack whose base power doubles from 70 to 140 if an allied Pokémon fainted on the previous turn.

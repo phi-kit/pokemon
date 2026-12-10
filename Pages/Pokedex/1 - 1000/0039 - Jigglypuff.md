@@ -33,3 +33,15 @@ Nocturnal hunters like Zubat, Murkrow, and Meowth frequently try to ambush Jiggl
 - **Immunities (0×):** Ghost, Dragon
 
 As a dual **Normal / Fairy**-type Pokémon, Jigglypuff exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ghost** and **Dragon** and 0.5× resistance against **Bug** and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Jigglypuff has Cute Charm (Uncommon) and Competitive (Rare, sharply boosting Special Attack by two stages whenever any stat is lowered by a foe). Its Hidden Ability is Friend Guard, a Rare support Ability reducing damage dealt to allies by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sing** *(Rare)* — Jigglypuff's iconic lullaby that lulls the opponent into a deep sleep at 55% accuracy.
+- **Perish Song** *(Rare)* — Any Pokémon that hears this eerie chorus faints in three turns unless it switches out of battle.
+- **Hyper Voice** *(Uncommon)* — Unleashes a resounding 90-power sound wave that hits all opposing targets and bypasses Substitute.

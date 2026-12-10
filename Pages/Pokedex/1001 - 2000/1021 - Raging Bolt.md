@@ -33,3 +33,15 @@ Raging Bolt unleashes devastating lightning strikes against futuristic rivals su
 - **Quad Resistances (0.25×):** Electric
 
 As a dual **Electric / Dragon**-type Pokémon, Raging Bolt exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Electric** and 0.5× resistance against **Fire**, **Water**, **Grass**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ice**, **Ground**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Raging Bolt carries Protosynthesis (Rare, shared among Ancient Paradox Pokémon) as its sole Ability. Harsh sunlight or Booster Energy amplifies its towering 137 Special Attack by 30%, making its priority signature move extraordinarily lethal.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Thunderclap** *(Unique)* — Raging Bolt's signature 70-power +1 priority special Electric-type move strikes before the target if the target has selected an attacking move that turn.
+- **Draco Meteor** *(Uncommon)* — Drops 130-power Dragon-type STAB meteors to obliterate Ground-type switch-ins.
+- **Calm Mind** *(Uncommon)* — Focuses its mind to raise both Special Attack and Special Defense by one stage each.

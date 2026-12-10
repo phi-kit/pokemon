@@ -34,3 +34,15 @@ Ceruledge harbors an intense, consuming enmity toward Armarouge, despising its h
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Fire / Ghost**-type Pokémon, Ceruledge exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ceruledge has Flash Fire (Uncommon) for immunity to opposing Fire moves and the Hidden Ability Weak Armor (Uncommon). Weak Armor trades physical defense for a +2 Speed boost upon taking a physical hit, setting up rapid sweeps.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bitter Blade** *(Unique)* — Ceruledge's signature Fire-type slashing attack channels lingering regrets into its blades, healing Ceruledge for half of the damage dealt.
+- **Shadow Sneak** *(Uncommon)* — Extends its shadow to strike the target from behind with +1 priority Ghost-type damage.
+- **Psycho Cut** *(Uncommon)* — Tears at the target with blades formed of psychic power, featuring an elevated critical-hit ratio.

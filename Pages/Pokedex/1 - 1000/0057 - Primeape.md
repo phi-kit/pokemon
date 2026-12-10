@@ -32,3 +32,15 @@ Primeape routinely charges into brutal territorial clashes with Ursaring, Nidoki
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Primeape exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Primeape features Vital Spirit (Uncommon, sleep immunity) and the Rare Anger Point, instantly maximizing Attack upon taking a critical hit. Its Hidden Ability is Defiant (Rare), punishing Intimidate and stat drops with a +2 Attack surge.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rage Fist** *(Rare)* — A Ghost-type punch starting at 50 base power that permanently gains +50 power each time the user is hit in battle (up to 350), enabling evolution into Annihilape.
+- **Cross Chop** *(Rare)* — Strikes with a high-crit 100-power Fighting blow at 80% accuracy.
+- **Final Gambit** *(Rare)* — Faints the user to deal exact damage equal to its current HP, trading one-for-one against bulky threats.

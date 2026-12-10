@@ -33,3 +33,14 @@ Hungry predators like Shinx and Poochyena occasionally try to corner Stunky, onl
 - **Immunities (0×):** Psychic
 
 As a dual **Poison / Dark**-type Pokémon, Stunky exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Stunky has Stench, an Uncommon Ability giving its attacks a 10% chance to make the target flinch, and Aftermath, a Rare Ability that deals 25% max HP damage to foes that KO it with contact moves. Its Hidden Ability is Keen Eye, preventing accuracy reductions.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belch** *(Rare)* — Unleashes a 120-power special Poison-type blast that can only be used after the user consumes a held Berry.
+- **Memento** *(Rare)* — The user faints to harshly lower both the target's Attack and Special Attack by two stages.

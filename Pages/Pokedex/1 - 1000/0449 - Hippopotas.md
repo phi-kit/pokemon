@@ -33,3 +33,14 @@ Predatory Cacturne stalk slow-moving Hippopotas across moonlit dunes, while swoo
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Hippopotas exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hippopotas's standard Ability is Sand Stream, a Rare weather-setting Ability that automatically summons a five-turn sandstorm upon entering battle. Its Hidden Ability is Sand Force, an Uncommon Ability that increases Ground-, Rock-, and Steel-type move power by 30% in sandstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Slack Off** *(Rare)* — Takes a breather to instantly restore half of the user's maximum HP.
+- **Yawn** *(Uncommon)* — Lets loose a huge yawn that lulls the target into falling asleep at the end of the next turn.

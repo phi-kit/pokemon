@@ -33,3 +33,15 @@ Chi-Yu's scorching flames melt boulders into rivers of lava, forcing coastal and
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Fire**-type Pokémon, Chi-Yu exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chi-Yu carries the signature Ability Beads of Ruin (Unique), which passively reduces the Special Defense of every other Pokémon on the field by 25%. This turns Chi-Yu's 135 Special Attack into one of the hardest-hitting special offenses ever seen.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ruination** *(Rare)* — A signature calamity move of the Treasures of Ruin that halves the target's remaining HP on impact.
+- **Heat Wave** *(Uncommon)* — Exhales a scorching 95-power Fire-type spread attack with a 10% burn chance, devastating opponents under Beads of Ruin.
+- **Dark Pulse** *(Uncommon)* — Releases a horrible aura for 80-power Dark-type STAB damage with a 20% flinch chance.

@@ -34,3 +34,15 @@ Relentless challengers such as Infernape and Machamp test Empoleon's pride along
 - **Immunities (0×):** Poison
 
 As a dual **Water / Steel**-type Pokémon, Empoleon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Ice** and **Steel**, and 0.5× resistance against **Normal**, **Water**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Empoleon retains Torrent as its standard Ability, an Uncommon Water-starter trait that powers up Water moves by 50% at low HP. Its Hidden Ability is Competitive, an Uncommon Ability that sharply boosts Special Attack by two stages whenever an opponent inflicts a stat drop.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hydro Cannon** *(Rare)* — An ultimate Water-type starter blast with 150 base power that forces the user to recharge on the following turn.
+- **Drill Peck** *(Uncommon)* — A corkscrewing beak strike that delivers reliable 80-power Flying-type damage with no drawbacks.
+- **Wave Crash** *(Rare)* — Shrouds the user in water to ram the target for 120 physical Water-type damage while taking one-third recoil.

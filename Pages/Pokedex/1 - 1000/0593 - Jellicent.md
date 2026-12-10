@@ -33,3 +33,15 @@ Jellicent battles fiercely against coastal guardians and ocean apex predators li
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Water / Ghost**-type Pokémon, Jellicent exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Poison**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Jellicent retains the Uncommon abilities Water Absorb and Cursed Body alongside Damp. Water Absorb gives it three full type immunities (Normal, Fighting, and Water), while Cursed Body punishes Choice-locked attackers.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Spout** *(Rare)* — Jellicent's devastating 150-power Water-type spread move, especially lethal under Trick Room at full health.
+- **Strength Sap** *(Rare)* — Cripples physical attackers with an Attack drop while massively healing Jellicent.
+- **Hex** *(Uncommon)* — A Ghost-type special attack that doubles in power from 65 to 130 against burned or poisoned foes.

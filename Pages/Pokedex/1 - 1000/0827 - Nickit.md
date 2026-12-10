@@ -33,3 +33,14 @@ Alert herding dogs like Yamper and Growlithe are Nickit's sworn bane, sniffing t
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Nickit exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nickit can have Run Away or Unburden (Uncommon), which doubles its Speed once its held item is consumed or lost. Its Hidden Ability, Stakeout (Rare), doubles the damage dealt to a target that just switched in during the same turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Beat Up** *(Rare)* — A multi-hit Dark-type physical attack that strikes once for each healthy, non-statused Pokémon in the user's party.
+- **Quick Guard** *(Rare)* — A Fighting-type defensive move that protects Nickit and its ally from increased-priority attacks for the turn.

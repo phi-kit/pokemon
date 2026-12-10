@@ -36,3 +36,15 @@ Glacial predators such as Weavile, Mamoswine, and Beartic pose severe threats to
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Goodra exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Goodra features the Uncommon Sap Sipper (granting Grass immunity and an Attack boost) and Hydration (auto-curing status ailments in rain) as standard abilities. Its Hidden Ability is the Rare Gooey—exclusive to the Goomy evolutionary line—which drops the Speed of contact attackers by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Violently lashes the opponent with its sticky feelers for massive 120-base-power physical Grass-type coverage.
+- **Muddy Water** *(Uncommon)* — Strikes all adjacent foes with a surge of muddy water, offering a 30% chance to lower their accuracy.
+- **Outrage** *(Uncommon)* — Rampages for two to three turns with 120-base-power physical Dragon-type STAB attacks before becoming confused.

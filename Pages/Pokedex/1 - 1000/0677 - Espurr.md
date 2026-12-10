@@ -32,3 +32,15 @@ Startling predators like Liepard, Houndour, and Murkrow pose a grave danger to E
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Espurr exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Espurr has Keen Eye and the Uncommon Infiltrator as standard abilities, with Infiltrator allowing its moves to bypass Reflect, Light Screen, Safeguard, Mist, and Substitutes. Its Hidden Ability is Own Tempo, which protects it from confusion (and Intimidate from Generation 8 onward).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshock** *(Uncommon)* — Generates an odd psychic wave that inflicts special Psychic-type damage calculated against the target's physical Defense.
+- **Fake Out** *(Uncommon)* — A +3 priority strike usable only on the user's first turn out that deals light Normal-type damage and guarantees a flinch.
+- **Disarming Voice** *(Uncommon)* — Lets out a charming Fairy-type cry that bypasses Substitutes and never misses its target.

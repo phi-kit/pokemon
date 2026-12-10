@@ -33,3 +33,14 @@ Swinub's prized subterranean fungi bring it into sharp contention with Paras and
 - **Immunities (0×):** Electric
 
 As a dual **Ice / Ground**-type Pokémon, Swinub exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Ground**, **Flying**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fire**, **Water**, **Grass**, **Fighting**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swinub has Oblivious and Snow Cloak, raising evasion in hail or snow. Its Uncommon Hidden Ability, Thick Fat, halves incoming Fire- and Ice-type damage, neutralizing a key weakness.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — Rapidly cools the foe with an Ice-type chill that uniquely deals super-effective damage against Water-type Pokémon.
+- **Icicle Crash** *(Uncommon)* — Drops large icicles onto the target for strong Ice-type damage with a 30% flinch chance.

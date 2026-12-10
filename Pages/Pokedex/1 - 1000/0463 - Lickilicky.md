@@ -31,3 +31,15 @@ Short-tempered Ursaring and disciplined Machamp frequently clash with Lickilicky
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Lickilicky relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lickilicky has Own Tempo, an Uncommon trait blocking confusion and Intimidate, and Oblivious, preventing infatuation, Taunt, and Intimidate. Its Hidden Ability is Cloud Nine, a Rare weather-suppressing Ability that negates all active weather effects while Lickilicky is on the field.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Whips the opponent violently with its long tongue for 120 physical Grass-type power.
+- **Explosion** *(Uncommon)* — Detonates in a massive 250-power Normal-type blast hitting all adjacent Pokémon, boosted by STAB at the cost of fainting.
+- **Rollout** *(Uncommon)* — A five-turn escalating Rock-type roll whose power doubles each consecutive turn—and serves as Lickitung's evolution move.

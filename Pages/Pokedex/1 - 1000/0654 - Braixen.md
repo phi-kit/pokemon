@@ -32,3 +32,15 @@ Ruthless dark-furred rivals like Pangoro and Weavile disrupt Braixen's focus in 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Braixen exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Braixen carries Blaze as its standard ability to amplify Fire-type moves at low health. Its Hidden Ability is the Rare Magician, allowing it to pilfer an opponent's held item upon hitting them with any attacking move when empty-handed.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshock** *(Uncommon)* — Fires a condensed psychic blast that strikes the target's physical Defense stat, letting Braixen break past specially defensive foes.
+- **Magic Room** *(Uncommon)* — Warps the battlefield for five turns so that held items have no effect for any Pokémon on the field.
+- **Fire Spin** *(Uncommon)* — Traps the target inside a swirling vortex of flames for four to five turns, preventing escape and inflicting residual damage each turn.

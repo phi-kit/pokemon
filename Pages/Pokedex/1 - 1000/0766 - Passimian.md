@@ -32,3 +32,14 @@ Passimian troops harbor a fierce territorial feud with Oranguru, refusing to let
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Passimian exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Passimian has the Unique Ability Receiver and the Uncommon Hidden Ability Defiant. Receiver copies the Ability of a fainted ally in Double Battles, while Defiant raises Passimian's Attack by two stages whenever an opponent lowers one of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Close Combat** *(Uncommon)* — A high-power Fighting-type physical barrage that lowers Passimian's Defense and Special Defense by one stage after striking.
+- **Fling** *(Uncommon)* — A Dark-type physical move that hurls Passimian's held item at the target, reflecting its berry-tossing teamwork.

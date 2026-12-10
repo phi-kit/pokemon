@@ -36,3 +36,15 @@ Samurott engages in fierce territorial duels with ruthless aquatic predators lik
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Samurott exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Samurott has the standard ability Torrent and the Uncommon Hidden Ability Shell Armor, which prevents opponents from landing critical hits. In its Hisuian form, it instead gains the Rare Hidden Ability Sharpness, boosting slicing moves by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Razor Shell** *(Uncommon)* — Carves through the opponent with seamitar blades drawn from its forelegs, carrying a 50% chance to drop the target's Defense.
+- **Hydro Cannon** *(Rare)* — An ultimate 150-power Water-type special blast reserved for fully evolved Water starters that leaves the user unable to act on the next turn.
+- **Sacred Sword** *(Rare)* — A precise Fighting-type blade strike that ignores all of the target's Defense and evasion stat changes.

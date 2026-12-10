@@ -35,3 +35,14 @@ Hot-headed Cranidos constantly pick fights with Shieldon to test their skulls, w
 - **Immunities (0×):** Poison
 
 As a dual **Rock / Steel**-type Pokémon, Shieldon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shieldon's standard Ability is Sturdy, which guarantees survival with 1 HP from a one-hit KO at full health and blocks OHKO moves. Its Hidden Ability is Soundproof, an Uncommon Ability that grants complete immunity to all sound-based moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metal Burst** *(Rare)* — Retaliates against the last Pokémon that damaged the user this turn by dealing back 1.5 times the damage taken.
+- **Iron Defense** *(Uncommon)* — Hardens the user's armored hide to sharply raise Defense by two stages.

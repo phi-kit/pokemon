@@ -32,3 +32,14 @@ Because its spicy aroma stimulates aggression in nearby rivals, Bayleef frequent
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Bayleef exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bayleef retains the Grass-starter Ability Overgrow to empower its Grass-type attacks in a pinch. Its Uncommon Hidden Ability, Leaf Guard, shields it from non-volatile status conditions like poison or paralysis whenever harsh sunlight is active.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aromatherapy** *(Uncommon)* — Wafts a spicy, invigorating fragrance from its neck buds to cleanse status ailments across the user's entire team.
+- **Body Slam** *(Uncommon)* — Drops its full weight onto the target for solid Normal-type damage with a 30% chance to inflict paralysis.

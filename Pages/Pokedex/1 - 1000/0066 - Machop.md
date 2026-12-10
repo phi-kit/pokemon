@@ -32,3 +32,14 @@ Machop is frequently harassed from above by swooping Pidgeotto, Fearow, and Glig
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Machop exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Machop has Guts (Uncommon, boosting Attack by 50% when statused) and No Guard (Rare, ensuring every attack used by or against it never misses). Its Hidden Ability is Steadfast, an Uncommon trait raising Speed by one stage whenever it flinches.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dynamic Punch** *(Rare)* — A 100-power Fighting punch that guarantees confusion; No Guard completely eliminates its 50% accuracy downside.
+- **Cross Chop** *(Rare)* — Delivers a fierce 100-power Fighting chop with an increased critical-hit ratio.

@@ -33,3 +33,15 @@ Short-tempered and fiercely territorial, Hippowdon clashes violently with rival 
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Hippowdon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hippowdon possesses Sand Stream as its standard Ability, a Rare weather-summoning Ability that triggers a five-turn sandstorm on switch-in. Its Hidden Ability is Sand Force, an Uncommon trait that boosts Ground, Rock, and Steel attacks by 30% during a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Slack Off** *(Rare)* — Reliable instant recovery that restores 50% of Hippowdon's massive HP pool.
+- **Fissure** *(Rare)* — Opens a chasm in the earth to knock out the target in a single hit if it connects.
+- **Whirlwind** *(Uncommon)* — Blows the target away to force a random teammate onto the field, resetting stat boosts and racking up hazard damage.

@@ -34,3 +34,15 @@ Chien-Pao's relentless snowstorms and razor-fang strikes make it the mortal foe 
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Ice**-type Pokémon, Chien-Pao exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ice**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire**, **Bug**, **Rock**, **Steel**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chien-Pao possesses the signature Ability Sword of Ruin (Unique), lowering the Defense stat of every other Pokémon on the field by 25%. Paired with its blazing 135 Speed and 120 Attack, Sword of Ruin turns Chien-Pao into a terrifying physical wallbreaker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ruination** *(Rare)* — Exclusive to the Treasures of Ruin, this Dark-type move slices away exactly half of the target's remaining HP.
+- **Sacred Sword** *(Rare)* — Strikes with a 90-power Fighting-type blade that ignores any Defense or evasion boosts the target has accumulated.
+- **Icicle Crash** *(Uncommon)* — Drops heavy icicles for 85-power Ice-type STAB damage with a 30% flinch chance, amplified by Sword of Ruin.

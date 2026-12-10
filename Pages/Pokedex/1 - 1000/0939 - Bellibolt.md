@@ -32,3 +32,15 @@ Bellibolt unleashes jolting electrical discharges from its belly-dynamo whenever
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Bellibolt exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bellibolt features the signature Ability Electromorphosis (Unique), which automatically charges it whenever it takes damage, doubling the power of its next Electric-type move. It also has Static and the Hidden Ability Damp.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parabolic Charge** *(Rare)* — Hits all adjacent Pokémon with Electric-type damage while recovering 50% of the damage dealt, becoming formidable when boosted by Electromorphosis.
+- **Slack Off** *(Uncommon)* — Restores half of Bellibolt's max HP, keeping it healthy to repeatedly trigger Electromorphosis.
+- **Soak** *(Uncommon)* — Shoots a torrent of water that changes the target's type to pure Water, leaving it vulnerable to Electric attacks.

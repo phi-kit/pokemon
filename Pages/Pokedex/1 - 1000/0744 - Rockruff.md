@@ -32,3 +32,14 @@ As Rockruff grows bolder with age, it frequently tangles with territorial scrapp
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Rockruff exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rockruff has Keen Eye, Vital Spirit, and the Uncommon Hidden Ability Steadfast, plus the Rare special Ability Own Tempo on event/special Rockruff. Own Tempo prevents confusion and Intimidate drops, and uniquely allows Rockruff to evolve into Dusk Form Lycanroc.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rock Throw** *(Uncommon)* — A classic Rock-type physical attack where Rockruff hurls small stones at the target.
+- **Crunch** *(Uncommon)* — A Dark-type biting attack that has a 20% chance to lower the opponent's Defense.

@@ -39,3 +39,15 @@ Swift aerial insectivores such as Swellow, Yanmega, and Talonflame pursue Vivill
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Vivillon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vivillon has Shield Dust and Compound Eyes as standard abilities, with Compound Eyes notably pushing Sleep Powder and Hurricane to near-perfect accuracy. Its Hidden Ability is the Rare Friend Guard, cutting damage dealt to allied Pokémon by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Powder** *(Unique)* — Vivillon's signature move that coats the target in explosive scales with +1 priority; if the target uses a Fire-type move that turn, the move fails and the target loses 25% of its max HP.
+- **Quiver Dance** *(Rare)* — Performs a mystical, graceful dance that simultaneously raises Vivillon's Special Attack, Special Defense, and Speed by one stage each.
+- **Hurricane** *(Uncommon)* — Wraps the target in a fierce 110-base-power Flying-type windstorm with a 30% chance to confuse, boosted to 91% accuracy by Compound Eyes.

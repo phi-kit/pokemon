@@ -35,3 +35,15 @@ Fletchinder's habit of scorching tall grass to flush out Scatterbug and Caterpie
 - **Immunities (0×):** Ground
 
 As a dual **Fire / Flying**-type Pokémon, Fletchinder exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fletchinder gains Flame Body as its standard ability, giving attackers a 30% chance of being burned on contact while halving Egg hatch steps. Its Hidden Ability is the Rare Gale Wings—unique to the Fletchling line—giving +1 priority to Flying-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Charge** *(Uncommon)* — Launches a fiery tackle that deals Fire-type STAB damage and boosts Fletchinder's Speed by one stage.
+- **Acrobatics** *(Uncommon)* — Executes an agile aerial strike that doubles in power when the user holds no item.
+- **Tailwind** *(Uncommon)* — Summons a brisk breeze that doubles the party's Speed for four turns, gaining priority when paired with Gale Wings.

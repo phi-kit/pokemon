@@ -37,3 +37,15 @@ Pidgeot's main aerial rivals are Fearow, Skarmory, and Honchkrow, with whom it e
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Pidgeot exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pidgeot has Keen Eye, Tangled Feet (Uncommon), and the Hidden Ability Big Pecks (Uncommon). Mega Pidgeot acquires No Guard, a Rare Ability that ensures every move used by or against it never misses, turning inaccurate attacks like Hurricane into guaranteed hits.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hurricane** *(Uncommon)* — Unleashes a 110-power tempest with a 30% chance to confuse, bypassing its 70% accuracy flaw when Mega Pidgeot activates No Guard.
+- **Heat Wave** *(Uncommon)* — Sends a blast of hot air over opposing Pokémon for 95 base Fire damage with a 10% burn chance.
+- **Feather Dance** *(Uncommon)* — Blankets the opponent in feathers to harshly drop its Attack by two stages.

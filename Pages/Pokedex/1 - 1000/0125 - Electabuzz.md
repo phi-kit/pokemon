@@ -32,3 +32,14 @@ Electabuzz shares a legendary, fierce ecological rivalry with Magmar, clashing v
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Electabuzz exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Electabuzz's standard Ability is Static (Uncommon, 30% paralysis on contact). Its Hidden Ability is Vital Spirit, an Uncommon defensive trait that renders it completely immune to sleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Follow Me** *(Rare)* — Draws all single-target opposing attacks toward Electabuzz in Double Battles, pairing well with Eviolite bulk.
+- **Cross Chop** *(Rare)* — A rare Egg move for an Electric-type that delivers a 100-power Fighting chop with an elevated critical-hit ratio to break Rock- and Steel-type counters.

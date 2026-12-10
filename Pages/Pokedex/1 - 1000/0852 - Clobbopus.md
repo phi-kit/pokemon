@@ -32,3 +32,14 @@ Clobbopus's habit of punching anything unfamiliar makes it a frequent target of 
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Clobbopus exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Clobbopus has Limber, protecting it from paralysis, as its standard Ability. Its Hidden Ability, Technician (Uncommon), boosts moves with 60 base power or less by 50%, turning weak multi-hit or priority moves into serious threats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power-Up Punch** *(Rare)* — A 40-power Fighting-type punch boosted by Technician that raises Clobbopus's Attack by one stage.
+- **Circle Throw** *(Rare)* — A 60-power Fighting-type throw (Technician-boosted) that forces the target to switch out.

@@ -32,3 +32,14 @@ Rellor fiercely defends its mud ball from curious thieves like Sableye, Murkrow,
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Rellor exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rellor has Compound Eyes (Uncommon), boosting the accuracy of its moves by 30%. Its Hidden Ability, Shed Skin (Uncommon), grants a 30% chance each turn to cure its own status conditions.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lunge** *(Uncommon)* — Lunges at the target at full force for Bug-type damage while reliably lowering the target's Attack by one stage.
+- **Rollout** *(Uncommon)* — Continually rolls into the target for up to five turns, doubling in Rock-type power with each consecutive hit.

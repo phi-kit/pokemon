@@ -34,3 +34,14 @@ Gem-and-mineral hunters like Sableye and Mawile chip away at Bronzor's polished 
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Psychic**-type Pokémon, Bronzor exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bronzor has Levitate, an Uncommon Ability granting immunity to Ground-type moves, and Heatproof, a Rare signature-family Ability that halves incoming Fire-type move damage and burn residual damage. Its Hidden Ability is Heavy Metal, a Rare trait that doubles its weight to supercharge Heavy Slam.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gyro Ball** *(Uncommon)* — Spins at high velocity to deal up to 150 Steel-type power, growing stronger the slower the user is relative to the target.
+- **Extrasensory** *(Uncommon)* — Attacks with an odd, unseeable psychic power for 80 damage and a 10% chance to make the target flinch.

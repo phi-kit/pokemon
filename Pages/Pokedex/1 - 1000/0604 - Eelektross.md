@@ -32,3 +32,15 @@ Eelektross wages ferocious battles along rocky shores and river mouths against S
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Eelektross exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Eelektross is famed for having the Uncommon Levitate as its exclusive ability on a pure Electric-type frame, resulting in zero type weaknesses without ability-ignoring effects like Mold Breaker or Gravity.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Coil** *(Rare)* — Boosts Eelektross's Attack, Defense, and accuracy simultaneously, making inaccurate coverage like Zap Cannon or Supercell Slam reliable.
+- **Drain Punch** *(Uncommon)* — A Fighting-type physical punch that heals Eelektross for half the damage dealt, enhancing its bulky Assault Vest or Coil sets.
+- **Gastro Acid** *(Rare)* — Disables the opponent's ability, neutralizing troublesome traits like Poison Heal, Magic Guard, or Mold Breaker.

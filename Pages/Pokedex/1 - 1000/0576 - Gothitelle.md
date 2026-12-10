@@ -32,3 +32,15 @@ Gothitelle maintains a quiet, enduring ecological rivalry with its psychic count
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Gothitelle exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gothitelle combines Frisk and the Uncommon Competitive with its notorious Rare Hidden Ability Shadow Tag. Shadow Tag makes Gothitelle one of the strongest trappers in Pokémon history, enabling Perish Song traps in doubles and ruthless Trick-Choice locks in singles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Expanding Force** *(Rare)* — A Psychic-type special attack that becomes a 120-power spread move hitting all foes whenever Psychic Terrain is active.
+- **Psyshock** *(Uncommon)* — Bypasses high Special Defense walls by calculating special Psychic damage against the target's Defense.
+- **Trick** *(Uncommon)* — Swaps held items with the target—often locking a Shadow Tag-trapped foe into a Choice item.

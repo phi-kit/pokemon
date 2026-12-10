@@ -33,3 +33,14 @@ Dhelmise is an apex ambush predator of the deep ocean, capable of knocking out e
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Grass**-type Pokémon, Dhelmise exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dhelmise possesses the Unique Ability Steelworker, exclusive to itself. Steelworker boosts the power of Dhelmise's Steel-type moves by 50%, effectively granting it a third STAB alongside its Ghost and Grass typing.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Anchor Shot** *(Unique)* — Dhelmise's signature Steel-type physical attack—boosted by Steelworker—that entangles the target with its chain to prevent it from switching out.
+- **Power Whip** *(Uncommon)* — A high-power Grass-type physical lash that deals heavy damage using Dhelmise's kelp vines.

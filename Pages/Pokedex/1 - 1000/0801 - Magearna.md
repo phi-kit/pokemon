@@ -38,3 +38,14 @@ Magearna's radiant Soul-Heart attracts greedy or malevolent forces such as Hound
 - **Immunities (0×):** Poison, Dragon
 
 As a dual **Steel / Fairy**-type Pokémon, Magearna exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magearna possesses the Unique Ability Soul-Heart, exclusive to itself. Whenever any other Pokémon on the battlefield faints—friend or foe—Magearna's Special Attack rises by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fleur Cannon** *(Unique)* — Magearna's signature Fairy-type special cannon blast that unleashes tremendous power while harshly lowering its own Special Attack by two stages.
+- **Shift Gear** *(Rare)* — A Steel-type mechanical setup move that raises Attack by one stage and sharply raises Speed by two stages.

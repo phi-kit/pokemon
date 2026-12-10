@@ -36,3 +36,15 @@ Packs of Mightyena and Houndoom fiercely contest Manectric's territory, staging 
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Manectric exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Manectric retains Static, Lightning Rod (Uncommon), and Hidden Ability Minus (Uncommon). Upon Mega Evolving, Mega Manectric gains Intimidate, letting it pivot with Volt Switch while repeatedly weakening physical foes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Overheat** *(Uncommon)* — Unleashes a scorching 130-power Fire-type blast for crucial coverage against Grass- and Steel-types, harshly lowering Special Attack.
+- **Volt Switch** *(Uncommon)* — Zaps the foe for Electric-type damage before immediately switching out to a teammate.
+- **Discharge** *(Uncommon)* — Shocks all adjacent Pokémon with a 30% paralysis chance.

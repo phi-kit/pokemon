@@ -37,3 +37,15 @@ Dugtrio fiercely defends its subterranean labyrinth against rival excavators suc
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Dugtrio exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dugtrio retains Sand Veil (Uncommon) and the Rare Arena Trap, which traps grounded opposing Pokémon in battle so Dugtrio can eliminate weakened threats. Its Hidden Ability is Sand Force (Uncommon), boosting Ground, Rock, and Steel attacks by 30% in a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fissure** *(Rare)* — Drops the opponent into a sudden rift for an instant one-hit knockout whenever it connects.
+- **Tri Attack** *(Rare)* — Unleashes a simultaneous three-head elemental blast for 80 base Normal damage with a 20% chance to burn, freeze, or paralyze.
+- **Memento** *(Rare)* — Causes the user to faint while harshly lowering the target's Attack and Special Attack by two stages each.

@@ -32,3 +32,15 @@ Aggressive pelagic hunters like Sharpedo, Bruxish, and Pelipper slice straight t
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Luvdisc exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Luvdisc has Swift Swim (Uncommon), doubling its already brisk Speed in rain, and Hidden Ability Hydration (Uncommon), curing status conditions every turn while it rains.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heart Stamp** *(Rare)* — Delivers a forceful Psychic-type blow after a cute distraction, carrying a 30% chance to flinch.
+- **Soak** *(Uncommon)* — Drenches the foe to change its typing to pure Water, removing its original STAB and resistances.
+- **Wish** *(Rare)* — Heals the Pokémon in the user's slot on the following turn for half of Luvdisc's max HP.

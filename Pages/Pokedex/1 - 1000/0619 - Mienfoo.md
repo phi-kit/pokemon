@@ -32,3 +32,14 @@ Mienfoo despises underhanded brawlers like Scraggy and Purrloin, swiftly interce
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Mienfoo exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mienfoo has Inner Focus (preventing flinching and Intimidate) and the elite Uncommon ability Regenerator (healing one-third of max HP on switch-out), plus the Uncommon Hidden Ability Reckless, which boosts recoil and crash moves by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Uncommon)* — A 130-power Fighting-type flying knee strike boosted by 20% under Reckless, risking crash damage on a miss.
+- **U-turn** *(Uncommon)* — Strikes and immediately switches out, seamlessly activating Regenerator to recover lost HP.

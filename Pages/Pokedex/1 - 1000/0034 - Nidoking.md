@@ -34,3 +34,15 @@ Nidoking engages in earth-shaking territorial clashes with Rhydon, Tyranitar, an
 - **Immunities (0×):** Electric
 
 As a dual **Poison / Ground**-type Pokémon, Nidoking exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Fighting**, **Bug**, **Rock**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ice**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nidoking possesses Poison Point (Uncommon) and Rivalry (Uncommon), and unlocks the Rare Hidden Ability Sheer Force, which powers up moves with secondary effects by 30% while suppressing those effects and Life Orb recoil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Megahorn** *(Rare)* — Rams the opponent with its massive horn for 120 base physical Bug damage at 85% accuracy.
+- **Earth Power** *(Uncommon)* — Deals 90 base special Ground damage, soaring in strength under Sheer Force as a premier wallbreaking STAB move.
+- **Horn Drill** *(Rare)* — A one-hit KO attack that instantly faints the target on a successful strike.

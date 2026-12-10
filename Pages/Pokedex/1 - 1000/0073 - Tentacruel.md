@@ -32,3 +32,15 @@ Tentacruel engages in brutal undersea clashes with Gyarados, Sharpedo, and Wailo
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
 
 As a dual **Water / Poison**-type Pokémon, Tentacruel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tentacruel retains Clear Body (Uncommon), the Rare Liquid Ooze (reversing all draining moves into damage against the user), and the Uncommon Hidden Ability Rain Dish for steady rain recovery.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic Spikes** *(Uncommon)* — Sets up to two layers of poisonous entry hazards while Tentacruel's Poison typing absorbs opposing layers on entry.
+- **Rapid Spin** *(Uncommon)* — Clears entry hazards from its own side of the field while raising Speed by one stage.
+- **Mirror Coat** *(Rare)* — Counters any special attack taken that turn for double the damage received, exploiting Tentacruel's high Special Defense.

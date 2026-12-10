@@ -34,3 +34,14 @@ Gem-eating Sableye are Gabite's most detested foes, constantly sneaking into its
 - **Immunities (0×):** Electric
 
 As a dual **Dragon / Ground**-type Pokémon, Gabite exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Dragon** and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gabite retains Sand Veil, an Uncommon Ability granting a 20% evasion boost in sandstorms. Its Hidden Ability is Rough Skin, a Rare trait that slices contact attackers for one-eighth of their maximum HP on every hit.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Rush** *(Uncommon)* — Charges recklessly for 100 physical Dragon-type damage with a 20% flinch chance.
+- **Dragon Claw** *(Uncommon)* — Slashes the target with sharp, draconic claws for reliable 80-power physical Dragon-type damage.

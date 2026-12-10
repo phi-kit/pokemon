@@ -34,3 +34,15 @@ Wildfire-sparking Magmar, Torkoal, and Houndoom are Forretress's most dangerous 
 - **Immunities (0×):** Poison
 
 As a dual **Bug / Steel**-type Pokémon, Forretress exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Ice**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. Its primary defensive hazard is a glaring 4× weakness to **Fire** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Forretress relies on Sturdy to guarantee setting hazards or spinning, paired with the Uncommon Hidden Ability Overcoat to ignore sandstorm chip and powder moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spikes** *(Uncommon)* — Lays razor-sharp hazard layers that punish grounded switch-ins for up to 25% of their max HP.
+- **Gyro Ball** *(Uncommon)* — Spins at high velocity into the target, dealing up to 150 base power Steel damage the slower Forretress is compared to its foe.
+- **Rapid Spin** *(Uncommon)* — Whirls rapidly to deal damage, boost its own Speed by one stage, and clear all entry hazards and Leech Seed from its side.

@@ -38,3 +38,15 @@ Because the sweet skin on Appletun's back is prized as a delicacy, it is constan
 - **Quad Resistances (0.25×):** Water, Electric, Grass
 
 As a dual **Grass / Dragon**-type Pokémon, Appletun exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Appletun has Ripen (Rare) and Gluttony (Uncommon) as its standard Abilities, while its Hidden Ability, Thick Fat (Uncommon), halves incoming Fire- and Ice-type damage—neutralizing its quadruple Ice weakness.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Apple Acid** *(Unique)* — Appletun's signature 80-power Grass-type special attack that sprays tart juice, guaranteeing a one-stage Special Defense drop on the target.
+- **Recover** *(Uncommon)* — Restores up to half of Appletun's maximum HP, anchoring its role as a bulky special tank.
+- **Dragon Pulse** *(Uncommon)* — Fires an 85-power Dragon-type shockwave that pairs cleanly with Apple Acid's Special Defense drops.

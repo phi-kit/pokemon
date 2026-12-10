@@ -37,3 +37,15 @@ Territorial desert predators like Krookodile and Garchomp regularly battle Sanda
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Sandaconda exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sandaconda carries Sand Spit (Rare, shared only with Silicobra), summoning a Sandstorm whenever it takes damage, alongside Shed Skin (Uncommon), which gives a 30% chance to shed status ailments each turn. Its Hidden Ability is Sand Veil (Uncommon), boosting evasion in sand.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Coil** *(Rare)* — Raises Attack, Defense, and Accuracy by one stage, making high-power moves like Stone Edge far more reliable.
+- **Glare** *(Rare)* — A 100%-accurate Normal-type status move that paralyzes virtually any opponent regardless of typing.
+- **Scorching Sands** *(Rare)* — A Ground-type special attack that hurls searing sand with a 30% chance to burn the target.

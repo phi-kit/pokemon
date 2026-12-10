@@ -32,3 +32,14 @@ Crabrawler fiercely contests fallen fruit beneath palm trees against Passimian, 
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Crabrawler exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Crabrawler has Hyper Cutter, the Uncommon Ability Iron Fist, and the Uncommon Hidden Ability Anger Point. Iron Fist increases the power of its punching moves by 20%, while Anger Point maxes out its Attack stat if it suffers a critical hit.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power-Up Punch** *(Uncommon)* — A Fighting-type punching attack boosted by Iron Fist that raises Crabrawler's Attack stat by one stage each time it hits.
+- **Crabhammer** *(Rare)* — A high-power Water-type physical blow delivered with a heavy pincer that features an increased critical-hit ratio.

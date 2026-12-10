@@ -36,3 +36,14 @@ Young Ponyta must outrun swift savanna predators such as Houndoom, Persian, and 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Ponyta exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ponyta has Run Away and Flash Fire (Uncommon, absorbing Fire moves for a 50% Fire boost). Its Hidden Ability is Flame Body, an Uncommon contact trait with a 30% chance to burn attackers and halving Egg hatch steps.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — Charges engulfed in blazing flames for 120 base Fire damage with recoil and a 10% burn chance.
+- **Morning Sun** *(Rare)* — Restores HP based on weather, healing 50% normally or two-thirds in harsh sunlight.

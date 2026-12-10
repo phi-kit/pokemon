@@ -31,3 +31,14 @@ Opportunistic Murkrow and Aipom occasionally try to pester a sleeping Slakoth fo
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Slakoth relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Slakoth's sole Ability is Truant (Rare), an iconic hindrance shared only with Slaking and Hidden Ability Durant that causes it to loaf around and skip every second turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Slack Off** *(Uncommon)* — Lazily rests to immediately restore 50% of its maximum HP.
+- **Yawn** *(Uncommon)* — Induces drowsiness in the opponent, putting it to sleep at the end of the next turn.

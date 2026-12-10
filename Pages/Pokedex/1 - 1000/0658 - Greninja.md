@@ -37,3 +37,15 @@ Crackling hunters such as Electivire, Kilowattrel, and Galvantula pose an acute 
 - **Immunities (0×):** Psychic
 
 As a dual **Water / Dark**-type Pokémon, Greninja exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Greninja's standard ability is Torrent, while its Hidden Ability is the Rare Protean, changing Greninja's type to match the move it uses before attacking. Special Greninja can also possess the Unique Battle Bond ability, which transforms it into Ash-Greninja (or boosts its Attack, Special Attack, and Speed in later generations) after knocking out an opponent.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Shuriken** *(Rare)* — Greninja's signature Generation 6 priority move that throws stars of compressed water two to five times in a single turn; when powered by Battle Bond's Ash-Greninja form, it always hits three times with increased base power.
+- **Mat Block** *(Rare)* — Originally exclusive to Greninja, this move flips up a pulled-up mat to shield the user and its allies from damaging moves on the user's first turn on the field.
+- **Night Slash** *(Uncommon)* — Delivers a swift Dark-type slash with an increased critical-hit rate, pairing cleanly with Greninja's high speed and type-shifting abilities.

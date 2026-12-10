@@ -32,3 +32,15 @@ Clawitzer is locked in an intense ecological rivalry with Dragalge, blasting awa
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Clawitzer exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Clawitzer has only the Rare Mega Launcher ability, its evolutionary line's signature trait. Mega Launcher boosts the power of pulse and aura attacks by 50% and enhances Heal Pulse's recovery to 75% of the target's max HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heal Pulse** *(Rare)* — Emits a restorative pulse that normally heals a target for 50% of its max HP, but Mega Launcher empowers it to restore 75% HP instead.
+- **Aura Sphere** *(Rare)* — Fires an unerring Fighting-type blast of aura energy whose power is boosted by 50% through Mega Launcher.
+- **Dark Pulse** *(Uncommon)* — Releases a horrible aura of dark thoughts—boosted to 120 effective base power by Mega Launcher—with a 20% chance to make the foe flinch.

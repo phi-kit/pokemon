@@ -32,3 +32,15 @@ Aggressive subterranean dwellers like Sableye and Tyranitar intrude upon meteor 
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying, Psychic
 
 As a dual **Rock / Psychic**-type Pokémon, Lunatone exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Psychic**. On the downside, it must stay cautious against **Water**, **Grass**, **Ground**, **Bug**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lunatone's sole Ability is Levitate (Uncommon), granting immunity to Ground-type moves and grounded entry hazards—crucial for a Rock/Psychic Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Moonblast** *(Uncommon)* — Draws upon lunar energy for strong Fairy-type special damage with a 30% chance to lower the target's Special Attack.
+- **Cosmic Power** *(Uncommon)* — Absorbs mystical power from space to boost both Defense and Special Defense by one stage.
+- **Power Gem** *(Uncommon)* — Fires a sparkling beam of Rock-type special energy.

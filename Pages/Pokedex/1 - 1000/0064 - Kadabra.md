@@ -32,3 +32,14 @@ Kadabra is hunted by dark-dwelling ambushers such as Haunter, Houndoom, and Snea
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Kadabra exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kadabra retains Synchronize (Uncommon), Inner Focus (Uncommon), and the Rare Hidden Ability Magic Guard, which makes it immune to all non-direct damage such as Life Orb recoil and entry hazards.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Kinesis** *(Unique)* — Exclusive to Kadabra and Alakazam; bends a spoon to distract the target and lower its accuracy by one stage.
+- **Miracle Eye** *(Rare)* — Removes Dark-type immunity to Psychic moves and resets the target's evasion boosts.

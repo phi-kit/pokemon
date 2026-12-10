@@ -33,3 +33,15 @@ Frosmoth unleashes punishing blizzards against fiery desecrators like Centiskorc
 - **Resistances (0.5×):** Grass, Ice, Ground
 
 As a dual **Ice / Bug**-type Pokémon, Frosmoth exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Dragon**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Ice**, and **Ground**. However, it is severely vulnerable to **Fire** and **Rock** attacks (4×) and must also watch out for **Flying** and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Frosmoth carries Shield Dust (Uncommon) as its standard Ability, blocking secondary effects like flinches and stat drops. Its Hidden Ability, Ice Scales (Rare, shared only with Snom), halves all incoming special damage, turning Frosmoth into an elite special tank.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — A premier Bug-type setup move that simultaneously boosts Special Attack, Special Defense, and Speed by one stage.
+- **Tailwind** *(Uncommon)* — Whips up a four-turn whirlwind that doubles the Speed of Frosmoth's entire team.
+- **Blizzard** *(Uncommon)* — A 110-power Ice-type tempest hitting all adjacent foes that bypasses accuracy checks in snow or hail.

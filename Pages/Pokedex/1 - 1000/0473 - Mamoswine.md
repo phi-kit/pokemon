@@ -33,3 +33,15 @@ Cunning packs of Weavile famously coordinate ambushes to hunt Mamoswine across s
 - **Immunities (0×):** Electric
 
 As a dual **Ice / Ground**-type Pokémon, Mamoswine exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Ground**, **Flying**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fire**, **Water**, **Grass**, **Fighting**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mamoswine has Oblivious, blocking infatuation, Taunt, and Intimidate, and Snow Cloak, an Uncommon trait raising evasion in snow. Its Hidden Ability is Thick Fat, an Uncommon defensive Ability that halves incoming Fire- and Ice-type damage to neutralize one of its key weaknesses.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Icicle Crash** *(Uncommon)* — Drops massive icicles onto the target for 85 physical Ice-type power and a 30% chance to cause flinching.
+- **Ice Shard** *(Uncommon)* — Fires a +1 priority shard of ice that lets Mamoswine snipe faster Dragon, Flying, and Grass opponents.
+- **Ancient Power** *(Uncommon)* — Channels primordial Rock-type power with a 10% chance to boost all five primary stats—required for Piloswine to evolve.

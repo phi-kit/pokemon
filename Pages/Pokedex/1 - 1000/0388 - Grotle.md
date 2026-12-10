@@ -32,3 +32,14 @@ Territorial Houndoom and restless Vigoroth pose serious threats to Grotle, eithe
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Grotle exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grotle retains Overgrow as its standard Ability, an Uncommon starter trait that amplifies Grass-type attacks by 50% at low HP. Its Hidden Ability, Shell Armor, is an Uncommon protective Ability that prevents incoming attacks from landing critical hits.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Curse** *(Uncommon)* — For non-Ghost users like Grotle, lowers Speed by one stage while raising both Attack and Defense by one stage.
+- **Leech Seed** *(Uncommon)* — Plants draining seeds on the target that siphon one-eighth of its maximum HP at the end of every turn to heal the user.

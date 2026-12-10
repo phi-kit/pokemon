@@ -33,3 +33,15 @@ Murkrow and Meowth share a legendary rivalry, constantly raiding one another's h
 - **Immunities (0×):** Ground, Psychic
 
 As a dual **Dark / Flying**-type Pokémon, Murkrow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Ground** and **Psychic** and 0.5× resistance against **Grass**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Murkrow features Insomnia and the Uncommon Ability Super Luck, boosting its critical-hit ratio. Its Rare Hidden Ability, Prankster, grants +1 priority to all status moves, making Murkrow a top-tier disruptor in doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quash** *(Rare)* — Suppresses the target in Double Battles, forcing it to act last in the current turn regardless of its Speed.
+- **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority if the target is preparing an attacking move, failing otherwise.
+- **Perish Song** *(Rare)* — Caws a fateful tune that causes all Pokémon on the field to faint after three turns unless they switch.

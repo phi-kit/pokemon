@@ -37,3 +37,14 @@ Driven by deep, aching envy of its sunny popularity, Mimikyu harbors an intense 
 - **Immunities (0×):** Normal, Fighting, Dragon
 
 As a dual **Ghost / Fairy**-type Pokémon, Mimikyu exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Psychic**, **Ghost**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Dragon** and heavy 0.25× resistance to **Bug**. On the downside, it must stay cautious against **Ghost** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mimikyu possesses the Unique Ability Disguise, exclusive to itself. Disguise completely absorbs the first damaging attack aimed at Mimikyu—busting its cloth disguise instead—giving it a near-guaranteed turn to set up Swords Dance or Trick Room.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Play Rough** *(Uncommon)* — A Fairy-type physical attack that roughhouses the target with a 10% chance to lower its Attack.
+- **Shadow Sneak** *(Uncommon)* — A +1 priority Ghost-type physical strike that extends Mimikyu's shadow to finish off weakened opponents.

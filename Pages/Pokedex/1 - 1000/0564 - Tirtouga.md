@@ -34,3 +34,14 @@ Tirtouga hunts aggressively and clashes with territorial coastal dwellers like B
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Water / Rock**-type Pokémon, Tirtouga exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tirtouga features the Uncommon Solid Rock (reducing super-effective damage by 25%) and Sturdy, plus the Uncommon Hidden Ability Swift Swim. Solid Rock helps cushion its 4x Grass weakness while Sturdy enables safe setup.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Shatters its defensive posture to double-boost Attack, Special Attack, and Speed while dropping both defenses by one stage.
+- **Aqua Jet** *(Uncommon)* — A priority Water-type strike that lets Tirtouga pick off faster foes even before setting up.

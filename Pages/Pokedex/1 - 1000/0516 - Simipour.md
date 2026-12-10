@@ -32,3 +32,14 @@ Simipour fiercely blasts away polluting intruders like Garbodor and Trubbish whe
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Simipour exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Simipour retains Gluttony and the Uncommon Hidden Ability Torrent, empowering its Water-type moves below one-third HP. Its high Speed makes it a swift special Water striker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Scald** *(Uncommon)* — Blasts the opponent with scalding water that deals solid special damage and carries a dangerous 30% burn chance.
+- **Brine** *(Uncommon)* — Strikes with concentrated saltwater, doubling in power to 130 against weakened foes at half HP or less.

@@ -33,3 +33,14 @@ Its delectable, bakery-sweet scent draws hungry prowlers such as Houndour, Meowt
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Fidough exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fidough has Own Tempo (Uncommon), granting immunity to confusion and Intimidate. Its Hidden Ability, Klutz, prevents it from using held items.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Baby-Doll Eyes** *(Uncommon)* — Stares at the target with adorable eyes at +1 priority to lower its Attack by one stage.
+- **Play Rough** *(Uncommon)* — Plays rough with the target for heavy Fairy-type physical damage with a 10% chance to lower its Attack.

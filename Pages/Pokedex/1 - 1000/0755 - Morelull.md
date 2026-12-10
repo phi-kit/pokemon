@@ -34,3 +34,14 @@ Morelull must constantly relocate to avoid aggressive predators like Yungoos, Sa
 - **Immunities (0×):** Dragon
 
 As a dual **Grass / Fairy**-type Pokémon, Morelull exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Morelull has Illuminate, Effect Spore, and the Hidden Ability Rain Dish. Effect Spore can inflict paralysis, poison, or sleep on attackers that make physical contact, while Rain Dish gradually restores HP in rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Strength Sap** *(Rare)* — A Grass-type status move introduced for Morelull's line that lowers the target's Attack by one stage and heals the user by an amount equal to the target's Attack stat.
+- **Spore** *(Rare)* — A 100%-accurate Grass-type status move that puts non-Grass targets straight to sleep.

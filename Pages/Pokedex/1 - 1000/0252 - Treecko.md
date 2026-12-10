@@ -32,3 +32,14 @@ Aggressive Taillow and Starly frequently swoop through the upper branches lookin
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Treecko exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Treecko has the standard starter Ability Overgrow, which powers up Grass-type moves by 50% when its HP drops to one-third or less. Its Hidden Ability, Unburden (Uncommon), doubles its Speed once its held item is consumed or lost, turning it into a swift early-stage sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Storm** *(Uncommon)* — Unleashes a furious storm of razor-sharp leaves for massive Grass-type special damage, harshly lowering the user's Special Attack by two stages afterward.
+- **Energy Ball** *(Uncommon)* — Draws power from nature and fires a concentrated sphere of Grass-type energy that has a 10% chance to lower the target's Special Defense.

@@ -34,3 +34,14 @@ Small and easily bullied before its forging skills mature, Tinkatink frequently 
 - **Immunities (0×):** Poison, Dragon
 
 As a dual **Fairy / Steel**-type Pokémon, Tinkatink exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tinkatink has Mold Breaker (Uncommon), allowing its moves to ignore opposing Abilities, and Own Tempo (Uncommon), blocking confusion and Intimidate. Its Hidden Ability, Pickpocket (Uncommon), steals the attacker's item on contact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fake Out** *(Uncommon)* — Strikes first with +3 priority on its first turn out to deal light damage and guarantee a flinch.
+- **Covet** *(Uncommon)* — Attacks the target and steals its held item if Tinkatink is not currently holding one.

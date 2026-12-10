@@ -32,3 +32,14 @@ Foraging Swinub and Spoink root through the undergrowth in search of plump mushr
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Shroomish exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shroomish has Effect Spore (Uncommon), giving contact attackers a 30% chance to be poisoned, paralyzed, or put to sleep, or Poison Heal (Rare), which heals 1/8 of its max HP per turn while poisoned instead of hurting it. Its Hidden Ability, Quick Feet (Uncommon), boosts Speed by 50% when statused.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — Scatters a cloud of soporific spores that puts any non-Grass, non-immune target to sleep with 100% accuracy.
+- **Worry Seed** *(Uncommon)* — Plants a seed of anxiety on the target, replacing its Ability with Insomnia and preventing sleep.

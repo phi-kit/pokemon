@@ -31,3 +31,14 @@ Lillipup carefully avoids overpowering predators like Liepard and Scolipede, wis
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Lillipup relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lillipup features Vital Spirit (preventing sleep) and Pickup, while its Hidden Ability is Run Away. Vital Spirit gives it useful early immunity to sleep-inducing status strategies.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Retaliate** *(Uncommon)* — Strikes back with fierce loyalty, doubling in power to 140 if a teammate was knocked out on the preceding turn.
+- **Play Rough** *(Uncommon)* — Tackles the foe with boisterous Fairy-type energy, carrying a 10% chance to lower the target's Attack.

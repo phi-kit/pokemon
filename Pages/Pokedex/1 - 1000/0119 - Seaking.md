@@ -32,3 +32,15 @@ Seaking fiercely rams invasive aquatic rivals such as Gyarados, Poliwrath, and G
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Seaking exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Seaking retains Swift Swim (Uncommon), Water Veil (Uncommon), and the Hidden Ability Lightning Rod (Uncommon), uniquely turning its Electric weakness into an immunity.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Waterfall** *(Uncommon)* — Originally Goldeen and Seaking's Gen 1 signature move; charges for 80 base physical Water damage with a 20% flinch chance.
+- **Megahorn** *(Rare)* — A fierce 120-power physical Bug attack that punishes Grass-type counters.
+- **Horn Drill** *(Rare)* — A one-hit KO move that instantly faints targets of equal or lower level.

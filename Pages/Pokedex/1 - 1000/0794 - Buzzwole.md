@@ -33,3 +33,14 @@ Buzzwole clashes explosively with Alola's defenders including Tapu Koko, Tapu Bu
 - **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
 
 As a dual **Bug / Fighting**-type Pokémon, Buzzwole exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Buzzwole has the Rare Ultra Beast Ability Beast Boost, which raises its highest stat (typically Attack or Defense) by one stage each time it scores a knockout.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lunge** *(Uncommon)* — A Bug-type physical strike that lowers the opponent's Attack stat by one stage upon hitting.
+- **Leech Life** *(Uncommon)* — A revitalized high-power Bug-type physical attack that heals Buzzwole for half of the damage dealt.

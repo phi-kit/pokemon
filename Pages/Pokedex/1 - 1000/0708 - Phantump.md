@@ -33,3 +33,15 @@ Fire-bearing intruders like Houndour, Fletchinder, and Pyroar fill Phantump with
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Grass**-type Pokémon, Phantump exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Phantump has Natural Cure (curing status upon switching out) and Frisk (revealing foes' held items) as standard abilities. Its Hidden Ability is the Rare Harvest, which gives a 50% chance each turn—or 100% in harsh sunlight—to regenerate a consumed Berry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Forest's Curse** *(Rare)* — Signature to the Phantump and Trevenant line, this move adds the Grass type to the target's existing typing, creating new weaknesses.
+- **Horn Leech** *(Rare)* — Drains energy with its wooden horns for physical Grass-type STAB damage while healing Phantump for half the damage dealt.
+- **Phantom Force** *(Rare)* — Vanishes into the shadows on turn one and strikes on turn two for Ghost-type damage that breaks straight through Protect and Detect.

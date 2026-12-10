@@ -32,3 +32,15 @@ Alomomola must constantly evade ruthless ocean predators like Sharpedo, Jellicen
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Alomomola exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Alomomola has the Uncommon Healer and Hydration, plus its signature Uncommon Hidden Ability Regenerator. With a colossal 165 base HP and Regenerator, Alomomola can continuously pivot in and out to heal itself and pass gigantic Wishes to teammates.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wish** *(Uncommon)* — Restores half of Alomomola's enormous 165-base HP stat to whichever ally is on the field on the following turn.
+- **Healing Wish** *(Rare)* — Sacrifices Alomomola to completely restore the HP and cure all status conditions of the next Pokémon switched in.
+- **Flip Turn** *(Uncommon)* — Strikes with a Water-type attack and immediately switches out, safely passing Wish while triggering Regenerator.

@@ -34,3 +34,15 @@ Hawlucha maintains a legendary, fiery rivalry with Machamp, constantly seeking h
 - **Immunities (0×):** Ground
 
 As a dual **Fighting / Flying**-type Pokémon, Hawlucha exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Fighting**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hawlucha has Limber (preventing paralysis) and the Rare Unburden (doubling Speed after its held item is consumed or lost) as standard abilities. Its Hidden Ability is the Uncommon Mold Breaker, allowing its attacks to ignore defensive target abilities.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flying Press** *(Unique)* — Hawlucha's signature move that dives onto the target from the sky, dealing physical damage that simultaneously calculates both Fighting-type and Flying-type effectiveness.
+- **High Jump Kick** *(Uncommon)* — Launches a soaring 130-base-power Fighting-type knee strike, though missing causes Hawlucha to crash and lose half its maximum HP.
+- **Sky Attack** *(Uncommon)* — Charges on turn one before striking on turn two for 140-base-power Flying-type damage with a high critical-hit ratio and a 30% flinch chance, often paired with a Power Herb to trigger Unburden.

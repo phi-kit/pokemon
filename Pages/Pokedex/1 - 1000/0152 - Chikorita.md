@@ -32,3 +32,14 @@ The fragrant leaf atop Chikorita's head makes it a frequent target for hungry Pi
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Chikorita exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chikorita possesses the standard starter Ability Overgrow, which boosts Grass-type move power by 50% when HP drops to one-third or below. Its Uncommon Hidden Ability, Leaf Guard, prevents status conditions during harsh sunlight, reflecting the soothing aroma of its leaf.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aromatherapy** *(Uncommon)* — Releases a soothing floral scent that cures all status conditions affecting the user and its entire party.
+- **Synthesis** *(Uncommon)* — Restores the user's HP by absorbing light, healing 50% normally and up to two-thirds in harsh sunlight.

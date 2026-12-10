@@ -33,3 +33,15 @@ Wurmple and Silcoon live in constant dread of Swellow's blinding dives, which pl
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Swellow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swellow excels with Guts (Uncommon), pairing its blazing Speed with a 50% Attack surge when burned or poisoned. Its Hidden Ability, Scrappy (Rare), lets its Normal-type moves like Boomburst and Facade strike Ghost-types unhindered.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Boomburst** *(Rare)* — A thunderous 140-power sound-based Normal-type blast that hits all adjacent Pokémon and bypasses Substitutes—especially lethal with Scrappy.
+- **Facade** *(Uncommon)* — Doubles in power to 140 when the user is burned, poisoned, or paralyzed, synergizing directly with Swellow's Guts.
+- **Brave Bird** *(Uncommon)* — A high-power Flying-type plunge that deals heavy physical damage at the cost of recoil.

@@ -38,3 +38,15 @@ Feared as an unnatural apex predator, Genesect triggers instinctive hostility fr
 - **Immunities (0×):** Poison
 
 As a dual **Bug / Steel**-type Pokémon, Genesect exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Ice**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. Its primary defensive hazard is a glaring 4× weakness to **Fire** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Genesect possesses the Rare ability Download, which compares the opponent's Defense and Special Defense upon entering battle and raises Genesect's Attack if Defense is lower, or Special Attack if Special Defense is lower or equal. With equal 120 base offenses, Genesect capitalizes on either boost effortlessly.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Techno Blast** *(Unique)* — Genesect's signature 120-power special cannon blast whose type changes from Normal to Water, Electric, Fire, or Ice depending on the Drive held.
+- **Shift Gear** *(Rare)* — An event-exclusive setup move that raises Genesect's Attack by one stage and Speed by two stages, fueling devastating physical sweeps.
+- **Extreme Speed** *(Rare)* — A +2 priority 80-power Normal-type strike available to shiny event Genesect, pairing lethally with an Attack-boosting Download.

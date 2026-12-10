@@ -32,3 +32,15 @@ Despite its delicate beauty, Gorebyss is a ruthless predator of small reef dwell
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Gorebyss exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gorebyss has Swift Swim (Uncommon) for doubled Speed in rain and Hidden Ability Hydration (Uncommon), which cures status ailments at the end of each turn during rainstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Raises Attack, Special Attack, and Speed by two stages each while lowering defenses by one.
+- **Baton Pass** *(Rare)* — Passes Shell Smash or Amnesia boosts to an incoming ally.
+- **Draining Kiss** *(Uncommon)* — Deals Fairy-type damage while recovering 75% of the damage inflicted as HP.

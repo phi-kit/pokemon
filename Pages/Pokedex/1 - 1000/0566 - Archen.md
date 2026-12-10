@@ -33,3 +33,14 @@ Because Archen prefers running and gliding to true flight, it must dodge agile m
 - **Immunities (0×):** Ground
 
 As a dual **Rock / Flying**-type Pokémon, Archen exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Bug**. On the downside, it must stay cautious against **Water**, **Electric**, **Ice**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Archen possesses the Rare negative signature ability Defeatist (shared only with Archeops), which halves its Attack and Special Attack whenever its HP drops to 50% or below. This drawback balances its unusually high offensive stats for a first-stage fossil Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Acrobatics** *(Uncommon)* — Deals 110 base power Flying-type damage when Archen holds no item, hitting hard before Defeatist can trigger.
+- **Head Smash** *(Rare)* — A colossal 150-power Rock-type strike, though its recoil risks dropping Archen into Defeatist range.

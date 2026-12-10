@@ -33,3 +33,14 @@ Drilbur's reckless digging frequently angers territorial cave dwellers like Bold
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Drilbur exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drilbur possesses two potent Uncommon weather abilities—Sand Rush (doubling Speed in sand) and Sand Force (boosting Ground, Rock, and Steel moves by 30% in sand). Its Rare Hidden Ability, Mold Breaker, bypasses defensive abilities like Levitate and Sturdy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drill Run** *(Uncommon)* — Spins like a high-speed drill to bore into the target with Ground-type physical damage and an increased critical-hit ratio.
+- **Horn Drill** *(Rare)* — A one-hit knockout Normal-type attack that skewers the target with a spinning drill strike if it connects.

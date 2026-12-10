@@ -32,3 +32,14 @@ Swooping Taillow and Medicham's sharper rivals like Kirlia frustrate Makuhita's 
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Makuhita exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Makuhita can have Thick Fat (Uncommon), halving incoming Fire- and Ice-type damage, or Guts (Uncommon), boosting its Attack by 50% when statused. Its Hidden Ability, Sheer Force (Uncommon), strips secondary effects from moves in exchange for a 30% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Arm Thrust** *(Uncommon)* — Originally the signature attack of Makuhita's line, it delivers two to five open-palm Fighting-type thrusts in a single turn.
+- **Smelling Salts** *(Rare)* — Deals double damage to a paralyzed target while curing its paralysis in the process.

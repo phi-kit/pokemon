@@ -32,3 +32,14 @@ Vanillite melts rapidly in the heat radiated by wandering Darumaka, Pansear, and
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Vanillite exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vanillite has Ice Body (healing in hail/snow) and the Rare ability Snow Cloak (raising evasion in hail/snow), with the Uncommon Weak Armor as its Hidden Ability. Its frosty traits favor hail and snow team synergy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — A special Ice-type attack that rapidly cools the target and is uniquely super-effective against Water-type Pokémon.
+- **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that causes an instant one-hit knockout if it connects.

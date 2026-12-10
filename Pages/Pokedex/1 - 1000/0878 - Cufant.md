@@ -33,3 +33,14 @@ Fierce fire-wielders like Heatmor and Carkol threaten to blister Cufant's soft c
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Cufant exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cufant's standard Ability is Sheer Force (Uncommon), removing secondary effects from its moves in exchange for a 30% power boost. Its Hidden Ability, Heavy Metal (Uncommon), doubles Cufant's weight to supercharge weight-based attacks like Heavy Slam.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Horsepower** *(Uncommon)* — A 95-power Ground-type physical strike that hits single targets cleanly without hitting allies in Doubles.
+- **Play Rough** *(Uncommon)* — A 90-power Fairy-type attack boosted to 117 power by Sheer Force.

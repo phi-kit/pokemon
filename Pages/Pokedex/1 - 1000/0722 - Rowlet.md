@@ -35,3 +35,14 @@ Because Rowlet hunts silently from low branches, it frequently clashes with terr
 - **Immunities (0×):** Ground
 
 As a dual **Grass / Flying**-type Pokémon, Rowlet exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rowlet has the standard Grass starter Ability Overgrow and the Rare Hidden Ability Long Reach, which is exclusive to its evolutionary line. Long Reach allows Rowlet to use all of its moves without making physical contact with the target, bypassing contact-triggered effects like Rough Skin, Iron Barbs, and Flame Body.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leafage** *(Uncommon)* — A Grass-type physical attack introduced in Generation 7 where Rowlet pelts the foe with razor-sharp leaves.
+- **Ominous Wind** *(Rare)* — A Ghost-type special attack that strikes with a repulsive gust of wind and has a 10% chance to raise all of the user's primary stats.

@@ -35,3 +35,15 @@ Frost-clawed cave stalkers such as Sneasel and Snorunt pose an immediate lethal 
 - **Immunities (0×):** Ground
 
 As a dual **Flying / Dragon**-type Pokémon, Noibat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Noibat has Frisk and the Uncommon Infiltrator (allowing moves to bypass Reflect, Light Screen, and Substitutes) as standard abilities. Its Hidden Ability is the Rare Telepathy, which protects it from taking damage from its allies' spread moves in Double and Triple Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Boomburst** *(Rare)* — Introduced in Generation 6, this devastating 140-base-power sound-based Normal-type attack hits all adjacent Pokémon and bypasses Substitutes with no drawbacks.
+- **Super Fang** *(Uncommon)* — Bites down with sharp fangs to immediately halve the target's remaining HP.
+- **Hurricane** *(Uncommon)* — Whips up a fierce 110-base-power Flying-type tempest with a 30% chance to confuse the target.

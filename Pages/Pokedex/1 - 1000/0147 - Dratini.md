@@ -32,3 +32,14 @@ Reclusive and vulnerable while shedding its skin, Dratini is relentlessly stalke
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Dratini exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dratini's standard Ability is Shed Skin (Uncommon, 30% chance each turn to cure status ailments). Its Hidden Ability is Marvel Scale, a Rare defensive Ability that boosts Defense by 50% whenever afflicted by a status condition.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Extreme Speed** *(Rare)* — An inherited +2 priority, 80-power Normal attack that strikes ahead of almost all other priority moves.
+- **Dragon Dance** *(Rare)* — Boosts both Attack and Speed by one stage each in a single turn.

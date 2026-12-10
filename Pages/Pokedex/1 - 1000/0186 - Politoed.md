@@ -32,3 +32,14 @@ The resonant croaking of Politoed inevitably draws hungry Arbok, Seviper, and No
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Politoed exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Politoed has Water Absorb and Damp as standard Abilities. Its Rare Hidden Ability, Drizzle, automatically summons five turns of rain upon entering battle, making Politoed one of the defining weather setters in Pokémon history.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Perish Song** *(Rare)* — Croaks a haunting chorus that causes every Pokémon on the field to faint in three turns unless they switch out.
+- **Bounce** *(Uncommon)* — Leaps high into the sky on turn one and crashes down on turn two with a 30% chance to paralyze the target.

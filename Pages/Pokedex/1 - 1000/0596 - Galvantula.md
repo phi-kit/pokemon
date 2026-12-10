@@ -32,3 +32,15 @@ Galvantula preys upon flying cave and woodland dwellers like Swoobat, Unfezant, 
 - **Resistances (0.5×):** Electric, Grass, Fighting, Steel
 
 As a dual **Bug / Electric**-type Pokémon, Galvantula exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Galvantula retains the Uncommon Compound Eyes, Unnerve, and Swarm. Compound Eyes raises Thunder's accuracy from 70% to an impressive 91%, giving Galvantula one of the strongest reliable Electric-type attacks in the game.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sticky Web** *(Rare)* — Galvantula's defining lead move, slowing all grounded opposing Pokémon that enter battle.
+- **Thunder** *(Uncommon)* — A 110-power Electric-type blast with a 30% paralysis chance that jumps to 91% accuracy thanks to Compound Eyes.
+- **Electroweb** *(Uncommon)* — Hits all opposing Pokémon with an electrified web that drops their Speed by one stage.

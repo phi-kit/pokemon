@@ -35,3 +35,15 @@ Small and energetic, Eevee must stay alert for swooping predators like Pidgeotto
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Eevee relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Eevee has Run Away and Adaptability (Rare, raising Same-Type Attack Bonus from 1.5x to 2x). Its Hidden Ability is Anticipation, an Uncommon scouting trait that shudders if an opponent carries a super-effective or one-hit KO move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Extreme Evoboost** *(Unique)* — Eevee's exclusive Z-Move that channels the power of all eight Eeveelutions to raise Attack, Defense, Special Attack, Special Defense, and Speed by two stages each.
+- **Last Resort** *(Rare)* — A massive 140-power Normal attack (doubled by Adaptability STAB) usable only after every other known move has been used.
+- **Baton Pass** *(Rare)* — Switches out while transferring all accumulated stat boosts to the incoming teammate.

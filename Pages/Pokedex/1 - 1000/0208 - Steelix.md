@@ -38,3 +38,15 @@ Steelix wages earth-shattering territorial battles against Aggron, Tyranitar, an
 - **Immunities (0×):** Electric, Poison
 
 As a dual **Steel / Ground**-type Pokémon, Steelix exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric** and **Poison**, heavy 0.25× resistance to **Rock**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Water**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Steelix has the Uncommon Ability Rock Head, negating recoil from Double-Edge, and Sturdy. Its Rare Hidden Ability, Sheer Force, trades secondary move effects for a 30% power boost, while Mega Steelix gains Sand Force.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gyro Ball** *(Uncommon)* — Exploits Steelix's rock-bottom Speed to smash faster foes for up to 150 base power Steel-type damage.
+- **Body Press** *(Uncommon)* — Weaponizes Steelix's colossal 200 base Defense stat in place of Attack to deal crushing Fighting-type damage.
+- **Autotomize** *(Rare)* — Sheds heavy metallic scales to sharply raise Speed by two stages while slashing its weight by 100 kg.

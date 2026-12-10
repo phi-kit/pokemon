@@ -34,3 +34,14 @@ Shiinotic wages fierce, silent turf wars with Parasect over prime mushroom-beari
 - **Immunities (0×):** Dragon
 
 As a dual **Grass / Fairy**-type Pokémon, Shiinotic exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shiinotic retains Illuminate, Effect Spore, and Rain Dish. Effect Spore discourages physical attackers from hitting Shiinotic directly, complementing its disruptive sleep and draining playstyle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Strength Sap** *(Rare)* — A signature-style Grass-type recovery move that cuts the foe's Attack stat while restoring HP equal to the opponent's Attack before the drop.
+- **Spore** *(Rare)* — A perfectly accurate sleep-inducing move that gives Shiinotic reliable battlefield control.

@@ -31,3 +31,15 @@ Sharp-eyed predators like Swellow, Absol, and Lucario easily spot the unchangeab
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Kecleon relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kecleon's standard Ability is Color Change (Unique), transforming its typing to match the last move that hit it. Its Hidden Ability, Protean (Rare), changes Kecleon's type to match the move it is about to use, granting STAB on every single attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Camouflage** *(Rare)* — Changes the user's typing to match the current terrain or environment.
+- **Shadow Sneak** *(Uncommon)* — A +1 priority Ghost-type strike that—when paired with Protean—lets Kecleon dodge Fighting-type moves by turning Ghost-type on demand.
+- **Synchronoise** *(Rare)* — Emits a Psychic shockwave that damages targets sharing a type with the user, synergizing cleverly with Color Change.

@@ -34,3 +34,15 @@ Relic-hunting Sableye and burrowing Excadrill constantly provoke Runerigus's cur
 - **Immunities (0×):** Normal, Electric, Fighting
 
 As a dual **Ground / Ghost**-type Pokémon, Runerigus exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Runerigus possesses only one Ability, Wandering Spirit (Unique). Whenever an opponent hits Runerigus with a contact move, the two Pokémon immediately swap Abilities, disrupting ability-reliant physical attackers.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poltergeist** *(Rare)* — A 110-power Ghost-type physical attack that animates the target's held item against it, failing only if the foe holds no item.
+- **Memento** *(Rare)* — Causes Runerigus to faint in order to harshly lower the target's Attack and Special Attack by two stages.
+- **Trick Room** *(Uncommon)* — Reverses turn order for five turns, letting slow Runerigus move first.

@@ -36,3 +36,15 @@ Rayquaza is Deoxys's sworn stratospheric adversary, intercepting the alien intru
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Deoxys exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Deoxys's sole Ability across all four of its forms (Normal, Attack, Defense, and Speed) is Pressure (Uncommon), causing opposing moves targeting it to consume two PP instead of one—especially effective on its Defense Form.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psycho Boost** *(Unique)* — Deoxys's signature 140-power Psychic-type attack that unleashes full psychic force at the cost of harshly lowering the user's Special Attack by two stages.
+- **Extreme Speed** *(Rare)* — A +2 priority Normal-type blitz learned by Speed Forme Deoxys, outspeeding virtually everything.
+- **Cosmic Power** *(Uncommon)* — Boosts both Defense and Special Defense by one stage, making Defense Forme Deoxys exceptionally hard to break.

@@ -34,3 +34,14 @@ When emerging at dusk to hunt, Zubat swarms are ambushed at cave mouths by waiti
 - **Immunities (0×):** Ground
 
 As a dual **Poison / Flying**-type Pokémon, Zubat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, **Fighting**, and **Bug**, and 0.5× resistance against **Poison** and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ice**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zubat's standard Ability is Inner Focus, an Uncommon trait granting immunity to flinching and Intimidate. Its Hidden Ability is Infiltrator, an Uncommon offensive Ability that lets its moves bypass Substitute, Reflect, Light Screen, and Aurora Veil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leech Life** *(Uncommon)* — Drains the target's blood for 80 base physical Bug damage and heals the user for half of the damage dealt.
+- **Haze** *(Uncommon)* — Creates a black haze that immediately resets all stat changes for every Pokémon currently on the field.

@@ -34,3 +34,15 @@ Roaring Moon relentlessly hunts down futuristic interlopers such as Iron Valiant
 - **Immunities (0×):** Psychic
 
 As a dual **Dragon / Dark**-type Pokémon, Roaring Moon exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Roaring Moon has only Protosynthesis (Rare, shared among Ancient Paradox Pokémon). Harsh sunlight or consuming Booster Energy boosts its 139 Attack or 119 Speed, turning it into a ferocious Dragon Dance sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Jaw Lock** *(Rare)* — Clamps down for 80-power Dark-type STAB damage while trapping both Roaring Moon and the target in battle.
+- **Acrobatics** *(Uncommon)* — Doubles to 110 base power once Booster Energy is consumed, providing lethal Flying-type coverage.
+- **Dragon Dance** *(Uncommon)* — Raises both Attack and Speed by one stage each to initiate a sweep.

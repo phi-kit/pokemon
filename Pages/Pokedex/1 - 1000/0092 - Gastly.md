@@ -34,3 +34,14 @@ Gastly is swiftly dispersed by wind-calling avian hunters like Pidgeotto and Noc
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Poison**-type Pokémon, Gastly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Poison** and **Bug**, and 0.5× resistance against **Grass** and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gastly's sole Ability is Levitate, an Uncommon defensive trait that grants complete immunity to Ground-type attacks, Spikes, Toxic Spikes, and Arena Trap.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Destiny Bond** *(Rare)* — Links fates with the opponent so that if the user faints from a foe's attack before its next move, the attacker faints too.
+- **Night Shade** *(Uncommon)* — Inflicts a terrifying mirage that deals fixed damage exactly equal to the user's level.

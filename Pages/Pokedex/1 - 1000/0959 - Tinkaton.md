@@ -34,3 +34,15 @@ Infamous across Paldea, Tinkaton uses its massive forged hammer to launch boulde
 - **Immunities (0×):** Poison, Dragon
 
 As a dual **Fairy / Steel**-type Pokémon, Tinkaton exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tinkaton has Mold Breaker (Uncommon), letting its moves and Stealth Rock ignore Abilities like Magic Bounce and Levitate, plus Own Tempo (Uncommon) for Intimidate immunity. Its Hidden Ability is Pickpocket (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gigaton Hammer** *(Unique)* — Tinkaton's signature 160-power Steel-type physical attack swings its enormous hammer with devastating force, though it cannot be used twice in a row.
+- **Fake Out** *(Uncommon)* — Delivers a +3 priority flinch on the first turn Tinkaton enters battle, providing crucial utility in both Singles and Doubles.
+- **Knock Off** *(Uncommon)* — Removes the target's held item while dealing boosted Dark-type damage.

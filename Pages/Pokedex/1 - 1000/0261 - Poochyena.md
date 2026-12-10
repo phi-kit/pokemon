@@ -33,3 +33,14 @@ Spunky Taillow and territorial Electrike fiercely chase Poochyena away from nest
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Poochyena exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Poochyena can have Run Away or Quick Feet (Uncommon), the latter boosting its Speed by 50% when afflicted by a status condition while ignoring Paralysis's Speed drop. Its Hidden Ability, Rattled (Uncommon), raises its Speed by one stage when hit by Bug-, Dark-, or Ghost-type moves or intimidated.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sucker Punch** *(Uncommon)* — A high-priority Dark-type ambush that strikes before the opponent's attack, though it fails if the target is not preparing an offensive move.
+- **Yawn** *(Uncommon)* — Lets out an infectious yawn that makes the target drowsy, putting it to sleep at the end of the next turn unless it switches out.

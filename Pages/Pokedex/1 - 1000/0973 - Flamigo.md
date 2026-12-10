@@ -34,3 +34,15 @@ When predators like Krookodile, Veluza, or Kilowattrel threaten the estuary, ent
 - **Immunities (0×):** Ground
 
 As a dual **Flying / Fighting**-type Pokémon, Flamigo exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Fighting**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flamigo has Scrappy (Rare), letting its Normal and Fighting moves hit Ghost-types while blocking Intimidate, alongside Tangled Feet. Its Hidden Ability, Costar (Unique), immediately copies all of its ally's stat stage changes upon entering battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Close Combat** *(Uncommon)* — Delivers a 120-power Fighting-type strike that can hit Ghost-types unresisted when paired with Scrappy.
+- **Brave Bird** *(Uncommon)* — Dives recklessly for 120-power Flying-type STAB damage at the cost of recoil.
+- **Tailwind** *(Uncommon)* — Doubles its team's Speed for four turns, enabling rapid offensive pressure.

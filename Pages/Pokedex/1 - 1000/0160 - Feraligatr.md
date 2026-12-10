@@ -32,3 +32,15 @@ Feraligatr engages in brutal territorial battles with Gyarados and Krookodile wh
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Feraligatr exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Feraligatr pairs its standard Water-starter Ability Torrent with the Rare Hidden Ability Sheer Force, turning moves like Waterfall, Liquidation, and Ice Punch into devastating, recoil-free physical blows when combined with Life Orb.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hydro Cannon** *(Rare)* — An ultimate Water-type starter move that blasts the foe with a pressurized 150-power watery torrent, requiring a recharge turn.
+- **Dragon Dance** *(Uncommon)* — Performs a vigorous, mystical dance that simultaneously raises the user's Attack and Speed by one stage.
+- **Liquidation** *(Uncommon)* — Slams into the target using a full-force blast of water, carrying a 20% chance to lower the target's Defense.

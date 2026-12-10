@@ -32,3 +32,14 @@ Flocks of Starly and Spearow frequently dive at Turtwig to peck at the tender, n
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Turtwig exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Turtwig's standard Ability is Overgrow, an Uncommon starter-exclusive trait that boosts the power of Grass-type moves by 50% when its HP drops to a third or below. Its Hidden Ability is Shell Armor, an Uncommon defensive trait that completely shields it from critical hits.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Razor Leaf** *(Uncommon)* — Launches sharp-edged leaves at opposing Pokémon with an increased critical-hit ratio.
+- **Synthesis** *(Uncommon)* — Restores the user's HP using sunlight, healing half its maximum HP normally and two-thirds in harsh sunlight.

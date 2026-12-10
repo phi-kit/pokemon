@@ -37,3 +37,15 @@ Eternatus is Zacian's sworn cosmic adversary, having once plunged the skies into
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Zacian exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zacian possesses only one Ability, Intrepid Sword (Unique). Upon entering battle for the first time, Zacian immediately boosts its Attack stat by one stage, giving it unmatched instant offensive pressure.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Behemoth Blade** *(Unique)* — Zacian's signature 100-power Steel-type physical slash (transformed from Iron Head in Crowned Sword form) that deals double damage to Dynamaxed targets.
+- **Sacred Sword** *(Rare)* — A 90-power Fighting-type physical slash that ignores all of the target's Defense and evasion stat changes.
+- **Play Rough** *(Uncommon)* — A 90-power Fairy-type physical STAB attack with a 10% chance to lower the target's Attack.

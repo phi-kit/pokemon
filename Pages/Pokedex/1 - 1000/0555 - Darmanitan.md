@@ -36,3 +36,15 @@ Darmanitan engages in explosive territorial clashes with Krookodile, Hippowdon, 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Darmanitan exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Darmanitan's standard ability is the Uncommon Sheer Force, boosting moves with secondary effects by 30% while removing those effects—including Life Orb recoil. Its Unique Hidden Ability, Zen Mode, transforms it into a bulky Fire/Psychic statue (or Ice/Fire snowman in its Galarian form) when its HP falls below 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — A blistering 120-power Fire-type attack that becomes ridiculously strong under Sheer Force off Darmanitan's 140 base Attack.
+- **Belly Drum** *(Rare)* — Halves Darmanitan's HP to maximize Attack to +6—also instantly triggering Zen Mode in a single turn.
+- **Superpower** *(Uncommon)* — A 120-power Fighting-type smash that lowers the user's Attack and Defense by one stage after impact.

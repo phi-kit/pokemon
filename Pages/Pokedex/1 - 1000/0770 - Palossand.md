@@ -34,3 +34,14 @@ Palossand ruthlessly ambushes small and medium beach-dwelling Pokémon such as P
 - **Immunities (0×):** Normal, Electric, Fighting
 
 As a dual **Ghost / Ground**-type Pokémon, Palossand exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Palossand retains the Rare Ability Water Compaction (shared only with Sandygast) and the Hidden Ability Sand Veil. Water Compaction grants a massive +2 Defense boost whenever Palossand takes a Water-type attack, rewarding creative team synergy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shore Up** *(Rare)* — Palossand's signature Ground-type healing move that restores half of its max HP, or two-thirds in a sandstorm.
+- **Shadow Ball** *(Uncommon)* — A Ghost-type special attack that hurls a shadowy blob with a 20% chance to lower the target's Special Defense.

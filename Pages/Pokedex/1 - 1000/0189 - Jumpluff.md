@@ -35,3 +35,15 @@ Fierce aerial predators such as Skarmory, Braviary, and Talonflame shred Jumpluf
 - **Immunities (0×):** Ground
 
 As a dual **Grass / Flying**-type Pokémon, Jumpluff exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Jumpluff leverages Chlorophyll for blistering Speed under the sun, alongside Leaf Guard and the Uncommon Hidden Ability Infiltrator, which lets its Sleep Powder and Encore bypass Substitutes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Strength Sap** *(Rare)* — Saps the target's Attack stat to heal Jumpluff by an amount equal to the foe's Attack while dropping it one stage.
+- **Memento** *(Rare)* — Sacrifices itself to cripple an opponent's Attack and Special Attack by two stages each.
+- **Acrobatics** *(Uncommon)* — Delivers a 110-power Flying-type strike whenever Jumpluff is not holding an item.

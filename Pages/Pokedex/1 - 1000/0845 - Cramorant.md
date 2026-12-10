@@ -38,3 +38,15 @@ Arrokuda and Pikachu are Cramorant's most infamous adversaries—Arrokuda is its
 - **Immunities (0×):** Ground
 
 As a dual **Flying / Water**-type Pokémon, Cramorant exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cramorant has only one Ability, Gulp Missile (Unique). Whenever Cramorant uses Surf or Dive, it catches an Arrokuda (above 50% HP) or Pikachu (at or below 50% HP) in its mouth; if struck by an attack, it spits the prey back to deal 25% max HP damage and either lower the attacker's Defense or paralyze it.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Surf** *(Uncommon)* — A 90-power Water-type wave that immediately triggers Gulp Missile, loading Cramorant's mouth with prey.
+- **Dive** *(Uncommon)* — A two-turn Water-type attack that submerges Cramorant and activates Gulp Missile on the first turn.
+- **Feather Dance** *(Rare)* — Envelops the target in down feathers to harshly lower its Attack by two stages.

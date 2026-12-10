@@ -37,3 +37,15 @@ Few woodland creatures dare challenge Venusaur directly, though apex aerial pred
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Venusaur exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Venusaur possesses Overgrow, an Uncommon Grass-starter Ability boosting Grass moves at low HP, alongside the Uncommon Hidden Ability Chlorophyll, which doubles Speed in sunlight. Its Mega Evolution gains Thick Fat, an Uncommon defensive Ability that halves damage taken from Fire- and Ice-type attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Frenzy Plant** *(Rare)* — An ultimate Grass-type starter move that erupts massive roots for 150 base power, requiring the user to recharge on the following turn.
+- **Petal Blizzard** *(Uncommon)* — Whips up a violent storm of petals that strikes all adjacent Pokémon on the field for 90 base physical Grass damage.
+- **Power Whip** *(Uncommon)* — Strikes the opponent with heavy vines for 120 base physical Grass damage, punishing bulky Water- and Ground-type foes.

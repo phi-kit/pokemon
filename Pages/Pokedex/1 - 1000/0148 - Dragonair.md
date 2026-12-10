@@ -32,3 +32,14 @@ Dragonair fiercely defends its pristine lakes against rampaging Gyarados, Salame
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Dragonair exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dragonair retains Shed Skin (Uncommon, periodic status cure) and the Rare Hidden Ability Marvel Scale, multiplying Defense by 1.5x when statused.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Dance** *(Rare)* — Raises Attack and Speed by one stage apiece to prepare a sweep.
+- **Extreme Speed** *(Rare)* — A +2 priority, 80-power Normal attack passed down from special Dragonite lines.

@@ -34,3 +34,15 @@ Covetous thieves such as Murkrow, Honchkrow, Thievul, and Sableye relentlessly a
 - **Immunities (0×):** Poison, Dragon
 
 As a dual **Steel / Fairy**-type Pokémon, Klefki exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Klefki's standard ability is the Rare Prankster, granting +1 priority to all status moves such as Thunder Wave, Spikes, and Reflect (failing against Dark-types from Gen 7 onward). Its Hidden Ability is the Rare Magician, stealing the opponent's held item when Klefki lands an attacking move while holding nothing.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fairy Lock** *(Unique)* — Klefki's signature move that locks down the battlefield so no Pokémon—ally or foe—can flee or switch out during the following turn.
+- **Crafty Shield** *(Rare)* — Originally Klefki's signature Generation 6 move, using +3 priority to protect Klefki and its allies from opposing status moves for the entire turn.
+- **Foul Play** *(Uncommon)* — Uses the target's own Attack stat to inflict Dark-type damage, letting supportive Klefki punish physical sweepers.

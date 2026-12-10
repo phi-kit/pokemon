@@ -32,3 +32,14 @@ Careless ember-scatterers like Salandit and Sizzlipede are fierce nuisances to G
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Grookey exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grookey possesses the standard Grass-type starter Ability Overgrow, which boosts Grass-type move power by 50% when its HP falls to one-third or less. Its Hidden Ability, Grassy Surge (Rare), automatically summons Grassy Terrain upon entering battle, healing grounded Pokémon each turn and strengthening Grass-type attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Grassy Glide** *(Uncommon)* — A Grass-type physical attack that gains +1 priority whenever Grassy Terrain is active, letting Grookey strike before faster foes.
+- **Branch Poke** *(Rare)* — A swift physical Grass-type poke originally exclusive to the Grookey line and Phantump, dealing reliable early-game damage.

@@ -32,3 +32,14 @@ Cranidos shares an ancient, head-rattling rivalry with Shieldon, endlessly testi
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Cranidos exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cranidos has Mold Breaker, an Uncommon Ability that allows its moves to ignore defensive Abilities like Levitate and Sturdy. Its Hidden Ability is Sheer Force, a Rare Ability that strips secondary effects from eligible moves in exchange for a 30% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — Delivers a colossal 150-power Rock-type headbutt at the cost of massive 50% recoil damage to the user.
+- **Zen Headbutt** *(Uncommon)* — Focuses willpower into a Psychic-type ramming strike with a 20% chance to make the target flinch.

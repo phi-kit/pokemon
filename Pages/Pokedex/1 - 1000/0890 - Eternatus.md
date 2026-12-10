@@ -37,3 +37,15 @@ Zacian and Zamazenta are Eternatus's eternal nemeses, having twice broken its ca
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Poison / Dragon**-type Pokémon, Eternatus exerts strong offensive pressure with its native STAB attacks against **Grass**, **Dragon**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Fighting**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ground**, **Psychic**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Eternatus has Pressure as its sole Ability, forcing opponents targeting it to expend two PP per move instead of one. Paired with its immense HP and Recover, Pressure excels at draining opposing high-power attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dynamax Cannon** *(Unique)* — Eternatus's signature 100-power Dragon-type special beam that deals double damage to Dynamaxed Pokémon.
+- **Eternabeam** *(Unique)* — A colossal 160-power Dragon-type special laser exclusive to Eternatus that requires a recharge turn after firing.
+- **Cosmic Power** *(Rare)* — Raises both Defense and Special Defense by one stage, making Eternatus extraordinarily difficult to break.

@@ -34,3 +34,14 @@ Golbat frequently clashes with Noctowl, Gliscor, and Honchkrow over nocturnal hu
 - **Immunities (0×):** Ground
 
 As a dual **Poison / Flying**-type Pokémon, Golbat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, **Fighting**, and **Bug**, and 0.5× resistance against **Poison** and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ice**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Golbat shares Inner Focus (Uncommon, blocking flinch and Intimidate) and the Hidden Ability Infiltrator (Uncommon, ignoring opposing barriers and Substitutes).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Super Fang** *(Rare)* — Bites down to halve the target's current HP regardless of its defensive stats.
+- **Leech Life** *(Uncommon)* — Deals 80 base Bug damage while recovering 50% of the damage inflicted as HP.

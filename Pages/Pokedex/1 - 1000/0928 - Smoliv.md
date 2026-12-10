@@ -33,3 +33,14 @@ Startled easily by sudden shadows, Smoliv sprays bitter, astringent oil at Fletc
 - **Immunities (0×):** Ghost
 
 As a dual **Grass / Normal**-type Pokémon, Smoliv exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Smoliv has Early Bird, which halves the duration of sleep. Its Hidden Ability, Harvest (Rare), gives a 50% chance each turn (100% in harsh sunlight) to restore a consumed Berry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Terrain Pulse** *(Rare)* — Channels the power of active terrain to change type and double in base power when Smoliv is grounded.
+- **Leech Seed** *(Uncommon)* — Plants a draining seed on the target that saps one-eighth of its max HP each turn to heal Smoliv.

@@ -32,3 +32,14 @@ Fiery alpine wanderers like Numel, Torkoal, and Talonflame melt Snorunt's icy sh
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Snorunt exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Snorunt has Inner Focus (preventing flinching and Intimidate) or Ice Body (Uncommon), which heals 1/16 of its max HP every turn in snow or hail. Its Hidden Ability, Moody (Rare), sharply raises one random stat by two stages while lowering another by one at the end of every turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Frost Breath** *(Uncommon)* — Blows freezing air that always lands a critical hit, bypassing the target's Defense boosts.
+- **Spikes** *(Uncommon)* — Scatters sharp spikes around the opposing side of the field to damage grounded foes upon switching in.

@@ -35,3 +35,14 @@ Oinkologne aggressively charges Mightyena and Houndoom that attempt to raid its 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Oinkologne relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Oinkologne has gender-specific standard Abilities: males have Lingering Aroma (Unique), which changes an attacker's Ability to Lingering Aroma on contact, while females have Aroma Veil (Uncommon). Both forms share Gluttony and Thick Fat (Uncommon) as secondary and Hidden Abilities.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stuff Cheeks** *(Rare)* — Consumes its held Berry on the spot and sharply boosts Defense by two stages, enhancing its physical bulk.
+- **Belch** *(Uncommon)* — Lets out a powerful Poison-type belch at the target, usable only after Oinkologne has eaten a held Berry during battle.

@@ -37,3 +37,15 @@ Xerneas stands in eternal opposition to Yveltal, whose life-draining wings undo 
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Xerneas exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Xerneas possesses the Unique Fairy Aura, its signature ability. Fairy Aura increases the power of all Fairy-type moves used by any Pokémon on the battlefield by 33%, turning Xerneas's own Fairy STAB into an overwhelming force.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Geomancy** *(Unique)* — Xerneas's signature two-turn setup move that absorbs energy on turn one and sharply raises Special Attack, Special Defense, and Speed by two stages each on turn two—often executed in one turn with a Power Herb.
+- **Moonblast** *(Uncommon)* — Channels lunar power for 95-base-power Fairy-type damage supercharged by Fairy Aura, with a 30% chance to lower the target's Special Attack.
+- **Horn Leech** *(Rare)* — Drains vitality through its radiant antlers for physical Grass-type damage, restoring half of the damage dealt as HP.

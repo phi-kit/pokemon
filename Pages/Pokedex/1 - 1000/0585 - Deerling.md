@@ -37,3 +37,14 @@ Deerling is a primary prey species for stealthy woodland hunters like Purrloin, 
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Grass**-type Pokémon, Deerling exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Deerling has Chlorophyll (doubling Speed in sunlight) and the Uncommon Sap Sipper (granting Grass immunity and an Attack boost), plus the Rare Hidden Ability Serene Grace, which doubles the chance of secondary move effects.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Leech** *(Rare)* — Drains nutrients with an antler strike, dealing 75-power physical Grass damage and healing half the damage dealt.
+- **Aromatherapy** *(Uncommon)* — Releases a soothing seasonal scent that cures all status conditions across the user's entire party.

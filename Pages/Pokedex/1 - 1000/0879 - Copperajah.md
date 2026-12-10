@@ -37,3 +37,15 @@ Copperajah clashes heavily with territorial quarry rivals like Duraludon and Coa
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Copperajah exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Copperajah features Sheer Force (Uncommon) as its standard Ability, trading secondary effects for a hefty 30% damage multiplier (and negating Life Orb recoil on boosted moves). Its Hidden Ability, Heavy Metal (Uncommon), doubles its already massive 650 kg weight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heavy Slam** *(Uncommon)* — A Steel-type physical crush that easily hits its maximum 120 base power thanks to Copperajah's immense weight and Heavy Metal.
+- **Heat Crash** *(Rare)* — A weight-based Fire-type slam that scorches opposing Steel-types for up to 120 base power.
+- **Power Whip** *(Uncommon)* — A 120-power Grass-type physical lash that punishes bulky Water- and Ground-types.

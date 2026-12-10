@@ -32,3 +32,15 @@ Mienshao ruthlessly dismantles chaotic ambush predators and bullies like Scrafty
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Mienshao exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mienshao retains Inner Focus, the Uncommon Regenerator, and the Uncommon Hidden Ability Reckless. Regenerator paired with U-turn makes it a tireless hit-and-run pivot, whereas Reckless turns its High Jump Kick into a wall-shattering nuke.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Uncommon)* — Mienshao's signature martial-arts strike, reaching 156 effective base power with Reckless before STAB.
+- **U-turn** *(Uncommon)* — Pivots out immediately after dealing Bug-type damage, triggering Regenerator to heal Mienshao by 33%.
+- **Aura Sphere** *(Uncommon)* — Unleashes an unerring blast of aura that never misses, giving Mienshao reliable special Fighting coverage.

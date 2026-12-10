@@ -32,3 +32,15 @@ Rampaging Gyarados contest Floatzel's control over broad waterways, while toweri
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Floatzel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Floatzel has Swift Swim as its standard Ability, doubling its already high Speed in rain. Its Hidden Ability is Water Veil, an Uncommon protective Ability that grants total immunity to the burn status.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wave Crash** *(Rare)* — A devastating 120-power physical Water-type tackle that deals one-third recoil damage and hits extraordinarily hard in rain.
+- **Aqua Jet** *(Uncommon)* — A +1 priority Water-type lunge that lets Floatzel pick off weakened foes before they can act.
+- **Ice Spinner** *(Rare)* — Covers its feet in thin ice and spins into the foe for 80 Ice-type damage while destroying any active Terrain.

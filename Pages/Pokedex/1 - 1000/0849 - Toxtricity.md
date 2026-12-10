@@ -37,3 +37,15 @@ Belligerent by nature, Toxtricity clashes constantly with loud territorial rival
 - **Resistances (0.5×):** Electric, Grass, Fighting, Poison, Flying, Bug, Steel, Fairy
 
 As a dual **Electric / Poison**-type Pokémon, Toxtricity exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, **Poison**, **Flying**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Psychic** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Toxtricity's signature standard Ability is Punk Rock (Unique), which boosts the power of all sound-based moves by 30% and halves damage taken from opposing sound moves. It also has Plus (Amped Form) or Minus (Low Key Form), and Technician (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Overdrive** *(Unique)* — Toxtricity's signature 80-power Electric-type sound attack that strikes all adjacent foes and receives a massive boost from Punk Rock.
+- **Boomburst** *(Rare)* — A deafening 140-power Normal-type sound move hitting all adjacent Pokémon, amplified to staggering power by Punk Rock.
+- **Shift Gear** *(Rare)* — A Steel-type setup move (learned by Amped Form) that raises Attack by one stage and sharply boosts Speed by two stages.

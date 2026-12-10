@@ -34,3 +34,14 @@ Deino's reckless biting quickly provokes fierce retaliation from territorial cav
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Dragon**-type Pokémon, Deino exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Deino's sole ability is the Uncommon Hustle, which increases its physical Attack by 50% at the cost of a 20% drop in physical move accuracy. This makes its early Dragon- and Dark-type bites hit surprisingly hard.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — A reckless 150-power Rock-type crash further supercharged by Hustle's 50% Attack multiplier.
+- **Dragon Rush** *(Uncommon)* — Charges with menacing Dragon-type force for 100 base power and a 20% flinch chance.

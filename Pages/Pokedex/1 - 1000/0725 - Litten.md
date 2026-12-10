@@ -32,3 +32,14 @@ Litten bristles immediately when confronted by boisterous pack hunters like Rock
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Litten exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Litten possesses the standard Fire starter Ability Blaze and the Uncommon Hidden Ability Intimidate. Intimidate lowers the Attack stat of all opposing Pokémon by one stage upon entering battle, giving Litten notable defensive utility.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fire Fang** *(Uncommon)* — A Fire-type biting attack that carries separate 10% chances to either burn the target or make it flinch.
+- **Flare Blitz** *(Uncommon)* — A devastating Fire-type tackle that cloaks the user in flames, thawing frozen users and risking a burn at the cost of heavy recoil damage.

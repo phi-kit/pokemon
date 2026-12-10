@@ -32,3 +32,14 @@ Shelmet lives in constant dread of Karrablast, its iconic natural predator, whic
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Shelmet exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shelmet has the Uncommon Hydration (curing status in rain) and Shell Armor (blocking critical hits), plus the Uncommon Hidden Ability Overcoat, which shields it from weather damage and powder moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Final Gambit** *(Rare)* — Sacrifices Shelmet to deal fixed Fighting-type damage equal to its own remaining HP.
+- **Guard Split** *(Rare)* — Averages Shelmet's Defense and Special Defense stats with those of the target.

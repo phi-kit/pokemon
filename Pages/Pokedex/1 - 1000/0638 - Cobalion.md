@@ -34,3 +34,14 @@ Cobalion stands fearlessly against destructive forces that threaten wild habitat
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Fighting**-type Pokémon, Cobalion exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Bug** and **Rock**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Dragon**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cobalion possesses the Rare signature ability of the Swords of Justice, Justified, which raises its Attack by one stage whenever it is hit by a Dark-type move. In doubles, allies frequently trigger Justified with Beat Up to grant Cobalion +4 Attack in a single turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sacred Sword** *(Rare)* — The signature Fighting-type blade strike of the Swords of Justice, dealing 90 physical damage while ignoring all Defense and evasion boosts on the target.
+- **Body Press** *(Uncommon)* — Harnesses Cobalion's high 129 base Defense stat to deal heavy Fighting-type physical damage.

@@ -34,3 +34,14 @@ Sizzlipede is hunted relentlessly by sharp-beaked birds like Rookidee and Fletch
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Fire / Bug**-type Pokémon, Sizzlipede exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sizzlipede possesses Flash Fire (Uncommon), granting immunity to Fire attacks while empowering its own, and White Smoke (Rare), which prevents opponents from lowering its stats. Its Hidden Ability, Flame Body (Uncommon), carries a 30% chance to burn attackers making contact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fire Lash** *(Rare)* — An 80-power Fire-type physical whip strike that guarantees a one-stage Defense drop on the target.
+- **Coil** *(Rare)* — Raises Attack, Defense, and Accuracy by one stage in a single turn.

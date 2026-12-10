@@ -33,3 +33,15 @@ Swift aerial strikers like Swellow and Talonflame exploit Breloom's vulnerabilit
 - **Resistances (0.5×):** Water, Electric, Grass, Ground, Rock, Dark
 
 As a dual **Grass / Fighting**-type Pokémon, Breloom exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Rock**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Psychic**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Breloom retains Effect Spore (Uncommon) and the extraordinary Poison Heal (Rare), turning Toxic Orb into massive passive healing and status immunity. Its Hidden Ability, Technician (Uncommon), boosts moves with 60 base power or less by 50%, supercharging Mach Punch and Bullet Seed.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — A 100%-accurate sleep-inducing move learned via Shroomish, giving Breloom unmatched battlefield control.
+- **Mach Punch** *(Uncommon)* — A +1 priority Fighting-type punch that becomes fearsomely strong when amplified by Technician.
+- **Bullet Seed** *(Uncommon)* — Fires two to five seeds in rapid succession, dealing huge Grass-type damage per hit under Technician.

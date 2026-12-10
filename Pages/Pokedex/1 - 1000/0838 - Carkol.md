@@ -34,3 +34,14 @@ Heavy water-spouting predators like Drednaw and Quagsire quickly douse Carkol's 
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Fire**-type Pokémon, Carkol exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Water** and **Ground** attacks (4×) and must also watch out for **Fighting** and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Carkol retains Steam Engine (Rare), catapulting its Speed by six stages if hit by a Water- or Fire-type move, alongside Flame Body (Uncommon), which carries a 30% burn chance on contact. Its Hidden Ability is Flash Fire (Uncommon), granting Fire immunity and a Fire-move power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Charge** *(Uncommon)* — A Fire-type physical rush that boosts Carkol's Speed by one stage.
+- **Heat Crash** *(Rare)* — Slams the target with burning body mass, scaling up to 120 base power against lighter foes.

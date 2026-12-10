@@ -33,3 +33,15 @@ Noxious interlopers like Skuntank, Koffing, and Grimer overpower Spritzee's deli
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Spritzee exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spritzee has Healer as its standard ability, offering a 30% chance each turn to cure an adjacent ally's status condition. Its Hidden Ability is the Rare Aroma Veil—introduced as this evolutionary line's signature ability—which shields Spritzee and its allies from mental disruptions like Taunt, Encore, Torment, Disable, and Attract.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aromatic Mist** *(Rare)* — Originally exclusive to the Spritzee line in Generation 6, this move envelops an ally in a mysterious aroma that raises its Special Defense by one stage.
+- **Draining Kiss** *(Uncommon)* — Steals the target's vitality with a Fairy-type kiss, restoring an exceptional 75% of the damage dealt as HP.
+- **Moonblast** *(Uncommon)* — Calls down lunar energy for 95-base-power Fairy-type damage with a 30% chance to lower the opponent's Special Attack.

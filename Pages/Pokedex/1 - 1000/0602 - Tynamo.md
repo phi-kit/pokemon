@@ -32,3 +32,14 @@ Tynamo is relentlessly targeted by hungry underwater hunters like Basculin, Fril
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Tynamo exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tynamo possesses the Uncommon ability Levitate as its sole ability, granting complete immunity to Ground-type moves and Spikes. Because it is a pure Electric-type, Levitate leaves Tynamo with zero type weaknesses.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Charge Beam** *(Uncommon)* — Fires an electrical beam with a 70% chance to raise Tynamo's Special Attack by one stage.
+- **Spark** *(Uncommon)* — An electrically charged tackle that deals physical Electric damage with a 30% chance to paralyze.

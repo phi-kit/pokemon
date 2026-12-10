@@ -38,3 +38,15 @@ Metagross wages legendary, earth-shaking territorial duels with Salamence, Tyran
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Psychic**-type Pokémon, Metagross exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Metagross possesses Clear Body (Uncommon) to stay immune to Intimidate and stat drops, plus Hidden Ability Light Metal (Uncommon). Mega Metagross gains Tough Claws (Rare), increasing the power of all contact moves by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Meteor Mash** *(Rare)* — Metagross's iconic Steel-type signature punch, dealing 90-power physical damage with a 20% chance to boost Attack—amplified by Mega Metagross's Tough Claws.
+- **Bullet Punch** *(Uncommon)* — A +1 priority Steel-type punch that finishes off faster opponents cleanly.
+- **Zen Headbutt** *(Uncommon)* — A Psychic-type contact strike with a 20% flinch rate that benefits directly from Tough Claws.

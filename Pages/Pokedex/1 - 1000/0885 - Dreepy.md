@@ -33,3 +33,14 @@ Fragile on its own, Dreepy is constantly threatened by swift predators like Weav
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Dragon / Ghost**-type Pokémon, Dreepy exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dreepy has Clear Body (Uncommon), preventing opponents from lowering its stats, and Infiltrator (Uncommon), which bypasses Reflect, Light Screen, Safeguard, and Substitute. Its Hidden Ability, Cursed Body (Uncommon), has a 30% chance to disable an attacker's move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Infestation** *(Uncommon)* — Traps the foe in a Bug-type swarm for four to five turns, dealing chip damage each turn.
+- **Astonish** *(Uncommon)* — A Ghost-type physical strike with a 30% chance to flinch the target.

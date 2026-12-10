@@ -37,3 +37,15 @@ Palkia wages reality-shattering battles against Dialga along the borders of time
 - **Quad Resistances (0.25×):** Fire, Water
 
 As a dual **Water / Dragon**-type Pokémon, Palkia exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Palkia has Pressure as its standard Ability, an Uncommon Legendary trait doubling the PP consumed by foes targeting it. Its Hidden Ability is Telepathy, a Rare Double-Battle Ability that prevents Palkia from being hit by its teammates' damaging spread moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spacial Rend** *(Unique)* — Palkia's signature move; tears apart the target and the space around it for 100 special Dragon-type damage with an elevated critical-hit ratio.
+- **Hydro Pump** *(Uncommon)* — Blasts the opponent with a 110-power torrent of pressurized Water-type STAB energy.
+- **Aura Sphere** *(Rare)* — Releases a concentrated 80-power Fighting-type sphere of aura that bypasses accuracy checks.

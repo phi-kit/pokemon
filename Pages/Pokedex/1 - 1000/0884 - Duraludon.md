@@ -38,3 +38,15 @@ Tyranitar is Duraludon's legendary mountain rival, with the two titans locked in
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Dragon**-type Pokémon, Duraludon exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, **Dragon**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Flying**, **Psychic**, **Bug**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Duraludon has Light Metal (Uncommon), halving its weight, and Heavy Metal (Uncommon), doubling it. Its Hidden Ability, Stalwart (Rare, exclusive to the Duraludon line), ignores all move-redirection effects like Follow Me, Rage Powder, and Lightning Rod.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Steel Beam** *(Rare)* — A 140-power Steel-type special laser that deals massive damage at the cost of half of Duraludon's maximum HP.
+- **Breaking Swipe** *(Rare)* — A 60-power Dragon-type physical sweep hitting all adjacent foes and lowering their Attack by one stage.
+- **Draco Meteor** *(Uncommon)* — Calls down 130-power Dragon-type meteors while sharply lowering the user's Special Attack by two stages.

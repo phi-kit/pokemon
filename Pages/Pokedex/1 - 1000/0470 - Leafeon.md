@@ -32,3 +32,15 @@ Flame-breathing Houndoom and steel-sheared Scizor pose severe dangers to Leafeon
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Leafeon exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Leafeon's standard Ability is Leaf Guard, an Uncommon sun-weather Ability that prevents status conditions during harsh sunlight. Its Hidden Ability is Chlorophyll, an Uncommon Ability that doubles its already brisk Speed under harsh sunlight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Blade** *(Uncommon)* — Slashes the target with a razor-sharp leaf for 90 physical Grass-type power and a high critical-hit ratio.
+- **Solar Blade** *(Rare)* — Condenses sunlight into a 125-power physical Grass-type blade that strikes in a single turn during harsh sunlight.
+- **Synthesis** *(Uncommon)* — Restores half of Leafeon's max HP normally, or two-thirds in harsh sunlight.

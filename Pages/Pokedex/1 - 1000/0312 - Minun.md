@@ -32,3 +32,15 @@ Opportunistic Meowth and Poochyena attempt to ambush Minun during heavy rainstor
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Minun exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Minun's standard Ability is Minus (Uncommon), granting a 50% Special Attack increase alongside an ally with Plus or Minus. Its Hidden Ability, Volt Absorb (Uncommon), heals 25% of its max HP whenever hit by an Electric-type move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Helping Hand** *(Uncommon)* — Boosts an ally's attack power by 50% for the turn with high priority, embodying its cheerleader theme.
+- **Switcheroo** *(Uncommon)* — Trades held items with the target faster than the eye can follow, disrupting opposing setups.
+- **Baton Pass** *(Rare)* — Transfers stat changes and Substitute to a replacement party member.

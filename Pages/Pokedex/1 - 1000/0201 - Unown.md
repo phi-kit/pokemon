@@ -36,3 +36,13 @@ Intrusive cavern-dwellers such as Zubat, Sableye, and Mawile frequently disturb 
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Unown exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Unown has only one Ability, the Uncommon Levitate, which keeps it floating above Ground-type attacks and grounded entry hazards. Its mysterious alphabetic forms harbor no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hidden Power** *(Rare)* — The only move Unown can ever learn, unleashing a special attack whose elemental type varies dynamically based on the user's Individual Values (and always hits super effectively in Legends: Arceus).

@@ -31,3 +31,14 @@ Glameow relentlessly stalks smaller woodland prey like Pachirisu and Buneary, tw
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Glameow relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Glameow can have Limber, granting immunity to paralysis, or Own Tempo, an Uncommon Ability that prevents both confusion and Intimidate. Its Hidden Ability is Keen Eye, which stops accuracy drops and ignores the target's evasion boosts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fake Out** *(Uncommon)* — Strikes first with +3 priority on its opening turn to guarantee a flinch on the opponent.
+- **Sucker Punch** *(Uncommon)* — Preempts an opponent's attacking move with a +1 priority Dark-type strike.

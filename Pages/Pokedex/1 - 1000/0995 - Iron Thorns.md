@@ -34,3 +34,15 @@ Iron Thorns discharges crackling electromagnetic surges to repel primal rivals l
 - **Quad Resistances (0.25×):** Flying
 
 As a dual **Rock / Electric**-type Pokémon, Iron Thorns exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through heavy 0.25× resistance to **Flying** and 0.5× resistance against **Normal**, **Fire**, **Electric**, and **Poison**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Grass**, and **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Thorns has only Quark Drive (Rare, shared among Future Paradox Pokémon). When activated by Electric Terrain or Booster Energy, its formidable 134 Attack or 110 Defense rises by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Pin Missile** *(Uncommon)* — Fires sharp spikes two to five times in a single turn, pairing well with Loaded Dice for consistent multi-hit Bug coverage.
+- **Dragon Dance** *(Uncommon)* — Performs a vigorous mystical dance to raise both Attack and Speed by one stage each.
+- **Wild Charge** *(Uncommon)* — Charges recklessly cloaked in electricity for 90-power physical Electric-type STAB damage with slight recoil.

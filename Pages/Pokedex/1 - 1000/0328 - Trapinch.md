@@ -33,3 +33,14 @@ Unwary Nincada and Cacnea that tumble down the loose walls of Trapinch's pitfall
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Trapinch exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Trapinch has Hyper Cutter or Arena Trap (Rare), an iconic trapping Ability that prevents grounded opponents from switching out or fleeing. Its Hidden Ability, Sheer Force (Uncommon), trades secondary move effects for a 30% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fissure** *(Rare)* — Opens a deep chasm beneath the foe to score an instant one-hit knockout if it connects.
+- **Superpower** *(Uncommon)* — Strikes with full physical force for 120-power Fighting damage while lowering the user's Attack and Defense.

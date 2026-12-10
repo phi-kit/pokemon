@@ -38,3 +38,15 @@ Malicious entities like Spiritomb radiate corrupt auras that Lucario instinctive
 - **Immunities (0×):** Poison
 
 As a dual **Fighting / Steel**-type Pokémon, Lucario exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Bug** and **Rock**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Dragon**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lucario has Steadfast, an Uncommon trait that boosts Speed upon flinching, and Inner Focus, blocking both flinching and Intimidate. Its Hidden Ability is Justified, a Rare Ability that raises Attack by one stage whenever it is hit by a Dark-type move (while Mega Lucario gains Adaptability).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aura Sphere** *(Rare)* — Originally Lucario's iconic signature-style move; fires a blast of concentrated aura for 80 special Fighting-type damage that never misses.
+- **Extreme Speed** *(Rare)* — Charges at blinding velocity for 80 physical Normal-type damage with +2 priority, outpacing nearly every other priority move.
+- **Meteor Mash** *(Rare)* — Delivers a comet-hard 90-power Steel-type punch with a 20% chance of raising the user's Attack by one stage.

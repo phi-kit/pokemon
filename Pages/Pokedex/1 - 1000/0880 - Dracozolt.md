@@ -33,3 +33,15 @@ Ground-shaking predators like Garchomp, Flygon, and Mamoswine easily absorb Drac
 - **Quad Resistances (0.25×):** Electric
 
 As a dual **Electric / Dragon**-type Pokémon, Dracozolt exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Electric** and 0.5× resistance against **Fire**, **Water**, **Grass**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ice**, **Ground**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dracozolt has Volt Absorb (Uncommon), healing HP when struck by Electric moves, and Hustle (Uncommon), which boosts physical Attack by 50% at an accuracy cost. Its Hidden Ability, Sand Rush (Uncommon), doubles its Speed during a Sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bolt Beak** *(Rare)* — An 85-power Electric-type physical strike exclusive to Dracozolt and Arctozolt whose base power doubles to 170 if the user moves before the target.
+- **Dragon Claw** *(Uncommon)* — An 80-power Dragon-type physical slash providing reliable secondary STAB.
+- **Fire Fang** *(Uncommon)* — A Fire-type biting attack that covers Grass- and Steel-types resisting Bolt Beak.

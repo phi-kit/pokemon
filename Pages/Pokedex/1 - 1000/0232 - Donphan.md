@@ -33,3 +33,15 @@ Donphan clashes head-on with Rhydon, Aggron, and Copperajah when competing for i
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Donphan exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Donphan relies on Sturdy to survive any single hit from full HP, paired with the Uncommon Hidden Ability Sand Veil for boosted evasion in sandstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rapid Spin** *(Uncommon)* — Curls into a tire-like wheel to clear entry hazards while raising its own Speed by one stage.
+- **Ice Shard** *(Uncommon)* — A priority Ice-type attack that compensates for Donphan's low Speed.
+- **Endeavor** *(Uncommon)* — Pairs with Sturdy to drag an opponent's HP down to match Donphan's remaining 1 HP.

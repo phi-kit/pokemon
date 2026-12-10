@@ -32,3 +32,14 @@ Sly Poochyena and Zigzagoon stalk stray Torchic whenever they wander too far fro
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Torchic exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Torchic possesses the standard Fire-type starter Ability Blaze, boosting Fire moves by 50% at low HP. Its Hidden Ability, Speed Boost (Rare), automatically increases its Speed by one stage at the end of every turn it remains in battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mirror Move** *(Uncommon)* — Counters the opponent by copying and executing the last move the target used against it.
+- **Flame Charge** *(Uncommon)* — Cloaks itself in fire to tackle the foe, dealing Fire-type damage while raising the user's Speed by one stage.

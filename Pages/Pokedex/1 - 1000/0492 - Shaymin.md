@@ -36,3 +36,15 @@ Shy and quick to curl into an indistinguishable patch of grass, Shaymin flees fr
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Shaymin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shaymin's Land Forme has Natural Cure, an Uncommon Ability that heals status conditions whenever it switches out. When transformed into Sky Forme via the Gracidea flower, its Ability becomes Serene Grace, a Rare Ability that doubles the chance of secondary effects such as Seed Flare's Special Defense drop and Air Slash's flinch.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Seed Flare** *(Unique)* — Shaymin's signature move; generates a 120-power Grass-type shock wave with a 40% chance—doubled to 80% in Sky Forme—to harshly lower the target's Special Defense by two stages.
+- **Air Slash** *(Uncommon)* — Learned in Sky Forme; deals 75 Flying-type STAB damage with a 30% flinch rate that skyrockets to 60% under Serene Grace.
+- **Aromatherapy** *(Rare)* — Releases a soothing fragrance that cures all status ailments across Shaymin's entire party.

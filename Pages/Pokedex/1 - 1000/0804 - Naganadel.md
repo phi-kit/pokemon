@@ -33,3 +33,14 @@ Fiercely protective of its hive, Naganadel unleashes adhesive, glowing venom aga
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Poison / Dragon**-type Pokémon, Naganadel exerts strong offensive pressure with its native STAB attacks against **Grass**, **Dragon**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Fighting**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ground**, **Psychic**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Naganadel retains the Rare Ability Beast Boost, allowing it to snowball its high Speed or Special Attack with every knockout it secures.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nasty Plot** *(Uncommon)* — A Dark-type setup move that sharply raises Naganadel's Special Attack by two stages.
+- **Draco Meteor** *(Rare)* — A massive Dragon-type special barrage that harshly lowers the user's Special Attack by two stages after impact.

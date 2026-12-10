@@ -32,3 +32,14 @@ Unwary Remoraid and Finneon that mistake Lileep's waving tentacles for harmless 
 - **Resistances (0.5×):** Normal, Electric
 
 As a dual **Rock / Grass**-type Pokémon, Lileep exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Electric**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Bug**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lileep's standard Ability is Suction Cups (Uncommon), anchoring it firmly so moves like Roar, Whirlwind, and Dragon Tail cannot force it out. Its Hidden Ability, Storm Drain (Rare), draws in Water-type moves, nullifies them, and boosts Special Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ingrain** *(Uncommon)* — Roots itself into the ground to recover 1/16 of its max HP every turn, though it prevents switching out.
+- **Gastro Acid** *(Uncommon)* — Nullifies the target's Ability with corrosive digestive fluid.

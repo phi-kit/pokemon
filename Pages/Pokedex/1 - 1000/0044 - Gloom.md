@@ -33,3 +33,14 @@ Fire-breathing scrubland predators like Houndoom and Charmeleon scorch Gloom's m
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Gloom exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gloom features Chlorophyll (Uncommon) for doubled Speed in sunlight and the Hidden Ability Stench, an Uncommon trait that gives its attacks a 10% chance to make targets flinch.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Petal Dance** *(Uncommon)* — Attacks continuously for two to three turns with a 120-power petal barrage before confusing the user.
+- **Strength Sap** *(Rare)* — Drains the opponent's physical strength to drop its Attack and restore a large chunk of HP.

@@ -33,3 +33,14 @@ Klink's delicate gear alignment is constantly threatened by aggressive cavern di
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Klink exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Klink has the Uncommon paired abilities Plus and Minus (boosting Special Attack by 50% alongside an ally with Plus or Minus), as well as the Uncommon Hidden Ability Clear Body, which prevents opponents from lowering its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gear Grind** *(Rare)* — The signature Steel-type attack of Klink's line, hurling two interlocking gears that strike twice for 50 base power each.
+- **Shift Gear** *(Rare)* — Rotates its gears to raise Attack by one stage and sharply raise Speed by two stages in a single turn.

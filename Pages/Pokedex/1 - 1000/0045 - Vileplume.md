@@ -33,3 +33,15 @@ Vileplume faces fierce threats from flame-wielding invaders like Magmar, Chariza
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Vileplume exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vileplume possesses Chlorophyll (Uncommon) for sun-boosted Speed and the Rare Hidden Ability Effect Spore, which has a 30% chance to inflict poison, paralysis, or sleep on any foe that makes physical contact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Strength Sap** *(Rare)* — Reduces the opponent's Attack by one stage while restoring HP equal to the foe's Attack stat, making Vileplume extraordinarily hard to KO physically.
+- **Petal Blizzard** *(Uncommon)* — Triggers a swirling 90-power physical Grass storm that hits every adjacent Pokémon.
+- **Aromatherapy** *(Rare)* — Releases a soothing scent that cures all major status conditions across the entire party.

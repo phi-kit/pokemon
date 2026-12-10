@@ -35,3 +35,14 @@ Nocturnal Mothim slip into Combee nests to pilfer hard-won honey, while greedy T
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Combee exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Combee's standard Ability is Honey Gather, a Rare out-of-battle trait that gives it a chance to pick up Honey after winning a battle. Its Hidden Ability is Hustle, an Uncommon Ability that increases Attack by 50% at the cost of lowering physical move accuracy by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sweet Scent** *(Uncommon)* — Releases a sweet aroma that harshly lowers the evasion of opposing Pokémon by two stages.
+- **Bug Buzz** *(Uncommon)* — Vibrates its wings to emit a 90-power sound-based Bug-type wave with a 10% chance to lower Special Defense.

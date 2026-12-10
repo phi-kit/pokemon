@@ -33,3 +33,14 @@ Aerial desert hunters such as Gligar, Vibrava, and Flygon spot Skorupi's protrud
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Poison / Bug**-type Pokémon, Skorupi exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skorupi has Battle Armor, an Uncommon defensive trait blocking critical hits, and Sniper, a Rare offensive Ability that increases critical-hit damage from 1.5x to 2.25x. Its Hidden Ability is Keen Eye, preventing accuracy drops.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cross Poison** *(Uncommon)* — Slashes with venomous pincers for 70 Poison-type power, boasting a high critical-hit ratio and a 10% chance to poison.
+- **Fell Stinger** *(Rare)* — A 50-power Bug-type sting that drastically raises the user's Attack by three stages if it finishes off the target.

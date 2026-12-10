@@ -34,3 +34,14 @@ Gliding silently from cliff ledges, Gligar ambushes Rattata, Ekans, and Quilava 
 - **Immunities (0×):** Electric, Ground
 
 As a dual **Ground / Flying**-type Pokémon, Gligar exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Fighting**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ground** and 0.5× resistance against **Fighting**, **Poison**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gligar has Hyper Cutter and Sand Veil as standard Abilities. Its Uncommon Hidden Ability, Immunity, prevents it from being poisoned—which evolves into the coveted Poison Heal upon becoming Gliscor.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Guillotine** *(Rare)* — A vicious, low-accuracy pincer grip that instantly knocks out the target in a single hit if it connects.
+- **Acrobatics** *(Uncommon)* — Glides swiftly into the target, doubling to 110 base power when holding no item.

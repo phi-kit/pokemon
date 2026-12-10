@@ -34,3 +34,15 @@ Annihilape unleashes unstoppable, rage-fueled blows against apex challengers suc
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Fighting / Ghost**-type Pokémon, Annihilape exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Flying**, **Psychic**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Annihilape has Vital Spirit (blocking sleep) and Inner Focus (blocking flinching and Intimidate) as standard Abilities. Its Hidden Ability, Defiant (Rare), sharply raises its Attack by two stages whenever a foe lowers any of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rage Fist** *(Unique)* — Signature to the Primeape and Annihilape line, this Ghost-type punch starts at 50 power and permanently gains +50 power every time Annihilape is hit during the battle, capping at 350.
+- **Drain Punch** *(Uncommon)* — Delivers a Fighting-type punch that restores Annihilape's HP by half the damage dealt, helping it survive hits to charge Rage Fist.
+- **Bulk Up** *(Uncommon)* — Tenses its muscles to raise both Attack and Defense by one stage each.

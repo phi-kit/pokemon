@@ -33,3 +33,15 @@ Ariados actively stalks Ledyba, Butterfree, and Rattata, tagging quarry with a s
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Ariados exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ariados retains Swarm and Insomnia alongside the Rare Hidden Ability Sniper, which amplifies critical-hit damage by 50%. As a venomous ambush hunter, it excels at trapping foes and laying entry hazards.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic Thread** *(Unique)* — Ariados's signature move shoots venomous silk at the target, poisoning it while simultaneously lowering its Speed by one stage.
+- **Sticky Web** *(Rare)* — Deploys a web trap on the opponent's field that reduces the Speed of every grounded Pokémon entering battle.
+- **Fell Stinger** *(Rare)* — Pierces the target with a stinging blow that drastically raises the user's Attack by three stages if it scores a knockout.

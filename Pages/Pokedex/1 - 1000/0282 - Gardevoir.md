@@ -38,3 +38,15 @@ Darkness-shrouded predators like Spiritomb, Gengar, and Honchkrow bitterly oppos
 - **Immunities (0×):** Dragon
 
 As a dual **Psychic / Fairy**-type Pokémon, Gardevoir exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gardevoir has Synchronize (Uncommon), Trace (Uncommon), and Hidden Ability Telepathy (Uncommon). When Mega Evolved, it gains Pixilate (Rare), converting its Normal-type moves into Fairy-type attacks with a 20% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Moonblast** *(Uncommon)* — Channels lunar power into a strong Fairy-type blast that carries a 30% chance to lower the target's Special Attack.
+- **Healing Wish** *(Rare)* — The user faints to completely restore the HP and cure any status condition of the next Pokémon switched in.
+- **Misty Terrain** *(Uncommon)* — Blankets the battlefield in protective mist for five turns, shielding grounded Pokémon from status conditions and halving Dragon-type damage.

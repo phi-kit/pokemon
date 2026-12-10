@@ -33,3 +33,15 @@ Fearless even against vastly larger foes, Staraptor clashes violently with Luxra
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Staraptor exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Staraptor's standard Ability is Intimidate, weakening all opposing Pokémon's Attack by one stage upon switch-in. Its Hidden Ability is Reckless, a Rare Ability that amplifies recoil moves like Brave Bird and Double-Edge by 20%, making it one of the hardest-hitting regional birds.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Brave Bird** *(Uncommon)* — A high-impact 120-power Flying-type dive that deals one-third recoil damage and synergizes directly with Reckless.
+- **Close Combat** *(Uncommon)* — An unguarded 120-power Fighting-type assault that gives Staraptor rare coverage against Rock and Steel types at the cost of its defenses.
+- **Final Gambit** *(Rare)* — Sacrifices the user's remaining HP to deal that exact amount as Fighting-type damage to the target.

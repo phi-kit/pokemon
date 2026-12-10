@@ -35,3 +35,15 @@ Sly nocturnal prowlers including Liepard, Thievul, and Zoroark routinely test Fu
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Furfrou relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Furfrou has only one ability: the Rare Fur Coat, which was introduced as its signature Generation 6 ability. Fur Coat halves all damage Furfrou takes from physical attacks, giving it remarkable physical durability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Guard** *(Rare)* — Wraps itself in plush fur to drastically raise its Defense stat by three stages in a single turn, stacking with Fur Coat to make Furfrou nearly impervious to physical hits.
+- **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority for Dark-type damage if the target has selected a damaging move for that turn.
+- **Baby-Doll Eyes** *(Uncommon)* — Stares at the target with +1 priority to lower its Attack stat by one stage before it can strike.

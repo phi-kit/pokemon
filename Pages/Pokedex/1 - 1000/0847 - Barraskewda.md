@@ -32,3 +32,15 @@ Barraskewda fiercely contests river mouths and reefs with Drednaw and Sharpedo, 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Barraskewda exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Barraskewda boasts Swift Swim (Uncommon) for unmatched Speed in rain, and its Hidden Ability, Propeller Tail (Rare, shared only with Arrokuda), bypasses all move-redirection effects in Double Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flip Turn** *(Rare)* — A 60-power Water-type physical strike that immediately switches Barraskewda out, preserving momentum.
+- **Liquidation** *(Uncommon)* — An 85-power Water-type physical slash with a 20% chance to drop the foe's Defense.
+- **Close Combat** *(Uncommon)* — A 120-power Fighting-type coverage strike that lowers the user's Defense and Special Defense by one stage.

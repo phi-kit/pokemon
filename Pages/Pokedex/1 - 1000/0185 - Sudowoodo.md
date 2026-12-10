@@ -32,3 +32,15 @@ Sudowoodo panics at the slightest splash of water, fleeing immediately whenever 
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Sudowoodo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sudowoodo carries Sturdy, surviving fatal hits from full HP with 1 HP left, and the Uncommon Ability Rock Head, which negates recoil damage from attacks like Head Smash and Wood Hammer. Its Uncommon Hidden Ability is Rattled.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — A catastrophic 150-power Rock-type crash that normally deals massive recoil, completely nullified by Sudowoodo's Rock Head Ability.
+- **Wood Hammer** *(Rare)* — Slams its petrified, tree-like body into the foe for 120-power Grass damage without recoil when paired with Rock Head.
+- **Counter** *(Uncommon)* — Retaliates against a physical attack by dealing back double the damage received.

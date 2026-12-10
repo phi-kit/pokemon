@@ -32,3 +32,15 @@ Iron Hands delivers thunderous, shockwave-inducing palm strikes against primal t
 - **Resistances (0.5×):** Electric, Bug, Rock, Dark, Steel
 
 As a dual **Fighting / Electric**-type Pokémon, Iron Hands exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Flying**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Hands exclusively has Quark Drive (Rare, shared among Future Paradox Pokémon). Under Electric Terrain or Booster Energy, its colossal 140 Attack stat is raised by 30%, making it an overwhelming bulky bruiser.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Halves its massive 154 base HP to maximize Attack to +6 stages in a single turn.
+- **Drain Punch** *(Uncommon)* — Delivers a Fighting-type STAB punch that heals Iron Hands for half of the damage dealt.
+- **Fake Out** *(Uncommon)* — Strikes first with +3 priority on turn one to guarantee a flinch, providing elite control in Double Battles.

@@ -33,3 +33,15 @@ Swift marine hunters such as Sharpedo, Clawitzer, and Pelipper regularly target 
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Psychic**-type Pokémon, Inkay exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Inkay has Suction Cups and the Rare Contrary as standard abilities, with Contrary reversing all stat changes so that stat drops become boosts and vice versa. Its Hidden Ability is the Uncommon Infiltrator, bypassing protective screens and Substitutes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Topsy-Turvy** *(Rare)* — Originally the signature move of the Inkay line in Generation 6, inverting every single stat stage change on the target so setup sweepers are crippled instantly.
+- **Superpower** *(Uncommon)* — Strikes with 120-base-power Fighting-type force; when used with Contrary, its usual Attack and Defense drops reverse into +1 boosts to both stats.
+- **Foul Play** *(Uncommon)* — Turns the opponent's strength against it by calculating Dark-type damage using the target's own Attack stat.

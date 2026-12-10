@@ -34,3 +34,15 @@ Scream Tail unleashes ear-splitting, disorienting screeches at futuristic intrud
 - **Immunities (0×):** Dragon
 
 As a dual **Fairy / Psychic**-type Pokémon, Scream Tail exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scream Tail exclusively carries Protosynthesis (Rare, shared among Ancient Paradox Pokémon). Under harsh sunlight or with Booster Energy, its highest stat—typically its blistering Speed or Special Defense—is boosted significantly.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Boomburst** *(Rare)* — Unleashes a deafening 140-power sound-based blast that hits every adjacent Pokémon on the field.
+- **Wish** *(Uncommon)* — Passes massive healing equal to half of Scream Tail's high HP pool to itself or a teammate on the following turn.
+- **Encore** *(Uncommon)* — Forces the target to repeat its last used move for three turns, locking foes into disadvantageous actions.

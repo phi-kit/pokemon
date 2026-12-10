@@ -32,3 +32,15 @@ Sharp-eyed Murkrow and Ariados are drawn to the very fragrance Illumise uses to 
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Illumise exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Illumise has Oblivious (blocking infatuation, Taunt, and Intimidate) or Tinted Lens (Rare), which doubles the damage of not-very-effective moves. Its Hidden Ability, Prankster (Rare), grants +1 priority to all status moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flatter** *(Uncommon)* — Confuses the target while raising its Special Attack by one stage.
+- **Wish** *(Rare)* — Makes a wish that heals whichever Pokémon is in the user's slot for half of Illumise's max HP at the end of the next turn.
+- **Encore** *(Uncommon)* — Locks the opponent into repeating its previous move for three turns, gaining priority via Prankster.

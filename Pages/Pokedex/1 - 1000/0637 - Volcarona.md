@@ -34,3 +34,15 @@ Volcarona shares an elemental rivalry with its frosty nocturnal counterpart Fros
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Bug / Fire**-type Pokémon, Volcarona exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Volcarona pairs Flame Body (a punishing 30% burn chance on contact attackers) with Swarm (boosting Bug moves by 50% below one-third HP). Flame Body regularly cripples physical counters attempting to stop Volcarona's setup sweep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fiery Dance** *(Rare)* — Volcarona's signature 80-power Fire-type special attack that cloaks it in flames with a massive 50% chance to raise its Special Attack by one stage.
+- **Quiver Dance** *(Rare)* — Volcarona's iconic setup move, raising its Special Attack, Special Defense, and Speed simultaneously to turn it into an unstoppable sweeper.
+- **Bug Buzz** *(Uncommon)* — A 90-power sound-based Bug-type wave that bypasses Substitutes and has a 10% chance to lower Special Defense.

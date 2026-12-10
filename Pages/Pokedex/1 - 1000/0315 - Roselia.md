@@ -33,3 +33,15 @@ Hungry Grimer and Koffing that foul clean streams are despised by Roselia, as ta
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Roselia exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Roselia can have Natural Cure (Uncommon), healing status conditions whenever it switches out, or Poison Point. Its Hidden Ability, Leaf Guard (Uncommon), protects it from status ailments in harsh sunlight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aromatherapy** *(Uncommon)* — Releases a soothing floral scent that cures all status conditions across the user's entire party.
+- **Petal Dance** *(Uncommon)* — Unleashes a flurry of petals for two to three turns of heavy Grass-type damage before confusing the user.
+- **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes that poison—or badly poison with two layers—grounded foes switching in.

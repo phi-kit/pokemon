@@ -33,3 +33,15 @@ Bold nocturnal marauders like Houndoom, Weavile, and Tyranitar refuse to be hypn
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Dusclops exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dusclops has Pressure (Uncommon) to double opposing PP consumption and Hidden Ability Frisk (Uncommon) to reveal foes' held items. Paired with Eviolite, Dusclops becomes one of the bulkiest Trick Room setters in battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Trick Room** *(Uncommon)* — Reverses turn order for five turns so slower Pokémon act first.
+- **Pain Split** *(Uncommon)* — Adds the user's and target's current HP together and divides it evenly, healing low-HP Dusclops while chunking bulky foes.
+- **Shadow Punch** *(Uncommon)* — Throws a ghostly punch from the shadows that bypasses accuracy checks and never misses.

@@ -32,3 +32,14 @@ Gurdurr frequently clashes with stubborn rivals like Pignite, Excadrill, and Cru
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Gurdurr exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gurdurr carries the powerhouse trio of Guts, the Uncommon Sheer Force, and the Uncommon Hidden Ability Iron Fist. Paired with Eviolite, Guts Gurdurr becomes a resilient physical bruiser that welcomes burns and poison.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drain Punch** *(Uncommon)* — Delivers a heavy Fighting-type punch that restores HP equal to half the damage dealt, boosted by Iron Fist or Guts.
+- **Mach Punch** *(Uncommon)* — Strikes first with a blindingly fast priority Fighting-type punch to finish off faster opponents.

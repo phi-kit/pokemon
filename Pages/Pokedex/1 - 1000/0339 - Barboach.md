@@ -33,3 +33,14 @@ Hungry Pelipper, Wingull, and Cramorant constantly wade and dive for Barboach, t
 - **Immunities (0×):** Electric
 
 As a dual **Water / Ground**-type Pokémon, Barboach exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Barboach has Oblivious or Anticipation (Uncommon), which warns the trainer if an opponent knows a super effective or one-hit KO move. Its Hidden Ability, Hydration (Uncommon), cures status conditions at the end of every turn in rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Strikes all opposing foes with a wave of murky water that has a 30% chance to lower accuracy.
+- **Fissure** *(Rare)* — Splits the earth to knock out the target in a single hit if it lands.

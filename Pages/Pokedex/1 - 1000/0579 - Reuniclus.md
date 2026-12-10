@@ -32,3 +32,15 @@ Reuniclus holds a storied rivalry with its psychic counterpart Gothitelle, each 
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Reuniclus exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Reuniclus boasts an extraordinary ability triad: the Uncommon Overcoat, the Rare Magic Guard, and the Uncommon Hidden Ability Regenerator. Magic Guard allows Reuniclus to wield a recoil-free Life Orb or ignore Toxic stalls while sweeping under Trick Room.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshock** *(Uncommon)* — Allows Calm Mind Reuniclus to break straight through opposing Special Defense walls by hitting their Defense stat.
+- **Trick Room** *(Uncommon)* — Twists dimensions for five turns so slower Pokémon move first, turning Reuniclus's 30 base Speed into an asset.
+- **Stored Power** *(Uncommon)* — Converts Acid Armor and Calm Mind boosts into a crushing Psychic-type special attack.

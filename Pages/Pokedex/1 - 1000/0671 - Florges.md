@@ -37,3 +37,15 @@ Florges unleashes devastating waves of floral energy against encroaching pollute
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Florges exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Florges has the Rare Flower Veil as its standard ability, safeguarding allied Grass-type Pokémon against status conditions and stat reductions. Its Hidden Ability is the Rare Symbiosis, seamlessly transferring its held item to a partner once that partner consumes its own item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Misty Terrain** *(Rare)* — Surrounds the terrain with fairy mist for five turns, preventing status ailments on grounded Pokémon and cutting Dragon-type damage in half.
+- **Petal Blizzard** *(Uncommon)* — Whips up a fierce tempest of petals that hits every adjacent Pokémon on the field for physical Grass-type damage.
+- **Moonblast** *(Uncommon)* — Borrows the power of the moon to deal high special Fairy-type damage with a 30% chance to reduce the foe's Special Attack.

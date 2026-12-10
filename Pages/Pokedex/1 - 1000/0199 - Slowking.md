@@ -36,3 +36,15 @@ Oranguru is Slowking's most famous intellectual rival, with the two frequently e
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
 
 As a dual **Water / Psychic**-type Pokémon, Slowking exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Slowking has Oblivious and Own Tempo as standard Abilities. Its Rare Hidden Ability, Regenerator, restores one-third of its maximum HP every time it switches out of battle, granting extraordinary longevity.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Chilly Reception** *(Unique)* — Slowking's signature move tells a painfully unfunny joke that summons five turns of snow before immediately pivoting out to an ally.
+- **Trump Card** *(Rare)* — A Normal-type attack whose power surges dramatically as its remaining PP drops, reaching 200 base power on its final PP.
+- **Slack Off** *(Uncommon)* — Relaxes completely to recover half of its maximum HP in a single turn.

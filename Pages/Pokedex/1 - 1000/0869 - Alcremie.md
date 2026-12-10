@@ -37,3 +37,15 @@ Gluttonous Greedent and Thievul relentlessly scheme to snatch Alcremie's sweet c
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Alcremie exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Alcremie features Sweet Veil (Uncommon) to keep its team awake and Aroma Veil (Uncommon) as its Hidden Ability to block Taunt, Encore, and Disable for itself and its partner in Double Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Decorate** *(Unique)* — Alcremie's signature Fairy-type status move that sharply raises a target ally's Attack and Special Attack by two stages each, even bypassing Protect.
+- **Mystical Fire** *(Rare)* — A 75-power Fire-type attack that lowers the foe's Special Attack by one stage.
+- **Recover** *(Uncommon)* — Restores 50% of Alcremie's maximum HP to sustain its bulky support or Calm Mind sets.

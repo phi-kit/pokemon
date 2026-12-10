@@ -35,3 +35,15 @@ Sharp-eyed Swellow and Yanmega push their wings to the limit trying to intercept
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Ninjask exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ninjask's standard Ability is Speed Boost (Rare), raising its already blistering 160 base Speed by one stage at the end of every turn. Its Hidden Ability, Infiltrator (Uncommon), lets its moves bypass Reflect, Light Screen, Safeguard, and Substitute.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Baton Pass** *(Rare)* — Switches out while transferring all accumulated stat boosts—especially Ninjask's Speed Boost and Swords Dance—to the incoming ally.
+- **Swords Dance** *(Uncommon)* — Performs a frenetic battle dance that sharply raises Attack by two stages.
+- **X-Scissor** *(Uncommon)* — Carves through the foe with crossed scythes for reliable Bug-type physical damage.

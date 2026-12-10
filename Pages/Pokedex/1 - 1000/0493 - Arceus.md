@@ -35,3 +35,15 @@ Arceus once banished the violent Giratina to the Distortion World to preserve un
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Arceus relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Arceus's sole Ability is Multitype, a Unique signature Ability that changes Arceus's typing—and the type of its signature move Judgment—to match whichever elemental Plate (or Z-Crystal) it holds, while preventing that Plate from being knocked off or stolen. It has no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Judgment** *(Unique)* — Arceus's signature move; releases countless shots of 100-power special light whose type dynamically changes to match the Plate held by Arceus (and becomes super-effective via Legend Plate in Legends: Arceus).
+- **Extreme Speed** *(Rare)* — Charges at blinding speed for 80 physical Normal-type power with +2 priority, powering Arceus's iconic 'Extreme Killer' sweeping sets.
+- **Recover** *(Uncommon)* — Instantly regenerates half of Arceus's massive maximum HP, supporting its unmatched versatility across all 18 types.

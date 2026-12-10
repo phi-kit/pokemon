@@ -34,3 +34,15 @@ Great Tusk violently clashes with its futuristic counterpart Iron Treads wheneve
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Fighting**-type Pokémon, Great Tusk exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Electric**, **Ice**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Rock**, and 0.5× resistance against **Poison**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Great Tusk has only one Ability, Protosynthesis (Rare, shared among Ancient Paradox Pokémon). When harsh sunlight is active or it consumes a Booster Energy, its highest stat increases by 30% (or 50% if Speed).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Headlong Rush** *(Rare)* — Slams into the target in a full-body 120-power Ground-type charge, lowering Great Tusk's Defense and Special Defense by one stage.
+- **Rapid Spin** *(Uncommon)* — Clears entry hazards from its side of the field while boosting Great Tusk's Speed by one stage.
+- **Close Combat** *(Uncommon)* — Fights up close for 120-power Fighting-type STAB damage at the cost of one-stage defensive drops.

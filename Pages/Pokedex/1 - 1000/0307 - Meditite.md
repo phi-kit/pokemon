@@ -32,3 +32,14 @@ Boisterous Vigoroth and Mankey constantly disrupt Meditite's trance with loud br
 - **Resistances (0.5×):** Fighting, Rock
 
 As a dual **Fighting / Psychic**-type Pokémon, Meditite exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Fighting**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Rock**. On the downside, it must stay cautious against **Flying**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Meditite's standard Ability is Pure Power (Unique to its line), which doubles its physical Attack stat through disciplined yoga mastery. Its Hidden Ability, Telepathy (Uncommon), shields it from allies' spread attacks in Double Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Uncommon)* — A soaring 130-power Fighting-type knee strike that crashes for half the user's max HP if it misses.
+- **Power Trick** *(Rare)* — Swaps the user's raw Attack and Defense stats for the remainder of its stay on the field.

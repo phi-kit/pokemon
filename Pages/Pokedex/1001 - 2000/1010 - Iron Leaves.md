@@ -33,3 +33,15 @@ Iron Leaves clashes swiftly with primal beasts like Walking Wake, Gouging Fire, 
 - **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
 
 As a dual **Grass / Psychic**-type Pokémon, Iron Leaves exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Leaves exclusively has Quark Drive (Rare, shared among Future Paradox Pokémon). Activating Electric Terrain or Booster Energy boosts its 130 Attack or 104 Speed while directly powering up its signature slicing attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyblade** *(Unique)* — Iron Leaves's signature 80-power physical Psychic-type slicing attack increases in power by 50% when Electric Terrain is active.
+- **Sacred Sword** *(Rare)* — Cuts through Dark- and Steel-type counters with 90-power Fighting damage that ignores the target's Defense boosts.
+- **Leaf Blade** *(Uncommon)* — Slashes the target with a sharp leaf for 90-power Grass-type STAB damage and a high critical-hit ratio.

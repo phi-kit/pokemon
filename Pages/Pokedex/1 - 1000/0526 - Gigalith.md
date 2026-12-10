@@ -32,3 +32,14 @@ Gigalith engages in earth-shaking territorial battles against Excadrill, Crustle
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Gigalith exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gigalith gains the Rare standard ability Sand Stream, which automatically summons a sandstorm upon entering battle (boosting its own Special Defense by 50%), alongside Sturdy. Its Uncommon Hidden Ability, Sand Force, further strengthens its Rock, Ground, and Steel moves in sand.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Solar Beam** *(Uncommon)* — Reflects Gigalith's Pokédex lore of compressing solar energy in its core to unleash a 120-power Grass-type beam.
+- **Body Press** *(Uncommon)* — Slams the target using Gigalith's massive 130 base Defense stat in place of its Attack stat to calculate Fighting-type damage.

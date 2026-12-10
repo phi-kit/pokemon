@@ -32,3 +32,14 @@ Swift river hunters like Arrokuda and Floatzel dart in to nip at Chewtle's tail 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Chewtle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chewtle has Strong Jaw (Uncommon), increasing the power of biting moves by 50%, and Shell Armor, which blocks critical hits. Its Hidden Ability, Swift Swim (Uncommon), doubles its Speed in rainy weather.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Jaw Lock** *(Rare)* — An 80-power Dark-type biting attack boosted by Strong Jaw that traps both Chewtle and the target in battle.
+- **Liquidation** *(Uncommon)* — A physical Water-type strike with a 20% chance to lower the target's Defense.

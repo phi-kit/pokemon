@@ -34,3 +34,15 @@ Okidogi is a bitter, notorious enemy of Ogerpon, having raided Oni Mountain alon
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Poison / Fighting**-type Pokémon, Okidogi exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Rock**, and **Dark**. However, it is severely vulnerable to **Psychic** attacks (4×) and must also watch out for **Ground** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Okidogi carries the signature Ability Toxic Chain (Rare, shared by the Loyal Three), giving every damaging move it uses a 30% chance to badly poison the target. Its Hidden Ability, Guard Dog (Rare), turns Intimidate into a +1 Attack boost and prevents forced switching.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drain Punch** *(Uncommon)* — Delivers a Fighting-type STAB punch that heals Okidogi for half the damage dealt and can trigger Toxic Chain.
+- **Gunk Shot** *(Uncommon)* — Hurls toxic garbage for 120-power Poison-type STAB damage with a strong chance to poison.
+- **Bulk Up** *(Uncommon)* — Raises both Attack and Defense by one stage each, reinforcing Okidogi's physical dominance.

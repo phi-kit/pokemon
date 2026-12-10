@@ -32,3 +32,14 @@ Fletchling and Rookidee relentlessly hunt Tarountula, pecking at the taut silk b
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Tarountula exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tarountula has Insomnia as its standard Ability, preventing it from falling asleep. Its Hidden Ability, Stakeout (Rare), doubles the damage dealt to a target that has just switched into battle that turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sticky Web** *(Rare)* — Weaves a sticky net around the opposing team that lowers the Speed of grounded Pokémon switching in by one stage.
+- **Skitter Smack** *(Uncommon)* — Skittering behind the target to strike with Bug-type damage, this move also lowers the target's Special Attack by one stage.

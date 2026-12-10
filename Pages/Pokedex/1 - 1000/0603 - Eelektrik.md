@@ -32,3 +32,14 @@ Eelektrik clashes fiercely with territorial coastal swimmers like Carracosta, Pa
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Eelektrik exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Eelektrik's sole ability is the Uncommon Levitate, completely removing its only natural weakness to Ground-type attacks. This grants it an unusually clean defensive profile for a pure Electric-type.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Coil** *(Rare)* — Coils its eel-like body to raise Attack, Defense, and accuracy by one stage each in a single turn.
+- **Gastro Acid** *(Rare)* — Hurls stomach acid onto the target to suppress and nullify its ability for as long as it remains on the field.

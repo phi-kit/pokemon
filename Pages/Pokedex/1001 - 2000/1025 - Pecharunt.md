@@ -34,3 +34,15 @@ Pecharunt is the bitter arch-nemesis of Ogerpon, having orchestrated the ambush 
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Poison / Ghost**-type Pokémon, Pecharunt exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Poison** and **Bug**, and 0.5× resistance against **Grass** and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pecharunt exclusively possesses the signature Ability Poison Puppeteer (Unique). Whenever Pecharunt poisons or badly poisons an opposing Pokémon with one of its moves, that target also immediately becomes confused, creating relentless disruption.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Malignant Chain** *(Unique)* — Pecharunt's signature 100-power special Poison-type attack wraps the foe in toxic chains with a 50% chance to badly poison—automatically triggering Poison Puppeteer's confusion as well.
+- **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before pivoting out, leveraging Pecharunt's massive 160 Defense.
+- **Recover** *(Uncommon)* — Restores up to half of Pecharunt's max HP, sustaining it as a remarkably bulky defensive pivot.

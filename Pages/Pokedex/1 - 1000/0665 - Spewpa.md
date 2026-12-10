@@ -32,3 +32,14 @@ Hungry raptors and forest birds including Fletchinder, Pidgeotto, and Murkrow re
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Spewpa exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spewpa has Shed Skin as its standard ability, giving it a 30% chance each turn to cure itself of status conditions. Its Hidden Ability is the Rare Friend Guard, lowering incoming damage dealt to its allies by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Iron Defense** *(Uncommon)* — Hardens its furry cocoon-like body to sharply raise its Defense stat by two stages.
+- **Bug Bite** *(Uncommon)* — Chomps the opponent for Bug-type damage while stealing and consuming any held Berry.

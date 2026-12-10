@@ -34,3 +34,14 @@ Lampent is fiercely opposed by compassionate healers like Audino and Blissey, as
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Fire**-type Pokémon, Lampent exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lampent keeps Flash Fire, Flame Body, and the Uncommon Hidden Ability Infiltrator. Flash Fire gives its Ghost/Fire typing three full immunities (Normal, Fighting, and Fire), creating effortless switch-in opportunities.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Inferno** *(Rare)* — Engulfs the target in an intense 100-power firestorm that guarantees a burn whenever it lands.
+- **Hex** *(Uncommon)* — Doubles to 130 base power against burned or poisoned targets, punishing foes afflicted by Will-O-Wisp.

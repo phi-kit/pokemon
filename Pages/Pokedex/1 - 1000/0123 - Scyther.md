@@ -35,3 +35,15 @@ Scyther engages in fierce, lightning-fast territorial duels with Pinsir, Heracro
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Scyther exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scyther has Swarm (Uncommon, boosting Bug moves at low HP) and Technician (Uncommon, multiplying moves of 60 base power or less by 1.5x). Its Hidden Ability is Steadfast (Uncommon), raising Speed when it flinches.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dual Wingbeat** *(Uncommon)* — Strikes twice for 40 base Flying damage per hit; Technician boosts each strike to 60 (120 total) while breaking Focus Sash.
+- **Bug Bite** *(Uncommon)* — Bites for 60 base Bug damage (90 with Technician) and immediately steals the effect of the target's Berry.
+- **Vacuum Wave** *(Rare)* — A +1 priority, 40-power special Fighting wave that receives a 50% Technician boost.

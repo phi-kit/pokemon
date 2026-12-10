@@ -33,3 +33,15 @@ Massive Hippowdon fiercely contest Drapion's desert oases, shrugging off its ven
 - **Immunities (0×):** Psychic
 
 As a dual **Poison / Dark**-type Pokémon, Drapion exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drapion carries Battle Armor, an Uncommon trait protecting against critical hits, and Sniper, a Rare Ability that powers up its own critical hits to 2.25x normal damage. Its Hidden Ability is Keen Eye, keeping its accuracy intact and ignoring enemy evasion.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cross Poison** *(Uncommon)* — A high-crit 70-power Poison-type slash with a 10% poison chance that hits devastatingly hard when paired with Sniper.
+- **Night Slash** *(Uncommon)* — A swift 70-power Dark-type slash with an increased critical-hit ratio designed to trigger Sniper.
+- **Toxic Spikes** *(Uncommon)* — Lays down venomous entry hazards that poison—or badly poison with two layers—grounded foes entering battle.

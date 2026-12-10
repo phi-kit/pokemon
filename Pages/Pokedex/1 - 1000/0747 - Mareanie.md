@@ -32,3 +32,14 @@ Mareanie is notorious for preying greedily on Corsola, snapping off and devourin
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
 
 As a dual **Poison / Water**-type Pokémon, Mareanie exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mareanie features Limber, the Rare line-exclusive Ability Merciless, and the Uncommon Hidden Ability Regenerator. Merciless guarantees critical hits against poisoned targets, while Regenerator restores a third of Mareanie's HP upon switching out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Venoshock** *(Uncommon)* — A Poison-type special attack whose power doubles from 65 to 130 against poisoned foes, synergizing with Merciless.
+- **Toxic Spikes** *(Uncommon)* — A Poison-type entry hazard that poisons opposing grounded Pokémon upon switching into battle.

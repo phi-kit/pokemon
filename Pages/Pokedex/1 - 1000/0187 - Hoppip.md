@@ -35,3 +35,14 @@ Sudden gales whipped up by Pidgeotto and Swellow scatter Hoppip colonies miles f
 - **Immunities (0×):** Ground
 
 As a dual **Grass / Flying**-type Pokémon, Hoppip exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hoppip has Chlorophyll, doubling Speed in sunlight, and the Uncommon Ability Leaf Guard. Its Uncommon Hidden Ability, Infiltrator, allows its status moves and attacks to bypass Substitute and protective screens.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Spore** *(Uncommon)* — Scatters clinging spores across the foe to harshly drop its Speed by two stages.
+- **Strength Sap** *(Rare)* — Drains the opponent's physical strength to heal the user while lowering the target's Attack stat.

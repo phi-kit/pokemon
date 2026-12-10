@@ -33,3 +33,14 @@ Bewear is so overwhelmingly powerful that it has been known to wrestle and repel
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Fighting**-type Pokémon, Bewear exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Fighting**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bewear features the Rare Ability Fluffy, Klutz, and the Hidden Ability Unnerve. Fluffy dramatically bolsters Bewear's physical bulk by halving damage from contact moves, making it nearly impervious to standard physical attackers outside of Fire-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hammer Arm** *(Uncommon)* — A powerful Fighting-type physical strike that swings with immense force while lowering Bewear's Speed by one stage.
+- **Superpower** *(Uncommon)* — An all-out Fighting-type physical attack that lowers Bewear's own Attack and Defense by one stage after striking.

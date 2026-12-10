@@ -33,3 +33,14 @@ Spinarak preys heavily on Ledyba, Cutiefly, and Caterpie, immobilizing them in t
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Spinarak exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spinarak features Swarm and Insomnia as standard Abilities. Its Rare Hidden Ability, Sniper, boosts the damage of critical hits from 1.5x to 2.25x, pairing naturally with high-crit Bug and Poison attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spider Web** *(Rare)* — Ensnares the foe in sticky silk strands, preventing it from fleeing or switching out of battle.
+- **Sticky Web** *(Rare)* — Weaves a sticky hazard across the opposing side of the field that lowers the Speed of grounded foes switching in.

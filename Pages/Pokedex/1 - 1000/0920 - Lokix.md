@@ -33,3 +33,15 @@ Lokix fiercely contests highland territory with Hawlucha and Falinks, locking in
 - **Immunities (0×):** Psychic
 
 As a dual **Bug / Dark**-type Pokémon, Lokix exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Dark** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Ground**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Fire**, **Flying**, **Bug**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lokix has Swarm as its standard Ability and Tinted Lens (Rare) as its Hidden Ability. Tinted Lens effectively neutralizes single resistances against its Bug- and Dark-type STAB moves, turning Lokix into a premier revenge killer.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Axe Kick** *(Unique)* — Lokix's signature high-powered Fighting-type kick has a 30% chance to confuse the target, though missing deals half of Lokix's max HP in crash damage.
+- **First Impression** *(Rare)* — Delivers a blistering +2 priority Bug-type blow on the first turn Lokix enters the field, devastating faster threats.
+- **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority Dark-type damage if the target has selected an attacking move for that turn.

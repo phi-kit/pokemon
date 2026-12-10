@@ -34,3 +34,15 @@ Sableye is Carbink's most notorious and relentless predator, stalking dark caves
 - **Immunities (0×):** Dragon
 
 As a dual **Rock / Fairy**-type Pokémon, Carbink exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Flying**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Dark**. However, it is severely vulnerable to **Steel** attacks (4×) and must also watch out for **Water**, **Grass**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Carbink has Clear Body as its standard ability, preventing opponents from lowering any of its stats. Its Hidden Ability is Sturdy, guaranteeing that it survives any attack from full HP with at least 1 HP left.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Gem** *(Uncommon)* — Fires a ray of light sparkling like gemstones for reliable 80-base-power special Rock-type STAB damage.
+- **Moonblast** *(Uncommon)* — Draws upon lunar energy for 95-base-power Fairy-type damage with a 30% chance to lower the foe's Special Attack.
+- **Skill Swap** *(Uncommon)* — Uses psychic power to exchange abilities with the target, disrupting ability-reliant opponents or passing Clear Body to a teammate.

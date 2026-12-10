@@ -32,3 +32,15 @@ Whenever Entei's volcanic fury threatens to ignite ancient forests, guardians li
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Entei exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Entei carries Pressure to drain opposing PP and the Uncommon Hidden Ability Inner Focus, granting immunity to flinching and Intimidate so its physical Fire attacks hit at full force.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sacred Fire** *(Rare)* — A mystical 100-power Fire-type attack shared only with Ho-Oh that thaws the user and boasts a devastating 50% burn chance.
+- **Extreme Speed** *(Rare)* — Charges at blinding +2 priority speed, outpacing almost every other priority move in the game.
+- **Eruption** *(Rare)* — Unleashes a volcanic 150-power blast at full HP that scorches all adjacent opponents.

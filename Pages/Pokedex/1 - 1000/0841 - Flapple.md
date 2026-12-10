@@ -38,3 +38,15 @@ Aerial hunters like Corvisquire, Talonflame, and Honchkrow relentlessly pursue F
 - **Quad Resistances (0.25×):** Water, Electric, Grass
 
 As a dual **Grass / Dragon**-type Pokémon, Flapple exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flapple has Ripen (Rare) to double Berry effects and Gluttony (Uncommon) to eat pinch Berries early. Its Hidden Ability, Hustle (Uncommon), boosts physical Attack by 50% at the cost of a 20% accuracy penalty, giving Flapple immense wallbreaking power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Grav Apple** *(Unique)* — Flapple's signature 80-power Grass-type physical attack that drops an apple from above, guaranteeing a one-stage Defense drop and increasing in power by 50% under Gravity.
+- **Dragon Rush** *(Uncommon)* — A 100-power Dragon-type physical charge with a 20% flinch chance, devastating when backed by Hustle.
+- **Sucker Punch** *(Uncommon)* — A priority Dark-type strike that lets Flapple bypass its modest Speed stat to finish off weakened foes.

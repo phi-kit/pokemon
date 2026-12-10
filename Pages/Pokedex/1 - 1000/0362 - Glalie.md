@@ -36,3 +36,15 @@ Glalie ruthlessly freezes unwary mountain prey such as Vanillite and Spheal in s
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Glalie exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Glalie has Inner Focus, Ice Body (Uncommon), and the infamous Hidden Ability Moody (Rare), which randomly boosts one stat by +2 and drops another by -1 each turn. Mega Glalie gains Refrigerate (Rare), turning Normal-type moves like Explosion into Ice-type attacks with a 20% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sheer Cold** *(Rare)* — Triggers an absolute-zero blast that knocks out non-Ice targets in a single hit if it connects.
+- **Freeze-Dry** *(Rare)* — Rapidly cools the target for Ice-type special damage that is uniquely super effective against Water-type Pokémon.
+- **Explosion** *(Uncommon)* — Detonates for massive 250-power damage—becoming a terrifying Ice-type nuke under Mega Glalie's Refrigerate.

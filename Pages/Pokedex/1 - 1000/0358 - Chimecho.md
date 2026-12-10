@@ -32,3 +32,15 @@ Rowdy nocturnal tricksters like Sableye, Murkrow, and Banette despise Chimecho's
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Chimecho exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chimecho's sole Ability is Levitate (Uncommon), protecting it from Ground-type moves and grounded entry hazards.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Healing Wish** *(Rare)* — Sacrifices itself to fully restore the HP and cure the status condition of the incoming teammate.
+- **Heal Bell** *(Uncommon)* — Rings a soothing chime that heals all status ailments across the entire party.
+- **Synchronoise** *(Rare)* — Sends out a Psychic shockwave that hits targets sharing a type with Chimecho.

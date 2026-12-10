@@ -34,3 +34,14 @@ Tinkatuff aggressively raids packs of Pawniard and Bisharp to strip their bladed
 - **Immunities (0×):** Poison, Dragon
 
 As a dual **Fairy / Steel**-type Pokémon, Tinkatuff exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tinkatuff carries Mold Breaker (Uncommon) to bypass defensive Abilities like Sturdy and Levitate, alongside Own Tempo (Uncommon). Its Hidden Ability, Pickpocket (Uncommon), snatches held items from contact attackers.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Play Rough** *(Uncommon)* — Engages the target in rough play for 90-power physical Fairy-type damage with a 10% chance to lower Attack.
+- **Knock Off** *(Uncommon)* — Slaps down the target's held item, dealing 50% extra Dark-type damage if the target was holding a removable item.

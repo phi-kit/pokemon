@@ -33,3 +33,14 @@ Normally placid, Drampa unleashes tempestuous fury against bullies and raiders l
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Dragon**-type Pokémon, Drampa exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drampa features the Rare Ability Berserk, Sap Sipper, and the Hidden Ability Cloud Nine. Berserk raises Drampa's Special Attack by one stage whenever an attack drops its HP to half or less, rewarding recovery strategies with Roost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hyper Voice** *(Uncommon)* — A strong Normal-type sound-based special attack that hits all adjacent foes and bypasses Substitute.
+- **Dragon Pulse** *(Uncommon)* — A reliable Dragon-type special attack that scales fiercely once Berserk activates.

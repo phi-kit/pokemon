@@ -34,3 +34,15 @@ Sigilyph relentlessly blasts away tomb-raiders and territorial intruders such as
 - **Immunities (0×):** Ground
 
 As a dual **Psychic / Flying**-type Pokémon, Sigilyph exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass** and **Psychic**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sigilyph has two exceptionally Rare standard abilities: Wonder Skin (halving the accuracy of status moves aimed at it) and Magic Guard (making it completely immune to all indirect damage, including burns, poison, recoil, Life Orb, and Stealth Rock). Its Rare Hidden Ability, Tinted Lens, doubles the power of not-very-effective moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stored Power** *(Uncommon)* — Sigilyph's iconic win condition alongside Cosmic Power, turning accumulated defense boosts into overwhelming Psychic damage.
+- **Psycho Shift** *(Rare)* — Transfers Sigilyph's own status condition—such as a Flame Orb burn safely ignored by Magic Guard—onto the opponent.
+- **Cosmic Power** *(Rare)* — Absorbs mystical power from space to raise both Defense and Special Defense by one stage each.

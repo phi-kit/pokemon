@@ -32,3 +32,14 @@ Hungry Trapinch and Darumaka prowl the dry scrublands looking to uproot Cacnea f
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Cacnea exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cacnea's standard Ability is Sand Veil (Uncommon), increasing its evasion by 20% in a sandstorm and granting immunity to sandstorm damage. Its Hidden Ability, Water Absorb (Uncommon), heals 25% of its max HP when hit by a Water-type move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Needle Arm** *(Rare)* — Originally the signature attack of Cacnea's line, it swings thorny arms for Grass-type damage with a 30% chance to flinch.
+- **Spiky Shield** *(Rare)* — Protects the user from attacks for one turn while dealing 1/8 max HP damage to any foe making contact.

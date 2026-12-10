@@ -34,3 +34,15 @@ Heavyweight coastal bruisers such as Machamp, Conkeldurr, and Clawitzer routinel
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Water**-type Pokémon, Barbaracle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Barbaracle has the Rare Tough Claws (boosting all contact moves by 30%) and the Uncommon Sniper (amplifying critical hits by 50%) as standard abilities. Its Hidden Ability is the Rare Pickpocket, snatching the held item of any foe that hits it with a contact attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Sacrifices one stage of Defense and Special Defense to sharply boost Attack, Special Attack, and Speed by two stages, setting up devastating sweeps.
+- **Razor Shell** *(Rare)* — Slices with jagged shells for Tough Claws-boosted Water-type damage and a 50% chance to drop the target's Defense.
+- **Stone Edge** *(Uncommon)* — Stabs the target from below with sharpened stones for 100-base-power Rock-type STAB damage and a heightened critical-hit rate.

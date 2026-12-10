@@ -36,3 +36,14 @@ Grimer is actively purged from clean waterways by psychic and earth-moving guard
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Grimer exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grimer has Stench (Uncommon, 10% flinch chance on attacks) and Sticky Hold (Uncommon, preventing held items from being stolen or knocked off). Its Hidden Ability is Poison Touch, a Rare trait giving all contact moves a 30% chance to poison.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Minimize** *(Rare)* — Shrinks its sludge body to sharply raise evasion by two stages.
+- **Gunk Shot** *(Uncommon)* — Hurls filthy sludge for 120 base physical Poison damage with a 30% poison chance.

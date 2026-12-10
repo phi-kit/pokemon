@@ -33,3 +33,15 @@ Because its gleaming metallic hide is rich in refined iron, Orthworm is constant
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Orthworm exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Orthworm introduces the signature Ability Earth Eater (Unique), granting complete immunity to Ground-type attacks and healing 25% of its max HP when hit by one. Its Hidden Ability is Sand Veil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shed Tail** *(Rare)* — Gives up half of its max HP to pass a sturdy Substitute to a teammate, enabling safe setup opportunities.
+- **Body Press** *(Uncommon)* — Weaponizes Orthworm's massive 145 base Defense stat as a hard-hitting Fighting-type attack.
+- **Coil** *(Uncommon)* — Coils its iron body to raise Attack, Defense, and Accuracy by one stage each.

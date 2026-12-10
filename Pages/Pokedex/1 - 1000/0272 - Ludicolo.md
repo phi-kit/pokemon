@@ -33,3 +33,15 @@ Solemn, territorial Shiftry and Cacturne are irritated by Ludicolo's boisterous 
 - **Quad Resistances (0.25×):** Water
 
 As a dual **Water / Grass**-type Pokémon, Ludicolo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Water** and 0.5× resistance against **Ground** and **Steel**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ludicolo is a premier rain specialist thanks to Swift Swim (Uncommon) for doubled Speed or Rain Dish (Uncommon) for steady HP recovery during rain. Its Hidden Ability, Own Tempo (Uncommon), keeps it immune to confusion and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Teeter Dance** *(Rare)* — Performs a wobbly, chaotic dance that confuses every other Pokémon on the battlefield simultaneously.
+- **Fake Out** *(Uncommon)* — Strikes first with +3 priority on the first turn in battle to flinch a target and seize tempo.
+- **Giga Drain** *(Uncommon)* — Drains the opponent's vitality for solid Grass-type damage while recovering half the damage dealt as HP.

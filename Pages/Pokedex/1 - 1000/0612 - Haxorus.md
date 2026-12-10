@@ -32,3 +32,15 @@ Haxorus clashes violently with Bisharp over prime riverbed sharpening territorie
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Haxorus exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Haxorus pairs Rivalry and Unnerve with its signature Rare standard ability Mold Breaker. Coupled with a monstrous 147 base Attack, Mold Breaker allows Haxorus's Earthquakes to smash Levitate users and its Dragon attacks to ignore Multiscale, Unaware, and Disguise.
+
+### Signature, Rare & Uncommon Attacks
+
+- **First Impression** *(Rare)* — A blindingly fast +2 priority 90-power Bug-type strike on Haxorus's entry turn, picking off faster Psychic- and Dark-type threats.
+- **Outrage** *(Uncommon)* — A 120-power Dragon-type rampage that unleashes the full might of Haxorus's 147 Attack stat.
+- **Scale Shot** *(Rare)* — Fires two to five Dragon-type scales, lowering Defense by one stage while raising Haxorus's Speed by one stage.

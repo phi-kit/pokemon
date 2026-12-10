@@ -32,3 +32,15 @@ Seviper's bitter, ancestral hatred for Zangoose defines its entire existence, sp
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Seviper exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Seviper's standard Ability is Shed Skin (Uncommon), giving it a 30% chance each turn to cure status conditions. Its Hidden Ability, Infiltrator (Uncommon), allows its moves to pierce right through Reflect, Light Screen, Safeguard, and Substitute.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poison Tail** *(Uncommon)* — Originally Seviper's signature move, this bladed Poison-type tail lash has a high critical-hit ratio and a 10% chance to poison.
+- **Coil** *(Uncommon)* — Coils its body to simultaneously raise Attack, Defense, and accuracy by one stage each.
+- **Gastro Acid** *(Uncommon)* — Spits stomach acid that suppresses the target's Ability.

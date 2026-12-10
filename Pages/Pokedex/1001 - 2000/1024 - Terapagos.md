@@ -35,3 +35,15 @@ When reckless intruders or ruinous forces—such as the Treasures of Ruin like C
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Terapagos relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Terapagos features three exclusive signature Abilities across its forms: Tera Shift (Unique) transforms Normal Form into Terastal Form on entry; Tera Shell (Unique) causes all attacks hitting Terastal Form at full HP to be not very effective; and Teraform Zero (Unique) activates upon Terastallizing into Stellar Form, clearing all weather and terrain from the battlefield.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tera Starstorm** *(Unique)* — Terapagos's signature 120-power special move deals Normal-type damage normally, but when Terastallized into Stellar Form it becomes a Stellar-type spread attack that hits Terastallized foes super-effectively.
+- **Rapid Spin** *(Uncommon)* — Clears entry hazards from its side of the field while boosting Speed by one stage.
+- **Calm Mind** *(Uncommon)* — Raises Special Attack and Special Defense by one stage each, synergizing with Tera Shell for safe setup.

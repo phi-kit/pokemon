@@ -31,3 +31,15 @@ Other primordial shapers of earth and sea—specifically Groudon, Kyogre, and ma
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Regigigas relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Regigigas's sole Ability is Slow Start, a Unique signature drawback Ability that halves its immense Attack and Speed stats for the first five turns it remains on the field. It has no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crush Grip** *(Unique)* — Regigigas's signature move; crushes the target with massive force, dealing physical Normal-type damage up to 120 power scaled directly to the target's remaining HP percentage.
+- **Giga Impact** *(Uncommon)* — Charges with every bit of its colossal power for 150 physical Normal-type damage, requiring a recharge turn afterward.
+- **Heavy Slam** *(Uncommon)* — Drops its towering 420 kg frame onto the target for up to 120 physical Steel-type damage.

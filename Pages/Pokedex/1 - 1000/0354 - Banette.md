@@ -37,3 +37,15 @@ Serene protectors like Gardevoir and Absol swiftly confront Banette whenever its
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Banette exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Banette retains Insomnia, Frisk (Uncommon), and Hidden Ability Cursed Body (Uncommon). Mega Banette gains Prankster (Rare), granting +1 priority to status moves like Will-O-Wisp and Destiny Bond alongside a massive 165 base Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Destiny Bond** *(Rare)* — Takes down the foe that knocks Banette out on the same turn—notoriously lethal with Mega Banette's Prankster priority.
+- **Phantom Force** *(Uncommon)* — Disappears into the shadows before striking through defensive barriers for 90-power Ghost damage.
+- **Shadow Sneak** *(Uncommon)* — Strikes first with +1 priority for Ghost-type physical damage.

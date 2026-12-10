@@ -32,3 +32,15 @@ Hitmonlee frequently tests its elastic kicking prowess in fierce territorial riv
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Hitmonlee exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hitmonlee has Limber (Uncommon, paralysis immunity) and Reckless (Rare, boosting recoil and crash moves like High Jump Kick by 20%). Its Hidden Ability is Unburden, a Rare Ability that doubles Speed as soon as its held item is consumed or lost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Rare)* — Hitmonlee's classic signature leaping knee kick dealing 130 base Fighting damage (boosted further by Reckless), crashing for 50% max HP if it misses.
+- **Rolling Kick** *(Unique)* — Historically Hitmonlee's exclusive 60-power spinning Fighting kick with a 30% chance to make the target flinch.
+- **Mega Kick** *(Rare)* — Delivers a bone-rattling 120-power Normal kick at 75% accuracy.

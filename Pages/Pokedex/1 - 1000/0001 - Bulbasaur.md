@@ -33,3 +33,14 @@ Because Bulbasaur spends long stretches motionless in open sunlight, it is frequ
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Bulbasaur exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bulbasaur's standard Ability is Overgrow, an Uncommon starter-exclusive trait that boosts Grass-type moves by 50% when HP falls below one-third. Its Hidden Ability is Chlorophyll, an Uncommon sun-synergy Ability that doubles Speed under harsh sunlight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Violently lashes the target with thick vines for 120 base power, serving as one of the strongest physical Grass-type attacks available.
+- **Leech Seed** *(Uncommon)* — Plants a parasitic seed on the foe that drains one-eighth of its maximum HP at the end of every turn and restores it to the user.

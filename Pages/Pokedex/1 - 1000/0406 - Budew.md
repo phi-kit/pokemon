@@ -33,3 +33,14 @@ Chilly wanderers like Snover and Sneasel bring sudden frosts that force Budew's 
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Budew exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Budew has Natural Cure, an Uncommon Ability that heals status conditions upon switching out, and Poison Point, which gives contact attackers a 30% chance of being poisoned. Its Hidden Ability is Leaf Guard, an Uncommon weather trait that prevents status ailments during harsh sunlight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Worry Seed** *(Uncommon)* — Plants a seed of anxiety on the target, replacing its current Ability with Insomnia so it cannot fall asleep.
+- **Giga Drain** *(Uncommon)* — Drains nutrients from the target for 75 special Grass-type damage, restoring half of the damage dealt as HP.

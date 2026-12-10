@@ -32,3 +32,14 @@ Cosmoem's immense stored starlight acts like a beacon for Necrozma, which stalks
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Cosmoem exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cosmoem possesses the Uncommon Ability Sturdy, guaranteeing that it survives any single-hit knockout attack with at least 1 HP when at full health.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cosmic Power** *(Rare)* — A Psychic-type defensive status move that raises both Defense and Special Defense by one stage, reflecting Cosmoem's dense protostar shell.
+- **Teleport** *(Uncommon)* — A Psychic-type status move allowing Cosmoem to withdraw safely from battle.

@@ -34,3 +34,14 @@ Larvesta fires scorching flames from its five horns to repel hungry mountain pre
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Bug / Fire**-type Pokémon, Larvesta exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Larvesta has Flame Body (a 30% chance to burn contact attackers and halve egg hatch steps) and Swarm as its Hidden Ability. Flame Body punishes physical moves while Larvesta builds toward its late evolution.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — A 120-power physical Fire-type charge that leverages Larvesta's higher physical Attack stat.
+- **Morning Sun** *(Uncommon)* — Restores HP using solar energy, healing 50% normally and two-thirds in harsh sunlight.

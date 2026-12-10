@@ -33,3 +33,14 @@ Ambush predators such as Liepard, Houndoom, and Pyroar stalk Girafarig from behi
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Psychic**-type Pokémon, Girafarig exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Girafarig features Inner Focus and the Uncommon Ability Early Bird. Its Uncommon Hidden Ability, Sap Sipper, grants full immunity to Grass-type moves while boosting its Attack by one stage upon being hit.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Twin Beam** *(Rare)* — Fires two mystical psychic beams in succession, allowing Girafarig to break Focus Sashes and evolve into Farigiraf.
+- **Baton Pass** *(Uncommon)* — Switches out while passing all accumulated stat boosts to the incoming ally.

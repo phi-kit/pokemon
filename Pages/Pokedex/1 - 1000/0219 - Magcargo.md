@@ -34,3 +34,15 @@ Heavy-bodied ground and water dwellers such as Rhydon, Donphan, and Blastoise ea
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Fire / Rock**-type Pokémon, Magcargo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Water** and **Ground** attacks (4×) and must also watch out for **Fighting** and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magcargo carries Magma Armor, Flame Body, and the Uncommon Hidden Ability Weak Armor, which sharply raises its Speed whenever it endures a physical blow.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Cracks its volcanic shell to raise Attack, Special Attack, and Speed by two stages at the cost of Defense and Special Defense.
+- **Lava Plume** *(Uncommon)* — Erupts in molten rock hitting all adjacent Pokémon with a high 30% burn rate.
+- **Guard Swap** *(Rare)* — Swaps all Defense and Special Defense stat changes between Magcargo and its target.

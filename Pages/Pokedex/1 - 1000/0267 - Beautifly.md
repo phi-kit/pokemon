@@ -35,3 +35,15 @@ Despite its delicate appearance, Beautifly is fiercely territorial and clashes v
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Beautifly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Beautifly has Swarm as its standard Ability, boosting Bug-type moves by 50% at low HP. Its Hidden Ability, Rivalry (Uncommon), increases its damage by 25% against foes of the same gender while reducing it by 25% against the opposite gender.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — Performs a mystical, graceful dance that simultaneously raises the user's Special Attack, Special Defense, and Speed by one stage each.
+- **Silver Wind** *(Uncommon)* — Scatters glistening scales at the target for Bug-type special damage with a 10% chance to raise all five of the user's main stats.
+- **Morning Sun** *(Uncommon)* — Restores the user's HP based on current weather—50% normally and up to two-thirds in harsh sunlight.

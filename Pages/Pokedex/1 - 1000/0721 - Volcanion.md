@@ -33,3 +33,15 @@ Earth-shattering titans like Groudon, Tyranitar, and Garchomp clash violently wi
 - **Quad Resistances (0.25×):** Fire, Ice, Steel
 
 As a dual **Fire / Water**-type Pokémon, Volcanion exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Ground**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire**, **Ice**, and **Steel** and 0.5× resistance against **Bug** and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Volcanion has the Uncommon Water Absorb as its sole ability. Water Absorb grants complete immunity to Water-type moves and restores 25% of Volcanion's maximum HP whenever it is hit by one, eliminating one of its Fire typing's primary weaknesses.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Steam Eruption** *(Unique)* — Volcanion's signature 110-base-power special Water-type blast that immerses the target in superheated steam, thawing Volcanion if frozen and carrying a 30% chance to burn.
+- **Overheat** *(Uncommon)* — Unleashes a scorching 130-base-power Fire-type STAB burst that sharply reduces Volcanion's Special Attack by two stages afterward.
+- **Explosion** *(Uncommon)* — Triggers a colossal 250-base-power blast hitting every adjacent Pokémon while causing Volcanion to faint.

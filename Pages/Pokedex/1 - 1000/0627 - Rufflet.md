@@ -33,3 +33,14 @@ Rufflet eagerly challenges much larger foes and holds an instinctive rivalry wit
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Rufflet exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rufflet has Keen Eye and the Uncommon Sheer Force (boosting moves with secondary effects by 30%), along with the Uncommon Hidden Ability Hustle, which raises Attack by 50% at the expense of 20% accuracy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crush Claw** *(Uncommon)* — Rips into the target with sharp talons, carrying a 50% chance to lower Defense—or a 30% Sheer Force power boost.
+- **Brave Bird** *(Uncommon)* — A reckless 120-power Flying-type dive that inflicts one-third recoil damage.

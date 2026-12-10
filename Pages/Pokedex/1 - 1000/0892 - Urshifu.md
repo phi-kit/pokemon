@@ -39,3 +39,15 @@ Radiant, mystical powerhouses like Gardevoir, Hatterene, and Togekiss naturally 
 - **Immunities (0×):** Psychic
 
 As a dual **Fighting / Dark**-type Pokémon, Urshifu exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Rock** and **Ghost**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Fighting** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Urshifu possesses only one Ability, Unseen Fist (Unique). Any contact move Urshifu uses completely bypasses protective barriers such as Protect, Detect, Spiky Shield, and King's Shield, making it a nightmare in both Singles and Doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wicked Blow** *(Unique)* — Single Strike Urshifu's signature 75-power Dark-type contact punch that always lands a critical hit, ignoring Defense boosts and Reflect.
+- **Surging Strikes** *(Unique)* — Rapid Strike Urshifu's signature three-hit Water-type contact combo (25 power per hit) where every single strike is a guaranteed critical hit, breaking Focus Sashes and Substitutes.
+- **Close Combat** *(Uncommon)* — A 120-power Fighting-type contact assault that penetrates Protect thanks to Unseen Fist.

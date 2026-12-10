@@ -33,3 +33,14 @@ Venonat is hunted after sunset by Noctowl, Golbat, and Murkrow, which swoop sile
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Venonat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Venonat has Compound Eyes (Uncommon, multiplying move accuracy by 1.3x) and Tinted Lens (Rare, doubling damage of not-very-effective moves). Its Hidden Ability is Run Away for fleeing wild battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Signal Beam** *(Uncommon)* — Fires a sinister 75-power Bug-type beam of light with a 10% chance to confuse the target.
+- **Sleep Powder** *(Uncommon)* — Scatters sleep-inducing dust that becomes nearly 100% accurate when paired with Compound Eyes.

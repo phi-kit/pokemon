@@ -32,3 +32,14 @@ Trubbish is relentlessly chased out of parks and burrows by obsessive cleaners l
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Trubbish exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Trubbish has Stench (adding a 10% flinch chance to attacks) and Sticky Hold (preventing item theft or Knock Off removal). Its Uncommon Hidden Ability, Aftermath, inflicts one-quarter of the attacker's max HP in damage if Trubbish is knocked out by a contact move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Clear Smog** *(Uncommon)* — Hurls a clump of special Poison-type smog that never misses and resets all of the target's stat changes back to zero.
+- **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes across the opposing field that poison or badly poison grounded foes switching in.

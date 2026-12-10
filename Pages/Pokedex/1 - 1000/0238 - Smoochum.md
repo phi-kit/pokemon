@@ -32,3 +32,14 @@ Smoochum's fascination with its own reflection in frozen ponds leaves it distrac
 - **Resistances (0.5×):** Ice, Psychic
 
 As a dual **Ice / Psychic**-type Pokémon, Smoochum exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice** and **Psychic**. On the downside, it must stay cautious against **Fire**, **Bug**, **Rock**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Smoochum has Oblivious and the Uncommon Ability Forewarn, which reveals the opponent's strongest attacking move upon entering battle. Its Uncommon Hidden Ability, Hydration, cures status conditions at the end of each turn in rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sweet Kiss** *(Uncommon)* — Plants a charming kiss on the target to inflict confusion.
+- **Perish Song** *(Rare)* — Sings an eerie melody that faints all Pokémon on the field after three turns unless they switch.

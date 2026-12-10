@@ -33,3 +33,14 @@ Weepinbell's hanging silhouette makes it a frequent target for swooping Fearow, 
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Weepinbell exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Weepinbell features Chlorophyll (Uncommon) for sun-doubled Speed and the Hidden Ability Gluttony (Uncommon) for early Berry consumption.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gastro Acid** *(Rare)* — Neutralizes the opponent's Ability with corrosive digestive fluid.
+- **Power Whip** *(Uncommon)* — Strikes with heavy vines for 120 base physical Grass damage at 85% accuracy.

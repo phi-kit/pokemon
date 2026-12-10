@@ -34,3 +34,15 @@ Dipplin coats aggressive orchard raiders like Murkrow, Bombirdier, and Greedent 
 - **Quad Resistances (0.25×):** Water, Electric, Grass
 
 As a dual **Grass / Dragon**-type Pokémon, Dipplin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dipplin introduces the signature Ability Supersweet Syrup (Unique to Dipplin and Hydrapple), which lowers the evasion of opposing Pokémon by one stage once per battle upon switching in. It also has Gluttony and the Hidden Ability Sticky Hold.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Syrup Bomb** *(Unique)* — Signature to Dipplin and Hydrapple, this Grass-type special attack coats the target in sticky candy syrup that lowers its Speed by one stage for three consecutive turns.
+- **Recover** *(Uncommon)* — Restores up to half of Dipplin's max HP, capitalizing on its Eviolite-boosted defenses.
+- **Dragon Pulse** *(Uncommon)* — Fires an 85-power shock wave of draconic energy for reliable special STAB damage.

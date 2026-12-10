@@ -34,3 +34,14 @@ Litwick is warily shunned and driven off by protective woodland Pokémon like He
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Fire**-type Pokémon, Litwick exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Litwick has Flash Fire (granting Fire immunity and a 50% boost to its own Fire moves) and Flame Body (30% burn chance on contact), plus the Uncommon Hidden Ability Infiltrator, which bypasses Reflect, Light Screen, and Substitute.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hex** *(Uncommon)* — A Ghost-type special attack that doubles in power from 65 to 130 against statused opponents.
+- **Memento** *(Rare)* — Sacrifices Litwick to harshly lower the target's Attack and Special Attack by two stages each.

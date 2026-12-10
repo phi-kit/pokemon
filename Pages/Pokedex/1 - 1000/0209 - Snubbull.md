@@ -33,3 +33,14 @@ Snubbull's startling bark accidentally sends timid Rattata, Sentret, and Meowth 
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Snubbull exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Snubbull carries Intimidate, lowering opposing Attack on entry, and Run Away. Its Uncommon Hidden Ability, Rattled, boosts its Speed when hit by Bug, Dark, Ghost, or Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Play Rough** *(Uncommon)* — Tackles the foe with boisterous Fairy-type force and a 10% chance to lower Attack.
+- **Heal Bell** *(Uncommon)* — Chimes a soothing bell that cures status conditions across the entire team.

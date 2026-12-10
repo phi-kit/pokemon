@@ -33,3 +33,15 @@ Boltund is Thievul's sworn natural enemy, capable of outrunning even the swiftes
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Thievul exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Thievul has Run Away and Unburden (Uncommon) as its standard Abilities, allowing explosive Speed boosts after using an item like a Terrain Seed or Throat Spray. Its Hidden Ability, Stakeout (Rare), doubles damage against foes switching into battle, punishing defensive pivots.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parting Shot** *(Rare)* — A Dark-type status move that lowers the target's Attack and Special Attack by one stage before immediately switching Thievul out.
+- **Foul Play** *(Uncommon)* — A Dark-type physical strike that uses the target's own Attack stat to calculate damage.
+- **Burning Jealousy** *(Rare)* — A Fire-type special move hitting all adjacent foes that guarantees a burn on any target whose stats increased earlier that turn.

@@ -33,3 +33,14 @@ Maschiff snarls and lunges at mischievous prowlers such as Meowth, Murkrow, and 
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Maschiff exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Maschiff has Intimidate (Uncommon), lowering opposing Attack on entry, and Run Away. Its Hidden Ability, Stakeout (Rare), doubles damage dealt to Pokémon that switch in during the same turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Jaw Lock** *(Rare)* — Bites down fiercely with Dark-type damage and prevents both Maschiff and the target from switching out.
+- **Crunch** *(Uncommon)* — Crunches up the target with sharp fangs for strong Dark-type damage and a 20% chance to lower Defense.

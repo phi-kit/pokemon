@@ -32,3 +32,14 @@ During low tide, exposed Staryu are relentlessly pecked at and carried off by Lu
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Staryu exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Staryu has Illuminate (Uncommon, preventing accuracy drops) and Natural Cure (Uncommon, curing status conditions upon switching out). Its Hidden Ability is Analytic, a Rare Ability that boosts move power by 30% when moving last or hitting a switching foe.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cosmic Power** *(Rare)* — Draws upon starlight to raise both Defense and Special Defense by one stage each.
+- **Rapid Spin** *(Uncommon)* — Spins at high speed to clear entry hazards and raise Speed by one stage.

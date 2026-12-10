@@ -31,3 +31,15 @@ Solemn spirit-wardens like Dusknoir and chaotic Spiritomb clash with Porygon-Z w
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Porygon-Z relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Porygon-Z has Adaptability, a Rare offensive Ability that increases its Same-Type Attack Bonus from 1.5x to 2x, and Download, a Rare Ability that raises Attack or Special Attack by one stage depending on the foe's lower defensive stat. Its Hidden Ability is Analytic, a Rare Ability boosting move power by 30% if it moves last.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Conversion** *(Rare)* — Porygon-line's signature-family technique that changes the user's type to match the type of the first move in its moveset.
+- **Conversion 2** *(Rare)* — Porygon-line's defensive signature technique that shifts the user's type to one that resists or is immune to the last move that hit it.
+- **Tri Attack** *(Uncommon)* — Fires a 80-power Normal-type beam—supercharged by Adaptability—with a 20% chance to burn, freeze, or paralyze.

@@ -33,3 +33,14 @@ Toucannon is a formidable predator of Bounsweet, Steenee, and Grubbin, though it
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Toucannon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Toucannon features Keen Eye, the Uncommon Ability Skill Link, and the Uncommon Hidden Ability Sheer Force. Skill Link maximizes multi-hit moves like Rock Blast and Bullet Seed, while Sheer Force boosts moves with secondary effects by 30% while removing those effects.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Beak Blast** *(Unique)* — Toucannon's signature Flying-type physical attack that heats its beak at the start of the turn—burning any foe that makes contact—before unleashing a powerful strike at reduced priority.
+- **Rock Blast** *(Uncommon)* — A Rock-type multi-hit move that consistently deals five consecutive hits when combined with Skill Link.

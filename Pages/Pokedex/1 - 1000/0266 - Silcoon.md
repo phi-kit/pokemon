@@ -32,3 +32,13 @@ Persistent Taillow and Pikipek peck relentlessly at Silcoon's silken shell, forc
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Silcoon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Silcoon's sole Ability is Shed Skin (Uncommon), giving it a 30% chance at the end of every turn to cure itself of any major status condition such as paralysis, burn, or poison.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Harden** *(Uncommon)* — Stiffens its silken cocoon to raise its Defense stat by one stage, reflecting its purely defensive pupa stage.

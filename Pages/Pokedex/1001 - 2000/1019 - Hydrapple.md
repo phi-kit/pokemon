@@ -34,3 +34,15 @@ When greedy sky raiders like Corviknight, Honchkrow, and Bombirdier swoop down t
 - **Quad Resistances (0.25×):** Water, Electric, Grass
 
 As a dual **Grass / Dragon**-type Pokémon, Hydrapple exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Water**, **Electric**, and **Grass** and 0.5× resistance against **Ground**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Poison**, **Flying**, **Bug**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hydrapple carries Supersweet Syrup (Unique to Dipplin and Hydrapple), lowering opposing evasion once per battle, and the prized standard Ability Regenerator (Rare), healing one-third HP upon switching out. Its Hidden Ability is Sticky Hold.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fickle Beam** *(Unique)* — Hydrapple's signature 80-power special Dragon-type attack has a 30% chance for all seven syrpents to fire together, doubling its base power to an overwhelming 160.
+- **Syrup Bomb** *(Unique)* — Signature to Dipplin and Hydrapple, this Grass-type move coats the foe in sticky syrup that lowers its Speed for three consecutive turns.
+- **Nasty Plot** *(Uncommon)* — Sharply boosts Hydrapple's 120 Special Attack by two stages to break through defensive cores.

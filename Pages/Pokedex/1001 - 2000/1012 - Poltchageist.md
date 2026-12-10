@@ -37,3 +37,14 @@ Poltchageist sprinkles vitality-draining matcha onto disrespectful intruders lik
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Grass / Ghost**-type Pokémon, Poltchageist exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Poltchageist features the signature Ability Hospitality (Unique to its line), which restores 25% of its ally's maximum HP when it enters battle in Double Battles. Its Hidden Ability, Heatproof (Rare), halves damage taken from Fire-type moves and burns.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Strength Sap** *(Rare)* — Heals Poltchageist by an amount equal to the target's Attack stat while lowering that Attack by one stage.
+- **Hex** *(Uncommon)* — Deals Ghost-type STAB damage that doubles to 130 power if the target has a status condition.

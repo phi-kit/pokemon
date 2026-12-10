@@ -32,3 +32,15 @@ Lumineon wages a fierce, endless rivalry with Lanturn in the pitch-black depths,
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Lumineon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lumineon possesses Swift Swim to double Speed in rain, or Storm Drain, an Uncommon Ability that redirects single-target Water moves to itself for immunity and +1 Special Attack. Its Hidden Ability is Water Veil, an Uncommon Ability that prevents burn status.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tailwind** *(Uncommon)* — Creates a four-turn tailwind that doubles the Speed of Lumineon and its allies.
+- **U-turn** *(Uncommon)* — Strikes the target for 70 Bug-type damage and immediately pivots out to a teammate.
+- **Soak** *(Rare)* — Douses the target in a torrent of water, changing its typing to pure Water.

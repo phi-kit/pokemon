@@ -33,3 +33,14 @@ Frillish clashes with vigilant coastal protectors like Alomomola, Dewott, and Ti
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Water / Ghost**-type Pokémon, Frillish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Poison**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Frillish features the Uncommon abilities Water Absorb (healing from Water moves) and Cursed Body (a 30% chance to disable the opponent's move upon taking damage), plus Damp as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Spout** *(Rare)* — Unleashes a spread torrent of water with up to 150 base power when the user is at full HP.
+- **Strength Sap** *(Rare)* — Lowers the opponent's Attack by one stage while restoring Frillish's HP by an amount equal to the target's Attack stat.

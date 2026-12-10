@@ -35,3 +35,15 @@ Any predator foolish enough to approach Kangaskhan's pouch—most notably Persia
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Kangaskhan relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kangaskhan has Early Bird (Uncommon) and Scrappy (Rare, allowing Normal and Fighting moves to hit Ghost-types and blocking Intimidate), plus Inner Focus (Uncommon) as its Hidden Ability. Mega Kangaskhan gains the Unique Ability Parental Bond, causing every damaging attack to strike a second time at 25% power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dizzy Punch** *(Rare)* — Kangaskhan's classic 70-power Normal punch with a 20% chance to confuse the target.
+- **Power-Up Punch** *(Rare)* — Deals 40 base Fighting damage while raising Attack by one stage; with Mega Kangaskhan's Parental Bond, it triggers twice for a +2 Attack boost.
+- **Fake Out** *(Uncommon)* — A +3 priority flinching opener that hits even Ghost-types through Scrappy or breaks Focus Sash via Parental Bond.

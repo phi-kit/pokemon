@@ -32,3 +32,14 @@ When Xurkitree drains entire power grids and thunderstorms, it draws the wrath o
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Xurkitree exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Xurkitree possesses the Rare Ability Beast Boost, amplifying its already astronomical Special Attack by one stage every time it knocks out an opponent.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tail Glow** *(Rare)* — An extremely rare Bug-type setup move that drastically boosts Xurkitree's Special Attack by three stages in a single turn.
+- **Zap Cannon** *(Rare)* — A colossal Electric-type special blast that guarantees paralysis whenever it lands.

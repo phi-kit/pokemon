@@ -36,3 +36,15 @@ Apex predators like Salamence and Haxorus occasionally descend into Sceptile's w
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Sceptile exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sceptile carries Overgrow as its standard Ability and Unburden (Uncommon) as its Hidden Ability, allowing it to outspeed virtually the entire field after consuming a held item. When Mega Evolved, it gains Lightning Rod (Uncommon), granting Electric-type immunity and raising its Special Attack whenever hit by an Electric move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Blade** *(Uncommon)* — Sceptile's iconic high-critical-hit Grass-type physical slash, originally exclusive to its evolutionary line in Generation 3.
+- **Frenzy Plant** *(Rare)* — A devastating Grass-type ultimate starter attack that slams the foe with colossal thorny roots, forcing the user to recharge on the following turn.
+- **Leaf Storm** *(Uncommon)* — Whips up a tempest of leaves for tremendous special Grass-type damage at the cost of harshly lowering the user's Special Attack.

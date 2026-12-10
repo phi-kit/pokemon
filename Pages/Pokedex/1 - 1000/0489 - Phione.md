@@ -32,3 +32,14 @@ Predatory Sharpedo and stinging Tentacruel stalk Phione's drifting groups in ope
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Phione exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Phione's sole Ability is Hydration, an Uncommon weather Ability that automatically cures all status conditions at the end of every turn during rain. It has no secondary or Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Take Heart** *(Rare)* — Signature move shared exclusively by Phione and Manaphy; lifts the user's spirits to cure any status condition while raising both Special Attack and Special Defense by one stage.
+- **Acid Armor** *(Uncommon)* — Alters the user's cellular structure to liquefy its body, sharply raising Defense by two stages.

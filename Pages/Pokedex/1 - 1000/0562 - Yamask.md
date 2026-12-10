@@ -37,3 +37,14 @@ Yamask fiercely curses greedy scavengers like Sableye, Purrloin, and Sandile whe
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Yamask exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Yamask possesses the Rare signature ability Mummy (shared only with its evolution Cofagrigus), which overwrites an attacker's ability with Mummy whenever the attacker makes direct contact. This neutralizes ability-reliant physical attackers on touch.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Grudge** *(Rare)* — If Yamask faints from an opponent's attack on the same turn, all PP of the move that knocked it out is completely drained to zero.
+- **Destiny Bond** *(Uncommon)* — Links Yamask's fate with the attacker so that if Yamask is knocked out before its next move, the foe faints as well.

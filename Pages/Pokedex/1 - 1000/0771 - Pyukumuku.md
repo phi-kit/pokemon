@@ -32,3 +32,14 @@ Pyukumuku is frequently harassed by hungry coastal hunters like Wingull, Pelippe
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Pyukumuku exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pyukumuku features the Unique Ability Innards Out alongside the Uncommon Hidden Ability Unaware. When Pyukumuku is knocked out by an attack, Innards Out deals direct damage to the attacker equal to the HP Pyukumuku had remaining before the final hit.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Purify** *(Unique)* — Pyukumuku's signature Poison-type status move that cures a target's major status condition and restores 50% of Pyukumuku's own maximum HP.
+- **Counter** *(Uncommon)* — A retaliating Fighting-type move that lets Pyukumuku—which learns no direct-damaging moves—return double the physical damage it took.

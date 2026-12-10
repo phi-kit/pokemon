@@ -32,3 +32,15 @@ Serperior reserves its full wrath for fierce, uncompromising rivals like Haxorus
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Serperior exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Serperior has the standard ability Overgrow and the Rare Hidden Ability Contrary, which reverses all stat modifications applied to it. Contrary is the defining cornerstone of Serperior's combat identity, letting it accumulate rapid Special Attack boosts while attacking.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Storm** *(Rare)* — Serperior's signature tactical nuke that deals heavy Grass-type special damage while raising its Special Attack by two stages whenever Contrary is active.
+- **Glare** *(Rare)* — Intimidates the target with a piercing royal stare to inflict paralysis, uniquely capable of paralyzing Ground-type Pokémon.
+- **Frenzy Plant** *(Rare)* — An ultimate 150-power Grass-type special move reserved for fully evolved Grass starters that requires a recharge turn after striking.

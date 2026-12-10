@@ -32,3 +32,15 @@ Poliwrath engages in fierce aquatic brawls with Gyarados, Feraligatr, and Kingle
 - **Resistances (0.5×):** Fire, Water, Ice, Bug, Rock, Dark, Steel
 
 As a dual **Water / Fighting**-type Pokémon, Poliwrath exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Poliwrath retains Water Absorb (Uncommon), Damp (Uncommon), and the Hidden Ability Swift Swim (Uncommon), pairing Swift Swim with Belly Drum for devastating rain sweeps.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dynamic Punch** *(Rare)* — Throws a wild 100-power Fighting punch at 50% accuracy that guarantees confusion whenever it connects.
+- **Belly Drum** *(Rare)* — Halves max HP to maximize Attack to +6 stages, turning Poliwrath into a terrifying physical sweeper.
+- **Circle Throw** *(Rare)* — Hurls the opponent for 60 base Fighting damage with -6 priority, forcing the target to switch out to a random teammate.

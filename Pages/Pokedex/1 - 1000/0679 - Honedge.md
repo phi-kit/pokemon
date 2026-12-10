@@ -34,3 +34,15 @@ Metal-craving Tinkatink and Tinkaton eagerly hunt Honedge to salvage its spectra
 - **Immunities (0×):** Normal, Fighting, Poison
 
 As a dual **Steel / Ghost**-type Pokémon, Honedge exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Poison**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Honedge possesses the Rare No Guard as its sole ability. No Guard ensures that every move used by or against Honedge will never miss, even bypassing semi-invulnerable turns like Fly or Dig.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sacred Sword** *(Rare)* — Previously exclusive to the Swords of Justice, this 90-base-power Fighting-type slash ignores all of the target's Defense and evasiveness stat changes.
+- **Autotomize** *(Rare)* — Sheds superfluous weight to sharply raise Speed by two stages while reducing Honedge's weight by 100 kg.
+- **Shadow Sneak** *(Uncommon)* — Extends its shadow to strike the target from behind with +1 priority for physical Ghost-type damage.

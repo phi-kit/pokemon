@@ -33,3 +33,15 @@ Perrserker harbors an intense rivalry with sleek, stealthy felines like Liepard 
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Perrserker exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Perrserker has Battle Armor to block critical hits and Tough Claws (Uncommon), which boosts contact moves by 30%. Its Hidden Ability, Steely Spirit (Unique), boosts the power of Steel-type moves used by Perrserker and its allies by 50%—and stacks multiplicatively with multiple Steely Spirit users.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Iron Head** *(Uncommon)* — An 80-power Steel-type physical headbutt with a 30% flinch chance, heavily amplified by either Tough Claws or Steely Spirit.
+- **Fake Out** *(Uncommon)* — A priority Normal-type flinch move empowered by Tough Claws to disrupt opposing leads.
+- **Metal Burst** *(Rare)* — Retaliates against the last attack that hit Perrserker that turn for 1.5x the damage received.

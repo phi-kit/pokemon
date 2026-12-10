@@ -32,3 +32,15 @@ Heavyweight coastal brawlers like Crabrawler, Machoke, and Lucario can shatter B
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Bergmite exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bergmite has Own Tempo (preventing confusion) and Ice Body (restoring 1/16 max HP per turn during Hail or Snow) as standard abilities. Its Hidden Ability is Sturdy, ensuring it cannot be knocked out in a single hit from full HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Avalanche** *(Uncommon)* — A -4 priority physical Ice-type move whose 60 base power doubles to 120 if Bergmite took damage from the target earlier in the turn.
+- **Rapid Spin** *(Uncommon)* — Spins rapidly to clear entry hazards and binding effects from the user's side of the field while dealing light Normal-type damage.
+- **Recover** *(Uncommon)* — Restores its icy body to heal up to 50% of its maximum HP.

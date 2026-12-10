@@ -33,3 +33,14 @@ Foongus releases clouds of toxic spores to fend off curious browsers and scaveng
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Foongus exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Foongus has Effect Spore (30% chance to inflict poison, paralysis, or sleep on contact) and the elite Uncommon Hidden Ability Regenerator. Regenerator restores one-third of its maximum HP every time it switches out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — Scatters hypnotic spores that put any non-Grass, non-Overcoat target to sleep with 100% accuracy.
+- **Rage Powder** *(Rare)* — A high-priority doubles redirection move that forces opposing single-target attacks onto the user.

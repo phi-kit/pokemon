@@ -36,3 +36,15 @@ Kyurem hungers relentlessly to absorb Reshiram or Zekrom to restore the single p
 - **Resistances (0.5×):** Water, Electric, Grass
 
 As a dual **Dragon / Ice**-type Pokémon, Kyurem exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Fighting**, **Rock**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Base Kyurem has Pressure (draining two PP per targeted move), while Black Kyurem gains the Unique Teravolt and White Kyurem gains the Unique Turboblaze, allowing their attacks to ignore opposing abilities like Multiscale and Sturdy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Glaciate** *(Unique)* — Kyurem's signature Ice-type spread attack that blasts all opposing Pokémon with freezing air and guarantees a one-stage Speed drop.
+- **Freeze-Dry** *(Rare)* — A special Ice-type attack that hits Water-types for super-effective damage, giving Kyurem nearly unresisted Ice/Ground or Ice/Dragon coverage.
+- **Freeze Shock** *(Unique)* — Black Kyurem's 140-power two-turn physical Ice attack with a 30% paralysis rate (counterpart to White Kyurem's 140-power Ice Burn).

@@ -36,3 +36,15 @@ Slowbro must defend its shoreline territory against aggressive aquatic raiders l
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
 
 As a dual **Water / Psychic**-type Pokémon, Slowbro exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Slowbro has Oblivious (Uncommon), Own Tempo (Uncommon), and the Rare Hidden Ability Regenerator (healing 33% max HP on switch-out). Mega Slowbro gains Shell Armor (Uncommon, blocking critical hits), while Galarian Slowbro has the Unique Quick Draw (30% chance to move first).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Side Arm** *(Unique)* — Galarian Slowbro's signature 90-power Poison attack that automatically chooses physical or special damage based on which hurts the target more, with a 20% poison chance.
+- **Slack Off** *(Rare)* — Recovers half of Slowbro's maximum HP on demand, pairing with Regenerator for exceptional longevity.
+- **Future Sight** *(Uncommon)* — Sets a 120-power Psychic strike that lands two turns later, creating immense offensive pressure.

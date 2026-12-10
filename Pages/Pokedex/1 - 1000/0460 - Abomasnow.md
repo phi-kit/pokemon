@@ -37,3 +37,15 @@ Agile Weavile packs frequently clash with Abomasnow along snow-choked timberline
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a dual **Grass / Ice**-type Pokémon, Abomasnow exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Abomasnow possesses Snow Warning as its standard Ability, a Rare trait that summons five turns of snow upon switch-in (boosting Ice-type Defense by 50%). Its Hidden Ability is Soundproof, an Uncommon Ability conferring immunity to all sound-based attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aurora Veil** *(Rare)* — Usable only during snow, erects a five-turn barrier that halves both physical and special damage taken by the user's team.
+- **Blizzard** *(Uncommon)* — A 110-power spread Ice-type attack that becomes 100% accurate under Abomasnow's Snow Warning.
+- **Wood Hammer** *(Uncommon)* — Strikes with full forested force for 120 physical Grass-type power while taking one-third recoil.

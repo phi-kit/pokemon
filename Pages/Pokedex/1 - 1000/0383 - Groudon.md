@@ -37,3 +37,15 @@ Groudon's eternal, cataclysmic feud with Kyogre threatens to tear the world apar
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Groudon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Groudon's standard Ability is Drought (Rare), summoning harsh sunlight upon entering battle. Primal Groudon upgrades this to Desolate Land (Unique), creating extremely harsh sunlight that completely evaporates and nullifies all Water-type attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Precipice Blades** *(Unique)* — Groudon's signature 120-power Ground-type spread attack, impaling all opposing foes with jagged blades of tectonic stone.
+- **Eruption** *(Rare)* — A 150-power Fire-type volcanic burst at full HP, boosted further by Drought or Desolate Land.
+- **Fissure** *(Rare)* — Splits open the earth to knock out grounded targets in a single hit upon connecting.

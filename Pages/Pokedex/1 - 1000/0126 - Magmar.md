@@ -32,3 +32,14 @@ Magmar maintains a bitter, longstanding rivalry with Electabuzz whenever their h
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Magmar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magmar's standard Ability is Flame Body (Uncommon, 30% burn chance on contact and faster Egg hatching). Its Hidden Ability is Vital Spirit (Uncommon), granting full immunity to sleep moves like Spore.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Follow Me** *(Rare)* — Redirects all opposing single-target moves to Magmar, making it a prized Eviolite support partner in Doubles.
+- **Lava Plume** *(Uncommon)* — Erupts scarlet flames hitting all adjacent Pokémon for 80 base Fire damage with a high 30% burn chance.

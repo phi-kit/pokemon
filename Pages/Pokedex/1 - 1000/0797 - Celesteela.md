@@ -34,3 +34,14 @@ Celesteela's scorching rocket launches ignite forests and canyons, bringing it i
 - **Immunities (0×):** Poison, Ground
 
 As a dual **Steel / Flying**-type Pokémon, Celesteela exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Electric** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Celesteela has the Rare Ultra Beast Ability Beast Boost, which can be tuned via its stats to raise its Defense, Special Defense, Attack, or Special Attack after every knockout.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heavy Slam** *(Uncommon)* — A Steel-type physical slam that almost always deals maximum 120 base power thanks to Celesteela's 999.9 kg weight.
+- **Autotomize** *(Rare)* — A Steel-type setup move that sheds weight to sharply raise Speed by two stages.

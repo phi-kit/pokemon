@@ -35,3 +35,14 @@ Because Kartana slices effortlessly through steel towers and ancient trees alike
 - **Immunities (0×):** Poison
 
 As a dual **Grass / Steel**-type Pokémon, Kartana exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kartana possesses the Rare Ability Beast Boost, making it a terrifying physical sweeper as each knockout raises its colossal Attack or Speed stat by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sacred Sword** *(Rare)* — A Fighting-type slashing attack that ignores the target's Defense and evasion stat boosts.
+- **Leaf Blade** *(Uncommon)* — A razor-sharp Grass-type physical slash with a heightened critical-hit ratio.

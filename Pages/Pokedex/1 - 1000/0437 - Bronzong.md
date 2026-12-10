@@ -34,3 +34,15 @@ Drought- and sandstorm-bringing titans like Tyranitar, Hippowdon, and Ninetales 
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Psychic**-type Pokémon, Bronzong exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bronzong's dual standard Abilities force opponents to guess between Levitate, an Uncommon Ground immunity, and Heatproof, a Rare Ability that cuts Fire-type and burn damage in half. Its Hidden Ability is Heavy Metal, a Rare Ability that doubles Bronzong's weight to maximize Heavy Slam damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gyro Ball** *(Uncommon)* — Capitalizes on Bronzong's low Speed to deliver Steel-type damage scaling up to 150 base power against fast foes.
+- **Trick Room** *(Rare)* — Creates a bizarre area for five turns in which slower Pokémon move before faster ones.
+- **Future Sight** *(Uncommon)* — Sends a 120-power Psychic-type attack into the future that strikes the target's position two turns later.

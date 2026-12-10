@@ -34,3 +34,14 @@ Sharp-beaked birds like Murkrow and Staravia pose a constant hazard to Drifloon'
 - **Immunities (0×):** Normal, Fighting, Ground
 
 As a dual **Ghost / Flying**-type Pokémon, Drifloon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Ground**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass** and **Poison**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drifloon can have Aftermath, a Rare Ability that deals 25% of the attacker's max HP if knocked out by a contact move, or Unburden, an Uncommon Ability that doubles Speed once its held item is consumed or lost. Its Hidden Ability is Flare Boost, a Rare signature-family trait that raises Special Attack by 50% while burned.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Destiny Bond** *(Rare)* — Links the user's fate to the opponent so that if the user faints from an opponent's attack before its next move, the attacker faints too.
+- **Strength Sap** *(Rare)* — Restores the user's HP by an amount equal to the target's Attack stat before lowering the target's Attack by one stage.

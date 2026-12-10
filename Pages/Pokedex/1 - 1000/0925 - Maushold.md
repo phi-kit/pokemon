@@ -35,3 +35,15 @@ When predators like Mabosstiff, Houndoom, or Honchkrow threaten its young, Maush
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Maushold relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Maushold has Friend Guard (Rare), which reduces damage taken by allies by 25% in Double Battles, and Cheek Pouch (Uncommon), which restores HP when eating Berries. Its Hidden Ability, Technician (Rare), boosts moves with 60 base power or less by 50%, supercharging its signature multi-hit attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Population Bomb** *(Unique)* — Maushold's signature Normal-type move strikes up to 10 consecutive times in one turn, rolling accuracy on each hit for massive Technician-boosted damage.
+- **Tidy Up** *(Rare)* — Clears all entry hazards and Substitutes from both sides of the field while raising Maushold's Attack and Speed by one stage each.
+- **Beat Up** *(Uncommon)* — Calls upon every healthy party member to deal a separate Dark-type strike in one turn.

@@ -31,3 +31,15 @@ Cinccino harbors an intense rivalry with messy Pokémon like Garbodor, Muk, and 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Cinccino relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cinccino pairs Cute Charm and the Uncommon Technician with its signature Rare Hidden Ability Skill Link. Skill Link turns Cinccino's multi-hit arsenal into devastating, Substitute-breaking 125-power attacks that also pair lethally with King's Rock.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tail Slap** *(Rare)* — Cinccino's signature Normal-type multi-hit assault, guaranteed to hit five times for 125 STAB base power with Skill Link.
+- **Triple Axel** *(Rare)* — A three-kick Ice-type combination whose power escalates from 20 to 40 to 60 with each consecutive hit.
+- **Tidy Up** *(Rare)* — Sweeps away hazards and Substitutes across the battlefield while granting Cinccino an Attack and Speed boost.

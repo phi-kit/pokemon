@@ -36,3 +36,15 @@ Ogerpon holds an unyielding, righteous enmity toward Pecharunt and its treachero
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Ogerpon exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ogerpon's base Ability changes with its equipped mask: Defiant (Teal Mask), Water Absorb (Wellspring Mask), Mold Breaker (Hearthflame Mask), or Sturdy (Cornerstone Mask). Upon Terastallizing, every form gains the signature Ability Embody Aspect (Unique), immediately boosting Speed, Special Defense, Attack, or Defense by one stage depending on the mask.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ivy Cudgel** *(Unique)* — Ogerpon's signature 100-power physical attack has a high critical-hit ratio and changes type to match its mask—Grass (Teal), Water (Wellspring), Fire (Hearthflame), or Rock (Cornerstone).
+- **Spiky Shield** *(Rare)* — Shields Ogerpon from incoming moves for the turn while damaging contact attackers for 1/8 of their max HP.
+- **Horn Leech** *(Uncommon)* — Drains the target's energy for 75-power physical Grass-type STAB damage, healing Ogerpon for half the damage dealt.

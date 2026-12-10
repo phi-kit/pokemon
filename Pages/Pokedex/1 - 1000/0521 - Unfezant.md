@@ -33,3 +33,14 @@ Unfezant clashes fiercely with domineering raptors like Braviary and Mandibuzz o
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Unfezant exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Unfezant features Big Pecks, the Uncommon ability Super Luck, and the Hidden Ability Rivalry. Paired with a Scope Lens and high-crit moves, Super Luck allows Unfezant to guarantee critical hits on every strike.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sky Attack** *(Rare)* — A devastating 140-power Flying-type dive that pairs a high critical-hit rate with a 30% flinch chance.
+- **Night Slash** *(Uncommon)* — A swift Dark-type slash with a boosted critical-hit ratio that synergizes cleanly with Super Luck.

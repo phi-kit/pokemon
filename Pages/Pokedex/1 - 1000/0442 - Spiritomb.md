@@ -33,3 +33,15 @@ Benevolent aura-guardians like Gardevoir and Togekiss actively repel Spiritomb's
 - **Immunities (0×):** Normal, Fighting, Psychic
 
 As a dual **Ghost / Dark**-type Pokémon, Spiritomb exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Psychic** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spiritomb's standard Ability is Pressure, an Uncommon Ability that drains two PP per opposing move targeted at it. Its Hidden Ability is Infiltrator, an Uncommon trait that lets its attacks bypass Light Screen, Reflect, Safeguard, Mist, and Substitute.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poltergeist** *(Rare)* — Controls the target's held item to strike for 110 physical Ghost-type power, failing only if the target holds no item.
+- **Memento** *(Rare)* — Faints to harshly drop the opponent's Attack and Special Attack by two stages each.
+- **Sucker Punch** *(Uncommon)* — Strikes with +1 priority Dark-type damage whenever the opponent chooses an attacking move.

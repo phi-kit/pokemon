@@ -32,3 +32,14 @@ Ground-burrowing ambushers such as Ekans and Gligar strike at young Shinx from b
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Shinx exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shinx can have Rivalry, an Uncommon Ability that increases damage by 25% against foes of the same gender (and reduces it by 25% against the opposite gender), or Intimidate to lower foes' Attack on entry. Its Hidden Ability is Guts, an Uncommon trait that raises Attack by 50% when afflicted with a status condition.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Thunder Fang** *(Uncommon)* — Bites with electrified fangs, carrying a 10% chance to paralyze and a 10% chance to make the target flinch.
+- **Discharge** *(Uncommon)* — Releases a flare of electricity hitting all adjacent Pokémon with a 30% chance to inflict paralysis.

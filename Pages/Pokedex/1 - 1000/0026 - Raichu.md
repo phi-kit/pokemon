@@ -36,3 +36,15 @@ Insulated ground-dwellers such as Dugtrio, Sandslash, and Rhydon are Raichu's fi
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Raichu exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Raichu carries Static (Uncommon) to punish contact moves with paralysis and Lightning Rod (Uncommon) as its Hidden Ability to absorb Electric attacks for Special Attack boosts. Its Alolan form has the Unique Ability Surge Surfer, which doubles Speed on Electric Terrain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Volt Tackle** *(Unique)* — A signature reckless Electric tackle inherited from Pichu that inflicts 120 base damage, recoil, and a 10% paralysis chance.
+- **Nuzzle** *(Rare)* — A 20-power contact move that guarantees paralysis on any non-immune target.
+- **Stoked Sparksurfer** *(Unique)* — Alolan Raichu's exclusive Z-Move that deals 175 base special Electric damage and guarantees paralysis on the target.

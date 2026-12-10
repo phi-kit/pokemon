@@ -32,3 +32,14 @@ Shoreline hunters such as Luxio and Electabuzz pose a grave danger to Prinplup, 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Prinplup exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Prinplup uses Torrent as its standard Ability, an Uncommon starter trait that boosts Water-type damage by 50% when HP is low. Its Hidden Ability is Competitive, an Uncommon Ability that raises Special Attack by two stages each time a foe lowers any of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metal Claw** *(Uncommon)* — Rakes the target with hardened steel claws, carrying a 10% chance to raise the user's Attack by one stage.
+- **Brine** *(Uncommon)* — Splashes salty water that doubles in power from 65 to 130 if the target's HP is at or below half.

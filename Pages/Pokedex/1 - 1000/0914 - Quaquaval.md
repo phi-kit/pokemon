@@ -32,3 +32,14 @@ Quaquaval clashes fiercely with Kilowattrel and Luxray, whose crackling ambushes
 - **Resistances (0.5×):** Fire, Water, Ice, Bug, Rock, Dark, Steel
 
 As a dual **Water / Fighting**-type Pokémon, Quaquaval exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Quaquaval has Torrent as its standard Ability and Moxie (Rare) as its Hidden Ability. When paired with its signature Speed-boosting attack, Moxie transforms Quaquaval into a devastating late-game sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aqua Step** *(Unique)* — Quaquaval's signature Water-type dance attack strikes the target with light, fluid footwork and raises its own Speed by one stage.
+- **Close Combat** *(Uncommon)* — Fights the target up close without guarding itself for massive Fighting-type damage, lowering its own Defense and Special Defense by one stage.

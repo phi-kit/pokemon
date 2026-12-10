@@ -34,3 +34,15 @@ Boisterous Ludicolo and territorial Sceptile frequently clash with Shiftry where
 - **Immunities (0×):** Psychic
 
 As a dual **Grass / Dark**-type Pokémon, Shiftry exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shiftry features Chlorophyll (Uncommon) for explosive sun-team Speed and Wind Rider (Rare, replacing Early Bird in Generation 9), which grants immunity to wind moves and raises Attack when hit by one or when Tailwind starts. Its Hidden Ability, Pickpocket (Rare), steals items upon contact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Tornado** *(Uncommon)* — Envelops the target in a vortex of sharp leaves for Grass-type special damage with a 30% chance to lower accuracy.
+- **Hurricane** *(Uncommon)* — Wraps the foe in a fierce Flying-type windstorm that may cause confusion and never misses in rain.
+- **Leaf Storm** *(Uncommon)* — Unleashes a devastating tempest of leaves for massive Grass-type damage at the cost of harshly lowering Special Attack.

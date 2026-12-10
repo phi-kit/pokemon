@@ -32,3 +32,14 @@ Because Flittle guards its favorite berries with surprising ferocity, it constan
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Flittle exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flittle has Anticipation, which warns of super-effective moves, and Frisk, which reveals opposing held items. Its Hidden Ability, Speed Boost (Rare), raises its Speed by one stage at the end of every turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psybeam** *(Uncommon)* — Fires a peculiar Psychic-type ray that has a 10% chance to leave the target confused.
+- **Baton Pass** *(Uncommon)* — Switches out while passing any accumulated stat stage changes, such as Speed Boosts, to the incoming teammate.

@@ -32,3 +32,15 @@ Massive earth-shakers like Whiscash and Hippowdon contest the same swampy basins
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Swalot exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swalot retains Liquid Ooze (Rare) to punish draining moves and Sticky Hold (Uncommon) to protect its held item from Knock Off and Trick. Its Hidden Ability, Gluttony (Uncommon), triggers pinch Berries early at 50% HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gastro Acid** *(Uncommon)* — Neutralizes the target's Ability with corrosive digestive fluid.
+- **Belch** *(Rare)* — Unleashes a devastating 120-power Poison-type blast once a Berry has been eaten, pairing well with Gluttony.
+- **Stockpile** *(Uncommon)* — Stores up to three charges that fortify Defense and Special Defense and power Swallow or Spit Up.

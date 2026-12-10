@@ -33,3 +33,15 @@ Shy and easily startled, Clefairy is hunted by nocturnal cave predators such as 
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Clefairy exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Clefairy has Cute Charm (Uncommon, 30% chance to infatuate opposite-gender attackers on contact) and Magic Guard (Rare, preventing all indirect damage such as poison, burn, weather, entry hazards, and recoil). Its Hidden Ability is Friend Guard, a Rare Double Battle trait that reduces damage taken by allies by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metronome** *(Rare)* — Clefairy's iconic move that waggles a finger to randomly execute almost any move in the game.
+- **Follow Me** *(Rare)* — Draws all single-target opposing attacks toward itself for the turn, protecting allies alongside Friend Guard.
+- **Moonblast** *(Uncommon)* — Channels lunar power for 95 base special Fairy damage with a 30% chance to lower the target's Special Attack.

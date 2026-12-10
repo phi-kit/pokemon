@@ -33,3 +33,15 @@ Zekrom is bound in an ancient, sky-splitting rivalry with Reshiram, its twin of 
 - **Quad Resistances (0.25×):** Electric
 
 As a dual **Dragon / Electric**-type Pokémon, Zekrom exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Electric** and 0.5× resistance against **Fire**, **Water**, **Grass**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ice**, **Ground**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zekrom possesses the Unique ability Teravolt, allowing its attacks to completely bypass opposing defensive abilities like Lightning Rod, Volt Absorb, Motor Drive, Sturdy, and Multiscale. Teravolt guarantees Zekrom's physical Electric strikes connect uninhibited.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bolt Strike** *(Unique)* — Zekrom's signature 130-power physical Electric-type charge that shrouds it in lightning with a 20% chance to paralyze.
+- **Fusion Bolt** *(Rare)* — Zekrom's signature 100-power physical Electric-type thunderbolt that doubles to 200 base power when executed right after Fusion Flare.
+- **Dragon Dance** *(Uncommon)* — Boosts Zekrom's 150 Attack and Speed by one stage each, turning it into a terrifying late-game sweeper.

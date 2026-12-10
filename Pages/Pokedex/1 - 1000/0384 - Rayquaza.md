@@ -39,3 +39,15 @@ Rayquaza fiercely defends the upper atmosphere against Deoxys, engaging the extr
 - **Immunities (0×):** Ground
 
 As a dual **Dragon / Flying**-type Pokémon, Rayquaza exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rayquaza's standard Ability is Air Lock (Unique), completely negating all weather effects on the battlefield. Mega Rayquaza—which Mega Evolves without a Mega Stone—gains Delta Stream (Unique), summoning mysterious strong winds that eliminate all Flying-type weaknesses and block weather shifts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Ascent** *(Unique)* — Rayquaza's signature 120-power Flying-type dive that lowers Defense and Special Defense by one stage; knowing this move is required for Rayquaza to Mega Evolve.
+- **Extreme Speed** *(Rare)* — A +2 priority 80-power Normal-type strike that lets Rayquaza pick off faster foes effortlessly.
+- **Draco Meteor** *(Rare)* — Rains down meteors for 130-power Dragon-type special damage while harshly lowering Special Attack.

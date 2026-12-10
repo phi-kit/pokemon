@@ -33,3 +33,14 @@ Kingdra and Dragonite are bitter natural enemies, erupting into tempestuous, whi
 - **Quad Resistances (0.25×):** Fire, Water
 
 As a dual **Water / Dragon**-type Pokémon, Kingdra exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kingdra pairs Swift Swim (doubling Speed in rain) with the Rare Ability Sniper, amplifying critical hits to 2.25x damage—notoriously lethal alongside Focus Energy and Scope Lens. Its standard Hidden Ability is Damp.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Draco Meteor** *(Rare)* — Calls down 130-power meteors of draconic energy; when paired with Focus Energy and Sniper, its guaranteed critical hits ignore the Special Attack drop.
+- **Muddy Water** *(Uncommon)* — Whips up a swirling maelstrom hitting all adjacent foes with a 30% chance to lower accuracy.

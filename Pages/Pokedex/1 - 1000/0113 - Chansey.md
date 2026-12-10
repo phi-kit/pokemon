@@ -31,3 +31,15 @@ Because its eggs are so prized and nourishing, Chansey is relentlessly stalked b
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Chansey relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chansey has Natural Cure (Uncommon, healing all status conditions upon switching out) and Serene Grace (Rare, doubling the chance of secondary move effects). Its Hidden Ability is Healer, a Rare Double Battle trait with a 30% chance per turn to cure an ally's status condition.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Soft-Boiled** *(Unique)* — Chansey and Blissey's iconic signature recovery move, instantly restoring 50% of its enormous maximum HP.
+- **Healing Wish** *(Rare)* — Faints the user to fully restore the HP and cure the status of the next ally switched in.
+- **Seismic Toss** *(Uncommon)* — Inflicts fixed Fighting damage equal to Chansey's level, bypassing its tiny Attack stat.

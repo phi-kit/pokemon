@@ -33,3 +33,15 @@ Known for delighting in loud crashes, Bombirdier relentlessly drops boulders fro
 - **Immunities (0×):** Ground, Psychic
 
 As a dual **Flying / Dark**-type Pokémon, Bombirdier exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Ground** and **Psychic** and 0.5× resistance against **Grass**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bombirdier has Big Pecks and Keen Eye as standard Abilities, but shines with its Hidden Ability Rocky Payload (Unique). Rocky Payload boosts the power of Bombirdier's Rock-type moves by 50%, effectively granting it a third STAB type.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before immediately switching Bombirdier out.
+- **Stone Edge** *(Uncommon)* — Stabs the target with sharpened stones for high-crit Rock-type damage, heavily amplified by Rocky Payload.
+- **Knock Off** *(Uncommon)* — Deals boosted Dark-type STAB damage while stripping away the target's held item.

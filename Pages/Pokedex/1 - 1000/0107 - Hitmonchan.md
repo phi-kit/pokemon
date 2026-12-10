@@ -32,3 +32,15 @@ Hitmonchan engages in intense martial rivalries with Primeape, Conkeldurr, and T
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Hitmonchan exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hitmonchan has Keen Eye and Iron Fist (Rare, boosting punching moves by 20%, which was originally introduced as Hitmonchan's signature Ability). Its Hidden Ability is Inner Focus (Uncommon), preventing flinching and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sky Uppercut** *(Rare)* — An 85-power Iron Fist-boosted Fighting uppercut capable of striking opponents even during the airborne turn of Fly or Bounce.
+- **Drain Punch** *(Uncommon)* — Strikes for 75 base Fighting damage (90 with Iron Fist) while healing the user for 50% of the damage dealt.
+- **Mach Punch** *(Uncommon)* — Throws a +1 priority, 40-power Fighting jab powered up by Iron Fist.

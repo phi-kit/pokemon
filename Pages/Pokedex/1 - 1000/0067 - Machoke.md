@@ -32,3 +32,14 @@ Machoke regularly locks into fierce territorial grapples with Rhydon, Ursaring, 
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Machoke exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Machoke carries Guts (Uncommon), the Rare No Guard (making all moves 100% accurate both ways), and the Uncommon Hidden Ability Steadfast.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dynamic Punch** *(Rare)* — Strikes for 100 base Fighting damage with a guaranteed confusion effect, never missing under No Guard.
+- **Vital Throw** *(Rare)* — A -1 priority, 70-power Fighting throw that always hits regardless of accuracy or evasion.

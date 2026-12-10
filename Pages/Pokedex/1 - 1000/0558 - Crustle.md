@@ -32,3 +32,15 @@ Crustle fights savage territorial battles against Rhyperior, Gigalith, and Krook
 - **Resistances (0.5×):** Normal, Poison
 
 As a dual **Bug / Rock**-type Pokémon, Crustle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Crustle retains Sturdy, the Uncommon Shell Armor, and the Uncommon Hidden Ability Weak Armor. Sturdy guarantees Crustle can safely execute Shell Smash at full HP to transform from a slow fortress into a lethal sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Crustle's signature setup move, boosting Attack, Special Attack, and Speed by two stages at once—reliably triggered behind Sturdy.
+- **Rock Wrecker** *(Rare)* — Fires an enormous slab of rock for 150 physical base power, forcing Crustle to recharge on the following turn.
+- **X-Scissor** *(Uncommon)* — Slashes the target with crossed claws for reliable 80-power physical Bug-type STAB damage.

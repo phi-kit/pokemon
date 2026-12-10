@@ -32,3 +32,14 @@ Electric hunters such as Luxio patrol the riverbanks where Buizel surfaces to in
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Buizel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Buizel's standard Ability is Swift Swim, doubling its Speed during rain. Its Hidden Ability is Water Veil, an Uncommon trait that prevents it from ever being burned and cures burn if acquired.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aqua Jet** *(Uncommon)* — Lunges at the target at blinding speed for a +1 priority Water-type strike.
+- **Wave Crash** *(Rare)* — Envelops itself in crashing water for a 120-power physical Water-type assault that inflicts one-third recoil.

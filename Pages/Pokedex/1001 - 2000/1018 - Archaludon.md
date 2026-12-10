@@ -34,3 +34,15 @@ Archaludon locks into colossal mountain rivalries with Tyranitar and Baxcalibur,
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Dragon**-type Pokémon, Archaludon exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, **Dragon**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Flying**, **Psychic**, **Bug**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Archaludon has Stamina (Rare), which raises its Defense by one stage every time it takes damage, alongside Sturdy. Its Hidden Ability, Stalwart (Rare), allows its moves to ignore redirection effects like Follow Me and Storm Drain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Electro Shot** *(Unique)* — Archaludon's signature 130-power special Electric-type move raises its Special Attack by one stage on turn one before firing on turn two—or boosts and fires immediately in a single turn during rain.
+- **Body Press** *(Uncommon)* — Turns Archaludon's massive 130 Defense—and any Stamina boosts—into a devastating Fighting-type physical attack.
+- **Draco Meteor** *(Uncommon)* — Calls down 130-power Dragon-type STAB meteors for huge burst damage.

@@ -32,3 +32,14 @@ Cramorant is Arrokuda's most notorious aerial predator, plunging from the sky to
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Arrokuda exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Arrokuda's standard Ability is Swift Swim (Uncommon), doubling its already blistering Speed during rain. Its Hidden Ability, Propeller Tail (Rare, exclusive to its line), allows its attacks to ignore redirection moves and Abilities such as Follow Me, Rage Powder, and Storm Drain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aqua Jet** *(Uncommon)* — A +1 priority Water-type physical lunge that strikes before opponents can react.
+- **Flip Turn** *(Rare)* — A Water-type physical attack that deals damage and pivots Arrokuda out to a teammate.

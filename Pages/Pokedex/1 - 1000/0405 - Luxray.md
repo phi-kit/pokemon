@@ -32,3 +32,15 @@ Massive sand-armored predators like Hippowdon and Krookodile are natural nemeses
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Luxray exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Luxray features Rivalry, an Uncommon Ability that alters damage based on the foe's gender, or Intimidate to lower enemy Attack upon entering battle. Its Hidden Ability is Guts, an Uncommon powerhouse trait that boosts its high Attack by 50% when statused.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Electric Terrain** *(Uncommon)* — Electrifies the ground for five turns, preventing grounded Pokémon from falling asleep and boosting their Electric-type moves by 30%.
+- **Wild Charge** *(Uncommon)* — A reckless 90-power physical Electric-type charge that inflicts one-quarter recoil on the user.
+- **Crunch** *(Uncommon)* — Crunches down with sharp fangs for 80 Dark-type damage and a 20% chance to lower the target's Defense.

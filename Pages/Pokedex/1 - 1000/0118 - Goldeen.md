@@ -32,3 +32,14 @@ Goldeen's shimmering fins make it an irresistible target for diving Pidgeotto, F
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Goldeen exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Goldeen has Swift Swim (Uncommon) and Water Veil (Uncommon, granting immunity to burns). Its Hidden Ability is Lightning Rod, an Uncommon trait that gives this pure Water-type complete immunity to its Electric weakness while boosting Special Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Drill** *(Rare)* — Impales the opponent with a spinning horn for an instant one-hit knockout if it connects.
+- **Megahorn** *(Rare)* — Rams the foe with its sharp horn for 120 base Bug damage.

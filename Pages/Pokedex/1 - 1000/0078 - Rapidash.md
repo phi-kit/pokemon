@@ -36,3 +36,15 @@ Rapidash fiercely defends its prairie range against territorial Tyranitar, Garch
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Rapidash exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rapidash retains Run Away, Flash Fire (Uncommon), and Flame Body (Uncommon). Galarian Rapidash boasts the Unique Ability Pastel Veil, which protects both itself and its allies from being poisoned.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Megahorn** *(Rare)* — Charges with its unicorn horn for 120 base Bug damage, providing rare high-power coverage.
+- **Horn Drill** *(Rare)* — A one-hit knockout move that impales the opponent with a spinning horn if its 30% accuracy connects.
+- **High Horsepower** *(Uncommon)* — Fiercely attacks the target using its entire body for 95 base physical Ground damage.

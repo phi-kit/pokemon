@@ -32,3 +32,15 @@ Whenever the cosmic titans Dialga and Palkia clash in world-shaking fury, or Gir
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Azelf exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Azelf's sole Ability is Levitate, an Uncommon Ability that keeps the Being of Willpower immune to Ground-type moves, Spikes, and Toxic Spikes. It has no secondary or Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mystical Power** *(Rare)* — Signature technique of the Lake Guardians; deals 70 special Psychic-type damage and boosts the user's higher attacking stat by one stage.
+- **Explosion** *(Uncommon)* — Detonates for 250 physical Normal-type power hitting all adjacent Pokémon, famously used by Azelf as an explosive lead finisher.
+- **Nasty Plot** *(Uncommon)* — Stimulates the brain with devious thoughts to sharply raise Special Attack by two stages.

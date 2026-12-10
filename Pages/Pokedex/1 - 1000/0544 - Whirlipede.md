@@ -33,3 +33,14 @@ Whirlipede barrels violently into forest rivals such as Swadloon, Servine, and P
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Whirlipede exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Whirlipede retains Poison Point, Swarm, and the Rare Hidden Ability Speed Boost. Combined with its high Defense, Speed Boost lets Whirlipede safely accumulate Speed stages while setting Spikes or Toxic Spikes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Steamroller** *(Rare)* — Rolls over the target as a armored Bug-type wheel with a 30% chance to flinch and double damage against Minimized foes.
+- **Iron Defense** *(Uncommon)* — Hardens Whirlipede's shell to sharply raise its Defense by two stages.

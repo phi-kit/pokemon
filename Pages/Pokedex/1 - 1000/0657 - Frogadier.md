@@ -32,3 +32,15 @@ Sharp-eyed raptors like Talonflame and Luxray ambush Frogadier when it pauses on
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Frogadier exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Frogadier retains Torrent as its standard ability for low-HP Water boosts. Its Hidden Ability is the Rare Protean, allowing it to shift its type to match any move it executes for constant same-type attack bonuses.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Camouflage** *(Rare)* — Changes Frogadier's type according to the current battlefield environment or active Terrain.
+- **Night Slash** *(Uncommon)* — Slashes the target the instant an opportunity arises, dealing physical Dark-type damage with a heightened critical-hit ratio.
+- **Bounce** *(Uncommon)* — Springs skyward on turn one and strikes on turn two for Flying-type damage with a 30% chance to inflict paralysis.

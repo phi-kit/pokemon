@@ -32,3 +32,14 @@ Brionne is frequently targeted by territorial reef hunters like Bruxish and Toxa
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Brionne exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Brionne retains Torrent and the Rare line-exclusive Hidden Ability Liquid Voice. By transforming sound-based moves into Water-type attacks, Liquid Voice gives Brionne reliable spread and bypass options through substitutes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hyper Voice** *(Uncommon)* — A loud sound-based special attack that hits both opponents and bypasses Substitute, turning Water-type when paired with Liquid Voice.
+- **Encore** *(Uncommon)* — A tactical status move that forces the target to repeat its most recently used move for three turns.

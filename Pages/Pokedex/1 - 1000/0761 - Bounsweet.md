@@ -32,3 +32,14 @@ Bounsweet's delicious fragrance makes it a constant target for hungry bird Poké
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Bounsweet exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bounsweet has Leaf Guard, Oblivious, and the Uncommon Hidden Ability Sweet Veil. Sweet Veil protects Bounsweet and its teammates from falling asleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aromatic Mist** *(Rare)* — A Fairy-type support move that raises an ally's Special Defense by one stage.
+- **Teeter Dance** *(Rare)* — A Normal-type dance move that confuses all other Pokémon on the battlefield.

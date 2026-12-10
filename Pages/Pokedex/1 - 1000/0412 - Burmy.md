@@ -36,3 +36,14 @@ Sharp-eyed birds such as Starly, Taillow, and Spearow constantly peck apart Burm
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Burmy exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Burmy has Shed Skin as its standard Ability, offering a 30% chance each turn to cure status ailments. Its Hidden Ability is Overcoat, an Uncommon defensive Ability that blocks weather damage and grants immunity to powder and spore moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bug Bite** *(Uncommon)* — Bites the foe and immediately eats any Berry the target is holding to steal its effect.
+- **Electroweb** *(Uncommon)* — Captures opposing Pokémon in an electrified net, dealing Electric-type damage and lowering their Speed by one stage.

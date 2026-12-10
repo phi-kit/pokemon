@@ -32,3 +32,15 @@ Nocturnal hunters like Noctowl, Crobat, and Yanmega lock onto Volbeat's glowing 
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Volbeat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Volbeat has Illuminate (or Swarm) normally, while its Hidden Ability, Prankster (Rare), gives all of its status moves +1 priority, turning it into a stellar weather and support specialist.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tail Glow** *(Rare)* — Originally Volbeat's signature move, it flashes a brilliant light to drastically raise Special Attack by three full stages in a single turn.
+- **Signal Beam** *(Uncommon)* — Fires a sinister beam of Bug-type light with a 10% chance to confuse the target.
+- **Encore** *(Uncommon)* — Forces the target to repeat its last used move for three turns—exceptionally disruptive with Prankster.

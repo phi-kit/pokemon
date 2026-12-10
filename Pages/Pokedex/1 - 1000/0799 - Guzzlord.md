@@ -34,3 +34,14 @@ Guzzlord devours mountains, seas, and entire cities, making it a mortal foe of Z
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Dragon**-type Pokémon, Guzzlord exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Guzzlord features the Rare Ultra Beast Ability Beast Boost, raising its highest non-HP stat by one stage whenever it knocks out a foe.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Rush** *(Uncommon)* — A ferocious Dragon-type physical charge carrying a 20% chance to make the target flinch.
+- **Belch** *(Rare)* — A high-power Poison-type special attack that can only be used after Guzzlord has consumed a Berry in battle.

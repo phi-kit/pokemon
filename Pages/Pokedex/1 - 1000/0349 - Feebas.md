@@ -32,3 +32,14 @@ Because Feebas is famously shabby and unappetizing, most hunters like Sharpedo i
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Feebas exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Feebas can have Swift Swim (Uncommon), doubling its Speed in rain, or Oblivious. Its Hidden Ability, Adaptability (Rare), boosts its Water-type STAB multiplier to 2.0x.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flail** *(Uncommon)* — Thrashes wildly for Normal-type damage that scales up to 200 base power as Feebas's HP drops critically low.
+- **Splash** *(Uncommon)* — Flops around with no effect, mirroring Magikarp's humble beginnings before its majestic evolution.

@@ -39,3 +39,15 @@ Frost-breathing predators like Glalie, Weavile, and Abomasnow shatter Altaria's 
 - **Immunities (0×):** Ground
 
 As a dual **Dragon / Flying**-type Pokémon, Altaria exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Altaria features Natural Cure (Uncommon) and Hidden Ability Cloud Nine (Rare) to nullify weather. Mega Altaria gains Pixilate (Rare), converting Normal-type moves like Hyper Voice and Return into STAB Fairy-type attacks with a 20% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Guard** *(Rare)* — Boosts Altaria's Defense by a staggering three stages at once, turning it into a physical wall.
+- **Sky Attack** *(Uncommon)* — Charges on turn one before diving with a 140-power Flying-type strike that has high critical-hit and flinch rates.
+- **Perish Song** *(Rare)* — Forces all active Pokémon on the field to faint in three turns unless they switch out.

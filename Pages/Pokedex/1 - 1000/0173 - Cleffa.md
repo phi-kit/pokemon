@@ -33,3 +33,14 @@ Cleffa's small stature and nocturnal curiosity make it vulnerable to swooping Mu
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Cleffa exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cleffa has Cute Charm and the Rare Ability Magic Guard, which prevents all indirect damage from weather, poison, burns, entry hazards, and recoil. Its Rare Hidden Ability, Friend Guard, reduces damage taken by allies in multi-battles by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metronome** *(Rare)* — Waggles a finger to stimulate the brain and unleash almost any move in the entire Pokémon repertoire at random.
+- **Copycat** *(Uncommon)* — Mimics and immediately executes the very last move used by any Pokémon on the battlefield.

@@ -32,3 +32,14 @@ Dwebble fiercely defends its stone shell from opportunistic predators like Kroko
 - **Resistances (0.5×):** Normal, Poison
 
 As a dual **Bug / Rock**-type Pokémon, Dwebble exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dwebble has Sturdy (guaranteeing survival at 1 HP from full health) and the Uncommon Shell Armor (blocking critical hits), along with the Uncommon Hidden Ability Weak Armor. Weak Armor trades a Defense drop for a two-stage Speed boost when hit by physical moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Cracks open its shell to lower Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages.
+- **Rock Wrecker** *(Rare)* — Hurls a massive boulder for 150-power physical Rock-type damage, requiring a recharge turn afterward.

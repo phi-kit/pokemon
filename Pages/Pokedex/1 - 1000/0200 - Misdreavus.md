@@ -33,3 +33,15 @@ Misdreavus delights in startling sleeping Hoothoot, Sentret, and Rattata with su
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Misdreavus exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Misdreavus possesses the Uncommon Ability Levitate as its sole Ability, granting complete immunity to Ground-type moves, Spikes, Toxic Spikes, and Arena Trap.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Perish Song** *(Rare)* — Wails an ominous dirge that faints every listening Pokémon after three turns unless they switch out.
+- **Destiny Bond** *(Uncommon)* — Links its fate to the foe so that if the opponent knocks Misdreavus out before its next move, the attacker faints as well.
+- **Pain Split** *(Uncommon)* — Adds the user's and target's remaining HP together and divides the total equally between both Pokémon.

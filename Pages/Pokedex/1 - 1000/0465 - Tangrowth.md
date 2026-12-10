@@ -32,3 +32,15 @@ Blade-pincered Scizor slice relentlessly through Tangrowth's sprawling vines, wh
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Tangrowth exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tangrowth has Chlorophyll, an Uncommon trait doubling Speed in harsh sunlight, and Leaf Guard, an Uncommon Ability blocking status ailments in sun. Its Hidden Ability is Regenerator, a Rare recovery Ability that restores one-third of its maximum HP every time it switches out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Lashes out with dense vines for 120 physical Grass-type power.
+- **Ancient Power** *(Uncommon)* — Attacks with prehistoric Rock-type energy carrying a 10% chance to raise all five stats—and required for Tangela to evolve.
+- **Giga Drain** *(Uncommon)* — Siphons vitality for 75 special Grass-type damage, healing half the damage dealt to pair with Regenerator's longevity.

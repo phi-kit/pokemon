@@ -33,3 +33,15 @@ Iron Jugulis ruthlessly bombards primal aerial rivals like Roaring Moon, Flutter
 - **Immunities (0×):** Ground, Psychic
 
 As a dual **Dark / Flying**-type Pokémon, Iron Jugulis exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Ground** and **Psychic** and 0.5× resistance against **Grass**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Jugulis has only Quark Drive (Rare, shared among Future Paradox Pokémon). Electric Terrain or Booster Energy amplifies its high Special Attack or Speed, reinforcing its role as a fast special attacker and Tailwind setter.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hurricane** *(Uncommon)* — Engulfs the target in a 110-power Flying-type STAB tempest with a 30% chance to confuse.
+- **Snarl** *(Uncommon)* — Hits all opposing Pokémon with a Dark-type STAB sound wave that lowers their Special Attack by one stage.
+- **Tailwind** *(Uncommon)* — Whips up a tailwind that doubles its team's Speed for four turns.

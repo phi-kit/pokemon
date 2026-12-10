@@ -32,3 +32,14 @@ Aggressive freshwater fish like Basculin frequently snap at Oshawott's tail and 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Oshawott exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Oshawott has the standard starter ability Torrent, strengthening Water-type attacks at low HP. Its Uncommon Hidden Ability, Shell Armor, blocks all critical hits against it for consistent defensive reliability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Razor Shell** *(Uncommon)* — Originally the signature move of Oshawott's line, slashing the target with a sharp scalchop shell with a 50% chance to lower its Defense.
+- **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water that deals special damage and has a 20% chance to confuse the foe.

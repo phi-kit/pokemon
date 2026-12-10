@@ -32,3 +32,14 @@ Duosion frequently clashes with its psychic counterpart Gothorita and territoria
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Duosion exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Duosion retains the Uncommon Overcoat, the Rare Magic Guard, and the Uncommon Hidden Ability Regenerator. With Magic Guard and Eviolite, Duosion shrugs off Toxic, burns, and entry hazards while setting up Calm Mind.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshock** *(Uncommon)* — Hits Special Defense walls hard by targeting their physical Defense with Psychic-type energy.
+- **Recover** *(Uncommon)* — Restores half of Duosion's maximum HP on demand, fueling long-term setup sweeps.

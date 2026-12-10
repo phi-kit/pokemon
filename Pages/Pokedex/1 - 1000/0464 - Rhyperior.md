@@ -35,3 +35,15 @@ Torrential coastal rulers like Empoleon and graceful Milotic readily erode Rhype
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Rock**-type Pokémon, Rhyperior exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rhyperior has Lightning Rod, an Uncommon Ability that redirects Electric-type moves to itself, and Solid Rock, a Rare signature-style defensive Ability that reduces incoming super-effective damage by 25%. Its Hidden Ability is Reckless, a Rare Ability that powers up recoil moves by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rock Wrecker** *(Rare)* — Originally Rhyperior's signature move; hurls a massive boulder for 150 physical Rock-type damage, requiring a turn to recharge afterward.
+- **Horn Drill** *(Rare)* — Spins its drill horn like a bore to knock out the opponent in a single hit if it connects.
+- **Megahorn** *(Uncommon)* — Rams the target with its formidable horn for 120 physical Bug-type coverage damage.

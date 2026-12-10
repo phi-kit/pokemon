@@ -34,3 +34,14 @@ Deep-sea ambushers like Dhelmise and Malamar prowl the same murky canyons, thoug
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Water / Rock**-type Pokémon, Relicanth exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Relicanth features Swift Swim (Uncommon) for rain Speed or Rock Head (Uncommon), which completely prevents recoil damage from Head Smash. Its Hidden Ability, Sturdy, guarantees survival from full HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — A colossal 150-power Rock-type attack that becomes completely recoil-free when paired with Relicanth's Rock Head.
+- **Liquidation** *(Uncommon)* — Strikes with a pressurized Water-type blow that has a 20% chance to lower Defense.

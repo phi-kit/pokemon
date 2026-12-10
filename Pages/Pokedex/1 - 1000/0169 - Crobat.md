@@ -34,3 +34,14 @@ Crobat competes intensely with Noctowl and Gliscor for nocturnal airspace over f
 - **Immunities (0×):** Ground
 
 As a dual **Poison / Flying**-type Pokémon, Crobat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, **Fighting**, and **Bug**, and 0.5× resistance against **Poison** and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ice**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Crobat has Inner Focus, preventing flinching and Intimidate drops. Its Uncommon Hidden Ability, Infiltrator, allows its attacks and status moves to bypass Light Screen, Reflect, Safeguard, Mist, and Substitute.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cross Poison** *(Uncommon)* — Slashes the target with venomous blades in an X-pattern, featuring a heightened critical-hit ratio and a 10% poison chance.
+- **Brave Bird** *(Uncommon)* — Tucks in its four wings and dives at reckless speed for 120 base power Flying damage, inflicting one-third recoil.

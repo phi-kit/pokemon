@@ -31,3 +31,14 @@ Greedy egg-raiders like Murkrow, Sneasel, and Ekans frequently ambush Happiny, m
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Happiny relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Happiny's standard Abilities are Natural Cure, an Uncommon trait that cures status ailments on switch-out, and Serene Grace, a Rare Ability that doubles the probability of secondary move effects occurring. Its Hidden Ability is Friend Guard, a Rare Double-Battle Ability that reduces damage taken by allies by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Copycat** *(Uncommon)* — Mimics and executes the very last move used by any Pokémon on the field.
+- **Sweet Kiss** *(Uncommon)* — Kisses the target with a sweet, angelic countenance that causes confusion.

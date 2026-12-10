@@ -33,3 +33,14 @@ Because Stufful lashes out with astonishing force when startled, curious trouble
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Fighting**-type Pokémon, Stufful exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Fighting**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Stufful has the Rare Ability Fluffy, Klutz, and the Hidden Ability Cute Charm. Fluffy halves all damage taken from direct-contact moves, though it doubles damage taken from Fire-type attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hammer Arm** *(Uncommon)* — A heavy Fighting-type physical blow that deals high damage at the expense of lowering the user's Speed.
+- **Pain Split** *(Uncommon)* — A Normal-type status move that adds the user's and target's current HP together and divides the total evenly.

@@ -31,3 +31,14 @@ Because Purugly shamelessly barges into other creatures' dens and claims them as
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Purugly relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Purugly has Thick Fat, an Uncommon defensive Ability that halves incoming Fire- and Ice-type damage, and Own Tempo, an Uncommon trait blocking confusion and Intimidate. Its Hidden Ability is Defiant, a Rare Ability that sharply raises Attack by two stages whenever a foe lowers one of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fake Out** *(Uncommon)* — Uses its deceptive speed on turn one for a +3 priority flinching strike.
+- **Body Slam** *(Uncommon)* — Drops its full body weight onto the target for 85 Normal-type power with a 30% chance to paralyze.

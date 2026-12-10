@@ -33,3 +33,15 @@ Heavy subterranean rivals such as Excadrill and Steelix fiercely contest Diggers
 - **Immunities (0×):** Electric, Ghost
 
 As a dual **Normal / Ground**-type Pokémon, Diggersby exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ghost** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Diggersby has Pickup and the Uncommon Cheek Pouch, which heals 33% max HP upon eating a Berry. Its Hidden Ability is the Rare Huge Power, doubling its Attack stat and transforming it into a fearsome physical wallbreaker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rototiller** *(Rare)* — Uses its muscular ears to churn the earth, boosting the Attack and Special Attack of every grounded Grass-type Pokémon on the field.
+- **Hammer Arm** *(Uncommon)* — Swings a massive ear-fist down on the foe for heavy Fighting-type damage at the cost of lowering Diggersby's Speed by one stage.
+- **Earthquake** *(Uncommon)* — Triggers a high-powered seismic tremor that strikes all adjacent grounded Pokémon for massive Ground-type STAB damage.

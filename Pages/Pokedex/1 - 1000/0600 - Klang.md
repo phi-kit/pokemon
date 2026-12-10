@@ -33,3 +33,14 @@ Klang fires its minigear in self-defense against territorial tunnelers like Exca
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Klang exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Klang retains the Uncommon abilities Plus, Minus, and its Hidden Ability Clear Body. Clear Body is especially valuable for blocking Intimidate so its Shift Gear Attack boosts stay intact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gear Grind** *(Rare)* — Strikes twice with spinning steel gears for 100 combined base power, cleanly breaking Substitutes and Focus Sashes.
+- **Shift Gear** *(Rare)* — An elite setup move that boosts Klang's Attack by one stage and Speed by two stages simultaneously.

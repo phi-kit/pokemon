@@ -35,3 +35,14 @@ Slow and easily startled when isolated, Ledyba falls prey to Pidgey, Spearow, an
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Ledyba exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ledyba has Swarm, boosting Bug-type moves at low HP, and the Uncommon Ability Early Bird, which halves the turns spent asleep. Its Uncommon Hidden Ability, Rattled, raises its Speed by one stage when struck by Bug-, Dark-, or Ghost-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Silver Wind** *(Uncommon)* — Blows powdery scales at the foe with a 10% chance to raise all five of the user's primary stats simultaneously.
+- **Baton Pass** *(Uncommon)* — Exits the field while transferring its active stat boosts and substitutes to the incoming teammate.

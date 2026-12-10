@@ -32,3 +32,14 @@ Finizen pods stay tightly coordinated to outmaneuver fast marine predators like 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Finizen exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Finizen has only one Ability, Water Veil, which prevents it from ever being burned. This keeps its physical Water-type attacks safe from burn-induced damage reductions.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flip Turn** *(Uncommon)* — Attacks the target with a nimble Water-type strike and immediately switches out to a party teammate.
+- **Aqua Jet** *(Uncommon)* — Darts forward at +1 priority for quick physical Water-type damage.

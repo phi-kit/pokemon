@@ -33,3 +33,15 @@ Gluttonous foragers such as Munchlax, Gulpin, and Skwovet relentlessly chase Swi
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Swirlix exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swirlix's standard ability is the Rare Sweet Veil—introduced as this line's signature ability—preventing itself and all allies from falling asleep. Its Hidden Ability is the Rare Unburden, which doubles its Speed once its held item is consumed or lost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Guard** *(Rare)* — Cushions itself in thick cotton candy to drastically boost its Defense by three stages in one turn.
+- **Play Rough** *(Uncommon)* — Tackles the foe in a rough-and-tumble Fairy-type assault with a 10% chance to lower the target's Attack.
+- **Draining Kiss** *(Uncommon)* — Deals special Fairy-type damage while healing Swirlix for 75% of the damage inflicted.

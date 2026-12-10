@@ -32,3 +32,14 @@ Far fiercer than its slender form suggests, Wugtrio coils its elongated bodies a
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Wugtrio exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wugtrio retains Gooey (Rare), punishing contact moves with a Speed drop, and Rattled for reactive Speed boosts. Its Hidden Ability, Sand Veil, raises its evasion in a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Triple Dive** *(Unique)* — Wugtrio's signature Water-type move hits the target with three synchronized dives in a single turn, breaking Focus Sashes and Substitutes.
+- **Throat Chop** *(Uncommon)* — Strikes the target's throat with Dark-type force, preventing it from using sound-based moves for two turns.

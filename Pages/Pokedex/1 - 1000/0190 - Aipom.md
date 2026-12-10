@@ -31,3 +31,14 @@ Aipom's relentless pilfering of nests and fruit stores provokes fierce retaliati
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Aipom relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Aipom has Run Away and Pickup as standard Abilities. Its Rare Hidden Ability, Skill Link, guarantees that multi-strike moves like Fury Swipes and Tail Slap always hit the maximum five times.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Double Hit** *(Rare)* — Slams the target twice in one turn with its prehensile tail, serving as the evolutionary trigger for Ambipom.
+- **Fling** *(Uncommon)* — Hurls its held item at the target, with damage and secondary effects determined by the thrown object.

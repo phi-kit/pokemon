@@ -33,3 +33,14 @@ Pheromosa's blazing speed and hypnotic pheromones provoke immediate resistance f
 - **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
 
 As a dual **Bug / Fighting**-type Pokémon, Pheromosa exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pheromosa features the Rare Ultra Beast Ability Beast Boost. Because of its blistering Speed and high offenses, every knockout lets Pheromosa snowball its Speed or Attack even further.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Uncommon)* — A devastating Fighting-type physical strike that matches Pheromosa's glass-cannon playstyle.
+- **Triple Kick** *(Rare)* — A three-hit Fighting-type physical attack whose power escalates with each consecutive kick.

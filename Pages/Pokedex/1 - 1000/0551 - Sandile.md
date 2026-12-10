@@ -33,3 +33,14 @@ Sandile frequently clashes with territorial desert neighbors like Darumaka, Scra
 - **Immunities (0×):** Electric, Psychic
 
 As a dual **Ground / Dark**-type Pokémon, Sandile exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Psychic** and 0.5× resistance against **Poison**, **Rock**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sandile has two standout standard abilities: Intimidate (lowering opposing Attack on switch-in) and the Uncommon ability Moxie (raising its own Attack by one stage for every knockout). Its Rare Hidden Ability, Anger Point, maxes out its Attack stat to +6 if struck by a critical hit.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Foul Play** *(Uncommon)* — Uses the opponent's own Attack stat to inflict Dark-type physical damage.
+- **Power Trip** *(Rare)* — A Dark-type physical strike that gains 20 base power for every positive stat boost on the user, synergizing with Moxie.

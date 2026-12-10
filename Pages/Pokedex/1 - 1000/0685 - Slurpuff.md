@@ -33,3 +33,15 @@ Voracious rivals like Snorlax, Swalot, and Greedent regularly raid Slurpuff's sw
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Slurpuff exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Slurpuff features the Rare Sweet Veil as its standard ability, keeping itself and its allies completely immune to sleep. Its Hidden Ability is the Rare Unburden, doubling its Speed stat after consuming a held item like a Sitrus Berry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Sacrifices half of Slurpuff's maximum HP to maximize its Attack stat to +6, famously triggering a Sitrus Berry and Unburden simultaneously for a devastating sweep.
+- **Cotton Guard** *(Rare)* — Wraps itself in soft fluff to boost Defense by three stages at once.
+- **Play Rough** *(Uncommon)* — Delivers a 90-base-power physical Fairy-type STAB attack with a 10% chance to drop the target's Attack.

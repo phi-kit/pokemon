@@ -33,3 +33,14 @@ Though few creatures bother trying to rattle Quagsire, aggressive Feraligatr and
 - **Immunities (0×):** Electric
 
 As a dual **Water / Ground**-type Pokémon, Quagsire exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Quagsire pairs Damp and Water Absorb with the Rare Hidden Ability Unaware, which lets it completely disregard opposing stat-boosting sweepers like Dragon Dance or Swords Dance users as if their boosts did not exist.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Recover** *(Uncommon)* — Restores up to half of the user's maximum HP, allowing Quagsire to wall boosted foes indefinitely.
+- **Haze** *(Uncommon)* — Creates a black mist that resets all stat changes for every Pokémon currently on the battlefield.

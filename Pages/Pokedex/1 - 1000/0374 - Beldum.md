@@ -34,3 +34,13 @@ Fiery volcanic dwellers like Camerupt and Torkoal disrupt Beldum's delicate magn
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Psychic**-type Pokémon, Beldum exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Beldum's standard Ability is Clear Body (Uncommon), preventing opponents from lowering any of its stats—including Intimidate. Its Hidden Ability, Light Metal (Uncommon), halves its body weight to reduce damage from Low Kick and Grass Knot.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Take Down** *(Uncommon)* — Infamously the sole level-up move Beldum learns naturally, dealing 90-power Normal-type damage with recoil.

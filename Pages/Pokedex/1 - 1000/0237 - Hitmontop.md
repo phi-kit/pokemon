@@ -32,3 +32,15 @@ Hitmontop's swirling, kicking style puts it in fierce competition with Primeape,
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Hitmontop exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hitmontop carries Intimidate and the Rare Ability Technician, which powers up moves of 60 base power or less by 50%—dramatically strengthening Triple Kick and Mach Punch. Its standard Hidden Ability is Steadfast.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Triple Kick** *(Rare)* — Hitmontop's signature Gen 2 attack delivers up to three consecutive Fighting-type kicks that escalate in power with each hit, all boosted by Technician.
+- **Wide Guard** *(Uncommon)* — Shields Hitmontop and its allies from spread attacks for the turn.
+- **Mach Punch** *(Uncommon)* — A +1 priority Fighting-type punch amplified to 60 base power by Technician.

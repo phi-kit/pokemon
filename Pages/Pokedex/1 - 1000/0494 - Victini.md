@@ -32,3 +32,14 @@ Because its endless inner fire is coveted across the land, Victini is relentless
 - **Resistances (0.5×):** Fire, Grass, Ice, Fighting, Psychic, Steel, Fairy
 
 As a dual **Psychic / Fire**-type Pokémon, Victini exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Poison**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Fighting**, **Psychic**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Victini possesses the Unique ability Victory Star, which boosts the accuracy of itself and all allied Pokémon on the field by 10%. This passive precision aura makes high-power, lower-accuracy moves significantly more reliable in both singles and doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **V-create** *(Unique)* — A devastating 180-power Fire-type physical strike that unleashes incandescent flames from Victini's forehead, lowering its Defense, Special Defense, and Speed by one stage each after impact.
+- **Searing Shot** *(Unique)* — Victini's signature Fire-type special attack that engulfs every other Pokémon on the field in scarlet flames with a 30% chance to inflict a burn.

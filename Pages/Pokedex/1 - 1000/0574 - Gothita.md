@@ -32,3 +32,14 @@ Gothita clashes subtly with its psychic counterpart Solosis over quiet, starlit 
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Gothita exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gothita has Frisk (revealing the opponent's held item) and the Uncommon Competitive (raising Special Attack by two stages when any stat is lowered). Its Rare Hidden Ability, Shadow Tag, traps non-Ghost opponents so they cannot switch out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshock** *(Uncommon)* — Materializes odd psychic waves that calculate damage using the user's Special Attack against the target's physical Defense.
+- **Future Sight** *(Uncommon)* — Foreshadows a 120-power Psychic-type strike that lands two turns later, punishing trapped targets.

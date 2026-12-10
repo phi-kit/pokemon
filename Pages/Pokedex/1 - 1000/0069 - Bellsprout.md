@@ -33,3 +33,14 @@ Slender and easily uprooted, Bellsprout is targeted by foraging Pidgey, Spearow,
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Bellsprout exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bellsprout's standard Ability is Chlorophyll, an Uncommon weather trait doubling Speed in harsh sunlight. Its Hidden Ability is Gluttony, an Uncommon trait causing it to eat pinch Berries at 50% HP instead of 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Lashes out with tough vines for 120 base physical Grass damage.
+- **Gastro Acid** *(Rare)* — Hurls stomach acid at the foe to suppress and nullify its Ability for as long as it remains in battle.

@@ -33,3 +33,15 @@ Driven into constant fury by its own fiery spice, Scovillain violently attacks r
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Fire**-type Pokémon, Scovillain exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ice**, **Ground**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Electric**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scovillain carries Chlorophyll (Uncommon), doubling its Speed under harsh sunlight, alongside Insomnia. Its Hidden Ability, Moody (Rare), sharply raises one random stat by two stages and lowers another by one stage at the end of each turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spicy Extract** *(Unique)* — Scovillain's signature status move emits an extremely spicy extract that sharply raises the target's Attack by two stages while harshly lowering its Defense by two stages.
+- **Overheat** *(Uncommon)* — Unleashes an intense 130-power Fire-type blast at the cost of harshly lowering Scovillain's Special Attack by two stages.
+- **Solar Beam** *(Uncommon)* — Fires a 120-power beam of concentrated sunlight immediately without charging when harsh sunlight is active.

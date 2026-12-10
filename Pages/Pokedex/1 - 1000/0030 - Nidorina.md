@@ -32,3 +32,14 @@ Nidorina fiercely repels burrow-raiding Arbok, Persian, and Mightyena that lurk 
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Nidorina exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nidorina keeps Poison Point (Uncommon) and Rivalry (Uncommon) as standard Abilities, with the Rare Hustle as its Hidden Ability for a 50% Attack increase at the cost of accuracy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic Spikes** *(Uncommon)* — Lays down layers of poison hazards that afflict switching-in grounded opponents with poison or bad poison.
+- **Crunch** *(Uncommon)* — Bites down with sharp fangs for 80 base Dark damage with a 20% chance to lower Defense.

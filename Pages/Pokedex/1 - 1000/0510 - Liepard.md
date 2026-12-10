@@ -33,3 +33,15 @@ Liepard maintains a bitter, relentless territorial rivalry with Thievul over pri
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Liepard exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Liepard retains Limber, the Uncommon Unburden, and its defining Rare Hidden Ability Prankster. With high base Speed and Prankster-boosted status moves, Liepard excels at fast disruption, weather setting, and Encore traps.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Foul Play** *(Uncommon)* — A Dark-type physical strike that calculates damage using the target's Attack stat instead of Liepard's own.
+- **Sucker Punch** *(Uncommon)* — A priority Dark-type ambush that strikes before the opponent if the target is preparing a damaging attack.
+- **Copycat** *(Rare)* — Mimics the last move used in battle, gaining +1 priority when triggered via Liepard's Prankster ability.

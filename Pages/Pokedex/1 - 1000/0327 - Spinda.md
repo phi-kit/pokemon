@@ -31,3 +31,15 @@ Predators like Skarmory and Mightyena often try to corner Spinda on the ash plai
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Spinda relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spinda has Own Tempo (Uncommon) or Tangled Feet (Uncommon), which doubles its evasion while confused. Its Hidden Ability, Contrary (Rare), completely reverses all stat changes so moves like Superpower boost its Attack and Defense instead of lowering them.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Teeter Dance** *(Rare)* — Originally Spinda's signature move, this wobbly dance confuses all other Pokémon in battle.
+- **Skill Swap** *(Uncommon)* — Exchanges Abilities with a target—famous in Double Battles for passing Contrary to powerful allies.
+- **Dizzy Punch** *(Uncommon)* — Delivers a rhythmic Normal-type punch with a 20% chance to confuse the foe.

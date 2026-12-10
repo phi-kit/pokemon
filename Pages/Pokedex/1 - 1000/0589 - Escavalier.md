@@ -34,3 +34,15 @@ Escavalier shares a legendary, lifelong rivalry with Accelgor—the shell-less n
 - **Immunities (0×):** Poison
 
 As a dual **Bug / Steel**-type Pokémon, Escavalier exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Ice**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. Its primary defensive hazard is a glaring 4× weakness to **Fire** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Escavalier has Swarm, the Uncommon Shell Armor (blocking critical hits), and the Uncommon Hidden Ability Overcoat (granting immunity to powder moves like Spore and weather damage). Overcoat combined with its Steel/Bug typing leaves it with only a single weakness to Fire.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Megahorn** *(Rare)* — Escavalier's signature jousting strike, slamming foes for 120-power Bug STAB off its formidable 135 base Attack.
+- **Fell Stinger** *(Rare)* — Stabs with its twin lances, drastically boosting Escavalier's Attack by three stages if the hit secures a knockout.
+- **Drill Run** *(Uncommon)* — Provides crucial Ground-type coverage with a high critical-hit ratio against Fire- and Steel-type opponents.

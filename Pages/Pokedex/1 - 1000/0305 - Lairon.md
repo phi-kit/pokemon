@@ -35,3 +35,14 @@ Rival iron-armored grazers like Bastiodon and Metang fiercely contest Lairon's m
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Rock**-type Pokémon, Lairon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lairon retains Sturdy and Rock Head (Uncommon) to spam recoil moves safely, along with Hidden Ability Heavy Metal (Uncommon) to double its weight for weight-based Steel moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metal Burst** *(Rare)* — Returns 1.5 times the damage dealt by the most recent attacker that turn.
+- **Heavy Slam** *(Uncommon)* — Crushes the target under its massive steel bulk, scaling up to 120 power against lighter foes.

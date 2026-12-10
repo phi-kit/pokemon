@@ -32,3 +32,15 @@ Raikou's deep suspicion of intrusion sparks fierce clashes with territorial apex
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Raikou exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Raikou possesses Pressure, forcing opponents to expend two PP per move targeting it. Its Uncommon Hidden Ability, Inner Focus, prevents flinching and blocks Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aura Sphere** *(Rare)* — Channels a never-missing sphere of Fighting-type aura, originally distributed via special shiny event Raikou.
+- **Scald** *(Uncommon)* — Unusually for an Electric-type, fires boiling water with a 30% burn chance to punish Ground-type switch-ins.
+- **Volt Switch** *(Uncommon)* — Strikes with Electric energy before immediately pivoting out to a teammate.

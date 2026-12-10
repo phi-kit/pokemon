@@ -33,3 +33,15 @@ Territorial Abomasnow fiercely contest Froslass's snowy peaks, while flame-beari
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ice / Ghost**-type Pokémon, Froslass exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Ice**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Fire**, **Rock**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Froslass has Snow Cloak as its standard Ability, an Uncommon weather trait raising evasion by 20% during snow. Its Hidden Ability is Cursed Body, a Rare defensive Ability with a 30% chance to disable any damaging move that hits Froslass for four turns.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Destiny Bond** *(Rare)* — Capitalizes on Froslass's high Speed to force an opponent that knocks it out into fainting alongside it.
+- **Spikes** *(Uncommon)* — Scatters up to three layers of sharp hazards on the foe's field to damage grounded switch-ins.
+- **Hex** *(Uncommon)* — Relentlessly assaults the target with ghostly energy whose base power doubles from 65 to 130 against statused foes.

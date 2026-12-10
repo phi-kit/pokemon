@@ -33,3 +33,14 @@ Despite its surprising strength, young Phanpy must stay alert for Ekans, Houndou
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Phanpy exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Phanpy has Pickup as its standard Ability, occasionally gathering items after battle. Its Uncommon Hidden Ability, Sand Veil, raises its evasion by 20% during a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ice Shard** *(Uncommon)* — Hurls frozen shards with +1 priority, giving the Ground-type unexpected coverage against Grass and Dragon foes.
+- **Head Smash** *(Rare)* — Delivers a massive 150-power Rock-type charge at the cost of heavy recoil.

@@ -33,3 +33,15 @@ Formidable coastal rulers like Empoleon and psychic tacticians like Alakazam are
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Fire / Fighting**-type Pokémon, Infernape exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Infernape has Blaze as its standard Ability, an Uncommon Fire-starter trait that boosts Fire moves by 50% when HP drops below one-third. Its Hidden Ability is Iron Fist, a Rare trait that strengthens punching moves like Fire Punch, Thunder Punch, and Mach Punch by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — Cloaks the user in intense flames for a reckless 120-power physical tackle that deals one-third recoil damage and can burn the target.
+- **Close Combat** *(Uncommon)* — Unleashes a relentless 120-power Fighting-type barrage at point-blank range, lowering the user's Defense and Special Defense afterward.
+- **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack that engulfs the opponent in a fiery explosion of 150 base power, forcing a recharge turn.

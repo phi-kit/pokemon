@@ -34,3 +34,14 @@ Cunning predators such as Murkrow, Sneasel, and Houndour rarely fall for Mime Jr
 - **Immunities (0×):** Dragon
 
 As a dual **Psychic / Fairy**-type Pokémon, Mime Jr. exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mime Jr. has Soundproof, an Uncommon Ability conferring immunity to sound-based moves, and Filter, a Rare defensive Ability that reduces super-effective damage taken by 25%. Its Hidden Ability is Technician, an Uncommon trait that boosts moves of 60 base power or less by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Teeter Dance** *(Rare)* — Performs a wobbly dance that confuses every other Pokémon on the battlefield.
+- **Mimic** *(Rare)* — Replicates the target's last used move and enables Mime Jr. to evolve into Mr. Mime upon leveling up.

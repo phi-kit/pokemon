@@ -34,3 +34,14 @@ Swanna fiercely drives off aggressive aquatic raiders like Basculin, Krookodile,
 - **Immunities (0×):** Ground
 
 As a dual **Water / Flying**-type Pokémon, Swanna exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swanna retains Keen Eye, Big Pecks, and the Uncommon Hidden Ability Hydration. In rain, Hydration lets Swanna use Rest to fully heal its HP and wake up immediately at the end of the same turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hurricane** *(Uncommon)* — Unleashes a 110-power windstorm that gains perfect accuracy under rain and has a 30% chance to confuse.
+- **Aqua Ring** *(Uncommon)* — Surrounds Swanna with a veil of water that restores one-sixteenth of its max HP every turn.

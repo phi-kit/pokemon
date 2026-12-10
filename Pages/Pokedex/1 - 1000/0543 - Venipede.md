@@ -33,3 +33,14 @@ Venipede fiercely contests woodland undergrowth with Sewaddle and Snivy, lunging
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Venipede exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Venipede has Poison Point and Swarm, but its Rare Hidden Ability Speed Boost is its crown jewel. Speed Boost automatically raises its Speed by one stage at the end of every turn it remains on the field.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Steamroller** *(Rare)* — Originally introduced as the signature move of Venipede's line, curling into a spiked wheel to crush the target with a 30% flinch chance.
+- **Venoshock** *(Uncommon)* — Drenches the target in a special toxin whose base power doubles from 65 to 130 if the foe is poisoned.

@@ -31,3 +31,14 @@ Solemn woodland guardians like Ursaring and Shiftry lose their temper quickly wh
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Vigoroth relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Unlike its pre-evolution and evolution, Vigoroth's sole Ability is Vital Spirit (Uncommon), which completely prevents it from falling asleep and reflects its boundless, restless energy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Focus Punch** *(Uncommon)* — Tightens its focus before unleashing a massive 150-power Fighting-type blow, though it fails if the user is hit before acting.
+- **Slash** *(Uncommon)* — Rips into the target with sharp claws for Normal-type damage and an increased critical-hit ratio.

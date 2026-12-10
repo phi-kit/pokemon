@@ -35,3 +35,15 @@ Tauros fiercely charges down stalking savanna predators such as Houndoom, Persia
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Tauros relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tauros has Intimidate (Uncommon, lowering opposing Attack on entry) and Anger Point (Rare, maxing Attack to +6 upon taking a critical hit). Its Hidden Ability is Sheer Force, a Rare offensive trait boosting moves with secondary effects by 30% while removing Life Orb recoil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Raging Bull** *(Unique)* — Tauros's signature 90-power charging attack that shatters Reflect, Light Screen, and Aurora Veil and changes type for Paldean forms.
+- **Body Slam** *(Uncommon)* — An 85-power Normal slam that becomes a massive 110.5-power recoil-free Life Orb nuke under Sheer Force.
+- **Hyper Beam** *(Uncommon)* — Tauros's legendary Generation 1 finisher: a 150-power Normal beam that historically required no recharge if it scored a knockout.

@@ -34,3 +34,15 @@ Bitter mountain dwellers like Abomasnow and Mamoswine clash fiercely with Torter
 - **Immunities (0×):** Electric
 
 As a dual **Grass / Ground**-type Pokémon, Torterra exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Ground** and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Flying**, and **Bug** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Torterra possesses Overgrow, an Uncommon Ability shared by Grass-type starters that powers up Grass moves by 50% when HP is below one-third. Its Hidden Ability is Shell Armor, an Uncommon defensive Ability that blocks all critical hits against its sturdy continental shell.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wood Hammer** *(Uncommon)* — Slams the target with a rugged, heavy body for massive physical Grass-type damage at the cost of one-third recoil.
+- **Frenzy Plant** *(Rare)* — An ultimate Grass-type starter technique that blasts the foe with giant roots for 150 base power, requiring a turn to recharge afterward.
+- **Headlong Rush** *(Rare)* — Charges into the target with full-body Ground-type force for 120 base power, lowering the user's Defense and Special Defense by one stage.

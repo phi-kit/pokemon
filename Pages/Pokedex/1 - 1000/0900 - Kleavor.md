@@ -32,3 +32,15 @@ Kleavor regularly collides with heavy wetland and mountain rivals like Ursaluna,
 - **Resistances (0.5×):** Normal, Poison
 
 As a dual **Bug / Rock**-type Pokémon, Kleavor exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kleavor has Swarm and Sheer Force (Uncommon), boosting moves with secondary effects by 30%. Its Hidden Ability, Sharpness (Rare), boosts the power of all slicing moves—including its signature Stone Axe and X-Scissor—by a massive 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stone Axe** *(Unique)* — Kleavor's signature 65-power Rock-type slicing attack (boosted by Sharpness) that automatically sets Stealth Rock on the opponent's side of the field upon hitting.
+- **X-Scissor** *(Uncommon)* — An 80-power Bug-type slicing slash amplified to 120 base power by Sharpness.
+- **Night Slash** *(Uncommon)* — A 70-power Dark-type slicing strike with a high critical-hit rate, also boosted by Sharpness.

@@ -33,3 +33,15 @@ Emolga must constantly outmaneuver swooping aerial predators like Unfezant, Brav
 - **Immunities (0×):** Ground
 
 As a dual **Electric / Flying**-type Pokémon, Emolga exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Emolga has Static (30% chance to paralyze contact attackers) and the Rare Hidden Ability Motor Drive. Motor Drive makes Emolga immune to Electric-type moves while boosting its Speed by one stage whenever it absorbs one.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nuzzle** *(Uncommon)* — Rubs its electrified cheeks against the target for minor damage while guaranteeing 100% paralysis, even through Taunt.
+- **Electro Ball** *(Uncommon)* — Hurls an electric orb whose power scales up to 150 the faster Emolga is compared to the target, amplified by Motor Drive.
+- **Acrobatics** *(Uncommon)* — Glides into a 110-power Flying-type strike whenever Emolga is not holding an item.

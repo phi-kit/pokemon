@@ -32,3 +32,15 @@ Clauncher's favorite pastime of shooting down low-flying Wingull and Pelipper ma
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Clauncher exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Clauncher's sole ability is the Rare Mega Launcher, introduced in Generation 6 as this evolutionary line's signature ability. Mega Launcher increases the power of aura and pulse moves—such as Water Pulse, Aura Sphere, Dark Pulse, and Dragon Pulse—by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aura Sphere** *(Rare)* — Launches a blast of aura energy that never misses and receives a massive 50% power boost from Mega Launcher.
+- **Crabhammer** *(Rare)* — Hammers the opponent with its oversized pincer for 100-base-power physical Water-type damage and an increased critical-hit ratio.
+- **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water—boosted by 50% via Mega Launcher—that carries a 20% chance to confuse the target.

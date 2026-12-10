@@ -36,3 +36,15 @@ Sliggoo's corrosive slime deters casual nibblers, yet frost-wielding predators s
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Sliggoo exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sliggoo retains the Uncommon Sap Sipper and Hydration as standard abilities. Its Hidden Ability is the Rare Gooey—unique to the Goomy line—slowing down any foe that strikes it with a contact move by one Speed stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Hits all adjacent opponents with murky water for 90-base-power Water-type damage and a 30% chance to reduce accuracy.
+- **Acid Armor** *(Uncommon)* — Melts its slimy body into liquid form to sharply raise Defense by two stages.
+- **Dragon Pulse** *(Uncommon)* — Unleashes a draconic shock wave from its mouth for dependable special Dragon-type damage.

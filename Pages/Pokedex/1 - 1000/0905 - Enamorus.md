@@ -38,3 +38,15 @@ Enamorus fiercely opposes harbingers of endless frost and decay such as Kyurem, 
 - **Immunities (0×):** Ground, Dragon
 
 As a dual **Fairy / Flying**-type Pokémon, Enamorus exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground** and **Dragon**, heavy 0.25× resistance to **Fighting** and **Bug**, and 0.5× resistance against **Grass** and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Poison**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Enamorus Incarnate Form has Cute Charm as its standard Ability and Contrary (Rare) as its Hidden Ability, reversing all stat changes so moves like Superpower boost its Attack and Defense instead of lowering them. Its Therian Form gains Overcoat (Uncommon), granting immunity to powder moves and weather damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Springtide Storm** *(Unique)* — Enamorus's signature 100-power Fairy-type special spread move that has a 30% chance to lower foes' Attack (Incarnate Form) or raise all of Enamorus's stats by one stage (Therian Form).
+- **Superpower** *(Uncommon)* — A 120-power Fighting-type strike that raises Enamorus's Attack and Defense by one stage each when paired with Contrary.
+- **Mystical Fire** *(Rare)* — A 75-power Fire-type special move that lowers the target's Special Attack while providing crucial coverage against Steel-types.

@@ -34,3 +34,14 @@ Slow-moving and tender beneath its mushrooms, Paras is relentlessly hunted by Pi
 - **Quad Resistances (0.25×):** Grass, Ground
 
 As a dual **Bug / Grass**-type Pokémon, Paras exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Paras has Effect Spore (Rare, 30% chance to poison, paralyze, or sleep contact attackers) and Dry Skin (Rare, healing from Water moves and rain while taking extra Fire damage). Its Hidden Ability is Damp, an Uncommon trait that prevents Self-Destruct and Explosion.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — The Paras line's original signature move, scattering fungal spores that put non-Grass targets to sleep with 100% accuracy.
+- **Rage Powder** *(Rare)* — Releases irritating powder with +2 priority that forces all opposing single-target moves to redirect to the user.

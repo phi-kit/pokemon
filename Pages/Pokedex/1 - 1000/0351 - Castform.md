@@ -35,3 +35,15 @@ Aggressive sky predators like Swellow, Fearow, and Murkrow frequently chase Cast
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Castform relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Castform's sole Ability is Forecast (Unique), which dynamically changes both its form and elemental typing to Fire (Sunny), Water (Rainy), or Ice (Snowy/Hail) to match the active battlefield weather.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Weather Ball** *(Rare)* — Originally Castform's signature move, it doubles to 100 base power and changes type to Fire, Water, Ice, or Rock to match the current weather.
+- **Hurricane** *(Uncommon)* — Unleashes a fierce Flying-type tempest that never misses in rain and may confuse the foe.
+- **Hydro Pump** *(Uncommon)* — Blasts the target with a torrent of water that gains STAB and a weather boost in Castform's Rainy Form.

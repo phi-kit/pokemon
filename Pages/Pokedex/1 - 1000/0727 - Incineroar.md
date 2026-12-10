@@ -33,3 +33,14 @@ Incineroar clashes violently with dominant apex fighters like Pangoro, Bewear, a
 - **Immunities (0×):** Psychic
 
 As a dual **Fire / Dark**-type Pokémon, Incineroar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Incineroar has Blaze as its standard Ability and the Uncommon Hidden Ability Intimidate, which has made it a premier competitive disruptor. Lowering both opponents' Attack on entry pairs naturally with its bulky frame and pivoting moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Darkest Lariat** *(Rare)* — Incineroar's signature Dark-type physical spinning strike that ignores the target's Defense and evasion stat changes.
+- **Throat Chop** *(Uncommon)* — A Dark-type physical strike aimed at the foe's throat, preventing the target from using sound-based moves for two turns.

@@ -39,3 +39,15 @@ Golem fiercely contests volcanic craters and canyon passes with Tyranitar, Rhydo
 - **Immunities (0×):** Electric
 
 As a dual **Rock / Ground**-type Pokémon, Golem exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Golem features Rock Head (Rare), Sturdy (Uncommon), and Sand Veil (Uncommon). Alolan Golem gains the Unique Hidden Ability Galvanize, which turns Normal-type moves into Electric-type moves with a 20% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Explosion** *(Rare)* — A devastating 250-power blast that becomes an Electric-type nuke when wielded by Galvanize Alolan Golem.
+- **Steamroller** *(Rare)* — Crushes the opponent with its rolling body for 65 base Bug damage with a 30% flinch chance, dealing double damage to Minimize users.
+- **Double-Edge** *(Uncommon)* — Rams the foe for 120 base Normal damage with zero recoil when paired with Rock Head.

@@ -33,3 +33,14 @@ Trumbeak relentlessly pursues sweet-scented prey like Bounsweet and Fomantis, tr
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Trumbeak exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Trumbeak maintains Keen Eye, the Uncommon Ability Skill Link, and the Hidden Ability Pickup. Skill Link turns its multi-hit attacks like Fury Attack, Bullet Seed, and Rock Blast into reliable high-damage strikes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rock Blast** *(Uncommon)* — A multi-strike Rock-type attack that breaks through Focus Sashes and Sturdy when maximized by Skill Link.
+- **Pluck** *(Uncommon)* — A Flying-type physical move that pecks the target and steals and consumes any Berry it is holding.

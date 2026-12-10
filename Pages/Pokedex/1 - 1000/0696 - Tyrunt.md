@@ -33,3 +33,15 @@ Tyrunt instinctively stalks gentle cold-weather grazers like Amaura and Snover w
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Dragon**-type Pokémon, Tyrunt exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Electric**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Ground**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tyrunt's standard ability is the Rare Strong Jaw, introduced in Generation 6 to boost the power of all biting moves (such as Crunch and the elemental fangs) by 50%. Its Hidden Ability is Sturdy, ensuring it survives any full-HP hit with at least 1 HP remaining.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — Unleashes a cataclysmic 150-base-power Rock-type headbutt that inflicts half of the damage dealt as recoil.
+- **Crunch** *(Uncommon)* — Chomps down with sharp fangs for Strong Jaw-boosted Dark-type damage and a 20% chance to lower the target's Defense.
+- **Dragon Claw** *(Uncommon)* — Slashes the opponent with sharp claws for reliable 80-base-power physical Dragon-type STAB damage.

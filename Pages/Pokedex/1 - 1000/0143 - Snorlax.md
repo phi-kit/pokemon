@@ -35,3 +35,15 @@ Snorlax's gargantuan appetite brings it into frequent, roaring conflicts with te
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Snorlax relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Snorlax has Immunity (Uncommon, preventing poison) and Thick Fat (Uncommon, halving Fire and Ice damage). Its Hidden Ability is Gluttony (Uncommon), causing it to eat 50%-healing pinch Berries early at half HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Halves Snorlax's immense HP to immediately max Attack to +6, triggering Gluttony pinch Berries to heal right back up.
+- **Pulverizing Pancake** *(Unique)* — Snorlax's exclusive 210-power Normal Z-Move upgraded from Giga Impact, crashing down on the foe with earth-shattering force.
+- **Curse** *(Uncommon)* — Raises Attack and Defense by one stage while lowering Speed, powering the iconic 'Curselax' strategy.

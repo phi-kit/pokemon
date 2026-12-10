@@ -36,3 +36,15 @@ Lilligant must guard its prized blossom from jealous or destructive woodland thr
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Lilligant exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lilligant retains Chlorophyll, the Uncommon Own Tempo, and the Hidden Ability Leaf Guard. Own Tempo completely negates the self-confusion side effect of Petal Dance, while Chlorophyll pairs with sun setters for blazing fast sleep and sweeping.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — One of the strongest setup moves in Pokémon, boosting Lilligant's Special Attack, Special Defense, and Speed all at once.
+- **Petal Dance** *(Uncommon)* — A 120-power Grass-type special barrage lasting two to three turns whose confusion drawback is completely prevented by Own Tempo.
+- **After You** *(Uncommon)* — Allows a slower ally such as Torkoal to act immediately after Chlorophyll-boosted Lilligant in doubles.

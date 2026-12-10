@@ -31,3 +31,14 @@ Rowdy Poochyena and Meowth frequently chase Skitty out of shared berry thickets,
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Skitty relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skitty has Cute Charm (Uncommon), which can infatuate contact attackers of the opposite gender, or Normalize (Unique to its line), which turns every move it uses into a Normal-type attack with a 20% power boost. Its Hidden Ability, Wonder Skin (Rare), drops the accuracy of incoming status moves to 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Assist** *(Rare)* — Randomly selects and executes a move known by one of the user's benched party members.
+- **Copycat** *(Uncommon)* — Mimics and immediately uses the very last move executed by any Pokémon on the field.

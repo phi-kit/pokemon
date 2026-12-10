@@ -34,3 +34,14 @@ Nihilego latches parasitically onto powerful hosts, drawing fierce retaliation f
 - **Quad Resistances (0.25×):** Poison
 
 As a dual **Rock / Poison**-type Pokémon, Nihilego exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Poison** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nihilego possesses the Rare Ability Beast Boost, shared exclusively by the Ultra Beasts. Whenever Nihilego knocks out another Pokémon, Beast Boost raises its highest non-HP stat by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Gem** *(Uncommon)* — A reliable Rock-type special attack that fires crystalline rays of light.
+- **Acid Spray** *(Uncommon)* — A Poison-type special attack that harshly lowers the target's Special Defense by two stages.

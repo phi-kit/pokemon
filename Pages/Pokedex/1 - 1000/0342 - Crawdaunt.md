@@ -33,3 +33,15 @@ Territorial Swampert, Whiscash, and Gyarados meet Crawdaunt's reckless pincer-wa
 - **Immunities (0×):** Psychic
 
 As a dual **Water / Dark**-type Pokémon, Crawdaunt exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Crawdaunt has Hyper Cutter and Shell Armor (Uncommon) normally, while its Hidden Ability, Adaptability (Rare), elevates its Water- and Dark-type STAB multiplier from 1.5x to 2.0x—making it one of the hardest-hitting wallbreakers in the game.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crabhammer** *(Rare)* — Hammers the target with a heavy claw for 100-power Water-type damage and a high critical-hit rate, devastating foes under Adaptability.
+- **Aqua Jet** *(Uncommon)* — A +1 priority Water-type strike that lets slow Crawdaunt pick off weakened faster foes.
+- **Knock Off** *(Uncommon)* — Slaps away the target's held item while dealing 50% bonus Dark-type damage—supercharged by Adaptability.

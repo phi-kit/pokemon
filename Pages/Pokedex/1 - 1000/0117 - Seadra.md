@@ -32,3 +32,14 @@ Seadra fiercely defends its coral crevices against aggressive oceanic hunters li
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Seadra exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Seadra possesses Poison Point (Uncommon, 30% poison on contact), the Rare Sniper (amplifying critical hits to 2.25x damage), and the Hidden Ability Damp (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Focus Energy** *(Uncommon)* — Raises critical-hit ratio by two stages, setting up guaranteed critical hits with Scope Lens and Sniper.
+- **Hydro Pump** *(Uncommon)* — Unleashes a 110-power blast of pressurized water that becomes devastating on a Sniper critical hit.

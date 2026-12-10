@@ -32,3 +32,14 @@ Munna flees from malevolent nightmare-bringers like Darkrai and soul-draining Li
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Munna exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Munna has the Rare ability Forewarn, which reveals the opponent's strongest move upon entering battle, alongside Synchronize. Its Uncommon Hidden Ability, Telepathy, protects it from damage dealt by allied Pokémon's spread moves in doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stored Power** *(Uncommon)* — A Psychic-type special attack that starts weak but gains 20 base power for every positive stat stage boost on the user.
+- **Dream Eater** *(Uncommon)* — Consumes the dreams of a sleeping opponent to deal 100-power Psychic damage while restoring half the damage dealt as HP.

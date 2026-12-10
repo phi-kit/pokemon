@@ -33,3 +33,14 @@ Its rich floral aroma inevitably draws aggressive insectivores and herbivores su
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Ivysaur exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ivysaur retains the Uncommon starter Ability Overgrow, amplifying Grass-type attacks by 50% in a pinch. Its Hidden Ability, Chlorophyll, is an Uncommon weather trait that doubles its Speed whenever harsh sunlight is active.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Swings sturdy vines with tremendous force for 120 base power, hitting physical targets hard at the cost of 85% accuracy.
+- **Petal Dance** *(Uncommon)* — Unleashes a continuous storm of petals for two to three turns at 120 base power, leaving the user confused once the rampage ends.

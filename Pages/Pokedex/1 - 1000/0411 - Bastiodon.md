@@ -35,3 +35,14 @@ Rampardos is Bastiodon's most relentless adversary, slamming into its fortified 
 - **Immunities (0×):** Poison
 
 As a dual **Rock / Steel**-type Pokémon, Bastiodon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bastiodon possesses Sturdy as its standard Ability, preventing one-hit knockouts from full HP and blocking OHKO attacks. Its Hidden Ability is Soundproof, an Uncommon defensive trait that renders it immune to sound-based attacks like Hyper Voice and Boomburst.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metal Burst** *(Rare)* — Channels incoming damage from either physical or special hits back at the attacker for 1.5 times the damage received.
+- **Heavy Slam** *(Uncommon)* — Slams the target with its massive armored frame, dealing up to 120 Steel-type power depending on how much heavier Bastiodon is.

@@ -36,3 +36,15 @@ Inteleon fiercely wards off ravenous coastal competitors like Barraskewda and Cr
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Inteleon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Inteleon carries Torrent as its standard Ability, while its Hidden Ability, Sniper (Uncommon), boosts critical-hit damage by 50%. Paired with its high Speed and critical-hit-focused movepool, Sniper turns Inteleon into a lethal precision attacker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Snipe Shot** *(Unique)* — Inteleon's signature 80-power Water-type special attack with a heightened critical-hit ratio that ignores redirection effects like Follow Me, Rage Powder, and Storm Drain.
+- **Soak** *(Rare)* — Drenches the target in water to change its typing to pure Water, stripping away resistances or STAB bonuses.
+- **Hydro Pump** *(Uncommon)* — A high-pressure 110-power Water-type blast that trades perfect accuracy for overwhelming special damage.

@@ -35,3 +35,15 @@ Brazen Purugly frequently attempt to bully Lopunny out of its carefully groomed 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Lopunny relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lopunny's standard Abilities are Cute Charm, which can infatuate contact attackers of the opposite gender, and Klutz, a Rare Ability that disables its own held item so it can safely pass detrimental items with Switcheroo. Its Hidden Ability is Limber, an Uncommon Ability granting immunity to paralysis (while Mega Lopunny gains Scrappy).
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Rare)* — Leaps into a 130-power Fighting-type knee strike that costs half the user's max HP in crash damage if it misses.
+- **Healing Wish** *(Rare)* — Sacrifices Lopunny to completely heal the HP and cure any status condition of its replacement teammate.
+- **Switcheroo** *(Uncommon)* — Swaps held items with the target faster than the eye can follow—famously used with Klutz to hand foes crippling items.

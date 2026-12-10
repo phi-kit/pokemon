@@ -37,3 +37,15 @@ Blight-bringing forces like Eternatus and Yveltal stand in direct opposition to 
 - **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
 
 As a dual **Psychic / Grass**-type Pokémon, Calyrex exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Base Calyrex has Unnerve (Uncommon), blocking opponent Berries, while its Ice Rider and Shadow Rider forms gain As One (Unique), which simultaneously combines Unnerve with either Chilling Neigh (Attack boost on KO) or Grim Neigh (Special Attack boost on KO).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Glacial Lance** *(Unique)* — Ice Rider Calyrex's signature 120-power (130 in Gen 8) Ice-type physical spread move with 100% accuracy that hits both opposing foes.
+- **Astral Barrage** *(Unique)* — Shadow Rider Calyrex's signature 120-power Ghost-type special spread move with 100% accuracy that strikes all adjacent opponents.
+- **Trick Room** *(Uncommon)* — Reverses turn order for five turns, letting Ice Rider Calyrex sweep unimpeded.

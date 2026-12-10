@@ -34,3 +34,14 @@ Sandygast preys cunningly on curious beachgoers like Pikachu, Yungoos, and Wimpo
 - **Immunities (0×):** Normal, Electric, Fighting
 
 As a dual **Ghost / Ground**-type Pokémon, Sandygast exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sandygast has the Rare line-exclusive Ability Water Compaction and the Hidden Ability Sand Veil. Water Compaction sharply raises Sandygast's Defense by two stages whenever it is hit by a Water-type move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shore Up** *(Rare)* — A Ground-type recovery move exclusive to the Sandygast line that restores 50% of max HP, increasing to two-thirds during a sandstorm.
+- **Earth Power** *(Uncommon)* — A Ground-type special attack that erupts the ground beneath the foe with a 10% chance to lower Special Defense.

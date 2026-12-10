@@ -32,3 +32,15 @@ Conkeldurr's immense strength draws constant territorial challenges from Gigalit
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Conkeldurr exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Conkeldurr retains Guts, the Uncommon Sheer Force, and the Uncommon Hidden Ability Iron Fist, all three of which amplify its colossal 140 base Attack. Guts with a Flame Orb turns it into an unstoppable wallbreaker immune to burn's Attack penalty.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drain Punch** *(Uncommon)* — Conkeldurr's signature sustain attack, slamming foes for massive Fighting damage while recovering half the damage dealt.
+- **Mach Punch** *(Uncommon)* — A priority Fighting-type punch that compensates for Conkeldurr's low Speed, boosted by Iron Fist or Guts.
+- **Hammer Arm** *(Uncommon)* — Swings its concrete pillars down for 100-power Fighting damage at the cost of lowering its own Speed.

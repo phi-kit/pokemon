@@ -32,3 +32,14 @@ Sharp-beaked insectivores like Rookidee, Fletchling, and Taillow relentlessly hu
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Blipbug exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Blipbug has Swarm, boosting Bug-type moves at low HP, and Compound Eyes (Uncommon), which raises move accuracy by 30%. Its Hidden Ability, Telepathy (Uncommon), shields it from damage dealt by allies' multi-target moves in Double Battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Struggle Bug** *(Uncommon)* — A Bug-type special attack that hits all adjacent foes and guarantees a one-stage Special Attack drop.
+- **Sticky Web** *(Rare)* — A Bug-type entry hazard learned via Egg Move that lowers the Speed of opposing grounded Pokémon by one stage upon switching in.

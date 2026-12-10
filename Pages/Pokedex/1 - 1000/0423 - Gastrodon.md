@@ -37,3 +37,15 @@ Aggressive pincer-bearing predators like Kingler and Crawdaunt frequently nip at
 - **Immunities (0×):** Electric
 
 As a dual **Water / Ground**-type Pokémon, Gastrodon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gastrodon's standard Abilities are Sticky Hold, an Uncommon trait protecting its held item from theft or Knock Off, and Storm Drain, an Uncommon trait that draws in all Water-type attacks to grant immunity and +1 Special Attack. Its Hidden Ability is Sand Force, an Uncommon Ability that boosts Ground, Rock, and Steel moves by 30% in sandstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Unleashes a 90-power wave of murky water across all opponents with a 30% chance to lower their accuracy.
+- **Recover** *(Uncommon)* — Instantly heals half of Gastrodon's maximum HP, giving it reliable staying power as a bulky tank.
+- **Clear Smog** *(Rare)* — Fires a clump of special mud that never misses and resets all of the target's stat changes back to normal.

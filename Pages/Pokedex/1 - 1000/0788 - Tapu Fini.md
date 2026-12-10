@@ -33,3 +33,14 @@ Tapu Fini summons crushing tidal fog to repel extradimensional threats like Nihi
 - **Immunities (0×):** Dragon
 
 As a dual **Water / Fairy**-type Pokémon, Tapu Fini exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Poison** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tapu Fini has the Unique Ability Misty Surge and the Hidden Ability Telepathy. Misty Surge summons Misty Terrain upon entering battle, halving Dragon-type damage against grounded Pokémon and shielding them from all non-volatile status conditions.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nature's Madness** *(Rare)* — A Fairy-type special attack shared only by the four Tapu guardians that halves the target's current HP.
+- **Muddy Water** *(Uncommon)* — A Water-type spread special attack that hits all opposing Pokémon with a 30% chance to lower their accuracy.

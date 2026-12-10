@@ -34,3 +34,15 @@ When Mantine leaps gracefully above the waves, opportunistic Kilowattrel and Zap
 - **Immunities (0×):** Ground
 
 As a dual **Water / Flying**-type Pokémon, Mantine exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mantine pairs Swift Swim (doubling Speed in rain) with the Uncommon Ability Water Absorb, healing 25% HP when hit by Water moves. Its Uncommon Hidden Ability, Water Veil, prevents it from ever being burned.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wide Guard** *(Uncommon)* — Protects the user and all allies from multi-target spread moves like Earthquake and Rock Slide for the turn.
+- **Tailwind** *(Uncommon)* — Creates a rushing slipstream that doubles its team's Speed for four turns.
+- **Mirror Coat** *(Rare)* — Leverages Mantine's massive Special Defense to bounce back special attacks for double damage.

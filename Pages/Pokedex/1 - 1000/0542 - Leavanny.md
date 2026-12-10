@@ -34,3 +34,15 @@ Leavanny fiercely defends its woodland nursery against predatory rivals like Sco
 - **Quad Resistances (0.25×):** Grass, Ground
 
 As a dual **Bug / Grass**-type Pokémon, Leavanny exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Leavanny carries Swarm, Chlorophyll, and the Uncommon Hidden Ability Overcoat. Under harsh sunlight, Chlorophyll makes Leavanny a blistering physical attacker, while Overcoat grants clean immunity to powder moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Blade** *(Uncommon)* — Slashes the opponent with razor-sharp arm leaves for 90-power physical Grass damage and a high critical-hit ratio.
+- **Sticky Web** *(Rare)* — Spins an adhesive silk hazard across the opposing side to reduce the Speed of switching-in foes.
+- **Fell Stinger** *(Rare)* — A Bug-type sting that drastically raises the user's Attack by three stages if it knocks out the target.

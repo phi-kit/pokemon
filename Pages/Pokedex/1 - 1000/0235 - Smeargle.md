@@ -31,3 +31,13 @@ Smeargle's habit of splashing bright tail-fluid onto boulders and tree trunks fr
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Smeargle relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Smeargle has Own Tempo, the Rare Ability Technician (boosting moves of 60 power or less by 50%), and the Rare Hidden Ability Moody, which randomly boosts one stat by two stages and drops another by one each turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sketch** *(Unique)* — Smeargle's iconic signature move permanently copies almost any move used on the battlefield, allowing Smeargle to build any imaginable moveset in existence.

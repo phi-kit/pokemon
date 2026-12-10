@@ -32,3 +32,13 @@ Sharp-beaked Noctowl and Murkrow rummage through the nocturnal leaf litter, stri
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Cascoon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cascoon's sole Ability is Shed Skin (Uncommon), providing a 30% chance each turn to shed away status conditions while it endures hits inside its hardened silk shell.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Harden** *(Uncommon)* — Reinforces its outer cocoon to increase its Defense by one stage, allowing it to weather attacks until evolution.

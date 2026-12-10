@@ -33,3 +33,14 @@ Fearow fiercely contests the skies with Pidgeot, Braviary, and Talonflame, engag
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Fearow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fearow has Keen Eye as its standard Ability and the Rare Sniper as its Hidden Ability, turning critical hits into devastating 2.25x strikes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drill Peck** *(Rare)* — Strikes with a rapidly spinning beak for a reliable 80 base physical Flying damage.
+- **Drill Run** *(Uncommon)* — Charges while rotating like a drill for 80 base Ground damage and a heightened critical-hit ratio that pairs well with Sniper.

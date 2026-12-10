@@ -32,3 +32,15 @@ Swift, blade-armed predators like Kabutops and Sharpedo tear through Cradily's c
 - **Resistances (0.5×):** Normal, Electric
 
 As a dual **Rock / Grass**-type Pokémon, Cradily exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Electric**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Bug**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cradily has Suction Cups (Uncommon) to block forced switching and Hidden Ability Storm Drain (Rare), which turns its Water-type vulnerability into an immunity that raises Special Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Recover** *(Uncommon)* — Immediately restores 50% of Cradily's maximum HP, sustaining its formidable special bulk.
+- **Power Whip** *(Uncommon)* — Violently lashes the foe with heavy vines for 120-power Grass-type physical damage.
+- **Stockpile** *(Uncommon)* — Stores up to three charges that raise Defense and Special Defense, synergizing with Suction Cups.

@@ -34,3 +34,15 @@ Skeledirge confronts aggressive predators such as Krookodile and Tyranitar when 
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Fire / Ghost**-type Pokémon, Skeledirge exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skeledirge carries Blaze as its standard Ability and Unaware (Rare) as its Hidden Ability. Unaware pairs exceptionally well with its high bulk, allowing it to wall setup sweepers by ignoring their accumulated stat boosts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Torch Song** *(Unique)* — Skeledirge's signature sound-based Fire-type move scorches the target with scorching flames while raising its own Special Attack by one stage.
+- **Hex** *(Uncommon)* — A relentless Ghost-type attack whose base power doubles from 65 to 130 if the target is afflicted with a status condition.
+- **Slack Off** *(Uncommon)* — Restores up to half of Skeledirge's maximum HP, giving it dependable longevity as a defensive wall.

@@ -31,3 +31,14 @@ Because Komala appears perpetually asleep, opportunistic predators like Toucanno
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Komala relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Komala possesses the Unique Ability Comatose, exclusive to itself. Komala is permanently treated as asleep—making it immune to all other status conditions like burn, paralysis, and poison—yet it can still attack freely every turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sleep Talk** *(Uncommon)* — A Normal-type move that always functions for Komala due to Comatose, randomly executing one of its other known moves.
+- **Wood Hammer** *(Uncommon)* — A heavy Grass-type physical slam that deals substantial recoil damage to the user.

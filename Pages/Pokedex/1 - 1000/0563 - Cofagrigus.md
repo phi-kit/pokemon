@@ -33,3 +33,15 @@ Cofagrigus mercilessly traps greedy intruders and gem-hunters like Sableye, Kroo
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Cofagrigus exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cofagrigus carries the Rare signature ability Mummy, spreading itself onto any Pokémon that lands a contact move and erasing their original ability. Because Cofagrigus has a massive 145 base Defense, physical attackers struggle to break it without losing their own abilities.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Guard Split** *(Rare)* — Averages the user's Defense and Special Defense stats with those of the target, crippling bulky foes or evening out defenses.
+- **Body Press** *(Uncommon)* — Weaponizes Cofagrigus's towering 145 Defense stat as a physical Fighting-type attack, further amplified by Iron Defense.
+- **Destiny Bond** *(Uncommon)* — Takes down the opposing Pokémon alongside Cofagrigus if it falls to an attack on the same turn.

@@ -32,3 +32,15 @@ Riverine marauders like Crawdaunt and Golduck disrupt Solrock's sun-baked sanctu
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying, Psychic
 
 As a dual **Rock / Psychic**-type Pokémon, Solrock exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Psychic**. On the downside, it must stay cautious against **Water**, **Grass**, **Ground**, **Bug**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Solrock's sole Ability is Levitate (Uncommon), neutralizing its Ground-type weakness and protecting it from Spikes, Toxic Spikes, and Sticky Web.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — Cloaks itself in intense solar fire for 120-power Fire-type physical damage with recoil and a 10% burn chance.
+- **Cosmic Power** *(Uncommon)* — Fortifies both Defense and Special Defense by one stage using celestial energy.
+- **Morning Sun** *(Uncommon)* — Restores 50% of its max HP normally, or two-thirds in harsh sunlight.

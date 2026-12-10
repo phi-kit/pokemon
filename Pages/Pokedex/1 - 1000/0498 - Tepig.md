@@ -32,3 +32,14 @@ Cunning thieves like Purrloin and Scraggy routinely try to snatch freshly roaste
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Tepig exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tepig's standard ability is Blaze, amplifying Fire-type attacks in a pinch. Its Uncommon Hidden Ability, Thick Fat, halves incoming damage from both Fire- and Ice-type attacks, bolstering its early-game durability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heat Crash** *(Uncommon)* — Slams into the target with a blazing body, dealing greater physical Fire-type damage the heavier the user is compared to the foe.
+- **Flame Charge** *(Uncommon)* — Cloaks the user in fire to strike the target while raising the user's Speed by one stage.

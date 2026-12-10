@@ -33,3 +33,14 @@ Wood-pecking and insectivorous birds like Fearow, Pidgeotto, and Toucannon frequ
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Kakuna exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kakuna's only Ability is Shed Skin, an Uncommon trait providing a 30% chance at the end of every turn to shed away any major status condition.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Iron Defense** *(Uncommon)* — Reinforces its outer shell to sharply boost Defense by two stages while awaiting evolution.
+- **Electroweb** *(Uncommon)* — Shoots an electrified net that damages foes and slows them down by one stage.

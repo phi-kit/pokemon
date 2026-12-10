@@ -38,3 +38,15 @@ Tyranitar and Duraludon are bitter mountain rivals, engaging in earth-shaking cl
 - **Immunities (0×):** Psychic
 
 As a dual **Rock / Dark**-type Pokémon, Tyranitar exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Water**, **Grass**, **Ground**, **Bug**, **Steel**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tyranitar is renowned for its Rare signature-origin Ability Sand Stream, which automatically summons a five-turn sandstorm upon entering battle—simultaneously granting Rock-types like itself a 50% Special Defense boost. Its Uncommon Hidden Ability is Unnerve.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Knock Off** *(Uncommon)* — Slaps away the target's held item while dealing 50% extra Dark-type damage if an item was removed.
+- **Dragon Dance** *(Uncommon)* — Raises Tyranitar's Attack and Speed by one stage each, turning it into a terrifying sweeper.
+- **Pursuit** *(Uncommon)* — Historically Tyranitar's signature trapping tool, doubling in power to strike foes attempting to switch out.

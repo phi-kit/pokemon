@@ -33,3 +33,15 @@ Umbreon fiercely defends its dark hunting grounds from encroaching Houndoom, Mig
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Umbreon exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Umbreon has Synchronize as its standard Ability, punishing foes that try to wear it down with status. Its Uncommon Hidden Ability, Inner Focus, grants immunity to flinching and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Foul Play** *(Uncommon)* — Turns the opponent's own strength against it by calculating damage using the target's Attack stat instead of Umbreon's.
+- **Moonlight** *(Uncommon)* — Bathes in lunar light to restore 50% of its maximum HP, scaling up to two-thirds in harsh sunlight.
+- **Mean Look** *(Uncommon)* — Fixes the target with a dark, inescapable glare that prevents it from fleeing or switching out.

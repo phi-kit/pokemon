@@ -32,3 +32,14 @@ Because its bright blinking warns of danger, sharp-eyed hunters like Wattrel, Wi
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Tadbulb exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tadbulb has Own Tempo (Uncommon), blocking confusion and Intimidate, and Static for contact paralysis. Its Hidden Ability, Damp, prevents self-destructing moves like Explosion from succeeding.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parabolic Charge** *(Rare)* — Discharges electricity against every adjacent Pokémon and heals Tadbulb for half of the total damage dealt.
+- **Charge** *(Uncommon)* — Boosts Special Defense by one stage and doubles the power of the next Electric-type move Tadbulb uses.

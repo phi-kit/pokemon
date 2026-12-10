@@ -33,3 +33,15 @@ Venomoth is relentlessly pursued through the night sky by Noctowl, Golbat, and H
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Venomoth exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Venomoth possesses Shield Dust (Uncommon, blocking secondary attack effects) and the Rare Tinted Lens, which doubles damage against resisted types so Bug moves hit nearly everything neutrally. Its Hidden Ability is Wonder Skin, a Rare defensive trait that cuts the accuracy of incoming status moves to 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — Raises Special Attack, Special Defense, and Speed by one stage each in a single turn.
+- **Baton Pass** *(Rare)* — Switches out to a teammate while passing along all accumulated stat boosts, such as those from Quiver Dance.
+- **Bug Buzz** *(Uncommon)* — Emits a 90-power sound wave that pierces Substitute and has a 10% chance to drop Special Defense.

@@ -33,3 +33,15 @@ Although gentle by nature, Cyclizar sprints away from or whips its tail at relen
 - **Immunities (0×):** Ghost
 
 As a dual **Dragon / Normal**-type Pokémon, Cyclizar exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cyclizar has Shed Skin (Uncommon) for passive status curing, and the prized Hidden Ability Regenerator (Rare), which restores one-third of its maximum HP whenever it switches out. Regenerator pairs seamlessly with its pivoting moves to sustain its health all match.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shed Tail** *(Rare)* — Sacrifices half of Cyclizar's max HP to create a Substitute and immediately switches out, passing that protective Substitute to an incoming ally.
+- **Rapid Spin** *(Uncommon)* — Clears entry hazards from its side of the field while dealing Normal-type damage and boosting Speed.
+- **U-turn** *(Uncommon)* — Strikes the target and pivots out to a teammate, activating Regenerator healing.

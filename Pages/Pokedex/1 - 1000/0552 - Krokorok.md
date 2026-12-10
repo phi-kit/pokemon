@@ -33,3 +33,14 @@ Krokorok regularly battles territorial rivals such as Crustle, Scrafty, and Darm
 - **Immunities (0×):** Electric, Psychic
 
 As a dual **Ground / Dark**-type Pokémon, Krokorok exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Psychic** and 0.5× resistance against **Poison**, **Rock**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Krokorok keeps Intimidate, the Uncommon Moxie, and the Rare Hidden Ability Anger Point. Moxie allows it to snowball through teams once weakened foes are within KO range.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Foul Play** *(Uncommon)* — Turns the target's physical strength against itself with a deceptive Dark-type attack.
+- **Power Trip** *(Rare)* — Scales rapidly in physical Dark-type power with each Moxie or Hone Claws stat boost.

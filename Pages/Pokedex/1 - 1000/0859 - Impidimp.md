@@ -34,3 +34,14 @@ Radiant, empathetic fairies like Sylveon and Togetic fiercely drive Impidimp awa
 - **Immunities (0×):** Psychic, Dragon
 
 As a dual **Dark / Fairy**-type Pokémon, Impidimp exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Psychic**, **Ghost**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Psychic** and **Dragon**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Ghost**. On the downside, it must stay cautious against **Poison**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Impidimp's premier standard Ability is Prankster (Uncommon), giving +1 priority to all status moves (though Dark-types are immune). It also has Frisk (Uncommon) to scout held items, and Pickpocket (Uncommon) as its Hidden Ability to steal items on contact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fake Out** *(Uncommon)* — A high-priority Normal-type slap usable only on the first turn in battle that guarantees a flinch.
+- **Flatter** *(Rare)* — Confuses the target while raising its Special Attack by one stage, gaining priority via Prankster.

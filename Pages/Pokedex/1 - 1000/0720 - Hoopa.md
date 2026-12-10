@@ -37,3 +37,15 @@ Cosmic guardians of space, time, and order—including Dialga, Palkia, Giratina,
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Psychic / Ghost**-type Pokémon, Hoopa exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Psychic**. Its primary defensive hazard is a glaring 4× weakness to **Ghost** and **Dark** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hoopa possesses the Rare Magician as its sole ability in both Confined and Unbound forms. Magician steals the target's held item whenever Hoopa lands a damaging attack while not holding an item of its own.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hyperspace Hole** *(Unique)* — Hoopa's signature 80-base-power special Psychic-type attack that uses a dimensional warp to strike through Protect, Detect, and other protective barriers without missing.
+- **Hyperspace Fury** *(Unique)* — Hoopa Unbound's signature 100-base-power physical Dark-type assault that never misses and breaks through Protect and Substitutes at the cost of lowering Hoopa's Defense by one stage.
+- **Trick Room** *(Uncommon)* — Creates a five-turn spatial anomaly reversing turn order so slower Pokémon move first.

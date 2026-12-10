@@ -33,3 +33,14 @@ Dolliv turns fiercely defensive when greedy scavengers like Greedent, Murkrow, a
 - **Immunities (0×):** Ghost
 
 As a dual **Grass / Normal**-type Pokémon, Dolliv exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dolliv retains Early Bird as its standard Ability and Harvest (Rare) as its Hidden Ability. Harvest enables sustained Berry recovery strategies, especially on sun teams.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Terrain Pulse** *(Rare)* — Unleashes a special pulse that adapts its type and doubles its power under active terrain effects.
+- **Energy Ball** *(Uncommon)* — Draws power from nature and fires it at the target for solid Grass-type damage with a 10% chance to lower Special Defense.

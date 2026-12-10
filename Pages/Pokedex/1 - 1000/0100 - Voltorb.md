@@ -36,3 +36,14 @@ Startled easily into violent discharges, Voltorb is targeted by ground-insulated
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Voltorb exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Voltorb has Soundproof (Uncommon, granting total immunity to sound-based moves like Hyper Voice and Perish Song) and Static (Uncommon, 30% paralysis on contact). Its Hidden Ability is Aftermath, a Rare trait that deals 25% of the attacker's max HP if knocked out by a contact move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Explosion** *(Rare)* — Detonates for 250 base Normal damage against all adjacent Pokémon while fainting the user.
+- **Mirror Coat** *(Rare)* — Reflects special damage back at the attacker for double the damage taken.

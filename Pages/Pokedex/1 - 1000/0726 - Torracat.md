@@ -32,3 +32,14 @@ Torracat fiercely defends its hunting turf from rival ambush predators such as P
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Torracat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Torracat keeps Blaze as its standard Ability and Intimidate as its Uncommon Hidden Ability. Intimidate immediately weakens opposing physical attackers upon switch-in, complementing Torracat's aggressive Fire-type offense.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fire Fang** *(Uncommon)* — A fiery bite that deals solid Fire-type physical damage with small chances to burn or flinch the opponent.
+- **Flame Charge** *(Uncommon)* — A Fire-type physical rush that cloaks Torracat in flames and raises its Speed by one stage upon hitting.

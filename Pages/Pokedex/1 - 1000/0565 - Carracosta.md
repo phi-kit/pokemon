@@ -34,3 +34,14 @@ Carracosta crushes the shells of rivals and prey like Crustle, Cloyster, and Oma
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Water / Rock**-type Pokémon, Carracosta exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Carracosta retains the Uncommon Solid Rock, Sturdy, and the Uncommon Hidden Ability Swift Swim. Sturdy guarantees a free Shell Smash setup turn, while Solid Rock lets it survive super-effective hits to activate Weakness Policy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Transforms Carracosta into a terrifying mixed wallbreaker by raising Attack, Special Attack, and Speed by two stages each.
+- **Aqua Jet** *(Uncommon)* — A priority Water-type lunge that sweeps weakened opponents after a Shell Smash boost.

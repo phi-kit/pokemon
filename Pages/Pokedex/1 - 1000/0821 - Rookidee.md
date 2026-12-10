@@ -33,3 +33,14 @@ Fiercely brave for its size, Rookidee constantly picks midair squabbles with Pid
 - **Immunities (0×):** Ground
 
 As a pure **Flying**-type Pokémon, Rookidee exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rookidee can have Keen Eye, which prevents accuracy drops and ignores foe evasion boosts, or Unnerve (Uncommon), which prevents opposing Pokémon from eating Berries. Its Hidden Ability, Big Pecks (Uncommon), protects its Defense stat from being lowered.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Trip** *(Rare)* — A Dark-type physical attack whose base power increases by 20 for every positive stat stage boost Rookidee has accumulated.
+- **Hone Claws** *(Uncommon)* — Sharpens its talons to raise both Attack and Accuracy by one stage.

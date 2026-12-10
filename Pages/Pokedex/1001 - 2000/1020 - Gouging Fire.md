@@ -33,3 +33,15 @@ Gouging Fire charges headlong against futuristic adversaries like Iron Boulder, 
 - **Quad Resistances (0.25×):** Fire, Grass
 
 As a dual **Fire / Dragon**-type Pokémon, Gouging Fire exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Dragon**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Grass** and 0.5× resistance against **Electric**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Rock**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gouging Fire exclusively possesses Protosynthesis (Rare, shared among Ancient Paradox Pokémon). Under harsh sunlight or with Booster Energy, its formidable 121 Defense or 115 Attack receives a 30% boost, making it a bulky sun-team powerhouse.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Burning Bulwark** *(Unique)* — Gouging Fire's signature +4 priority protective move blocks incoming attacks for the turn and inflicts a burn on any opponent that makes direct contact.
+- **Flare Blitz** *(Uncommon)* — Unleashes a sun-boosted 120-power Fire-type STAB tackle with recoil damage.
+- **Dragon Dance** *(Uncommon)* — Raises both Attack and Speed by one stage each to turn Gouging Fire into a durable sweeper.

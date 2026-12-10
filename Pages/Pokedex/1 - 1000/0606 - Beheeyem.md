@@ -32,3 +32,15 @@ Beheeyem is feared across pastures and badlands for rewriting the memories of pr
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Beheeyem exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Beheeyem retains the Uncommon Telepathy, Synchronize, and the Rare Hidden Ability Analytic. Analytic amplifies its already strong 125 base Special Attack by 30% whenever it moves last or hits an opponent switching in.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Simple Beam** *(Rare)* — Replaces the target's ability with Simple, either neutralizing dangerous opposing abilities or supercharging an ally's setup in doubles.
+- **Psyshock** *(Uncommon)* — Hits Special Defense walls on their physical Defense, further amplified by Analytic's 30% boost.
+- **Trick Room** *(Uncommon)* — Inverts turn order for five turns so Beheeyem's low 40 Speed becomes a blazing offensive advantage.

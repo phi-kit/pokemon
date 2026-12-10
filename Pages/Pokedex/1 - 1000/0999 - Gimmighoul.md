@@ -37,3 +37,14 @@ Gimmighoul drains the vitality of unsuspecting wanderers and fiercely resents th
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Gimmighoul exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gimmighoul's Ability depends on its form: Chest Form has Rattled, raising Speed when hit by Bug, Dark, Ghost, or Intimidate, whereas Roaming Form has Run Away. Neither form possesses a Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shadow Ball** *(Uncommon)* — Hurls a shadowy blob for 80-power special Ghost-type STAB damage with a 20% chance to lower Special Defense.
+- **Nasty Plot** *(Uncommon)* — Schemes dark thoughts to sharply raise its Special Attack by two stages.

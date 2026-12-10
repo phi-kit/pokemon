@@ -33,3 +33,15 @@ Young Amaura is a prime target for ancient predators like Tyrunt and modern pack
 - **Resistances (0.5×):** Normal, Ice, Poison, Flying
 
 As a dual **Rock / Ice**-type Pokémon, Amaura exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Ground**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Fighting** and **Steel** attacks (4×) and must also watch out for **Water**, **Grass**, **Ground**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Amaura's standard ability is the Rare Refrigerate—introduced as its evolutionary line's signature ability—which converts Normal-type moves into Ice-type moves and boosts their power (by 30% in Gen 6, 20% in Gen 7+). Its Hidden Ability is the Rare Snow Warning, automatically summoning Hail or Snow upon entering battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — Introduced in Generation 6, this special Ice-type move rapidly cools the target with a 10% chance to freeze and uniquely deals super-effective damage to Water-type Pokémon.
+- **Nature Power** *(Uncommon)* — Channels the power of nature to execute a different move depending on the current terrain, such as Tri Attack on standard ground.
+- **Aurora Beam** *(Uncommon)* — Fires a shimmering rainbow-colored Ice-type beam with a 10% chance to lower the target's Attack.

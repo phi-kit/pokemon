@@ -36,3 +36,14 @@ Opportunistic shorebirds like Wingull and Pelipper try to scoop up Shellos from 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Shellos exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shellos can have Sticky Hold, an Uncommon Ability that prevents its held item from being stolen or knocked off, or Storm Drain, an Uncommon Ability that redirects Water-type moves to itself and boosts Special Attack by one stage. Its Hidden Ability is Sand Force, an Uncommon trait that powers up Ground-, Rock-, and Steel-type moves by 30% in a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Sprays muddy water at all opposing Pokémon for 90 Water-type damage with a 30% chance to lower their accuracy.
+- **Recover** *(Uncommon)* — Regenerates cells to immediately restore half of the user's maximum HP.

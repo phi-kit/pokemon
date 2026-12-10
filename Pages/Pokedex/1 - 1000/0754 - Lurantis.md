@@ -32,3 +32,14 @@ Lurantis uses its dazzling disguise to ambush careless insect and bird interlope
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Lurantis exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lurantis has Leaf Guard and the Rare Hidden Ability Contrary. Contrary flips stat drops into boosts, allowing Lurantis to snowball rapidly when using moves like Superpower or Leaf Storm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Solar Blade** *(Rare)* — Lurantis's signature-style two-turn Grass-type physical attack that absorbs sunlight on turn one and strikes on turn two, firing immediately in harsh sunlight.
+- **Petal Blizzard** *(Uncommon)* — A Grass-type physical tempest that damages all adjacent Pokémon on the field.

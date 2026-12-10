@@ -33,3 +33,15 @@ Yveltal is locked in an age-old cosmic counterbalance with Xerneas, whose surge 
 - **Immunities (0×):** Ground, Psychic
 
 As a dual **Dark / Flying**-type Pokémon, Yveltal exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Ground** and **Psychic** and 0.5× resistance against **Grass**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Yveltal wields the Unique Dark Aura, its signature ability. Dark Aura amplifies the power of all Dark-type moves used by any Pokémon on the field by 33%, greatly strengthening its Sucker Punch, Foul Play, and Dark Pulse.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Oblivion Wing** *(Unique)* — Yveltal's signature 80-base-power special Flying-type beam that absorbs the target's life force, restoring an extraordinary 75% of the damage dealt to Yveltal.
+- **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike amplified by Dark Aura that hits first whenever the opponent prepares an attacking move.
+- **Foul Play** *(Uncommon)* — Calculates Dark Aura-boosted Dark-type damage using the target's own Attack stat, punishing physical setup sweepers.

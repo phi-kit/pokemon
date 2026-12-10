@@ -35,3 +35,14 @@ Scraggy picks constant headbutting fights with Sandile, Timburr, and Herdier ove
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Fighting**-type Pokémon, Scraggy exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Rock** and **Ghost**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Fighting** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scraggy features Shed Skin (a 30% chance each turn to cure status conditions) and the Uncommon Moxie (raising Attack upon knocking out a foe). Its staple Hidden Ability, Intimidate, lowers opposing Attack on entry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Jump Kick** *(Uncommon)* — A devastating 130-power Fighting-type knee strike that causes the user to crash for half its max HP if it misses.
+- **Head Smash** *(Rare)* — A reckless 150-power Rock-type headbutt that deals heavy recoil damage to the user.

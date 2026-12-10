@@ -32,3 +32,14 @@ Pidgey and Taillow routinely peck at dangling Seedot, mistaking them for real nu
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Seedot exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Seedot has Chlorophyll (Uncommon), doubling its Speed in harsh sunlight, or Early Bird (Uncommon), which halves the number of turns it spends asleep. Its Hidden Ability, Pickpocket (Rare), steals the attacker's held item when struck by a contact move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nature Power** *(Uncommon)* — Transforms into an environment-dependent move based on the active terrain or battle location.
+- **Bide** *(Uncommon)* — Endures incoming attacks for two turns before retaliating with double the total damage received.

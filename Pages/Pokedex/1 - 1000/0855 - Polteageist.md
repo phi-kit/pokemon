@@ -37,3 +37,15 @@ Mischievous Impidimp and Thievul delight in tipping over Polteageist's prized te
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Polteageist exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Polteageist features Weak Armor (Uncommon) as its standard Ability, granting a massive +2 Speed burst upon taking physical damage. Its Hidden Ability, Cursed Body (Uncommon), has a 30% chance to disable an attacker's move for four turns.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Teatime** *(Unique)* — Polteageist's signature Normal-type status move that compels every Pokémon on the field to immediately consume its held Berry.
+- **Shell Smash** *(Rare)* — Shatters Polteageist's defenses to sharply raise its Attack, Special Attack, and Speed, setting up devastating sweeps.
+- **Stored Power** *(Uncommon)* — A Psychic-type special attack that gains +20 base power for every stat boost, reaching huge damage immediately after Shell Smash.

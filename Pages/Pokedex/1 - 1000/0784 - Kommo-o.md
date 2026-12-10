@@ -33,3 +33,14 @@ Kommo-o engages in earth-shaking territorial clashes with apex dragons and titan
 - **Resistances (0.5×):** Fire, Water, Electric, Grass, Bug, Rock, Dark
 
 As a dual **Dragon / Fighting**-type Pokémon, Kommo-o exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Bug**, **Rock**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Flying**, **Psychic**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kommo-o shares Bulletproof, Soundproof, and Overcoat with its pre-evolutions. Each immunity provides valuable matchup utility, allowing Kommo-o to ignore threats like Aura Sphere, Perish Song, or Spore while setting up.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Clanging Scales** *(Unique)* — Kommo-o's signature sound-based Dragon-type special attack that hits all opposing Pokémon for heavy damage at the cost of lowering Kommo-o's Defense by one stage.
+- **Clangorous Soul** *(Unique)* — A signature Dragon-type sound-based setup move that sacrifices one-third of Kommo-o's maximum HP to raise all five of its primary stats by one stage.

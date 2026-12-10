@@ -32,3 +32,14 @@ Toxapex ruthlessly stalks Corsola colonies, leaving trails of broken coral shard
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
 
 As a dual **Poison / Water**-type Pokémon, Toxapex exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Toxapex shares Limber, the Rare Ability Merciless (exclusive to its line), and the Uncommon Hidden Ability Regenerator. Regenerator makes Toxapex an extraordinary defensive pivot, while Merciless allows it to score guaranteed critical hits on poisoned opponents.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Baneful Bunker** *(Unique)* — Toxapex's signature Poison-type protective move that blocks incoming attacks for the turn and poisons any foe that makes direct physical contact.
+- **Venom Drench** *(Rare)* — A Poison-type status move that lowers the Attack, Special Attack, and Speed of all poisoned opposing Pokémon.

@@ -32,3 +32,14 @@ Whenever Finneon leaps gracefully above the waves, swooping Wingull and Pelipper
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Finneon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Finneon can have Swift Swim, doubling its Speed in rain, or Storm Drain, an Uncommon Ability that draws in Water-type moves to grant immunity and raise Special Attack by one stage. Its Hidden Ability is Water Veil, an Uncommon trait preventing burns.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Silver Wind** *(Uncommon)* — Stirs up powdery scales for 60 Bug-type damage with a 10% chance to raise all five of the user's primary stats by one stage.
+- **Tailwind** *(Uncommon)* — Whips up a turbulent breeze that doubles the Speed of the user's entire team for four turns.

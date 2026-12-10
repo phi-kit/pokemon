@@ -33,3 +33,15 @@ Ting-Lu splits the earth with catastrophic fissures, sparking fierce opposition 
 - **Immunities (0×):** Electric, Psychic
 
 As a dual **Dark / Ground**-type Pokémon, Ting-Lu exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Psychic** and 0.5× resistance against **Poison**, **Rock**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ting-Lu features the signature Ability Vessel of Ruin (Unique), reducing the Special Attack stat of all other Pokémon on the battlefield by 25%. Combined with its massive 155 base HP and 125 Defense, Vessel of Ruin makes Ting-Lu a premier defensive titan.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ruination** *(Rare)* — Shared exclusively by the Treasures of Ruin, this move guarantees halving the target's current HP regardless of its bulk.
+- **Fissure** *(Uncommon)* — Opens a chasm in the earth that instantly knocks out grounded targets if it lands.
+- **Whirlwind** *(Uncommon)* — Forces the target to switch out to a random party member, racking up entry hazard damage.

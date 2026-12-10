@@ -32,3 +32,15 @@ Throh is locked in an iconic, lifelong martial rivalry with Sawk, constantly cla
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Throh exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Throh features Guts and Inner Focus, along with the Rare Hidden Ability Mold Breaker, which ignores target abilities such as Sturdy or Unaware. Its massive HP and Guts boost make it a stubborn martial-arts tank.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Storm Throw** *(Rare)* — Throh's signature Fighting-type judo throw that always results in a critical hit, bypassing defensive boosts.
+- **Circle Throw** *(Rare)* — Hurls the opponent away with a low-priority Fighting-type throw that forces the target to switch out.
+- **Mat Block** *(Rare)* — Flips up a tatami mat on the user's first turn on the field to shield itself and its allies from damaging attacks.

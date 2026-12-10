@@ -32,3 +32,15 @@ Golisopod is Grapploct's famed natural rival, with the two armored and muscular 
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Grapploct exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grapploct has Limber to prevent paralysis as its standard Ability and Technician (Uncommon) as its Hidden Ability, increasing the power of moves with 60 or less base power by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Octolock** *(Unique)* — Grapploct's signature Fighting-type status move that traps the target in battle and lowers its Defense and Special Defense by one stage at the end of every turn.
+- **Topsy-Turvy** *(Rare)* — A Dark-type status move that completely inverts all of the target's stat stage changes, turning boosts into penalties.
+- **Circle Throw** *(Rare)* — Hurls the target out of battle with 60 base power—boosted to 90 by Technician—to disrupt setup sweepers.

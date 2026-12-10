@@ -36,3 +36,15 @@ Eternatus stands as Zamazenta's ultimate nemesis, pitting apocalyptic alien ener
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Zamazenta exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zamazenta possesses only one Ability, Dauntless Shield (Unique). Upon entering battle for the first time, Zamazenta automatically raises its Defense stat by one stage, fortifying its bulk and powering up Body Press.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Behemoth Bash** *(Unique)* — Zamazenta's signature 100-power Steel-type physical slam (transformed from Iron Head in Crowned Shield form) that deals double damage to Dynamaxed targets.
+- **Wide Guard** *(Rare)* — Protects Zamazenta and its allies from multi-target spread moves for the turn.
+- **Body Press** *(Uncommon)* — Harnesses Zamazenta's Dauntless Shield-boosted Defense stat to deliver crushing Fighting-type STAB damage.

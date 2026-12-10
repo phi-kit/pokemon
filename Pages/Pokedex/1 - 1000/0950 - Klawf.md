@@ -32,3 +32,14 @@ Klawf ambushes passing prey such as Sandile, Yungoos, and Lechonk from overhead 
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Klawf exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Klawf features the signature Ability Anger Shell (Unique), which triggers when an attack drops its HP below half, lowering Defense and Special Defense by one stage while raising Attack, Special Attack, and Speed by one stage. It also has Shell Armor and the Hidden Ability Regenerator (Rare), which restores one-third HP upon switching out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crabhammer** *(Rare)* — Hammers the target with a massive claw for 100-power Water-type damage and an increased critical-hit ratio.
+- **High Horsepower** *(Uncommon)* — Fiercely charges the target with its whole body for accurate 95-power Ground-type damage.

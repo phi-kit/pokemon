@@ -32,3 +32,15 @@ Territorial Graveler and Excadrill frequently collide with Nosepass while tunnel
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Nosepass exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nosepass has Sturdy, preventing one-hit knockouts from full HP, or Magnet Pull (Rare), which traps opposing Steel-type Pokémon in battle so they cannot switch out. Its Hidden Ability, Sand Force (Uncommon), boosts Rock-, Ground-, and Steel-type moves by 30% during a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Gem** *(Uncommon)* — Fires a beam of sparkling light from its mineral body for reliable Rock-type special damage.
+- **Lock-On** *(Uncommon)* — Takes dead aim at the target so the user's next attack—such as Zap Cannon—cannot miss.
+- **Zap Cannon** *(Rare)* — Fires an inaccurate but devastating Electric-type blast that guarantees paralysis whenever it connects.

@@ -37,3 +37,14 @@ Whenever Diglett pokes its head above the turf, swooping hunters like Pidgeotto,
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Diglett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Diglett has Sand Veil (Uncommon, boosting evasion in sandstorms) and the Rare Arena Trap, a notorious trapping Ability that prevents grounded opponents from switching out or fleeing. Its Hidden Ability is Sand Force, an Uncommon trait boosting Ground, Rock, and Steel moves by 30% in sandstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fissure** *(Rare)* — Opens a chasm in the earth to score a one-hit knockout on grounded targets if its 30% accuracy hits.
+- **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority for 70 base Dark damage if the target is preparing a damaging attack.

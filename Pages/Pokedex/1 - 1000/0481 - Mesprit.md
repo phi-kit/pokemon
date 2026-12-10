@@ -32,3 +32,15 @@ Darkrai's suffocating nightmares, Spiritomb's ancient malice, and Giratina's dis
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Mesprit exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mesprit's sole Ability is Levitate, an Uncommon defensive trait that suspends the Being of Emotion above Ground-type moves and Spikes. It has no secondary or Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mystical Power** *(Rare)* — Exclusive to the Lake Trio; fires 70-power Psychic energy that raises the user's Attack or Special Attack (whichever is higher) by one stage.
+- **Healing Wish** *(Rare)* — Mesprit faints to completely restore the HP and cure any status condition of the teammate switched in to replace it.
+- **Future Sight** *(Uncommon)* — Foreshadows a 120-power Psychic-type strike that hits the target's slot two turns later.

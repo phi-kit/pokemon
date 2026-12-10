@@ -36,3 +36,15 @@ Pinsir wages iconic, horn-clashing territorial wars against Heracross and Vikavo
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Pinsir exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pinsir has Hyper Cutter (Uncommon, preventing Attack drops), Mold Breaker (Rare, ignoring defensive Abilities like Sturdy and Levitate), and the Rare Hidden Ability Moxie (boosting Attack by one stage per KO). Mega Pinsir gains the Rare Aerilate, converting Normal moves into Flying moves with a 20% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Guillotine** *(Rare)* — Clamps down with giant pincers to deliver an instant one-hit knockout when it hits.
+- **Storm Throw** *(Rare)* — Hurls the target for 60 base Fighting damage that is guaranteed to land a critical hit every time.
+- **Quick Attack** *(Uncommon)* — A +1 priority Normal strike that transforms into a devastating STAB Flying priority attack under Mega Pinsir's Aerilate.

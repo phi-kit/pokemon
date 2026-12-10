@@ -35,3 +35,14 @@ Pupitar's explosive, gas-propelled flights wreak havoc on the nests of Skarmory,
 - **Immunities (0×):** Electric
 
 As a dual **Rock / Ground**-type Pokémon, Pupitar exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pupitar's sole Ability is the Uncommon Shed Skin, giving it a 30% chance at the end of every turn to cure itself of any non-volatile status condition as it prepares to evolve.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Thrash** *(Uncommon)* — Propels its hard shell in a reckless 120-power Normal-type rampage for two to three turns.
+- **Iron Defense** *(Uncommon)* — Hardens its carapace to sharply raise Defense by two stages.

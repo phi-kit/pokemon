@@ -33,3 +33,15 @@ Apex desert predators including Krookodile, Flygon, and Hippowdon relentlessly p
 - **Immunities (0×):** Ghost
 
 As a dual **Electric / Normal**-type Pokémon, Heliolisk exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Heliolisk possesses the Uncommon Dry Skin and Sand Veil as standard abilities, allowing it to thrive in rain or sandstorm teams. Its Hidden Ability is the Rare Solar Power, amplifying its Special Attack by 50% in sunlight while draining one-eighth of its HP each turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parabolic Charge** *(Rare)* — Strikes every adjacent Pokémon with Electric-type energy and restores Heliolisk's HP by half of the combined damage inflicted.
+- **Electrify** *(Rare)* — Signature to the Helioptile and Heliolisk line in Generation 6, electrifying the target so that any move it uses later that turn becomes Electric-type.
+- **Eerie Impulse** *(Uncommon)* — Generates an unsettling electrical pulse that sharply lowers the target's Special Attack by two stages.

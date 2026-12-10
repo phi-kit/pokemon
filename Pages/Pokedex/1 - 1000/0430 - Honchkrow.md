@@ -33,3 +33,15 @@ Silent Noctowl and iron-feathered Corviknight fiercely contest Honchkrow's domin
 - **Immunities (0×):** Ground, Psychic
 
 As a dual **Dark / Flying**-type Pokémon, Honchkrow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Ground** and **Psychic** and 0.5× resistance against **Grass**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Honchkrow has Insomnia, preventing sleep, and Super Luck, a Rare Ability that raises the critical-hit stage of all its moves by one. Its Hidden Ability is Moxie, an Uncommon snow-balling Ability that raises Attack by one stage every time it knocks out a Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Night Slash** *(Uncommon)* — Slashes the target for 70 Dark-type damage with an elevated critical-hit ratio that pairs naturally with Super Luck.
+- **Sucker Punch** *(Uncommon)* — A +1 priority 70-power Dark-type ambush that strikes first if the target is preparing a damaging attack.
+- **Brave Bird** *(Uncommon)* — Dives recklessly for 120 Flying-type power at the cost of one-third recoil damage.

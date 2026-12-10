@@ -34,3 +34,14 @@ Envious Banette and creeping Duskull sour the tranquil glades Kirlia favors, fee
 - **Immunities (0×):** Dragon
 
 As a dual **Psychic / Fairy**-type Pokémon, Kirlia exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kirlia shares Synchronize (Uncommon) and Trace (Uncommon) as standard Abilities, offering status deterrence or strategic Ability copying. Its Hidden Ability, Telepathy (Uncommon), lets it dodge allied area-of-effect attacks in multi-battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Draining Kiss** *(Uncommon)* — Steals the target's energy with a Fairy-type kiss, restoring an impressive 75% of the damage dealt as HP.
+- **Calm Mind** *(Uncommon)* — Quiets the mind to raise both Special Attack and Special Defense by one stage.

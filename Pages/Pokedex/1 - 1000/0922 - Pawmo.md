@@ -32,3 +32,14 @@ Pawmo defends its colony vigorously against Houndour and Lycanroc, unleashing ra
 - **Resistances (0.5×):** Electric, Bug, Rock, Dark, Steel
 
 As a dual **Electric / Fighting**-type Pokémon, Pawmo exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Flying**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pawmo carries Volt Absorb (Uncommon), which heals it when hit by Electric-type moves, alongside Natural Cure. Its Hidden Ability, Iron Fist (Uncommon), strengthens its punching attacks by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Arm Thrust** *(Uncommon)* — Unleashes a flurry of open-palmed Fighting-type strikes that hits the target two to five times in a single turn.
+- **Nuzzle** *(Uncommon)* — Delivers a guaranteed paralysis alongside minor Electric-type damage by nuzzling the opponent.

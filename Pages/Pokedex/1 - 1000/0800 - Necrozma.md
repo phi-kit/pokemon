@@ -36,3 +36,14 @@ Necrozma relentlessly hunts Solgaleo and Lunala across worlds, attempting to fus
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Necrozma exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Necrozma has the Unique Ability Prism Armor, which reduces damage from super effective attacks by 25% and cannot be ignored by Mold Breaker. In its Ultra Necrozma form, it gains the Unique Ability Neuroforce, boosting the power of its own super effective moves by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Photon Geyser** *(Unique)* — Necrozma's signature Psychic-type pillar of light that ignores the target's Ability and automatically becomes physical or special based on whichever attacking stat is higher.
+- **Prismatic Laser** *(Unique)* — A devastating signature Psychic-type special beam of immense power that forces Necrozma to recharge on the following turn.

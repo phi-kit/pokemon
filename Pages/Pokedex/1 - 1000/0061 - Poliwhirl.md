@@ -32,3 +32,14 @@ Poliwhirl must evade swooping Fearow and Pelipper when venturing onto open flats
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Poliwhirl exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Poliwhirl shares Water Absorb (Uncommon), Damp (Uncommon), and the Hidden Ability Swift Swim (Uncommon) for rain-boosted speed.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Sacrifices 50% of max HP to catapult Attack all the way to +6 stages in a single turn.
+- **Mind Reader** *(Rare)* — Senses the opponent's movements to ensure the user's next attack cannot miss.

@@ -34,3 +34,14 @@ Drawn away from regions plagued by strife, Togetic actively avoids quarrelsome P
 - **Immunities (0×):** Ground, Dragon
 
 As a dual **Fairy / Flying**-type Pokémon, Togetic exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground** and **Dragon**, heavy 0.25× resistance to **Fighting** and **Bug**, and 0.5× resistance against **Grass** and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Poison**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Togetic retains Hustle, the Rare Ability Serene Grace, and the Uncommon Hidden Ability Super Luck. Serene Grace makes it a formidable user of secondary-effect moves like Air Slash and Ancient Power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Follow Me** *(Rare)* — Draws opposing single-target attacks onto itself in Double Battles, protecting fragile allies.
+- **Ancient Power** *(Uncommon)* — Hurls ancient stones with a Serene Grace-boosted 20% chance to raise Attack, Defense, Special Attack, Special Defense, and Speed.

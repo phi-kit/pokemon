@@ -32,3 +32,15 @@ Cetitan fiercely contests alpine ridges against territorial Baxcalibur and roami
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Cetitan exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cetitan carries Thick Fat (Uncommon) for Fire and Ice resistance, and Slush Rush (Uncommon), which doubles its Speed in snow. Its Hidden Ability, Sheer Force (Rare), powers up moves with secondary effects like Icicle Crash and Liquidation by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ice Spinner** *(Uncommon)* — Slams the target with an 80-power physical Ice-type spin that clears any active terrain from the battlefield.
+- **Belly Drum** *(Rare)* — Halves its massive HP pool to immediately max out its Attack stat for a terrifying Slush Rush sweep.
+- **Icicle Crash** *(Uncommon)* — Drops large icicles for heavy Ice-type damage with a 30% flinch chance, or boosted power under Sheer Force.

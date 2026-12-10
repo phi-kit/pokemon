@@ -32,3 +32,15 @@ Wildfires sparked by roaming Magmar and Houndoom threaten the verdant valleys Me
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Meganium exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Meganium carries Overgrow as its standard Ability, amplifying Grass-type attacks by 50% at low HP. Its Uncommon Hidden Ability, Leaf Guard, grants immunity to status conditions in harsh sunlight, complementing its defensive, restorative role.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Frenzy Plant** *(Rare)* — An ultimate Grass-type starter move that slams the foe with massive thorny roots at 150 base power, requiring a turn to recharge.
+- **Petal Blizzard** *(Uncommon)* — Stirs up a violent storm of razor-sharp petals that strikes all adjacent Pokémon on the field.
+- **Aromatherapy** *(Uncommon)* — Emits a revitalizing perfume from its collar flower that cures every status condition on the user's side.

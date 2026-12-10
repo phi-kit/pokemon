@@ -32,3 +32,14 @@ Loud, rowdy creatures like Toxel, Exploud, and Impidimp overwhelm Hatenna's empa
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Hatenna exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hatenna has Healer (Uncommon), which has a 30% chance to cure an ally's status each turn, and Anticipation, warning of super-effective moves. Its Hidden Ability, Magic Bounce (Rare), reflects status moves, entry hazards, and Taunt back at the user.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Life Dew** *(Rare)* — A Water-type support move that restores 25% of maximum HP to Hatenna and its allies.
+- **Aromatic Mist** *(Rare)* — Raises an ally's Special Defense by one stage using a mystical Fairy-type scent.

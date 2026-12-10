@@ -32,3 +32,14 @@ Cunning scavengers and deep-sea crushers like Crawdaunt, Octillery, and Sharpedo
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Clamperl exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Clamperl's standard Ability is Shell Armor (Uncommon), preventing critical hits, while its Hidden Ability, Rattled (Uncommon), boosts its Speed when hit by Bug-, Dark-, or Ghost-type moves or Intimidate. Holding Deep Sea Tooth or Deep Sea Scale doubles its Special Attack or Special Defense respectively.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Lowers Defense and Special Defense by one stage to sharply raise Attack, Special Attack, and Speed by two stages each.
+- **Clamp** *(Uncommon)* — Snaps its thick shell shut on the target, trapping it and dealing residual damage for four to five turns.

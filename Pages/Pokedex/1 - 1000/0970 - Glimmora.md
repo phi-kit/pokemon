@@ -34,3 +34,15 @@ When hostile intruders like Roaring Moon, Iron Valiant, or rampaging Tyranitar a
 - **Quad Resistances (0.25×):** Poison
 
 As a dual **Rock / Poison**-type Pokémon, Glimmora exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Poison** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Glimmora possesses the signature Ability Toxic Debris (Unique to its line), automatically laying Toxic Spikes whenever it takes a physical hit. Its Hidden Ability, Corrosion (Rare), lets it inflict poison on Steel- and Poison-types that are normally immune.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mortal Spin** *(Unique)* — Glimmora's signature Poison-type spinning attack damages all opposing Pokémon, clears entry hazards and binding moves from its own side, and guarantees poison on targets.
+- **Spiky Shield** *(Rare)* — Protects Glimmora from incoming attacks for the turn and deals 1/8 max HP damage to foes that make direct contact.
+- **Power Gem** *(Uncommon)* — Fires a ray of light sparkling like gemstones for reliable 80-power special Rock-type STAB damage.

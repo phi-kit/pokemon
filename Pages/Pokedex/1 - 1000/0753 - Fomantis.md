@@ -32,3 +32,14 @@ Fomantis's sweet, leafy scent attracts hungry herbivores and avian predators suc
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Fomantis exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fomantis has Leaf Guard and the Rare Hidden Ability Contrary. Contrary reverses all stat changes applied to Fomantis, turning self-debuffs into stat boosts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Blade** *(Uncommon)* — A sharp Grass-type physical slashing move with an increased critical-hit ratio.
+- **Synthesis** *(Uncommon)* — A Grass-type recovery move that restores HP based on the current weather, healing two-thirds of max HP in harsh sunlight.

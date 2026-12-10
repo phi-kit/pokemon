@@ -37,3 +37,15 @@ Sawsbuck defends its herd with sweeping antler charges against ruthless predator
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Grass**-type Pokémon, Sawsbuck exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sawsbuck shares Chlorophyll, the Uncommon Sap Sipper, and the Rare Hidden Ability Serene Grace. Chlorophyll makes it a swift sun sweeper, while Sap Sipper turns opposing Spore and Grass attacks into free Attack boosts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Leech** *(Rare)* — Originally Sawsbuck's signature Grass-type attack, goring the foe to restore HP equal to half of the physical damage inflicted.
+- **Headbutt** *(Uncommon)* — A Normal-type STAB strike whose 30% flinch rate jumps to a frustrating 60% under Serene Grace.
+- **Megahorn** *(Rare)* — Charges with its seasonal antlers for 120-power physical Bug-type coverage.

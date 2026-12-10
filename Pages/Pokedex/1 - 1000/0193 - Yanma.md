@@ -35,3 +35,14 @@ Yanma's rapid wingbeats shatter fragile webs and disturb resting flocks, provoki
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Yanma exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Yanma boasts two premier Abilities: the Rare Ability Speed Boost, which automatically raises its Speed by one stage at the end of every turn, and Compound Eyes, which boosts move accuracy by 30%. Its Uncommon Hidden Ability is Frisk.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ancient Power** *(Uncommon)* — Strikes with prehistoric force and a 10% chance to boost all five stats, also enabling Yanma to evolve into Yanmega.
+- **Sonic Boom** *(Uncommon)* — Launches a destructive shockwave from its rapidly beating wings that always deals a fixed 20 HP of damage.

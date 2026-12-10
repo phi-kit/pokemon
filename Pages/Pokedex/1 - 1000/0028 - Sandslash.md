@@ -37,3 +37,14 @@ Sandslash regularly clashes with Tyranitar, Krookodile, and Flygon over prime oa
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Sandslash exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sandslash features Sand Veil (Uncommon) for sandstorm evasion and the Rare Hidden Ability Sand Rush, which doubles its Speed in sandstorms to turn it into a swift sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crush Claw** *(Rare)* — Rends the target with sharp claws for 75 base Normal damage, boasting a 50% chance to reduce Defense.
+- **Rapid Spin** *(Uncommon)* — Removes Spikes, Stealth Rock, and binding traps while boosting the user's Speed by one stage.

@@ -37,3 +37,15 @@ Spiteful emotion-feeders like Impidimp, Morgrem, and Grimmsnarl are Indeedee's n
 - **Immunities (0×):** Ghost
 
 As a dual **Psychic / Normal**-type Pokémon, Indeedee exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Indeedee has Inner Focus (Male) or Own Tempo (Female) alongside Synchronize as standard Abilities. Its Hidden Ability, Psychic Surge (Rare), summons Psychic Terrain on switch-in, boosting Psychic moves by 30% and blocking all increased-priority attacks against grounded Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Expanding Force** *(Rare)* — An 80-power Psychic-type special attack that gains a 50% power boost and hits both opposing foes in Double Battles while Psychic Terrain is active.
+- **Follow Me** *(Rare)* — Exclusive to Female Indeedee, this Normal-type redirection move draws all single-target attacks onto itself for the turn.
+- **Healing Wish** *(Rare)* — Faints Indeedee to fully restore the health and status of an incoming teammate.

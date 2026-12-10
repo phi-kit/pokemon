@@ -37,3 +37,15 @@ Exeggutor is fiercely targeted by scythe-limbed insects like Scyther, Pinsir, an
 - **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
 
 As a dual **Grass / Psychic**-type Pokémon, Exeggutor exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Exeggutor possesses Chlorophyll (Uncommon) for sun-doubled Speed and the Rare Hidden Ability Harvest, which endlessly recycles Sitrus or Lum Berries under sunlight. Alolan Exeggutor trades Chlorophyll for Frisk (Uncommon) while keeping Harvest.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Hammer** *(Rare)* — Alolan Exeggutor's signature 90-power physical Dragon move, swinging its towering neck like a hammer with 100% accuracy.
+- **Egg Bomb** *(Rare)* — A classic 100-power Normal attack historically exclusive to Chansey and the Exeggutor line.
+- **Barrage** *(Unique)* — The Exeggcute line's original signature multi-hit move striking two to five times.

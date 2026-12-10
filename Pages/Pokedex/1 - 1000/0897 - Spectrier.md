@@ -37,3 +37,15 @@ Glastrier is Spectrier's fiercely contested rival for the Crown Tundra's expanse
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Spectrier exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spectrier possesses only one Ability, Grim Neigh (Unique). Each time Spectrier knocks out an opponent, its Special Attack rises by one stage, fueling unstoppable late-game sweeps.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hex** *(Uncommon)* — A 65-power Ghost-type special attack whose power doubles to 130 against statused targets, pairing cleanly with Will-O-Wisp.
+- **Will-O-Wisp** *(Uncommon)* — Inflicts a burn on the target, halving its physical Attack and setting up double-power Hex.
+- **Nasty Plot** *(Uncommon)* — Sharply boosts Spectrier's Special Attack by two stages in one turn.

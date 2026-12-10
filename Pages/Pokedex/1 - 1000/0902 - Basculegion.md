@@ -37,3 +37,15 @@ Basculegion fiercely confronts ruthless aquatic marauders like Gyarados, Sharped
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Water / Ghost**-type Pokémon, Basculegion exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Poison**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Basculegion has Swift Swim (Uncommon) for double Speed in rain and Adaptability (Rare), which raises its Same-Type Attack Bonus from 1.5x to 2x. Its Hidden Ability, Mold Breaker (Uncommon), ignores opposing defensive Abilities like Sturdy and Water Absorb.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wave Crash** *(Rare)* — Originally Basculegion's signature 120-power Water-type physical tackle that deals one-third recoil damage.
+- **Last Respects** *(Rare)* — A Ghost-type physical attack starting at 50 power that gains +50 base power for every fainted teammate on Basculegion's side.
+- **Flip Turn** *(Rare)* — A Water-type physical strike that pivots Basculegion out while dealing Adaptability-boosted chip damage.

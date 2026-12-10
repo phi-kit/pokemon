@@ -34,3 +34,15 @@ Bringers of malice, nightmares, and senseless destruction such as Spiritomb, Dar
 - **Immunities (0×):** Ground, Dragon
 
 As a dual **Fairy / Flying**-type Pokémon, Togekiss exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground** and **Dragon**, heavy 0.25× resistance to **Fighting** and **Bug**, and 0.5× resistance against **Grass** and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Poison**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Togekiss has Hustle, an Uncommon trait boosting Attack by 50% at the cost of accuracy, and Serene Grace, a Rare Ability that doubles the chance of move secondary effects—famously turning Air Slash into a 60% flinch machine. Its Hidden Ability is Super Luck, a Rare trait raising its critical-hit ratio by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Air Slash** *(Uncommon)* — Slices with a blade of air for 75 Flying-type power and a 30% flinch chance—doubled to 60% by Serene Grace.
+- **Aura Sphere** *(Rare)* — Fires an unerring 80-power special Fighting-type blast of aura that bypasses accuracy and evasion checks.
+- **Follow Me** *(Rare)* — Draws all opposing single-target attacks in Double Battles onto Togekiss for the turn to shield its partner.

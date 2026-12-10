@@ -33,3 +33,14 @@ Mudsdale stands its ground fearlessly against canyon predators like Krookodile, 
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Mudsdale exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mudsdale retains Own Tempo, Inner Focus, and the Rare Ability Stamina. With Stamina, every hit Mudsdale absorbs boosts its Defense by one stage, turning multi-hit moves against the opponent and cementing Mudsdale as a physical wall.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Horsepower** *(Uncommon)* — A high-power Ground-type physical strike that delivers massive single-target damage without triggering Grassy Terrain's Earthquake penalty.
+- **Heavy Slam** *(Uncommon)* — A Steel-type physical crash that regularly hits maximum power thanks to Mudsdale's immense 920 kg weight.

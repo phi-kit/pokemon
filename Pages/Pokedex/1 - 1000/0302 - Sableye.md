@@ -37,3 +37,15 @@ Carbink is Sableye's most coveted prey, relentlessly hunted through crystal cave
 - **Immunities (0×):** Normal, Fighting, Psychic
 
 As a dual **Dark / Ghost**-type Pokémon, Sableye exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Psychic** and 0.5× resistance against **Poison**. On the downside, it must stay cautious against **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sableye has Keen Eye or Stall (Unique), which forces it to always move last within its priority bracket. Its Hidden Ability, Prankster (Rare), grants +1 priority to all status moves, while Mega Sableye gains Magic Bounce (Rare) to reflect opposing status moves and hazards back at the foe.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Foul Play** *(Uncommon)* — Uses the target's own Attack stat to calculate Dark-type damage, punishing heavy physical attackers.
+- **Quash** *(Uncommon)* — Suppresses a target in Double Battles, forcing it to act last during that turn—especially potent with Prankster.
+- **Recover** *(Uncommon)* — Restores 50% of Sableye's maximum HP, gaining +1 priority under Prankster.

@@ -32,3 +32,14 @@ Simisear clashes frequently with territorial water-dwellers like Seismitoad and 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Simisear exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Simisear pairs Gluttony with the Uncommon Hidden Ability Blaze, boosting Fire-type attacks in a pinch. Its balanced offensive stats let it leverage both physical and special Fire moves effectively.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Burst** *(Uncommon)* — Fires an explosive ember that damages the primary target and inflicts splash damage on nearby opponents.
+- **Incinerate** *(Uncommon)* — Engulfs foes in fire, destroying any Berries they hold so they cannot heal or trigger pinch effects.

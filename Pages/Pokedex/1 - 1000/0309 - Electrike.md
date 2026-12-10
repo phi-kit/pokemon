@@ -32,3 +32,14 @@ Packs of Poochyena and Zigzagoon are routinely driven out of tall-grass hunting 
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Electrike exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Electrike has Static (30% paralysis on contact) or Lightning Rod (Uncommon), which draws in Electric moves, nullifies them, and raises Special Attack. Its Hidden Ability, Minus (Uncommon), boosts Special Attack by 50% if an ally has Plus or Minus.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Discharge** *(Uncommon)* — Releases a flare of electricity hitting every adjacent Pokémon with a 30% chance to paralyze.
+- **Electric Terrain** *(Uncommon)* — Electrifies the ground for five turns, preventing grounded Pokémon from sleeping and boosting Electric-type moves.

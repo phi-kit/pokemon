@@ -32,3 +32,14 @@ Vulnerable on land and small in the water, Poliwag is eagerly hunted by Pidgey, 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Poliwag exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Poliwag has Water Absorb (Uncommon, healing 25% HP when hit by Water moves) and Damp (Uncommon, preventing self-destructing moves). Its Hidden Ability is Swift Swim (Uncommon), doubling its Speed during rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Cuts the user's maximum HP in half to immediately maximize its Attack stat to +6 stages.
+- **Hypnosis** *(Uncommon)* — Uses hypnotic spiral patterns to put the opponent to sleep at 60% accuracy.

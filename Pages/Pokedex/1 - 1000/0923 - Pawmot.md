@@ -32,3 +32,15 @@ Pawmot stands firm against aggressive predators like Krookodile, Hippowdon, and 
 - **Resistances (0.5×):** Electric, Bug, Rock, Dark, Steel
 
 As a dual **Electric / Fighting**-type Pokémon, Pawmot exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Flying**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pawmot has Volt Absorb (Uncommon) and Natural Cure as standard Abilities, plus Iron Fist (Uncommon) as its Hidden Ability. Iron Fist enhances its Electric and Fighting punching moves, complementing its unique support and offensive toolkit.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Double Shock** *(Unique)* — Pawmot's signature 120-power Electric-type attack discharges all stored electricity, causing Pawmot to lose its Electric typing until it switches out.
+- **Revival Blessing** *(Rare)* — An extraordinary support move shared only with Rabsca that revives one fainted party Pokémon with half of its maximum HP.
+- **Mach Punch** *(Uncommon)* — Throws a blindingly fast Fighting-type punch with +1 priority, boosted further by Iron Fist.

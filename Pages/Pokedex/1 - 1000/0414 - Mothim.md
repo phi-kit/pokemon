@@ -35,3 +35,14 @@ Because Mothim refuses to build its own nest and brazenly steals honey from Comb
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Mothim exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mothim has Swarm as its standard Ability, boosting Bug-type moves by 50% when HP drops to one-third or less. Its Hidden Ability is Tinted Lens, a Rare Ability that doubles the damage of 'not very effective' attacks so they hit for neutral damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — A graceful dance that boosts Special Attack, Special Defense, and Speed by one stage apiece.
+- **Lunge** *(Uncommon)* — Lunges at full force for 80 physical Bug-type damage while lowering the target's Attack by one stage.

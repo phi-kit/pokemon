@@ -32,3 +32,14 @@ Golisopod engages in legendary, fiercely contested duels with Grapploct along ro
 - **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
 
 As a dual **Bug / Water**-type Pokémon, Golisopod exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Golisopod has the Unique Ability Emergency Exit, functionally mirroring Wimp Out. Dropping to 50% HP or lower forces Golisopod to retreat immediately, which can also be leveraged to reset its First Impression priority strike.
+
+### Signature, Rare & Uncommon Attacks
+
+- **First Impression** *(Rare)* — A high-power +2 priority Bug-type physical attack originally signature to Golisopod that only succeeds on the first turn the user enters battle.
+- **Liquidation** *(Uncommon)* — A strong Water-type physical attack with a 20% chance to lower the target's Defense.

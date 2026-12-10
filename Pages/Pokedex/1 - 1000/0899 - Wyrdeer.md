@@ -33,3 +33,15 @@ Solitary mountain predators like Sneasler and Weavile stalk the flanks of Wyrdee
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Psychic**-type Pokémon, Wyrdeer exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wyrdeer has Intimidate (Uncommon), lowering opposing Attack on switch-in, and Frisk (Uncommon) to scout held items. Its Hidden Ability, Sap Sipper (Uncommon), grants immunity to Grass-type moves while boosting Attack by one stage when hit by one.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshield Bash** *(Unique)* — Wyrdeer's signature 70-power Psychic-type physical charge that guarantees a one-stage Defense boost upon hitting.
+- **Megahorn** *(Uncommon)* — A 120-power Bug-type physical thrust that punishes Dark- and Psychic-type foes.
+- **Skill Swap** *(Rare)* — Exchanges Abilities with the target, allowing Wyrdeer to cycle Intimidate or steal threatening Abilities.

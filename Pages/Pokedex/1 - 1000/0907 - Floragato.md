@@ -32,3 +32,14 @@ Proud and quick to retaliate when slighted, Floragato clashes regularly with Scy
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Floragato exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Floragato retains Overgrow as its standard Ability, powering up Grass-type attacks in a pinch. Its Hidden Ability, Protean (Rare), shifts its type to match the first move it uses after entering battle, enabling unpredictable coverage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Magical Leaf** *(Uncommon)* — Scatters curious, glowing leaves that pursue the target and bypass accuracy checks to land a guaranteed hit.
+- **U-turn** *(Uncommon)* — Strikes the target with a quick Bug-type attack and immediately switches out to a teammate, maintaining offensive momentum.

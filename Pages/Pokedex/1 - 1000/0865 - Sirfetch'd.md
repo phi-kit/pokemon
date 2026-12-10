@@ -32,3 +32,15 @@ Escavalier is Sirfetch'd's storied rival, with the two armored knights meeting i
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Sirfetch'd exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sirfetch'd has Steadfast as its standard Ability, raising Speed whenever it flinches. Its Hidden Ability, Scrappy (Uncommon), allows its Normal- and Fighting-type attacks to hit Ghost-types normally while also granting immunity to Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Meteor Assault** *(Unique)* — Sirfetch'd's signature 150-power Fighting-type physical thrust that deals immense damage at the cost of requiring a recharge turn afterward.
+- **First Impression** *(Rare)* — A 90-power, +2 priority Bug-type physical strike that only works on the first turn Sirfetch'd enters battle.
+- **Leaf Blade** *(Uncommon)* — A 90-power Grass-type slash with a high critical-hit ratio, guaranteeing crits when holding a Leek.

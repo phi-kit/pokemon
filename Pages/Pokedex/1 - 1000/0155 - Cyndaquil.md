@@ -32,3 +32,14 @@ Cyndaquil's tendency to curl into a defensive ball invites harassment from oppor
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Cyndaquil exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cyndaquil has the standard Fire-starter Ability Blaze, boosting Fire-type attacks by 50% when at one-third HP or less. Its Uncommon Hidden Ability, Flash Fire, grants immunity to Fire-type moves and powers up its own Fire-type attacks by 50% when hit by one.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Wheel** *(Uncommon)* — Cloaks the user in fire to charge the foe, capable of thawing the user if frozen and carrying a 10% burn chance.
+- **Lava Plume** *(Uncommon)* — Unleashes a torrent of scarlet flames against all adjacent Pokémon with a high 30% chance to inflict a burn.

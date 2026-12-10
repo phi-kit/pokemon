@@ -32,3 +32,14 @@ Young Squirtle must stay wary of swooping hunters like Fearow and Pelipper, whic
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Squirtle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Squirtle's standard Ability is Torrent, an Uncommon starter Ability that increases Water-type move power by 50% below one-third HP. Its Hidden Ability is Rain Dish, an Uncommon weather trait that restores one-sixteenth of its maximum HP each turn in rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Skull Bash** *(Uncommon)* — Tucks in its head on the first turn to raise Defense by one stage, then rams the opponent on the second turn for 130 base power.
+- **Shell Smash** *(Rare)* — Breaks its own shell to lower Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages.

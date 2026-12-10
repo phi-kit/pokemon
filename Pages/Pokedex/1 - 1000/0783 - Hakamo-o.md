@@ -33,3 +33,14 @@ Hakamo-o aggressively tests its shedding scales against formidable predators lik
 - **Resistances (0.5×):** Fire, Water, Electric, Grass, Bug, Rock, Dark
 
 As a dual **Dragon / Fighting**-type Pokémon, Hakamo-o exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Bug**, **Rock**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Flying**, **Psychic**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hakamo-o retains Bulletproof, Soundproof, and Overcoat, giving it an unusually versatile set of immunities depending on whether it needs to block Shadow Ball, Hyper Voice, or Spore.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sky Uppercut** *(Uncommon)* — A Fighting-type physical uppercut capable of striking foes even while they are airborne with Fly or Bounce.
+- **Dragon Dance** *(Uncommon)* — A premier Dragon-type setup move that raises both Attack and Speed by one stage.

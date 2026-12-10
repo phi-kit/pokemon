@@ -32,3 +32,14 @@ Aggressive Krokorok and Crawdaunt fiercely contest Croconaw's claim to prime mud
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Croconaw exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Croconaw carries Torrent as its standard Ability to bolster Water attacks in emergencies. Its Rare Hidden Ability, Sheer Force, strips secondary effects like flinching or stat drops to grant a potent 30% damage multiplier.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crunch** *(Uncommon)* — Bites down with crushing jaw force, dealing Dark-type damage with a 20% chance to reduce the target's Defense.
+- **Superpower** *(Uncommon)* — Strikes the target with overwhelming physical strength at 120 base power, lowering the user's Attack and Defense by one stage afterward.

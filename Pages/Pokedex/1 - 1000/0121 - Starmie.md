@@ -32,3 +32,15 @@ Starmie fiercely repels abyssal predators such as Sharpedo, Tentacruel, and Mala
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
 
 As a dual **Water / Psychic**-type Pokémon, Starmie exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Starmie retains Illuminate (Uncommon), Natural Cure (Uncommon), and the Rare Hidden Ability Analytic, which rewards Starmie's high Speed by boosting its attacks by 30% whenever opponents switch out to counter it.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rapid Spin** *(Uncommon)* — Removes Stealth Rock and Spikes from Starmie's side while increasing its Speed by one stage.
+- **Cosmic Power** *(Rare)* — Fortifies both Defense and Special Defense by one stage simultaneously.
+- **Recover** *(Uncommon)* — Regenerates its cellular body to immediately restore 50% of its maximum HP.

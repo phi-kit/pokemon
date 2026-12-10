@@ -34,3 +34,15 @@ Sharp-eyed aerial hunters like Gliscor and Staraptor strike at Toxicroak from be
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Poison / Fighting**-type Pokémon, Toxicroak exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Rock**, and **Dark**. However, it is severely vulnerable to **Psychic** attacks (4×) and must also watch out for **Ground** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Toxicroak features Anticipation, an Uncommon warning trait, and Dry Skin, a Rare Ability that absorbs Water attacks for 25% HP and heals 1/8 HP each turn in rain (at the cost of Fire weakness and sun damage). Its Hidden Ability is Poison Touch, a Rare trait adding a 30% poison chance to all contact attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poison Jab** *(Uncommon)* — Stabs the target with toxic tentacles for 80 physical Poison-type power and a 30% chance to poison.
+- **Drain Punch** *(Uncommon)* — Delivers a 75-power Fighting-type punch while siphoning half of the damage dealt back as HP.
+- **Belch** *(Rare)* — Fires a 120-power special Poison-type blast usable after consuming a held Berry.

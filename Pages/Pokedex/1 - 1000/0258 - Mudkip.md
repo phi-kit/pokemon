@@ -32,3 +32,14 @@ Hungry Wingull and Pelipper patrol shallow estuaries to scoop up unwary Mudkip v
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Mudkip exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mudkip has Torrent as its standard Ability, increasing Water-type move power by 50% when its HP falls below one-third. Its Hidden Ability, Damp (Uncommon), prevents all Pokémon on the field from using self-destructing moves like Explosion, Self-Destruct, and Aftermath.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Launches a surging wave of murky water at all opposing foes, carrying a 30% chance to lower their accuracy.
+- **Whirlpool** *(Uncommon)* — Traps the target inside a violent watery vortex for four to five turns, inflicting residual damage each round.

@@ -38,3 +38,15 @@ Sea-dwelling titans like Swampert, Gyarados, and Milotic represent Camerupt's gr
 - **Immunities (0×):** Electric
 
 As a dual **Fire / Ground**-type Pokémon, Camerupt exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Ice**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Water** attacks (4×) and must also watch out for **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Camerupt has Magma Armor (Rare), preventing freezing, or Solid Rock (Rare), which reduces incoming super effective damage by 25%. Its Hidden Ability is Anger Point (Rare), maxing Attack upon taking a critical hit, while Mega Camerupt gains Sheer Force (Uncommon) for a 30% boost to secondary-effect moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Eruption** *(Rare)* — Camerupt's signature volcanic outburst—a 150-power Fire-type spread attack at full HP that weakens as the user takes damage.
+- **Earth Power** *(Uncommon)* — Ruptures the earth beneath the opponent for strong Ground-type special damage, amplified by Mega Camerupt's Sheer Force.
+- **Lava Plume** *(Uncommon)* — Engulfs all adjacent Pokémon in fiery magma with a 30% burn chance.

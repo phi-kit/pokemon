@@ -32,3 +32,15 @@ Electivire shares a fierce, elemental rivalry with Magmortar wherever volcanic p
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Electivire exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Electivire's standard Ability is Motor Drive, a Rare signature-family Ability that grants immunity to Electric-type moves and raises its Speed by one stage whenever hit by one. Its Hidden Ability is Vital Spirit, an Uncommon Ability that prevents it from ever falling asleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Supercell Slam** *(Rare)* — Electrifies its body and drops onto the target for 100 physical Electric-type damage, dealing half max HP crash damage if it misses.
+- **Thunder Punch** *(Uncommon)* — Strikes with an electrified fist for 75 physical Electric-type power and a 10% chance to paralyze.
+- **Wild Charge** *(Uncommon)* — Charges recklessly in a shroud of electricity for 90 physical Electric-type damage with one-quarter recoil.

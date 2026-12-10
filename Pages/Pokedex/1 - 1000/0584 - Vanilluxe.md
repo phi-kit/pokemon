@@ -32,3 +32,15 @@ Vanilluxe clashes violently with fiery titans like Volcarona, Darmanitan, and Ch
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Vanilluxe exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vanilluxe upgrades to the Rare standard ability Snow Warning, which automatically summons hail or snow upon entering battle, alongside Ice Body and the Uncommon Hidden Ability Weak Armor. Snow Warning enables 100%-accurate Blizzards and instant Aurora Veil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aurora Veil** *(Rare)* — Usable only in hail or snow, halves both physical and special damage taken by Vanilluxe's team for five turns.
+- **Freeze-Dry** *(Rare)* — Breaks straight through bulky Water-type switch-ins by dealing super-effective Ice-type special damage.
+- **Blizzard** *(Uncommon)* — A 110-power spread Ice-type storm that bypasses accuracy checks under Vanilluxe's Snow Warning.

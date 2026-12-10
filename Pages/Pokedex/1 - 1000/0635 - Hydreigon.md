@@ -34,3 +34,15 @@ Hydreigon clashes catastrophically with rival apex dragons and titans such as Ha
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Dragon**-type Pokémon, Hydreigon exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hydreigon sheds Hustle upon evolution and gains the Uncommon Levitate as its sole ability, granting complete immunity to Ground-type attacks, Spikes, and Toxic Spikes. Combined with its pseudo-Legendary 600 base stat total, Levitate gives it three immunities (Ground, Psychic, and hazards).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Draco Meteor** *(Rare)* — Summons 130-power Dragon-type meteors off Hydreigon's 125 base Special Attack at the cost of harshly lowering its own Special Attack.
+- **Nasty Plot** *(Uncommon)* — Sharply boosts Hydreigon's Special Attack by two stages, enabling devastating late-game sweeps.
+- **Dark Pulse** *(Uncommon)* — Emits a horrible aura of dark thoughts for reliable 80-power Dark STAB with a 20% flinch rate.

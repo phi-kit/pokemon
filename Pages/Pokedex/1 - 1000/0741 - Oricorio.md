@@ -39,3 +39,14 @@ Oricorio's bright plumage and constant dancing attract keen-eyed predators such 
 - **Immunities (0×):** Ground
 
 As a dual **Fire / Flying**-type Pokémon, Oricorio exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Oricorio possesses the Unique Ability Dancer, exclusive to its species. Whenever any other Pokémon on the field uses a dance move such as Quiver Dance, Dragon Dance, or Fiery Dance, Oricorio immediately copies and executes that same move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Revelation Dance** *(Unique)* — Oricorio's signature special attack whose type automatically matches Oricorio's primary type (Electric, Fire, Psychic, or Ghost depending on its style).
+- **Feather Dance** *(Uncommon)* — A Flying-type dance move that envelops the target in down to sharply lower its Attack by two stages.

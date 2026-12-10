@@ -33,3 +33,14 @@ Territorial ground dwellers like Sandaconda and Excadrill easily shrug off Toxel
 - **Resistances (0.5×):** Electric, Grass, Fighting, Poison, Flying, Bug, Steel, Fairy
 
 As a dual **Electric / Poison**-type Pokémon, Toxel exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, **Poison**, **Flying**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Psychic** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Toxel can have Rattled (Uncommon), boosting Speed when hit by Bug, Dark, or Ghost moves, or Static (Uncommon), which has a 30% chance to paralyze attackers on contact. Its Hidden Ability, Klutz (Uncommon), prevents it from using its held item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nuzzle** *(Rare)* — Rubs electrified cheeks against the opponent to guarantee paralysis.
+- **Belch** *(Rare)* — A 120-power Poison-type special blast usable only after consuming a Berry.

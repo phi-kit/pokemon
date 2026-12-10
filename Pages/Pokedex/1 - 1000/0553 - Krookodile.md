@@ -33,3 +33,15 @@ Krookodile clashes violently with rival desert titans like Hippowdon, Crustle, a
 - **Immunities (0×):** Electric, Psychic
 
 As a dual **Ground / Dark**-type Pokémon, Krookodile exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Psychic** and 0.5× resistance against **Poison**, **Rock**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Krookodile pairs the staple Intimidate with the Uncommon Moxie and the Rare Hidden Ability Anger Point. In doubles, Anger Point Krookodile can be intentionally crit by an ally's Frost Breath or Wicked Blow to instantly reach +6 Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Trip** *(Rare)* — Escalates from 20 base power into a game-ending Dark-type blow as Moxie or Anger Point stacks Attack boosts.
+- **Foul Play** *(Uncommon)* — Punishes physically boosted opponents by calculating Dark-type damage from the target's Attack stat.
+- **Outrage** *(Uncommon)* — A rampaging 120-power Dragon-type physical assault lasting two to three turns before confusing the user.

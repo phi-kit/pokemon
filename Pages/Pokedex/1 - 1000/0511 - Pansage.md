@@ -32,3 +32,14 @@ Pansage must constantly watch for venomous forest prowlers like Venipede and Pur
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Pansage exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pansage's standard ability is Gluttony, causing it to eat pinch Berries at 50% HP instead of 25%. Its Hidden Ability is Overgrow, an Uncommon trait outside of starter Pokémon that boosts Grass-type moves at low HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Seed Bomb** *(Uncommon)* — Hurls a barrage of hard-shelled seeds from above to deal reliable physical Grass-type damage.
+- **Acrobatics** *(Uncommon)* — A nimble Flying-type attack whose power doubles to 110 when the user is not holding an item.

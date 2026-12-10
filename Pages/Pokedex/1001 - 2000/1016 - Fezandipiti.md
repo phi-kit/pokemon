@@ -34,3 +34,15 @@ Fezandipiti is a sworn foe of Ogerpon, having helped ambush the masked guardian 
 - **Immunities (0×):** Dragon
 
 As a dual **Poison / Fairy**-type Pokémon, Fezandipiti exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting** and **Bug**, and 0.5× resistance against **Grass**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fezandipiti carries Toxic Chain (Rare, shared by the Loyal Three), allowing multi-hit and spread attacks to repeatedly roll a 30% chance to badly poison opponents. Its Hidden Ability, Technician (Rare), boosts moves of 60 base power or less by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Beat Up** *(Uncommon)* — Hits once for each healthy ally in the party, rolling Toxic Chain's 30% bad-poison chance on every individual strike.
+- **Icy Wind** *(Uncommon)* — Chills all opposing Pokémon to lower their Speed by one stage while also threatening Toxic Chain poisoning.
+- **Moonblast** *(Uncommon)* — Fires a 95-power Fairy-type STAB blast with a 30% chance to drop the target's Special Attack.

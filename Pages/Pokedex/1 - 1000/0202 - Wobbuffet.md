@@ -32,3 +32,15 @@ Because Wobbuffet will never strike first, aggressive hunters like Houndour, Sne
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Wobbuffet exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wobbuffet is defined by its Rare Ability Shadow Tag, which traps opposing non-Ghost Pokémon and prevents them from switching out or fleeing. Its Uncommon Hidden Ability, Telepathy, prevents it from taking damage from teammates' spread moves in doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Counter** *(Uncommon)* — Absorbs a physical attack and returns double the damage inflicted directly back to the attacker.
+- **Mirror Coat** *(Rare)* — Absorbs a special attack and reflects twice the damage taken back at the foe.
+- **Destiny Bond** *(Uncommon)* — Forces the opponent to faint alongside Wobbuffet if it lands a knockout blow before Wobbuffet's next turn.

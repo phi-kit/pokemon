@@ -34,3 +34,15 @@ Iron Treads collides head-on with its primal counterpart Great Tusk, carving dee
 - **Immunities (0×):** Electric, Poison
 
 As a dual **Ground / Steel**-type Pokémon, Iron Treads exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric** and **Poison**, heavy 0.25× resistance to **Rock**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Water**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Treads possesses only Quark Drive (Rare, shared among Future Paradox Pokémon). When Electric Terrain is active or it consumes Booster Energy, its highest stat—typically Speed or Attack—increases by 50% or 30% respectively.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Steel Roller** *(Rare)* — A massive 130-power physical Steel-type attack that can only be used while terrain is active, destroying the terrain upon impact.
+- **Rapid Spin** *(Uncommon)* — Removes entry hazards from its side of the field while dealing Normal-type damage and boosting Speed.
+- **Earthquake** *(Uncommon)* — Triggers a 100-power Ground-type quake hitting all adjacent Pokémon.

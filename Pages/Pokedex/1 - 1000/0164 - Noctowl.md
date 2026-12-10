@@ -33,3 +33,15 @@ Noctowl is a relentless predator of Sentret, Rattata, and Pichu, using its sound
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Noctowl exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Noctowl possesses Insomnia and Keen Eye as its standard Abilities. Its Rare Hidden Ability, Tinted Lens, doubles the power of resisted hits, making its Normal- and Flying-type special attacks notoriously difficult to wall.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Moonblast** *(Uncommon)* — Borrows the power of the moon to strike the foe with Fairy-type energy and a 30% chance to lower Special Attack.
+- **Synchronoise** *(Rare)* — Releases a resonant psychic wave that deals 120 base power damage to any adjacent Pokémon sharing a type with Noctowl.
+- **Hypnosis** *(Uncommon)* — Focuses its glowing eyes to put the target into a deep slumber.

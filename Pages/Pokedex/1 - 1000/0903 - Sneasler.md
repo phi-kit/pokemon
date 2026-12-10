@@ -34,3 +34,15 @@ Sneasler clashes sharply with soaring highland raptors like Braviary and keen te
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Fighting / Poison**-type Pokémon, Sneasler exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Rock**, **Dark**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Rock**, and **Dark**. However, it is severely vulnerable to **Psychic** attacks (4×) and must also watch out for **Ground** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sneasler features Pressure and Unburden (Uncommon), which doubles its blistering Speed once its held item is consumed. Its Hidden Ability, Poison Touch (Uncommon), gives every contact move Sneasler uses a 30% chance to poison the target.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dire Claw** *(Unique)* — Sneasler's signature 80-power Poison-type physical slash with a massive 50% chance to inflict poison, paralysis, or sleep on the target.
+- **Close Combat** *(Uncommon)* — A 120-power Fighting-type STAB assault that tears through Steel-types immune to Poison.
+- **Acrobatics** *(Uncommon)* — A Flying-type strike that doubles to 110 base power once Sneasler consumes its held item to activate Unburden.

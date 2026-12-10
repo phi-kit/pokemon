@@ -36,3 +36,15 @@ Ruthless bullies like Honchkrow and malevolent Spiritomb draw Gallade's swift, d
 - **Resistances (0.5×):** Fighting, Rock
 
 As a dual **Psychic / Fighting**-type Pokémon, Gallade exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Fighting**, **Poison**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Rock**. On the downside, it must stay cautious against **Flying**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gallade has Steadfast, an Uncommon trait boosting Speed upon flinching, and Sharpness, a Rare offensive Ability that boosts all slicing moves like Sacred Sword, Psycho Cut, and Leaf Blade by 50%. Its Hidden Ability is Justified, a Rare Ability that raises Attack by one stage when hit by a Dark-type attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sacred Sword** *(Rare)* — Slices with a 90-power Fighting-type blade that ignores the target's defensive and evasion stat changes, boosted 50% by Sharpness.
+- **Psycho Cut** *(Uncommon)* — Tears at the foe with blades of psychic energy for 70 physical Psychic-type damage, a high critical-hit ratio, and a Sharpness boost.
+- **Leaf Blade** *(Uncommon)* — A 90-power high-crit slicing Grass-type attack that gains a huge 50% power boost from Sharpness.

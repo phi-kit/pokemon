@@ -35,3 +35,14 @@ Rattata is a staple prey species for feline and avian hunters alike, especially 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Rattata relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rattata's standard Abilities are Run Away and Guts, an Uncommon offensive trait that boosts Attack by 50% when afflicted with a status condition and ignores Burn's Attack drop. Its Hidden Ability is Hustle, a Rare Ability that raises Attack by 50% while lowering physical move accuracy by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Super Fang** *(Rare)* — Chomps down with oversized incisors to always cut the target's remaining HP cleanly in half, regardless of defenses.
+- **Hyper Fang** *(Rare)* — Bites fiercely with sharp front fangs for 80 base Normal damage and a 10% chance to make the foe flinch.

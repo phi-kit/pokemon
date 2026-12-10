@@ -32,3 +32,14 @@ Agile birds like Starly, Fletchling, and Squawkabilly constantly flush Nymble fr
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Nymble exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nymble has Swarm as its standard Ability, powering up Bug-type moves at low HP. Its Hidden Ability, Tinted Lens (Rare), doubles the damage of not-very-effective moves, making its attacks remarkably difficult to resist.
+
+### Signature, Rare & Uncommon Attacks
+
+- **First Impression** *(Rare)* — Strikes with immense Bug-type force at +2 priority, but can only be executed on the first turn after entering battle.
+- **Pounce** *(Uncommon)* — Pounces onto the target with a Bug-type physical attack that lowers the target's Speed by one stage.

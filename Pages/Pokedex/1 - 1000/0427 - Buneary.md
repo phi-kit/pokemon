@@ -31,3 +31,14 @@ Stealthy predators such as Glameow, Shinx, and Sneasel constantly stalk Buneary 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Buneary relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Buneary has Run Away for guaranteed wild escapes and Klutz, a Rare Ability that prevents the user from gaining any effect from its held item (often paired with Switcheroo). Its Hidden Ability is Limber, an Uncommon trait that grants complete immunity to paralysis.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dizzy Punch** *(Rare)* — Delivers a rhythmic 70-power Normal-type punch with a 20% chance to confuse the target.
+- **Healing Wish** *(Rare)* — The user faints so the next Pokémon switched in is fully restored in both HP and status.

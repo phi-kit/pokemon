@@ -36,3 +36,15 @@ Machamp fiercely contests alpine dominance with Tyranitar, Ursaring, and Salamen
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Machamp exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Machamp possesses Guts (Uncommon) and the Rare signature-like Ability No Guard, which guarantees perfect accuracy for all moves used by or targeting Machamp. Its Hidden Ability is Steadfast (Uncommon), boosting Speed if it flinches.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dynamic Punch** *(Rare)* — Machamp's signature combo with No Guard: a 100-power Fighting attack that never misses and always confuses the target.
+- **Cross Chop** *(Rare)* — A high-critical-hit 100-power Fighting strike that tears through defensive walls.
+- **Bullet Punch** *(Uncommon)* — Throws rapid Steel-type punches with +1 priority for 40 base damage, compensating for Machamp's modest Speed.

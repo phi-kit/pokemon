@@ -34,3 +34,15 @@ Opportunistic Cramorant and Kilowattrel harass Pelipper in midair, attempting to
 - **Immunities (0×):** Ground
 
 As a dual **Water / Flying**-type Pokémon, Pelipper exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pelipper gained Drizzle (Rare) as a standard Ability alongside Keen Eye, automatically summoning rain for five turns upon entering battle and cementing it as a premier weather setter. Its Hidden Ability, Rain Dish (Uncommon), heals 1/16 of its max HP each turn in the rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hurricane** *(Uncommon)* — A roaring 110-power Flying-type tempest that bypasses accuracy checks in Pelipper's own Drizzle rain and carries a 30% confusion chance.
+- **Tailwind** *(Uncommon)* — Whips up a turbulent breeze that doubles the Speed of the user's entire team for four turns.
+- **Stockpile** *(Uncommon)* — Stores up to three charges of energy, raising both Defense and Special Defense each time and fueling Spit Up or Swallow.

@@ -38,3 +38,15 @@ Mawile and Sableye share an intense subterranean rivalry, frequently clashing ov
 - **Immunities (0×):** Poison, Dragon
 
 As a dual **Steel / Fairy**-type Pokémon, Mawile exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Rock**, **Dragon**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Dragon**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dark**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mawile has Hyper Cutter (preventing Attack drops) or Intimidate, with Sheer Force (Uncommon) as its Hidden Ability to boost secondary-effect moves by 30%. Mega Mawile gains Huge Power (Rare), doubling its physical Attack to astronomical levels.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Play Rough** *(Uncommon)* — Tumbles with the foe for strong Fairy-type physical damage with a 10% chance to lower Attack.
+- **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that lets slow Mawile—and Mega Mawile—KO faster attackers before they move.
+- **Stockpile** *(Uncommon)* — Builds up to three defensive charges that boost Defense and Special Defense and power Spit Up or Swallow.

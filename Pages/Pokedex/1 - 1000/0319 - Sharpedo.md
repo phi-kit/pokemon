@@ -37,3 +37,15 @@ Sharpedo relentlessly stalks pods of Wailmer and Wailord, though the giant whale
 - **Immunities (0×):** Psychic
 
 As a dual **Water / Dark**-type Pokémon, Sharpedo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sharpedo has Rough Skin (Uncommon) and Hidden Ability Speed Boost (Rare), allowing it to accumulate Speed before attacking or Mega Evolving. Mega Sharpedo gains Strong Jaw (Rare), boosting biting moves like Crunch and Psychic Fangs by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psychic Fangs** *(Uncommon)* — Bites with psychic energy to shatter Reflect and Light Screen, gaining a 50% boost from Mega Sharpedo's Strong Jaw.
+- **Liquidation** *(Uncommon)* — Slams the target with a pressurized Water-type rush that has a 20% chance to lower Defense.
+- **Destiny Bond** *(Rare)* — If the user faints to an opponent's direct attack before its next action, the attacker faints alongside it.

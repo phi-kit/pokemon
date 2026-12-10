@@ -38,3 +38,15 @@ Scolipede is Centiskorch's sworn natural enemy, sparking brutal, venomous battle
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Fire / Bug**-type Pokémon, Centiskorch exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Ice**, **Fighting**, **Bug**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Centiskorch features Flash Fire (Uncommon) to absorb Fire moves and White Smoke (Rare) to block stat drops such as Intimidate. Its Hidden Ability, Flame Body (Uncommon), punishes physical attackers with a 30% chance to inflict a burn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fire Lash** *(Rare)* — Lashes the foe with a burning whip for 80 physical Fire damage while guaranteeing a one-stage Defense drop.
+- **Lunge** *(Rare)* — An 80-power Bug-type physical tackle that reliably lowers the target's Attack by one stage.
+- **Coil** *(Rare)* — Boosts Centiskorch's Attack, Defense, and Accuracy by one stage, making Power Whip and Fire Lash even deadlier.

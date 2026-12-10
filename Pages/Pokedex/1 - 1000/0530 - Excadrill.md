@@ -34,3 +34,15 @@ Excadrill wages relentless subterranean turf wars against Durant colonies, Gigal
 - **Immunities (0×):** Electric, Poison
 
 As a dual **Ground / Steel**-type Pokémon, Excadrill exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric** and **Poison**, heavy 0.25× resistance to **Rock**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Water**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Excadrill inherits Drilbur's elite ability roster: the Uncommon Sand Rush and Sand Force, plus the Rare Hidden Ability Mold Breaker. Sand Rush turns Excadrill into a terrifying sandstorm sweeper, while Mold Breaker allows its Earthquakes to hit Levitate users directly.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drill Run** *(Uncommon)* — A single-target Ground-type drill strike with a high critical-hit ratio that avoids hitting allies in doubles.
+- **Rapid Spin** *(Uncommon)* — Clears entry hazards and binding effects from the user's side of the field while raising Excadrill's Speed by one stage.
+- **Horn Drill** *(Rare)* — A lethal one-hit KO attack reflecting Excadrill's steel-plated subterranean boring prowess.

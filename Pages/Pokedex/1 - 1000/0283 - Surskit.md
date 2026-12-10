@@ -32,3 +32,14 @@ Swellow and Wingull swoop low over the surface to snatch Surskit before it can d
 - **Resistances (0.5×):** Water, Ice, Fighting, Ground, Steel
 
 As a dual **Bug / Water**-type Pokémon, Surskit exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Ice**, **Fighting**, **Ground**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Surskit has Swift Swim (Uncommon), doubling its Speed in rain to glide across water surfaces effortlessly. Its Hidden Ability, Rain Dish (Uncommon), steadily regenerates its HP while rain is active.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sticky Web** *(Rare)* — Weaves a sticky net around the opposing side of the field that lowers the Speed of any grounded foe switching in.
+- **Bubble Beam** *(Uncommon)* — Sprays a pressurized stream of bubbles for Water-type damage with a 10% chance to lower Speed.

@@ -33,3 +33,14 @@ Shroodle leaves pungent bite-marks on tree trunks to warn off prowling Meowth, S
 - **Immunities (0×):** Ghost
 
 As a dual **Poison / Normal**-type Pokémon, Shroodle exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Grass**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shroodle has Unburden (Uncommon), which doubles Speed once its held item is consumed or lost, and Pickpocket (Uncommon), which steals an attacker's item on contact. Its Hidden Ability, Prankster (Rare), gives +1 priority to all status moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic** *(Uncommon)* — Inflicts bad poisoning that deals escalating damage at the end of every turn.
+- **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before pivoting out to a teammate.

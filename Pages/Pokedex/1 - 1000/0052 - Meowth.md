@@ -35,3 +35,14 @@ Meowth routinely tangles with territorial Growlithe, Houndour, and Mankey over p
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Meowth relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Meowth has Pickup (Uncommon, scavenging items after battles) and Technician (Uncommon, multiplying moves with 60 or less base power by 1.5x). Its Hidden Ability is Unnerve, an Uncommon trait preventing foes from eating held Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Pay Day** *(Rare)* — Meowth's classic signature move that hurls coins for 40 base Normal damage (60 with Technician) and awards extra prize money after battle.
+- **Fake Out** *(Uncommon)* — A +3 priority, 40-power strike usable only on the first turn out that guarantees the target flinches and receives a Technician boost.

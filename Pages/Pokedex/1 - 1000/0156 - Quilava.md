@@ -32,3 +32,14 @@ Territorial Golduck and Quagsire drive Quilava away from canyon rivers whenever 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Quilava exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Quilava uses Blaze to heighten its Fire-type output when its health falls low. Its Uncommon Hidden Ability, Flash Fire, absorbs incoming Fire-type attacks harmlessly and channels the heat into a 50% boost for its own Fire moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Wheel** *(Uncommon)* — A fiery rolling tackle that thaws the user from freeze and has a 10% chance to burn the target.
+- **Inferno** *(Rare)* — Engulfs the target in an intense, low-accuracy blast of fire that guarantees a burn whenever it connects.

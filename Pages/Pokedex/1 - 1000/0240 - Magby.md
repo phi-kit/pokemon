@@ -32,3 +32,14 @@ Because Magby's small flames flicker weakly in sudden cold, it steers well clear
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Magby exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magby has Flame Body, risking a burn on physical attackers and halving Egg hatch steps. Its standard Hidden Ability, Vital Spirit, prevents sleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lava Plume** *(Uncommon)* — Engulfs all adjacent Pokémon in scarlet magma with a 30% burn chance.
+- **Belly Drum** *(Rare)* — Halves its own HP to max out its Attack stat to +6 stages.

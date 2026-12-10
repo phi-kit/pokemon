@@ -37,3 +37,15 @@ Seed-thieving Skwovet, Greedent, and Thievul are Morpeko's bitterest foes, as st
 - **Immunities (0×):** Psychic
 
 As a dual **Electric / Dark**-type Pokémon, Morpeko exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Electric**, **Flying**, **Ghost**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Fighting**, **Ground**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Morpeko has only one Ability, Hunger Switch (Unique). At the end of every turn, Morpeko automatically alternates between Full Belly Mode and Hangry Mode, changing the typing of its signature move Aura Wheel between Electric and Dark.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aura Wheel** *(Unique)* — Morpeko's signature 110-power physical attack that raises Speed by one stage and shifts between Electric-type (Full Belly Mode) and Dark-type (Hangry Mode).
+- **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before switching Morpeko out.
+- **Seed Bomb** *(Uncommon)* — An 80-power Grass-type physical attack that covers Ground-types trying to wall Aura Wheel.

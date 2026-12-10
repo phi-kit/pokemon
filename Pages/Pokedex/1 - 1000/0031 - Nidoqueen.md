@@ -34,3 +34,15 @@ Few predators dare confront Nidoqueen head-on, though territorial giants such as
 - **Immunities (0×):** Electric
 
 As a dual **Poison / Ground**-type Pokémon, Nidoqueen exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Rock**, **Steel**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Fighting**, **Bug**, **Rock**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ice**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nidoqueen has Poison Point (Uncommon) and Rivalry (Uncommon), but gains the Rare Hidden Ability Sheer Force upon evolving, which removes secondary effects from moves in exchange for a 30% power boost and negates Life Orb recoil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Earth Power** *(Uncommon)* — Erupts the ground beneath the target for 90 base special Ground damage; Sheer Force removes its 10% Special Defense drop to boost its power by 30%.
+- **Sludge Wave** *(Uncommon)* — Swamps all adjacent Pokémon in a toxic wave for 95 base Poison damage, becoming a powerhouse when amplified by Sheer Force.
+- **Superpower** *(Uncommon)* — Strikes with immense physical might for 120 base Fighting damage, lowering the user's own Attack and Defense by one stage.

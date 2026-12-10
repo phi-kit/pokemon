@@ -32,3 +32,14 @@ Jangmo-o's bold refusal to turn its back on any foe draws it into fierce scrapes
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Jangmo-o exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Jangmo-o has the Uncommon Abilities Bulletproof and Soundproof alongside the Hidden Ability Overcoat. Bulletproof grants immunity to ball and bomb moves, Soundproof blocks all sound-based moves, and Overcoat negates powder moves and weather damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Claw** *(Uncommon)* — A reliable Dragon-type physical slashing attack with no drawbacks.
+- **Work Up** *(Uncommon)* — A Normal-type setup move that boosts both Attack and Special Attack by one stage.

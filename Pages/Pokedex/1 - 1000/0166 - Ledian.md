@@ -35,3 +35,14 @@ Nocturnal hunters such as Noctowl, Ariados, and Murkrow stalk Ledian beneath the
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Ledian exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ledian carries Swarm and the Uncommon Ability Early Bird, waking twice as fast from sleep. Its Rare Hidden Ability, Iron Fist, increases the power of punching moves like Comet Punch, Mach Punch, and Drain Punch by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mach Punch** *(Uncommon)* — Throws a blindingly fast Fighting-type punch that always strikes first with +1 priority.
+- **Silver Wind** *(Uncommon)* — Whips up a gust of sparkling scales that carries a 10% chance to boost all of the user's stats.

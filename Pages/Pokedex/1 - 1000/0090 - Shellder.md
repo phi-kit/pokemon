@@ -32,3 +32,14 @@ Despite its diamond-hard bivalve shell, Shellder is pried open by powerful coast
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Shellder exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shellder has Shell Armor (Uncommon, blocking critical hits) and Skill Link (Rare, guaranteeing that multi-strike moves like Icicle Spear and Rock Blast always hit the maximum five times). Its Hidden Ability is Overcoat, an Uncommon trait blocking powder moves and weather damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Clamp** *(Unique)* — Historically the Shellder line's signature move, trapping the target for 35 base Water damage and dealing residual damage for four to five turns.
+- **Shell Smash** *(Rare)* — Lowers both defenses by one stage while sharply raising Attack, Special Attack, and Speed by two stages.

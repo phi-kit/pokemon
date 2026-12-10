@@ -32,3 +32,14 @@ Because Sunkern has virtually no defense beyond shaking its leaves, it is relent
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Sunkern exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sunkern possesses Chlorophyll and the Uncommon Ability Solar Power, which boosts Special Attack by 50% in harsh sunlight at the cost of 1/8 max HP per turn. Its Uncommon Hidden Ability is Early Bird.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Endeavor** *(Uncommon)* — Cuts the target's HP down to match the user's own remaining HP, dangerous when Sunkern is at 1 HP.
+- **Synthesis** *(Uncommon)* — Absorbs sunlight to recover HP, healing two-thirds of its health under harsh sun.

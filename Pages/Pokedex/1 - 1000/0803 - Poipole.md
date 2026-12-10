@@ -32,3 +32,14 @@ Poipole's mischievous venom sprays frequently irritate watchful island guardians
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Poipole exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Poipole possesses the Rare Ultra Beast Ability Beast Boost, raising its highest non-HP stat (usually Special Attack or Speed) by one stage upon knocking out a target.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Pulse** *(Uncommon)* — A Dragon-type special shockwave that Poipole must know in order to evolve into Naganadel.
+- **Venom Drench** *(Rare)* — A Poison-type status move that lowers the Attack, Special Attack, and Speed of poisoned opponents.

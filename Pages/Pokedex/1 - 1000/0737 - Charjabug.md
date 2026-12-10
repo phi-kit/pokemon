@@ -32,3 +32,14 @@ Despite its defensive husk, Charjabug is still harried by determined predators l
 - **Resistances (0.5×):** Electric, Grass, Fighting, Steel
 
 As a dual **Bug / Electric**-type Pokémon, Charjabug exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Charjabug possesses the Unique Ability Battery, exclusive to itself. Battery acts as a living power cell in Double Battles, boosting the power of its ally's special moves by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spark** *(Uncommon)* — An Electric-type physical tackle carrying a 30% chance to paralyze the target.
+- **Discharge** *(Uncommon)* — An Electric-type special attack that shocks all adjacent Pokémon with a 30% chance to inflict paralysis.

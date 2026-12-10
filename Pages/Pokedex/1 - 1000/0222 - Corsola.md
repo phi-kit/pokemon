@@ -38,3 +38,15 @@ Mareanie and Toxapex are Corsola's most relentless natural predators, trailing i
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Water / Rock**-type Pokémon, Corsola exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Corsola features Hustle and the Uncommon Ability Natural Cure, which heals status conditions upon switching out. Its Rare Hidden Ability, Regenerator, restores one-third of its max HP every time it withdraws from battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mirror Coat** *(Rare)* — Reflects special attacks back at the foe for double the damage taken.
+- **Power Gem** *(Uncommon)* — Fires a shimmering Rock-type beam from its sparkling coral branches.
+- **Recover** *(Uncommon)* — Regenerates its coral structure to restore half of its maximum HP.

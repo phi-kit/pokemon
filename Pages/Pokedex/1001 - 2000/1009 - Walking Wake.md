@@ -33,3 +33,15 @@ Walking Wake fiercely opposes futuristic anomalies such as Iron Leaves, Iron Bou
 - **Quad Resistances (0.25×):** Fire, Water
 
 As a dual **Water / Dragon**-type Pokémon, Walking Wake exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Walking Wake has only Protosynthesis (Rare, shared among Ancient Paradox Pokémon). Unlike typical Water-types, Walking Wake thrives on sun teams because harsh sunlight activates Protosynthesis while simultaneously empowering its signature move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hydro Steam** *(Unique)* — Walking Wake's signature 80-power special Water-type attack blasts boiling water that gains a 50% power boost in harsh sunlight instead of being weakened.
+- **Draco Meteor** *(Uncommon)* — Calls down meteors for 130-power Dragon-type STAB damage at the cost of a two-stage Special Attack drop.
+- **Flamethrower** *(Uncommon)* — Scorches Steel- and Grass-type foes with sun-boosted Fire coverage.

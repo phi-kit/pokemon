@@ -36,3 +36,14 @@ Young Vulpix is frequently targeted by larger forest predators such as Persian, 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Vulpix exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vulpix's standard Ability is Flash Fire, an Uncommon trait granting Fire immunity and a 50% boost to its own Fire moves when hit by one. Its Hidden Ability is Drought, a Rare weather-summoning Ability that immediately activates harsh sunlight for five turns upon entering battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Will-O-Wisp** *(Uncommon)* — Launches a sinister flame that inflicts a burn on the target, halving its physical Attack and dealing damage each turn.
+- **Inferno** *(Rare)* — Engulfs the foe in intense fire for 100 base power with 50% accuracy and a guaranteed burn on contact.

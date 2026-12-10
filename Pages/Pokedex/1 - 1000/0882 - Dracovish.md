@@ -33,3 +33,15 @@ Dracovish engages in devastating underwater clashes with Gyarados, Sharpedo, and
 - **Quad Resistances (0.25×):** Fire, Water
 
 As a dual **Water / Dragon**-type Pokémon, Dracovish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Water** and 0.5× resistance against **Steel**. On the downside, it must stay cautious against **Dragon** and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dracovish has Water Absorb (Uncommon) to heal from Water attacks and Strong Jaw (Uncommon), which boosts biting moves—including Fishious Rend—by an enormous 50%. Its Hidden Ability, Sand Rush (Uncommon), doubles its Speed in Sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fishious Rend** *(Rare)* — Exclusive to Dracovish and Arctovish, this 85-power Water-type bite doubles to 170 base power when moving first and is further multiplied 1.5x by Strong Jaw.
+- **Psychic Fangs** *(Rare)* — A Strong Jaw-boosted 85-power Psychic-type bite that shatters opposing Reflect and Light Screen.
+- **Outrage** *(Uncommon)* — A 120-power Dragon-type rampage lasting two to three turns for overwhelming neutral damage.

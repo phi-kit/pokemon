@@ -35,3 +35,14 @@ Ferroseed fires volleys of metal needles when startled by reckless tunnelers lik
 - **Immunities (0×):** Poison
 
 As a dual **Grass / Steel**-type Pokémon, Ferroseed exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ferroseed possesses the Rare standard ability Iron Barbs, which inflicts one-eighth of the attacker's maximum HP in recoil damage whenever Ferroseed is hit by a contact move. It has no Hidden Ability, keeping Iron Barbs guaranteed.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gyro Ball** *(Uncommon)* — Spins rapidly into the target, dealing Steel-type physical damage up to 150 base power the slower Ferroseed is than its foe.
+- **Leech Seed** *(Uncommon)* — Saps one-eighth of the target's max HP every turn to sustain Ferroseed's defensive walling.

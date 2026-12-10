@@ -34,3 +34,15 @@ Whimsicott's relentless habit of scattering cotton and rearranging belongings ea
 - **Immunities (0×):** Dragon
 
 As a dual **Grass / Fairy**-type Pokémon, Whimsicott exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Whimsicott is famed for its Rare standard ability Prankster, which grants +1 priority to Tailwind, Encore, Taunt, and Stun Spore, alongside Infiltrator and the Hidden Ability Chlorophyll. Prankster makes Whimsicott one of the most iconic support Pokémon in competitive doubles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tailwind** *(Uncommon)* — Whips up a turbulent wind that doubles the entire team's Speed for four turns, executed with +1 priority through Prankster.
+- **Cotton Guard** *(Rare)* — Raises Whimsicott's Defense by three stages in a single turn by shielding itself in dense cotton.
+- **Moonblast** *(Uncommon)* — Channels lunar power into a 95-power Fairy-type special attack with a 30% chance to lower the target's Special Attack.

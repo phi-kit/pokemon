@@ -35,3 +35,15 @@ Earth-shattering burrowers like Excadrill and boulder-hurling Rhyperior disrupt 
 - **Immunities (0×):** Poison
 
 As a dual **Rock / Steel**-type Pokémon, Probopass exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Probopass has Sturdy, blocking OHKOs from full HP, and Magnet Pull, a Rare trapping Ability that prevents opposing Steel-type Pokémon from escaping. Its Hidden Ability is Sand Force, an Uncommon trait that strengthens Ground-, Rock-, and Steel-type moves by 30% in sandstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Zap Cannon** *(Rare)* — Blasts the foe with a 120-power electromagnetic orb that is guaranteed to inflict paralysis if its 50% accuracy connects.
+- **Power Gem** *(Uncommon)* — Attacks with a ray of sparkling gemstone light for reliable 80-power special Rock-type damage.
+- **Lock-On** *(Rare)* — Takes dead aim at the target so the user's very next move—such as Zap Cannon—is guaranteed to hit.

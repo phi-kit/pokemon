@@ -38,3 +38,15 @@ Gyarados engages in cataclysmic territorial battles with Tyranitar along jagged 
 - **Immunities (0×):** Ground
 
 As a dual **Water / Flying**-type Pokémon, Gyarados exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gyarados has Intimidate (Uncommon, dropping opposing Attack on switch-in) and the Rare Hidden Ability Moxie, which raises Attack by one stage after every knockout to fuel unstoppable sweeps. Mega Gyarados gains the Rare Mold Breaker, bypassing Sturdy, Levitate, and Unaware.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Dance** *(Rare)* — Performs a vigorous serpentine dance that raises both Attack and Speed by one stage each.
+- **Bounce** *(Uncommon)* — Springs high into the sky on turn one and crashes down on turn two for 85 base Flying damage with a 30% paralysis chance.
+- **Waterfall** *(Uncommon)* — Charges through water for 80 base physical Water damage and a 20% chance to flinch.

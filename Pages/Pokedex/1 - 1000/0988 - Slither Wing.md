@@ -33,3 +33,15 @@ Slither Wing locks into fierce territorial battles with its futuristic mirror Ir
 - **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
 
 As a dual **Bug / Fighting**-type Pokémon, Slither Wing exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Slither Wing carries Protosynthesis (Rare, shared among Ancient Paradox Pokémon) as its sole Ability. Harsh sunlight or Booster Energy amplifies its towering 135 Attack stat by 30%, turning its priority and Fighting moves into devastating blows.
+
+### Signature, Rare & Uncommon Attacks
+
+- **First Impression** *(Rare)* — Delivers a +2 priority 90-power Bug-type strike on Slither Wing's first turn in battle, picking off faster sweepers.
+- **Morning Sun** *(Uncommon)* — Restores HP based on weather, recovering two-thirds of its max HP in the harsh sunlight that activates Protosynthesis.
+- **Close Combat** *(Uncommon)* — Unleashes a 120-power Fighting-type STAB barrage at the cost of lowering its own defenses by one stage.

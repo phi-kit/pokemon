@@ -36,3 +36,14 @@ Darumaka's boisterous energy frequently sparks scuffles with territorial Sandile
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Darumaka exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Darumaka has the Uncommon ability Hustle, which raises its Attack by 50% at the cost of a 20% drop in physical move accuracy. Its Hidden Ability is Inner Focus, preventing flinching and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Sacrifices half of Darumaka's maximum HP to immediately maximize its Attack stat to +6 stages.
+- **Flare Blitz** *(Uncommon)* — Cloaks Darumaka in blazing fire for a 120-power physical charge with recoil and a 10% burn chance.

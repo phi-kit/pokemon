@@ -32,3 +32,14 @@ Nacli must constantly evade Machop and Timburr, which pry loose chunks of its mi
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Nacli exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nacli boasts the signature Ability Purifying Salt (Unique to its line), granting total immunity to status conditions and halving damage from Ghost-type attacks. It also has Sturdy and the Hidden Ability Clear Body (Uncommon), which prevents stat drops.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Smack Down** *(Uncommon)* — Throws a projectile to deal Rock-type damage and knock airborne or Levitating foes down to the ground.
+- **Stealth Rock** *(Uncommon)* — Scatters pointed stones around the opposing team that deal Rock-type damage to foes switching in.

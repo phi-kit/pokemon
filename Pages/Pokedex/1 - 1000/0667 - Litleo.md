@@ -33,3 +33,15 @@ Solitary Litleo that venture too far from their pride are targeted by opportunis
 - **Immunities (0×):** Ghost
 
 As a dual **Fire / Normal**-type Pokémon, Litleo exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Litleo has Rivalry and Unnerve as standard abilities, the latter preventing opponents from eating Berries. Its Hidden Ability is the Rare Moxie, which raises Litleo's Attack stat by one stage every time it knocks out another Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Noble Roar** *(Rare)* — Introduced with the Litleo line, this intimidating roar lowers both the target's Attack and Special Attack by one stage.
+- **Overheat** *(Uncommon)* — Unleashes a full-power 130-base-power Fire-type blast that sharply lowers Litleo's Special Attack by two stages afterward.
+- **Incinerate** *(Uncommon)* — Scorches opposing Pokémon with Fire-type damage and destroys any Berries or Gems they are holding.

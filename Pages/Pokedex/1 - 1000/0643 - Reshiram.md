@@ -33,3 +33,15 @@ Reshiram shares an eternal, world-shaking philosophical and elemental rivalry wi
 - **Quad Resistances (0.25×):** Fire, Grass
 
 As a dual **Dragon / Fire**-type Pokémon, Reshiram exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Dragon**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Grass** and 0.5× resistance against **Electric**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Rock**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Reshiram possesses the Unique ability Turboblaze, which ignores opposing defensive abilities such as Flash Fire, Sturdy, Multiscale, and Thick Fat when attacking. This ensures its scorching Fire-type blasts burn straight through virtually any defensive trait.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Blue Flare** *(Unique)* — Reshiram's signature 130-power Fire-type special inferno that engulfs the target in intense blue flames with a 20% chance to burn.
+- **Fusion Flare** *(Rare)* — Reshiram's signature 100-power Fire-type fireball that doubles in power to 200 if used immediately after an ally's or foe's Fusion Bolt.
+- **Draco Meteor** *(Rare)* — Unleashes 130-power Dragon-type meteors off Reshiram's 150 base Special Attack, bypassing Multiscale via Turboblaze.

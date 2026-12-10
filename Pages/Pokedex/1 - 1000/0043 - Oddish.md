@@ -33,3 +33,14 @@ During the day, foraging Pidgey, Spearow, and Rattata often mistake Oddish's exp
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Oddish exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Oddish's standard Ability is Chlorophyll, an Uncommon weather trait that doubles Speed in harsh sunlight. Its Hidden Ability is Run Away, allowing guaranteed escape from wild encounters.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Moonblast** *(Uncommon)* — Draws upon lunar energy for 95 base Fairy damage with a 30% chance to drop Special Attack.
+- **Strength Sap** *(Rare)* — Lowers the target's Attack by one stage and heals the user by an amount equal to the target's Attack stat.

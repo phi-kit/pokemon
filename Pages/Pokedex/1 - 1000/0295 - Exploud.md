@@ -31,3 +31,15 @@ Stoic alpine brawlers such as Machamp and Hariyama meet Exploud's earth-shaking 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Exploud relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Exploud carries Soundproof (Uncommon) normally, while its Hidden Ability Scrappy (Rare) lets its signature Normal-type sonic blasts bypass Ghost-type immunity and ignore Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Boomburst** *(Rare)* — A monstrous 140-power sound-based Normal-type shockwave that hits every adjacent Pokémon through Substitutes—virtually unresisted with Scrappy.
+- **Hyper Voice** *(Uncommon)* — Unleashes a booming Normal-type sound wave that strikes all opposing Pokémon.
+- **Uproar** *(Uncommon)* — Attacks continuously for three turns while keeping all Pokémon on the field awake.

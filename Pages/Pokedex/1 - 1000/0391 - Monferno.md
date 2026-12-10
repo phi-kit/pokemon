@@ -33,3 +33,14 @@ Swift river hunters such as Floatzel and Golduck fiercely contest mountain strea
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Fire / Fighting**-type Pokémon, Monferno exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Monferno carries Blaze, an Uncommon starter Ability that powers up Fire-type attacks by 50% at critical HP. Its Hidden Ability is Iron Fist, a Rare Ability that grants a 20% damage bonus to all punching techniques such as Mach Punch and Fire Punch.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mach Punch** *(Uncommon)* — Strikes the target with blinding speed using a Fighting-type punch that has +1 priority.
+- **Flame Wheel** *(Uncommon)* — A fiery rolling tackle that can thaw a frozen user and has a 10% chance to burn the target.

@@ -36,3 +36,15 @@ Garbodor is actively preyed upon by voracious Muk, which devour its toxic bulk w
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Garbodor exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Garbodor combines Stench and the Uncommon Weak Armor with the Uncommon Hidden Ability Aftermath. Paired with a Rocky Helmet, Aftermath Garbodor punishes physical contact attackers for massive chip damage upon fainting.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gunk Shot** *(Uncommon)* — Launches filthy garbage at the foe for 120-power physical Poison damage with a 30% chance to poison.
+- **Clear Smog** *(Uncommon)* — Strikes with an unavoidable burst of Poison smog that immediately wipes away all of the opponent's stat boosts.
+- **Belch** *(Rare)* — A 120-power special Poison-type blast that can only be used after Garbodor has consumed a held Berry in battle.

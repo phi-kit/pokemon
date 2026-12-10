@@ -32,3 +32,14 @@ Zebstrika frequently erupts into explosive territorial clashes with stubborn Bou
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Zebstrika exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zebstrika retains Lightning Rod, the Rare Motor Drive, and the Uncommon Hidden Ability Sap Sipper. All three abilities grant valuable type immunities that convert incoming attacks into stat boosts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ion Deluge** *(Rare)* — Electrifies the battlefield for the turn, converting Normal-type moves into Electric-type moves to trigger Motor Drive or Lightning Rod.
+- **Wild Charge** *(Uncommon)* — Shrouds Zebstrika in electricity for a high-speed 90-power physical charge that deals recoil damage.

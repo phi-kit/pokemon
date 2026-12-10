@@ -33,3 +33,14 @@ Once Igglybuff starts rolling uncontrollably downhill, opportunistic Meowth, Poo
 - **Immunities (0×):** Ghost, Dragon
 
 As a dual **Normal / Fairy**-type Pokémon, Igglybuff exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ghost** and **Dragon** and 0.5× resistance against **Bug** and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Igglybuff carries Cute Charm and the Uncommon Ability Competitive, which sharply boosts Special Attack by two stages whenever a foe lowers one of its stats. Its Rare Hidden Ability, Friend Guard, shields teammates by cutting incoming damage by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Perish Song** *(Rare)* — Sings an eerie melody that causes every Pokémon hearing it to faint after three turns unless they switch out.
+- **Sweet Kiss** *(Uncommon)* — Plants an adorable kiss on the target that leaves it bewildered and confused.

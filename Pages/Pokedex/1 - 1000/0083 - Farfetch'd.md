@@ -37,3 +37,15 @@ Because wild leeks are scarce and prized, Farfetch'd fiercely battles rival fora
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Farfetch'd exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Farfetch'd has Keen Eye and Inner Focus (Uncommon), plus the Rare Hidden Ability Defiant, which boosts Attack by two stages when a stat is lowered. Galarian Farfetch'd has Steadfast and the Rare Scrappy, letting Normal and Fighting moves hit Ghost-types.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Blade** *(Uncommon)* — Slashes with its leek stalk for 90 base Grass damage with an elevated critical-hit ratio, guaranteeing crits when holding the Leek item.
+- **First Impression** *(Rare)* — A +2 priority, 90-power Bug strike usable only on the first turn Farfetch'd enters battle.
+- **Night Slash** *(Uncommon)* — Strikes for 70 base Dark damage with a high critical-hit rate that pairs seamlessly with its signature Leek.

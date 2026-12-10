@@ -32,3 +32,15 @@ Tree-climbing hunters like Glameow and Sneasel stalk Pachirisu along high branch
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Pachirisu exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pachirisu can have Run Away or Pickup as its standard Abilities, the latter letting it scavenge items after battle. Its Hidden Ability is Volt Absorb, an Uncommon defensive trait that grants immunity to Electric-type moves and heals 25% of its maximum HP when hit by one.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nuzzle** *(Rare)* — Rubs its electrified cheeks against the target for light damage that is guaranteed to inflict paralysis.
+- **Super Fang** *(Uncommon)* — Bites with sharp rodent teeth to cut the target's current HP in half.
+- **Follow Me** *(Rare)* — Draws all single-target opposing attacks in Double Battles onto the user for the turn, famously protecting teammates.

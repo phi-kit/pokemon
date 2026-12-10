@@ -32,3 +32,14 @@ Startled by loud noises, Roggenrola is frequently rattled and displaced by aggre
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Roggenrola exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Roggenrola has Sturdy (surviving any full-HP hit with 1 HP) and Weak Armor, along with the Uncommon Hidden Ability Sand Force. Sand Force boosts the power of Rock-, Ground-, and Steel-type moves by 30% during a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Gem** *(Uncommon)* — Fires a beam of shimmering light from its crystalline core to deal reliable special Rock-type damage.
+- **Stone Edge** *(Uncommon)* — Stabs the target from below with sharpened stones, carrying 100 base power and an elevated critical-hit ratio.

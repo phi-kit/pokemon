@@ -32,3 +32,15 @@ Swooping coastal birds like Pelipper and Kilowattrel patrol Froakie's ponds from
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Froakie exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Froakie has Torrent as its standard ability, boosting Water-type moves by 50% at low HP. Its Hidden Ability is the Rare Protean, which transforms Froakie's type to match the type of whatever move it is about to use, granting universal STAB and defensive unpredictability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Camouflage** *(Rare)* — Alters Froakie's elemental type to match the surrounding terrain, such as becoming Grass-type on Grassy Terrain or Electric-type on Electric Terrain.
+- **Toxic Spikes** *(Uncommon)* — Lays a trap of poison spikes around the opposing team's feet, poisoning grounded foes upon switching in and badly poisoning them with two layers.
+- **Bounce** *(Uncommon)* — Leaps high into the air on the first turn to avoid most attacks, then crashes down on the second turn with a 30% chance to paralyze the target.

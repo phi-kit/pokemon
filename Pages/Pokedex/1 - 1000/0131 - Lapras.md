@@ -37,3 +37,15 @@ Lapras must constantly stay vigilant against ruthless oceanic raiders such as Sh
 - **Quad Resistances (0.25×):** Ice
 
 As a dual **Water / Ice**-type Pokémon, Lapras exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lapras has Water Absorb (Uncommon, healing 25% HP from Water moves) and Shell Armor (Uncommon, blocking critical hits). Its Hidden Ability is Hydration (Uncommon), curing all status conditions every turn in rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — A 70-power special Ice move with a 10% freeze chance that is uniquely super-effective against Water-type Pokémon.
+- **Perish Song** *(Rare)* — Lapras's haunting chorus that faints all Pokémon on the field in three turns unless they switch out.
+- **Sheer Cold** *(Rare)* — A sub-zero one-hit knockout move that instantly faints non-Ice targets when its 30% accuracy lands.

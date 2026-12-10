@@ -33,3 +33,15 @@ Klinklang fiercely repels subterranean titans like Excadrill, Gigalith, and Aggr
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Klinklang exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Klinklang features the Uncommon Plus, Minus, and Hidden Ability Clear Body, protecting its boosted stats from Intimidate and drops. Its mechanical design is built around sweeping with its signature gear-driven techniques.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shift Gear** *(Rare)* — Klinklang's signature setup move, boosting Attack by one stage and Speed by two stages to outrun nearly the entire metagame.
+- **Gear Grind** *(Rare)* — Klinklang's signature double-hit Steel-type attack, slamming foes twice for 50 base power per gear to shatter Focus Sash and Sturdy.
+- **Magnetic Flux** *(Rare)* — Manipulates magnetic fields to raise the Defense and Special Defense of all allies with Plus or Minus.

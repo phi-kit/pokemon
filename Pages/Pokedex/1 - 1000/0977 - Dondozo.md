@@ -32,3 +32,15 @@ Directed by its tactical partner, Dondozo overpowers rival lake predators such a
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Dondozo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dondozo has Unaware (Rare), allowing it to ignore opposing stat boosts when taking or dealing damage, and Oblivious, which prevents infatuation, Taunt, and Intimidate. Its Hidden Ability, Water Veil, grants immunity to burns.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Order Up** *(Unique)* — Dondozo's signature Dragon-type attack dishes out 80-power damage and, if a Tatsugiri is inside its mouth via Commander, raises Attack (Curly), Defense (Droopy), or Speed (Stretchy) by one stage.
+- **Wave Crash** *(Uncommon)* — Unleashes a massive 120-power physical Water-type crash at the cost of recoil damage.
+- **Yawn** *(Uncommon)* — Induces drowsiness that puts the target to sleep at the end of the next turn, forcing switches.

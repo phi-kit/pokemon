@@ -33,3 +33,15 @@ Dragalge wages a fierce, longstanding rivalry with Clawitzer across Kalosian ree
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Poison / Dragon**-type Pokémon, Dragalge exerts strong offensive pressure with its native STAB attacks against **Grass**, **Dragon**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Fighting**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ground**, **Psychic**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dragalge features Poison Point and the Uncommon Poison Touch as standard abilities. Its Hidden Ability is the Rare Adaptability, doubling the power of its Poison- and Dragon-type STAB moves and turning it into a fearsome special wallbreaker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Venom Drench** *(Rare)* — Showers any poisoned opposing Pokémon in toxic fluid, reducing their Attack, Special Attack, and Speed by one stage.
+- **Draco Meteor** *(Rare)* — Summons comets from the sky for 130-base-power Dragon-type damage—supercharged by Adaptability—while sharply lowering Dragalge's Special Attack by two stages.
+- **Sludge Wave** *(Uncommon)* — Strikes all surrounding Pokémon with a heavy wave of Adaptability-boosted sludge that carries a 10% chance to poison.

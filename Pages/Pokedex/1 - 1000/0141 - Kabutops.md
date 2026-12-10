@@ -34,3 +34,15 @@ Kabutops wages a primordial rivalry with Omastar for dominance over ancient coas
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Water**-type Pokémon, Kabutops exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kabutops retains Swift Swim (Uncommon), Battle Armor (Uncommon), and Weak Armor (Uncommon), excelling as a lethal physical rain sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stone Edge** *(Uncommon)* — Strikes with sharpened rock blades for 100 base physical Rock damage and an elevated critical-hit ratio.
+- **Aqua Jet** *(Uncommon)* — A +1 priority 40-power Water strike that finishes off weakened faster threats.
+- **Leech Life** *(Uncommon)* — Slashes for 80 base Bug damage while restoring 50% of the damage dealt as HP.

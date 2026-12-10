@@ -32,3 +32,15 @@ Sudden downpours and chilly drafts brought by Pelipper and Castform dampen Bello
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Bellossom exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bellossom possesses Chlorophyll, doubling its Speed in harsh sunlight. Its Uncommon Hidden Ability, Healer, grants a 30% chance at the end of each turn to cure an adjacent ally's status condition in multi-battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — Performs a mesmerizing mystical dance that simultaneously raises Special Attack, Special Defense, and Speed by one stage.
+- **Strength Sap** *(Rare)* — Restores HP equal to the target's Attack stat while lowering the target's Attack by one stage.
+- **Petal Dance** *(Uncommon)* — Attacks continuously for two to three turns in a flurry of 120-power petals before becoming confused.

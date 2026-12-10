@@ -33,3 +33,14 @@ Sharp-clawed hunters like Weavile and Grimmsnarl actively stalk Drakloak through
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Dragon / Ghost**-type Pokémon, Drakloak exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drakloak inherits Clear Body (Uncommon) to block Intimidate and stat drops, Infiltrator (Uncommon) to pierce barriers and Substitutes, and Cursed Body (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Pulse** *(Uncommon)* — Fires an 85-power Dragon-type shockwave with reliable accuracy.
+- **Phantom Force** *(Uncommon)* — A two-turn 90-power Ghost-type physical strike that vanishes on turn one and pierces Protect on turn two.

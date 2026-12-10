@@ -35,3 +35,14 @@ Roving Poochyena and Meowth frequently ambush Zigzagoon to steal the shiny trink
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Zigzagoon relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zigzagoon has Pickup, which passively gathers free items after battles, or Gluttony (Uncommon), which causes it to eat pinch Berries at 50% HP instead of 25%. Its Hidden Ability, Quick Feet (Uncommon), boosts its Speed by 50% while afflicted with a status condition.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Halves the user's maximum HP to immediately maximize its Attack stat to +6 stages, setting up devastating physical sweeps.
+- **Covet** *(Uncommon)* — Approaches the target endearingly before dealing Normal-type damage and stealing the foe's held item if the user holds none.

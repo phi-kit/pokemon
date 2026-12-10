@@ -33,3 +33,15 @@ Sandy Shocks unleashes jagged arcs of lightning against futuristic rivals such a
 - **Immunities (0×):** Electric
 
 As a dual **Electric / Ground**-type Pokémon, Sandy Shocks exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Flying**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**, **Flying**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sandy Shocks has only Protosynthesis (Rare, shared among Ancient Paradox Pokémon). Activating Protosynthesis via harsh sunlight or Booster Energy elevates its high Special Attack or Speed, amplifying its potent Electric/Ground offensive coverage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Earth Power** *(Uncommon)* — Erupts the earth beneath the target for 90-power special Ground-type STAB damage with a 10% chance to lower Special Defense.
+- **Volt Switch** *(Uncommon)* — Strikes with special Electric-type STAB damage and immediately pivots out to a teammate.
+- **Gravity** *(Rare)* — Intensifies gravity for five turns, grounding Flying-types and Levitate users so Earth Power hits them and boosting move accuracy.

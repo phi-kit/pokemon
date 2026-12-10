@@ -37,3 +37,15 @@ Thundurus relentlessly clashes with Tornadus in sky-splitting tempests, drawing 
 - **Immunities (0×):** Ground
 
 As a dual **Electric / Flying**-type Pokémon, Thundurus exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Thundurus Incarnate features the Rare Prankster (granting priority Thunder Wave and Taunt) and the Rare Hidden Ability Defiant, whereas Thundurus Therian possesses the Uncommon Volt Absorb, healing from Electric moves. Defiant lets it punish Intimidate leads in doubles, while Therian boasts a massive 145 Special Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wildbolt Storm** *(Unique)* — Thundurus's signature 100-power Electric-type spread storm that strikes all opposing Pokémon with a 20% paralysis chance and never misses in rain.
+- **Nasty Plot** *(Uncommon)* — Sharply boosts Thundurus's Special Attack by two stages, gaining +1 priority on its Incarnate form via Prankster.
+- **Thunder Wave** *(Uncommon)* — Paralyzes the opponent with +1 priority under Prankster, famously halting opposing sweepers in their tracks.

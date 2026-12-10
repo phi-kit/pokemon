@@ -33,3 +33,14 @@ Palpitoad clashes fiercely with territorial wetland predators like Krokorok, Bas
 - **Immunities (0×):** Electric
 
 As a dual **Water / Ground**-type Pokémon, Palpitoad exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Palpitoad pairs Swift Swim and Hydration with the Uncommon Hidden Ability Water Absorb, giving its Water/Ground typing a single weakness (Grass) and a handy Water immunity. Its rain synergy makes it versatile on weather teams.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Strikes all opposing foes with a surging torrent of muddied water that has a 30% chance to drop accuracy.
+- **Echoed Voice** *(Uncommon)* — Resonates through Palpitoad's vibrating head bumps, growing stronger with each consecutive use.

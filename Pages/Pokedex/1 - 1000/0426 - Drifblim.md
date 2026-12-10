@@ -34,3 +34,15 @@ Territorial Honchkrow flocks tear fiercely through drifting Drifblim herds that 
 - **Immunities (0×):** Normal, Fighting, Ground
 
 As a dual **Ghost / Flying**-type Pokémon, Drifblim exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Ground**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass** and **Poison**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drifblim carries Aftermath, a Rare Ability that punishes contact-move KOs with 25% recoil damage, or Unburden, an Uncommon Ability that doubles Speed after losing its held item. Its Hidden Ability is Flare Boost, a Rare Ability unique to the Drifloon line that boosts Special Attack by 50% whenever it is burned.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Phantom Force** *(Rare)* — Vanishes on turn one and strikes on turn two for 90 Ghost-type power, bypassing Protect and Detect.
+- **Strength Sap** *(Rare)* — Drains the foe's strength to heal massive HP based on the target's Attack while dropping its Attack by one stage.
+- **Destiny Bond** *(Rare)* — Forces an opponent that knocks out Drifblim before its next turn to faint alongside it.

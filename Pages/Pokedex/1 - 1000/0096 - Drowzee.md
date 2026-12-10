@@ -32,3 +32,14 @@ Drowzee is stalked through the dusk by dark-furred predators like Houndour, Murk
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Drowzee exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drowzee has Insomnia (Uncommon, preventing sleep) and Forewarn (Rare, revealing the highest-base-power move on the opposing team upon entering battle). Its Hidden Ability is Inner Focus (Uncommon), blocking flinching and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hypnosis** *(Uncommon)* — Lulls the opponent into sleep at 60% accuracy, setting up Dream Eater.
+- **Dream Eater** *(Uncommon)* — Deals 100 base Psychic damage to a sleeping foe and recovers 50% of the damage inflicted.

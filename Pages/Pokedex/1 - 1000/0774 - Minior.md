@@ -37,3 +37,14 @@ High in the ozone layer, Minior is a primary food source for the sky dragon Rayq
 - **Immunities (0×):** Ground
 
 As a dual **Rock / Flying**-type Pokémon, Minior exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Bug**. On the downside, it must stay cautious against **Water**, **Electric**, **Ice**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Minior has the Unique Ability Shields Down, exclusive to itself. While above 50% HP, Minior stays in its defensive Meteor Form with immunity to all status conditions; once it drops to half HP or less, its shell shatters into Core Form, trading defenses for high Attack, Special Attack, and Speed.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — A high-risk Normal-type setup move that sharply raises Attack, Special Attack, and Speed by two stages while lowering Defense and Special Defense.
+- **Power Gem** *(Uncommon)* — A Rock-type special attack that fires a dazzling ray of gemstone-like light.

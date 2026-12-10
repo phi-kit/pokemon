@@ -39,3 +39,15 @@ Aggron and Tyranitar are legendary alpine rivals, erupting into earth-shattering
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Rock**-type Pokémon, Aggron exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Normal** and **Flying**, and 0.5× resistance against **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Fighting** and **Ground** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Aggron uses Sturdy, Rock Head (Uncommon)—enabling recoil-free Head Smash—and Hidden Ability Heavy Metal (Uncommon). Mega Aggron sheds its Rock typing and gains Filter (Rare), reducing super effective damage taken by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — A cataclysmic 150-power Rock-type collision that normally inflicts massive 50% recoil, completely negated by Rock Head.
+- **Metal Burst** *(Rare)* — Strikes back for 1.5 times the damage received from the last opposing attack that turn.
+- **Heavy Slam** *(Uncommon)* — Uses Aggron's colossal metallic weight to deal devastating Steel-type physical damage.

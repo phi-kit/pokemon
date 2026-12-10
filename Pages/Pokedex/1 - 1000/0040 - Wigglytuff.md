@@ -33,3 +33,15 @@ Wigglytuff is harassed by sharp-clawed raiders like Weavile, Persian, and Bishar
 - **Immunities (0×):** Ghost, Dragon
 
 As a dual **Normal / Fairy**-type Pokémon, Wigglytuff exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ghost** and **Dragon** and 0.5× resistance against **Bug** and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wigglytuff features Cute Charm (Uncommon) and the Rare Competitive, punishing Intimidate or stat drops with a +2 Special Attack boost. Its Hidden Ability is Frisk, an Uncommon utility trait that reveals the held items of opposing Pokémon on entry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sing** *(Rare)* — Sings a soothing melody that puts the target to sleep when it lands.
+- **Hyper Voice** *(Uncommon)* — Emits a loud 90-power sound-based blast that strikes through Substitute and hits both foes in Double Battles.
+- **Wish** *(Rare)* — Makes a healing wish that restores half of Wigglytuff's massive max HP to whichever ally is active at the end of the next turn.

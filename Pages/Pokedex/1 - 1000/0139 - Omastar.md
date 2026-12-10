@@ -34,3 +34,15 @@ Omastar maintains an ancient, bitter rivalry with Kabutops across deep marine sh
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Water**-type Pokémon, Omastar exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Omastar retains Swift Swim (Uncommon) for rain-sweeping Speed, Shell Armor (Uncommon), and the Hidden Ability Weak Armor (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Turns Omastar into a terrifying special sweeper by doubling its Special Attack and Speed in a single turn.
+- **Meteor Beam** *(Rare)* — Raises Special Attack by one stage on turn one before firing a 120-power special Rock beam on turn two.
+- **Spike Cannon** *(Rare)* — Fires sharp spikes two to five times for 20 base Normal damage per hit.

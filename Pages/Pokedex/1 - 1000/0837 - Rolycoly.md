@@ -32,3 +32,14 @@ Burrowing rivals like Excadrill and Diglett frequently collapse Rolycoly's favor
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Rolycoly exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rolycoly features Steam Engine (Rare, exclusive to its evolutionary line), which maximizes its Speed by six stages whenever it is struck by a Fire- or Water-type attack. It also has Heatproof (Rare), halving Fire damage and burn damage, and Flash Fire (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Smack Down** *(Uncommon)* — Hurls a rock to deal damage and ground Flying-type or Levitating targets.
+- **Rapid Spin** *(Uncommon)* — Spins rapidly to remove entry hazards while boosting Speed by one stage.

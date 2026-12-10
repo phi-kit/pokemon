@@ -33,3 +33,14 @@ Spearow maintains a bitter, constant rivalry with Pidgey and Pidgeotto over nest
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Spearow exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spearow's standard Ability is Keen Eye, preventing accuracy drops and ignoring opponent evasion boosts. Its Hidden Ability is Sniper, a Rare offensive trait that increases the damage multiplier of critical hits from 1.5x to 2.25x.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drill Peck** *(Rare)* — A corkscrewing beak attack that deals 80 base physical Flying damage with 100% accuracy and no drawbacks.
+- **Mirror Move** *(Rare)* — Mimics the last attack used by the opponent and fires it right back.

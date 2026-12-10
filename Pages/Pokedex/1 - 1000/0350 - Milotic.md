@@ -32,3 +32,15 @@ High-voltage hunters like Lanturn and Manectric patrolling stormy lakefronts dis
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Milotic exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Milotic features Marvel Scale (Rare), which boosts its Defense by 50% while afflicted with a status condition, or Competitive (Rare), sharply raising its Special Attack by two stages whenever any stat is lowered by a foe. Its Hidden Ability, Cute Charm (Uncommon), can infatuate contact attackers.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Recover** *(Uncommon)* — Restores half of Milotic's HP in one turn, allowing Marvel Scale sets to outlast almost any foe.
+- **Coil** *(Uncommon)* — Raises Attack, Defense, and accuracy by one stage each, making Hypnosis and Hydro Pump far more reliable.
+- **Mirror Coat** *(Uncommon)* — Retaliates against any special attack that hits it that turn for double the damage received.

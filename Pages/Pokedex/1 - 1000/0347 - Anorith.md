@@ -32,3 +32,14 @@ Territorial Crawdaunt and Carvanha patrol the same coastal rock pools, snapping 
 - **Resistances (0.5×):** Normal, Poison
 
 As a dual **Rock / Bug**-type Pokémon, Anorith exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Anorith has Battle Armor (Uncommon), blocking all critical hits against it. Its Hidden Ability, Swift Swim (Uncommon), doubles its Speed in rain to make it a surprisingly fast Fossil attacker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crush Claw** *(Rare)* — Slashes the opponent with sharp claws for Normal-type damage and a 50% chance to lower Defense.
+- **X-Scissor** *(Uncommon)* — Carves the foe with crossed claws for reliable Bug-type physical damage.

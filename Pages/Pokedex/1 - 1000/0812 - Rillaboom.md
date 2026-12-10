@@ -36,3 +36,15 @@ Noise-averse forest predators like Hatterene violently resent Rillaboom's thunde
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Rillaboom exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rillaboom has Overgrow as its standard Ability and Grassy Surge (Rare) as its Hidden Ability. Grassy Surge instantly carpets the battlefield in Grassy Terrain upon entry, turning Rillaboom into a premier terrain setter and priority sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drum Beating** *(Unique)* — Rillaboom's signature Grass-type physical attack that channels roots through drumming to deal 80 base power damage and guarantee a one-stage Speed drop on the target.
+- **Grassy Glide** *(Uncommon)* — A Grass-type physical attack that gains +1 priority while Grassy Terrain is active, making it devastating when combined with Grassy Surge.
+- **Wood Hammer** *(Uncommon)* — A massive 120-power Grass-type physical smash that inflicts one-third of the damage dealt as recoil.

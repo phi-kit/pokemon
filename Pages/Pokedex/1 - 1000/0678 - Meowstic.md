@@ -36,3 +36,15 @@ Cunning dark-furred hunters such as Zoroark, Liepard, and Houndoom exploit Meows
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Meowstic exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Meowstic has Keen Eye and the Uncommon Infiltrator as standard abilities, piercing barriers and Substitutes. Its Hidden Ability differs by gender: males gain the Rare Prankster (granting +1 priority to status moves), while females gain the Rare Competitive (sharply raising Special Attack by two stages whenever a foe lowers their stats).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Misty Terrain** *(Rare)* — Male Meowstic can set this five-turn mist with priority via Prankster, blocking status conditions for grounded Pokémon and halving Dragon-type damage.
+- **Me First** *(Rare)* — Learned by female Meowstic, this move copies the target's selected attacking move if Meowstic acts first and unleashes it at 1.5x power.
+- **Miracle Eye** *(Rare)* — Removes Dark-type immunity to Psychic-type moves and resets any evasiveness boosts on the target.

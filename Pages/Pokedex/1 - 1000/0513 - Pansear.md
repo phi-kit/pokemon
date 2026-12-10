@@ -32,3 +32,14 @@ Pansear's roasted treats are frequently targeted by sneaky Purrloin and opportun
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Pansear exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pansear has Gluttony as its standard ability and the Uncommon Hidden Ability Blaze, which strengthens Fire-type moves when its HP drops below one-third—an ability otherwise almost exclusive to Fire starters.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Incinerate** *(Uncommon)* — Scorches all opposing Pokémon with flames that burn up any held Berries or Gems, preventing their use.
+- **Flame Burst** *(Uncommon)* — Launches a bursting fireball that deals special damage to the target and splashes residual fire damage onto adjacent foes.

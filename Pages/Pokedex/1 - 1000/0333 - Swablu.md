@@ -33,3 +33,14 @@ Sharp-clawed hunters like Sneasel, Weavile, and Murkrow disrupt Swablu's tidy ro
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Swablu exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swablu's standard Ability is Natural Cure (Uncommon), automatically curing status ailments whenever it switches out. Its Hidden Ability, Cloud Nine (Rare), suppresses all weather effects while it is on the field.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Guard** *(Rare)* — Wraps itself in fluffy down to drastically boost its Defense by three stages in a single turn.
+- **Perish Song** *(Rare)* — Sings a haunting chorus that causes every Pokémon that hears it to faint after three turns unless they switch out.

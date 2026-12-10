@@ -35,3 +35,15 @@ A relentless aerial apex predator, Talonflame dives at blinding speeds to hunt W
 - **Immunities (0×):** Ground
 
 As a dual **Fire / Flying**-type Pokémon, Talonflame exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Talonflame has Flame Body as its standard ability, punishing contact attackers with a 30% burn chance. Its Hidden Ability is the Rare Gale Wings—exclusive to its evolutionary line—which grants +1 priority to all Flying-type moves such as Brave Bird, Roost, and Tailwind.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Brave Bird** *(Uncommon)* — Tucks in its wings and dives at reckless speed for 120-base-power Flying-type damage, dealing one-third recoil damage and gaining priority via Gale Wings.
+- **Flare Blitz** *(Uncommon)* — Engulfs itself in fire for a 120-base-power Fire-type charge that deals one-third recoil, thaws the user if frozen, and has a 10% chance to burn.
+- **Tailwind** *(Uncommon)* — Creates a four-turn tailwind that doubles the Speed of Talonflame and its allies, acting with priority under Gale Wings.

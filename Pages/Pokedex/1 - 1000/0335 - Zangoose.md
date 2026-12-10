@@ -31,3 +31,15 @@ Zangoose and Seviper are locked in a legendary, generational blood feud; the mer
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Zangoose relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zangoose has Immunity (Uncommon), preventing it from ever being poisoned. Its Hidden Ability, Toxic Boost (Unique), increases the power of its physical moves by 50% whenever it is poisoned, turning Toxic Orb into a fearsome offensive engine.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crush Claw** *(Rare)* — Originally Zangoose's signature attack, this Normal-type claw slash carries a 50% chance to lower the target's Defense.
+- **Facade** *(Uncommon)* — Doubles to 140 base power when poisoned—combining with Toxic Boost for astronomical STAB physical damage.
+- **Belly Drum** *(Rare)* — Sacrifices half its HP to instantly maximize Attack to +6 stages.

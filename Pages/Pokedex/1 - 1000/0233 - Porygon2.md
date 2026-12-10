@@ -31,3 +31,15 @@ Unpredictable wild bursts from Jolteon, Electivire, and Zapdos can scramble Pory
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Porygon2 relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Porygon2 boasts three high-impact Abilities: the Uncommon Trace (copying the foe's Ability), the Rare Download (raising Attack or Special Attack based on the foe's weaker defense), and the Rare Hidden Ability Analytic, which boosts move power by 30% when moving last.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Conversion 2** *(Rare)* — Exclusive to the Porygon line, dynamically alters the user's type to resist or be immune to the last move that struck it.
+- **Tri Attack** *(Uncommon)* — Fires a tri-elemental beam with a 20% chance to burn, freeze, or paralyze the target.
+- **Trick Room** *(Uncommon)* — Twists dimensions for five turns so that slower Pokémon move first.

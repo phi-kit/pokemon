@@ -38,3 +38,15 @@ Coalossal clashes fiercely with subterranean titans like Steelix and Excadrill o
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Fire**-type Pokémon, Coalossal exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Water** and **Ground** attacks (4×) and must also watch out for **Fighting** and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Coalossal's signature standard Ability is Steam Engine (Rare, exclusive to its line), raising its Speed by a full six stages upon taking Water- or Fire-type damage. It can also have Flame Body (Uncommon) or its Hidden Ability Flash Fire (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tar Shot** *(Unique)* — Coalossal's signature Rock-type status move that coats the target in sticky tar, lowering its Speed by one stage and making it weak to Fire-type attacks.
+- **Meteor Beam** *(Rare)* — A two-turn 120-power Rock-type special blast that raises Special Attack by one stage on the charging turn.
+- **Heat Crash** *(Rare)* — Uses Coalossal's massive weight to crush lighter opponents for up to 120 base power Fire-type damage.

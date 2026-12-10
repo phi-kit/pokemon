@@ -35,3 +35,15 @@ Rhydon engages in earth-shattering turf battles with Tyranitar, Nidoking, and On
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Rock**-type Pokémon, Rhydon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rhydon retains Lightning Rod (Uncommon), the Rare Rock Head (preventing recoil damage), and the Rare Hidden Ability Reckless (boosting recoil move power by 20%).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Megahorn** *(Rare)* — Unleashes a devastating 120-power physical Bug attack against Grass- and Psychic-type foes.
+- **Hammer Arm** *(Uncommon)* — Swings a heavy fist for 100 base Fighting damage at the cost of lowering Speed by one stage.
+- **Horn Drill** *(Rare)* — A one-hit KO strike that instantly faints targets of equal or lower level.

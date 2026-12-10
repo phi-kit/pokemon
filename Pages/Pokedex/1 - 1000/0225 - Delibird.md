@@ -34,3 +34,14 @@ Delibird's bulging food sack makes it a prime target for thieving Sneasel, Murkr
 - **Immunities (0×):** Ground
 
 As a dual **Ice / Flying**-type Pokémon, Delibird exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Ground**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass** and **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Delibird has Vital Spirit and Hustle, alongside the redundant standard Ability Insomnia as its Hidden Ability (preventing sleep just like Vital Spirit). Hustle boosts its physical attack output at the cost of 20% accuracy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Present** *(Unique)* — Delibird's signature move tosses a wrapped gift that randomly explodes for 40, 80, or 120 power—or unexpectedly heals the target by 25% HP.
+- **Destiny Bond** *(Uncommon)* — Links fates so an opponent knocking Delibird out faints alongside it.

@@ -37,3 +37,15 @@ Sinistcha lures careless, greedy trespassers such as Ursaring, Honchkrow, and Am
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Grass / Ghost**-type Pokémon, Sinistcha exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sinistcha retains Hospitality (Unique to its line), healing its partner for 25% max HP upon switching in, making it an elite Doubles support Pokémon. Its Hidden Ability, Heatproof (Rare), halves incoming Fire-type damage and neutralizes its Fire weakness.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Matcha Gotcha** *(Unique)* — Sinistcha's signature 80-power Grass-type spread attack splashes scalding matcha on all opponents, healing Sinistcha for half the damage dealt with a 20% chance to burn.
+- **Strength Sap** *(Rare)* — Debuffs physical attackers while restoring massive HP to Sinistcha.
+- **Rage Powder** *(Rare)* — Scatters irritating powder at +2 priority to redirect single-target opposing attacks onto Sinistcha.

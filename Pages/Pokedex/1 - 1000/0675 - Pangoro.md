@@ -35,3 +35,15 @@ Pangoro harbors a notorious, bruising rivalry with Obstagoon, engaging in thunde
 - **Immunities (0×):** Psychic
 
 As a dual **Fighting / Dark**-type Pokémon, Pangoro exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Psychic**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Rock** and **Ghost**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Fighting** and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pangoro possesses the Uncommon Iron Fist (amplifying punching moves by 20%) and Mold Breaker (bypassing defensive abilities like Sturdy or Levitate). Its Hidden Ability is the Rare Scrappy, letting its Fighting- and Normal-type moves strike Ghost-types cleanly.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parting Shot** *(Rare)* — Originally exclusive to the Pancham and Pangoro line, this parting taunt lowers the target's Attack and Special Attack by one stage and pivots Pangoro out to an ally.
+- **Hammer Arm** *(Uncommon)* — Slams a heavy, Iron Fist-boosted Fighting-type blow into the opponent while reducing Pangoro's own Speed by one stage.
+- **Sky Uppercut** *(Uncommon)* — Launches a rising Fighting-type punch boosted by Iron Fist that reaches airborne foes using Fly or Bounce.

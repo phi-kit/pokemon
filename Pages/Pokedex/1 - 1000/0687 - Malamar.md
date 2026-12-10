@@ -33,3 +33,15 @@ Fierce oceanic rivals like Sharpedo, Gyarados, and Dragalge resist Malamar's hyp
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Psychic**-type Pokémon, Malamar exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Malamar features Suction Cups and the Rare Contrary as standard abilities, with Contrary famously inverting all stat modifications to turn drawbacks into power-ups. Its Hidden Ability is the Uncommon Infiltrator, allowing it to strike through screens and Substitutes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Topsy-Turvy** *(Rare)* — The Inkay line's signature Generation 6 move, flipping all positive and negative stat changes on the target to their exact opposites.
+- **Superpower** *(Uncommon)* — Unleashes a massive Fighting-type blow that, under Contrary, raises Malamar's Attack and Defense by one stage each instead of lowering them.
+- **Psycho Cut** *(Uncommon)* — Tears at the target with blades of psychic energy for physical Psychic-type damage with an increased critical-hit ratio.

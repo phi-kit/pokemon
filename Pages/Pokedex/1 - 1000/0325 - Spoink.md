@@ -32,3 +32,14 @@ Covetous Sableye and Murkrow relentlessly stalk Spoink in hopes of knocking loos
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Spoink exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spoink has Thick Fat (Uncommon), halving Fire and Ice damage, or Own Tempo (Uncommon), preventing confusion and Intimidate. Its Hidden Ability, Gluttony (Uncommon), triggers pinch Berries at 50% HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bounce** *(Uncommon)* — Springs high into the air on its coiled tail before slamming down with a 30% chance to paralyze.
+- **Psyshock** *(Uncommon)* — Materializes a psychic wave that deals special damage calculated against the target's physical Defense.

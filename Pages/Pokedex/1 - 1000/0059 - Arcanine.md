@@ -36,3 +36,15 @@ Arcanine regularly confronts apex territorial invaders such as Houndoom, Persian
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Arcanine exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Arcanine carries Intimidate (Uncommon) and Flash Fire (Uncommon), plus the Rare Hidden Ability Justified, which raises Attack when hit by Dark moves. Hisuian Arcanine swaps Flash Fire for the Rare Rock Head, negating recoil damage from moves like Flare Blitz and Head Smash.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Extreme Speed** *(Rare)* — Arcanine's original signature move: an 80-power Normal attack with +2 priority that outspeeds almost all other priority moves.
+- **Burn Up** *(Rare)* — Unleashes a 130-power Fire blast that extinguishes the user's own Fire typing for the rest of its stay on the field.
+- **Raging Fury** *(Rare)* — A 120-power Fire rampage exclusive to Hisuian Arcanine's line that locks the user in for two to three turns before causing confusion.

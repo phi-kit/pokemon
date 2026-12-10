@@ -38,3 +38,15 @@ Zygarde intervenes without hesitation whenever Yveltal's devastation or an unche
 - **Immunities (0×):** Electric
 
 As a dual **Dragon / Ground**-type Pokémon, Zygarde exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Dragon** and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zygarde has two Unique signature abilities: Aura Break, which reverses the effects of Fairy Aura and Dark Aura to weaken those types by 25% instead of boosting them, and Power Construct, which transforms Zygarde into its colossal Complete Forme with massively increased HP whenever its health drops to 50% or below.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Thousand Arrows** *(Unique)* — One of Zygarde's signature 90-base-power physical Ground-type spread moves; it uniquely hits Flying-type and Levitating Pokémon and knocks them down to the ground.
+- **Thousand Waves** *(Unique)* — A signature 90-base-power Ground-type spread attack that sends rippling waves across the ground, preventing affected foes from fleeing or switching out.
+- **Core Enforcer** *(Unique)* — Zygarde's signature 100-base-power special Dragon-type beam that hits all opposing Pokémon and suppresses the target's ability if it has already acted that turn.

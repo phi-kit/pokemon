@@ -32,3 +32,14 @@ Karrablast harbors an iconic, single-minded obsession with Shelmet, relentlessly
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Karrablast exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Karrablast features Swarm and Shed Skin, plus the Rare Hidden Ability No Guard. No Guard ensures that every attack used by or against Karrablast never misses, enabling 100%-accurate Megahorn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Megahorn** *(Rare)* — A 120-power Bug-type horn charge whose accuracy drawback is completely eliminated by No Guard.
+- **Drill Run** *(Uncommon)* — Bores into the foe with Ground-type physical damage and an increased critical-hit ratio.

@@ -32,3 +32,15 @@ Bullying ruffians such as Scraggy, Murkrow, and Sneasel delight in mocking Panch
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Pancham exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pancham has the Uncommon Iron Fist (boosting punching moves by 20%) and Mold Breaker (ignoring target abilities that would hinder its moves) as standard abilities. Its Hidden Ability is the Rare Scrappy, enabling its Normal- and Fighting-type attacks to hit Ghost-type Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parting Shot** *(Rare)* — Originally the signature move of the Pancham line in Generation 6, lowering the target's Attack and Special Attack by one stage before immediately switching the user out.
+- **Circle Throw** *(Rare)* — Hurls the target with a Fighting-type throw that forces a wild battle to end or drags out a random opposing party member in trainer battles.
+- **Sky Uppercut** *(Uncommon)* — Delivers a soaring Fighting-type uppercut—boosted by Iron Fist—that can even strike targets mid-Bounce or mid-Fly.

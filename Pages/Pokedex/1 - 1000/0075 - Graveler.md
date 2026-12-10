@@ -39,3 +39,14 @@ Graveler frequently collides in violent territorial disputes with Aggron, Rhydon
 - **Immunities (0×):** Electric
 
 As a dual **Rock / Ground**-type Pokémon, Graveler exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Graveler shares the Rare Rock Head (negating recoil), Sturdy (Uncommon, surviving lethal blows from full HP), and the Uncommon Hidden Ability Sand Veil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Explosion** *(Rare)* — Unleashes a massive 250-power blast that hits all surrounding Pokémon at the cost of fainting itself.
+- **Stone Edge** *(Uncommon)* — Stabs the foe from below with sharpened stones for 100 base Rock damage and a high critical-hit ratio.

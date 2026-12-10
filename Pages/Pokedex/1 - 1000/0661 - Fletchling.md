@@ -33,3 +33,15 @@ Fiercely territorial over its nesting boughs, Fletchling routinely clashes with 
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Fletchling exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fletchling has Big Pecks as its standard ability, preventing opponents from lowering its Defense stat. Its Hidden Ability is the Rare Gale Wings—exclusive to the Fletchling evolutionary line—which grants +1 priority to all Flying-type moves (requiring full HP from Generation 7 onward).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Charge** *(Uncommon)* — Cloaks itself in flame to attack the target while raising its own Speed by one stage.
+- **Acrobatics** *(Uncommon)* — Strikes nimbly with Flying-type damage whose base power doubles to 110 when Fletchling is not holding an item.
+- **Tailwind** *(Uncommon)* — Whips up a turbulent whirlwind that doubles the Speed of Fletchling's entire team for four turns.

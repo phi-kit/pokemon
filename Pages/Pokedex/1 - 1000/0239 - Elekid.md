@@ -32,3 +32,14 @@ Elekid's loud buzzing and habit of chewing on copper-rich rocks provoke territor
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Elekid exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Elekid possesses Static, giving a 30% chance to paralyze contact attackers. Its standard Hidden Ability, Vital Spirit, grants immunity to sleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cross Chop** *(Uncommon)* — Delivers a double-handed Fighting-type chop with 100 base power and a high critical-hit ratio.
+- **Discharge** *(Uncommon)* — Releases a flare of electricity striking all adjacent Pokémon with a 30% chance to paralyze.

@@ -32,3 +32,14 @@ Naclstack hunts smaller prey like Sandshrew and Bramblin by spraying compressed 
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Naclstack exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Naclstack shares the signature Ability Purifying Salt (Unique to its evolutionary line), blocking all status ailments and halving incoming Ghost-type damage. Its other options are Sturdy and the Hidden Ability Clear Body (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Salt Cure** *(Unique)* — A signature Rock-type move of the Naclstack and Garganacl line that coats the foe in salt, draining 1/8 max HP each turn—or 1/4 against Steel- and Water-types.
+- **Recover** *(Uncommon)* — Restores up to half of Naclstack's maximum HP by regenerating its mineral body.

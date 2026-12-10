@@ -33,3 +33,14 @@ Massive river tyrants like Gyarados and Feraligatr resent Bibarel's dams blockin
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Water**-type Pokémon, Bibarel exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bibarel possesses Simple, a Rare Ability that doubles all stat stage modifications, alongside Unaware, an Uncommon Ability that bypasses opposing stat changes. Its Hidden Ability is Moody, a Rare and volatile trait that raises a random stat by two stages and lowers another by one each turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Super Fang** *(Uncommon)* — Bites fiercely to cut the opponent's remaining HP cleanly in half.
+- **Superpower** *(Uncommon)* — Unleashes a 120-power Fighting-type strike that lowers the user's own Attack and Defense by one stage.

@@ -31,3 +31,14 @@ Patrat is a favorite target of sly woodland predators such as Purrloin and Sandi
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Patrat relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Patrat has the common abilities Run Away and Keen Eye, plus the Rare Hidden Ability Analytic. Analytic boosts the power of its moves by 30% whenever it moves last in the turn, turning its modest Speed into an offensive advantage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Super Fang** *(Uncommon)* — Bites down with ferocious incisors to cut the target's current HP strictly in half regardless of its Defense.
+- **After You** *(Uncommon)* — A support move that allows a chosen ally to act immediately after the user, bypassing normal Speed order.

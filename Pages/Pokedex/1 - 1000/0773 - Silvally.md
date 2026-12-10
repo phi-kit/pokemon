@@ -35,3 +35,14 @@ Engineered specifically as a beast-slaying guardian, Silvally fiercely confronts
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Silvally relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Silvally possesses the Unique Ability RKS System, exclusive to itself. By holding any Memory disc, Silvally changes both its own typing and the typing of its signature move Multi-Attack to match that Memory.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Multi-Attack** *(Unique)* — Silvally's signature high-power physical attack whose type automatically matches the Memory Silvally is holding.
+- **Parting Shot** *(Rare)* — A Dark-type pivoting status move that lowers the target's Attack and Special Attack by one stage before switching Silvally out.

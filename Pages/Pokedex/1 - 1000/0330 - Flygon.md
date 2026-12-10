@@ -34,3 +34,15 @@ Apex desert dragons and predators like Garchomp and Krookodile fiercely contest 
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Dragon**-type Pokémon, Flygon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Dragon** and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flygon's sole Ability is Levitate (Uncommon), rendering it immune to Ground-type attacks and grounded entry hazards while complementing its Ground/Dragon typing.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Dance** *(Uncommon)* — Performs a mystic dance that raises both Attack and Speed by one stage each.
+- **Boomburst** *(Rare)* — A 140-power sound-based Normal-type blast learned via Vibrava, bypassing Substitutes.
+- **First Impression** *(Rare)* — A potent +2 priority 90-power Bug-type strike that only works on the user's very first turn after entering battle.

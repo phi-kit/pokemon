@@ -32,3 +32,15 @@ Keen-eyed predators like Clauncher, Pelipper, and Sharpedo probe kelp forests to
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
 
 As a dual **Poison / Water**-type Pokémon, Skrelp exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skrelp has Poison Point and the Uncommon Poison Touch (giving contact moves a 30% chance to poison) as standard abilities. Its Hidden Ability is the Rare Adaptability, which increases its same-type attack bonus from 1.5x to 2x.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Venom Drench** *(Rare)* — Introduced in Generation 6, this move drenches poisoned opponents in an odd liquid to lower their Attack, Special Attack, and Speed by one stage each.
+- **Camouflage** *(Rare)* — Blends into the battlefield to change Skrelp's type based on the surrounding terrain.
+- **Acid Armor** *(Uncommon)* — Alters its cellular structure to become liquid, sharply raising its Defense stat by two stages.

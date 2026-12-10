@@ -33,3 +33,15 @@ Cold-blooded ambushers like Weavile and Mamoswine pose a severe threat to Dragap
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Dragon / Ghost**-type Pokémon, Dragapult exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dragapult features Clear Body (Uncommon) to ignore Intimidate and stat-lowering moves, and Infiltrator (Uncommon) to strike straight through Reflect, Light Screen, and Substitute. Its Hidden Ability is Cursed Body (Uncommon), disabling attacking moves 30% of the time.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Darts** *(Unique)* — Dragapult's signature two-hit Dragon-type physical attack (50 power per hit) that launches Dreepy at foes; in Double Battles, it smartly splits hits or redirects both onto a single vulnerable target.
+- **Phantom Force** *(Uncommon)* — Vanishes for one turn before striking for 90 physical Ghost damage, breaking through Protect and Detect.
+- **U-turn** *(Uncommon)* — Leverages Dragapult's blistering 142 base Speed to deal Bug-type damage and pivot out safely.

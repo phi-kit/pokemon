@@ -32,3 +32,14 @@ Despite its venomous barbs, Nidoran♀ is targeted by swift hunters like Pidgeot
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Nidoran♀ exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nidoran♀ possesses Poison Point (Uncommon, 30% chance to poison on contact) and Rivalry (Uncommon, boosting damage by 25% against same-gender foes but reducing it by 25% against opposite-gender foes). Its Hidden Ability is Hustle, a Rare trait trading 20% physical accuracy for 50% extra Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes around the opposing field that poison grounded foes switching in, or badly poison them with two layers.
+- **Double Kick** *(Uncommon)* — Delivers two quick 30-power Fighting kicks in a single turn, breaking through Focus Sash and Substitute.

@@ -32,3 +32,14 @@ Cubchoo must steer clear of sneaky alpine predators like Sneasel and Weavile tha
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Cubchoo exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cubchoo features the Rare Snow Cloak (raising evasion in hail/snow) and the Uncommon Slush Rush (doubling Speed in hail/snow), alongside the Hidden Ability Rattled, which raises Speed when hit by Bug, Dark, or Ghost moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Icicle Crash** *(Uncommon)* — Drops massive icicles onto the target for 85-power physical Ice damage with a 30% chance to flinch.
+- **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that causes an instant one-hit knockout when it lands.

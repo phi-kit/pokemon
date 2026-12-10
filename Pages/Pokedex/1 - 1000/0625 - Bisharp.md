@@ -34,3 +34,15 @@ Bisharp wages bitter, storied turf wars against Fraxure and Haxorus over riverbe
 - **Immunities (0×):** Poison, Psychic
 
 As a dual **Dark / Steel**-type Pokémon, Bisharp exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Psychic** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Ghost**, **Dragon**, **Dark**, and **Steel**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire** and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bisharp carries the Rare standard ability Defiant alongside Inner Focus and the Hidden Ability Pressure. Defiant makes Bisharp a premier anti-Intimidate and anti-Defog weapon, converting opposing stat drops into +2 Attack sweeps.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sucker Punch** *(Uncommon)* — Bisharp's defining priority Dark-type finisher, punishing faster threats that attempt to attack it directly.
+- **Iron Head** *(Uncommon)* — A reliable 80-power Steel-type physical strike with a 30% chance to cause flinching.
+- **Guillotine** *(Rare)* — A classic one-hit KO blade attack that immediately fells any non-Ghost, non-Sturdy target it connects with.

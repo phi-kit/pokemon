@@ -32,3 +32,15 @@ Iron Boulder cleaves through primal rivals such as Gouging Fire, Raging Bolt, an
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying, Psychic
 
 As a dual **Rock / Psychic**-type Pokémon, Iron Boulder exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Psychic**. On the downside, it must stay cautious against **Water**, **Grass**, **Ground**, **Bug**, **Ghost**, **Dark**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Boulder has only Quark Drive (Rare, shared among Future Paradox Pokémon). Activating Electric Terrain or Booster Energy rockets its 124 Speed up by 50% or boosts its 120 Attack by 30%, creating an elite physical sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mighty Cleave** *(Unique)* — Iron Boulder's signature 95-power 100%-accurate physical Rock-type slicing attack cuts straight through Protect, Detect, and other protective moves.
+- **Sacred Sword** *(Rare)* — Delivers 90-power Fighting-type coverage that ignores the target's Defense boosts.
+- **Swords Dance** *(Uncommon)* — Performs a frenetic dance to sharply raise its Attack by two stages.

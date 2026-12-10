@@ -34,3 +34,14 @@ Golett stands firm against tomb-raiding intruders like Sandile, Krokorok, and Sa
 - **Immunities (0×):** Normal, Electric, Fighting
 
 As a dual **Ground / Ghost**-type Pokémon, Golett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Golett has the Uncommon Iron Fist (boosting punching moves by 20%) and Klutz, plus the Rare Hidden Ability No Guard, which causes all moves used by or against Golett to never miss.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dynamic Punch** *(Uncommon)* — A 100-power Fighting-type punch with a 100% confusion rate that becomes completely unmissable under No Guard.
+- **Phantom Force** *(Uncommon)* — Vanishes on turn one and strikes on turn two for 90-power Ghost damage, piercing right through Protect and Detect.

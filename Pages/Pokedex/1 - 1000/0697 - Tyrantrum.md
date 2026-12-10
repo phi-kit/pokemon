@@ -33,3 +33,15 @@ Tyrantrum is the classic ancient adversary of Aurorus, testing its bone-crushing
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Dragon**-type Pokémon, Tyrantrum exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Electric**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Ice**, **Fighting**, **Ground**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tyrantrum retains the Rare Strong Jaw as its standard ability, amplifying biting moves like Crunch and Psychic Fangs by 50%. Its Hidden Ability is the Uncommon Rock Head, which completely eliminates recoil damage from moves like Head Smash.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — A devastating 150-base-power Rock-type STAB attack that normally deals massive recoil, but becomes completely recoil-free when paired with Tyrantrum's Rock Head ability.
+- **Dragon Claw** *(Uncommon)* — Rips into the foe with sharp claws for consistent physical Dragon-type STAB damage.
+- **Horn Drill** *(Uncommon)* — Stabs the target with a rotating horn-like strike that causes an instant one-hit knockout if it connects.

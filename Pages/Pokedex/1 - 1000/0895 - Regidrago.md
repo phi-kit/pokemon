@@ -32,3 +32,15 @@ Radiant sylvan guardians like Zacian, Xerneas, and Hatterene effortlessly nullif
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Regidrago exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Regidrago possesses only one Ability, Dragon's Maw (Unique). Dragon's Maw multiplies the power of all of Regidrago's Dragon-type moves by 50%, supercharging its massive Dragon-type attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Energy** *(Unique)* — Regidrago's signature Dragon-type special spread move with up to 150 base power at full HP, scaling down as Regidrago takes damage.
+- **Dragon Dance** *(Uncommon)* — Raises Attack and Speed by one stage each, enabling physical sets powered by Dragon's Maw.
+- **Scale Shot** *(Rare)* — Fires two to five Dragon-type scales, raising Speed by one stage while lowering Defense by one stage.

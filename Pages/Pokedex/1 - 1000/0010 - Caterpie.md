@@ -32,3 +32,14 @@ Caterpie sits near the base of the woodland food web and is relentlessly hunted 
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Caterpie exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Caterpie's standard Ability is Shield Dust, an Uncommon defensive trait that completely blocks the additional secondary effects of incoming damaging attacks. Its Hidden Ability is Run Away, a common escape Ability that guarantees fleeing from wild battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Electroweb** *(Uncommon)* — Captures opposing Pokémon in an electrified silk net that deals 55 base Electric damage and lowers their Speed by one stage.
+- **Bug Bite** *(Uncommon)* — Bites the target for 60 base Bug damage and immediately consumes any Berry the target is holding to gain its effect.

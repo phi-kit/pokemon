@@ -37,3 +37,15 @@ Fierce nocturnal rivals including Houndoom, Honchkrow, and Weavile clash violent
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Grass**-type Pokémon, Gourgeist exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gourgeist carries Pickup and Frisk as standard abilities, scouting opposing held items upon switch-in. Its Hidden Ability is Insomnia, granting complete immunity to sleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Trick-or-Treat** *(Rare)* — Signature to the Pumpkaboo line, bestowing the Ghost type onto the target in addition to its existing types.
+- **Phantom Force** *(Rare)* — Vanishes on turn one and delivers a 90-base-power Ghost-type strike on turn two, shattering protective moves like Protect and Detect.
+- **Explosion** *(Uncommon)* — Detonates in a massive 250-base-power Normal-type blast hitting all adjacent Pokémon at the cost of fainting the user.

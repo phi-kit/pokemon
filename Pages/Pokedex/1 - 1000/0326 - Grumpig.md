@@ -32,3 +32,15 @@ Shadowy ambushers like Absol, Mightyena, and Banette easily resist Grumpig's psy
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Grumpig exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grumpig keeps Thick Fat (Uncommon) for Fire/Ice resistance and Own Tempo (Uncommon) for confusion and Intimidate immunity, with Gluttony (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Teeter Dance** *(Rare)* — Performs an erratic dance that confuses every other Pokémon on the field.
+- **Psyshock** *(Uncommon)* — Strikes the target's physical Defense using Grumpig's Special Attack stat.
+- **Power Gem** *(Uncommon)* — Fires a beam of sparkling light from its black pearls for Rock-type special coverage.

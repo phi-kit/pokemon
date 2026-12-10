@@ -34,3 +34,15 @@ Chandelure is deeply feared and opposed by life-giving guardians such as Volcaro
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Fire**-type Pokémon, Chandelure exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chandelure pairs Flash Fire and Flame Body with the Uncommon Hidden Ability Infiltrator, letting its towering 145 base Special Attack pierce directly through Substitutes and screens. Flash Fire further supercharges its Fire STAB to devastating levels.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Inferno** *(Rare)* — A 100-power Fire-type eruption with a guaranteed 100% burn rate upon hitting.
+- **Overheat** *(Uncommon)* — A 130-power Fire-type nuke off Chandelure's massive 145 Special Attack, scorching through neutral targets at the cost of a Special Attack drop.
+- **Poltergeist** *(Rare)* — Possesses the opponent's held item to strike for 110-power Ghost damage, failing only if the target holds no item.

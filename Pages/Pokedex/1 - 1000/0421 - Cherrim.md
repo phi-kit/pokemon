@@ -36,3 +36,15 @@ Frost-bringing dwellers like Snover and Abomasnow are natural foes of Cherrim, b
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Cherrim exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cherrim's sole Ability is Flower Gift, a Unique signature Ability that transforms it into its Sunshine Form during harsh sunlight and boosts the Attack and Special Defense of itself and its allies by 50%. It has no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Petal Blizzard** *(Uncommon)* — Stirs up a violent 90-power physical Grass-type storm hitting all adjacent Pokémon, powered up by Flower Gift.
+- **Morning Sun** *(Rare)* — Recovers half of the user's max HP normally, or two-thirds in harsh sunlight when Cherrim is in Sunshine Form.
+- **Solar Blade** *(Rare)* — Gathers light on turn one and strikes for 125 physical Grass-type damage on turn two—or fires immediately in harsh sunlight.

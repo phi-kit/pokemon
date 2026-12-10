@@ -37,3 +37,15 @@ Giratina harbors an ancient, simmering hostility toward Arceus for its exile, an
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Dragon**-type Pokémon, Giratina exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Poison**, and **Bug**. On the downside, it must stay cautious against **Ice**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Giratina's Altered Forme has Pressure, an Uncommon Ability doubling enemy PP usage, and the Rare Hidden Ability Telepathy to dodge ally spread attacks. Its Origin Forme instead possesses Levitate, an Uncommon Ability granting immunity to Ground-type moves and grounded hazards.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shadow Force** *(Unique)* — Giratina's signature move; vanishes into the Distortion World on turn one and strikes on turn two for 120 physical Ghost-type power, breaking right through Protect and Detect.
+- **Aura Sphere** *(Rare)* — Fires an unerring 80-power Fighting-type blast of aura that covers its Dark-type opponents.
+- **Hex** *(Uncommon)* — A special Ghost-type attack that doubles from 65 to 130 base power against statused foes, pairing well with Will-O-Wisp.

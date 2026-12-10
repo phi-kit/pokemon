@@ -32,3 +32,15 @@ Small insectivorous birds such as Fletchling, Pidgey, and Starly relentlessly pa
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Scatterbug exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scatterbug has Shield Dust (blocking secondary effects of incoming attacks) and Compound Eyes (boosting move accuracy by 30%) as standard abilities. Its Hidden Ability is the Rare Friend Guard, which reduces all damage taken by allies in multi-Pokémon battles by 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rage Powder** *(Rare)* — Scatters an irritating cloud of scales that redirects opposing single-target attacks onto Scatterbug for the rest of the turn.
+- **Bug Bite** *(Uncommon)* — Bites the target for physical Bug-type damage and immediately eats and gains the effect of any Berry the target is holding.
+- **Stun Spore** *(Uncommon)* — Releases a numbing powder that paralyzes the target, halving its Speed and giving it a chance to be unable to move.

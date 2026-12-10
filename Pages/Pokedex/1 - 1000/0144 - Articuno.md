@@ -38,3 +38,15 @@ Articuno engages in cataclysmic territorial clashes with Zapdos and Moltres when
 - **Immunities (0×):** Ground
 
 As a dual **Ice / Flying**-type Pokémon, Articuno exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Ground**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass** and **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Articuno's standard Ability is Pressure, a Rare Legendary trait forcing foes to expend 2 PP per move targeting it. Its Hidden Ability is Snow Cloak (Uncommon, boosting evasion in snow), while Galarian Articuno has the Rare Competitive (+2 Special Attack on stat drops).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mind Reader** *(Rare)* — Locks onto the target so Articuno's next move—most notoriously Sheer Cold—is guaranteed to hit.
+- **Sheer Cold** *(Rare)* — An absolute-zero one-hit KO attack that instantly faints non-Ice foes, turning lethal when paired with Mind Reader.
+- **Freezing Glare** *(Unique)* — Galarian Articuno's signature 90-power special Psychic beam with a 10% chance to freeze the target.

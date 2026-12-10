@@ -37,3 +37,15 @@ Nocturnal hunters like Murkrow, Houndour, and Sneasel disrupt Pumpkaboo's solemn
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Grass**-type Pokémon, Pumpkaboo exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pumpkaboo has Pickup and Frisk (identifying opponents' held items on entry) as standard abilities. Its Hidden Ability is Insomnia, which prevents it from ever falling asleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Trick-or-Treat** *(Rare)* — Signature to the Pumpkaboo and Gourgeist line, adding the Ghost type to the target's current typing and exposing it to Ghost- and Dark-type weaknesses.
+- **Phantom Force** *(Rare)* — Phases out of sight on turn one and strikes on turn two for physical Ghost-type damage that pierces through Protect.
+- **Leech Seed** *(Uncommon)* — Plants a draining seed on the target that saps one-eighth of its maximum HP every turn to heal Pumpkaboo.

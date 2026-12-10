@@ -37,3 +37,14 @@ Inquisitive Nickit and Sableye frequently shatter Sinistea's treasured teacups w
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Sinistea exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sinistea's standard Ability is Weak Armor (Uncommon), which lowers Defense by one stage and sharply raises Speed by two stages whenever it takes a physical hit. Its Hidden Ability, Cursed Body (Uncommon), has a 30% chance to disable the opponent's last used move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Lowers both defenses by one stage to sharply boost Attack, Special Attack, and Speed by two stages.
+- **Strength Sap** *(Rare)* — Lowers the target's Attack by one stage and heals Sinistea by an amount equal to the target's Attack stat.

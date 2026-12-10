@@ -32,3 +32,15 @@ Nocturnal hunters such as Houndoom, Honchkrow, and Absol frequently cross paths 
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Espeon exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Espeon's standard Ability is Synchronize, mirroring burn, paralysis, or poison back onto the foe. Its Rare Hidden Ability, Magic Bounce, automatically reflects non-damaging status moves and entry hazards back at the opponent.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Morning Sun** *(Uncommon)* — Restores HP using morning light, healing 50% normally and two-thirds in harsh sunlight.
+- **Future Sight** *(Uncommon)* — Channels psychic foresight to land a delayed 120-power Psychic attack two turns later.
+- **Power Swap** *(Rare)* — Uses psychic power to exchange all Attack and Special Attack stat changes between the user and the target.

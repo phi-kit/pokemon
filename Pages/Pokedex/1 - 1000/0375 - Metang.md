@@ -34,3 +34,14 @@ Territorial mountain giants like Tyranitar, Camerupt, and Excadrill clash fierce
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Psychic**-type Pokémon, Metang exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Metang retains Clear Body (Uncommon) to block all opposing stat drops and Hidden Ability Light Metal (Uncommon) to halve its weight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Meteor Mash** *(Rare)* — Strikes like a falling meteor for 90-power Steel-type physical damage with a 20% chance to raise the user's Attack.
+- **Bullet Punch** *(Uncommon)* — Delivers a rapid-fire +1 priority Steel-type punch.

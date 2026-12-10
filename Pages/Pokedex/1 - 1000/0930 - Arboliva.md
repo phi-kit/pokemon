@@ -33,3 +33,15 @@ When provoked by destructive intruders such as Pyroar, Scovillain, or rampaging 
 - **Immunities (0×):** Ghost
 
 As a dual **Grass / Normal**-type Pokémon, Arboliva exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Arboliva features the signature Ability Seed Sower (Unique), which automatically summons Grassy Terrain whenever Arboliva is hit by an attack. Its Hidden Ability, Harvest (Rare), can repeatedly regenerate consumed Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Terrain Pulse** *(Rare)* — Turns into a doubled-power Grass-type special attack once Seed Sower activates Grassy Terrain.
+- **Strength Sap** *(Rare)* — Restores Arboliva's HP by an amount equal to the target's Attack stat while lowering that Attack by one stage.
+- **Petal Blizzard** *(Uncommon)* — Stirs up a violent storm of petals that damages every adjacent Pokémon on the field.

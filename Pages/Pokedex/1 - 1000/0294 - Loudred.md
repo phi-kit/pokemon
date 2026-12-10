@@ -31,3 +31,14 @@ Heavyweight cave dwellers like Hariyama and Graveler despise Loudred's deafening
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Loudred relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Loudred keeps Soundproof (Uncommon) to block sound-based moves and gains Scrappy (Rare) as its Hidden Ability, allowing its Normal- and Fighting-type attacks to hit Ghost-type Pokémon and blocking Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hyper Voice** *(Uncommon)* — Blasts all opposing Pokémon with an ear-splitting sonic wave that bypasses Substitutes.
+- **Synchronoise** *(Rare)* — Emits a strange Psychic-type shockwave that deals heavy damage exclusively to foes sharing at least one type with the user.

@@ -33,3 +33,14 @@ Houndstone erupts into terrifying fury against any trespasser—especially Sable
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Houndstone exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Houndstone has Sand Rush (Uncommon), doubling its Speed in a sandstorm, as its standard Ability. Its Hidden Ability, Fluffy (Rare), cuts incoming contact damage in half at the cost of taking double damage from Fire-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Last Respects** *(Rare)* — A devastating Ghost-type attack shared only with Basculegion that gains +50 base power for every time an ally Pokémon has fainted during the battle.
+- **Body Press** *(Uncommon)* — Uses Houndstone's solid Defense stat to deal Fighting-type coverage damage.

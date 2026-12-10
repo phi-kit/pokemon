@@ -32,3 +32,14 @@ Packs of Carvanha and prowling Sharpedo constantly probe the edges of Wailmer po
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Wailmer exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wailmer can have Water Veil (Uncommon), granting immunity to burns, or Oblivious (blocking infatuation, Taunt, and Intimidate). Its Hidden Ability, Pressure (Uncommon), forces opposing moves targeting it to consume two PP instead of one.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Spout** *(Rare)* — Unleashes a towering 150-power Water-type torrent that hits all opposing foes, scaling down in power as the user's HP decreases.
+- **Heavy Slam** *(Uncommon)* — Drops its buoyant, hefty body onto the target for Steel-type damage scaled by weight difference.

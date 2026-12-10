@@ -38,3 +38,15 @@ Tinkaton is Corviknight's most notorious bane, hurling heavy forged boulders sky
 - **Immunities (0×):** Poison, Ground
 
 As a dual **Flying / Steel**-type Pokémon, Corviknight exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Electric** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Corviknight has Pressure and Unnerve (Uncommon) as its standard Abilities, wearing down opposing PP or blocking Berry usage. Its Hidden Ability, Mirror Armor (Unique), reflects any stat-lowering effects from opposing moves or Abilities—including Intimidate—back at the attacker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Steel Wing** *(Uncommon)* — A Steel-type physical slash with hardened wings that has a 10% chance to raise Corviknight's Defense by one stage.
+- **Body Press** *(Uncommon)* — Uses Corviknight's towering Defense stat to deal heavy Fighting-type physical damage, especially after Iron Defense boosts.
+- **Roost** *(Uncommon)* — Restores half of Corviknight's maximum HP while temporarily removing its Flying typing for the remainder of the turn.

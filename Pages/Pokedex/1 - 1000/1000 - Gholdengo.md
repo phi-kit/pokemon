@@ -34,3 +34,15 @@ When greedy marauders like Honchkrow, Tinkaton, or Zoroark attempt to plunder it
 - **Immunities (0×):** Normal, Fighting, Poison
 
 As a dual **Steel / Ghost**-type Pokémon, Gholdengo exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Poison**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Grass**, **Ice**, **Flying**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gholdengo possesses the extraordinary signature Ability Good as Gold (Unique), which grants complete immunity to all opposing status moves—including Defog, Spore, Thunder Wave, Taunt, and Will-O-Wisp. This makes Gholdengo one of the premier hazard blockers and setup sweepers in competitive play.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Make It Rain** *(Unique)* — Gholdengo's signature 120-power Steel-type spread attack showers opposing Pokémon in golden coins, lowering Gholdengo's Special Attack by one stage and scattering prize money.
+- **Shadow Ball** *(Uncommon)* — Fires an 80-power Ghost-type STAB orb with a 20% chance to drop the target's Special Defense.
+- **Recover** *(Uncommon)* — Restores half of Gholdengo's maximum HP, capitalizing on its Steel/Ghost resistances and status immunity.

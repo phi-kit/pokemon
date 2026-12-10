@@ -33,3 +33,14 @@ Snap-jawed Carvanha and Corphish nip at Lotad's dangling feet from beneath the m
 - **Quad Resistances (0.25×):** Water
 
 As a dual **Water / Grass**-type Pokémon, Lotad exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Water** and 0.5× resistance against **Ground** and **Steel**. On the downside, it must stay cautious against **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lotad can have Swift Swim (Uncommon), doubling its Speed in rain, or Rain Dish (Uncommon), which restores 1/16 of its max HP each turn while raining. Its Hidden Ability, Own Tempo (Uncommon), prevents confusion and blocks Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nature Power** *(Uncommon)* — Channels the surrounding terrain or environment to unleash a different attack—such as Energy Ball, Thunderbolt, or Moonblast—depending on the battlefield.
+- **Giga Drain** *(Uncommon)* — Siphons nutrients from the foe for Grass-type special damage, healing the user for half of the damage dealt.

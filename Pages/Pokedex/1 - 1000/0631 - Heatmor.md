@@ -32,3 +32,15 @@ Heatmor is locked in Unova's most famous predator-prey war against Durant, relen
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Heatmor exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Heatmor has Gluttony and Flash Fire (granting Fire immunity and a 50% Fire boost), along with the Uncommon Hidden Ability White Smoke, which prevents opponents from lowering any of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fire Lash** *(Rare)* — Originally Heatmor's signature Fire-type physical attack, striking with a fiery whip that guarantees a one-stage Defense drop on the target.
+- **Inferno** *(Rare)* — Scorches the opponent with 100-power special Fire damage and a guaranteed burn if it hits.
+- **Sucker Punch** *(Uncommon)* — A priority Dark-type strike that lets Heatmor ambush faster foes before they can act.

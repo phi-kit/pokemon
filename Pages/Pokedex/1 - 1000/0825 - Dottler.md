@@ -33,3 +33,14 @@ Resourceful Corvisquire attempt to crack Dottler's geometric shell by dropping s
 - **Quad Resistances (0.25×):** Fighting
 
 As a dual **Bug / Psychic**-type Pokémon, Dottler exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, **Psychic**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Fighting** and 0.5× resistance against **Grass**, **Ground**, and **Psychic**. On the downside, it must stay cautious against **Fire**, **Flying**, **Bug**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dottler features Swarm and Compound Eyes (Uncommon) as its standard Abilities, along with Telepathy (Uncommon) as its Hidden Ability. Compound Eyes makes its low-accuracy status moves far more dependable.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Reflect** *(Uncommon)* — Erects a psychic barrier that halves physical damage taken by Dottler's team for five turns.
+- **Light Screen** *(Uncommon)* — Raises a wall of light that reduces incoming special attack damage for five turns.

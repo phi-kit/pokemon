@@ -32,3 +32,14 @@ Magikarp is the primary prey of countless predators—most notably diving Pidgeo
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Magikarp exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magikarp's standard Ability is Swift Swim (Uncommon, doubling Speed in rain). Its Hidden Ability is Rattled, an Uncommon trait that raises Speed by one stage whenever hit by a Bug-, Dark-, or Ghost-type attack or intimidated.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Splash** *(Rare)* — Magikarp's world-famous signature flop that famously has no effect in normal battle, though Z-Splash sharply raises Attack by three stages.
+- **Flail** *(Uncommon)* — A desperate Normal attack that scales up to a staggering 200 base power when Magikarp is reduced to 1 HP.

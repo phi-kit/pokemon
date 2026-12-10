@@ -33,3 +33,15 @@ Mandibuzz shares a fierce, iconic skyward rivalry with Braviary, whose valiant i
 - **Immunities (0×):** Ground, Psychic
 
 As a dual **Dark / Flying**-type Pokémon, Mandibuzz exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Ground** and **Psychic** and 0.5× resistance against **Grass**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mandibuzz retains Big Pecks, the Uncommon Overcoat, and the Uncommon Hidden Ability Weak Armor. Overcoat grants clean immunity to sandstorm, hail, Sleep Powder, and Spore, solidifying Mandibuzz as a premier bulky Dark/Flying wall.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Foul Play** *(Uncommon)* — Mandibuzz's signature offensive tool, turning boosted physical sweepers' own Attack stats into massive Dark-type damage.
+- **Roost** *(Uncommon)* — Restores 50% of Mandibuzz's high HP while temporarily grounding its Flying type for the turn.
+- **Defog** *(Uncommon)* — Clears entry hazards, screens, and terrains from the field while lowering the target's evasion.

@@ -32,3 +32,15 @@ Cunning orchard raiders like Poochyena, Sableye, and Murkrow frequently try to s
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Wynaut exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wynaut's standard Ability is Shadow Tag (Rare), trapping all non-Ghost, non-Shadow Tag opposing Pokémon in battle so they cannot switch out. Its Hidden Ability, Telepathy (Uncommon), avoids allied spread moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Counter** *(Uncommon)* — Retaliates against a physical attack received that turn for double the damage dealt.
+- **Mirror Coat** *(Uncommon)* — Returns double the damage received from a special attack on the same turn.
+- **Encore** *(Uncommon)* — Locks a trapped foe into repeating its last move, guaranteeing easy Counter or Mirror Coat reads.

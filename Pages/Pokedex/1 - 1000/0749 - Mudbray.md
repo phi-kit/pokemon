@@ -33,3 +33,14 @@ Mudbray's stubborn strength deters small bullies, yet packs of Lycanroc and Houn
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Mudbray exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mudbray has Own Tempo, the Rare Ability Stamina, and the Hidden Ability Inner Focus. Stamina raises Mudbray's Defense by one stage every time it takes damage from an attack, making it progressively harder to break.
+
+### Signature, Rare & Uncommon Attacks
+
+- **High Horsepower** *(Uncommon)* — A potent single-target Ground-type physical attack introduced in Generation 7 that avoids hitting allies in Double Battles.
+- **Heavy Slam** *(Uncommon)* — A Steel-type physical slam whose power scales up to 120 based on how much heavier the user is than the target.

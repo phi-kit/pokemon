@@ -34,3 +34,14 @@ Predatory Sharpedo patrol the outer reefs where Mantyke practices leaping from t
 - **Immunities (0×):** Ground
 
 As a dual **Water / Flying**-type Pokémon, Mantyke exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mantyke has Swift Swim, doubling its Speed in rain, and Water Absorb, an Uncommon defensive trait that grants immunity to Water moves while healing 25% max HP when hit by one. Its Hidden Ability is Water Veil, an Uncommon Ability that prevents burns.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wide Guard** *(Rare)* — Protects the user and its allies from multi-target spread attacks like Earthquake and Rock Slide for one turn.
+- **Bounce** *(Uncommon)* — Springs high into the sky on turn one and crashes down on turn two for 85 Flying-type power with a 30% paralysis chance.

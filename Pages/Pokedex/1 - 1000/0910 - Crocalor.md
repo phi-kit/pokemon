@@ -32,3 +32,14 @@ Crocalor fiercely defends the fiery egg balanced atop its head from thieves like
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Crocalor exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Crocalor keeps Blaze as its standard Ability for low-HP Fire boosts. Its Hidden Ability, Unaware (Rare), completely disregards the opponent's offensive and defensive stat boosts during damage calculation.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Snarl** *(Uncommon)* — Yells as if ranting at opposing Pokémon in a sound-based Dark-type attack that lowers their Special Attack by one stage.
+- **Will-O-Wisp** *(Uncommon)* — Shoots a sinister bluish-white flame at the target to inflict a burn, halving its physical attack damage and draining HP each turn.

@@ -33,3 +33,14 @@ Greavard whimpers and burrows hastily underground whenever aggressive predators 
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Greavard exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Greavard has Pickup as its standard Ability. Its Hidden Ability, Fluffy (Rare), halves all damage taken from direct-contact moves while doubling damage taken from Fire-type attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Phantom Force** *(Uncommon)* — Vanishes on turn one and strikes on turn two with a Ghost-type attack that breaks through Protect and Detect.
+- **Play Rough** *(Uncommon)* — Tackles the foe in rough play for 90-power physical Fairy-type coverage.

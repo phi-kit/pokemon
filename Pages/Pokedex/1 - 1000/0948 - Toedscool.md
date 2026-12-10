@@ -34,3 +34,14 @@ Because Toedscool's chewy, flavorful body flaps are considered a rare woodland d
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Grass**-type Pokémon, Toedscool exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Ground** and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Flying**, and **Bug** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Toedscool possesses the signature Ability Mycelium Might (Unique to its line). Mycelium Might forces its status moves to always act last in their priority bracket, but in exchange allows them to completely ignore opposing Abilities like Good as Gold or Magic Bounce.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — Scatters clouds of sleep-inducing spores with 100% accuracy, piercing Ability-based immunities thanks to Mycelium Might.
+- **Rapid Spin** *(Uncommon)* — Clears entry hazards and binding moves from its side of the field while boosting its Speed by one stage.

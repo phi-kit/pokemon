@@ -34,3 +34,14 @@ Omanyte faces fierce predation from ancient rival Kabuto and modern reef-cracker
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Water**-type Pokémon, Omanyte exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Omanyte has Swift Swim (Uncommon, doubling Speed in rain) and Shell Armor (Uncommon, preventing critical hits). Its Hidden Ability is Weak Armor (Uncommon), lowering Defense by one stage and raising Speed by two when hit physically.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Lowers Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages.
+- **Spikes** *(Uncommon)* — Scatters up to three layers of sharp spikes on the opposing side to damage grounded foes switching in.

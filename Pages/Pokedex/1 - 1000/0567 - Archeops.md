@@ -33,3 +33,15 @@ Archeops clashes bitterly with dominant modern sky rulers like Braviary and Unfe
 - **Immunities (0×):** Ground
 
 As a dual **Rock / Flying**-type Pokémon, Archeops exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Normal**, **Fire**, **Poison**, **Flying**, and **Bug**. On the downside, it must stay cautious against **Water**, **Electric**, **Ice**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Archeops is defined by its Rare signature ability Defeatist, which cuts both its staggering 140 Attack and 112 Special Attack in half once its HP falls to 50% or lower. Keeping Archeops healthy—or swapping away Defeatist in doubles—unleashes pseudo-Legendary offensive power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Acrobatics** *(Uncommon)* — Archeops's signature itemless Flying-type nuke, striking for 110 base power off its blazing Speed and huge Attack.
+- **Head Smash** *(Rare)* — An explosive 150-power Rock-type assault capable of obliterating bulky targets in a single blow.
+- **Endeavor** *(Uncommon)* — Reduces the opponent's HP to match Archeops's own remaining HP, remaining lethal even after Defeatist weakens its other moves.

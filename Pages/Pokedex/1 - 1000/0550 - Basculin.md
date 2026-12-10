@@ -36,3 +36,15 @@ Basculin wages constant territorial brawls against rival river predators such as
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Basculin exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Basculin's abilities vary by stripe: Red-Striped has the Uncommon Reckless and Rare Adaptability, Blue-Striped has Rock Head and Adaptability, and White-Striped has Rattled and Adaptability, all sharing the Rare Hidden Ability Mold Breaker. Adaptability doubles STAB from 1.5x to 2x, turning its Water attacks into nuclear hits.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Final Gambit** *(Rare)* — Sacrifices Basculin to deal fixed Fighting-type damage strictly equal to its own current HP.
+- **Head Smash** *(Rare)* — A colossal 150-power Rock-type charge that deals heavy recoil, either boosted by Reckless or negated by Rock Head.
+- **Wave Crash** *(Uncommon)* — A 120-power recoil Water-type tackle that hits for immense damage when powered by Adaptability or Reckless.

@@ -32,3 +32,15 @@ Accelgor is locked in an iconic, lifelong rivalry with Escavalier—the armored 
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Accelgor exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Accelgor features the Uncommon Hydration, Sticky Hold, and its signature Uncommon Hidden Ability Unburden. Unburden doubles Accelgor's already blistering 145 base Speed after consuming a held item, making it one of the fastest Pokémon in existence.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Shuriken** *(Rare)* — A signature ninja-themed priority Water-type attack that throws two to five special shuriken in a single turn.
+- **Final Gambit** *(Rare)* — Blitzed off Accelgor's scorching Speed, sacrifices Accelgor to deal fixed damage equal to its current HP.
+- **Encore** *(Uncommon)* — Forces the opponent to repeat its last used move for three turns, crippling slower setup sweepers.

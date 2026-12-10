@@ -33,3 +33,14 @@ Cunning Sneasel and swooping Staravia frequently ambush Snover to pluck the deli
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a dual **Grass / Ice**-type Pokémon, Snover exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Snover's standard Ability is Snow Warning, a Rare weather-setting Ability that automatically summons snow (formerly hail) for five turns upon entering battle. Its Hidden Ability is Soundproof, an Uncommon defensive Ability that grants complete immunity to sound-based moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Blizzard** *(Uncommon)* — Unleashes a howling 110-power Ice-type storm hitting all opponents that bypasses accuracy checks in the snow summoned by Snow Warning.
+- **Wood Hammer** *(Uncommon)* — Slams the target with a rugged 120-power physical Grass-type blow at the cost of one-third recoil damage.

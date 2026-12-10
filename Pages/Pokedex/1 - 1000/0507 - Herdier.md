@@ -31,3 +31,14 @@ Herdier fiercely confronts prowling Liepard and packs of Pawniard that attempt t
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Herdier relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Herdier upgrades to the potent standard ability Intimidate alongside the Uncommon ability Sand Rush, which doubles its Speed during a sandstorm. Its Hidden Ability, Scrappy, is Rare and allows Normal- and Fighting-type moves to strike Ghost-types while blocking Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Retaliate** *(Uncommon)* — A loyal vengeance strike that hits for 140 base power after an ally faints, capable of hitting Ghost-types when paired with Scrappy.
+- **Last Resort** *(Rare)* — A 140-power Normal-type finisher that can only be executed once every other move in the user's moveset has been used in battle.

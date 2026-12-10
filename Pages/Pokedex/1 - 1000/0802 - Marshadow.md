@@ -38,3 +38,14 @@ Marshadow emerges from hiding to confront corrupt or shadowy rivals such as Geng
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Fighting / Ghost**-type Pokémon, Marshadow exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Psychic**, **Rock**, **Ghost**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Flying**, **Psychic**, **Ghost**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Marshadow has the Uncommon Ability Technician, which boosts the power of moves with 60 base power or less by 50%. This supercharges its priority Shadow Sneak and multi-hit coverage moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spectral Thief** *(Unique)* — Marshadow's signature Ghost-type physical attack that steals all of the target's positive stat boosts for itself before dealing damage.
+- **Shadow Sneak** *(Uncommon)* — A +1 priority Ghost-type physical attack amplified by Technician for reliable revenge-killing.

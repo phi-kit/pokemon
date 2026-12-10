@@ -32,3 +32,14 @@ Fiercely territorial and quick to immobilize trespassers with its mesmerizing ga
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Espathra exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Espathra introduces the signature Ability Opportunist (Unique), which automatically copies any stat boosts gained by an opposing Pokémon. It also has Frisk and the Hidden Ability Speed Boost (Rare), which continually raises its Speed each turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lumina Crash** *(Unique)* — Espathra's signature Psychic-type special attack strikes with mind-affecting light and guarantees a harsh two-stage drop to the target's Special Defense.
+- **Stored Power** *(Uncommon)* — A Psychic-type move whose base power grows by 20 for every positive stat stage Espathra has accumulated from Speed Boost and Calm Mind.

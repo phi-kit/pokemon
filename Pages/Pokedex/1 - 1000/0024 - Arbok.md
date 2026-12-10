@@ -32,3 +32,15 @@ Arbok faces fierce retaliation from Pidgeot and Fearow whenever it encroaches on
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Arbok exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Arbok shares the Uncommon Intimidate and Shed Skin as standard Abilities, plus the Uncommon Hidden Ability Unnerve to block enemy Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Glare** *(Rare)* — Paralyzes the opponent through sheer terror with 100% accuracy, bypassing Ground-type immunities to Electric status moves.
+- **Coil** *(Rare)* — Boosts Attack, Defense, and Accuracy by one stage apiece, making inaccurate moves like Gunk Shot far more reliable.
+- **Gunk Shot** *(Uncommon)* — Launches toxic refuse for 120 base Poison damage and a 30% poison chance.

@@ -33,3 +33,15 @@ Munkidori harbors a venomous grudge against Ogerpon, relentlessly hurling psychi
 - **Quad Resistances (0.25×):** Fighting
 
 As a dual **Poison / Psychic**-type Pokémon, Munkidori exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Fighting** and 0.5× resistance against **Grass**, **Poison**, and **Fairy**. On the downside, it must stay cautious against **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Munkidori features Toxic Chain (Rare, shared by the Loyal Three), adding a 30% chance to badly poison foes whenever its attacks connect. Its Hidden Ability, Frisk, reveals opposing held items upon switching in.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before immediately switching Munkidori out.
+- **Sludge Wave** *(Uncommon)* — Unleashes a 95-power Poison-type spread wave that pairs with Toxic Chain to spread bad poison.
+- **Psychic** *(Uncommon)* — Hits the target with 90-power Psychic-type STAB force with a 10% chance to lower Special Defense.

@@ -32,3 +32,14 @@ Cunning mind-reading and soaring predators like Alakazam, Corviknight, and Hatte
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Kubfu exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kubfu has Inner Focus as its sole Ability, granting immunity to flinching as well as Intimidate's Attack drop. This ensures Kubfu maintains consistent physical pressure in early-stage battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Detect** *(Uncommon)* — A Fighting-type protective stance that completely shields Kubfu from attacks for the turn.
+- **Dynamic Punch** *(Rare)* — A 100-power Fighting-type punch that guarantees confusion whenever it lands.

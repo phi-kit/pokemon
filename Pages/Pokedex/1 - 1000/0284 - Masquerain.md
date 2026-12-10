@@ -35,3 +35,15 @@ Sharp-eyed Fearow and Swellow rarely fall for Masquerain's intimidating eye-patt
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Masquerain exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Masquerain possesses Intimidate as its standard Ability, lowering opposing Pokémon's Attack upon entry using its ominous eyespots. Its Hidden Ability, Unnerve (Uncommon), prevents opposing Pokémon from eating their held Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — Boosts Special Attack, Special Defense, and Speed by one stage each in a single turn.
+- **Sticky Web** *(Rare)* — Inherited from Surskit, this entry hazard slows down grounded opposing Pokémon as they enter battle.
+- **Ominous Wind** *(Uncommon)* — Sends a repulsive gust of Ghost-type wind at the foe with a 10% chance to raise all five of the user's stats.

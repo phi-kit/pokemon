@@ -33,3 +33,14 @@ Meltan's liquid-metal body makes it a tempting target for greedy scavengers and 
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Meltan exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Meltan has the Uncommon Ability Magnet Pull, which traps opposing Steel-type Pokémon in battle so they cannot switch out or flee.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flash Cannon** *(Uncommon)* — A Steel-type special beam fired from Meltan's eye with a 10% chance to lower the target's Special Defense.
+- **Acid Armor** *(Uncommon)* — A Poison-type defensive move that liquefies Meltan's body to sharply raise its Defense by two stages.

@@ -35,3 +35,14 @@ Togedemaru curls into a lightning-charged sphere to repel terrestrial hunters li
 - **Immunities (0×):** Poison
 
 As a dual **Electric / Steel**-type Pokémon, Togedemaru exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Togedemaru features the Uncommon Ability Iron Barbs, Lightning Rod, and the Hidden Ability Sturdy. Iron Barbs damages attackers that make physical contact, while Lightning Rod redirects Electric-type moves to boost Togedemaru's Special Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Zing Zap** *(Rare)* — Togedemaru's signature-style Electric-type physical attack that crashes into the target with a 30% chance to cause flinching.
+- **Spiky Shield** *(Rare)* — A Grass-type protective move that blocks incoming attacks and inflicts damage on foes that make direct contact.

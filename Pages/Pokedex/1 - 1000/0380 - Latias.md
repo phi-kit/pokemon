@@ -36,3 +36,15 @@ Aggressive aerial tyrants like Salamence and Hydreigon pose a grave danger whene
 - **Resistances (0.5×):** Fire, Water, Electric, Grass, Fighting, Psychic
 
 As a dual **Dragon / Psychic**-type Pokémon, Latias exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Fighting**, and **Psychic**. On the downside, it must stay cautious against **Ice**, **Bug**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Latias—and Mega Latias—possesses Levitate (Uncommon) as its sole Ability, granting immunity to Ground-type moves and grounded entry hazards while supporting its Dragon/Psychic bulk.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mist Ball** *(Unique)* — Latias's signature Psychic-type attack, enveloping the foe in a flurry of glowing down with a 50% chance to lower Special Attack.
+- **Healing Wish** *(Rare)* — Latias faints to completely restore the HP and status of the next ally switched in.
+- **Stored Power** *(Uncommon)* — Escalates in Psychic-type power by 20 for every positive stat stage Latias accumulates with Calm Mind.

@@ -34,3 +34,14 @@ Because Gible despises the cold, wandering Sneasel and Snover easily drive it de
 - **Immunities (0×):** Electric
 
 As a dual **Dragon / Ground**-type Pokémon, Gible exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, **Dragon**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, and **Rock**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Dragon** and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gible has Sand Veil as its standard Ability, an Uncommon weather trait that raises its evasion by 20% during a sandstorm. Its Hidden Ability is Rough Skin, a Rare contact-punishing Ability that deals 1/8 of the attacker's maximum HP whenever struck by a contact move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Rush** *(Uncommon)* — Tackles the foe with overwhelming menace for 100 physical Dragon-type power and a 20% chance to flinch.
+- **Sand Tomb** *(Uncommon)* — Traps the opponent in a raging vortex of sand for four to five turns, dealing residual damage each turn.

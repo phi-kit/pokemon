@@ -37,3 +37,15 @@ Miraidon fiercely contests territory against its primal counterpart Koraidon, il
 - **Quad Resistances (0.25×):** Electric
 
 As a dual **Electric / Dragon**-type Pokémon, Miraidon exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Electric** and 0.5× resistance against **Fire**, **Water**, **Grass**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ice**, **Ground**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Miraidon possesses the signature Ability Hadron Engine (Unique), which sets Electric Terrain for five turns upon entering battle and boosts Miraidon's Special Attack by approximately 33% while Electric Terrain is active. This makes its Electric moves hit with staggering power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Electro Drift** *(Unique)* — Miraidon's signature 100-power special Electric-type attack surges at futuristic speed and deals an extra 33% damage whenever it strikes super-effectively.
+- **Parabolic Charge** *(Rare)* — Damages all adjacent Pokémon with terrain-boosted Electric power while healing Miraidon for half the damage dealt.
+- **Volt Switch** *(Uncommon)* — Deals massive Electric-type STAB damage under Hadron Engine before pivoting out to a teammate.

@@ -32,3 +32,14 @@ Simisage fiercely whips its thorny tail at aggressive woodland rivals such as Sc
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Simisage exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Simisage combines Gluttony with the Uncommon Hidden Ability Overgrow, which powers up its Grass-type attacks when below one-third HP. This lets it function as a fast, mixed-offense Grass attacker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Storm** *(Rare)* — Unleashes a violent storm of leaves for 130 base power at the cost of sharply lowering the user's Special Attack.
+- **Seed Bomb** *(Uncommon)* — Bombards the opponent with explosive seeds for consistent physical Grass-type damage.

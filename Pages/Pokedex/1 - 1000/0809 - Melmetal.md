@@ -37,3 +37,14 @@ Melmetal swings its centrifugal hex-nut fists to repel rival heavyweights and me
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Melmetal exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Melmetal possesses the Uncommon Ability Iron Fist, which boosts the power of all punching moves—including its devastating signature attack Double Iron Bash—by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Double Iron Bash** *(Unique)* — Melmetal's signature Steel-type physical attack that spins its hex-nut torso to strike twice—boosted by Iron Fist—with each hit carrying a 30% chance to flinch the target.
+- **Superpower** *(Uncommon)* — A massive Fighting-type physical strike that lowers Melmetal's own Attack and Defense by one stage after dealing heavy damage.

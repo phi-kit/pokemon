@@ -38,3 +38,15 @@ Drednaw engages in ferocious territorial clashes with Gyarados and Feraligatr ov
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Water / Rock**-type Pokémon, Drednaw exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Drednaw possesses Strong Jaw (Uncommon) for a 50% boost to biting attacks and Shell Armor to negate critical hits. Its Hidden Ability, Swift Swim (Uncommon), doubles its Speed during rain, transforming it into a terrifying rain sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Jaw Lock** *(Rare)* — Originally Drednaw's signature move, this Dark-type bite deals 80 base power (boosted by Strong Jaw) and prevents both Pokémon from switching out.
+- **Head Smash** *(Rare)* — A colossal 150-power Rock-type physical collision that inflicts half of the damage dealt as recoil.
+- **Shell Smash** *(Rare)* — Drops Defense and Special Defense by one stage to sharply raise Attack, Special Attack, and Speed by two stages.

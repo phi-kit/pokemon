@@ -35,3 +35,15 @@ Raticate is fiercely hunted by Persian, Arbok, and Houndoom, all of which match 
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Raticate relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Raticate retains Run Away and the Uncommon Guts, turning status ailments into a massive 50% Attack surge. Its Hidden Ability, Hustle, is a Rare high-risk trait granting 50% extra Attack at the expense of 20% physical accuracy.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Super Fang** *(Rare)* — Cuts the target's current HP in half with a single bite, effortlessly chunking bulky defensive walls.
+- **Hyper Fang** *(Rare)* — A signature rodent fang attack dealing 80 base Normal damage with a 10% flinch rate.
+- **Endeavor** *(Uncommon)* — Reduces the opponent's HP to match the user's current HP, enabling the infamous Focus Sash and Quick Attack combo.

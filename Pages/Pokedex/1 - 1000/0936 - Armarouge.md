@@ -32,3 +32,15 @@ Armarouge is locked in an eternal, bitter rivalry with Ceruledge, clashing whene
 - **Resistances (0.5×):** Fire, Grass, Ice, Fighting, Psychic, Steel, Fairy
 
 As a dual **Fire / Psychic**-type Pokémon, Armarouge exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Poison**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Fighting**, **Psychic**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Armarouge has Flash Fire (Uncommon) for Fire immunity and offensive boosts, plus the Hidden Ability Weak Armor (Uncommon). Weak Armor lowers Defense by one stage but sharply boosts Speed by two stages when hit by a physical move, enabling explosive sweeping.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Armor Cannon** *(Unique)* — Armarouge's signature 120-power Fire-type special move fires its own armor as blazing projectiles, lowering its Defense and Special Defense by one stage.
+- **Expanding Force** *(Rare)* — A Psychic-type special attack that becomes a spread move and increases in power by 50% when Armarouge is grounded on Psychic Terrain.
+- **Psyshock** *(Uncommon)* — Materializes psychic waves that deal special Psychic-type damage calculated against the target's physical Defense.

@@ -32,3 +32,15 @@ Vaporeon fiercely defends its serene lagoons against aggressive marine raiders s
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Vaporeon exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vaporeon's standard Ability is Water Absorb (Uncommon, healing 25% max HP when hit by Water moves). Its Hidden Ability is Hydration (Uncommon), automatically clearing status ailments at the end of each turn in rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Wish** *(Rare)* — Restores 50% of Vaporeon's huge base 130 HP to itself or a switched-in teammate at the end of the next turn.
+- **Flip Turn** *(Uncommon)* — Strikes for 60 base Water damage before immediately switching out, letting Vaporeon pass Wishes safely.
+- **Acid Armor** *(Uncommon)* — Melts into water to sharply raise Defense by two stages.

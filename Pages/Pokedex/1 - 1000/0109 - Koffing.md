@@ -32,3 +32,14 @@ Koffing is swiftly chased away from clean valleys by psychic guardians such as K
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Koffing exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Koffing has Levitate (Uncommon, granting Ground immunity), Neutralizing Gas (Unique to the Koffing/Weezing line, suppressing the Abilities of all other Pokémon on the field), and the Hidden Ability Stench (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Clear Smog** *(Uncommon)* — Fires a 50-power Poison cloud that never misses and immediately wipes all stat changes from the target.
+- **Destiny Bond** *(Rare)* — Forces an opposing attacker to faint alongside Koffing if it knocks Koffing out before the next turn.

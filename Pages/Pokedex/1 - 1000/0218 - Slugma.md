@@ -32,3 +32,14 @@ Sudden downpours or splashes from wandering Quagsire, Golduck, and Politoed can 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Slugma exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Slugma has the Uncommon Ability Magma Armor, preventing freeze and halving Egg hatch steps, alongside Flame Body, which has a 30% chance to burn contact attackers. Its Uncommon Hidden Ability, Weak Armor, trades Defense for +2 Speed when hit physically.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lava Plume** *(Uncommon)* — Sends a wave of boiling magma across all adjacent Pokémon with a 30% chance to inflict burns.
+- **Shell Smash** *(Rare)* — Shatters its defenses by one stage to sharply boost Attack, Special Attack, and Speed by two stages each.

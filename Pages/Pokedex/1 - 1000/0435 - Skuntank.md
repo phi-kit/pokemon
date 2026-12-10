@@ -33,3 +33,15 @@ Large woodland alphas such as Ursaring, Houndoom, and Luxray frequently clash wi
 - **Immunities (0×):** Psychic
 
 As a dual **Poison / Dark**-type Pokémon, Skuntank exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skuntank features Stench, an Uncommon trait adding a 10% flinch chance to damaging moves, and Aftermath, a Rare Ability that explodes on contact KOs for 25% of the attacker's max HP. Its Hidden Ability is Keen Eye, protecting its accuracy from drops and ignoring evasion.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belch** *(Rare)* — A potent 120-power special Poison-type move unlocked once Skuntank eats its held Berry in battle.
+- **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that punishes foes attempting to attack Skuntank directly.
+- **Memento** *(Rare)* — Sacrifices the user to sharply drop the opponent's Attack and Special Attack by two stages each.

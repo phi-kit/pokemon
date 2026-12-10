@@ -32,3 +32,14 @@ Bastiodon stands as Rampardos's historic nemesis, locking horns in earth-shaking
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Rampardos exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rampardos wields Mold Breaker, an Uncommon Ability that pierces through opposing defensive Abilities such as Sturdy, Levitate, and Disguise. Its Hidden Ability is Sheer Force, a Rare offensive trait that sacrifices move secondary effects for a 30% damage multiplier on top of its sky-high Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Head Smash** *(Rare)* — Rampardos's signature-style 150-power Rock-type crash that obliterates targets while dealing half the damage dealt back as recoil.
+- **Zen Headbutt** *(Uncommon)* — A focused 80-power Psychic-type headbutt with a 20% flinch chance that receives a full boost from Sheer Force.

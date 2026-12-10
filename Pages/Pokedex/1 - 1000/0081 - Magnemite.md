@@ -35,3 +35,14 @@ Magnemite is fiercely targeted by ground-dwelling predators like Diglett, Sandsh
 - **Immunities (0×):** Poison
 
 As a dual **Electric / Steel**-type Pokémon, Magnemite exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magnemite has Magnet Pull (Rare, trapping opposing Steel-type Pokémon so they cannot switch out) and Sturdy (Uncommon, surviving OHKOs from full HP). Its Hidden Ability is Analytic, a Rare Ability boosting move power by 30% if the user moves last.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tri Attack** *(Rare)* — Fires an 80-power Normal beam with a 20% chance to burn, freeze, or paralyze.
+- **Volt Switch** *(Uncommon)* — Deals 70 base special Electric damage before immediately switching out to an ally.

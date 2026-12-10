@@ -33,3 +33,15 @@ When rampaging dragons such as Hydreigon, Salamence, and Haxorus tear through pe
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Sylveon exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sylveon has Cute Charm as its standard ability, giving contact attackers of the opposite gender a 30% chance to become infatuated. Its Hidden Ability is the Rare Pixilate—introduced in Generation 6—which converts Normal-type moves into Fairy-type moves and boosts their power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Misty Terrain** *(Rare)* — Covers the ground in fairy mist for five turns, protecting grounded Pokémon from status ailments and halving incoming Dragon-type damage.
+- **Hyper Voice** *(Uncommon)* — A sound-based spread attack that bypasses Substitutes and, when paired with Pixilate, becomes Sylveon's premier Fairy-type STAB weapon.
+- **Moonblast** *(Uncommon)* — Channels lunar light for 95-base-power Fairy-type damage with a 30% chance to lower the target's Special Attack.

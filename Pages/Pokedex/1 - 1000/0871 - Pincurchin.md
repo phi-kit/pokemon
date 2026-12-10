@@ -32,3 +32,15 @@ Hungry shorebirds like Cramorant and Pelipper occasionally mistake Pincurchin fo
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Pincurchin exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pincurchin has Lightning Rod (Uncommon) as its standard Ability, drawing in Electric moves to boost Special Attack. Its Hidden Ability, Electric Surge (Rare), summons Electric Terrain upon entry, preventing sleep and boosting Electric-type attacks by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Zing Zap** *(Rare)* — An 80-power Electric-type physical charge with a 30% chance to make the target flinch.
+- **Rising Voltage** *(Rare)* — A 70-power Electric-type special blast whose base power doubles to 140 against grounded targets while Electric Terrain is active.
+- **Memento** *(Rare)* — Faints Pincurchin to sharply drop the target's Attack and Special Attack, giving a terrain sweeper safe entry.

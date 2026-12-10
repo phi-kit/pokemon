@@ -32,3 +32,14 @@ Tangela's dry vines make it fiercely vulnerable to fire-breathing hunters such a
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Tangela exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tangela has Chlorophyll (Uncommon, doubling Speed in sunlight) and Leaf Guard (Uncommon, preventing status ailments in sunlight). Its Hidden Ability is Regenerator, a Rare defensive trait restoring one-third of its max HP every time it switches out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Strikes with tangled vines for 120 base physical Grass damage.
+- **Ancient Power** *(Uncommon)* — A 60-power Rock attack with a 10% chance to raise all five stats by one stage, triggering Tangela's evolution into Tangrowth.

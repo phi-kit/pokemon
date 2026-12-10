@@ -31,3 +31,14 @@ In the frozen mountains, Stoutland frequently stands between vulnerable wildlife
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Stoutland relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Stoutland shares Herdier's exceptional triad of Intimidate, the Uncommon Sand Rush (doubling Speed in sandstorms), and the Rare Hidden Ability Scrappy. Sand Rush makes Stoutland one of Generation 5's premier sandstorm sweepers, while Scrappy guarantees unresisted Normal coverage against Ghosts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Retaliate** *(Uncommon)* — Channels avenging momentum for 140 base power following an ally's defeat, becoming unblocked by Ghost-types with Scrappy.
+- **Last Resort** *(Rare)* — An all-out 140-power physical Normal-type assault usable only after all other known moves have been performed.

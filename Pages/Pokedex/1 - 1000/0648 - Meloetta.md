@@ -37,3 +37,15 @@ Meloetta's delicate harmonies are painfully disrupted by ear-splitting, chaotic 
 - **Immunities (0×):** Ghost
 
 As a dual **Normal / Psychic**-type Pokémon, Meloetta exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Bug** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Meloetta possesses the Rare ability Serene Grace, which doubles the probability of secondary effects on all of its moves. This pushes Relic Song's sleep chance to 20%, Psychic's Special Defense drop to 20%, and Charge Beam's boost to guaranteed.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Relic Song** *(Unique)* — Meloetta's signature 75-power sound-based spread attack with a 10% sleep chance (20% with Serene Grace) that transforms Meloetta between its Aria and Pirouette Formes.
+- **Close Combat** *(Uncommon)* — A 120-power Fighting-type barrage that gains STAB and utilizes Pirouette Forme's 128 base Attack after transforming with Relic Song.
+- **Perish Song** *(Rare)* — A haunting melody that causes every Pokémon on the field to faint in three turns unless it switches out.

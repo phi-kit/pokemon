@@ -33,3 +33,14 @@ At dusk, Hoothoot hunts Spinarak and Caterpie across forest clearings, making it
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Hoothoot exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hoothoot has the standard Abilities Insomnia, which prevents sleep, and Keen Eye, which protects accuracy. Its Rare Hidden Ability, Tinted Lens, doubles the damage of any attack that would otherwise be not very effective.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hypnosis** *(Uncommon)* — Employs a hypnotic suggestion that lulls the target into a deep sleep.
+- **Synchronoise** *(Rare)* — Emits an odd shockwave that inflicts heavy Psychic-type damage solely on Pokémon sharing a type with the user.

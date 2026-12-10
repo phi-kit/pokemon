@@ -32,3 +32,14 @@ Persistent cave hunters like Weavile, Mawile, and Garchomp test the limits of Sh
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Shelgon exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Shelgon's standard Ability is Rock Head (Uncommon) to block recoil damage, while its Hidden Ability, Overcoat (Uncommon), grants immunity to powder/spore moves and weather damage from sandstorm and hail.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Double-Edge** *(Uncommon)* — Delivers 120-power physical Normal damage with zero recoil under Rock Head.
+- **Dragon Claw** *(Uncommon)* — Slashes the opponent with sharp draconic claws for reliable Dragon-type physical damage.

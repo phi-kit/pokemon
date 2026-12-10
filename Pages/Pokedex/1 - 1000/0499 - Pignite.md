@@ -33,3 +33,14 @@ Pignite frequently butts heads with stubborn territorial rivals like Krokorok an
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Fire / Fighting**-type Pokémon, Pignite exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pignite combines the standard Blaze ability with the Uncommon Hidden Ability Thick Fat, granting it strong resistance to Ice and Fire moves. Its evolving Fighting secondary type lets it pair Fire offense with heavy-hitting physical brawling.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Arm Thrust** *(Uncommon)* — Pignite's signature early Fighting-type move that delivers two to five open-palmed strikes in a single turn.
+- **Heat Crash** *(Uncommon)* — Crushes the opponent under a flaming body slam whose power scales up to 120 based on the weight ratio between user and target.

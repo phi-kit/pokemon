@@ -32,3 +32,15 @@ Hypno is actively hunted and driven away by vigilant nocturnal protectors such a
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Hypno exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hypno retains Insomnia (Uncommon), the Rare Forewarn (scouting the opponent's strongest attack on switch-in), and Inner Focus (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hypnosis** *(Uncommon)* — Swings its pendulum to put the target to sleep.
+- **Future Sight** *(Uncommon)* — Projects a delayed 120-power Psychic blast that strikes two turns later.
+- **Belly Drum** *(Rare)* — An unexpected Egg/event move that halves HP to raise Hypno's Attack to +6 stages.

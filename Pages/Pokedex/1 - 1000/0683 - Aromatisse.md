@@ -33,3 +33,15 @@ Foul-smelling rivals such as Skuntank, Weezing, and Garbodor wage constant olfac
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Aromatisse exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Aromatisse carries Healer as its standard ability to cure allies' status conditions. Its Hidden Ability is the Rare Aroma Veil, protecting itself and its teammates from move-limiting effects such as Taunt, Encore, and Disable—making it an extraordinarily reliable Trick Room setter.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aromatic Mist** *(Rare)* — Signature to the Spritzee and Aromatisse line in Generation 6, raising a chosen ally's Special Defense by one stage.
+- **Trick Room** *(Uncommon)* — Creates a bizarre five-turn dimension where slower Pokémon move first, guaranteed not to be interrupted by Taunt when paired with Aroma Veil.
+- **Moonblast** *(Uncommon)* — Strikes with a potent Fairy-type beam that carries a 30% chance of reducing the target's Special Attack.

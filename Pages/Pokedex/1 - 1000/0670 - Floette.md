@@ -37,3 +37,15 @@ Polluting creatures like Garbodor, Muk, and Weezing poison the soil of Floette's
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Floette exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Floette possesses the Rare Flower Veil as its standard ability, protecting Grass-type allies from stat drops and status ailments. Its Hidden Ability is the Rare Symbiosis, handing its held item to an ally the moment that ally uses up its own item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Light of Ruin** *(Unique)* — The signature move of Eternal Flower Floette, firing a devastating 140-base-power Fairy-type beam drawn from the Eternal Flower at the cost of half the damage dealt in recoil.
+- **Petal Blizzard** *(Uncommon)* — Stirs up a violent storm of swirling petals that inflicts physical Grass-type damage to all surrounding Pokémon.
+- **Misty Terrain** *(Rare)* — Covers the battlefield in a protective five-turn mist that blocks status conditions for grounded Pokémon and halves Dragon-type move power.

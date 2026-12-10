@@ -31,3 +31,15 @@ Thievul regularly raid Greedent's hidden berry larders, relying on speed to outr
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Greedent relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Greedent features Cheek Pouch (Uncommon) as its standard Ability, healing an additional 33% of its max HP upon consuming any Berry. Its Hidden Ability, Gluttony (Uncommon), triggers low-HP Berries early at half health to maximize sustain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stuff Cheeks** *(Rare)* — Greedent eats its held Berry on command to gain its effect while sharply boosting its Defense by two stages.
+- **Belch** *(Rare)* — A 120-power Poison-type special attack that can only be used after Greedent has consumed a Berry during the battle.
+- **Body Press** *(Uncommon)* — A Fighting-type physical slam that calculates damage using the user's Defense stat instead of Attack, synergizing with Stuff Cheeks.

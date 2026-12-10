@@ -35,3 +35,14 @@ Dartrix fiercely guards its territory against messy or brash rivals such as Murk
 - **Immunities (0×):** Ground
 
 As a dual **Grass / Flying**-type Pokémon, Dartrix exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dartrix retains Overgrow as its standard Ability and the Rare line-exclusive Hidden Ability Long Reach. With Long Reach, even physical attacks such as Brave Bird or Leaf Blade avoid making contact, protecting Dartrix from recoil-inducing Abilities and protective moves like King's Shield.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leafage** *(Uncommon)* — A Grass-type physical attack that hurls sharp leaves at the target to deal reliable early-stage damage.
+- **Razor Leaf** *(Uncommon)* — A Grass-type physical move that slices both opposing Pokémon with sharp leaves and carries an increased critical-hit ratio.

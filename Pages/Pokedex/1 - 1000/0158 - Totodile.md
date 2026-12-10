@@ -32,3 +32,14 @@ Totodile's habit of snapping at anything that moves quickly earns retaliation fr
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Totodile exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Totodile's standard Ability is Torrent, increasing Water-type move power by 50% below one-third HP. Its Rare Hidden Ability, Sheer Force, removes secondary effects from its attacks in exchange for a flat 30% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crunch** *(Uncommon)* — Chomps down on the target with sharp fangs, dealing strong Dark-type damage with a 20% chance to lower Defense.
+- **Aqua Jet** *(Uncommon)* — Lunges at blinding speed wrapped in water, striking first with +1 priority.

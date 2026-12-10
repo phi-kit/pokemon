@@ -34,3 +34,15 @@ Weavile packs relentlessly challenge towering Abomasnow and Mamoswine on snowy s
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Ice**-type Pokémon, Weavile exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ice**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire**, **Bug**, **Rock**, **Steel**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Weavile's standard Ability is Pressure, an Uncommon trait that forces opponents to spend two PP whenever targeting it. Its Hidden Ability is Pickpocket, a Rare Ability that steals a foe's held item if Weavile is hit by a contact move while holding no item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Triple Axel** *(Rare)* — A consecutive three-kick Ice-type attack whose power escalates from 20 to 40 to 60 (120 total) if all three kicks connect.
+- **Ice Shard** *(Uncommon)* — Hurls flash-frozen chunks of ice with +1 priority to pick off faster foes and Dragon types.
+- **Night Slash** *(Uncommon)* — Slashes swiftly for 70 physical Dark-type damage with an elevated critical-hit ratio.

@@ -37,3 +37,14 @@ Fiercely clannish even among neighboring avians, Squawkabilly constantly brawls 
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Squawkabilly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Squawkabilly has Intimidate (Uncommon) and Hustle (Uncommon) as standard Abilities across all plumage colors. Its Hidden Ability varies by color: Green and Blue Plumage get Guts (Uncommon), while Yellow and White Plumage get Sheer Force (Rare), removing secondary move effects for a 30% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parting Shot** *(Rare)* — Taunts the target to lower both its Attack and Special Attack by one stage before immediately switching out.
+- **Brave Bird** *(Uncommon)* — Tucks in its wings and charges from a low altitude for heavy Flying-type damage at the cost of recoil.

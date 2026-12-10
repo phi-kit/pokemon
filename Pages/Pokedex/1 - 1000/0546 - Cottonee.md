@@ -34,3 +34,14 @@ When cornered by swooping predators like Pidove, Unfezant, or Purrloin, Cottonee
 - **Immunities (0×):** Dragon
 
 As a dual **Grass / Fairy**-type Pokémon, Cottonee exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cottonee boasts the Rare standard ability Prankster (giving +1 priority to status moves) alongside Infiltrator (bypassing Reflect, Light Screen, and Substitute). Its Hidden Ability is Chlorophyll, doubling Speed in sunlight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cotton Guard** *(Rare)* — Originally introduced as a signature move of Cottonee's line, wrapping the user in fluffy cotton to drastically raise Defense by three stages.
+- **Leech Seed** *(Uncommon)* — Plants a draining seed on the target that saps one-eighth of its max HP each turn, gaining +1 priority via Prankster.

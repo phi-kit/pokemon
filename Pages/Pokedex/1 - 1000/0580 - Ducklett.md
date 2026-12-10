@@ -34,3 +34,14 @@ Ducklett is frequently ambushed beneath the ripples by snapping Basculin and lur
 - **Immunities (0×):** Ground
 
 As a dual **Water / Flying**-type Pokémon, Ducklett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ducklett has Keen Eye and Big Pecks, alongside the Uncommon Hidden Ability Hydration. Hydration automatically cures any major status condition at the end of every turn while rain is active.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hurricane** *(Uncommon)* — A 110-power Flying-type tempest with a 30% confusion chance that never misses in rain.
+- **Feather Dance** *(Uncommon)* — Envelops the target in down feathers to harshly lower its Attack stat by two stages.

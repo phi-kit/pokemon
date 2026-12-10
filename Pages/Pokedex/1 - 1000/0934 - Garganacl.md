@@ -32,3 +32,15 @@ Garganacl stands as an immovable barrier against destructive canyon predators li
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Garganacl exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Garganacl is defined by Purifying Salt (Unique to its line), which renders it completely immune to all status conditions and cuts Ghost-type damage in half. It also has Sturdy and the Hidden Ability Clear Body (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Salt Cure** *(Unique)* — Signature to Naclstack and Garganacl, this Rock-type attack inflicts persistent residual damage every turn, doubling to 25% max HP per turn against Steel- and Water-types.
+- **Wide Guard** *(Uncommon)* — Protects Garganacl and its allies from multi-target spread attacks for the duration of the turn.
+- **Body Press** *(Uncommon)* — Converts Garganacl's massive Defense stat into a punishing Fighting-type physical attack.

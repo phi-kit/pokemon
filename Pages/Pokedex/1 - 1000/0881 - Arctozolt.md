@@ -32,3 +32,15 @@ Swift, aggressive hunters like Weavile and Lucario exploit Arctozolt's sluggish 
 - **Resistances (0.5×):** Electric, Ice, Flying
 
 As a dual **Electric / Ice**-type Pokémon, Arctozolt exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Ice**, and **Flying**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Arctozolt features Volt Absorb (Uncommon) to absorb Electric attacks and Static (Uncommon) for a 30% contact paralysis chance. Its Hidden Ability, Slush Rush (Uncommon), doubles its Speed in hail or snow, letting it outspeed foes to trigger Bolt Beak.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bolt Beak** *(Rare)* — Shared only with Dracozolt, this 85-power Electric-type strike doubles to 170 base power whenever Arctozolt strikes before its target.
+- **Freeze-Dry** *(Rare)* — A 70-power Ice-type special attack that breaks through Water- and Ground-type walls.
+- **Icicle Crash** *(Uncommon)* — An 85-power Ice-type physical attack with a 30% flinch rate, completing the coveted BoltBeam coverage.

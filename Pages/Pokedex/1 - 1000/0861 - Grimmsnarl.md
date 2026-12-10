@@ -38,3 +38,15 @@ Grimmsnarl routinely tests its hair-wrapped brawn in brutal territorial bouts ag
 - **Immunities (0×):** Psychic, Dragon
 
 As a dual **Dark / Fairy**-type Pokémon, Grimmsnarl exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Psychic**, **Ghost**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Psychic** and **Dragon**, heavy 0.25× resistance to **Dark**, and 0.5× resistance against **Ghost**. On the downside, it must stay cautious against **Poison**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grimmsnarl's signature competitive Ability is Prankster (Uncommon), giving priority to screens, Thunder Wave, and Parting Shot. It also has Frisk (Uncommon) and its Hidden Ability Pickpocket (Uncommon).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spirit Break** *(Rare)* — Originally Grimmsnarl's signature 75-power Fairy-type physical strike that guarantees a one-stage Special Attack drop on the target.
+- **False Surrender** *(Unique)* — An 80-power Dark-type physical stab exclusive to Grimmsnarl and Morgrem that bypasses accuracy checks completely.
+- **Parting Shot** *(Rare)* — Drops both of the foe's offensive stats and pivots Grimmsnarl out with Prankster priority.

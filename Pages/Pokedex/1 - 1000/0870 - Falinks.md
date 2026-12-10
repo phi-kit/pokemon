@@ -32,3 +32,15 @@ Towering solitary bruisers like Corviknight, Duraludon, and Coalossal frequently
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Falinks exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Falinks has Battle Armor as its standard Ability, blocking critical hits. Its Hidden Ability, Defiant (Uncommon), sharply raises its Attack by two stages whenever an opponent lowers one of its stats, punishing Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **No Retreat** *(Unique)* — Falinks's signature Fighting-type setup move that raises Attack, Defense, Special Attack, Special Defense, and Speed by one stage each while preventing Falinks from switching out.
+- **First Impression** *(Rare)* — A 90-power, +2 priority Bug-type strike usable only on Falinks's first turn in battle.
+- **Close Combat** *(Uncommon)* — A 120-power Fighting-type assault that pairs with No Retreat for tremendous immediate pressure.

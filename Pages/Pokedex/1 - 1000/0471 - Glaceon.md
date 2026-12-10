@@ -32,3 +32,15 @@ Blazing mountain dwellers like Magmortar and Infernape melt Glaceon's crystallin
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Glaceon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Glaceon's standard Ability is Snow Cloak, an Uncommon weather trait that increases its evasion by 20% in snow. Its Hidden Ability is Ice Body, an Uncommon Ability that gradually restores 1/16 of its maximum HP at the end of each turn during snow.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — Rapidly cools the target for 70 Ice-type damage with a 10% freeze chance, uniquely dealing super-effective damage to Water types.
+- **Blizzard** *(Uncommon)* — A devastating 110-power spread Ice-type attack fueled by Glaceon's huge Special Attack that never misses in snow.
+- **Mirror Coat** *(Uncommon)* — Counters any special attack received during the turn by dealing back double the damage taken.

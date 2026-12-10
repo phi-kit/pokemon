@@ -34,3 +34,14 @@ Tapu Bulu uproots entire trees to batter back invading Ultra Beasts like Celeste
 - **Immunities (0×):** Dragon
 
 As a dual **Grass / Fairy**-type Pokémon, Tapu Bulu exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Dark**. However, it is severely vulnerable to **Poison** attacks (4×) and must also watch out for **Fire**, **Ice**, **Flying**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tapu Bulu possesses the Rare Ability Grassy Surge alongside the Hidden Ability Telepathy. Grassy Surge summons Grassy Terrain on switch-in, healing grounded Pokémon each turn, boosting Grass-type attacks, and halving the power of Earthquake.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nature's Madness** *(Rare)* — A Fairy-type special move exclusive to the Alolan guardian deities that slices the opponent's remaining HP in half.
+- **Horn Leech** *(Rare)* — A Grass-type physical draining attack boosted by Grassy Terrain that restores HP equal to half the damage dealt.

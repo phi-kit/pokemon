@@ -37,3 +37,15 @@ Across most forests, Heracross and Pinsir are legendary rivals, locking horns in
 - **Resistances (0.5×):** Grass, Fighting, Ground, Bug, Dark
 
 As a dual **Bug / Fighting**-type Pokémon, Heracross exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Ground**, **Bug**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Psychic**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Heracross features Swarm and the Uncommon Ability Guts, which boosts Attack by 50% when statused and ignores burn's Attack penalty. Its Rare Hidden Ability, Moxie, raises Attack by one stage after every knockout, while Mega Heracross gains Skill Link.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Megahorn** *(Rare)* — Originally Heracross's signature attack, thrusting its massive horn into the foe for a ferocious 120-power Bug-type strike.
+- **Pin Missile** *(Uncommon)* — Fires sharp Bug-type needles two to five times—guaranteed to hit all five times for 125 total power on Mega Heracross.
+- **Close Combat** *(Uncommon)* — Abandons guard to deliver a 120-power Fighting assault at the cost of lowering its own Defense and Special Defense.

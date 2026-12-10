@@ -38,3 +38,15 @@ Predatory Staravia and flame-breathing Houndour readily pierce or ignite Wormada
 - **Quad Resistances (0.25×):** Grass, Ground
 
 As a dual **Bug / Grass**-type Pokémon, Wormadam exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wormadam's standard Ability is Anticipation, an Uncommon trait that warns the trainer if an opponent has a super-effective or one-hit KO move. Its Hidden Ability is Overcoat, an Uncommon protective Ability that negates sandstorm/hail damage and blocks powder moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — Performs a mystical dance that simultaneously raises Special Attack, Special Defense, and Speed by one stage each.
+- **Metal Burst** *(Rare)* — Exclusive to Trash Cloak Wormadam, reflects 1.5 times the damage of the last attack that hit it during the same turn.
+- **Leaf Storm** *(Uncommon)* — Exclusive to Plant Cloak Wormadam, unleashes a 130-power whirlwind of sharp leaves that sharply lowers Special Attack.

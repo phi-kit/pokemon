@@ -32,3 +32,15 @@ Magmortar wages relentless territorial battles against Heatran for dominion over
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Magmortar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magmortar has Flame Body as its standard Ability, giving contact attackers a 30% chance to be burned (and halving Egg hatch steps). Its Hidden Ability is Vital Spirit, an Uncommon Ability granting complete immunity to sleep.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lava Plume** *(Uncommon)* — Unleashes an 80-power inferno of scarlet flames hitting all adjacent Pokémon with a 30% chance to inflict burns.
+- **Fire Blast** *(Uncommon)* — Fires an intense 110-power kanji-shaped blast of flame with a 10% chance to burn.
+- **Clear Smog** *(Rare)* — Launches a never-missing Poison-type cloud that wipes away all of the target's stat changes.

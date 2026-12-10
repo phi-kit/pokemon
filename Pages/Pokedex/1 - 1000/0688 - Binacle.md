@@ -34,3 +34,15 @@ Sharp-beaked seabirds like Wingull and Pelipper peck persistently at Binacle dur
 - **Quad Resistances (0.25×):** Fire
 
 As a dual **Rock / Water**-type Pokémon, Binacle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Ground**, **Flying**, **Bug**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Grass** attacks (4×) and must also watch out for **Electric**, **Fighting**, and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Binacle possesses the Rare Tough Claws (introduced in Generation 6, boosting contact moves by 30%) and the Uncommon Sniper (increasing critical-hit damage by 50%). Its Hidden Ability is the Rare Pickpocket, stealing an attacker's held item if they make contact while Binacle holds nothing.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Shatters its rocky shell to lower Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages each.
+- **Razor Shell** *(Rare)* — Cuts the target with sharp shells for contact Water-type damage—amplified by Tough Claws—with a 50% chance to lower Defense.
+- **Cross Chop** *(Uncommon)* — Delivers a double-handed Fighting-type chop with 100 base power and a high critical-hit ratio, boosted by both Tough Claws and Sniper.

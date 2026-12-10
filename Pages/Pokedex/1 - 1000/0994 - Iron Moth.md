@@ -34,3 +34,15 @@ Iron Moth unleashes searing, pinpoint thermal beams against its ancient mirror S
 - **Quad Resistances (0.25×):** Grass, Bug, Fairy
 
 As a dual **Fire / Poison**-type Pokémon, Iron Moth exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy** and 0.5× resistance against **Fire**, **Ice**, **Fighting**, **Poison**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Moth carries Quark Drive (Rare, shared among Future Paradox Pokémon) as its sole Ability. Triggering Quark Drive via Electric Terrain or Booster Energy supercharges its 140 Special Attack or 110 Speed.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fiery Dance** *(Rare)* — Cloaks itself in flame for an 80-power Fire-type STAB attack with a 50% chance to raise its own Special Attack by one stage.
+- **Acid Spray** *(Uncommon)* — Spits Poison-type fluid that harshly lowers the target's Special Defense by two stages, breaking through bulky walls.
+- **Sludge Wave** *(Uncommon)* — Strikes all adjacent Pokémon with a 95-power wave of toxic sludge with a 10% chance to poison.

@@ -33,3 +33,15 @@ Wandering spirits and tricksters such as Drifblim and Mismagius frequently evade
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Dusknoir exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dusknoir's standard Ability is Pressure, an Uncommon Ability that doubles the PP cost of opposing moves targeting it. Its Hidden Ability is Frisk, an Uncommon scouting Ability that reveals opposing Pokémon's held items upon switch-in.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poltergeist** *(Rare)* — Manipulates the target's held item to strike for 110 physical Ghost-type power, synergizing with Frisk to confirm item presence.
+- **Shadow Punch** *(Uncommon)* — Throws a ghostly fist from the shadows for 60 physical Ghost-type damage that bypasses accuracy checks.
+- **Destiny Bond** *(Rare)* — Links Dusknoir's fate to the attacker so that if Dusknoir faints from a foe's move before its next turn, the attacker faints too.

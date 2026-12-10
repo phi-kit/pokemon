@@ -34,3 +34,14 @@ Meowscarada despises blunt, destructive intruders like Weavile and Scizor that s
 - **Immunities (0×):** Psychic
 
 As a dual **Grass / Dark**-type Pokémon, Meowscarada exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Meowscarada has Overgrow as its standard Ability and the Hidden Ability Protean (Rare), which changes its type to match its first move per switch-in. Combined with its blazing Speed, Protean makes Meowscarada an elite hit-and-run attacker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flower Trick** *(Unique)* — Meowscarada's signature Grass-type physical attack throws a rigged bouquet that never misses and always results in a critical hit.
+- **Night Slash** *(Uncommon)* — Slashes the target the instant an opportunity arises with a Dark-type strike that has an increased critical-hit ratio.

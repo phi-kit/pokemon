@@ -37,3 +37,15 @@ Solemn Dusknoir and rival haunt-dwellers like Gengar clash with Rotom over aband
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Electric / Ghost**-type Pokémon, Rotom exerts strong offensive pressure with its native STAB attacks against **Water**, **Flying**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Electric**, **Poison**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rotom's sole Ability across all six of its forms is Levitate, an Uncommon defensive Ability that grants full immunity to Ground-type attacks and grounded hazards—turning its Electric/Fire, Electric/Water, and other appliance typings into premier defensive combinations. It has no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Discharge** *(Uncommon)* — Releases an 80-power surge of electricity hitting all adjacent Pokémon with a 30% chance to paralyze.
+- **Volt Switch** *(Uncommon)* — Deals 70 special Electric-type damage before immediately pivoting Rotom out to a teammate.
+- **Hydro Pump** *(Uncommon)* — Signature form move of Wash Rotom (mirroring Overheat, Blizzard, Air Slash, and Leaf Storm on its other appliance forms) for 110 special Water-type damage.

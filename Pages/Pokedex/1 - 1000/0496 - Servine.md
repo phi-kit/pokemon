@@ -32,3 +32,14 @@ Aggressive aerial hunters like Tranquill and Mandibuzz force Servine to stay low
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Servine exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Servine retains the standard starter ability Overgrow alongside its Rare Hidden Ability Contrary. By flipping stat-lowering drawbacks into stat boosts, Contrary turns Servine into a snowballing special attacker even before its final evolution.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Tornado** *(Uncommon)* — Summons a swirling cyclone of razor leaves that deals special Grass-type damage and has a 30% chance to reduce the foe's accuracy.
+- **Leaf Storm** *(Rare)* — A 130-power Grass-type special assault whose harsh Special Attack drop is reversed into a two-stage boost by Contrary.

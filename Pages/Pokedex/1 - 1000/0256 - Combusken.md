@@ -33,3 +33,14 @@ Territorial Primeape and Zangoose frequently take Combusken's loud, spirited cri
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Fire / Fighting**-type Pokémon, Combusken exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Combusken retains Blaze as its standard Ability to supercharge its flames in emergencies. Its Hidden Ability, Speed Boost (Rare), steadily raises its Speed each turn, letting it snowball offensive momentum rapidly.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sky Uppercut** *(Rare)* — Delivers a soaring Fighting-type uppercut that can even strike opponents suspended high in the air during Fly or Bounce.
+- **Double Kick** *(Uncommon)* — Strikes the target twice in rapid succession with swift Fighting-type kicks, breaking through Sturdy and Focus Sash.

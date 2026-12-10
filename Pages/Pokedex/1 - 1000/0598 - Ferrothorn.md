@@ -35,3 +35,15 @@ Ferrothorn lashes out violently at tunnel-collapsing rivals like Excadrill, Drud
 - **Immunities (0×):** Poison
 
 As a dual **Grass / Steel**-type Pokémon, Ferrothorn exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Water**, **Electric**, **Psychic**, **Rock**, **Dragon**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Fire** attacks (4×) and must also watch out for **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ferrothorn's signature Rare standard ability is Iron Barbs, dealing one-eighth max HP damage to any attacker that makes contact, alongside the Hidden Ability Anticipation (warning of super-effective moves). Paired with Rocky Helmet, Iron Barbs punishes physical attackers for nearly 30% of their HP on every touch.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Violently lashes the foe with thorny vines for 120-power physical Grass-type damage.
+- **Gyro Ball** *(Uncommon)* — Weaponizes Ferrothorn's glacial 20 base Speed to strike fast opponents for up to 150-power Steel-type damage.
+- **Body Press** *(Uncommon)* — Uses Ferrothorn's high 131 base Defense stat instead of Attack to crush Steel- and Dark-type switch-ins.

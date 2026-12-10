@@ -33,3 +33,15 @@ Known as the Sea Fiend, Overqwil clashes violently with swift river-and-sea tita
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Poison**-type Pokémon, Overqwil exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Grass**, **Poison**, **Ghost**, and **Dark**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Overqwil has Poison Point and Swift Swim (Uncommon), doubling its Speed in rain. Its Hidden Ability, Intimidate (Uncommon), lowers opposing Attack upon switch-in, bolstering its physical durability alongside its strong Dark/Poison defensive typing.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Barb Barrage** *(Unique)* — Overqwil's signature 60-power Poison-type physical move (shared only with Hisuian Qwilfish) that has a 50% chance to poison and doubles to 120 power against poisoned targets.
+- **Acupressure** *(Rare)* — Sharply raises one random stat of the user or an ally by two stages.
+- **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes across the opponent's field to poison grounded foes entering battle, setting up double-power Barb Barrage.

@@ -32,3 +32,14 @@ Pineco snaps up passing Caterpie, Cutiefly, and Spinarak that drift within reach
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Pineco exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pineco has Sturdy, ensuring it survives any one-hit KO from full health with 1 HP remaining. Its Uncommon Hidden Ability, Overcoat, shields it from weather damage and powder-based moves like Spore and Sleep Powder.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spikes** *(Uncommon)* — Scatters up to three layers of sharp caltrops on the opposing side that damage grounded foes upon switching in.
+- **Explosion** *(Uncommon)* — Detonates in a massive 250-power Normal-type blast hitting all adjacent Pokémon, fainting the user instantly.

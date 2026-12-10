@@ -36,3 +36,15 @@ Blastoise frequently engages in thunderous coastal battles with Gyarados and Fer
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Blastoise exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Blastoise possesses Torrent (Uncommon) for low-HP Water boosts and Rain Dish (Uncommon) as its Hidden Ability for passive healing in rain. Mega Blastoise gains Mega Launcher, a Rare Ability that boosts aura and pulse moves like Water Pulse and Dark Pulse by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hydro Cannon** *(Rare)* — An ultimate Water-type starter move that fires a pressurized torrent of 150 base power, requiring a turn to recharge afterward.
+- **Shell Smash** *(Rare)* — Sheds defensive protection to lower both defenses by one stage in exchange for doubling Attack, Special Attack, and Speed.
+- **Skull Bash** *(Uncommon)* — Fortifies Defense on the charging turn before slamming the target with a 130-power physical blow.

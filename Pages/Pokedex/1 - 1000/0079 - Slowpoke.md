@@ -36,3 +36,14 @@ Because of its famously sluggish reflexes and prized tail, Slowpoke is relentles
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
 
 As a dual **Water / Psychic**-type Pokémon, Slowpoke exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Slowpoke has Oblivious (Uncommon, preventing infatuation, Taunt, and Intimidate) and Own Tempo (Uncommon, blocking confusion and Intimidate). Its Hidden Ability is Regenerator, a Rare defensive Ability that restores one-third of its maximum HP every time it switches out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Slack Off** *(Rare)* — Lazily lounges to immediately restore 50% of its maximum HP.
+- **Teleport** *(Rare)* — Pivots out at -6 priority to safely bring in a fragile teammate while triggering Regenerator.

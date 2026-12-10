@@ -32,3 +32,14 @@ Gothorita contests moonlit ridges with its psychic counterpart Duosion and myste
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Gothorita exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gothorita retains Frisk, the Uncommon Competitive, and the infamous Rare Hidden Ability Shadow Tag. Shadow Tag allows it to lock passive or weakened opponents on the field with no escape.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psyshock** *(Uncommon)* — Strikes with special Psychic energy that targets the opponent's physical Defense stat.
+- **Magic Room** *(Rare)* — Creates a bizarre space for five turns in which all held items lose their effects.

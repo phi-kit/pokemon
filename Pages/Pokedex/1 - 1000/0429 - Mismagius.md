@@ -33,3 +33,15 @@ Skeptical nocturnal guardians like Absol and Umbreon resist Mismagius's tormenti
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Mismagius exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mismagius's sole Ability is Levitate, an Uncommon defensive Ability that grants complete immunity to Ground-type moves, Spikes, Toxic Spikes, and Arena Trap. It has no secondary or Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mystical Fire** *(Rare)* — Breathes a special hot flame for 75 Fire-type damage that is guaranteed to lower the target's Special Attack by one stage.
+- **Phantom Force** *(Rare)* — Disappears into the shadows for one turn before striking through protective barriers for 90 physical Ghost-type power.
+- **Perish Song** *(Rare)* — Chants an eerie incantation that causes all Pokémon on the field to faint after three turns if they do not switch out.

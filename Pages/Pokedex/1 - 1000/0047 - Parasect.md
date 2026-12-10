@@ -34,3 +34,15 @@ Parasect is intensely vulnerable to fire-starting forest predators like Vulpix, 
 - **Quad Resistances (0.25×):** Grass, Ground
 
 As a dual **Bug / Grass**-type Pokémon, Parasect exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Psychic**, **Rock**, and **Dark** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Ground** and 0.5× resistance against **Water**, **Electric**, and **Fighting**. However, it is severely vulnerable to **Fire** and **Flying** attacks (4×) and must also watch out for **Ice**, **Poison**, **Bug**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Parasect retains Effect Spore (Rare) and Dry Skin (Rare), granting immunity and healing from Water attacks at the cost of heightened Fire vulnerability, plus Damp (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — A 100%-accurate sleep-inducing move originally exclusive to Paras and Parasect in Generation 1.
+- **Rage Powder** *(Rare)* — Redirects enemy attacks toward itself in Double Battles, though Grass-types and Safety Goggles holders are immune.
+- **Leech Life** *(Uncommon)* — Deals 80 base physical Bug damage while restoring half the damage dealt as HP.

@@ -32,3 +32,14 @@ Sly Nickit and Purrloin are Yamper's chief rivals around pastures and barnyards,
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Yamper exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Yamper's standard Ability is Ball Fetch (Unique), which automatically retrieves the first failed Poké Ball thrown during a wild battle if Yamper is not holding an item. Its Hidden Ability, Rattled (Uncommon), raises its Speed by one stage when hit by a Bug-, Dark-, or Ghost-type move or affected by Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nuzzle** *(Rare)* — An Electric-type physical touch that deals light damage and guarantees paralysis on the target.
+- **Spark** *(Uncommon)* — An electrically charged tackle with a 30% chance to paralyze the foe.

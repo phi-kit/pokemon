@@ -34,3 +34,14 @@ Pawniard clashes relentlessly with Axew and Fraxure along rocky riverbanks over 
 - **Immunities (0×):** Poison, Psychic
 
 As a dual **Dark / Steel**-type Pokémon, Pawniard exerts strong offensive pressure with its native STAB attacks against **Ice**, **Psychic**, **Rock**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Psychic** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Ghost**, **Dragon**, **Dark**, and **Steel**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire** and **Ground** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pawniard features the Rare standard ability Defiant (raising Attack by two stages whenever any opponent lowers one of its stats) and Inner Focus, with Pressure as its Hidden Ability. Defiant punishes Intimidate and Defog users severely.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sucker Punch** *(Uncommon)* — A priority Dark-type strike that lands before attacking foes, threatening instant knockouts after a Defiant boost.
+- **Guillotine** *(Rare)* — A lethal one-hit knockout attack reflecting Pawniard's razor-sharp body blades.

@@ -34,3 +34,14 @@ Zweilous rampages across mountain territories, clashing violently with Fraxure, 
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Dragon**-type Pokémon, Zweilous exerts strong offensive pressure with its native STAB attacks against **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Bug**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zweilous keeps the Uncommon Hustle as its exclusive ability, turning its physical attacks into high-risk, high-reward strikes until it evolves into a special powerhouse.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Outrage** *(Uncommon)* — A 120-power Dragon-type rampage that hits for colossal damage under Hustle.
+- **Head Smash** *(Rare)* — A 150-power Rock-type smash capable of overwhelming even sturdy defensive walls.

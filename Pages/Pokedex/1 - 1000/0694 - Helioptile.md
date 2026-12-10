@@ -33,3 +33,14 @@ Desert ambush predators such as Trapinch, Sandile, and Mandibuzz constantly scan
 - **Immunities (0×):** Ghost
 
 As a dual **Electric / Normal**-type Pokémon, Helioptile exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Fighting** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Helioptile has the Uncommon Dry Skin (healing in rain and absorbing Water moves, but taking extra Fire damage and losing HP in sun) and Sand Veil as standard abilities. Its Hidden Ability is the Rare Solar Power, which boosts Special Attack by 50% in harsh sunlight at the cost of one-eighth max HP per turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Parabolic Charge** *(Rare)* — Introduced as the Helioptile line's signature Generation 6 move, discharging electricity at all surrounding Pokémon and healing the user for half of the total damage dealt.
+- **Electrify** *(Rare)* — Originally exclusive to the Helioptile line, this move converts the target's upcoming move into an Electric-type attack for the remainder of the turn.

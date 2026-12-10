@@ -32,3 +32,14 @@ Nocturnal Houndour packs and sneaky Sneasel try to corner young Riolu on dark ri
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Riolu exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Riolu has Steadfast, an Uncommon Ability that raises Speed by one stage whenever it flinches, and Inner Focus, which prevents flinching and blocks Intimidate. Its Hidden Ability is Prankster, a Rare Ability that gives all status moves +1 priority (except against Dark-type targets).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Force Palm** *(Uncommon)* — Strikes with an aura-infused shock wave for 60 Fighting-type damage and a 30% chance to paralyze.
+- **Final Gambit** *(Rare)* — Sacrifices all of the user's remaining HP to deal that exact amount as fixed Fighting-type damage.

@@ -31,3 +31,14 @@ Introduced to Alola specifically to curb overpopulation, Yungoos relentlessly hu
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Yungoos relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Yungoos has the Rare Ability Stakeout, the Uncommon Ability Strong Jaw, and the Uncommon Hidden Ability Adaptability. Stakeout doubles the damage of Yungoos's moves against a target that switched into battle that turn, while Strong Jaw powers up biting moves by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hyper Fang** *(Uncommon)* — A Normal-type biting attack that deals sharp damage with a 10% flinch chance and receives a 50% boost from Strong Jaw.
+- **Super Fang** *(Uncommon)* — A fierce biting move that halves the target's remaining HP regardless of defenses.

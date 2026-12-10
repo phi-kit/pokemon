@@ -37,3 +37,15 @@ Marowak wages a lifelong grudge against Mandibuzz and Fearow, hurling its bone c
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Marowak exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Marowak retains Rock Head (Rare), Lightning Rod (Uncommon), and Battle Armor (Uncommon), doubling its Attack when holding a Thick Club. Alolan Marowak swaps Battle Armor for Cursed Body and uses Rock Head to fire recoil-free Flare Blitz.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bonemerang** *(Unique)* — Marowak's iconic dual-strike Ground move dealing 50 base power twice (100 total) and shattering Substitutes.
+- **Shadow Bone** *(Unique)* — Alolan Marowak's signature 85-power physical Ghost strike with a 20% chance to lower Defense.
+- **Bone Club** *(Unique)* — A signature bone strike dealing 65 base Ground damage with a 10% chance to flinch.

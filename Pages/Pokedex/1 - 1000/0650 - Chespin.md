@@ -32,3 +32,15 @@ Swift aerial hunters such as Talonflame and Corviknight regularly stoop on unwar
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Chespin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chespin possesses the standard Grass-starter ability Overgrow, which boosts Grass-type move power by 50% when its HP drops to a third or below. Its Hidden Ability is the Rare Bulletproof, which grants complete immunity to ball- and bomb-based moves such as Shadow Ball, Sludge Bomb, and Aura Sphere.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Seed Bomb** *(Uncommon)* — Hurls a barrage of hard-shelled seeds from above to deal reliable physical Grass-type damage without making direct contact.
+- **Wood Hammer** *(Uncommon)* — Slams its rugged body into the target with immense Grass-type force, inflicting heavy damage while causing recoil equal to one-third of the damage dealt.
+- **Pin Missile** *(Uncommon)* — Fires sharp quills at the opponent in rapid succession, striking two to five times in a single turn to break through Focus Sashes and Substitutes.

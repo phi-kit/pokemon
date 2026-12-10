@@ -33,3 +33,14 @@ Stealthy meadow hunters like Shinx and Glameow constantly stalk Starly flocks fr
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Starly exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Starly has Keen Eye as its standard Ability, preventing accuracy reductions and ignoring the target's evasion boosts. Its Hidden Ability is Reckless, a Rare Ability that boosts the power of recoil and crash-damage moves by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Endeavor** *(Uncommon)* — Cuts the target's HP down to match the user's current HP if the user has less HP remaining.
+- **Brave Bird** *(Uncommon)* — Tucks in its wings and dives at low altitude for 120-power Flying-type damage, inflicting one-third recoil on the user.

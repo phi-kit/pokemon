@@ -33,3 +33,14 @@ Sharp-eyed avian hunters like Pidgey, Spearow, and Starly deftly snatch Weedle f
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Weedle exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Weedle's standard Ability is Shield Dust, an Uncommon trait that negates secondary effects like flinching or stat drops from enemy attacks. Its Hidden Ability is Run Away, allowing guaranteed escape from wild encounters.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poison Sting** *(Uncommon)* — Stabs the foe with a venomous barb for 15 base Poison damage with a 30% chance to inflict poison.
+- **Bug Bite** *(Uncommon)* — Chomps the target for 60 base Bug damage and steals the effect of any Berry the opponent holds.

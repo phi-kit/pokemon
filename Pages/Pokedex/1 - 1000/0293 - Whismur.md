@@ -31,3 +31,14 @@ Startled by the slightest scrape of claws, Whismur is frequently cornered by cav
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Whismur relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Whismur has Soundproof (Uncommon) as its standard Ability, granting total immunity to sound-based moves like Hyper Voice, Perish Song, and Boomburst. Its Hidden Ability, Rattled (Uncommon), raises its Speed when struck by Bug-, Dark-, or Ghost-type attacks or Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Uproar** *(Uncommon)* — Unleashes a three-turn vocal tantrum that deals Normal-type damage and prevents any Pokémon on the field from falling asleep.
+- **Echoed Voice** *(Uncommon)* — A sound-based Normal attack that grows progressively stronger every consecutive turn it is used.

@@ -34,3 +34,15 @@ Brute Bonnet lashes out brutally at mechanized rivals such as Iron Hands, Iron M
 - **Immunities (0×):** Psychic
 
 As a dual **Grass / Dark**-type Pokémon, Brute Bonnet exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Brute Bonnet has only one Ability, Protosynthesis (Rare, shared among Ancient Paradox Pokémon). When harsh sunlight is active or it holds Booster Energy, its highest stat—typically Attack or Defense—is boosted by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spore** *(Rare)* — Scatters sleep-inducing spores with 100% accuracy, neutralizing opposing threats with reliable sleep.
+- **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority Dark-type STAB damage if the target is preparing an offensive move.
+- **Clear Smog** *(Uncommon)* — Hurls special mud that never misses and resets all of the target's stat stage changes.

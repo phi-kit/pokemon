@@ -32,3 +32,14 @@ Fragile and easily startled, Cosmog is relentlessly hunted by Necrozma, which se
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Cosmog exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cosmog has the Uncommon Ability Unaware, which causes it to ignore any stat stage changes on opposing Pokémon when taking or dealing damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Splash** *(Uncommon)* — A Normal-type status move with no combat effect on its own, reflecting Cosmog's fragile nebular state.
+- **Teleport** *(Uncommon)* — A Psychic-type move that lets Cosmog flee wild battles or pivot safely out of trainer battles.

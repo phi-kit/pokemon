@@ -38,3 +38,15 @@ Gengar locks into legendary nocturnal rivalries with Alakazam, Houndoom, and Cle
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Ghost / Poison**-type Pokémon, Gengar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Ghost**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Poison** and **Bug**, and 0.5× resistance against **Grass** and **Fairy**. On the downside, it must stay cautious against **Ground**, **Psychic**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gengar's standard Ability is Cursed Body, an Uncommon trait with a 30% chance to disable any move that damages it for four turns. Mega Gengar gains the Rare Shadow Tag, preventing all non-Ghost opponents from switching out.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Destiny Bond** *(Rare)* — Guarantees a mutual knockout if the foe faints Gengar before its next turn, pairing lethally with Mega Gengar's Shadow Tag.
+- **Perish Song** *(Rare)* — Faints all listeners in three turns, allowing Shadow Tag Mega Gengar to trap and eliminate bulky walls effortlessly.
+- **Sludge Wave** *(Uncommon)* — Unleashes a 95-power Poison wave that hits all adjacent Pokémon with a 10% chance to poison.

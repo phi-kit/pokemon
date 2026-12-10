@@ -39,3 +39,15 @@ Despite its toxic wing dust, Butterfree is regularly pursued through the air by 
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Butterfree exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Butterfree's standard Ability is Compound Eyes, an Uncommon trait that multiplies the accuracy of all its moves by 1.3x, making status powders nearly infallible. Its Hidden Ability is Tinted Lens, a Rare offensive Ability that doubles the damage of not-very-effective attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — Performs a mystical dance that simultaneously raises Special Attack, Special Defense, and Speed by one stage each.
+- **Pollen Puff** *(Rare)* — Fires an explosive pollen sphere that deals 90 base Bug damage to enemies or restores 50% of an ally's maximum HP in Double Battles.
+- **Sleep Powder** *(Uncommon)* — Scatters soporific dust that puts the target to sleep, rising from 75% to 97.5% accuracy thanks to Compound Eyes.

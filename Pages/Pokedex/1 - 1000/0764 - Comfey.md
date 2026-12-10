@@ -33,3 +33,14 @@ Comfey avoids aggressive fire and poison species such as Salandit, Salazzle, and
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Comfey exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Comfey possesses the Rare Ability Flower Veil, the Unique Ability Triage, and the Hidden Ability Natural Cure. Triage grants +3 priority to all healing moves—including draining attacks like Draining Kiss and Giga Drain—allowing Comfey to outspeed nearly every move in the game.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Floral Healing** *(Unique)* — Comfey's signature Fairy-type support move that restores 50% of an ally's maximum HP, or two-thirds when Grassy Terrain is active, boosted to +3 priority by Triage.
+- **Draining Kiss** *(Uncommon)* — A Fairy-type special attack that restores 75% of the damage dealt as HP and gains +3 priority from Triage.

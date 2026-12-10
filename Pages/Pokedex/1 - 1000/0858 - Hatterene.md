@@ -38,3 +38,15 @@ Boisterous, high-energy species like Toxtricity, Exploud, and Rillaboom are Hatt
 - **Immunities (0×):** Dragon
 
 As a dual **Psychic / Fairy**-type Pokémon, Hatterene exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hatterene has Healer (Uncommon) and Anticipation as standard Abilities, but its Hidden Ability, Magic Bounce (Rare), is its defining trait—bouncing back Stealth Rock, Spore, Taunt, and other status moves effortlessly.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Magic Powder** *(Unique)* — Hatterene's signature Psychic-type status move that scatters enchanted dust to change the target's typing to pure Psychic.
+- **Mystical Fire** *(Rare)* — A 75-power Fire-type special attack that lowers the target's Special Attack by one stage and covers Steel-types.
+- **Trick Room** *(Uncommon)* — Twists dimensions for five turns so slower Pokémon act first, letting Hatterene dominate with its low Speed.

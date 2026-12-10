@@ -34,3 +34,15 @@ Iron Crown slices cleanly through primal challengers like Raging Bolt, Walking W
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Psychic**-type Pokémon, Iron Crown exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Crown exclusively carries Quark Drive (Rare, shared among Future Paradox Pokémon). Under Electric Terrain or Booster Energy, its 122 Special Attack or 98 Speed surges, supporting its role as a precise special attacker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tachyon Cutter** *(Unique)* — Iron Crown's signature Steel-type special attack fires two 50-power particle beams in a single turn that bypass accuracy checks and never miss.
+- **Expanding Force** *(Rare)* — A Psychic-type STAB attack that gains 50% extra power and hits both opposing Pokémon when used on Psychic Terrain.
+- **Volt Switch** *(Uncommon)* — Deals Electric-type coverage damage while pivoting out to keep offensive tempo.

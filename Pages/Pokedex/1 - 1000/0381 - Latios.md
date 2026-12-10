@@ -36,3 +36,15 @@ Ruthless skyward predators like Salamence and Garchomp occasionally attempt to i
 - **Resistances (0.5×):** Fire, Water, Electric, Grass, Fighting, Psychic
 
 As a dual **Dragon / Psychic**-type Pokémon, Latios exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Fighting**, and **Psychic**. On the downside, it must stay cautious against **Ice**, **Bug**, **Ghost**, **Dragon**, **Dark**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Latios—and Mega Latios—has Levitate (Uncommon) as its sole Ability, immunizing it against Ground-type attacks and Spikes so it can pivot freely.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Luster Purge** *(Unique)* — Latios's signature Psychic-type blast of blinding light, carrying a 50% chance to lower the target's Special Defense.
+- **Draco Meteor** *(Rare)* — Calls down meteors for devastating 130-power Dragon-type special damage at the cost of harshly lowering Special Attack.
+- **Simple Beam** *(Rare)* — Changes the target's Ability to Simple, doubling its future stat changes.

@@ -32,3 +32,15 @@ Because Ekans relentlessly raids the nests of Pidgey and Spearow for eggs, adult
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Ekans exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ekans has Intimidate (Uncommon, lowering opposing Pokémon's Attack by one stage upon switching in) and Shed Skin (Uncommon, 30% chance per turn to cure status). Its Hidden Ability is Unnerve, an Uncommon trait that prevents foes from eating held Berries.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Glare** *(Rare)* — Intimidates the target with a terrifying gaze to inflict paralysis with 100% accuracy, notably affecting even Ground-type Pokémon.
+- **Coil** *(Rare)* — Winds up tightly to simultaneously raise Attack, Defense, and Accuracy by one stage each.
+- **Gunk Shot** *(Uncommon)* — Hurls filthy garbage at the foe for 120 base Poison damage with a 30% chance to poison.

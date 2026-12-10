@@ -32,3 +32,14 @@ Popplio must stay vigilant against swift marine predators such as Carvanha and S
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Popplio exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Popplio has the standard Water starter Ability Torrent and the Rare Hidden Ability Liquid Voice, exclusive to its evolutionary line. Liquid Voice turns all of Popplio's sound-based moves into Water-type attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Disarming Voice** *(Uncommon)* — A Fairy-type sound-based special attack that bypasses accuracy checks and converts into a Water-type move with Liquid Voice.
+- **Hyper Voice** *(Uncommon)* — A powerful sound-based special attack hitting all adjacent foes that becomes a potent Water-type STAB move under Liquid Voice.

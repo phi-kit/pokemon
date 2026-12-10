@@ -33,3 +33,14 @@ Corvisquire faces bitter aerial competition from Skarmory and Swellow over the s
 - **Immunities (0×):** Ground
 
 As a pure **Flying**-type Pokémon, Corvisquire exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Corvisquire inherits Keen Eye and Unnerve (Uncommon) as its standard Abilities, shutting down opponent Berry strategies or maintaining accuracy. Its Hidden Ability, Big Pecks (Uncommon), keeps its Defense intact against Defense-lowering moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Drill Peck** *(Uncommon)* — A reliable 80-power Flying-type physical strike with perfect accuracy and no recoil.
+- **Brave Bird** *(Uncommon)* — A reckless 120-power Flying-type dive that inflicts one-third of the damage dealt as recoil.

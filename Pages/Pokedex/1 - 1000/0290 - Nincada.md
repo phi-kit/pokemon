@@ -33,3 +33,14 @@ Keen-eared Trapinch and Excadrill hunt through the underground tunnels, ambushin
 - **Immunities (0×):** Electric
 
 As a dual **Bug / Ground**-type Pokémon, Nincada exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Poison**, **Psychic**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fighting**, **Poison**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Water**, **Ice**, and **Flying** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nincada possesses Compound Eyes (Uncommon), boosting the accuracy of all its moves by 30%. Its Hidden Ability is Run Away, ensuring easy escapes from wild battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dig** *(Uncommon)* — Burrows underground on turn one to avoid most attacks before surfacing on turn two for Ground-type damage.
+- **Mind Reader** *(Uncommon)* — Locks onto the target's movements so the user's very next attack is guaranteed to hit.

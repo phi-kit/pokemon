@@ -32,3 +32,14 @@ Mankey constantly provokes territorial squabbles with Ekans, Meowth, and Spearow
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Mankey exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Mankey has Vital Spirit (Uncommon, preventing sleep) and Anger Point (Rare, maxing out Attack to +6 stages immediately whenever struck by a critical hit). Its Hidden Ability is Defiant, a Rare Ability that raises Attack by two stages whenever a foe lowers any of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cross Chop** *(Rare)* — Delivers a furious double-handed chop for 100 base Fighting damage with an elevated critical-hit ratio.
+- **Final Gambit** *(Rare)* — Sacrifices the user to inflict fixed damage equal to the user's remaining HP.

@@ -32,3 +32,14 @@ Dry-weather pests and aggressive swimmers like Basculin frequently nip at Panpou
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Panpour exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Panpour carries Gluttony as its standard ability and the Uncommon Hidden Ability Torrent, boosting Water-type moves at low HP. Having a starter ability as its Hidden Ability mirrors its elemental monkey counterparts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Scald** *(Uncommon)* — Shoots boiling water at the target with a 30% chance to inflict a burn, even thawing a frozen user or target.
+- **Brine** *(Uncommon)* — A special Water-type attack whose power doubles from 65 to 130 if the target's HP is at or below half.

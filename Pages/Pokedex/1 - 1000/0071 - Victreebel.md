@@ -33,3 +33,15 @@ Victreebel faces fierce threats from flame-wielding apex predators such as Chari
 - **Quad Resistances (0.25×):** Grass
 
 As a dual **Grass / Poison**-type Pokémon, Victreebel exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and 0.5× resistance against **Water**, **Electric**, **Fighting**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Victreebel has Chlorophyll (Uncommon, doubling Speed in sunlight) and the Hidden Ability Gluttony (Uncommon), making it a dangerous sun-team mixed sweeper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Strength Sap** *(Rare)* — Drops the opponent's Attack by one stage while restoring HP equal to its Attack stat.
+- **Weather Ball** *(Rare)* — Doubles to 100 base power and becomes Fire-type under harsh sunlight, giving Victreebel lethal coverage against Steel-types.
+- **Leaf Tornado** *(Uncommon)* — Engulfs the foe in sharp leaves for 65 base Grass damage with a 30% chance to lower accuracy.

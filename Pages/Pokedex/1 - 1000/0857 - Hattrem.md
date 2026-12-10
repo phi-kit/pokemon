@@ -32,3 +32,14 @@ Noisy brawlers like Loudred, Morgrem, and Obstagoon immediately provoke Hattrem'
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Hattrem exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hattrem retains Healer (Uncommon) and Anticipation as standard Abilities, with Magic Bounce (Rare) as its Hidden Ability. Magic Bounce automatically reflects non-damaging status moves and hazards back at the opponent.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Brutal Swing** *(Uncommon)* — A Dark-type physical strike that hits all adjacent Pokémon on the field.
+- **Healing Wish** *(Rare)* — Sacrifices Hattrem to fully restore the HP and status of the next Pokémon switched into its place.

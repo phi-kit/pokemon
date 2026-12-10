@@ -32,3 +32,14 @@ Arctibax fiercely guards its jagged territory against rival alpine hunters such 
 - **Resistances (0.5×):** Water, Electric, Grass
 
 As a dual **Dragon / Ice**-type Pokémon, Arctibax exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Fighting**, **Rock**, **Dragon**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Arctibax retains Thermal Exchange (Unique to its line), converting incoming Fire-type attacks into +1 Attack boosts while preventing burns entirely. Its Hidden Ability is Ice Body.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Icicle Crash** *(Uncommon)* — Drops large icicles onto the target for 85-power physical Ice-type STAB damage with a 30% flinch chance.
+- **Dragon Claw** *(Uncommon)* — Rakes the target with draconic claws for reliable 80-power Dragon-type damage.

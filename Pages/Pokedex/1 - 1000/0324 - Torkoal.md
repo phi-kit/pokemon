@@ -32,3 +32,15 @@ Aggressive Excadrill and Graveler frequently bulldoze through Torkoal's coal-ric
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Torkoal exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Torkoal has White Smoke (Rare), preventing opposing stat drops, and Drought (Rare), automatically summoning harsh sunlight for five turns upon switching in. Its Hidden Ability, Shell Armor (Uncommon), blocks critical hits completely.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Eruption** *(Rare)* — A devastating 150-power Fire-type spread move at full HP that becomes nuclear under Torkoal's own Drought sunlight and Trick Room.
+- **Shell Smash** *(Rare)* — Shatters its defenses by one stage each to sharply raise Attack, Special Attack, and Speed by two stages each.
+- **Lava Plume** *(Uncommon)* — Scorches all adjacent Pokémon with a 30% chance to inflict burn.

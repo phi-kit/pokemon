@@ -37,3 +37,14 @@ Lunala is locked in an ancient, desperate conflict with Necrozma, which stalks i
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Psychic / Ghost**-type Pokémon, Lunala exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Psychic**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Psychic**. Its primary defensive hazard is a glaring 4× weakness to **Ghost** and **Dark** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lunala possesses the Unique Ability Shadow Shield, exclusive to itself. Shadow Shield halves all damage Lunala takes from attacks while at full HP, and cannot be bypassed by Mold Breaker, Teravolt, or Turboblaze.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Moongeist Beam** *(Unique)* — Lunala's signature Ghost-type special beam that emits a sinister ray of moonlight and completely ignores the target's Ability.
+- **Moonlight** *(Uncommon)* — A Fairy-type healing move that restores Lunala's HP so it can reactivate Shadow Shield.

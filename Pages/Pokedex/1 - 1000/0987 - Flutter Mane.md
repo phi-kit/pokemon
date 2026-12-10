@@ -33,3 +33,15 @@ Flutter Mane relentlessly harries futuristic anomalies like Iron Valiant, Iron B
 - **Immunities (0×):** Normal, Fighting, Dragon
 
 As a dual **Ghost / Fairy**-type Pokémon, Flutter Mane exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Psychic**, **Ghost**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Normal**, **Fighting**, and **Dragon** and heavy 0.25× resistance to **Bug**. On the downside, it must stay cautious against **Ghost** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flutter Mane exclusively possesses Protosynthesis (Rare, shared among Ancient Paradox Pokémon). Under harsh sunlight or with Booster Energy, its blistering 135 Speed or 135 Special Attack receives a massive boost, making it one of the most dangerous special attackers.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Moonblast** *(Uncommon)* — Channels lunar power for 95-power special Fairy-type STAB damage with a 30% chance to lower Special Attack.
+- **Shadow Ball** *(Uncommon)* — Hurls a shadowy blob for 80-power Ghost-type STAB damage with a 20% chance to lower Special Defense.
+- **Mystical Fire** *(Uncommon)* — Breathes a special flame that deals Fire-type coverage damage and guarantees a one-stage Special Attack drop.

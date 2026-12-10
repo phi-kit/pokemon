@@ -33,3 +33,15 @@ Earth-shattering rivals like Groudon, Tyranitar, and Camerupt unleash searing he
 - **Immunities (0×):** Poison
 
 As a pure **Steel**-type Pokémon, Registeel exerts strong offensive pressure with its native STAB attacks against **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Fighting**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Registeel has Clear Body (Uncommon) to prevent opposing stat reductions on its 150 base Defense and Special Defense. Its Hidden Ability, Light Metal (Uncommon), halves its weight.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Iron Defense** *(Uncommon)* — Hardens its metallic body to sharply raise Defense by two stages, directly powering up Body Press.
+- **Body Press** *(Uncommon)* — Calculates Fighting-type physical damage using Registeel's boosted Defense stat.
+- **Zap Cannon** *(Rare)* — Fires a crackling Electric-type orb that always paralyzes on hit.

@@ -33,3 +33,15 @@ Dewgong fiercely evades apex oceanic predators like Gyarados, Sharpedo, and Dhel
 - **Quad Resistances (0.25×):** Ice
 
 As a dual **Water / Ice**-type Pokémon, Dewgong exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dewgong possesses Thick Fat (Uncommon, granting near-immunity to Ice and neutrality to Fire), Hydration (Uncommon, enabling instant full-HP Rest recovery in rain), and the Uncommon Hidden Ability Ice Body.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sheer Cold** *(Rare)* — An absolute-zero one-hit KO attack that instantly faints non-Ice targets if its 30% accuracy lands.
+- **Perish Song** *(Rare)* — Starts a three-turn countdown that faints all listening Pokémon, pairing brutally with Whirlpool trapping.
+- **Ice Shard** *(Uncommon)* — Hurls chunks of ice with +1 priority for 40 base Ice damage to pick off faster foes.

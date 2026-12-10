@@ -32,3 +32,14 @@ Insulated earth-dwellers like Sandslash and Dugtrio ignore Luxio's charged claws
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Luxio exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Luxio's standard Abilities are Rivalry, an Uncommon gender-based damage modifier, and Intimidate, which cuts opposing Attack on switch-in. Its Hidden Ability is Guts, an Uncommon trait that boosts Attack by 50% while statused and ignores Burn's physical damage penalty.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Thunder Fang** *(Uncommon)* — Chomps with charged fangs for 65 physical Electric-type damage with separate 10% chances to paralyze or flinch.
+- **Wild Charge** *(Uncommon)* — Shrouds the user in electricity for a 90-power physical tackle that deals one-quarter recoil damage.

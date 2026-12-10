@@ -32,3 +32,14 @@ Ambush predators of the tall grass such as Nickit and Sandaconda frequently try 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Scorbunny exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Scorbunny starts with Blaze, the traditional Fire-type starter Ability that boosts Fire moves by 50% at low HP. Its Hidden Ability, Libero (Rare), changes Scorbunny's type to match the move it is about to use, granting same-type attack bonus on every strike.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Charge** *(Uncommon)* — A Fire-type physical tackle that cloaks the user in flames and raises its Speed by one stage after dealing damage.
+- **Double Kick** *(Uncommon)* — A two-hit Fighting-type attack that strikes twice in rapid succession, taking advantage of Libero's type-shifting boost.

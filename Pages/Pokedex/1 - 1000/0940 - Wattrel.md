@@ -33,3 +33,14 @@ Wattrel relentlessly dives on Arrokuda, Magikarp, and Tadbulb near the water's s
 - **Immunities (0×):** Ground
 
 As a dual **Electric / Flying**-type Pokémon, Wattrel exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wattrel has Wind Power (Rare), which charges its next Electric-type move whenever it is struck by a wind move, alongside Volt Absorb (Uncommon). Its Hidden Ability, Competitive (Uncommon), sharply raises Special Attack by two stages when a foe lowers its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tailwind** *(Uncommon)* — Whips up a turbulent whirlwind that doubles the Speed of all allied Pokémon for four turns.
+- **Electro Ball** *(Uncommon)* — Hurls an electric orb that deals greater damage the faster Wattrel is compared to the target.

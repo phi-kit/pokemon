@@ -32,3 +32,14 @@ Cunning pack hunters like Thievul and Liepard stalk Raboot along scrubland trail
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Raboot exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Raboot carries Blaze as its standard Ability for emergency Fire-type firepower. Its Hidden Ability, Libero (Rare), dynamically shifts Raboot's typing to match each move it executes, offering unpredictable offensive and defensive flexibility.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Charge** *(Uncommon)* — Cloaks Raboot in fire to deal physical damage while boosting its Speed stat by one stage.
+- **Sucker Punch** *(Uncommon)* — A high-priority Dark-type physical ambush that strikes first if the target is preparing an attacking move.

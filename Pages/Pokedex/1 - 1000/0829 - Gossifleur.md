@@ -32,3 +32,14 @@ Gluttonous Skwovet and Greedent regularly uproot Gossifleur patches in search of
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Gossifleur exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gossifleur's primary Ability is Cotton Down (Rare, exclusive to its evolutionary line), which scatters cotton fluff to lower the Speed of all other Pokémon on the field by one stage whenever it is hit by an attack. It also has Regenerator (Uncommon), healing one-third of its HP upon switching out, and Effect Spore (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Tornado** *(Rare)* — Envelops the target in a vortex of sharp leaves with a 30% chance to lower its accuracy.
+- **Aromatherapy** *(Rare)* — Releases a soothing Grass-type scent that cures major status conditions for the entire party.

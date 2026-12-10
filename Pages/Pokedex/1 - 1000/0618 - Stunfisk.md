@@ -37,3 +37,15 @@ Stunfisk unleashes startling jolts of electricity at heavy-footed wading predato
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Electric**-type Pokémon, Stunfisk exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Electric**, **Poison**, **Flying**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison**, **Flying**, **Rock**, and **Steel**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Stunfisk has Static (30% paralysis on contact) and Limber (paralysis immunity), plus the Uncommon Hidden Ability Sand Veil (raising evasion in sandstorms). Its Galarian form instead carries the Unique ability Mimicry, which changes its type to match active Terrain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Discharge** *(Uncommon)* — Emits an electric flare hitting every other Pokémon on the field with a 30% chance to paralyze.
+- **Fissure** *(Rare)* — Opens a chasm beneath the target for an instant one-hit knockout Ground-type attack.
+- **Pain Split** *(Uncommon)* — Adds Stunfisk's and the opponent's remaining HP together and divides them equally, providing tricky recovery.

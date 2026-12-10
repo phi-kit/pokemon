@@ -33,3 +33,15 @@ Brambleghast ambushes wandering prey such as Donphan, Tauros, and Mudsdale by un
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Grass / Ghost**-type Pokémon, Brambleghast exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Brambleghast retains Wind Rider (Unique to its line), turning opposing wind attacks and allied Tailwind into +1 Attack boosts while blocking wind damage. Its Hidden Ability, Infiltrator (Uncommon), ignores Light Screen, Reflect, and Substitute.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poltergeist** *(Rare)* — Controls the target's held item to strike for 110-power physical Ghost-type damage, failing only if the foe holds no item.
+- **Strength Sap** *(Rare)* — Drains the target's Attack stat by one stage while restoring Brambleghast's HP by an amount equal to the foe's Attack.
+- **Power Whip** *(Uncommon)* — Violently whirls its brambles to lash the target for massive 120-power physical Grass-type damage.

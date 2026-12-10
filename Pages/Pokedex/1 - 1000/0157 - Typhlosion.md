@@ -36,3 +36,15 @@ When Typhlosion's fury ignites dry brush, it inevitably clashes with forest guar
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Typhlosion exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Typhlosion features Blaze as its standard Ability and the Uncommon Hidden Ability Flash Fire, which nullifies opposing Fire-type moves while supercharging its own fiery onslaught. Its explosive volcanic temper makes it one of the premier users of full-HP Fire-type nukes.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Eruption** *(Rare)* — Unleashes a catastrophic volcanic blast hitting all adjacent foes, scaling up to 150 base power when the user is at full HP.
+- **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack of 150 base power that scorches the foe with a fiery explosion, leaving the user unable to move next turn.
+- **Burn Up** *(Rare)* — Inflicts massive Fire-type damage by expending all of the user's inner flame, stripping away the user's Fire typing until it switches out.

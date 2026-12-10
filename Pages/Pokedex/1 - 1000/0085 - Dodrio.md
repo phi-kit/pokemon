@@ -33,3 +33,15 @@ Dodrio fiercely contests savanna supremacy with Braviary, Fearow, and Arcanine, 
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Dodrio exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dodrio features Run Away, Early Bird (Uncommon, waking up in half the turns), and the Hidden Ability Tangled Feet (Uncommon, boosting evasion when confused).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tri Attack** *(Rare)* — Dodrio's classic three-headed attack dealing 80 base Normal damage with a 20% chance to burn, freeze, or paralyze.
+- **Jump Kick** *(Rare)* — Delivers a high-speed 100-power Fighting kick with crash damage if it misses.
+- **Drill Peck** *(Rare)* — Executes a reliable 80-power Flying strike without recoil.

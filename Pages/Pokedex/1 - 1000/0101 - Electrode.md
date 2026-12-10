@@ -36,3 +36,15 @@ Electrode's explosive territorial displays are shrugged off by heavily insulated
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Electrode exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Electrode has Soundproof (Uncommon, blocking all sound-based attacks), Static (Uncommon, 30% paralysis on contact), and the Rare Hidden Ability Aftermath, which explodes for 25% of the attacker's max HP when KO'd by contact.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Explosion** *(Rare)* — Triggers a massive 250-power Normal detonation at blistering Speed, fainting Electrode to blast every adjacent Pokémon.
+- **Chloroblast** *(Unique)* — Hisuian Electrode's signature 150-power special Grass attack that blasts accumulated chlorophyll at the cost of 50% of the user's max HP.
+- **Eerie Impulse** *(Uncommon)* — Generates an eerie electric pulse to harshly lower the target's Special Attack by two stages.

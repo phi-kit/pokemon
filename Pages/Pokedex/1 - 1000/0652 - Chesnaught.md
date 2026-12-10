@@ -33,3 +33,15 @@ Apex avian predators like Talonflame and Braviary harass Chesnaught from above, 
 - **Resistances (0.5×):** Water, Electric, Grass, Ground, Rock, Dark
 
 As a dual **Grass / Fighting**-type Pokémon, Chesnaught exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Rock**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Psychic**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chesnaught has Overgrow as its standard ability, powering up its Grass-type attacks when its health is low. Its Hidden Ability is the Rare Bulletproof, originally introduced as this evolutionary line's signature trait, negating all ball and bomb attacks including Shadow Ball, Gyro Ball, and Sludge Bomb.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Spiky Shield** *(Rare)* — Chesnaught's signature Generation 6 protective move that blocks nearly all incoming attacks for the turn and deals one-eighth of the attacker's max HP in damage if they make contact.
+- **Hammer Arm** *(Uncommon)* — Swings a heavy armored fist for high-powered Fighting-type damage, lowering Chesnaught's own Speed by one stage.
+- **Wood Hammer** *(Uncommon)* — Unleashes a devastating Grass-type tackle that hits with 120 base power while inflicting one-third recoil damage to the user.

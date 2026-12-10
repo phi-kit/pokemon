@@ -34,3 +34,14 @@ Tapu Lele turns terrifyingly fierce against invading Ultra Beasts such as Nihile
 - **Immunities (0×):** Dragon
 
 As a dual **Psychic / Fairy**-type Pokémon, Tapu Lele exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Poison**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Psychic**. On the downside, it must stay cautious against **Poison**, **Ghost**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tapu Lele features the Rare Ability Psychic Surge and the Hidden Ability Telepathy. Psychic Surge sets Psychic Terrain on entry, powering up Psychic-type moves and blocking all increased-priority moves against grounded Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Nature's Madness** *(Rare)* — A signature Fairy-type special move of the four Tapu guardians that reliably halves the target's current HP.
+- **Psyshock** *(Uncommon)* — A Psychic-type special attack boosted by Psychic Terrain that calculates damage against the target's physical Defense.

@@ -35,3 +35,14 @@ Larvitar's voracious appetite for mountains of dirt collapses the carefully dug 
 - **Immunities (0×):** Electric
 
 As a dual **Rock / Ground**-type Pokémon, Larvitar exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Larvitar has the Uncommon Ability Guts, boosting its Attack by 50% when afflicted with a status condition. Its Uncommon Hidden Ability, Sand Veil, raises its evasion in sandstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Dance** *(Uncommon)* — A fierce dance that boosts Attack and Speed by one stage simultaneously.
+- **Outrage** *(Uncommon)* — Unleashes a 120-power Dragon-type rampage lasting two to three turns.

@@ -32,3 +32,14 @@ Swift, agile flyers like Yanmega and Crobat easily evade Carnivine's snapping ja
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Carnivine exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Carnivine's sole Ability is Levitate, an Uncommon defensive Ability that keeps it floating above Ground-type moves and grounded entry hazards. It has no secondary or Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Whip** *(Uncommon)* — Violently lashes the target with thick vines for massive 120-power physical Grass-type damage.
+- **Ingrain** *(Uncommon)* — Roots the user into the ground to heal 1/16 max HP every turn and block forced switches, though it prevents switching out.

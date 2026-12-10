@@ -35,3 +35,14 @@ Rhyhorn routinely collides in stubborn territorial clashes with Nidorino, Machok
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Rock**-type Pokémon, Rhyhorn exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Ice**, **Poison**, **Flying**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Normal**, **Fire**, **Flying**, and **Rock**. However, it is severely vulnerable to **Water** and **Grass** attacks (4×) and must also watch out for **Ice**, **Fighting**, **Ground**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Rhyhorn has Lightning Rod (Uncommon, redirecting Electric moves) and Rock Head (Rare, negating recoil damage from Double-Edge and Take Down). Its Hidden Ability is Reckless, a Rare Ability boosting recoil moves by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Drill** *(Rare)* — Impales the opponent with a spinning horn for a one-hit knockout when it connects.
+- **Megahorn** *(Rare)* — Charges with a massive horn for 120 base physical Bug damage.

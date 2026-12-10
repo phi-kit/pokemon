@@ -39,3 +39,15 @@ Driven by an instinct to test its strength against worthy foes, Charizard regula
 - **Immunities (0×):** Ground
 
 As a dual **Fire / Flying**-type Pokémon, Charizard exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Charizard has the Uncommon starter Ability Blaze and the Rare Hidden Ability Solar Power, which boosts Special Attack by 50% under harsh sunlight at an HP cost. Its Mega Evolutions gain Tough Claws (Uncommon, boosting contact moves by 30%) or Drought (Rare, summoning harsh sunlight on entry).
+
+### Signature, Rare & Uncommon Attacks
+
+- **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack that unleashes a fiery explosion of 150 base power, forcing the user to recharge on the next turn.
+- **Heat Wave** *(Uncommon)* — Exhales scorching wind across all opposing Pokémon in multi-battles for 95 base power with a 10% chance to inflict a burn.
+- **Flare Blitz** *(Uncommon)* — Charges at the foe engulfed in intense flames for 120 base power, dealing heavy recoil damage with a chance to burn.

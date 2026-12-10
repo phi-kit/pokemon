@@ -32,3 +32,14 @@ Tympole is relentlessly hunted in murky shallows by aggressive Basculin and snap
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Tympole exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tympole has Swift Swim (doubling Speed in rain) and Hydration (curing status conditions in rain), alongside the Uncommon Hidden Ability Water Absorb. Water Absorb heals it for 25% of its max HP when hit by Water-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Echoed Voice** *(Uncommon)* — A sound-based Normal-type attack whose power escalates each consecutive turn any Pokémon uses it, up to 200 base power.
+- **Muddy Water** *(Uncommon)* — Crashes a wave of murky water onto opposing Pokémon with a 30% chance to lower their accuracy.

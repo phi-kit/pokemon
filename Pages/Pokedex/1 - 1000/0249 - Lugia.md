@@ -34,3 +34,15 @@ When Articuno, Zapdos, and Moltres fall into cataclysmic discord, Lugia must ris
 - **Immunities (0×):** Ground
 
 As a dual **Psychic / Flying**-type Pokémon, Lugia exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass** and **Psychic**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lugia has Pressure as its standard Ability to exhaust opponents' PP. Its Rare Hidden Ability, Multiscale, halves all incoming damage whenever Lugia is at full HP, cementing it as one of the most unbreakable defensive walls in Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aeroblast** *(Unique)* — Lugia's signature 100-power Flying-type vortex fires a concentrated blast of air with an elevated critical-hit ratio.
+- **Whirlwind** *(Uncommon)* — Blows the target away with a gale from its wings, forcing it to switch out and erasing any stat boosts.
+- **Recover** *(Uncommon)* — Restores 50% of its max HP, repeatedly reactivating Multiscale to wall even the strongest Legendary attackers.

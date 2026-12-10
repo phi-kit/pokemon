@@ -32,3 +32,14 @@ When dusk falls and Sunflora grows sluggish, nocturnal predators like Murkrow, A
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Sunflora exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sunflora carries Chlorophyll and the Uncommon Ability Solar Power, transforming it into a fearsome sun-boosted special attacker despite its low Speed. Its Uncommon Hidden Ability, Early Bird, halves sleep duration.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Storm** *(Uncommon)* — Whips up a fierce 130-power storm of leaves that sharply lowers the user's Special Attack afterward.
+- **Petal Blizzard** *(Uncommon)* — Unleashes a swirling tempest of petals that damages every adjacent Pokémon on the field.

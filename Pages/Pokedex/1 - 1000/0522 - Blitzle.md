@@ -32,3 +32,14 @@ Blitzle must outrun swift savanna predators like Liepard and Krokorok that ambus
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Blitzle exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Blitzle boasts two strong Electric-immunity abilities: Lightning Rod (drawing in Electric moves to raise Special Attack) and the Rare ability Motor Drive (raising Speed when hit by Electric moves). Its Uncommon Hidden Ability, Sap Sipper, grants immunity to Grass-type moves while boosting Attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Charge** *(Uncommon)* — Cloaks Blitzle in fire to strike Grass- and Steel-type foes while boosting its own Speed by one stage.
+- **Ion Deluge** *(Rare)* — Disperses electrically charged particles that turn all Normal-type moves used that turn into Electric-type attacks.

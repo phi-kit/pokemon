@@ -33,3 +33,14 @@ Because Exeggcute resembles a clutch of ripe eggs, it is relentlessly raided by 
 - **Resistances (0.5×):** Water, Electric, Grass, Fighting, Ground, Psychic
 
 As a dual **Grass / Psychic**-type Pokémon, Exeggcute exerts strong offensive pressure with its native STAB attacks against **Water**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Fighting**, **Ground**, and **Psychic**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Flying**, **Ghost**, and **Dark** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Exeggcute's standard Ability is Chlorophyll, an Uncommon weather trait doubling Speed in harsh sunlight. Its Hidden Ability is Harvest, a Rare Ability with a 50% chance (100% in harsh sunlight) at the end of every turn to regenerate a consumed Berry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Barrage** *(Unique)* — Historically the Exeggcute line's signature move, hurling round egg-like seeds two to five times for 15 base Normal damage per hit.
+- **Leech Seed** *(Uncommon)* — Plants a draining seed on the opponent that siphons one-eighth of its max HP every turn.

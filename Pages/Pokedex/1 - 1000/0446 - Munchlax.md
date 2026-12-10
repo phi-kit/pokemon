@@ -31,3 +31,14 @@ Thieving Murkrow and brazen Purugly constantly raid the food Munchlax hides in i
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Munchlax relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Munchlax can have Pickup or Thick Fat, an Uncommon defensive Ability that halves damage from Fire- and Ice-type attacks. Its Hidden Ability is Gluttony, an Uncommon trait that lets it eat pinch Berries at 50% HP instead of 25%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Cuts the user's HP in half to immediately maximize its Attack stat to +6 stages.
+- **Recycle** *(Uncommon)* — Recovers a previously consumed held item, such as a Berry, so it can be used again.

@@ -33,3 +33,14 @@ Tranquill remains constantly wary of ruthless aerial predators like Mandibuzz an
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Tranquill exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tranquill carries Big Pecks, the Uncommon Super Luck, and the Hidden Ability Rivalry. Super Luck synergizes naturally with high-critical-hit moves to punch through defensive boosts.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sky Attack** *(Rare)* — Glows with harsh light on the first turn before diving for 140-power physical Flying damage with a high critical-hit rate.
+- **Razor Wind** *(Rare)* — Whips up a whirlwind on turn one and unleashes sharp blades of air on turn two with an increased critical-hit ratio.

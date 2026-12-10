@@ -33,3 +33,14 @@ Lanturn and Lumineon are fierce ecological rivals, competing directly over glowi
 - **Quad Resistances (0.25×):** Steel
 
 As a dual **Water / Electric**-type Pokémon, Lanturn exerts strong offensive pressure with its native STAB attacks against **Fire**, **Water**, **Ground**, **Flying**, and **Rock** foes. Defensively, it stands out through heavy 0.25× resistance to **Steel** and 0.5× resistance against **Fire**, **Water**, **Ice**, and **Flying**. On the downside, it must stay cautious against **Grass** and **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lanturn features the Uncommon Ability Volt Absorb and Illuminate, plus the Uncommon Hidden Ability Water Absorb. This dual-absorb potential lets it shut down either Electric- or Water-type offense while sustaining its massive HP pool.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Soak** *(Rare)* — Douses the target in a torrent of water, changing its typing to pure Water and making it vulnerable to Electric-type moves.
+- **Eerie Impulse** *(Uncommon)* — Emits an unsettling electrical pulse that harshly lowers the target's Special Attack by two stages.

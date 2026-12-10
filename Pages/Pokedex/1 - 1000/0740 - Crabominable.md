@@ -32,3 +32,14 @@ Crabominable frequently brawls with dominant mountain predators such as Abomasno
 - **Resistances (0.5×):** Ice, Bug, Dark
 
 As a dual **Fighting / Ice**-type Pokémon, Crabominable exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Ground**, **Flying**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Ice**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Flying**, **Psychic**, **Steel**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Crabominable retains Hyper Cutter, the Uncommon Ability Iron Fist, and the Uncommon Hidden Ability Anger Point. Iron Fist directly amplifies its hard-hitting Ice and Fighting punching moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ice Hammer** *(Unique)* — Crabominable's signature Ice-type physical punch that deals massive damage—boosted by Iron Fist—at the cost of lowering its own Speed by one stage.
+- **Crabhammer** *(Rare)* — A powerful Water-type pincer strike with an elevated critical-hit ratio.

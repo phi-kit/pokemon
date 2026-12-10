@@ -32,3 +32,14 @@ Boldore clashes bitterly with Excadrill and Conkeldurr, whose relentless digging
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Boldore exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Boldore shares Sturdy, Weak Armor, and the Uncommon Hidden Ability Sand Force. Sturdy lets it reliably survive a fatal blow to retaliate with heavy Rock-type attacks or set Stealth Rock.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Power Gem** *(Uncommon)* — Attacks with sparkling beams of compressed energy radiating from its orange crystal growths.
+- **Explosion** *(Uncommon)* — Detonates with massive 250-power Normal-type force, hitting every other Pokémon on the field at the cost of fainting.

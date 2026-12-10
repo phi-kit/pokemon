@@ -33,3 +33,15 @@ Kilowattrel hunts swift marine prey like Barraskewda, Veluza, and Clauncher, plu
 - **Immunities (0×):** Ground
 
 As a dual **Electric / Flying**-type Pokémon, Kilowattrel exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Flying**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Grass**, **Fighting**, **Flying**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ice** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kilowattrel retains Wind Power (Rare), charging its next Electric move when hit by wind attacks, and Volt Absorb (Uncommon) for Electric immunity and healing. Its Hidden Ability, Competitive (Uncommon), deters Intimidate by granting a +2 Special Attack boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Hurricane** *(Uncommon)* — Wraps the target in a fierce 110-power Flying-type gale with a 30% chance to confuse and perfect accuracy in rain.
+- **Volt Switch** *(Uncommon)* — Fires an Electric-type attack and immediately pivots out to a teammate, keeping offensive pressure high.
+- **Tailwind** *(Uncommon)* — Creates a swift tailwind that doubles its team's Speed for four turns.

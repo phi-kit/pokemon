@@ -33,3 +33,14 @@ Sweet-toothed Skwovet and Munchlax frequently try to lick or swallow Milcery who
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Milcery exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Milcery has Sweet Veil (Uncommon) as its standard Ability, preventing itself and its allies from falling asleep. Its Hidden Ability, Aroma Veil (Uncommon), protects its entire side from mental disruption moves like Taunt, Encore, Torment, and Disable.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aromatic Mist** *(Rare)* — Wafts a sweet Fairy-type mist that raises an ally's Special Defense by one stage.
+- **Acid Armor** *(Uncommon)* — Liquefies Milcery's body to sharply increase its Defense by two stages.

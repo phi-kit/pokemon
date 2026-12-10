@@ -32,3 +32,14 @@ Nidoran♂ is frequently stalked by Meowth, Ekans, and Pidgeotto, which try to s
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Nidoran♂ exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nidoran♂ shares Poison Point (Uncommon) and Rivalry (Uncommon) as standard Abilities, alongside the Rare Hidden Ability Hustle, which raises physical Attack by 50% while dropping accuracy by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Drill** *(Rare)* — A one-hit knockout move that impales the foe with a spinning horn, instantly fainting targets of equal or lower level if its 30% accuracy connects.
+- **Toxic Spikes** *(Uncommon)* — Sets poisoned traps on the opponent's field to poison grounded Pokémon upon entry.

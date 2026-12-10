@@ -32,3 +32,14 @@ Bruxish is the dreaded natural predator of Mareanie and Toxapex, crunching strai
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Psychic, Steel
 
 As a dual **Water / Psychic**-type Pokémon, Bruxish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Poison**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Psychic**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bruxish has the Unique Ability Dazzling, the Uncommon Ability Strong Jaw, and the Rare Hidden Ability Wonder Skin. Dazzling completely blocks opposing increased-priority moves targeting Bruxish or its allies, while Strong Jaw boosts biting moves like Psychic Fangs by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Psychic Fangs** *(Rare)* — A Psychic-type biting attack originally signature to Bruxish that shatters Reflect, Light Screen, and Aurora Veil and receives a 50% boost from Strong Jaw.
+- **Aqua Jet** *(Uncommon)* — A +1 priority Water-type physical lunge that lets Bruxish strike before faster foes.

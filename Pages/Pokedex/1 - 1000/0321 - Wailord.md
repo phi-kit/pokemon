@@ -32,3 +32,15 @@ Dhelmise is Wailord's most feared deep-sea adversary, swinging its massive ghost
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Wailord exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wailord keeps Water Veil (Uncommon) and Oblivious as standard Abilities, with Pressure (Uncommon) as its Hidden Ability to drain opposing PP faster while leveraging its colossal HP stat.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Spout** *(Rare)* — Wailord's signature 150-power Water-type spread attack at full HP, devastating opposing teams when paired with Speed support.
+- **Soak** *(Uncommon)* — Drenches the target in water, changing its typing to pure Water.
+- **Heavy Slam** *(Uncommon)* — Leverages Wailord's huge weight to crush lighter opponents for Steel-type damage.

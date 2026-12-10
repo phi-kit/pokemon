@@ -36,3 +36,15 @@ Swollen with water to appear larger, Qwilfish still faces relentless pursuit fro
 - **Resistances (0.5×):** Fire, Water, Ice, Fighting, Poison, Bug, Steel, Fairy
 
 As a dual **Water / Poison**-type Pokémon, Qwilfish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Rock**, and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Poison**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Electric**, **Ground**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Qwilfish has Poison Point and Swift Swim, doubling its Speed in rain. Its Uncommon Hidden Ability, Intimidate, lowers the Attack of all opposing Pokémon upon entering the battlefield.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fell Stinger** *(Rare)* — Stabs the foe with venomous spines, drastically raising Attack by three stages if the strike scores a KO.
+- **Destiny Bond** *(Uncommon)* — Takes the opponent down with it if Qwilfish is knocked out before its next action.
+- **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes across the enemy field to poison or badly poison grounded switch-ins.

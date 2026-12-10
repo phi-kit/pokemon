@@ -32,3 +32,15 @@ Beartic clashes fiercely with Stoutland when the loyal rescue hound intervenes t
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Beartic exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Beartic combines the Rare Snow Cloak and the Uncommon Slush Rush with the Uncommon Hidden Ability Swift Swim. Uniquely able to double its Speed in either snow (Slush Rush) or rain (Swift Swim), Beartic adapts flexibly to weather teams.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Icicle Crash** *(Uncommon)* — Originally introduced alongside Beartic, slamming foes with freezing icicles and a 30% flinch rate off its 130 Attack.
+- **Aqua Jet** *(Uncommon)* — A priority Water-type lunge that pairs cleanly with Swift Swim rain teams to finish off weakened foes.
+- **Sheer Cold** *(Rare)* — Freezes the target solid in a single hit-or-miss Ice-type one-hit KO blast.

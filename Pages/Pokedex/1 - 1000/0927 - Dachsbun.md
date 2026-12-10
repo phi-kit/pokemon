@@ -33,3 +33,14 @@ Dachsbun fiercely guards rural settlements and young livestock against Mabosstif
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Dachsbun exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dachsbun possesses the signature Ability Well-Baked Body (Unique), which grants total immunity to Fire-type moves and sharply raises its Defense by two stages when hit by one. Its Hidden Ability, Aroma Veil (Uncommon), shields itself and allies from mental disruption moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Body Press** *(Uncommon)* — Slams into the target using Dachsbun's Defense stat instead of Attack, synergizing explosively with Well-Baked Body boosts.
+- **Wish** *(Uncommon)* — Makes a wish that heals half of the user's max HP to whichever Pokémon occupies its slot at the end of the next turn.

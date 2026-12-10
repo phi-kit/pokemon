@@ -37,3 +37,15 @@ Koraidon is locked in a fierce, earth-shaking territorial rivalry with Miraidon,
 - **Resistances (0.5×):** Fire, Water, Electric, Grass, Bug, Rock, Dark
 
 As a dual **Fighting / Dragon**-type Pokémon, Koraidon exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dragon**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, **Grass**, **Bug**, **Rock**, and **Dark**. However, it is severely vulnerable to **Fairy** attacks (4×) and must also watch out for **Ice**, **Flying**, **Psychic**, and **Dragon** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Koraidon features the signature Ability Orichalcum Pulse (Unique), which automatically summons harsh sunlight for five turns upon entering battle and boosts Koraidon's Attack by approximately 33% while sunlight is active. This double effect powers up both its physical STAB moves and sun-boosted Fire coverage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Collision Course** *(Unique)* — Koraidon's signature 100-power physical Fighting-type attack crashes into the foe from above, dealing an additional 33% damage whenever it hits super-effectively.
+- **Flare Blitz** *(Uncommon)* — Cloaks itself in flame for 120-power Fire-type recoil damage, supercharged by Orichalcum Pulse's sunlight and Attack boost.
+- **Flame Charge** *(Uncommon)* — Strikes with sun-boosted Fire damage while raising Koraidon's blazing Speed by one stage.

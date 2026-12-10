@@ -36,3 +36,15 @@ Apex polar predators like Beartic, Walrein, and Sharpedo relentlessly hunt Eiscu
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Eiscue exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Eiscue possesses only one Ability, Ice Face (Unique). Its icy head completely absorbs the damage of the first physical attack that hits it, switching Eiscue into its faster Noice Face form; whenever hail or snow begins (or if Eiscue switches in during snow), the Ice Face automatically regenerates.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Halves Eiscue's HP to maximize its Attack stat by six stages, safely executed behind Ice Face's physical shield.
+- **Icicle Crash** *(Uncommon)* — An 85-power Ice-type physical barrage with a 30% chance to flinch the target.
+- **Freeze-Dry** *(Rare)* — A 70-power Ice-type special attack that hits Water-types for super-effective damage.

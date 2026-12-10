@@ -33,3 +33,15 @@ Noctowl and Crobat rule the midnight airways and hunt Dustox relentlessly, bravi
 - **Quad Resistances (0.25×):** Grass, Fighting
 
 As a dual **Bug / Poison**-type Pokémon, Dustox exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, **Dark**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass** and **Fighting** and 0.5× resistance against **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Flying**, **Psychic**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Dustox possesses Shield Dust (Uncommon) to negate secondary attack effects like flinching and stat drops. Its Hidden Ability, Compound Eyes (Uncommon), boosts move accuracy by 30%, making inaccurate moves far more reliable.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Quiver Dance** *(Rare)* — A potent setup dance that boosts Special Attack, Special Defense, and Speed by one stage each.
+- **Silver Wind** *(Uncommon)* — Attacks with powdery Bug-type energy that carries a 10% chance to boost Attack, Defense, Special Attack, Special Defense, and Speed.
+- **Moonlight** *(Uncommon)* — Draws upon lunar light to restore 50% of its maximum HP in normal weather, or two-thirds in harsh sunlight.

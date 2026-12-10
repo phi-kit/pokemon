@@ -32,3 +32,15 @@ Maractus shakes its spiky limbs like maracas specifically to startle and drive o
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Maractus exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Maractus features Water Absorb and Chlorophyll, plus the Rare Hidden Ability Storm Drain. Storm Drain redirects all single-target Water-type moves toward Maractus, nullifying their damage and raising its Special Attack by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Acupressure** *(Rare)* — Applies pressure to a point on the body to sharply raise one random stat of the user or an ally by two stages.
+- **Spiky Shield** *(Rare)* — Erects a prickly barrier that blocks attacks for the turn and deals one-eighth max HP damage to foes making contact.
+- **Cotton Guard** *(Rare)* — Surrounds Maractus with protective fluff to boost its Defense by three stages at once.

@@ -32,3 +32,14 @@ Vanillish must evade scorching rivals like Darmanitan, Heatmor, and Lampent whos
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Vanillish exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vanillish keeps Ice Body, the Rare Snow Cloak, and the Uncommon Hidden Ability Weak Armor. Weak Armor can convert physical contact hits into a sudden two-stage Speed surge.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — Chills foes with a 10% freeze chance while hitting Water-types for super-effective damage.
+- **Mirror Coat** *(Uncommon)* — Counters any special attack directed at Vanillish for double the damage taken.

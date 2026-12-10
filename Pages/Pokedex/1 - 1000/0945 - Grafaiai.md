@@ -33,3 +33,15 @@ Grafaiai lures in unsuspecting insects like Heracross, Pinsir, and Scyther with 
 - **Immunities (0×):** Ghost
 
 As a dual **Poison / Normal**-type Pokémon, Grafaiai exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Grass**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grafaiai has Unburden (Uncommon) and Poison Touch (Uncommon), which gives contact moves a 30% chance to poison. Its Hidden Ability, Prankster (Rare), grants +1 priority to its disruptive status moves and signature Doodle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Doodle** *(Unique)* — Grafaiai's signature status move captures the essence of a target's Ability and overwrites both Grafaiai's and its ally's Abilities with it.
+- **Parting Shot** *(Rare)* — Debuffs the target's offensive stats and switches out immediately, gaining +1 priority with Prankster.
+- **Gunk Shot** *(Uncommon)* — Hurls filthy garbage for 120-power Poison-type physical damage with a 30% chance to poison.

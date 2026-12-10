@@ -36,3 +36,15 @@ Predators that rely on darkness for ambush, including Honchkrow, Mightyena, and 
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Ampharos exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ampharos carries Static and the Uncommon Hidden Ability Plus, while its Mega Evolution gains the Rare Ability Mold Breaker, ignoring opposing defensive Abilities like Volt Absorb or Sturdy when attacking.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dragon Pulse** *(Uncommon)* — Unleashes a shockwave of draconic energy from its glowing beacon, reflecting its latent Dragon-type heritage.
+- **Cotton Guard** *(Rare)* — Drastically boosts Defense by three stages, granting Ampharos immense physical resilience.
+- **Magnetic Flux** *(Rare)* — Manipulates magnetic fields to raise the Defense and Special Defense of all allies with the Plus or Minus Abilities.

@@ -33,3 +33,14 @@ Bramblin dreads sudden gusts that hurl it into the jaws of hungry Sandile, Silic
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Grass / Ghost**-type Pokémon, Bramblin exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Flying**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bramblin has the signature Ability Wind Rider (Unique to its line), granting immunity to wind moves while raising Attack by one stage when hit by one or when Tailwind starts. Its Hidden Ability, Infiltrator (Uncommon), bypasses barriers like Substitute and Reflect.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rapid Spin** *(Uncommon)* — Spins rapidly to deal Normal-type damage, clear entry hazards from its side of the field, and raise its Speed by one stage.
+- **Astonish** *(Uncommon)* — Startles the target with a sudden Ghost-type strike that carries a 30% chance to cause flinching.

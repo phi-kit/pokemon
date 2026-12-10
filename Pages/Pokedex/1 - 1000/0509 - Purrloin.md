@@ -33,3 +33,14 @@ Purrloin is constantly chased off by vigilant Watchog and protective Herdier whe
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Purrloin exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Purrloin has Limber and the Uncommon ability Unburden, which doubles its Speed after consuming or losing its held item. Its Rare Hidden Ability, Prankster, grants +1 priority to all status moves, turning it into a mischievous disruptor.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Night Slash** *(Uncommon)* — Slashes the target the instant an opening appears with an increased critical-hit ratio.
+- **Assist** *(Rare)* — Randomly selects and executes a move known by one of the user's party members, famously boosted to priority by Prankster.

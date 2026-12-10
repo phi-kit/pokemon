@@ -36,3 +36,14 @@ Growlithe fiercely defends its den against prowling Meowth, Ekans, and Houndour 
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Growlithe exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Growlithe has Intimidate (Uncommon, dropping opposing Attack by one stage on entry) and Flash Fire (Uncommon, absorbing Fire attacks to boost its own). Its Hidden Ability is Justified, a Rare Ability that boosts Attack by one stage whenever struck by a Dark-type move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — Charges wrapped in roaring fire for 120 base damage, dealing recoil damage with a 10% burn chance.
+- **Morning Sun** *(Rare)* — Restores HP using sunlight, recovering 50% normally or two-thirds under harsh sunlight.

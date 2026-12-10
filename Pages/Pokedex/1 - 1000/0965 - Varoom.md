@@ -35,3 +35,14 @@ Varoom constantly clashes with Tinkatink and Tinkatuff, which covet its sturdy s
 - **Immunities (0×):** Poison
 
 As a dual **Steel / Poison**-type Pokémon, Varoom exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy**, and 0.5× resistance against **Normal**, **Ice**, **Flying**, **Rock**, **Dragon**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Varoom has Overcoat (Uncommon), granting immunity to sandstorm damage and powder moves like Spore. Its Hidden Ability, Slow Start (Rare), halves its Attack and Speed for its first five turns on the field.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Gyro Ball** *(Uncommon)* — Tackles the target with a high-speed spin that deals greater Steel-type damage the slower Varoom is than the foe.
+- **Toxic** *(Uncommon)* — Inflicts bad poisoning that drains escalating HP from the target every turn.

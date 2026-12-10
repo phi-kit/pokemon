@@ -32,3 +32,14 @@ Flareon fiercely avoids torrential river-dwellers such as Golduck, Poliwrath, an
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Flareon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Flareon's standard Ability is Flash Fire (Uncommon, absorbing Fire moves for a 50% Fire boost). Its Hidden Ability is Guts, an Uncommon offensive trait raising Attack by 50% when statused while ignoring burn's Attack penalty.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flare Blitz** *(Uncommon)* — Charges enveloped in fire for 120 base physical Fire damage, finally utilizing Flareon's massive base 130 Attack.
+- **Facade** *(Uncommon)* — Doubles from 70 to 140 base Normal power when poisoned or burned, synergizing explosively with Toxic Orb and Guts.

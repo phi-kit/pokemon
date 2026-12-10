@@ -33,3 +33,14 @@ Soaring desert raptors like Braviary and Mandibuzz constantly scan the dunes for
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Silicobra exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Silicobra features Sand Spit (Rare, exclusive to its evolutionary line), which automatically whips up a Sandstorm for five turns whenever Silicobra is hit by an attack. It also has Shed Skin (Uncommon) to cure status conditions and Sand Veil (Uncommon) as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Coil** *(Rare)* — A Poison-type setup move that simultaneously raises Attack, Defense, and Accuracy by one stage.
+- **Glare** *(Rare)* — Intimidates the foe with a piercing stare to inflict paralysis, even working on Ground-type targets.

@@ -32,3 +32,14 @@ Vikavolt engages in fierce aerial and treetop rivalries with powerhouse beetles 
 - **Resistances (0.5×):** Electric, Grass, Fighting, Steel
 
 As a dual **Bug / Electric**-type Pokémon, Vikavolt exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Flying**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Grass**, **Fighting**, and **Steel**. On the downside, it must stay cautious against **Fire** and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Vikavolt trades Battery for the Uncommon Ability Levitate, granting it complete immunity to Ground-type moves, Spikes, Toxic Spikes, and Arena Trap. This turns its Electric/Bug typing into a surprisingly resilient defensive profile.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Zap Cannon** *(Rare)* — A high-power, low-accuracy Electric-type special blast that guarantees paralysis whenever it connects.
+- **Bug Buzz** *(Uncommon)* — A sound-based Bug-type special attack that bypasses Substitute and has a 10% chance to lower the target's Special Defense.

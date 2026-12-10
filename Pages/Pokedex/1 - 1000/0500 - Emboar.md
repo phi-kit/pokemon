@@ -33,3 +33,15 @@ Emboar clashes violently with proud, aggressive rivals such as Samurott and Seis
 - **Quad Resistances (0.25×):** Bug
 
 As a dual **Fire / Fighting**-type Pokémon, Emboar exerts strong offensive pressure with its native STAB attacks against **Normal**, **Grass**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Bug** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Water**, **Ground**, **Flying**, and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Emboar carries the standard ability Blaze, but its Uncommon Hidden Ability Reckless is far more notable, boosting the power of all recoil moves by 20%. This synergizes naturally with Emboar's massive Attack stat and high-recoil movepool.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heat Crash** *(Uncommon)* — Originally introduced as the signature attack of Emboar's line, slamming the target with fiery weight-based physical power up to 120.
+- **Flare Blitz** *(Uncommon)* — A reckless 120-power Fire-type charge that deals recoil damage, amplified even further by Emboar's Reckless ability.
+- **Blast Burn** *(Rare)* — An ultimate 150-power Fire-type special move exclusive to fully evolved Fire starters that forces the user to recharge on the following turn.

@@ -32,3 +32,14 @@ Fierce aquatic predators like Carvanha and Pelipper frequently target Corphish i
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Corphish exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Corphish has Hyper Cutter (blocking Attack drops) or Shell Armor (Uncommon, blocking critical hits). Its Hidden Ability, Adaptability (Rare), boosts its same-type attack bonus from 1.5x to 2.0x for tremendous Water-type power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crabhammer** *(Rare)* — Slams the foe with a massive pincer for 100-power Water-type physical damage and an elevated critical-hit ratio.
+- **Aqua Jet** *(Uncommon)* — A +1 priority Water-type lunge that hits far harder under Adaptability.

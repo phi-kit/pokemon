@@ -33,3 +33,15 @@ Tyrantrum remains Aurorus's fiercest ancient predator, charging relentlessly thr
 - **Resistances (0.5×):** Normal, Ice, Poison, Flying
 
 As a dual **Rock / Ice**-type Pokémon, Aurorus exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Ground**, **Flying**, **Bug**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Ice**, **Poison**, and **Flying**. However, it is severely vulnerable to **Fighting** and **Steel** attacks (4×) and must also watch out for **Water**, **Grass**, **Ground**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Aurorus has the Rare Refrigerate as its standard ability, transforming Normal-type moves like Hyper Voice and Hyper Beam into powered-up Ice-type STAB attacks. Its Hidden Ability is the Rare Snow Warning, instantly triggering Hail or Snow upon switch-in.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — A chilling special Ice-type attack that carries a 10% freeze chance and breaks type conventions by hitting Water-types for super-effective damage.
+- **Hyper Beam** *(Uncommon)* — Fires a 150-base-power beam that Refrigerate converts into an overwhelming Ice-type STAB nuke, requiring Aurorus to recharge on the following turn.
+- **Blizzard** *(Uncommon)* — Unleashes a howling 110-base-power Ice-type storm hitting all adjacent foes that never misses under Snow Warning.

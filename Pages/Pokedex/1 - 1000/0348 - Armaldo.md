@@ -32,3 +32,15 @@ Heavyweight marine titans like Swampert, Gyarados, and Walrein fiercely contest 
 - **Resistances (0.5×):** Normal, Poison
 
 As a dual **Rock / Bug**-type Pokémon, Armaldo exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Normal** and **Poison**. On the downside, it must stay cautious against **Water**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Armaldo retains Battle Armor (Uncommon) to prevent critical hits and Hidden Ability Swift Swim (Uncommon), doubling its Speed in rain to let its high Attack shine.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Crush Claw** *(Rare)* — Rends the target with armored claws, carrying a 50% chance to drop Defense.
+- **Stone Edge** *(Uncommon)* — Stabs the foe from below with sharpened stones for high-critical-hit Rock-type damage.
+- **Liquidation** *(Uncommon)* — Strikes with a pressurized Water-type blow that may lower Defense and hits even harder in rain.

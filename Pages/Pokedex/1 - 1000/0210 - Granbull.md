@@ -33,3 +33,14 @@ When provoked by aggressive Ursaring, Primeape, or Houndoom encroaching on its t
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Granbull exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Granbull possesses Intimidate and the Uncommon Ability Quick Feet, which boosts Speed by 50% when afflicted with a status condition while ignoring paralysis Speed drops. Its Uncommon Hidden Ability is Rattled.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Play Rough** *(Uncommon)* — Unleashes a powerful physical Fairy-type mauling with a 10% chance to reduce the target's Attack.
+- **Outrage** *(Uncommon)* — Rampages with 120-power Dragon-type fury for two to three turns before becoming confused.

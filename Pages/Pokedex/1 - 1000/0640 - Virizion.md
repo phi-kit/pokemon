@@ -33,3 +33,14 @@ Virizion intercepts any threat to the forest floor, clashing fiercely with froze
 - **Resistances (0.5×):** Water, Electric, Grass, Ground, Rock, Dark
 
 As a dual **Grass / Fighting**-type Pokémon, Virizion exerts strong offensive pressure with its native STAB attacks against **Normal**, **Water**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Rock**, and **Dark**. However, it is severely vulnerable to **Flying** attacks (4×) and must also watch out for **Fire**, **Ice**, **Poison**, **Psychic**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Virizion shares the Swords of Justice's Rare ability Justified, converting incoming Dark-type hits into Attack boosts. Its high 129 Special Defense and 108 Speed let it absorb special hits while setting up Swords Dance or Calm Mind.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sacred Sword** *(Rare)* — Virizion's signature 90-power Fighting-type blade attack that cuts cleanly through opposing Defense and evasion boosts.
+- **Leaf Blade** *(Uncommon)* — Slashes the opponent with sharpened Grass-type energy for 90 physical damage and an increased critical-hit ratio.

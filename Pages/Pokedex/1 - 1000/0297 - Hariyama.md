@@ -32,3 +32,15 @@ Rampaging Exploud and Aggron trigger fierce territorial clashes when their deafe
 - **Resistances (0.5×):** Bug, Rock, Dark
 
 As a pure **Fighting**-type Pokémon, Hariyama exerts strong offensive pressure with its native STAB attacks against **Normal**, **Ice**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Bug**, **Rock**, and **Dark**. On the downside, it must stay cautious against **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Hariyama offers Thick Fat (Uncommon) for Fire and Ice resistance or Guts (Uncommon) for a massive 50% Attack surge when burned or poisoned. Its Hidden Ability, Sheer Force (Uncommon), boosts moves with secondary effects by 30% while removing those extra effects.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Arm Thrust** *(Uncommon)* — Delivers two to five rapid-fire open-palm Fighting-type strikes, originally exclusive to the Makuhita line.
+- **Smelling Salts** *(Rare)* — Slaps the target with a pungent strike that doubles in power against paralyzed foes before healing their paralysis.
+- **Close Combat** *(Uncommon)* — Charges recklessly for huge Fighting-type damage at the cost of lowering the user's Defense and Special Defense.

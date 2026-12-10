@@ -32,3 +32,14 @@ Zeraora relentlessly battles rampaging Ultra Beasts—most notably Guzzlord, Buz
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Zeraora exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zeraora has the Uncommon Ability Volt Absorb, which grants it immunity to Electric-type moves and restores 25% of its maximum HP whenever it is hit by one.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Plasma Fists** *(Unique)* — Zeraora's signature Electric-type physical punch that electrifies the field for the rest of the turn, converting all Normal-type moves into Electric-type moves.
+- **Close Combat** *(Uncommon)* — A high-power Fighting-type physical flurry that lowers Zeraora's Defense and Special Defense by one stage.

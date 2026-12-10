@@ -31,3 +31,15 @@ Swooping predators like Talonflame, Braviary, and Corviknight constantly scan op
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Bunnelby relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bunnelby has Pickup and the Uncommon Cheek Pouch as standard abilities, the latter restoring one-third of its maximum HP whenever it consumes any Berry. Its Hidden Ability is the Rare Huge Power, which doubles its physical Attack stat in battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rototiller** *(Rare)* — Tills the soil with its shovel-like ears to make it easier for plants to grow, raising the Attack and Special Attack of all grounded Grass-type Pokémon by one stage.
+- **Super Fang** *(Uncommon)* — Chomps down furiously with sharp incisors, reliably cutting the target's current HP in half regardless of its Defense.
+- **Dig** *(Uncommon)* — Burrows underground on the first turn to evade most attacks, then bursts upward on the second turn to deal Ground-type damage.

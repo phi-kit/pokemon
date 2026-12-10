@@ -32,3 +32,14 @@ Cetoddle stays alert for swift highland hunters like Sneasel, Weavile, and Glali
 - **Resistances (0.5×):** Ice
 
 As a pure **Ice**-type Pokémon, Cetoddle exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, and **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Ice**. On the downside, it must stay cautious against **Fire**, **Fighting**, **Rock**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cetoddle has Thick Fat (Uncommon), halving Fire- and Ice-type damage, and Snow Cloak, raising evasion in snow. Its Hidden Ability, Sheer Force (Rare), removes secondary move effects in exchange for a 30% power boost.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ice Spinner** *(Uncommon)* — Covers its feet in thin ice and spins into the target for 80-power Ice-type damage while destroying active terrain.
+- **Belly Drum** *(Rare)* — Sacrifices half of its max HP to maximize its Attack stat to +6 stages in a single turn.

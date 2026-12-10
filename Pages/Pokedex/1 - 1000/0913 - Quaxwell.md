@@ -32,3 +32,14 @@ Quaxwell frequently spars with Crabrawler and Passimian when those boisterous ri
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Quaxwell exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Quaxwell retains Torrent as its standard Ability and Moxie (Rare) as its Hidden Ability. Moxie lets it snowball offensive momentum by boosting its Attack stage with every knockout it secures.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Low Sweep** *(Uncommon)* — Makes a swift Fighting-type attack on the target's legs, lowering its Speed by one stage to control turn order.
+- **Feather Dance** *(Uncommon)* — Covers the target in a flurry of down feathers that harshly lowers its Attack by two stages.

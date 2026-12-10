@@ -33,3 +33,14 @@ Roving Cacturne and Sandile packs frequently knock Baltoy off balance while scav
 - **Immunities (0×):** Electric
 
 As a dual **Ground / Psychic**-type Pokémon, Baltoy exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Fighting**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fighting**, **Poison**, **Psychic**, and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Baltoy's sole Ability is Levitate (Uncommon), granting immunity to Ground-type moves and grounded entry hazards.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Cosmic Power** *(Uncommon)* — Draws upon ancient mystical energy to raise both Defense and Special Defense by one stage.
+- **Power Split** *(Rare)* — Averages the Attack and Special Attack stats of the user and the target, weakening offensive threats.

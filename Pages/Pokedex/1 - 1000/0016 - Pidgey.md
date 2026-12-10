@@ -33,3 +33,14 @@ Nesting Pidgey are prime targets for egg-stealing Ekans and Arbok, which slither
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Pidgey exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pidgey's standard Abilities are Keen Eye (preventing accuracy loss) and Tangled Feet (Uncommon, doubling evasion while confused). Its Hidden Ability is Big Pecks, an Uncommon trait that prevents opponents from lowering its Defense stat.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Feather Dance** *(Uncommon)* — Covers the target in down feathers to harshly lower its Attack stat by two stages.
+- **Mirror Move** *(Rare)* — Copies and immediately counters with the last move directed at the user.

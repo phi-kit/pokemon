@@ -34,3 +34,14 @@ Salandit preys ruthlessly on smaller island dwellers like Bounsweet, Cutiefly, a
 - **Quad Resistances (0.25×):** Grass, Bug, Fairy
 
 As a dual **Poison / Fire**-type Pokémon, Salandit exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy** and 0.5× resistance against **Fire**, **Ice**, **Fighting**, **Poison**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Salandit possesses the Rare Ability Corrosion alongside the Hidden Ability Oblivious. Corrosion allows Salandit to inflict the poison and badly poisoned statuses even on Steel- and Poison-type Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic** *(Uncommon)* — A Poison-type status move that badly poisons the target; paired with Corrosion, it bypasses the usual Poison and Steel immunities.
+- **Venoshock** *(Uncommon)* — A Poison-type special attack that doubles in power when striking a poisoned foe.

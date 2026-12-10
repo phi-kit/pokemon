@@ -33,3 +33,14 @@ Primarina uses its explosive acoustic bubbles to repel predatory sea monsters li
 - **Immunities (0×):** Dragon
 
 As a dual **Water / Fairy**-type Pokémon, Primarina exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Poison** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Primarina pairs Torrent with its Rare Hidden Ability Liquid Voice, unique to the Popplio line. Liquid Voice converts sound-based moves like Hyper Voice and Perish Song into Water-type moves, granting Primarina an exceptionally strong Water-type spread attack.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sparkling Aria** *(Rare)* — Primarina's signature Water-type sound-based special attack that hits all adjacent Pokémon and heals the burn status of any target it strikes.
+- **Moonblast** *(Uncommon)* — A high-power Fairy-type special attack borrowing the power of the moon with a 30% chance to lower the target's Special Attack.

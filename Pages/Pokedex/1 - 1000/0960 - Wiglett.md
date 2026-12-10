@@ -32,3 +32,14 @@ Capable of detecting the scent of a Veluza from twenty meters away, Wiglett inst
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Wiglett exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wiglett has Gooey (Rare), which lowers the Speed of attackers that make contact by one stage, and Rattled, which boosts Speed when hit by Bug, Dark, Ghost, or Intimidate. Its Hidden Ability is Sand Veil.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Aqua Jet** *(Uncommon)* — Lunges at the target at blinding speed for +1 priority physical Water-type damage.
+- **Sucker Punch** *(Uncommon)* — Strikes before the foe with +1 priority Dark-type damage if the target is preparing an attack.

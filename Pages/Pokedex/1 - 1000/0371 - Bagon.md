@@ -32,3 +32,14 @@ Territorial Skarmory and Glalie roaming the same jagged highlands mock Bagon's g
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Bagon exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Bagon has Rock Head (Uncommon), negating recoil damage from Double-Edge and Headbutt-style moves, and Hidden Ability Sheer Force (Uncommon), which boosts moves with secondary effects by 30% while removing those effects.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Double-Edge** *(Uncommon)* — A reckless 120-power Normal-type charge whose one-third recoil is completely negated by Rock Head.
+- **Dragon Dance** *(Uncommon)* — Boosts Attack and Speed by one stage each in a single turn.

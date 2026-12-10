@@ -35,3 +35,15 @@ Fierce predatory birds like Staraptor and Talonflame fiercely contest Yanmega's 
 - **Immunities (0×):** Ground
 
 As a dual **Bug / Flying**-type Pokémon, Yanmega exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Psychic**, **Bug**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Fighting**, and 0.5× resistance against **Bug**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Fire**, **Electric**, **Ice**, and **Flying** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Yanmega possesses Speed Boost, a Rare snowballing Ability that automatically raises Speed by one stage at the end of every turn, and Tinted Lens, a Rare Ability that doubles the damage of 'not very effective' moves. Its Hidden Ability is Frisk, an Uncommon trait revealing opposing held items on entry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bug Buzz** *(Uncommon)* — Emits a 90-power sound-based Bug-type wave that bypasses Substitute and has a 10% chance to drop Special Defense.
+- **Air Slash** *(Uncommon)* — Cuts with a 75-power blade of air carrying a 30% flinch chance that excels alongside Speed Boost.
+- **Ancient Power** *(Uncommon)* — Unleashes ancient Rock-type energy with a 10% omniboost chance, required for Yanma to evolve into Yanmega.

@@ -38,3 +38,15 @@ Landorus tirelessly hunts down and punishes Tornadus and Thundurus whenever thei
 - **Immunities (0×):** Electric, Ground
 
 As a dual **Ground / Flying**-type Pokémon, Landorus exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Grass**, **Fighting**, **Poison**, **Bug**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ground** and 0.5× resistance against **Fighting**, **Poison**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Water** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Landorus Incarnate carries the Uncommon Sand Force and its elite Uncommon Hidden Ability Sheer Force (boosting Earth Power and Sludge Wave by 30% with no Life Orb recoil). Landorus Therian gains the staple Intimidate, making it one of the most dominant competitive Pokémon in franchise history.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sandsear Storm** *(Unique)* — Landorus's signature 100-power Ground-type spread storm that strikes all foes with a 20% chance to inflict a burn and never misses in rain.
+- **Earth Power** *(Uncommon)* — A 90-power special Ground-type eruption that becomes a devastating, recoil-free nuke under Sheer Force and Life Orb.
+- **Earthquake** *(Uncommon)* — A 100-power physical Ground-type tremor unleashed off Landorus Therian's massive 145 base Attack.

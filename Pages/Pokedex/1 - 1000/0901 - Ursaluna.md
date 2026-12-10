@@ -37,3 +37,15 @@ Ursaluna engages in ferocious turf battles with neighboring heavyweights like Kl
 - **Immunities (0×):** Electric, Ghost
 
 As a dual **Ground / Normal**-type Pokémon, Ursaluna exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and **Ghost** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, and **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Ursaluna has Guts (Uncommon), boosting Attack by 50% when statused, and Bulletproof (Uncommon) to block ball and bomb moves, with Unnerve (Uncommon) as its Hidden Ability. Its Bloodmoon form possesses the Unique Ability Mind's Eye, ignoring evasion boosts and letting Normal- and Fighting-type moves hit Ghost-types.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Headlong Rush** *(Rare)* — Originally Ursaluna's signature 120-power Ground-type physical slam that lowers the user's Defense and Special Defense by one stage.
+- **Facade** *(Uncommon)* — Doubles to 140 base power when Ursaluna is burned by a Flame Orb, stacking with Guts for nuclear Normal-type STAB damage.
+- **Blood Moon** *(Unique)* — Bloodmoon Ursaluna's signature 140-power Normal-type special blast that cannot be used twice in a row and hits Ghost-types via Mind's Eye.

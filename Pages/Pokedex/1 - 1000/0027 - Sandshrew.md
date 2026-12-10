@@ -37,3 +37,14 @@ Even curled into an armored ball, Sandshrew is hunted by sharp-beaked Fearow, Br
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Sandshrew exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sandshrew's standard Ability is Sand Veil, an Uncommon weather trait that raises evasion by 20% and grants immunity to sandstorm chip damage. Its Hidden Ability is Sand Rush, a Rare Ability that doubles Speed during a sandstorm.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rapid Spin** *(Uncommon)* — Spins rapidly for 50 base Normal damage, clearing entry hazards and binding effects from the user's side while raising Speed by one stage.
+- **Crush Claw** *(Rare)* — Slashes the opponent with hardened claws for 75 base Normal damage and a 50% chance to lower Defense.

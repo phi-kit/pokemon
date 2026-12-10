@@ -32,3 +32,14 @@ Larger aquatic hunters like Gyarados, Sharpedo, and Feraligatr fiercely contest 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Wartortle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wartortle features the Uncommon starter Ability Torrent, boosting Water attacks by 50% at low HP. Its Hidden Ability, Rain Dish, is an Uncommon recovery Ability that steadily heals HP during rain.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Skull Bash** *(Uncommon)* — Raises Defense while preparing on turn one, then delivers a heavy 130-power headbutt on turn two.
+- **Wave Crash** *(Uncommon)* — Shrouds itself in water and charges for 120 base physical Water damage, suffering recoil equal to one-third of the damage dealt.

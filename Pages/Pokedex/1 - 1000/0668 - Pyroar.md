@@ -37,3 +37,15 @@ Pyroar hunts swift savanna herbivores such as Gogoat, Sawsbuck, and Girafarig, w
 - **Immunities (0×):** Ghost
 
 As a dual **Fire / Normal**-type Pokémon, Pyroar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ghost** and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Fighting**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pyroar features Rivalry and Unnerve as standard abilities, stopping foes from consuming Berries. Its Hidden Ability is the Rare Moxie, boosting its Attack stat by one stage upon securing a knockout.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Noble Roar** *(Rare)* — Lets out a commanding, sound-based roar that bypasses Substitutes to lower the target's Attack and Special Attack by one stage each.
+- **Hyper Voice** *(Uncommon)* — Emits a horribly echoing Normal-type sound wave that strikes all adjacent foes and pierces through Substitutes.
+- **Overheat** *(Uncommon)* — Fires an intense 130-base-power Fire-type eruption at the cost of sharply reducing Pyroar's Special Attack by two stages.

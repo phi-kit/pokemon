@@ -32,3 +32,15 @@ Relentless aerial predators such as Staraptor and Yanmega track Kricketune by it
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Kricketune exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Kricketune's standard Ability is Swarm, which powers up Bug-type moves by 50% when HP falls to one-third or less. Its Hidden Ability is Technician, an Uncommon offensive Ability that boosts moves with 60 base power or less by 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Perish Song** *(Rare)* — Sings a haunting melody that causes every Pokémon who hears it to faint in three turns unless they switch out.
+- **Fell Stinger** *(Rare)* — A 50-power Bug-type jab boosted by Technician that drastically raises the user's Attack by three stages if it knocks out the target.
+- **Sticky Web** *(Rare)* — Weaves an entry hazard on the opponent's side of the field that lowers the Speed of grounded foes switching in by one stage.

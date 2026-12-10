@@ -36,3 +36,15 @@ Pikachu must constantly watch the skies for Pidgeotto, Fearow, and Murkrow, whic
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Pikachu exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pikachu's standard Ability is Static, an Uncommon contact trait with a 30% chance to paralyze attackers on contact. Its Hidden Ability is Lightning Rod, an Uncommon defensive and offensive trait that redirects Electric-type moves to itself, negating damage while raising Special Attack by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Volt Tackle** *(Unique)* — The Pikachu line's signature high-voltage charge, dealing 120 base Electric damage with one-third recoil and a 10% chance to paralyze.
+- **Zippy Zap** *(Unique)* — A Partner Pikachu exclusive move with +2 priority that deals 80 base Electric damage and always lands a critical hit.
+- **Nuzzle** *(Rare)* — Rubs electrified cheeks against the target for 20 base Electric damage with a 100% guaranteed paralysis effect.

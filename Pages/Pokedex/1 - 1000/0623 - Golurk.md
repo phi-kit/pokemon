@@ -34,3 +34,15 @@ Golurk unleashes devastating kinetic blasts to repel catastrophic intruders like
 - **Immunities (0×):** Normal, Electric, Fighting
 
 As a dual **Ground / Ghost**-type Pokémon, Golurk exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Psychic**, **Rock**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal**, **Electric**, and **Fighting**, heavy 0.25× resistance to **Poison**, and 0.5× resistance against **Bug** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, **Ice**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Golurk retains the Uncommon Iron Fist, Klutz, and the Rare Hidden Ability No Guard. No Guard guarantees 100%-accurate Dynamic Punch and Stone Edge, while Iron Fist powers up its signature punching arsenal.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dynamic Punch** *(Uncommon)* — Golurk's notorious No Guard signature combo, landing 100-power Fighting damage with guaranteed confusion every single time.
+- **Poltergeist** *(Rare)* — Controls the target's held item to deliver a crushing 110-power physical Ghost-type STAB strike.
+- **Phantom Force** *(Uncommon)* — Phases out of sight before smashing through Protect and defensive barriers for 90-power Ghost damage.

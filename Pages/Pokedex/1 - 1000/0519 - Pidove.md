@@ -33,3 +33,14 @@ Because Pidove is easily distracted, it falls frequent prey to stealthy hunters 
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Pidove exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pidove has Big Pecks (preventing Defense drops) and the Uncommon ability Super Luck, which raises its critical-hit ratio by one stage. Its Hidden Ability, Rivalry, increases damage against same-gender opponents at the cost of reduced power against the opposite gender.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Air Cutter** *(Uncommon)* — Launches razor-like blades of wind at all opposing Pokémon with an elevated critical-hit ratio.
+- **Sky Attack** *(Rare)* — A two-turn 140-power Flying-type charge with a high critical-hit ratio and a 30% chance to make the target flinch.

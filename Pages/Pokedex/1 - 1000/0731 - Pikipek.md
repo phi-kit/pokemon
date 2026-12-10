@@ -33,3 +33,14 @@ Pikipek actively hunts burrowing insect Pokémon such as Grubbin and Cutiefly, p
 - **Immunities (0×):** Ground, Ghost
 
 As a dual **Normal / Flying**-type Pokémon, Pikipek exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground** and **Ghost** and 0.5× resistance against **Grass** and **Bug**. On the downside, it must stay cautious against **Electric**, **Ice**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Pikipek can have Keen Eye or the Uncommon Ability Skill Link, along with the Hidden Ability Pickup. Skill Link guarantees that multi-strike moves always hit the maximum five times, making Pikipek's multi-hit arsenal unusually consistent.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Rock Blast** *(Uncommon)* — A Rock-type multi-strike physical attack that hits two to five times, always landing five full hits with Skill Link.
+- **Bullet Seed** *(Uncommon)* — A Grass-type multi-hit physical move that fires seeds rapidly and maximizes its damage output with Skill Link.

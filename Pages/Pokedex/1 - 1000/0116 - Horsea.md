@@ -32,3 +32,14 @@ Horsea is constantly hunted by swift reef predators such as Carvanha, Tentacool,
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Horsea exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Horsea has Swift Swim (Uncommon, doubling Speed in rain) and Sniper (Rare, boosting critical-hit damage from 1.5x to 2.25x). Its Hidden Ability is Damp (Uncommon), preventing Explosion and Self-Destruct.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Octazooka** *(Rare)* — Sprays ink for 65 base special Water damage with a 50% chance to lower the opponent's accuracy.
+- **Dragon Pulse** *(Uncommon)* — Fires a shockwave of draconic energy for 85 base special Dragon damage.

@@ -34,3 +34,15 @@ Wherever Wo-Chien slithers, lush forests wither to dry husks, provoking desperat
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Grass**-type Pokémon, Wo-Chien exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wo-Chien exclusively carries the signature Ability Tablets of Ruin (Unique), which passively lowers the Attack stat of all other Pokémon on the field by 25%. This aura-like debuff dramatically bolsters Wo-Chien's and its allies' physical durability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ruination** *(Rare)* — A signature Dark-type move shared only by the four Treasures of Ruin that summons a ruinous calamity to immediately cut the target's current HP in half.
+- **Leech Seed** *(Uncommon)* — Plants a draining seed that saps one-eighth of the target's HP each turn to sustain Wo-Chien.
+- **Foul Play** *(Uncommon)* — Uses the target's own Attack stat to deal 95-power Dark-type STAB damage.

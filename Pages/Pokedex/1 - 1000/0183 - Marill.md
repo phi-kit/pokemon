@@ -33,3 +33,14 @@ Swirling eddies hide predatory Arbok, Carvanha, and Crawdaunt that snap at Maril
 - **Immunities (0×):** Dragon
 
 As a dual **Water / Fairy**-type Pokémon, Marill exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Poison** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Marill features Thick Fat, halving Fire and Ice damage, and the Rare Ability Huge Power, which outright doubles its Attack stat. Its Uncommon Hidden Ability, Sap Sipper, grants immunity to Grass moves while raising Attack by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Sacrifices half of the user's maximum HP to immediately maximize its Attack stat to +6 stages.
+- **Aqua Jet** *(Uncommon)* — Darts forward in a burst of water to deal +1 priority Water-type damage, lethal when backed by Huge Power.

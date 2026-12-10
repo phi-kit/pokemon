@@ -35,3 +35,15 @@ Insulated earth-burrowers like Excadrill and soaring Garchomp disrupt Magnezone'
 - **Immunities (0×):** Poison
 
 As a dual **Electric / Steel**-type Pokémon, Magnezone exerts strong offensive pressure with its native STAB attacks against **Water**, **Ice**, **Flying**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Flying** and **Steel**, and 0.5× resistance against **Normal**, **Electric**, **Grass**, **Ice**, **Psychic**, **Bug**, **Rock**, **Dragon**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Fire** and **Fighting** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Magnezone has Magnet Pull, a Rare trapping Ability that prevents opposing Steel-type Pokémon from switching out, alongside Sturdy to block OHKOs from full HP. Its Hidden Ability is Analytic, a Rare Ability that boosts move power by 30% whenever Magnezone moves last in the turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Zap Cannon** *(Rare)* — Fires an electromagnetic 120-power Electric-type blast with 50% accuracy that guarantees paralysis whenever it hits.
+- **Tri Attack** *(Uncommon)* — Strikes with a simultaneous three-element beam for 80 Normal-type power and a 20% chance to burn, freeze, or paralyze.
+- **Discharge** *(Uncommon)* — Emits an 80-power electrical surge hitting all adjacent Pokémon with a 30% chance to paralyze.

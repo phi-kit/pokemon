@@ -34,3 +34,14 @@ Salazzle fiercely contests volcanic caves and hunting grounds against Gabite and
 - **Quad Resistances (0.25×):** Grass, Bug, Fairy
 
 As a dual **Poison / Fire**-type Pokémon, Salazzle exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Grass**, **Bug**, and **Fairy** and 0.5× resistance against **Fire**, **Ice**, **Fighting**, **Poison**, and **Steel**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Salazzle features the Rare Ability Corrosion and the Hidden Ability Oblivious. Corrosion lets Salazzle poison Steel- and Poison-type walls that would normally shrug off Toxic, while Oblivious protects it from Taunt and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Toxic** *(Uncommon)* — A status move that inflicts escalating poison damage and can affect Steel- and Poison-type targets thanks to Corrosion.
+- **Fire Lash** *(Rare)* — A Fire-type physical whip attack that deals solid damage and guarantees a one-stage drop to the target's Defense.

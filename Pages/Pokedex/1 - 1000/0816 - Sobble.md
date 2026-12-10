@@ -32,3 +32,14 @@ Voracious aquatic predators like Cramorant and Arrokuda constantly keep Sobble o
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Sobble exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sobble has Torrent as its standard Ability, raising Water-type move power by 50% when its HP drops to a third or below. Its Hidden Ability, Sniper (Uncommon), increases the damage multiplier of critical hits from 1.5x to 2.25x.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tearful Look** *(Rare)* — A Normal-type status move in which Sobble wells up with tears, lowering both the target's Attack and Special Attack by one stage.
+- **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water that deals special damage with a 20% chance to confuse the target.

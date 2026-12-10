@@ -39,3 +39,15 @@ Moltres locks into blistering aerial rivalries with Articuno and Zapdos whenever
 - **Immunities (0×):** Ground
 
 As a dual **Fire / Flying**-type Pokémon, Moltres exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, and **Steel** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Fire**, **Fighting**, **Steel**, and **Fairy**. However, it is severely vulnerable to **Rock** attacks (4×) and must also watch out for **Water** and **Electric** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Moltres features Pressure (Rare, doubling opposing PP consumption) and the Hidden Ability Flame Body (Uncommon, 30% burn chance on contact). Galarian Moltres has the Rare Ability Berserk, raising Special Attack by one stage whenever HP drops below 50%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Fiery Wrath** *(Unique)* — Galarian Moltres's signature 90-power special Dark attack that hits all opposing foes with a 20% chance to flinch.
+- **Sky Attack** *(Rare)* — Charges glowing energy on turn one before diving for 140 base Flying damage with a high critical-hit rate and 30% flinch chance.
+- **Burn Up** *(Rare)* — Blasts for 130 base Fire damage while temporarily removing Moltres's Fire typing, stripping away its 4x Rock weakness.

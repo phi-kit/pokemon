@@ -32,3 +32,14 @@ Fraxure wages fierce, relentless territorial battles against Bisharp and packs o
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Fraxure exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Fraxure retains Rivalry, the Rare Mold Breaker, and the Hidden Ability Unnerve. With a fierce 117 base Attack for a middle-stage Pokémon, Mold Breaker lets it punch straight through Sturdy and Unaware walls.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dual Chop** *(Rare)* — Delivers two 40-power Dragon-type blows in one turn, shattering Substitutes and Disguise.
+- **First Impression** *(Rare)* — A +2 priority 90-power Bug-type ambush usable only on the first turn Fraxure enters battle.

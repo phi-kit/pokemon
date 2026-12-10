@@ -34,3 +34,15 @@ Durant's entire evolutionary arms race is defined by its mortal war against Heat
 - **Immunities (0×):** Poison
 
 As a dual **Bug / Steel**-type Pokémon, Durant exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Rock**, **Dark**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Normal**, **Ice**, **Psychic**, **Bug**, **Dragon**, **Steel**, and **Fairy**. Its primary defensive hazard is a glaring 4× weakness to **Fire** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Durant has Swarm and the Uncommon Hustle (boosting its Attack by 50% while lowering physical accuracy by 20%), plus the Rare Hidden Ability Truant, which forces it to loaf every other turn—uniquely weaponized via Entrainment.
+
+### Signature, Rare & Uncommon Attacks
+
+- **First Impression** *(Rare)* — A +2 priority 90-power Bug-type ambush on turn one that hits for terrifying damage under Hustle.
+- **Entrainment** *(Rare)* — Passes Durant's Hidden Ability Truant onto the opponent, forcing the target to waste every other turn doing nothing.
+- **Guillotine** *(Rare)* — A one-hit knockout pincer clamp capable of felling any bulky wall instantly.

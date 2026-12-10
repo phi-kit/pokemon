@@ -33,3 +33,14 @@ Sharp-eyed nocturnal predators like Mightyena, Sableye, and Honchkrow relentless
 - **Immunities (0×):** Normal, Fighting
 
 As a pure **Ghost**-type Pokémon, Duskull exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting** and 0.5× resistance against **Poison** and **Bug**. On the downside, it must stay cautious against **Ghost** and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Duskull's standard Ability is Levitate (Uncommon), granting Ground immunity. Its Hidden Ability, Frisk (Uncommon), scouts the held items of opposing Pokémon as soon as it enters battle.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Destiny Bond** *(Rare)* — Links its fate to the attacker so that if Duskull is knocked out that turn, the foe faints too.
+- **Night Shade** *(Uncommon)* — Inflicts fixed Ghost-type damage equal to the user's level, bypassing Defense stats.

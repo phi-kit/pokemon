@@ -34,3 +34,14 @@ Because Blacephalon detonates its own head to startle prey and drain their vital
 - **Immunities (0×):** Normal, Fighting
 
 As a dual **Fire / Ghost**-type Pokémon, Blacephalon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Psychic**, **Bug**, **Ghost**, and **Steel** foes. Defensively, it stands out through complete immunity to **Normal** and **Fighting**, heavy 0.25× resistance to **Bug**, and 0.5× resistance against **Fire**, **Grass**, **Ice**, **Poison**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Blacephalon possesses the Rare Ability Beast Boost, raising its already sky-high Special Attack or Speed by one stage whenever it knocks out an opponent.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Mind Blown** *(Unique)* — Blacephalon's signature Fire-type special attack that detonates its own head to deal massive spread damage at the cost of half of its own maximum HP.
+- **Shadow Ball** *(Uncommon)* — A reliable Ghost-type special attack with a 20% chance to lower the opponent's Special Defense.

@@ -38,3 +38,14 @@ Solgaleo's foremost adversary is Necrozma, which relentlessly hunts the sun-devo
 - **Immunities (0×):** Poison
 
 As a dual **Psychic / Steel**-type Pokémon, Solgaleo exerts strong offensive pressure with its native STAB attacks against **Ice**, **Fighting**, **Poison**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison**, heavy 0.25× resistance to **Psychic**, and 0.5× resistance against **Normal**, **Grass**, **Ice**, **Flying**, **Rock**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire**, **Ground**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Solgaleo has the Unique Ability Full Metal Body, exclusive to itself. Full Metal Body prevents other Pokémon's moves and Abilities from lowering Solgaleo's stats, and—unlike Clear Body—cannot be ignored by Mold Breaker or similar effects.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sunsteel Strike** *(Unique)* — Solgaleo's signature Steel-type physical attack that slams the target with the force of a meteor, completely ignoring the target's Ability.
+- **Morning Sun** *(Uncommon)* — A Normal-type recovery move that restores HP based on weather, healing two-thirds of max HP in harsh sunlight.

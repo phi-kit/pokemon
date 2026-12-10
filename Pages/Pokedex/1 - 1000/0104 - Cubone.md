@@ -33,3 +33,14 @@ Cubone is famously hunted by Mandibuzz, Vullaby, and Fearow, which swoop down ov
 - **Immunities (0×):** Electric
 
 As a pure **Ground**-type Pokémon, Cubone exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Poison** and **Rock**. On the downside, it must stay cautious against **Water**, **Grass**, and **Ice** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cubone has Rock Head (Rare, preventing recoil damage) and Lightning Rod (Uncommon, redirecting and negating Electric moves). Its Hidden Ability is Battle Armor, an Uncommon trait that prevents critical hits.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bonemerang** *(Unique)* — The Cubone line's signature move: hurls a bone like a boomerang that hits twice for 50 base Ground damage per hit, breaking Focus Sash and Substitute.
+- **Bone Club** *(Unique)* — Exclusive to Cubone and Marowak; clubs the target with a bone for 65 base Ground damage and a 10% flinch chance.

@@ -32,3 +32,14 @@ Nidorino frequently locks horns in violent territorial bouts with Rhyhorn, Prime
 - **Resistances (0.5×):** Grass, Fighting, Poison, Bug, Fairy
 
 As a pure **Poison**-type Pokémon, Nidorino exerts strong offensive pressure with its native STAB attacks against **Grass** and **Fairy** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, **Poison**, **Bug**, and **Fairy**. On the downside, it must stay cautious against **Ground** and **Psychic** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Nidorino retains Poison Point (Uncommon), Rivalry (Uncommon), and the Rare Hidden Ability Hustle for boosted physical power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Drill** *(Rare)* — Charges with a drill-like horn to score an instant knockout on targets if it hits.
+- **Poison Jab** *(Uncommon)* — Stabs the foe with a toxic horn for 80 base Poison damage with a 30% chance to inflict poison.

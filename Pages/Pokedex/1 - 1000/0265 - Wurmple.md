@@ -32,3 +32,14 @@ Swellow and Taillow are Wurmple's most relentless natural predators, swooping th
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Wurmple exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wurmple's standard Ability is Shield Dust (Uncommon), which completely blocks the secondary effects of incoming damaging attacks such as flinches, burns, or stat drops. Its Hidden Ability is Run Away, guaranteeing escape from wild encounters.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Poison Sting** *(Uncommon)* — Stabs the foe with venomous rear spikes, carrying a 30% chance to inflict poison.
+- **Bug Bite** *(Uncommon)* — Bites the target for Bug-type damage and immediately consumes and gains the effect of any Berry the target is holding.

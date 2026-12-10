@@ -35,3 +35,15 @@ Noivern clashes bitterly with Weavile across frigid mountain crags, as the icy p
 - **Immunities (0×):** Ground
 
 As a dual **Flying / Dragon**-type Pokémon, Noivern exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Bug**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Fire**, **Water**, **Fighting**, and **Bug**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Rock**, **Dragon**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Noivern retains Frisk and the Uncommon Infiltrator as standard abilities, letting its attacks pierce straight through screens and Substitutes. Its Hidden Ability is the Rare Telepathy, shielding it from allied area-of-effect attacks in multi-Pokémon battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Boomburst** *(Rare)* — Unleashes an ear-shattering 140-base-power Normal-type sound wave that strikes every adjacent Pokémon and ignores Substitutes.
+- **Draco Meteor** *(Rare)* — Calls down draconic meteors for 130-base-power Dragon-type STAB damage while sharply lowering Noivern's Special Attack by two stages.
+- **Hurricane** *(Uncommon)* — Engulfs the foe in a 110-base-power Flying-type gale that carries a 30% chance of causing confusion and never misses in rain.

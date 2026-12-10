@@ -32,3 +32,15 @@ Because Goomy is small and slow, woodland birds like Talonflame, Pidgeotto, and 
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Goomy exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Goomy has the Uncommon Sap Sipper (absorbing Grass moves for an Attack boost) and Hydration (curing status conditions in rain) as standard abilities. Its Hidden Ability is the Rare Gooey—exclusive to the Goomy evolutionary line—which lowers the Speed of any opponent that makes physical contact by one stage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Washes over opposing Pokémon with a 90-base-power Water-type wave that carries a 30% chance to lower their accuracy.
+- **Acid Armor** *(Uncommon)* — Liquefies its gelatinous body to sharply increase its Defense stat by two stages.
+- **Dragon Pulse** *(Uncommon)* — Generates a shock wave of pure draconic energy for consistent 85-base-power special Dragon-type STAB damage.

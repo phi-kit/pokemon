@@ -38,3 +38,15 @@ Armored insectoid predators like Scizor, Pinsir, and Heracross fiercely contest 
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Grass**-type Pokémon, Zarude exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, **Psychic**, **Rock**, and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Water**, **Electric**, **Grass**, **Ground**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Bug** attacks (4×) and must also watch out for **Fire**, **Ice**, **Fighting**, **Poison**, **Flying**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Zarude has Leaf Guard as its sole Ability, preventing it from being afflicted with major status conditions (or using Rest) while harsh sunlight is active.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Jungle Healing** *(Unique)* — Zarude's signature Grass-type status move that restores 25% of maximum HP and cures all status conditions for both Zarude and its allies.
+- **Power Whip** *(Uncommon)* — A 120-power Grass-type physical vine lash delivering high STAB damage.
+- **Darkest Lariat** *(Rare)* — An 85-power Dark-type physical spin that ignores the target's Defense and evasion stat boosts.

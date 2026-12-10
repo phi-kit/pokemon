@@ -33,3 +33,14 @@ Turtonator disguises itself as a boulder to blast unwary predators and scavenger
 - **Quad Resistances (0.25×):** Fire, Grass
 
 As a dual **Fire / Dragon**-type Pokémon, Turtonator exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, **Dragon**, and **Steel** foes. Defensively, it stands out through heavy 0.25× resistance to **Fire** and **Grass** and 0.5× resistance against **Electric**, **Bug**, and **Steel**. On the downside, it must stay cautious against **Ground**, **Rock**, and **Dragon** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Turtonator has the Uncommon Ability Shell Armor, protecting it from critical hits. This ensures its high Defense cannot be bypassed while setting up traps or Shell Smash.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Trap** *(Unique)* — Turtonator's signature Fire-type special move that primes its explosive shell at the start of the turn and detonates for massive spread damage if hit by a physical attack.
+- **Dragon Pulse** *(Uncommon)* — A Dragon-type special shockwave unleashed from the user's mouth.

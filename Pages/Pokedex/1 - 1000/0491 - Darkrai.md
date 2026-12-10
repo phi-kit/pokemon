@@ -33,3 +33,15 @@ Cresselia is Darkrai's eternal nemesis, countering its defensive nightmares with
 - **Immunities (0×):** Psychic
 
 As a pure **Dark**-type Pokémon, Darkrai exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ghost** and **Dark**. On the downside, it must stay cautious against **Fighting**, **Bug**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Darkrai's sole Ability is Bad Dreams, a Unique signature Ability that torments every sleeping opposing Pokémon on the field by draining 1/8 of their maximum HP at the end of each turn. It has no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Dark Void** *(Unique)* — Darkrai's signature move; drags all opposing Pokémon into a world of total darkness to put them to sleep (and cannot be executed by any other Pokémon).
+- **Dark Pulse** *(Uncommon)* — Radiates a horrible 80-power aura of dark thoughts with a 20% chance to make the target flinch.
+- **Dream Eater** *(Uncommon)* — Devours the dreams of a sleeping opponent for 100 Psychic-type power, healing Darkrai for half the damage dealt.

@@ -34,3 +34,15 @@ Skarmory and Corviknight are fierce aerial rivals, clashing in ringing, metallic
 - **Immunities (0×):** Poison, Ground
 
 As a dual **Steel / Flying**-type Pokémon, Skarmory exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Fighting**, **Bug**, **Rock**, and **Fairy** foes. Defensively, it stands out through complete immunity to **Poison** and **Ground**, heavy 0.25× resistance to **Grass** and **Bug**, and 0.5× resistance against **Normal**, **Flying**, **Psychic**, **Dragon**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Fire** and **Electric** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Skarmory carries Keen Eye and Sturdy, guaranteeing survival from full HP against fatal strikes. Its Uncommon Hidden Ability, Weak Armor, lowers Defense by one stage and sharply boosts Speed by two stages when hit by physical attacks.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Steel Wing** *(Uncommon)* — Strikes with razor-sharp metallic wings, carrying a 10% chance to boost Skarmory's already colossal Defense.
+- **Spikes** *(Uncommon)* — Scatters steel caltrops on the opponent's field to shred grounded switch-ins.
+- **Body Press** *(Uncommon)* — Uses Skarmory's 140 base Defense instead of Attack to slam foes with heavy Fighting-type damage.

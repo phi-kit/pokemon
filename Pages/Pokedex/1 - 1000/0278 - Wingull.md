@@ -34,3 +34,14 @@ Aggressive Carvanha and Sharpedo leap from the surf to snap at low-skimming Wing
 - **Immunities (0×):** Ground
 
 As a dual **Water / Flying**-type Pokémon, Wingull exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground** and 0.5× resistance against **Fire**, **Water**, **Fighting**, **Bug**, and **Steel**. However, it is severely vulnerable to **Electric** attacks (4×) and must also watch out for **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wingull has Keen Eye to prevent accuracy drops and Hydration (Uncommon), which cures all status conditions at the end of every turn in rain. Its Hidden Ability, Rain Dish (Uncommon), gradually restores its HP during rainstorms.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water at the target that carries a 20% chance to inflict confusion.
+- **Air Slash** *(Uncommon)* — Slices the opponent with a blade of compressed air for Flying-type special damage with a 30% flinch chance.

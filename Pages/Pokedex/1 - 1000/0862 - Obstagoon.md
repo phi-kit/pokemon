@@ -34,3 +34,15 @@ Obstagoon clashes constantly with rival noise-makers like Toxtricity and silence
 - **Immunities (0×):** Psychic, Ghost
 
 As a dual **Dark / Normal**-type Pokémon, Obstagoon exerts strong offensive pressure with its native STAB attacks against **Psychic** and **Ghost** foes. Defensively, it stands out through complete immunity to **Psychic** and **Ghost** and 0.5× resistance against **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Bug** and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Obstagoon features Reckless (Uncommon), boosting recoil moves by 20%, and Guts (Uncommon), which raises Attack by 50% when afflicted with a status condition while ignoring burn's Attack penalty. Its Hidden Ability, Defiant (Uncommon), sharply boosts Attack by two stages whenever a foe lowers any of its stats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Obstruct** *(Unique)* — Obstagoon's signature Dark-type protective move that blocks incoming attacks and harshly lowers the Defense of any foe making contact by two stages.
+- **Facade** *(Uncommon)* — A Normal-type physical attack whose base power doubles to 140 when Obstagoon is burned, poisoned, or paralyzed—combining explosively with Guts.
+- **Knock Off** *(Uncommon)* — A Dark-type strike that removes the target's held item and gains a 50% power boost when doing so.

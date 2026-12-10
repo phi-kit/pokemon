@@ -32,3 +32,15 @@ Apex predators of the highlands and savannas, including Pyroar, Weavile, and Bea
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Gogoat exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Gogoat features the Uncommon Sap Sipper as its standard ability, absorbing Grass-type attacks to raise its Attack by one stage. Its Hidden Ability is the Rare Grass Pelt—unique to the Skiddo evolutionary line—which increases Gogoat's Defense by 50% whenever Grassy Terrain is active.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Horn Leech** *(Rare)* — Strikes with its sturdy horns for 75-base-power Grass-type damage and heals Gogoat for 50% of the damage inflicted.
+- **Milk Drink** *(Rare)* — Recovers 50% of Gogoat's maximum HP, sustaining its bulky build through prolonged battles.
+- **Leaf Blade** *(Uncommon)* — Slices the opponent with a razor-sharp Grass-type blow that carries an elevated chance to land a critical hit.

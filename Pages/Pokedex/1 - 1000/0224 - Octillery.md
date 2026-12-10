@@ -32,3 +32,15 @@ Octillery fiercely contests deep kelp caves with Grapploct, Malamar, and Huntail
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Octillery exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Octillery possesses Suction Cups, preventing forced switches, and the Rare Ability Sniper for devastating 2.25x critical hits. Its Rare Hidden Ability, Moody, wildly fluctuates its stats every turn, famously banned in many competitive formats.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Octazooka** *(Rare)* — Octillery's longtime signature attack blasts thick ink into the foe's face with a 50% chance to lower accuracy.
+- **Soak** *(Rare)* — Drenches the target in water, altering its type to pure Water.
+- **Water Spout** *(Rare)* — Fires a massive 150-power pressurized water torrent when at full health.

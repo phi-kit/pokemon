@@ -32,3 +32,15 @@ Heavy demolition-minded rivals like Conkeldurr, Machamp, and Copperajah occasion
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Stonjourner exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Stonjourner has only one Ability, Power Spot (Unique). While Stonjourner is on the battlefield in Double Battles, all attacks used by its adjacent allies receive a 30% power boost simply from standing next to it.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heat Crash** *(Rare)* — Uses Stonjourner's towering 520 kg weight to deal up to 120-power Fire-type physical coverage against lighter foes.
+- **Wide Guard** *(Rare)* — Shields Stonjourner and its allies from spread attacks like Earthquake and Heat Wave for the turn.
+- **Stone Edge** *(Uncommon)* — A 100-power Rock-type physical strike with a heightened critical-hit ratio.

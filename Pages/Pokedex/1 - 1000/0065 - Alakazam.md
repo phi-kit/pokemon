@@ -36,3 +36,15 @@ Alakazam's greatest natural adversaries are spectral and shadowy predators like 
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Alakazam exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Alakazam possesses Synchronize (Uncommon), Inner Focus (Uncommon), and the Rare Hidden Ability Magic Guard, letting it wield Life Orb with zero recoil. Mega Alakazam gains Trace, an Uncommon Ability that copies an opposing Pokémon's Ability upon switching in.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Kinesis** *(Unique)* — The Abra line's exclusive spoon-bending move that lowers the opponent's accuracy by one stage.
+- **Expanding Force** *(Rare)* — Deals 80 base Psychic damage normally, but rises to 120 power and hits all opposing Pokémon when Psychic Terrain is active.
+- **Psychic** *(Uncommon)* — Assails the foe with 90 base special Psychic power and a 10% chance to lower Special Defense.

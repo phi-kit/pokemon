@@ -32,3 +32,15 @@ Destructive mountain titans like Tyranitar, Aggron, and Metagross occasionally t
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Regirock exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Regirock has Clear Body (Uncommon), preventing any opponent from lowering its massive 200 base Defense or other stats. Its Hidden Ability, Sturdy, guarantees it survives any single hit from full HP.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Body Press** *(Uncommon)* — Uses Regirock's colossal 200 base Defense stat instead of Attack to calculate Fighting-type damage.
+- **Zap Cannon** *(Rare)* — Fires an inaccurate but high-power Electric-type blast that guarantees paralysis when it hits.
+- **Superpower** *(Uncommon)* — Unleashes a 120-power Fighting-type blow at the cost of lowering Attack and Defense.

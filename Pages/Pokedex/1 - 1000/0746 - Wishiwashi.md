@@ -36,3 +36,14 @@ Solitary Wishiwashi are relentlessly hunted by Wingull, Pelipper, and Carvanha, 
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Wishiwashi exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Wishiwashi possesses the Unique Ability Schooling, exclusive to itself. Starting at level 20, Wishiwashi transforms into its massive School Form whenever its HP is at or above 25%, dramatically boosting its stats until its HP drops below that threshold.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Tearful Look** *(Rare)* — A Normal-type status move where Wishiwashi looks teary-eyed to lower both the target's Attack and Special Attack by one stage.
+- **Hydro Pump** *(Uncommon)* — A high-power Water-type special blast that deals tremendous damage from School Form Wishiwashi.

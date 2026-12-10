@@ -32,3 +32,14 @@ Charmeleon frequently locks into vicious territorial disputes with Gabite, Rhydo
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Charmeleon exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Charmeleon carries the Uncommon Fire-starter Ability Blaze, empowering Fire moves by 50% in a pinch. Its Hidden Ability, Solar Power, is a Rare offensive trait that increases Special Attack by 50% in sunlight while draining HP each turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Inferno** *(Rare)* — Blasts the foe with searing flames for 100 base power, trading low accuracy for a guaranteed burn upon landing.
+- **Flare Blitz** *(Uncommon)* — Slams into the opponent wrapped in roaring fire for 120 base power, inflicting one-third recoil damage and a 10% burn chance.

@@ -33,3 +33,14 @@ Prowling polar predators like Beartic, Sneasel, and Sharpedo stalk the edges of 
 - **Quad Resistances (0.25×):** Ice
 
 As a dual **Ice / Water**-type Pokémon, Spheal exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Spheal has Thick Fat (Uncommon), halving Fire and Ice damage, or Ice Body (Uncommon) for passive healing in hail/snow. Its Hidden Ability is Oblivious, blocking Taunt, infatuation, and Intimidate.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Ice Ball** *(Uncommon)* — Originally introduced with the Spheal line, it rolls an icy sphere for five turns, doubling in power with each consecutive hit.
+- **Aurora Beam** *(Uncommon)* — Fires a rainbow-colored freezing beam with a 10% chance to lower Attack.

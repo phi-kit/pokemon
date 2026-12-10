@@ -32,3 +32,14 @@ Steenee actively fends off persistent avian predators like Toucannon and Trumbea
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Steenee exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Steenee maintains Leaf Guard, Oblivious, and the Uncommon Hidden Ability Sweet Veil, offering reliable sleep immunity in team battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stomp** *(Uncommon)* — A Normal-type kicking attack with a 30% flinch chance that is required for Steenee to evolve into Tsareena.
+- **Teeter Dance** *(Rare)* — A disorienting Normal-type dance that inflicts confusion on every other Pokémon on the field.

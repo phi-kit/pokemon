@@ -32,3 +32,14 @@ When separated from Mantine's protection, Remoraid is swiftly targeted by Pelipp
 - **Resistances (0.5×):** Fire, Water, Ice, Steel
 
 As a pure **Water**-type Pokémon, Remoraid exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, and **Steel**. On the downside, it must stay cautious against **Electric** and **Grass** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Remoraid has Hustle and the Rare Ability Sniper, which increases critical-hit damage from 1.5x to 2.25x. Its Rare Hidden Ability, Moody, randomly raises one stat by two stages and lowers another by one at the end of every turn.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Water Spout** *(Rare)* — Unleashes a torrential blast of water hitting both foes, reaching 150 base power when at full HP.
+- **Lock-On** *(Uncommon)* — Takes dead aim at the target so that the user's next attack is guaranteed not to miss.

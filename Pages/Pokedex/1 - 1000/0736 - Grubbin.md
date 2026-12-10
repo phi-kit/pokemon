@@ -32,3 +32,14 @@ Grubbin is a prime target for sharp-beaked avian hunters like Pikipek, Trumbeak,
 - **Resistances (0.5×):** Grass, Fighting, Ground
 
 As a pure **Bug**-type Pokémon, Grubbin exerts strong offensive pressure with its native STAB attacks against **Grass**, **Psychic**, and **Dark** foes. Defensively, it stands out through 0.5× resistance against **Grass**, **Fighting**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Flying**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grubbin has only the standard Bug-type Ability Swarm, which increases the power of its Bug-type moves by 50% when its HP falls to one-third or less.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Vice Grip** *(Uncommon)* — A Normal-type physical attack in which Grubbin clamps down on the target with its oversized mandibles.
+- **X-Scissor** *(Uncommon)* — A slashing Bug-type physical attack delivered by crossing its mandibles like scythes.

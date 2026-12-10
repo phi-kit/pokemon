@@ -33,3 +33,15 @@ Iron Bundle blasts freezing jets at aggressive ancient anomalies like Scream Tai
 - **Quad Resistances (0.25×):** Ice
 
 As a dual **Ice / Water**-type Pokémon, Iron Bundle exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Iron Bundle carries Quark Drive (Rare, shared among Future Paradox Pokémon) as its sole Ability. With Electric Terrain or Booster Energy, its blazing 136 base Speed surges by 50%, letting it outpace almost the entire metagame.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Freeze-Dry** *(Rare)* — Rapidly cools the target for 70-power Ice-type STAB damage that is uniquely super-effective against Water-type Pokémon.
+- **Hydro Pump** *(Uncommon)* — Blasts the target with a huge volume of water for 110-power special Water-type STAB damage.
+- **Flip Turn** *(Uncommon)* — Deals Water-type damage and pivots out immediately to maintain momentum.

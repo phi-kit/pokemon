@@ -32,3 +32,14 @@ Jolteon's bristling electrical needles are shrugged off by heavily armored earth
 - **Resistances (0.5×):** Electric, Flying, Steel
 
 As a pure **Electric**-type Pokémon, Jolteon exerts strong offensive pressure with its native STAB attacks against **Water** and **Flying** foes. Defensively, it stands out through 0.5× resistance against **Electric**, **Flying**, and **Steel**. On the downside, it must stay cautious against **Ground** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Jolteon's standard Ability is Volt Absorb (Uncommon, healing 25% HP when struck by Electric moves). Its Hidden Ability is Quick Feet, a Rare trait that boosts Speed by 50% when afflicted with a status condition and ignores paralysis's Speed drop.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Pin Missile** *(Uncommon)* — Jolteon's classic spiky-fur barrage, firing two to five 25-power Bug needles in a single turn.
+- **Volt Switch** *(Uncommon)* — Fires a 70-power Electric bolt at blistering Speed and immediately pivots to a teammate.

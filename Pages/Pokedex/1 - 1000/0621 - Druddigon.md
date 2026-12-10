@@ -32,3 +32,15 @@ Druddigon clashes savagely with Excadrill, Haxorus, and Archeops over sunlit cav
 - **Resistances (0.5×):** Fire, Water, Electric, Grass
 
 As a pure **Dragon**-type Pokémon, Druddigon exerts strong offensive pressure with its native STAB attacks against **Dragon** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Electric**, and **Grass**. On the downside, it must stay cautious against **Ice**, **Dragon**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Druddigon boasts an impressive trio of abilities: the Uncommon Rough Skin (dealing 1/8 max HP contact recoil), the Uncommon Sheer Force (boosting moves with secondary effects by 30% while negating Life Orb recoil), and the Rare Hidden Ability Mold Breaker.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Glare** *(Rare)* — Paralyzes the opponent with an intimidating stare—notably able to paralyze Ground-types immune to Thunder Wave.
+- **Sucker Punch** *(Uncommon)* — A priority Dark-type ambush that compensates for Druddigon's low Speed.
+- **Outrage** *(Uncommon)* — A 120-power Dragon-type rampage driven by Druddigon's 120 base Attack.

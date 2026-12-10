@@ -38,3 +38,15 @@ Sneasel is infamous for scaling trees under cover of darkness to raid the nests 
 - **Immunities (0×):** Psychic
 
 As a dual **Dark / Ice**-type Pokémon, Sneasel exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ground**, **Flying**, **Psychic**, **Ghost**, and **Dragon** foes. Defensively, it stands out through complete immunity to **Psychic** and 0.5× resistance against **Ice**, **Ghost**, and **Dark**. However, it is severely vulnerable to **Fighting** attacks (4×) and must also watch out for **Fire**, **Bug**, **Rock**, **Steel**, and **Fairy** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Sneasel has Inner Focus and Keen Eye as standard Abilities. Its Rare Hidden Ability, Pickpocket, steals the attacker's held item whenever Sneasel is struck by a contact move while holding no item.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Beat Up** *(Rare)* — Calls upon every healthy member of the user's party to pile on the target in a multi-hit Dark-type barrage.
+- **Triple Axel** *(Rare)* — Delivers up to three consecutive Ice-type kicks that escalate in power from 20 to 40 to 60 on each hit.
+- **Ice Shard** *(Uncommon)* — Hurls flash-frozen ice chunks that always strike first with +1 priority.

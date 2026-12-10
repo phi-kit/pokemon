@@ -32,3 +32,14 @@ Swellow and Scyther fiercely contest the mid-canopy hunting lanes, clashing with
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Grovyle exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Grovyle retains Overgrow to amplify its Grass-type attacks in a pinch. Its Hidden Ability, Unburden (Uncommon), doubles its already high Speed the moment a held item such as a Berry or Gem is used up.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Blade** *(Uncommon)* — Originally a signature move of the Treecko line, this physical Grass-type slash cuts the target with razor leaves and boasts a heightened critical-hit ratio.
+- **X-Scissor** *(Uncommon)* — Slashes the opponent in an X-shaped strike with its arm blades, delivering reliable Bug-type physical coverage.

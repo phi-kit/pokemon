@@ -36,3 +36,14 @@ Lycanroc engages in fierce territorial duels with rival apex hunters like Krooko
 - **Resistances (0.5×):** Normal, Fire, Poison, Flying
 
 As a pure **Rock**-type Pokémon, Lycanroc exerts strong offensive pressure with its native STAB attacks against **Fire**, **Ice**, **Flying**, and **Bug** foes. Defensively, it stands out through 0.5× resistance against **Normal**, **Fire**, **Poison**, and **Flying**. On the downside, it must stay cautious against **Water**, **Grass**, **Fighting**, **Ground**, and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lycanroc's Abilities vary by form: Midday Form has Keen Eye, Sand Rush, and Steadfast; Midnight Form has Keen Eye, Vital Spirit, and the Uncommon Hidden Ability No Guard; and Dusk Form exclusively has the Rare Ability Tough Claws, boosting contact moves by 30%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Accelerock** *(Unique)* — Midday and Dusk Lycanroc's signature Rock-type physical attack that always strikes first with +1 priority.
+- **Counter** *(Uncommon)* — A Fighting-type retaliating move learned upon evolving into Midnight Form that returns double the physical damage taken that turn.

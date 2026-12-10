@@ -32,3 +32,15 @@ Musharna is deeply unsettled by sinister psychic and spectral entities such as H
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Musharna exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Musharna shares Munna's Rare Forewarn, Synchronize, and the Uncommon Hidden Ability Telepathy. With its high HP and defensive bulk, Telepathy makes Musharna an ideal Trick Room setter alongside Earthquake- or Surf-using partners.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Stored Power** *(Uncommon)* — Channels accumulated Calm Mind or Cosmic Power boosts into a Psychic-type blast that scales dramatically in power.
+- **Dream Eater** *(Uncommon)* — Feeds on a sleeping target's dreams for heavy Psychic damage while healing Musharna for half of the damage inflicted.
+- **Moonlight** *(Uncommon)* — Restores Musharna's HP using lunar energy, healing half its max HP in normal weather and two-thirds in harsh sunlight.

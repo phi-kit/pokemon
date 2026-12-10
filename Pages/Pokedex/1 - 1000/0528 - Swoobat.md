@@ -34,3 +34,14 @@ Swoobat's acoustic courtship displays are rudely shattered by aggressive subterr
 - **Immunities (0×):** Ground
 
 As a dual **Psychic / Flying**-type Pokémon, Swoobat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass** and **Psychic**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swoobat retains the Rare abilities Unaware and Simple (as its Hidden Ability) alongside Klutz. A single Calm Mind under Simple raises both Special Attack and Special Defense by two stages, instantly fueling sweeping momentum.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heart Stamp** *(Rare)* — A signature Psychic-type physical strike featuring Swoobat's heart-shaped nose imprint and a 30% flinch rate.
+- **Stored Power** *(Uncommon)* — Transforms Simple-doubled Calm Mind or Nasty Plot boosts into a devastating Psychic-type finisher.

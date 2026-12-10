@@ -37,3 +37,15 @@ Apex riverine and forest titans like Sceptile and Feraligatr challenge Swampert 
 - **Immunities (0×):** Electric
 
 As a dual **Water / Ground**-type Pokémon, Swampert exerts strong offensive pressure with its native STAB attacks against **Fire**, **Electric**, **Poison**, **Ground**, **Rock**, and **Steel** foes. Defensively, it stands out through complete immunity to **Electric** and 0.5× resistance against **Fire**, **Poison**, **Rock**, and **Steel**. Its primary defensive hazard is a glaring 4× weakness to **Grass** attacks, which can overwhelm it rapidly if left unchecked.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Swampert uses Torrent normally and Damp (Uncommon) as its Hidden Ability to neutralize Explosion and Self-Destruct. Upon Mega Evolving, it gains Swift Swim (Uncommon), doubling its Speed in rain and turning its massive Attack stat into a relentless storm-fueled threat.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Muddy Water** *(Uncommon)* — Originally introduced as the signature Water-type attack of Swampert's line, it strikes all foes and has a 30% chance to drop accuracy.
+- **Hydro Cannon** *(Rare)* — An ultimate Water-type starter move that blasts the opponent with a colossal torrent of water, leaving the user unable to act on the next turn.
+- **Hammer Arm** *(Uncommon)* — Swings a heavy, muscular fist for high Fighting-type physical damage while lowering the user's own Speed by one stage.

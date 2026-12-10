@@ -33,3 +33,15 @@ Apex tundra and marine predators like Beartic, Abomasnow, and Gyarados clash vio
 - **Quad Resistances (0.25×):** Ice
 
 As a dual **Ice / Water**-type Pokémon, Walrein exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Walrein utilizes Thick Fat (Uncommon) to resist Fire and Ice moves or Ice Body (Uncommon) to stall endlessly in hail/snow, with Oblivious as its Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Sheer Cold** *(Rare)* — An absolute-zero one-hit KO Ice-type move that bypasses bulk when it connects.
+- **Ice Ball** *(Uncommon)* — Rolls into the target for up to five consecutive turns, escalating in damage each round.
+- **Blizzard** *(Uncommon)* — Summons a howling Ice-type storm that hits all opposing foes and never misses in hail or snow.

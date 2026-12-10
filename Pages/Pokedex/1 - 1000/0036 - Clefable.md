@@ -33,3 +33,15 @@ Clefable avoids aggressive mountain raiders such as Gengar, Honchkrow, and Weavi
 - **Immunities (0×):** Dragon
 
 As a pure **Fairy**-type Pokémon, Clefable exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Clefable possesses Cute Charm (Uncommon) and the Rare Magic Guard, granting total immunity to indirect damage like hazards, status chip, and Life Orb recoil. Its Hidden Ability is Unaware, a Rare defensive Ability that completely ignores the opponent's stat boosts when taking or dealing damage.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Metronome** *(Rare)* — Waggles a finger to summon a completely random attack from across the Pokémon movepool.
+- **Cosmic Power** *(Rare)* — Absorbs mystical power from space to raise both Defense and Special Defense by one stage each.
+- **Moonlight** *(Uncommon)* — Restores HP using lunar light, healing 50% normally, two-thirds in harsh sunlight, and 25% in other weather.

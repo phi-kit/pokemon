@@ -34,3 +34,14 @@ Woobat is frequently ensnared by the electrified silk webs of Joltik and Galvant
 - **Immunities (0×):** Ground
 
 As a dual **Psychic / Flying**-type Pokémon, Woobat exerts strong offensive pressure with its native STAB attacks against **Grass**, **Fighting**, **Poison**, and **Bug** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Fighting**, and 0.5× resistance against **Grass** and **Psychic**. On the downside, it must stay cautious against **Electric**, **Ice**, **Rock**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Woobat has the Rare ability Unaware (ignoring the opponent's stat changes) and Klutz, plus the Rare Hidden Ability Simple. Simple doubles the effect of every stat stage change applied to Woobat, enabling explosive setup turns.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Heart Stamp** *(Rare)* — Originally introduced as the signature attack of Woobat's line, striking with a Psychic-type blow that has a 30% chance to cause flinching.
+- **Stored Power** *(Uncommon)* — Scales rapidly in Psychic-type power with every stat boost, amplified twice as fast when combined with Simple.

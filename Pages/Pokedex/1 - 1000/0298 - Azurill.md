@@ -33,3 +33,14 @@ Sly Poochyena and Zigzagoon stalk the sandy shallows hoping to grab Azurill's bu
 - **Immunities (0×):** Ghost, Dragon
 
 As a dual **Normal / Fairy**-type Pokémon, Azurill exerts strong offensive pressure with its native STAB attacks against **Fighting**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Ghost** and **Dragon** and 0.5× resistance against **Bug** and **Dark**. On the downside, it must stay cautious against **Poison** and **Steel** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Azurill has Thick Fat (Uncommon) to halve Fire and Ice damage, or Huge Power (Rare), an extraordinary Ability that doubles its physical Attack stat. Its Hidden Ability, Sap Sipper (Uncommon), grants Grass-type immunity and boosts Attack when hit by a Grass move.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Bounce** *(Uncommon)* — Springs high into the air on turn one and crashes down on turn two for Flying-type damage with a 30% paralysis chance.
+- **Splash** *(Uncommon)* — Hops and flops around harmlessly with no effect, showcasing its playful baby-stage nature.

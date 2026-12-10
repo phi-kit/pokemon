@@ -31,3 +31,15 @@ Packs of Houndour, Mightyena, and Lycanroc frequently prowl pasture borders hopi
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Miltank relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Miltank carries Thick Fat, halving Fire and Ice damage, and the Rare Ability Scrappy, which allows its Normal- and Fighting-type moves to strike Ghost-type Pokémon and blocks Intimidate. Its Uncommon Hidden Ability is Sap Sipper.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Milk Drink** *(Rare)* — Miltank's signature restorative move drinks its own nutritious milk to heal 50% of its max HP (and can also share HP with allies outside battle).
+- **Heal Bell** *(Uncommon)* — Rings a soothing chime to cure every status condition across the user's party.
+- **Rollout** *(Uncommon)* — Rolls into the target for up to five consecutive turns, doubling in power with each successive hit—made notorious by Whitney's Miltank.

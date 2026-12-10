@@ -33,3 +33,15 @@ Cloyster faces relentless pressure from crushing oceanic rivals like Kingler, Po
 - **Quad Resistances (0.25×):** Ice
 
 As a dual **Water / Ice**-type Pokémon, Cloyster exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ground**, **Flying**, **Rock**, and **Dragon** foes. Defensively, it stands out through heavy 0.25× resistance to **Ice** and 0.5× resistance against **Water**. On the downside, it must stay cautious against **Electric**, **Grass**, **Fighting**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cloyster features Shell Armor (Uncommon) and the Rare Skill Link, which forces multi-hit moves to strike all five times for 125+ effective base power. Its Hidden Ability is Overcoat (Uncommon), granting immunity to powder moves like Spore.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Shell Smash** *(Rare)* — Doubles Cloyster's offenses and Speed in a single turn at the expense of one stage of Defense and Special Defense.
+- **Icicle Spear** *(Uncommon)* — Launches sharp icicles for 25 base Ice damage per hit; Skill Link guarantees all 5 hits (125 total power) and breaks Focus Sash and Substitute.
+- **Clamp** *(Unique)* — Cloyster's classic Gen 1 signature binding move that squeezes the opponent in its shell for four to five turns.

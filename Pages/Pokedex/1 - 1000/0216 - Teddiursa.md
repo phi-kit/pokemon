@@ -31,3 +31,14 @@ Teddiursa's obsession with honey brings it into constant, stinging conflict with
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Teddiursa relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Teddiursa possesses Pickup and the Uncommon Ability Quick Feet, granting a 50% Speed boost when statused. Its Rare Hidden Ability, Honey Gather, grants a chance to find Honey after winning battles.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Sacrifices half its HP to maximize its Attack stat to +6 stages immediately.
+- **Sweet Scent** *(Uncommon)* — Releases a sugary aroma that harshly lowers the evasiveness of opposing Pokémon.

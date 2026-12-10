@@ -36,3 +36,15 @@ Keldeo boldly tests its resolute horn against the terrifying might of Kyurem, st
 - **Resistances (0.5×):** Fire, Water, Ice, Bug, Rock, Dark, Steel
 
 As a dual **Water / Fighting**-type Pokémon, Keldeo exerts strong offensive pressure with its native STAB attacks against **Normal**, **Fire**, **Ice**, **Ground**, **Rock**, **Dark**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Water**, **Ice**, **Bug**, **Rock**, **Dark**, and **Steel**. On the downside, it must stay cautious against **Electric**, **Grass**, **Flying**, **Psychic**, and **Fairy** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Keldeo possesses the Rare ability Justified, shared with its mentors the Swords of Justice, raising its Attack by one stage whenever it is struck by a Dark-type move. Its Resolute Form awakens when it masters its signature move Secret Sword.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Secret Sword** *(Unique)* — Keldeo's signature 85-power special Fighting-type blade strike that uniquely calculates damage against the target's physical Defense stat.
+- **Sacred Sword** *(Rare)* — The shared 90-power Fighting-type slash of the Swords of Justice that ignores all Defense and evasion boosts on the target.
+- **Hydro Pump** *(Uncommon)* — Fires a 110-power Water-type torrent off Keldeo's strong 129 base Special Attack.

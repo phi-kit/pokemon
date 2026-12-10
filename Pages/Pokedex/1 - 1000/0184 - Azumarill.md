@@ -33,3 +33,15 @@ In deep lakes and broad rivers, Azumarill clashes fiercely with Feraligatr, Shar
 - **Immunities (0×):** Dragon
 
 As a dual **Water / Fairy**-type Pokémon, Azumarill exerts strong offensive pressure with its native STAB attacks against **Fire**, **Fighting**, **Ground**, **Rock**, **Dragon**, and **Dark** foes. Defensively, it stands out through complete immunity to **Dragon** and 0.5× resistance against **Fire**, **Water**, **Ice**, **Fighting**, **Bug**, and **Dark**. On the downside, it must stay cautious against **Electric**, **Grass**, and **Poison** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Azumarill pairs Thick Fat and the Uncommon Hidden Ability Sap Sipper with the iconic Rare Ability Huge Power, which doubles its physical Attack stat and turns its modest base Attack into legendary-tier wallbreaking power.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Belly Drum** *(Rare)* — Cuts its own HP in half to rocket its Attack to the maximum +6 stage, setting up devastating sweeps.
+- **Play Rough** *(Uncommon)* — Roughhouses with the target for heavy Fairy-type physical damage with a 10% chance to lower the foe's Attack.
+- **Aqua Jet** *(Uncommon)* — A priority Water-type strike that lets Azumarill bypass its low Speed to finish off faster opponents.

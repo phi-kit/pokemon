@@ -34,3 +34,14 @@ Glimmet scatters clouds of toxic crystalline pollen whenever tunneling predators
 - **Quad Resistances (0.25×):** Poison
 
 As a dual **Rock / Poison**-type Pokémon, Glimmet exerts strong offensive pressure with its native STAB attacks against **Fire**, **Grass**, **Ice**, **Flying**, **Bug**, and **Fairy** foes. Defensively, it stands out through heavy 0.25× resistance to **Poison** and 0.5× resistance against **Normal**, **Fire**, **Flying**, **Bug**, and **Fairy**. However, it is severely vulnerable to **Ground** attacks (4×) and must also watch out for **Water**, **Psychic**, and **Steel** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Glimmet features the signature Ability Toxic Debris (Unique to its line), which scatters a layer of Toxic Spikes on the opponent's side whenever it is hit by a physical attack. Its Hidden Ability, Corrosion (Rare), allows it to poison even Steel- and Poison-type Pokémon.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Venoshock** *(Uncommon)* — Drenches the target in a special liquid whose Poison-type base power doubles from 65 to 130 if the target is poisoned.
+- **Stealth Rock** *(Uncommon)* — Sets levitating pointed stones around the opposing team to damage switch-ins.

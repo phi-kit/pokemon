@@ -32,3 +32,15 @@ Cresselia stands as the eternal lunar counterpart to Darkrai, tirelessly scatter
 - **Resistances (0.5×):** Fighting, Psychic
 
 As a pure **Psychic**-type Pokémon, Cresselia exerts strong offensive pressure with its native STAB attacks against **Fighting** and **Poison** foes. Defensively, it stands out through 0.5× resistance against **Fighting** and **Psychic**. On the downside, it must stay cautious against **Bug**, **Ghost**, and **Dark** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cresselia's sole Ability is Levitate, an Uncommon defensive Ability that grants full immunity to Ground-type moves, Spikes, and Toxic Spikes, cementing its role as an extraordinarily durable wall. It has no Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Lunar Dance** *(Unique)* — Cresselia's signature sacrificial move; Cresselia faints so its replacement teammate is completely restored in HP, status conditions, and move PP.
+- **Lunar Blessing** *(Unique)* — Cresselia's signature support move introduced in Legends: Arceus and refined in Generation IX; restores 25% of the HP and cures the status conditions of Cresselia and its allies.
+- **Moonlight** *(Uncommon)* — Restores the user's HP using lunar light, healing half its max HP normally and two-thirds under harsh sunlight.

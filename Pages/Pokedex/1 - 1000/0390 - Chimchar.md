@@ -32,3 +32,14 @@ Cliff-dwelling Gligar silently glide down to ambush Chimchar on narrow ledges, w
 - **Resistances (0.5×):** Fire, Grass, Ice, Bug, Steel, Fairy
 
 As a pure **Fire**-type Pokémon, Chimchar exerts strong offensive pressure with its native STAB attacks against **Grass**, **Ice**, **Bug**, and **Steel** foes. Defensively, it stands out through 0.5× resistance against **Fire**, **Grass**, **Ice**, **Bug**, **Steel**, and **Fairy**. On the downside, it must stay cautious against **Water**, **Ground**, and **Rock** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Chimchar's standard Ability is Blaze, an Uncommon Fire-starter trait that increases Fire-type move power by 50% when its HP falls to a third or less. Its Hidden Ability is Iron Fist, a Rare offensive trait that boosts the power of punching moves by 20%.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Flame Wheel** *(Uncommon)* — Cloaks the user in fire to charge the foe, thawing the user if frozen and carrying a 10% chance to inflict a burn.
+- **Slack Off** *(Rare)* — Allows the user to relax and immediately recover half of its maximum HP.

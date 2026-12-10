@@ -31,3 +31,14 @@ Because Lechonk's fragrant, herb-fed scent is unmistakable, predators such as Ho
 - **Immunities (0×):** Ghost
 
 As a pure **Normal**-type Pokémon, Lechonk relies on reliable neutral STAB coverage rather than super-effective type advantages, making wide move-pool coverage especially valuable. Defensively, it stands out through complete immunity to **Ghost**. On the downside, it must stay cautious against **Fighting** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Lechonk has Aroma Veil (Uncommon), which protects itself and allies from move-limiting effects like Taunt and Encore, and Gluttony, which triggers pinch Berries early. Its Hidden Ability, Thick Fat (Uncommon), halves damage taken from Fire- and Ice-type moves.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Covet** *(Uncommon)* — Endearingly approaches the target before striking and stealing its held item if Lechonk is not already holding one.
+- **Stuff Cheeks** *(Rare)* — Eats its held Berry immediately to trigger its effect and sharply raises Defense by two stages.

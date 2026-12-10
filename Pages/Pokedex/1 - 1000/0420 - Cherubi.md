@@ -32,3 +32,14 @@ Because Cherubi's plump auxiliary berry is irresistibly sweet, flocks of Starly,
 - **Resistances (0.5×):** Water, Electric, Grass, Ground
 
 As a pure **Grass**-type Pokémon, Cherubi exerts strong offensive pressure with its native STAB attacks against **Water**, **Ground**, and **Rock** foes. Defensively, it stands out through 0.5× resistance against **Water**, **Electric**, **Grass**, and **Ground**. On the downside, it must stay cautious against **Fire**, **Ice**, **Poison**, **Flying**, and **Bug** attacks (2×), which cleanly exploit gaps in its defenses.
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Cherubi's sole Ability is Chlorophyll, an Uncommon sun-synergy trait that doubles its Speed during harsh sunlight. It has no secondary or Hidden Ability.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Morning Sun** *(Rare)* — Restores the user's HP based on the weather, healing two-thirds of its maximum HP under harsh sunlight.
+- **Petal Dance** *(Uncommon)* — Attacks continuously with a 120-power Grass-type storm for two to three turns before confusing the user.

@@ -35,3 +35,15 @@ Frost-bringing wanderers like Glalie, Weavile, and Abomasnow pose a devastating 
 - **Immunities (0×):** Ground
 
 As a dual **Grass / Flying**-type Pokémon, Tropius exerts strong offensive pressure with its native STAB attacks against **Water**, **Grass**, **Fighting**, **Ground**, **Bug**, and **Rock** foes. Defensively, it stands out through complete immunity to **Ground**, heavy 0.25× resistance to **Grass**, and 0.5× resistance against **Water** and **Fighting**. However, it is severely vulnerable to **Ice** attacks (4×) and must also watch out for **Fire**, **Poison**, **Flying**, and **Rock** threats (2×).
+
+## Signature, Rare & Uncommon Abilities and Attacks
+
+### Notable Abilities
+
+Tropius has Chlorophyll (Uncommon) to double Speed in sunlight or Solar Power (Rare), which boosts Special Attack by 50% in sun at the cost of 1/8 HP per turn. Its Hidden Ability, Harvest (Rare), gives a 50% chance each turn (100% in sun) to regrow a consumed Berry.
+
+### Signature, Rare & Uncommon Attacks
+
+- **Leaf Storm** *(Uncommon)* — Unleashes a powerful tempest of leaves for heavy Grass-type special damage while harshly lowering Special Attack.
+- **Synthesis** *(Uncommon)* — Restores 50% of its max HP normally, rising to two-thirds under harsh sunlight.
+- **Dragon Dance** *(Uncommon)* — Boosts Attack and Speed by one stage each, enabling unexpected physical sweeps.
