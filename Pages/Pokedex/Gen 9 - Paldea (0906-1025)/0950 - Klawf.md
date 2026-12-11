@@ -2,6 +2,10 @@
 
 ![Klawf](../../../Images/gen9/0950.jpg)
 
+## Description
+
+Klawf is a large, stout, orange-red crab Pokémon with a broad, rounded carapace lined with jagged, rocky ridges and pale cream undersides. Its most striking feature is a pair of bulbous, white-ringed eyes mounted on flexible stalks that sit high atop its shell, paired with a wide, jagged mouth. Two massive, heavy orange claws rest in front of six pointed, jointed legs tufted with pale, hair-like bristles.
+
 Perched upside down along sheer Paldean cliff faces, Klawf rotates its protruding eyes independently to scan every direction without a single blind spot while waiting in ambush. Its oversized pincers clamp down with crushing force, though hanging inverted for too long makes blood rush to its head and leaves it hilariously dizzy. Legends of colossal Titan Klawf gorging on Herba Mystica have turned this Rock-type crab into a symbol of wild, unbridled grit. Once its Anger Shell cracks under pressure, its speed and fury surge.
 
 ## Family
@@ -43,3 +47,4 @@ Klawf features the signature Ability Anger Shell (Unique), which triggers when a
 
 - **Crabhammer** *(Rare)* — Hammers the target with a massive claw for 100-power Water-type damage and an increased critical-hit ratio.
 - **High Horsepower** *(Uncommon)* — Fiercely charges the target with its whole body for accurate 95-power Ground-type damage.
+

@@ -2,6 +2,10 @@
 
 ![Raging Bolt](../../../Images/gen9/1021.jpg)
 
+## Description
+
+Raging Bolt is a towering, quadrupedal, sauropod-like dragon Pokémon with bright golden-yellow fur, bold black lightning-bolt stripes, and an extraordinarily long, slender neck stretching high into the air. Encircling its small, fierce, yellow-eyed head is a thick, billowing ring of dark slate-gray storm clouds crackling with bright yellow lightning bolts. Muscular, striped legs with dark furred paws and a jagged, lightning-shaped tail ground its dramatic, sky-reaching silhouette.
+
 Towering above Area Zero's canopy on a giraffe-like neck wrapped in crackling thunderclouds, Raging Bolt resembles a prehistoric Raikou adapted to graze storm-filled skies. When Protosynthesis ignites under bright sunlight, it drops its cloud-ringed head to fire a preemptive Thunderclap faster than opponents can react. Paleontologists marvel at how its lightning-charged crest acts like a living storm rod. Community lore fondly pictures this colossal sauropod striding peacefully above ancient jungles before turning entire ridgelines into glowing lightning grounds.
 
 ## Family
@@ -45,3 +49,4 @@ Raging Bolt carries Protosynthesis (Rare, shared among Ancient Paradox Pokémon)
 - **Thunderclap** *(Unique)* — Raging Bolt's signature 70-power +1 priority special Electric-type move strikes before the target if the target has selected an attacking move that turn.
 - **Draco Meteor** *(Uncommon)* — Drops 130-power Dragon-type STAB meteors to obliterate Ground-type switch-ins.
 - **Calm Mind** *(Uncommon)* — Focuses its mind to raise both Special Attack and Special Defense by one stage each.
+

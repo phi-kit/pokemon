@@ -2,6 +2,10 @@
 
 ![Volcanion](../../../Images/gen6/0721.jpg)
 
+## Description
+
+Volcanion is a massive, heavy-set quadrupedal Pokémon with a thick, maroon-red armored body accented by pale-blue and golden-yellow metallic markings along its chest and sturdy, clawed legs. Two enormous, jointed red-and-blue mechanical-looking arms arch upward from its back to meet behind its head, forming a giant circular ring that splits apart when extended. Sharp blue eyes, a broad golden brow ridge, and pointed cheek spikes frame its stern, heavily plated face.
+
 Inside its furnace-like chest, Volcanion superheats internal water reserves into pressurized steam, venting blinding fog banks to mask its passage across remote mountain ranges. When provoked, the twin cannon-arms locked across its back uncouple to unleash scalding blasts forceful enough to level entire peaks and reshape valleys overnight. Highland legends hail this reclusive powerhouse as a primal terraformer—a living boiler spirit that carved Kalos's misty gorges long before the first human forge ever lit its coals.
 
 ## Family
@@ -45,3 +49,4 @@ Volcanion has the Uncommon Water Absorb as its sole ability. Water Absorb grants
 - **Steam Eruption** *(Unique)* — Volcanion's signature 110-base-power special Water-type blast that immerses the target in superheated steam, thawing Volcanion if frozen and carrying a 30% chance to burn.
 - **Overheat** *(Uncommon)* — Unleashes a scorching 130-base-power Fire-type STAB burst that sharply reduces Volcanion's Special Attack by two stages afterward.
 - **Explosion** *(Uncommon)* — Triggers a colossal 250-base-power blast hitting every adjacent Pokémon while causing Volcanion to faint.
+

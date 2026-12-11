@@ -2,6 +2,10 @@
 
 ![Camerupt](../../../Images/gen3/0323.jpg)
 
+## Description
+
+A heavy, bulky quadruped with shaggy burnt-orange fur, dark blue circular spots along its flanks, and twin volcano-like dark gray craters jutting from its back. Thick tufts of orange fur droop over its brow above sleepy yellow eyes and a broad muzzle with a small ring-shaped nostril pattern. Four thick, pillar-like legs end in dark, cloven hooves.
+
 Inside its mountain-crater territory, Camerupt houses churning reservoirs of magma beneath twin humps forged from fused bone. Roughly once every decade—or the instant an intruder provokes its short fuse—its dorsal vents erupt in violent geysers of molten rock and ash. Volcanologists around Mt. Chimney famously track Camerupt migrations alongside their seismographs, convinced the beasts' periodic outbursts release the mountain's own pent-up fury before the caldera itself blows.
 
 ## Family
@@ -50,3 +54,4 @@ Camerupt has Magma Armor (Rare), preventing freezing, or Solid Rock (Rare), whic
 - **Eruption** *(Rare)* — Camerupt's signature volcanic outburst—a 150-power Fire-type spread attack at full HP that weakens as the user takes damage.
 - **Earth Power** *(Uncommon)* — Ruptures the earth beneath the opponent for strong Ground-type special damage, amplified by Mega Camerupt's Sheer Force.
 - **Lava Plume** *(Uncommon)* — Engulfs all adjacent Pokémon in fiery magma with a 30% burn chance.
+

@@ -2,6 +2,10 @@
 
 ![Sudowoodo](../../../Images/gen2/0185.jpg)
 
+## Description
+
+Sudowoodo is a tall, slender, brown bipedal creature whose cylindrical torso and stiff limbs resemble a gnarled tree trunk, accented by small yellow spots along its belly. A curved, Y-shaped branch forks from the top of its head, and its thin arms each end in three plump, bright-green spherical clusters resembling foliage. Wide, dark eyes and a broad grin sit across the upper trunk.
+
 Though it mimics a forked tree with uncanny patience, Sudowoodo is solid stone through and through, standing rigid along woodland trails to avoid hungry predators. Its disguise unravels in winter when its green leaf-like spheres refuse to wither, or during downpours, when it bolts frantically from the slightest splash of water. Wayfarers fondly recall stubborn individuals blocking Johto crossroads until startled aside by a humble watering can. Elderly gardeners still adopt them as peaceful companions, admiring how mineral persistence counterfeits living bark.
 
 ## Family
@@ -44,3 +48,4 @@ Sudowoodo carries Sturdy, surviving fatal hits from full HP with 1 HP left, and 
 - **Head Smash** *(Rare)* — A catastrophic 150-power Rock-type crash that normally deals massive recoil, completely nullified by Sudowoodo's Rock Head Ability.
 - **Wood Hammer** *(Rare)* — Slams its petrified, tree-like body into the foe for 120-power Grass damage without recoil when paired with Rock Head.
 - **Counter** *(Uncommon)* — Retaliates against a physical attack by dealing back double the damage received.
+

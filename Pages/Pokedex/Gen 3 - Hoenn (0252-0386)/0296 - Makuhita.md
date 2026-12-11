@@ -2,6 +2,10 @@
 
 ![Makuhita](../../../Images/gen3/0296.jpg)
 
+## Description
+
+A plump, pear-shaped yellow wrestler with a knotted crest atop its head resembling a tied sack and a dark gray bib-like band around its chest. Bright red circular spots decorate its cheeks beside narrow, squinted eyes, and thick black mittens cover its oversized hands. Short, stout yellow legs support its wide, bottom-heavy body.
+
 Endlessly resilient, Makuhita builds rugged muscle by slapping thick forest trees until ancient trunks splinter, rising right back up every time a counterblow knocks it down. Fueled by hearty meals and deep, untroubled sleep, it stores shock-absorbing resilience inside a tough frame shaped like a weighted punching bag. Dewford Island apprentices joke that snapped coastal pines are its calling cards, admiring how its Guts grow fiercer with every bruise. Before long, its relentless stamina sends it searching for heavier boulders to strike.
 
 ## Family
@@ -43,3 +47,4 @@ Makuhita can have Thick Fat (Uncommon), halving incoming Fire- and Ice-type dama
 
 - **Arm Thrust** *(Uncommon)* — Originally the signature attack of Makuhita's line, it delivers two to five open-palm Fighting-type thrusts in a single turn.
 - **Smelling Salts** *(Rare)* — Deals double damage to a paralyzed target while curing its paralysis in the process.
+

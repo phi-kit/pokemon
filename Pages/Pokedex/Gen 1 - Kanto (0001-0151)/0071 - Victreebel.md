@@ -2,6 +2,10 @@
 
 ![Victreebel](../../../Images/gen1/0071.jpg)
 
+## Description
+
+Victreebel is a large, bloated yellow pitcher-plant creature suspended from a long, looping green-brown vine that curls over its wide, gaping pink-rimmed mouth armed with sharp upper and lower fangs. Two large, flat green leaves jut outward from its sides, while a third broad leaf overhangs the opening of its mouth like a hinged lid. Narrow, slanted eyes sit just beneath its rim, and subtle olive spots mark its rounded belly.
+
 Floating a sickly-sweet, honeyed perfume from its gaping maw, Victreebel patiently tempts forest creatures—and sometimes lost explorers—into diving straight into its digestive vat. Its churning acid liquefies flesh and bone alike within a single day, fueling vast colonies rumored to thrive in uncharted jungle depths from which no traveler ever returns. Only the rare bond of an eccentric trainer reveals another side to this fearsome pitcher plant: an oddly affectionate habit of chomping its keeper's head.
 
 ## Family
@@ -45,3 +49,4 @@ Victreebel has Chlorophyll (Uncommon, doubling Speed in sunlight) and the Hidden
 - **Strength Sap** *(Rare)* — Drops the opponent's Attack by one stage while restoring HP equal to its Attack stat.
 - **Weather Ball** *(Rare)* — Doubles to 100 base power and becomes Fire-type under harsh sunlight, giving Victreebel lethal coverage against Steel-types.
 - **Leaf Tornado** *(Uncommon)* — Engulfs the foe in sharp leaves for 65 base Grass damage with a 30% chance to lower accuracy.
+

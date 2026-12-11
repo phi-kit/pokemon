@@ -2,6 +2,10 @@
 
 ![Deoxys](../../../Images/gen3/0386.jpg)
 
+## Description
+
+A sleek, alien humanoid with a smooth coral-red and teal-blue segmented body, a large glowing purple crystalline orb embedded in its chest, and an angular, finned head. Narrow, glowing white eyes peer from a dark shadowed visor, while twin ribbed, tentacle-like ribbons spiral out from each shoulder to form its adaptable arms. Slender, pointed legs and sharp teal accents give it an extraterrestrial, biomechanical silhouette.
+
 Born when a spaceborne virus mutated under an intense laser beam, Deoxys houses its brain inside a glowing crystalline organ capable of firing devastating beams and regenerating lost limbs from stray DNA. By rewriting its double-helix structure mid-flight, it shifts seamlessly between agile, armored, and hyper-offensive formes. Deep-space researchers speculate that cosmic viral spores like Pokérus share its unearthly lineage, while northern skywatchers whisper that polar auroras ripple brightest whenever an alien visitor probes Earth's upper atmosphere.
 
 ## Family
@@ -48,3 +52,4 @@ Deoxys's sole Ability across all four of its forms (Normal, Attack, Defense, and
 - **Psycho Boost** *(Unique)* — Deoxys's signature 140-power Psychic-type attack that unleashes full psychic force at the cost of harshly lowering the user's Special Attack by two stages.
 - **Extreme Speed** *(Rare)* — A +2 priority Normal-type blitz learned by Speed Forme Deoxys, outspeeding virtually everything.
 - **Cosmic Power** *(Uncommon)* — Boosts both Defense and Special Defense by one stage, making Defense Forme Deoxys exceptionally hard to break.
+

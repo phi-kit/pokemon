@@ -2,6 +2,10 @@
 
 ![Tatsugiri](../../../Images/gen9/0978.jpg)
 
+## Description
+
+Tatsugiri is a tiny, streamlined fish Pokémon shaped closely like a piece of nigiri sushi, featuring a plump, textured white belly and a smooth, draped dorsal fin in curly orange, droopy pink, or stretchy yellow depending on its form. Its small head has oversized, expressive dark eyes, a tiny pursed mouth, and short, fluttering pectoral fins. A delicate, ruffled tail fin curls neatly behind its compact, curved body.
+
 Though small and physically fragile, Tatsugiri ranks among the most cunning Dragon-type Pokémon, disguising itself like delectable sushi along Casseroya Lake's shores. By playing dead or feigning weakness, it lures in swooping predators before signaling its hulking partner Dondozo to spring the ambush. Paldean culinary folklore insists that ancient chefs did not shape sushi after Tatsugiri's vibrant Curly, Droopy, and Stretchy forms—instead, starving travelers imitated the Pokémon's striking patterns. Inside Dondozo's cavernous jaws, this pint-sized strategist commands battles like a ruthless lakeside warlord.
 
 ## Family
@@ -49,3 +53,4 @@ Tatsugiri features the signature Ability Commander (Unique): in Double Battles a
 - **Draco Meteor** *(Uncommon)* — Summons meteors for 130-power special Dragon-type STAB damage, harshly lowering Tatsugiri's Special Attack afterward.
 - **Muddy Water** *(Uncommon)* — Hits all opposing Pokémon with a 90-power Water-type wave that has a 30% chance to lower accuracy.
 - **Nasty Plot** *(Uncommon)* — Stimulates its cunning brain to sharply raise its Special Attack by two stages.
+

@@ -2,6 +2,10 @@
 
 ![Zekrom](../../../Images/gen5/0644.jpg)
 
+## Description
+
+Zekrom is a towering, heavily armored black dragon Pokémon clad in dark charcoal-gray scales with sleek, angular wings ending in sharp, claw-like tips. Its fierce head displays piercing crimson eyes, a sharp horned snout, and a tall, lightning-crest plume tipped in electric blue. Thick, muscular limbs and a colossal, ribbed conical generator-like tail complete its powerful, industrial silhouette.
+
 Concealing a crackling generator inside its jet-black tail, Zekrom rides billowing thunderheads across Unova while charging the sky with cobalt lightning. Ancient myth declares it grants its power to heroes chasing bold ideals, threatening to reduce corrupt realms to ash. Longtime Pokémon theorists trace its origin to the same severed Original Dragon that birthed Reshiram, splitting Yin from Yang in an age of civil war. Even a distant rumble from its wings makes compasses spin wildly.
 
 ## Family
@@ -45,3 +49,4 @@ Zekrom possesses the Unique ability Teravolt, allowing its attacks to completely
 - **Bolt Strike** *(Unique)* — Zekrom's signature 130-power physical Electric-type charge that shrouds it in lightning with a 20% chance to paralyze.
 - **Fusion Bolt** *(Rare)* — Zekrom's signature 100-power physical Electric-type thunderbolt that doubles to 200 base power when executed right after Fusion Flare.
 - **Dragon Dance** *(Uncommon)* — Boosts Zekrom's 150 Attack and Speed by one stage each, turning it into a terrifying late-game sweeper.
+

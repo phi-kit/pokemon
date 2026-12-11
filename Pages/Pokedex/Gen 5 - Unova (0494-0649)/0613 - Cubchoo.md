@@ -2,6 +2,10 @@
 
 ![Cubchoo](../../../Images/gen5/0613.jpg)
 
+## Description
+
+Cubchoo is a tiny, plump bear-cub Pokémon with pale powder-blue fur on its head and paws, a light-blue torso, and darker blue hindquarters. Its round face features small dark oval eyes, rounded ears, and a large, perpetually dangling translucent-blue droplet hanging from its tiny black nose. Stubby limbs and a small round tail give it a soft, toddling build.
+
 A runny nose serves as Cubchoo's vital barometer of health: thick, sticky droplets fuel devastating Ice-type strikes, whereas thin sniffles betray a lingering chill or fever. When startled in snowy thickets, it reflexively wipes its face across rivals or snuggles into frozen moss to recharge. Winter herders along Route 7 leave warm spiced berries on fence posts, believing a healthy Cubchoo's sneeze can frost over blighted crops and keep harsher predators away. Travelers often mistake its echoing sniffles for wind whistling through icicles.
 
 ## Family
@@ -43,3 +47,4 @@ Cubchoo features the Rare Snow Cloak (raising evasion in hail/snow) and the Unco
 
 - **Icicle Crash** *(Uncommon)* — Drops massive icicles onto the target for 85-power physical Ice damage with a 30% chance to flinch.
 - **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that causes an instant one-hit knockout when it lands.
+

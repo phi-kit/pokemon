@@ -2,6 +2,10 @@
 
 ![Bruxish](../../../Images/gen7/0779.jpg)
 
+## Description
+
+Bruxish is a vibrant, flat-bodied reef-fish Pokémon patterned in bold swirls of hot pink, bright yellow, cyan, and purple, featuring thick, pouting magenta lips that part to reveal large, rectangular white teeth. A long, curved, flower-like pink protuberance with a glowing yellow tip sprouts from its forehead above heavy-lidded, long-lashed cyan eyes. Sweeping, striped pectoral fins and a scalloped, multicolored tail fin accentuate its flamboyant aquatic silhouette.
+
 Burying itself in seafloor sand with only its flower-like head crest exposed, Bruxish waits patiently while scanning the currents with subtle psychic pulses. When prey approaches, it grinds its thick teeth loudly, unleashing blinding psychic waves that trigger splitting headaches and stun even armored Shellder. Alolan surfers dread the rhythmic underwater clicking—dubbed reef static in coastal lore—believing the fish's garish, psychedelic scales were nature's warning sign long before lifeguards posted danger flags.
 
 ## Family
@@ -43,3 +47,4 @@ Bruxish has the Unique Ability Dazzling, the Uncommon Ability Strong Jaw, and th
 
 - **Psychic Fangs** *(Rare)* — A Psychic-type biting attack originally signature to Bruxish that shatters Reflect, Light Screen, and Aurora Veil and receives a 50% boost from Strong Jaw.
 - **Aqua Jet** *(Uncommon)* — A +1 priority Water-type physical lunge that lets Bruxish strike before faster foes.
+

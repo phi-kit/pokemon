@@ -2,6 +2,10 @@
 
 ![Pachirisu](../../../Images/gen4/0417.jpg)
 
+## Description
+
+Pachirisu is a small, fluffy squirrel Pokémon with a snowy-white body, a bright sky-blue stripe running from its forehead down its back to the tip of its enormous, curling tail, and round golden-yellow cheek pouches. Its large rounded ears are tipped in sky-blue, framing dark, glossy eyes and a tiny buck-toothed smile. Short stubby paws and three pointed spikes along the outer edge of its oversized tail accentuate its lively silhouette.
+
 Darting briskly along high branches, Pachirisu packs crackling electricity into its cheek pouches and curls inside tree hollows cushioned by its massive, springy tail. It shares stored voltage with companions by rubbing cheeks together and hides cherished berries wrapped in sheds of static-charged fur to deter thieves. Beyond Sinnoh's woodlands, competitive battle lore immortalized this pint-sized squirrel as a fearless shield-bearer capable of redirecting titanic dragon strikes. Trainers still smile when an underestimated Pachirisu stands tall, proving heart outweighs sheer size.
 
 ## Family
@@ -44,3 +48,4 @@ Pachirisu can have Run Away or Pickup as its standard Abilities, the latter lett
 - **Nuzzle** *(Rare)* — Rubs its electrified cheeks against the target for light damage that is guaranteed to inflict paralysis.
 - **Super Fang** *(Uncommon)* — Bites with sharp rodent teeth to cut the target's current HP in half.
 - **Follow Me** *(Rare)* — Draws all single-target opposing attacks in Double Battles onto the user for the turn, famously protecting teammates.
+

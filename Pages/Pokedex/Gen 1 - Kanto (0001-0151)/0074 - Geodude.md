@@ -2,6 +2,10 @@
 
 ![Geodude](../../../Images/gen1/0074.jpg)
 
+## Description
+
+Geodude is a compact, spherical gray boulder with a craggy, faceted rocky surface and no legs or lower body. Its stern face features heavy, protruding stone brows over narrow dark eyes and a wide, determined mouth. Two long, thickly muscled rocky arms extend directly from the sides of its round body, ending in oversized five-fingered stone fists.
+
 Camouflaged among scree slopes and winding mountain footpaths, Geodude spends quiet hours half-buried in dirt until an unwary hiker kicks it and wakes a pair of swinging granite fists. Over decades of tumbling down jagged cliffs, elders grow noticeably rounder and calmer as their sharp edges erode away. Trail lore insists every solitary roadside stone deserves a wide berth, and geologists still puzzle over what vital spark animates its dense mineral core.
 
 ## Family
@@ -50,3 +54,4 @@ Geodude has Rock Head (Rare, preventing recoil damage from recoil moves) and Stu
 
 - **Double-Edge** *(Uncommon)* — A reckless 120-power Normal tackle whose one-third recoil is completely negated by Rock Head.
 - **Explosion** *(Rare)* — Detonates with 250 base Normal power to hit every adjacent Pokémon, fainting the user in the process.
+

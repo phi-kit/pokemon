@@ -2,6 +2,10 @@
 
 ![Meganium](../../../Images/gen2/0154.jpg)
 
+## Description
+
+Meganium is a towering, pastel-green dinosaurian quadruped with a heavy barrel torso, thick pillar-like legs bearing three blunt toes each, and a broad, tapering tail. Encircling the base of its long neck is a massive six-petaled pink flower outlined in yellow with a white center. Its rounded snout holds wide yellow eyes, and two long, slender yellow stamens tipped with small bulbs sweep backward from its nose.
+
 When the giant, six-petaled blossom framing Meganium's neck unfurls, its fragrance dampens aggression and lulls nearby creatures into calm harmony. Its breath carries a restorative vitality potent enough to coax withered grass and scorched soil back into verdant bloom. Old ecological legends claim Meganium once trailed behind volcanic eruptions to reseed entire valleys, earning it reverence as a living embodiment of forest renewal. Botanists even speculate its pollen shares symbiotic chemistry with Bellossom, synchronizing spring blooms across quiet Johto highlands.
 
 ## Family
@@ -44,3 +48,4 @@ Meganium carries Overgrow as its standard Ability, amplifying Grass-type attacks
 - **Frenzy Plant** *(Rare)* — An ultimate Grass-type starter move that slams the foe with massive thorny roots at 150 base power, requiring a turn to recharge.
 - **Petal Blizzard** *(Uncommon)* — Stirs up a violent storm of razor-sharp petals that strikes all adjacent Pokémon on the field.
 - **Aromatherapy** *(Uncommon)* — Emits a revitalizing perfume from its collar flower that cures every status condition on the user's side.
+

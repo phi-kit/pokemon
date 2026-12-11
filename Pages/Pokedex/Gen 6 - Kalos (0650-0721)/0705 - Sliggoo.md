@@ -2,6 +2,10 @@
 
 ![Sliggoo](../../../Images/gen6/0705.jpg)
 
+## Description
+
+Sliggoo is a medium-sized, upright snail-like Pokémon with a glistening, pale-purple gelatinous body, a darker violet lower half, and a large, coiled purple shell resting on its back. Four slender, drooping antennae sprout from its smooth, rounded head, while bright green circular spots dot its cheeks and the sides of its spiraled shell. Two small, blunt arm-like projections extend from its slimy torso beneath its simple, curved smile.
+
 Deprived of eyesight, Sliggoo navigates fog-choked wetlands through four hypersensitive horns that map vibrations, heat, and nearby heartbeats in vivid detail. Its coiled dorsal shell houses a tiny brain alongside potent digestive enzymes, which it secretes as corrosive slime capable of melting fallen timber—or careless prey—into broth. Marshland wanderers carry wooden charms to avoid startling it, mindful of tales about affectionate Sliggoo accidentally dissolving their trainers' boots while trying to deliver a celebratory hug.
 
 ## Family
@@ -48,3 +52,4 @@ Sliggoo retains the Uncommon Sap Sipper and Hydration as standard abilities. Its
 - **Muddy Water** *(Uncommon)* — Hits all adjacent opponents with murky water for 90-base-power Water-type damage and a 30% chance to reduce accuracy.
 - **Acid Armor** *(Uncommon)* — Melts its slimy body into liquid form to sharply raise Defense by two stages.
 - **Dragon Pulse** *(Uncommon)* — Unleashes a draconic shock wave from its mouth for dependable special Dragon-type damage.
+

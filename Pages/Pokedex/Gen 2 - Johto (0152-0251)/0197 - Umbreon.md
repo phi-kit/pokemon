@@ -2,6 +2,10 @@
 
 ![Umbreon](../../../Images/gen2/0197.jpg)
 
+## Description
+
+Umbreon is a lithe, sleek-bodied black canine-feline quadruped with slender legs, long pointed ears, and a bushy black tail. Luminous golden-yellow rings encircle its forehead, ears, legs, and tail, standing out sharply against its dark velvet-like coat. Striking crimson eyes with narrow pupils gleam beneath its smooth brow.
+
 Forged by nocturnal companionship under silver moonlight, Umbreon slips silently through shadows until the golden rings along its sleek coat ignite with eerie radiance. When cornered or agitated, its pores secrete a stinging, toxic mist while its glowing bands strike instinctive dread into ambushers. In Ecruteak City folklore, Umbreon once guarded temple eaves alongside shrine dancers, embodying quiet loyalty that needs no applause. Naturalists still debate how lunar rays awaken those luminous markings, transforming gentle affection into a formidable sentinel of the night.
 
 ## Family
@@ -45,3 +49,4 @@ Umbreon has Synchronize as its standard Ability, punishing foes that try to wear
 - **Foul Play** *(Uncommon)* — Turns the opponent's own strength against it by calculating damage using the target's Attack stat instead of Umbreon's.
 - **Moonlight** *(Uncommon)* — Bathes in lunar light to restore 50% of its maximum HP, scaling up to two-thirds in harsh sunlight.
 - **Mean Look** *(Uncommon)* — Fixes the target with a dark, inescapable glare that prevents it from fleeing or switching out.
+

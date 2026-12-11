@@ -2,6 +2,10 @@
 
 ![Carracosta](../../../Images/gen5/0565.jpg)
 
+## Description
+
+Carracosta is a large, hulking bipedal sea-turtle Pokémon with a muscular sky-blue torso, heavy dark-gray plated carapace, and broad, webbed flippers ending in blunt white claws. A thick, ridged dark-blue mask frames its fierce eyes and massive, rock-like lower jaw, while armored gray plates cover its chest and shoulders. Sturdy, pillar-like legs and a short tail support its upright, broad-shouldered frame.
+
 Wielding jaws powerful enough to crunch steel beams, boulders, and thick shells into gravel, Carracosta ruled prehistoric oceans as an armored juggernaut of reef and open water. A single sweep of its muscular foreflippers can punch clean through the hull of an ocean tanker. Shipyard folklore holds that revived Carracosta still recognize ancient magnetic coastlines, occasionally surfacing near harbor breakwaters to snap forgotten anchor chains as casually as brittle driftwood.
 
 ## Family
@@ -45,3 +49,4 @@ Carracosta retains the Uncommon Solid Rock, Sturdy, and the Uncommon Hidden Abil
 
 - **Shell Smash** *(Rare)* — Transforms Carracosta into a terrifying mixed wallbreaker by raising Attack, Special Attack, and Speed by two stages each.
 - **Aqua Jet** *(Uncommon)* — A priority Water-type lunge that sweeps weakened opponents after a Shell Smash boost.
+

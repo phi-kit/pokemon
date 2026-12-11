@@ -2,6 +2,10 @@
 
 ![Maushold](../../../Images/gen9/0925.jpg)
 
+## Description
+
+Maushold is a compact group of three or four small, pale white bipedal mouse Pokémon consisting of two larger adult figures flanked by one or two miniature young. Every member shares oversized circular ears, tiny black eyes, small pink noses, and minimalist pale gray coat patterns across their bellies or torsos. Their rounded, soft bodies stand close together with tiny stubby limbs and short, neat tails.
+
 Without warning inside a Poké Ball, Tandemaus evolves into Maushold as one or two diminutive companions mysteriously join the pair to form a tight-knit Family of Three or Four. Together they carve sprawling, multi-roomed nests and defend their young with relentless Population Bomb flurries. Biologists hotly debate whether the tiny newcomers are newborn offspring or adopted orphans, yet folklore insists any home hosting a hidden Maushold burrow stays blessed with warm hearths and spotless pantries.
 
 ## Family
@@ -47,3 +51,4 @@ Maushold has Friend Guard (Rare), which reduces damage taken by allies by 25% in
 - **Population Bomb** *(Unique)* — Maushold's signature Normal-type move strikes up to 10 consecutive times in one turn, rolling accuracy on each hit for massive Technician-boosted damage.
 - **Tidy Up** *(Rare)* — Clears all entry hazards and Substitutes from both sides of the field while raising Maushold's Attack and Speed by one stage each.
 - **Beat Up** *(Uncommon)* — Calls upon every healthy party member to deal a separate Dark-type strike in one turn.
+

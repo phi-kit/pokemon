@@ -2,6 +2,10 @@
 
 ![Zarude](../../../Images/gen8/0893.jpg)
 
+## Description
+
+Zarude is a lean, agile baboon-like Pokémon with shaggy charcoal-black fur across its muscular limbs, long tail, and hooded head, contrasted by pale gray fur on its chest and brow. Piercing crimson eyes glow beneath dark green-rimmed brow markings, and vibrant green leafy vines wrap tightly around its wrists, ankles, and neck like braided jungle bands. Its fierce, fanged muzzle and clawed hands give it a wild, acrobatic silhouette.
+
 Swinging through dense forest canopies in fiercely territorial packs, Zarude lashes out with razor-sharp vines sprouting from its wrists, ankles, and neck. To outsiders it appears ruthless and hostile, yet a Dada Zarude wrapped in a worn cloth will tenderly raise orphaned human children as its own. Jungle storytellers claim the healing sap flowing inside its vines can mend blighted trees overnight, turning a feared rogue monkey into a secret guardian of ancient groves.
 
 ## Family
@@ -50,3 +54,4 @@ Zarude has Leaf Guard as its sole Ability, preventing it from being afflicted wi
 - **Jungle Healing** *(Unique)* — Zarude's signature Grass-type status move that restores 25% of maximum HP and cures all status conditions for both Zarude and its allies.
 - **Power Whip** *(Uncommon)* — A 120-power Grass-type physical vine lash delivering high STAB damage.
 - **Darkest Lariat** *(Rare)* — An 85-power Dark-type physical spin that ignores the target's Defense and evasion stat boosts.
+

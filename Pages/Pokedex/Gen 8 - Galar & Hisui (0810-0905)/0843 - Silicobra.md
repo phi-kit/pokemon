@@ -2,6 +2,10 @@
 
 ![Silicobra](../../../Images/gen8/0843.jpg)
 
+## Description
+
+Silicobra is a slender, limbless serpent Pokémon with muted olive-tan and sandy-brown scales arranged in banded rings along its coiled body. A wide, inflated brown sand-sac encircles its neck like a thick, flared collar, framing its flat triangular head, sharp yellow eyes, and tiny upturned nostrils. Its tapered tail curls neatly into a compact coil beneath it.
+
 As it burrows swiftly beneath arid plains, Silicobra swallows grit to pack up to seventeen pounds of sand inside its expandable neck pouch. When startled by predators, it blasts a blinding cloud straight from its nostrils and vanishes underground before the dust settles. Desert wanderers joke that its coiled neck looks so much like a plump cushion that more than one weary traveler has learned the hard way not to rest upon it.
 
 ## Family
@@ -44,3 +48,4 @@ Silicobra features Sand Spit (Rare, exclusive to its evolutionary line), which a
 
 - **Coil** *(Rare)* — A Poison-type setup move that simultaneously raises Attack, Defense, and Accuracy by one stage.
 - **Glare** *(Rare)* — Intimidates the foe with a piercing stare to inflict paralysis, even working on Ground-type targets.
+

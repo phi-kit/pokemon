@@ -2,6 +2,10 @@
 
 ![Chi-Yu](../../../Images/gen9/1004.jpg)
 
+## Description
+
+Chi-Yu is a small, graceful, floating goldfish Pokémon formed entirely from blazing, translucent orange-and-gold flames that ripple into flowing, gossamer-like pectoral and tail fins. Floating on either side of its fiery head are four dark, curved, jade-green and bronze comma-shaped beads arranged in pairs like luminous, wide-set eyes. Sparks and undulating fire wisps trail effortlessly from its delicate, weightless body.
+
 Four shimmering beads that sparked bitter wars of greed became the eyes of Chi-Yu, a fiery fish draped in roaring 5,400-degree flames. Swimming effortlessly through molten rock as though it were cool water, it radiates Beads of Ruin to weaken the defenses of all who gaze upon its dazzling luster. Scholars argue its deceptively petite silhouette hides one of Paldea's most volatile calamities. In collector folklore, those four cursed jewels originally formed a single crown shattered when the Four Treasures were sealed.
 
 ## Family
@@ -45,3 +49,4 @@ Chi-Yu carries the signature Ability Beads of Ruin (Unique), which passively red
 - **Ruination** *(Rare)* — A signature calamity move of the Treasures of Ruin that halves the target's remaining HP on impact.
 - **Heat Wave** *(Uncommon)* — Exhales a scorching 95-power Fire-type spread attack with a 10% burn chance, devastating opponents under Beads of Ruin.
 - **Dark Pulse** *(Uncommon)* — Releases a horrible aura for 80-power Dark-type STAB damage with a 20% flinch chance.
+

@@ -2,6 +2,10 @@
 
 ![Dugtrio](../../../Images/gen1/0051.jpg)
 
+## Description
+
+Dugtrio consists of three identical, smooth brown cylindrical mole heads emerging tightly clustered together from a single large mound of cracked earth and pebbles. Each head rises to a slightly different height, sharing the same glossy black oval eyes and large, bulbous pink noses. No limbs or lower bodies are visible beneath the rocky dirt collar.
+
 Born when three Diglett fuse into a synchronized subterranean team, Dugtrio effortlessly churns bedrock up to sixty miles beneath the surface, triggering localized tremors with its rhythmic bobbing. Because no researcher has ever glimpsed its buried lower half, campfire folklore and seasoned miners speculate that its three smiling heads crown a single, impossibly muscular colossus lurking in the deep crust. Though their heads occasionally bicker over meals, all three think identically when carving out vast earthen labyrinths.
 
 ## Family
@@ -49,3 +53,4 @@ Dugtrio retains Sand Veil (Uncommon) and the Rare Arena Trap, which traps ground
 - **Fissure** *(Rare)* — Drops the opponent into a sudden rift for an instant one-hit knockout whenever it connects.
 - **Tri Attack** *(Rare)* — Unleashes a simultaneous three-head elemental blast for 80 base Normal damage with a 20% chance to burn, freeze, or paralyze.
 - **Memento** *(Rare)* — Causes the user to faint while harshly lowering the target's Attack and Special Attack by two stages each.
+

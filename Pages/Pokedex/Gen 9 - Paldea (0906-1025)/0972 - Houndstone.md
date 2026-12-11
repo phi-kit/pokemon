@@ -2,6 +2,10 @@
 
 ![Houndstone](../../../Images/gen9/0972.jpg)
 
+## Description
+
+Houndstone is a large, gaunt, quadrupedal skeleton-hound Pokémon draped in long, tattered, dirty-white fur that hangs in heavy curtains over its ribcage and face. Mounted atop its exposed, pale-gray skull is a thick, weathered stone tombstone engraved with simple carved markings, overshadowing its glowing dark-socketed eyes. Its bony, skeletal legs and long, shaggy tail give it a spectral, weathered silhouette.
+
 Honored across Paldea as the most faithful of all Ghost types, Houndstone sleeps beneath a massive stone headstone until darkness awakens its silent patrol. Though its gaunt ribcage and eerie jaw look terrifying beneath the moon, it obeys its partner's commands with unwavering devotion and never disturbs a grave without cause. Old villagers leave polished bones by chapel gates out of respect, believing Houndstone remembers the scent of its beloved trainer long after mortal lifetimes fade.
 
 ## Family
@@ -44,3 +48,4 @@ Houndstone has Sand Rush (Uncommon), doubling its Speed in a sandstorm, as its s
 
 - **Last Respects** *(Rare)* — A devastating Ghost-type attack shared only with Basculegion that gains +50 base power for every time an ally Pokémon has fainted during the battle.
 - **Body Press** *(Uncommon)* — Uses Houndstone's solid Defense stat to deal Fighting-type coverage damage.
+

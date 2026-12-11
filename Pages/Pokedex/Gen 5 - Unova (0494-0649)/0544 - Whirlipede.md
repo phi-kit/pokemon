@@ -2,6 +2,10 @@
 
 ![Whirlipede](../../../Images/gen5/0544.jpg)
 
+## Description
+
+Whirlipede is a thick, wheel-shaped chrysalis Pokémon encased in a smooth, dark purple shell ringed with concentric lavender-gray bands and four sharp, protruding spikes around its rim. A narrow dark opening along its side reveals a pair of half-lidded, glowing yellow eyes peering out from within its armored interior. Its circular, compact silhouette resembles a heavy spiked tire.
+
 Encased within a rock-hard, spiked carapace, Whirlipede usually stays completely still, conserving energy beneath fallen bark for its looming metamorphosis. Yet the instant danger nears, it locks into a wheel and rockets forward at breakneck speed, slamming into attackers while flinging venom from its spines. Campers laugh about mistaking dormant Whirlipede for painted boulders along Pinwheel trails, a blunder remembered only after the boulder suddenly revs like an iron tire.
 
 ## Family
@@ -44,3 +48,4 @@ Whirlipede retains Poison Point, Swarm, and the Rare Hidden Ability Speed Boost.
 
 - **Steamroller** *(Rare)* — Rolls over the target as a armored Bug-type wheel with a 30% chance to flinch and double damage against Minimized foes.
 - **Iron Defense** *(Uncommon)* — Hardens Whirlipede's shell to sharply raise its Defense by two stages.
+

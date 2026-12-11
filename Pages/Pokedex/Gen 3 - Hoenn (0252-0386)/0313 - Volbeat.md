@@ -2,6 +2,10 @@
 
 ![Volbeat](../../../Images/gen3/0313.jpg)
 
+## Description
+
+A small, bipedal firefly with a deep navy-blue head, gray jacket-like torso, and a bright crimson scarf-like collar around its neck. Two curled yellow antennae rise above wide oval eyes, while a pair of translucent pale wings sprout from its back. Its bulbous yellow abdomen glows with a rounded, lantern-like contour.
+
 Gathering above pristine ponds after sundown, Volbeat flashes its bioluminescent tail to trace intricate geometric constellations across the dark sky. Each swooping loop serves as a beacon to rivals and kin, yet its sharpest maneuvers are always steered by the intoxicating, sweet scent of nearby Illumise. Midsummer stargazers along Hoenn's riverbanks still try to decipher those drifting ciphers, believing that unbroken light-rings foretell a season of clear waters and faithful companionship.
 
 ## Family
@@ -44,3 +48,4 @@ Volbeat has Illuminate (or Swarm) normally, while its Hidden Ability, Prankster 
 - **Tail Glow** *(Rare)* — Originally Volbeat's signature move, it flashes a brilliant light to drastically raise Special Attack by three full stages in a single turn.
 - **Signal Beam** *(Uncommon)* — Fires a sinister beam of Bug-type light with a 10% chance to confuse the target.
 - **Encore** *(Uncommon)* — Forces the target to repeat its last used move for three turns—exceptionally disruptive with Prankster.
+

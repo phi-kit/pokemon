@@ -2,6 +2,10 @@
 
 ![Dusclops](../../../Images/gen3/0356.jpg)
 
+## Description
+
+A bulky, mummy-like biped wrapped in thick, overlapping bands of weathered charcoal-gray cloth with jagged, loose bandages trailing from its shoulders and waist. A single glaring crimson eye gleams from the dark vertical slit of its rounded head, topped by a stubby, horn-like tuft. Enormous, clawed gray hands and sturdy, flat feet anchor its heavy, hollow-looking frame.
+
 Beneath its mummy-like wrappings, Dusclops houses an utterly hollow void that acts like a localized black hole, pulling in anything unfortunate enough to cross its path without ever returning it. By swaying its stubby hands in eerie, rhythmic arcs, it mesmerizes foes into stepping willingly toward its gaping core. Arcane theorists believe those tattered bandages serve less as armor than as containment seals, preventing the Ghost-type's bottomless interior from tearing open a permanent rift into the spirit realm.
 
 ## Family
@@ -45,3 +49,4 @@ Dusclops has Pressure (Uncommon) to double opposing PP consumption and Hidden Ab
 - **Trick Room** *(Uncommon)* — Reverses turn order for five turns so slower Pokémon act first.
 - **Pain Split** *(Uncommon)* — Adds the user's and target's current HP together and divides it evenly, healing low-HP Dusclops while chunking bulky foes.
 - **Shadow Punch** *(Uncommon)* — Throws a ghostly punch from the shadows that bypasses accuracy checks and never misses.
+

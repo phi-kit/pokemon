@@ -2,6 +2,10 @@
 
 ![Malamar](../../../Images/gen6/0687.jpg)
 
+## Description
+
+Malamar is an inverted, tall cephalopod Pokémon with a sleek, dark navy-blue upper torso patterned with glowing golden-yellow oval spots and a pale lavender lower body. Two massive, blade-like blue fins flare from its waist, while thick, undulating pink-and-white tentacles crown its head like flowing hair above a sharp, hooked white beak. Its glaring yellow eyes sit upside down beneath its tentacled crest, and two long arms extend downward from its shoulders.
+
 Wielding the strongest hypnotic powers of any known Pokémon, Malamar bends others to its will with undulating bioluminescent strobes before ensnaring prey in barbed tentacles. History remembers villains who harnessed its mind control for catastrophic schemes, yet Malamar's cold gaze suggests it harbors grander designs of its own. Community conspiracy theories posit that scattered Malamar pods silently coordinate global ocean currents and shadowy syndicates, patiently waiting beneath the waves for an unseen signal.
 
 ## Family
@@ -45,3 +49,4 @@ Malamar features Suction Cups and the Rare Contrary as standard abilities, with 
 - **Topsy-Turvy** *(Rare)* — The Inkay line's signature Generation 6 move, flipping all positive and negative stat changes on the target to their exact opposites.
 - **Superpower** *(Uncommon)* — Unleashes a massive Fighting-type blow that, under Contrary, raises Malamar's Attack and Defense by one stage each instead of lowering them.
 - **Psycho Cut** *(Uncommon)* — Tears at the target with blades of psychic energy for physical Psychic-type damage with an increased critical-hit ratio.
+

@@ -2,6 +2,10 @@
 
 ![Spoink](../../../Images/gen3/0325.jpg)
 
+## Description
+
+A small, plump gray piglet with a flat, upturned pink snout, floppy triangular ears, and wide, glossy black eyes. Balanced precariously atop its head is a large, gleaming pale-pink pearl framed by small forehead creases. In place of legs, its lower body spirals tightly into a bouncy, spring-like black coil.
+
 Perched upon a tightly coiled tail, Spoink must bounce relentlessly from dawn through midnight, for the rhythmic jolt alone keeps its tiny heart pumping. Resting atop its crown sits a gleaming Clamperl pearl that amplifies its psychic waves—and which it perpetually seeks to trade up for a grander orb. Trainers speak in hushed awe of this tragic biology, half-wondering how a creature that literally cannot stop springing ever dreams without losing its beat.
 
 ## Family
@@ -43,3 +47,4 @@ Spoink has Thick Fat (Uncommon), halving Fire and Ice damage, or Own Tempo (Unco
 
 - **Bounce** *(Uncommon)* — Springs high into the air on its coiled tail before slamming down with a 30% chance to paralyze.
 - **Psyshock** *(Uncommon)* — Materializes a psychic wave that deals special damage calculated against the target's physical Defense.
+

@@ -2,6 +2,10 @@
 
 ![Spheal](../../../Images/gen3/0363.jpg)
 
+## Description
+
+A perfectly round, chubby seal pup with smooth light-blue fur across its upper body, a cream-colored belly, and small white circular spots dotting its back. Two stubby, paddle-like flippers jut from its sides above a tiny notched tail fin. Wide, cheerful dark eyes, a button nose, and two tiny white fangs peeking from its smile give it a plush, buoyant silhouette.
+
 Wrapped in buoyant blubber and dense downy fur, Spheal bounces cheerfully across frigid ice floes, rolling like a fuzzy sphere because waddling on tiny flippers takes far too long. Herds gather at mealtime to clap their fins in unison whenever an elder brings up fresh catch from beneath the pack ice. Mariners across cold northern straits consider a chorus of clapping Spheal a welcome omen of calm currents and plentiful fishing waters.
 
 ## Family
@@ -44,3 +48,4 @@ Spheal has Thick Fat (Uncommon), halving Fire and Ice damage, or Ice Body (Uncom
 
 - **Ice Ball** *(Uncommon)* — Originally introduced with the Spheal line, it rolls an icy sphere for five turns, doubling in power with each consecutive hit.
 - **Aurora Beam** *(Uncommon)* — Fires a rainbow-colored freezing beam with a 10% chance to lower Attack.
+

@@ -2,6 +2,10 @@
 
 ![Orbeetle](../../../Images/gen8/0826.jpg)
 
+## Description
+
+Orbeetle is a bipedal, ladybug-like Pokémon with a small, dark navy body and slender limbs overshadowed by an enormous, dome-shaped crimson carapace patterned with seven glowing yellow-rimmed dark spots. Its narrow head features large, glowing pale-blue compound eyes, yellow-tipped antennae, and a sleek dark collar framing its neck. Translucent, iridescent wings tuck neatly beneath its oversized, UFO-like shell.
+
 Hovering silently above Galar's hedgerows, Orbeetle channels psychic energy from its massive, dome-shaped brain to scan everything within a six-mile radius. As its glowing spots pulse in hypnotic rhythms, it can subtly steer the thoughts of nearby trainers and wild Pokémon alike. Rural shepherds have long whispered that its midnight flights inspired tales of alien visitors, though local naturalists insist it is merely an unusually cerebral beetle keeping watch over its woodland territory.
 
 ## Family
@@ -49,3 +53,4 @@ Orbeetle has Swarm and Frisk (Uncommon), which reveals opposing held items upon 
 - **Mirror Coat** *(Rare)* — A Psychic-type counterattack that retaliates for double the damage of the last special attack Orbeetle received that turn.
 - **Sticky Web** *(Rare)* — Deploys a sticky net across the opponent's side of the field, lowering the Speed of grounded foes entering battle.
 - **Hypnosis** *(Uncommon)* — A Psychic-type status move that lulls the target to sleep, enabling Orbeetle to set up screens or Calm Mind.
+

@@ -2,6 +2,10 @@
 
 ![Jolteon](../../../Images/gen1/0135.jpg)
 
+## Description
+
+Jolteon is a lean, angular quadrupedal fox covered in sharp, spiky bright-yellow fur bristling outward across its back and rump, with no visible tail. A jagged, needle-like ruff of pure white fur encircles its neck, contrasting with its sleek yellow legs and small dark-clawed paws. Long, pointed ears with dark interiors frame fierce, focused dark eyes and a sharp muzzle.
+
 Every strand of Jolteon's bristling fur charges with static electricity, amplifying faint cellular currents into jagged ten-thousand-volt discharges when startled or provoked. As it sprints across storm-swept plains, negative ions crackle audibly around its mane, stiffening its pelt into razor-sharp needles it launches like darts. Trainers joke that petting an excited Jolteon feels like grabbing a live wire, while rural villagers once used sheds of its electrified fur as improvised lightning rods.
 
 ## Family
@@ -43,3 +47,4 @@ Jolteon's standard Ability is Volt Absorb (Uncommon, healing 25% HP when struck 
 
 - **Pin Missile** *(Uncommon)* — Jolteon's classic spiky-fur barrage, firing two to five 25-power Bug needles in a single turn.
 - **Volt Switch** *(Uncommon)* — Fires a 70-power Electric bolt at blistering Speed and immediately pivots to a teammate.
+

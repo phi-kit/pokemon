@@ -2,6 +2,10 @@
 
 ![Bulbasaur](../../../Images/gen1/0001.jpg)
 
+## Description
+
+Bulbasaur is a compact, sturdy quadruped with smooth blue-green skin mottled with darker teal-green geometric patches across its head and flanks. It has wide crimson-red eyes, pointed ear-like crests, a broad mouth with tiny upper fangs, and stout three-clawed legs. A large, tightly layered emerald-green plant bulb sits grafted directly onto its back, giving it an unmistakable low-slung silhouette.
+
 Born with a symbiotic plant bulb grafted onto its back, Bulbasaur can survive for days without eating by basking in bright sunlight to photosynthesize nutrients directly into its bloodstream. Its thick, mottled hide stores moisture during dry seasons, while agile vines concealed beneath the bulb's petals lash out to snare fruit or ward off predators. Rural Kanto elders say a sleeping Bulbasaur marks fertile, unpolluted soil, and longtime researchers debate whether the seed chooses its host at birth or awakens from ancient spores carried on the forest wind.
 
 ## Family
@@ -44,3 +48,4 @@ Bulbasaur's standard Ability is Overgrow, an Uncommon starter-exclusive trait th
 
 - **Power Whip** *(Uncommon)* — Violently lashes the target with thick vines for 120 base power, serving as one of the strongest physical Grass-type attacks available.
 - **Leech Seed** *(Uncommon)* — Plants a parasitic seed on the foe that drains one-eighth of its maximum HP at the end of every turn and restores it to the user.
+

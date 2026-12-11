@@ -2,6 +2,10 @@
 
 ![Spewpa](../../../Images/gen6/0665.jpg)
 
+## Description
+
+Spewpa is a small, oval-shaped pupa Pokémon completely bundled inside a dense, jagged cloak of white fur speckled with small, colorful square flecks. Only its dark-gray face peeks through the top of the cocoon, showcasing wide, solemn eyes with square pupils and a tiny flat mouth. A single dark, tuft-like sprout rises from the crown of its white shell, while stubby gray feet barely protrude from beneath.
+
 Concealed in cool forest shadows, Spewpa hunkers down inside a resilient shell bristling with sharp fur that turns aside avian beaks. When threatened, it sprays irritating powder rather than fleeing, letting Shed Skin mend minor injuries in stillness. Its blank, unblinking eyes have spawned eerie woodland rumors that Spewpa silently memorizes every traveler crossing its grove. Hikers prefer stepping softly past its moss-draped thickets rather than testing its patience.
 
 ## Family
@@ -43,3 +47,4 @@ Spewpa has Shed Skin as its standard ability, giving it a 30% chance each turn t
 
 - **Iron Defense** *(Uncommon)* — Hardens its furry cocoon-like body to sharply raise its Defense stat by two stages.
 - **Bug Bite** *(Uncommon)* — Chomps the opponent for Bug-type damage while stealing and consuming any held Berry.
+

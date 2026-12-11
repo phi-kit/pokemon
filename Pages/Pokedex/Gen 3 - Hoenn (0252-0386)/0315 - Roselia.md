@@ -2,6 +2,10 @@
 
 ![Roselia](../../../Images/gen3/0315.jpg)
 
+## Description
+
+A petite, leafy humanoid with a slender lime-green body, a dark green skirt-like tunic, and three spiky green hair-like thorns crowning its head. In place of hands, it bears a vivid crimson rose on its right arm and a deep sapphire-blue rose on its left. Long, delicate eyelashes frame its bright red eyes above a pale yellow collar.
+
 Nurtured by pure spring water, Roselia blooms with vibrant red and blue roses whose soothing fragrance lulls unwary foes into dropping their guard. Beneath that calming veil, however, it fires needle-sharp thorns tipped with potent venom whenever its garden sanctuary is threatened. Horticulturalists read the luster of its twin blossoms as a barometer of watershed health, while old dueling ballads warn of beauty that perfumes the air moments before it stings.
 
 ## Family
@@ -45,3 +49,4 @@ Roselia can have Natural Cure (Uncommon), healing status conditions whenever it 
 - **Aromatherapy** *(Uncommon)* — Releases a soothing floral scent that cures all status conditions across the user's entire party.
 - **Petal Dance** *(Uncommon)* — Unleashes a flurry of petals for two to three turns of heavy Grass-type damage before confusing the user.
 - **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes that poison—or badly poison with two layers—grounded foes switching in.
+

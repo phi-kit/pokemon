@@ -2,6 +2,10 @@
 
 ![Goomy](../../../Images/gen6/0704.jpg)
 
+## Description
+
+Goomy is a tiny, soft-bodied gastropod Pokémon made of glossy, pale lavender slime with a darker purple underside and two bright green oval spots on each cheek. Its rounded, blob-like silhouette features two pairs of stubby antennae—one short pair in front and a longer, waving pair behind—above tiny black bead-like eyes and a wavy, cheerful mouth.
+
 Often called the weakest of all Dragon-type Pokémon, Goomy survives in damp, moss-draped hollows beneath a glistening mucus coat that shields its delicate hide from dehydration and predators alike. Its two supple horns quiver to read subtle shifts in humidity and scent, guiding the near-blind creature whenever it crawls out after rainfall. Though mocked by proud tamers, old swamp folklore reveres Goomy as an emblem of quiet perseverance—a humble droplet destined to outlast storms and grow into a gentle colossus.
 
 ## Family
@@ -44,3 +48,4 @@ Goomy has the Uncommon Sap Sipper (absorbing Grass moves for an Attack boost) an
 - **Muddy Water** *(Uncommon)* — Washes over opposing Pokémon with a 90-base-power Water-type wave that carries a 30% chance to lower their accuracy.
 - **Acid Armor** *(Uncommon)* — Liquefies its gelatinous body to sharply increase its Defense stat by two stages.
 - **Dragon Pulse** *(Uncommon)* — Generates a shock wave of pure draconic energy for consistent 85-base-power special Dragon-type STAB damage.
+

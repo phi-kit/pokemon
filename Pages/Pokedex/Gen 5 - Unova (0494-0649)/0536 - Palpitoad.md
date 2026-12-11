@@ -2,6 +2,10 @@
 
 ![Palpitoad](../../../Images/gen5/0536.jpg)
 
+## Description
+
+Palpitoad is a stout, bipedal toad Pokémon with a vibrant blue body, pale cream belly, and prominent dark-blue spherical bumps crowning its head and shoulders. Its broad face features expressive orange eyes, a wide smiling mouth, and small rounded ears, while a thick blue tail extends behind its short, webbed legs. Its armless torso gives it a distinct, bottom-heavy posture.
+
 Thriving equally along muddy riverbanks and submerged reedbeds, Palpitoad ensnares unwary prey with a whip-quick, adhesive tongue. When the resonant sacs crowning its head begin to throb, they generate low-frequency shockwaves strong enough to churn pond water into froth and rattle nearby boulders. Anglers liken its booming twilight chorus to a wetland subwoofer, and Moor of Icirrus folklore claims synchronized Palpitoad vibrations awaken sleeping mud-dwellers after long winters.
 
 ## Family
@@ -44,3 +48,4 @@ Palpitoad pairs Swift Swim and Hydration with the Uncommon Hidden Ability Water 
 
 - **Muddy Water** *(Uncommon)* — Strikes all opposing foes with a surging torrent of muddied water that has a 30% chance to drop accuracy.
 - **Echoed Voice** *(Uncommon)* — Resonates through Palpitoad's vibrating head bumps, growing stronger with each consecutive use.
+

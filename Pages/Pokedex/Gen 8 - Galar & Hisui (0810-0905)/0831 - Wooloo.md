@@ -2,6 +2,10 @@
 
 ![Wooloo](../../../Images/gen8/0831.jpg)
 
+## Description
+
+Wooloo is a round, cloud-like sheep Pokémon enveloped in a thick, billowy coat of snow-white fleece that hides most of its compact body. Its small, dark brown face peers out from the wool with wide golden eyes featuring horizontal pupils, flanked by two short, braided white tufts of wool hanging like pigtails on either side of its head. Four tiny dark-brown hooves protrude neatly from the bottom of its spherical silhouette.
+
 Wrapped in endlessly thick curls that regrow completely within three months, Wooloo can tumble off steep cliffs and bounce away completely unharmed. Gentle and conflict-averse by nature, it prefers curling up and rolling briskly out of harm's way rather than trading blows. Travelers passing Postwick fondly compare grazing herds to low-drifting summer clouds, and popular folklore holds that counting leaping Wooloo at dusk guarantees dreamless sleep.
 
 ## Family
@@ -42,3 +46,4 @@ Wooloo's standout standard Ability is Fluffy (Rare), which halves damage taken f
 
 - **Cotton Guard** *(Rare)* — Wraps Wooloo in thick fluff to drastically raise its Defense by three stages in a single turn.
 - **Double-Edge** *(Uncommon)* — A 120-power Normal-type charge that deals heavy damage at the cost of one-third recoil.
+

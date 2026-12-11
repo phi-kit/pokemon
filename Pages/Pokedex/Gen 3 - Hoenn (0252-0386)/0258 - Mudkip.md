@@ -2,6 +2,10 @@
 
 ![Mudkip](../../../Images/gen3/0258.jpg)
 
+## Description
+
+A small, quadrupedal amphibian with smooth light-blue skin, a pale cyan underside, and a tall vertical dorsal fin crowning its large head. Bright orange, three-pronged gill spikes fan out from both cheeks beside its round black eyes and wide mouth. A broad, translucent pale-blue tail fin extends straight behind its stubby legs.
+
 The broad fin crowning Mudkip’s head functions as a hyper-sensitive radar, reading subtle shifts in river currents and breeze without ever needing to open its eyes. Despite its pint-sized frame and endearing, wide-eyed grin, it packs enough explosive strength to heave massive boulders aside when carving out mudflat dens. Riverside villagers cherish its gentle nature and uncanny flood sense, noting that wild Mudkip always climb to high ground before flash rains strike. At night, it buries itself in cool riverbank silt to rest.
 
 ## Family
@@ -43,3 +47,4 @@ Mudkip has Torrent as its standard Ability, increasing Water-type move power by 
 
 - **Muddy Water** *(Uncommon)* — Launches a surging wave of murky water at all opposing foes, carrying a 30% chance to lower their accuracy.
 - **Whirlpool** *(Uncommon)* — Traps the target inside a violent watery vortex for four to five turns, inflicting residual damage each round.
+

@@ -2,6 +2,10 @@
 
 ![Aurorus](../../../Images/gen6/0699.jpg)
 
+## Description
+
+Aurorus is a tall, elegant quadrupedal dinosaur Pokémon with a sleek icy-blue body, pale white underbelly, and dark-blue accents along its sturdy, pillar-like legs. Flowing, ribbon-like translucent sails glowing in shifting hues of pink, gold, and turquoise cascade from the top of its head down its long, slender neck. Large, diamond-shaped sky-blue crystals stud its flanks and tail, framing its serene, lash-lined golden eyes.
+
 Channeling frigid energy through diamond-shaped ice crystals along its flanks, Aurorus instantaneously encases attacking foes in towering walls of solid ice. When danger threatens, its Refrigerate-infused cry unleashes blinding blizzards capable of freezing entire mountain passes in minutes. Northern legends remember an ancient matriarch frozen perfectly within glacial ice, claiming she still glows faintly beneath the permafrost whenever auroras ripple across Kalosian peaks at winter solstice.
 
 ## Family
@@ -45,3 +49,4 @@ Aurorus has the Rare Refrigerate as its standard ability, transforming Normal-ty
 - **Freeze-Dry** *(Rare)* — A chilling special Ice-type attack that carries a 10% freeze chance and breaks type conventions by hitting Water-types for super-effective damage.
 - **Hyper Beam** *(Uncommon)* — Fires a 150-base-power beam that Refrigerate converts into an overwhelming Ice-type STAB nuke, requiring Aurorus to recharge on the following turn.
 - **Blizzard** *(Uncommon)* — Unleashes a howling 110-base-power Ice-type storm hitting all adjacent foes that never misses under Snow Warning.
+

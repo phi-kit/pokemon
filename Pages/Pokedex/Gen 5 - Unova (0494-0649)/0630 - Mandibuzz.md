@@ -2,6 +2,10 @@
 
 ![Mandibuzz](../../../Images/gen5/0630.jpg)
 
+## Description
+
+Mandibuzz is a large, imposing vulture Pokémon with shaggy dark-brown plumage, broad ragged wings, and a pale pink neck collared by a thick ruff of fluffy off-white feathers. A curved bone ornaments the top of its pink head like a hairpin, while a jagged rib-like bone skirt encircles its waist. Sharp, heavy-lidded eyes, a hooked dark beak, and sturdy pink talons complete its rugged scavenger silhouette.
+
 Circling silently on desert updrafts, Mandibuzz spots weakened prey from miles above before sweeping down to claim what the wasteland leaves behind. It meticulously arranges scavenged bones into high cliffside nests, polishing certain ribs and skulls as trophies of rank. Outland folklore portrays these matriarchs as both grim reapers of the dunes and fierce caretakers who groom their Vullaby broods with surprising tenderness. Watchful travelers know never to linger beneath a canyon rim littered with sun-bleached marrow.
 
 ## Family
@@ -45,3 +49,4 @@ Mandibuzz retains Big Pecks, the Uncommon Overcoat, and the Uncommon Hidden Abil
 - **Foul Play** *(Uncommon)* — Mandibuzz's signature offensive tool, turning boosted physical sweepers' own Attack stats into massive Dark-type damage.
 - **Roost** *(Uncommon)* — Restores 50% of Mandibuzz's high HP while temporarily grounding its Flying type for the turn.
 - **Defog** *(Uncommon)* — Clears entry hazards, screens, and terrains from the field while lowering the target's evasion.
+

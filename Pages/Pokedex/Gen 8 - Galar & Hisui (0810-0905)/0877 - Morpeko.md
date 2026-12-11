@@ -2,6 +2,10 @@
 
 ![Morpeko](../../../Images/gen8/0877.jpg)
 
+## Description
+
+Morpeko is a small, round-bodied hamster-like Pokémon with stubby limbs, tiny rounded ears, and a sleek patch-patterned coat. In its Full Belly Mode, its fur is bright yellow, warm brown, and dark charcoal with cheerful black dot eyes and rosy pink cheeks; in its Hangry Mode, its coat shifts to deep purple and black with fierce, glowing red eyes and jagged, angry facial markings.
+
 Morpeko's cheek sacs continuously generate electricity, burning through calories so rapidly that it carries roasted seeds everywhere like emergency rations. When hunger finally overwhelms its metabolism, hormones shift its fur to violet and plunge it into Hangry Mode, swapping serene curiosity for reckless aggression. Competitive trainers joke that Aura Wheel changes type alongside its blood sugar, while Galarian trail guides warn travelers never to eat snacks audibly near tall grass unless they want an ambush.
 
 ## Family
@@ -49,3 +53,4 @@ Morpeko has only one Ability, Hunger Switch (Unique). At the end of every turn, 
 - **Aura Wheel** *(Unique)* — Morpeko's signature 110-power physical attack that raises Speed by one stage and shifts between Electric-type (Full Belly Mode) and Dark-type (Hangry Mode).
 - **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before switching Morpeko out.
 - **Seed Bomb** *(Uncommon)* — An 80-power Grass-type physical attack that covers Ground-types trying to wall Aura Wheel.
+

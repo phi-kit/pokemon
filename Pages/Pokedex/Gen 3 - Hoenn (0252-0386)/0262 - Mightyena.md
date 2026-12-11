@@ -2,6 +2,10 @@
 
 ![Mightyena](../../../Images/gen3/0262.jpg)
 
+## Description
+
+A lean, wolf-like quadruped coated in sleek silver-gray fur with a thick, jagged mane of jet-black fur sweeping from its head down its spine and across its lower legs. Sharp triangular ears rise above fierce yellow-and-red eyes and a dark-tipped snout lined with prominent fangs. Its long, ragged black tail trails low behind its athletic frame.
+
 Mightyena hunts in disciplined, silent packs whose members flank prey with eerie coordination, striking only when the pack leader signals the ambush. Its ancestral pack instinct runs so deep that it will never betray a Trainer it deems truly worthy, obeying complex commands without a flicker of hesitation. When agitated, it flattens its glossy mane and emits low, vibrating growls that echo through moonlit thickets. Countryside lore tells of lone hikers safely guided out of pitch-black woods by watchful packs recognizing calm courage.
 
 ## Family
@@ -44,3 +48,4 @@ Mightyena features Intimidate to lower foes' Attack on entry or Quick Feet (Unco
 
 - **Sucker Punch** *(Uncommon)* — A swift Dark-type priority strike that punishes attacking foes before they can act.
 - **Crunch** *(Uncommon)* — Bites down with dark-infused fangs, dealing strong Dark-type damage with a 20% chance to lower the target's Defense.
+

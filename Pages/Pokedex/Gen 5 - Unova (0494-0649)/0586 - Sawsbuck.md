@@ -2,6 +2,10 @@
 
 ![Sawsbuck](../../../Images/gen5/0586.jpg)
 
+## Description
+
+Sawsbuck is a tall, graceful stag Pokémon with a rich brown coat, cream-colored underbelly and stockings, and an elaborate pair of branching brown antlers that grow lush seasonal foliage. In spring its antlers burst with pink blossoms, in summer with full green leaves, in autumn with crimson foliage, and in winter with white frost-rimmed branches paired with a shaggy white neck ruff. Long, slender legs and a calm, narrow muzzle complete its regal cervid silhouette.
+
 Wherever Sawsbuck migrates, the living flora crowning its sweeping antlers blooms, ripens, and sheds in perfect lockstep with the turning year. Dominant stags with the fullest seasonal foliage lead herds across shifting territories, locking ornamented antlers in ceremonial bouts each autumn. Ancient woodland folklore revered Sawsbuck as guardians of the forest cycle, claiming that finding a naturally shed antler brings lifelong harmony with the land. Painters travel for miles just to capture its blossom-crowned spring silhouette.
 
 ## Family
@@ -49,3 +53,4 @@ Sawsbuck shares Chlorophyll, the Uncommon Sap Sipper, and the Rare Hidden Abilit
 - **Horn Leech** *(Rare)* — Originally Sawsbuck's signature Grass-type attack, goring the foe to restore HP equal to half of the physical damage inflicted.
 - **Headbutt** *(Uncommon)* — A Normal-type STAB strike whose 30% flinch rate jumps to a frustrating 60% under Serene Grace.
 - **Megahorn** *(Rare)* — Charges with its seasonal antlers for 120-power physical Bug-type coverage.
+

@@ -2,6 +2,10 @@
 
 ![Terrakion](../../../Images/gen5/0639.jpg)
 
+## Description
+
+Terrakion is a massive, heavily muscled ox-like Pokémon with a bulky, boulder-gray body, dark-brown armored shoulder plates, and thick, pillar-like legs. Two huge, curved tan-orange horns sweep outward from its wide, rugged head, framing its fierce red eyes and dark-brown facial mask. A broad, heavy chest and compact, jagged tail emphasize its immovable, fortress-like build.
+
 Built like a living battering ram, Terrakion can pulverize a thick castle wall with a single charge fueled by righteous fury. During the ancient blaze that scarred Unova’s woods, it shattered stone barriers so fleeing Pokémon could escape unscathed. While its immense bulk shakes valleys beneath its hooves, campfire lore portrays it as surprisingly gentle around small, frightened creatures. Trainers who encounter its stony gaze say one stomp carries the weight of a mountain standing guard.
 
 ## Family
@@ -43,3 +47,4 @@ Terrakion carries the Rare ability Justified, raising its formidable 129 base At
 
 - **Sacred Sword** *(Rare)* — The signature 90-power Fighting-type sword slash of the Swords of Justice, completely ignoring the opponent's Defense boosts.
 - **Close Combat** *(Uncommon)* — Unleashes a devastating 120-power Fighting-type assault at the cost of lowering Terrakion's defenses.
+

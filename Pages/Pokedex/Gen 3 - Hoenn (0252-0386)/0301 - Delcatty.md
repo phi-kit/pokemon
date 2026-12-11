@@ -2,6 +2,10 @@
 
 ![Delcatty](../../../Images/gen3/0301.jpg)
 
+## Description
+
+A sleek, graceful feline with a slender cream-colored body and rich purple fur draping across its head, back, and long, tufted tail. A puffy, pillow-like purple collar encircles its neck, while tall, pointed purple ears rise above serene, closed eyes. Delicate cream legs and small paws lend it an aristocratic silhouette.
+
 Delcatty refuses to keep a permanent den, drifting from sunlit verandas to mossy hollows whenever the mood strikes and abandoning any resting spot the instant it is disturbed. Its velvety coat, awakened by the lunar shimmer of a Moon Stone, makes it a darling of Hoenn Contest halls, though it becomes lively mostly at dusk. Veteran Coordinators joke that no Trainer truly owns a Delcatty; rather, the feline grants temporary companionship only so long as its cushions stay warm and its whims go unchallenged.
 
 ## Family
@@ -42,3 +46,4 @@ Delcatty shares Cute Charm (Uncommon) and its evolutionary line's signature Norm
 
 - **Assist** *(Rare)* — Calls upon a random move from a teammate's moveset, enabling unpredictable tactical combos.
 - **Sing** *(Uncommon)* — Lulls the target into sleep with a soothing melody.
+

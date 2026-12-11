@@ -2,6 +2,10 @@
 
 ![Swalot](../../../Images/gen3/0317.jpg)
 
+## Description
+
+A large, gelatinous lavender-purple mound ringed around its wide belly by a row of dark black diamond markings. Long, sweeping golden whiskers curl outward from both sides of its wide, red-lined mouth like an oversized mustache. Heavy-lidded red eyes and thick, malleable purple arms complete its bulky, sagging silhouette.
+
 Lacking teeth entirely, Swalot stretches its cavernous maw wide enough to engulf whole rubber tires, boulders, and anything else drifting into reach. To soften stubborn meals—and ward off predators—its pores ooze a noxious, toxic slime that coats its targets before digestion begins. Harbor junkyard crews sometimes tolerate a resident Swalot as an unstoppable living incinerator, though locals strictly warn newcomers never to linger near one after a heavy meal.
 
 ## Family
@@ -44,3 +48,4 @@ Swalot retains Liquid Ooze (Rare) to punish draining moves and Sticky Hold (Unco
 - **Gastro Acid** *(Uncommon)* — Neutralizes the target's Ability with corrosive digestive fluid.
 - **Belch** *(Rare)* — Unleashes a devastating 120-power Poison-type blast once a Berry has been eaten, pairing well with Gluttony.
 - **Stockpile** *(Uncommon)* — Stores up to three charges that fortify Defense and Special Defense and power Swallow or Spit Up.
+

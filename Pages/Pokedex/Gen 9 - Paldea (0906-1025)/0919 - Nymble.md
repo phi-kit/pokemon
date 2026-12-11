@@ -2,6 +2,10 @@
 
 ![Nymble](../../../Images/gen9/0919.jpg)
 
+## Description
+
+Nymble is a tiny, quadrupedal grasshopper Pokémon with a sleek, dark charcoal exoskeleton accented by pale gray-blue stripes along its abdomen. It has a broad, triangular head with large, bright yellow compound eyes, short curved antennae, and a small serrated mouth. Its hind legs are tightly folded upward against its compact torso, giving it a crouched, spring-loaded profile.
+
 Keeping its third pair of hind legs folded tightly beneath its tiny thorax, Nymble hides among tall Paldean grasses until danger draws near. When startled, those coiled limbs snap open with explosive force, hurling this pebble-sized insect over thirty feet in a single bound. Field entomologists often lose count while surveying meadows, joking that half the grasshoppers on their tally sheets are actually the same restless Nymble photobombing from ten yards away.
 
 ## Family
@@ -43,3 +47,4 @@ Nymble has Swarm as its standard Ability, powering up Bug-type moves at low HP. 
 
 - **First Impression** *(Rare)* — Strikes with immense Bug-type force at +2 priority, but can only be executed on the first turn after entering battle.
 - **Pounce** *(Uncommon)* — Pounces onto the target with a Bug-type physical attack that lowers the target's Speed by one stage.
+

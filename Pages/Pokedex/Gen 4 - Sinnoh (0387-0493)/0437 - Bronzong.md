@@ -2,6 +2,10 @@
 
 ![Bronzong](../../../Images/gen4/0437.jpg)
 
+## Description
+
+Bronzong is a large, levitating bell-shaped metallic Pokémon with a hollow, heavy teal-blue bronze body patterned with crisp, darker teal geometric lines and rectangular engravings. Two flat, wing-like metallic arms float freely beside its flared sides, while a pair of curved handle-like arches crown its domed top. Glowing red eyes with teal pupils peer from a horizontal band across its front, framing a square, recessed mouth-like opening.
+
 Called the "Bringer of Plenty," Bronzong slept underground for two millennia before its discovery stunned modern excavators and revived ancient agricultural myths. By opening portals to distant rainclouds, its resonant bell-chimes summon life-giving downpours across parched valleys and terraced fields. Farmers still revere it as a guardian spirit of harvests, while scholars wonder if ancient civilizations sealed Bronzong away out of awe for its weather-commanding power.
 
 ## Family
@@ -46,3 +50,4 @@ Bronzong's dual standard Abilities force opponents to guess between Levitate, an
 - **Gyro Ball** *(Uncommon)* — Capitalizes on Bronzong's low Speed to deliver Steel-type damage scaling up to 150 base power against fast foes.
 - **Trick Room** *(Rare)* — Creates a bizarre area for five turns in which slower Pokémon move before faster ones.
 - **Future Sight** *(Uncommon)* — Sends a 120-power Psychic-type attack into the future that strikes the target's position two turns later.
+

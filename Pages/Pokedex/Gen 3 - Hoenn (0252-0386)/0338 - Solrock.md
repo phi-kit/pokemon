@@ -2,6 +2,10 @@
 
 ![Solrock](../../../Images/gen3/0338.jpg)
 
+## Description
+
+A spherical, weathered orange stone orb ringed evenly around its perimeter by eight jagged, flame-like yellow rock spikes. A dark gray geometric mask spans its face, framing narrow, glowing white eyes with tiny red pupils and a pair of angular cheek markings. Faint rocky fissures texture its floating, sun-shaped body.
+
 Drawing boundless energy directly from sunlight, Solrock hovers in stony silence while reading the thoughts of nearby creatures without ever altering its stoic expression. When threatened, it spins like a blazing wheel to unleash blinding solar flashes and searing psychic force. Archaeologists note that ancient sun-worshipping tribes etched its rayed silhouette onto canyon monoliths, revering the meteorite-born sentinel as an unblinking eye of the noon sky.
 
 ## Family
@@ -44,3 +48,4 @@ Solrock's sole Ability is Levitate (Uncommon), neutralizing its Ground-type weak
 - **Flare Blitz** *(Uncommon)* — Cloaks itself in intense solar fire for 120-power Fire-type physical damage with recoil and a 10% burn chance.
 - **Cosmic Power** *(Uncommon)* — Fortifies both Defense and Special Defense by one stage using celestial energy.
 - **Morning Sun** *(Uncommon)* — Restores 50% of its max HP normally, or two-thirds in harsh sunlight.
+

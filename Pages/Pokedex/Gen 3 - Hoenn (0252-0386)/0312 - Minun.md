@@ -2,6 +2,10 @@
 
 ![Minun](../../../Images/gen3/0312.jpg)
 
+## Description
+
+A tiny, cream-colored bipedal rodent with tall, sky-blue-tipped ears, matching blue paws, and a flat blue tail shaped like a minus sign. Round sky-blue cheek pouches embossed with pale minus symbols sit beneath its large, glossy black eyes. Its delicate limbs and small frame mirror a compact, lively silhouette.
+
 Emitting gentle currents of negative electricity, Minun showers allies in cascading sparks whenever battle turns grim, placing its comrades' morale far above its own safety. Unlike reckless storm-chasers, it detests downpours and huddles beneath wooden eaves until rainclouds clear. Folk wisdom holds that offering a dry towel to a sheltering Minun invites harmony into a home, especially when its sparks resonate beside a partner Plusle's.
 
 ## Family
@@ -44,3 +48,4 @@ Minun's standard Ability is Minus (Uncommon), granting a 50% Special Attack incr
 - **Helping Hand** *(Uncommon)* — Boosts an ally's attack power by 50% for the turn with high priority, embodying its cheerleader theme.
 - **Switcheroo** *(Uncommon)* — Trades held items with the target faster than the eye can follow, disrupting opposing setups.
 - **Baton Pass** *(Rare)* — Transfers stat changes and Substitute to a replacement party member.
+

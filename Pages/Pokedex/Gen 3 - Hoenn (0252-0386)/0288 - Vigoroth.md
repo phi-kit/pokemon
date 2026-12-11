@@ -2,6 +2,10 @@
 
 ![Vigoroth](../../../Images/gen3/0288.jpg)
 
+## Description
+
+A wiry, energetic ape covered in spiky white fur with a bold crimson tuft flaring like a crest atop its head. Broad brown stripes band its back and shoulders, while fierce, dark-rimmed eyes glare above a wide, toothy grin. Long, sinewy arms and legs end in sharp black claws.
+
 Pulsing with a heart that races ten times faster than its prior form's, Vigoroth cannot stand still for a single moment, thrashing through treetops in a nonstop frenzy. Driven by its boundless Vital Spirit, it feels sick with stress if forced to sit idle, burning calories so rapidly it rarely stops foraging. Trainers fondly joke that Vigoroth is spending an entire lifetime's pent-up adrenaline in one chaotic sprint between two lazy naps. Even seasoned rangers give wide berth when wild troops tear across mountain trails.
 
 ## Family
@@ -42,3 +46,4 @@ Unlike its pre-evolution and evolution, Vigoroth's sole Ability is Vital Spirit 
 
 - **Focus Punch** *(Uncommon)* — Tightens its focus before unleashing a massive 150-power Fighting-type blow, though it fails if the user is hit before acting.
 - **Slash** *(Uncommon)* — Rips into the target with sharp claws for Normal-type damage and an increased critical-hit ratio.
+

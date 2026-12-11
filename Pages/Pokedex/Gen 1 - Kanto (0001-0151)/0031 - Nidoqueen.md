@@ -2,6 +2,10 @@
 
 ![Nidoqueen](../../../Images/gen1/0031.jpg)
 
+## Description
+
+Nidoqueen is a towering, heavily armored bipedal reptilian powerhouse covered in thick cerulean-blue hide with a pale cream chest plate, segmented cream belly, and pale lower jaw. It has a short, blunt forehead horn, large spiny dark-lined ears, narrowed crimson eyes, and a row of sturdy spikes running down its spine onto its thick, muscular tail. Heavy arms and legs tipped with blunt white claws complete its broad, formidable silhouette.
+
 Armored in heavy, slate-blue scales, Nidoqueen anchors the heart of its clan by shielding burrows with a body built to withstand tectonic shocks. It prefers sweeping body slams that send tremors through the earth over venomous strikes, yet its bristling needles still inject paralysis upon impact. Ancient ruins portray Nidoqueen as a guardian of underground springs, and trainers whisper that only a Moon Stone's cold radiance awakens the dormant matriarch within Nidorina.
 
 ## Family
@@ -46,3 +50,4 @@ Nidoqueen has Poison Point (Uncommon) and Rivalry (Uncommon), but gains the Rare
 - **Earth Power** *(Uncommon)* — Erupts the ground beneath the target for 90 base special Ground damage; Sheer Force removes its 10% Special Defense drop to boost its power by 30%.
 - **Sludge Wave** *(Uncommon)* — Swamps all adjacent Pokémon in a toxic wave for 95 base Poison damage, becoming a powerhouse when amplified by Sheer Force.
 - **Superpower** *(Uncommon)* — Strikes with immense physical might for 120 base Fighting damage, lowering the user's own Attack and Defense by one stage.
+

@@ -2,6 +2,10 @@
 
 ![Iron Valiant](../../../Images/gen9/1006.jpg)
 
+## Description
+
+Iron Valiant is a tall, slender, bipedal robotic warrior Pokémon with glossy, pale-white and metallic-pink armor, dark charcoal joints, and a sleek, crested helmet glowing with neon-pink LED eyes. A flared, metallic green-and-white skirt-like plating wraps around its waist, while sharp, glowing crimson-pink energy blades project from both forearms. Its graceful, angular proportions and glowing geometric accents give it a razor-sharp, cybernetic silhouette.
+
 Described in the Violet Book as a cold, relentless automaton engineered to become the strongest Psychic-type warrior, Iron Valiant stalks Area Zero with a detachable double-bladed glaive. Its Quark Drive surges across Electric Terrain, uniting the elegance of Gardevoir with the martial precision of Gallade in a single synthetic chassis. Unfazed by hesitation or mercy, it cleaves threats apart in silent flashes of light. Theorists suspect a mad inventor fused Mega-evolved blueprints from both lines, creating a guardian built for a war yet to come.
 
 ## Family
@@ -46,3 +50,4 @@ Iron Valiant exclusively possesses Quark Drive (Rare, shared among Future Parado
 - **Spirit Break** *(Rare)* — Strikes with 75-power physical Fairy-type STAB force that guarantees lowering the target's Special Attack by one stage.
 - **Moonblast** *(Uncommon)* — Unleashes a 95-power special Fairy-type STAB attack with a 30% chance to drop Special Attack.
 - **Close Combat** *(Uncommon)* — Delivers a 120-power Fighting-type STAB strike at the cost of lowering its own defenses.
+

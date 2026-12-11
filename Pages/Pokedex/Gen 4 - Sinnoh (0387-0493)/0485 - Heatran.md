@@ -2,6 +2,10 @@
 
 ![Heatran](../../../Images/gen4/0485.jpg)
 
+## Description
+
+Heatran is a bulky, quadrupedal magma-armored Pokémon with a heavy, mottled rust-brown and bright orange-red body covered in thick, dark steel-gray metal plates and banded armor. A heavy, slotted steel visor masks its wide face, revealing fierce glowing red eyes and a jagged, toothy mouth framed by sharp silver fangs. Four stout, stubby legs end in four-clawed metal feet, giving it a low, crouching, fortress-like silhouette.
+
 Forged from the churning magma of Stark Mountain, Heatran crawls effortlessly across cavern ceilings by driving its cross-shaped iron claws into solid volcanic rock. Its rugged steel armor is perpetually warped and half-melted by the searing liquid fire coursing through its veins instead of blood. Uniquely among legendary Pokémon, Heatran exists as both male and female—fueling widespread ecological theories that it is not a solitary deity, but a rare subterranean apex species born whenever tectonic cataclysms awaken.
 
 ## Family
@@ -47,3 +51,4 @@ Heatran's standard Ability is Flash Fire, an Uncommon Ability that grants comple
 - **Magma Storm** *(Unique)* — Heatran's signature move; traps the target inside a swirling 100-power vortex of molten fire for four to five turns, dealing 1/8 max HP damage each turn.
 - **Earth Power** *(Uncommon)* — Erupts the ground beneath the opponent for 90 special Ground-type coverage damage with a 10% chance to lower Special Defense.
 - **Lava Plume** *(Uncommon)* — Engulfs all adjacent Pokémon in an 80-power plume of magma with a 30% chance to inflict burns.
+

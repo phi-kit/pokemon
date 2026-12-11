@@ -2,6 +2,10 @@
 
 ![Scorbunny](../../../Images/gen8/0813.jpg)
 
+## Description
+
+Scorbunny is a petite, slender white rabbit Pokémon with tall, upright ears tipped in vibrant red-orange and accented with bright yellow patches. A small yellow bandage-like strip sits across the bridge of its nose, matching the yellow pads on the soles of its oversized, flat feet and the yellow band encircling its neck. Its streamlined body has short forelimbs, long hind legs, and a fluffy white cottontail.
+
 Built for relentless sprints, this excitable rabbit warms up by dashing in wide circles until the pads on its feet and nose radiate blistering heat. Once its internal fire sac ignites, every bounding step leaves scorched turf and sparks trailing behind its heels. Youth soccer clubs across Galar paint rabbit emblems on their pitch lines for luck, believing a wild Scorbunny's visit guarantees tireless stamina and an unstoppable opening kickoff.
 
 ## Family
@@ -43,3 +47,4 @@ Scorbunny starts with Blaze, the traditional Fire-type starter Ability that boos
 
 - **Flame Charge** *(Uncommon)* — A Fire-type physical tackle that cloaks the user in flames and raises its Speed by one stage after dealing damage.
 - **Double Kick** *(Uncommon)* — A two-hit Fighting-type attack that strikes twice in rapid succession, taking advantage of Libero's type-shifting boost.
+

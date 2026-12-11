@@ -2,6 +2,10 @@
 
 ![Claydol](../../../Images/gen3/0344.jpg)
 
+## Description
+
+A floating, matte-black clay idol with a thick, barrel-shaped torso encircled by a band of red-and-cream geometric runes and a ring of multiple glowing crimson eyes wrapping completely around its spherical head. Detached, rounded black arms hover beside its shoulders, while a wide, conical skirt-like base tapers beneath it. Pale white horizontal stripes accent its neck and lower rim.
+
 Fashioned from mud by ancient peoples twenty millennia ago, Claydol supposedly awakened when mysterious cosmic rays struck its earthen shell. It hovers on telekinetic currents, detaches its floating arms to fire Hyper Beams, and wraps itself in psychic barriers to keep rain from dissolving its clay body. Speculative lore links those awakening rays to fallen meteorites or distant stellar visitors, casting Claydol as a watchful relic of prehistoric contact.
 
 ## Family
@@ -45,3 +49,4 @@ Claydol's sole Ability is Levitate (Uncommon), giving it a valuable Ground immun
 - **Cosmic Power** *(Uncommon)* — Raises both Defense and Special Defense by one stage to reinforce Claydol's already sturdy bulk.
 - **Earth Power** *(Uncommon)* — Erupts the ground beneath the foe for reliable Ground-type special damage with a 10% Special Defense drop chance.
 - **Trick Room** *(Uncommon)* — Twists dimensions for five turns so that slower Pokémon move before faster ones.
+

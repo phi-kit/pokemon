@@ -2,6 +2,10 @@
 
 ![Ceruledge](../../../Images/gen9/0937.jpg)
 
+## Description
+
+Ceruledge is a lithe, bipedal swordsman Pokémon armored in deep midnight-violet and dark indigo plates accented by bright magenta trim. A tall, ghostly plume of blue-and-violet flames erupts from the top of its sharp, angular helmet, shading its glowing, pale-yellow eyes. In place of hands, its forearms extend seamlessly into twin, long, serrated spectral blades burning with cyan and purple fire.
+
 Forged from ancient armor steeped in bitter grudges, Ceruledge ignites twin blades of ghostly fire that slash through foes while draining their vitality through its signature Bitter Blade. Unlike the honorable Armarouge, it strikes mercilessly from blind spots, caring only for victory once battle begins. Collectors whisper that the malicious armor once belonged to a betrayed champion whose lingering regret refuses to fade across the centuries. With shadowy flames flaring from its crested helm, Ceruledge drifts silently through ruins like a vengeful ember.
 
 ## Family
@@ -46,3 +50,4 @@ Ceruledge has Flash Fire (Uncommon) for immunity to opposing Fire moves and the 
 - **Bitter Blade** *(Unique)* — Ceruledge's signature Fire-type slashing attack channels lingering regrets into its blades, healing Ceruledge for half of the damage dealt.
 - **Shadow Sneak** *(Uncommon)* — Extends its shadow to strike the target from behind with +1 priority Ghost-type damage.
 - **Psycho Cut** *(Uncommon)* — Tears at the target with blades formed of psychic power, featuring an elevated critical-hit ratio.
+

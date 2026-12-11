@@ -2,6 +2,10 @@
 
 ![Clauncher](../../../Images/gen6/0692.jpg)
 
+## Description
+
+Clauncher is a compact, crustacean Pokémon with a sleek, vibrant sky-blue carapace, creamy yellow underside, and bold black stripes wrapping around its segmented tail. Its right arm ends in a small, ordinary pincer, whereas its left arm swells into an enormous, heavy-plated blue claw banded with black and yellow markings. Two slender yellow antennae extend from its brow above narrow, intense eyes.
+
 Clauncher compresses water inside internal chambers and blasts it from an oversized right pincer with the force of a pistol shot, knocking flying insects out of midair. If its massive claw ever breaks off in a territorial duel, a fresh one regrows, and fishermen prize its shed shell meat as a delicacy. Coastal tales claim sharp-eared smugglers once listened for Clauncher's unmistakable underwater cracks at dusk to gauge whether patrol boats were idling nearby.
 
 ## Family
@@ -44,3 +48,4 @@ Clauncher's sole ability is the Rare Mega Launcher, introduced in Generation 6 a
 - **Aura Sphere** *(Rare)* — Launches a blast of aura energy that never misses and receives a massive 50% power boost from Mega Launcher.
 - **Crabhammer** *(Rare)* — Hammers the opponent with its oversized pincer for 100-base-power physical Water-type damage and an increased critical-hit ratio.
 - **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water—boosted by 50% via Mega Launcher—that carries a 20% chance to confuse the target.
+

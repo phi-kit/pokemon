@@ -2,6 +2,10 @@
 
 ![Komala](../../../Images/gen7/0775.jpg)
 
+## Description
+
+Komala is a small, plump koala Pokémon with soft pale-blue fur, a cream-colored belly, and large, fluffy round ears lined with dark charcoal-gray fuzz. Its eyes remain tightly shut above a prominent, oval black nose, while its four stubby, clawed limbs stay tightly wrapped around a thick, dark-brown wooden log cylinder. A tiny, rounded puff of pale-blue fur serves as its tail.
+
 From birth until its final breath, Komala never once opens its eyes, drifting through life in a permanent, tranquil coma sustained by the sedative toxins in the leaves it clutches and chews. Even while fast asleep, it parries predators, clings tightly to tree trunks, and changes facial expressions as vivid dreams flicker beneath its closed lids. Island storytellers wonder if Komala dreams of an ancient, sunlit eucalyptus world, calling its log-shaped pillow a lucky charm for restless sleepers.
 
 ## Family
@@ -42,3 +46,4 @@ Komala possesses the Unique Ability Comatose, exclusive to itself. Komala is per
 
 - **Sleep Talk** *(Uncommon)* — A Normal-type move that always functions for Komala due to Comatose, randomly executing one of its other known moves.
 - **Wood Hammer** *(Uncommon)* — A heavy Grass-type physical slam that deals substantial recoil damage to the user.
+

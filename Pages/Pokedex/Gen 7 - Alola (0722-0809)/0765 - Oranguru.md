@@ -2,6 +2,10 @@
 
 ![Oranguru](../../../Images/gen7/0765.jpg)
 
+## Description
+
+Oranguru is a broad, heavy-set orangutan Pokémon with shaggy charcoal-gray fur across its muscular arms and lower body, contrasted by a voluminous white-and-purple ruffled mane cascading down its back like a cloak. A striking yellow four-pointed star marking gleams on its purple forehead above calm, dark eyes and a pale muzzle. In one long-fingered gray hand, it holds a large, fan-like bundle of layered green leaves tied with a purple band.
+
 Perched silently high in the jungle canopy, Oranguru weaves leafy fans with meticulous patience and spends long afternoons meditating or tossing healing berries to wounded forest dwellers. It is intelligent enough to grip and operate Poké Balls, occasionally baffling researchers by commanding wild Pokémon as if it were a trainer itself. Island myth remembers Oranguru as the sage hermit of the treetops, an aloof tactician who watches human trials from above and intervenes only when balance falters.
 
 ## Family
@@ -44,3 +48,4 @@ Oranguru has Inner Focus, Telepathy, and the Rare Hidden Ability Symbiosis. Tele
 
 - **Instruct** *(Unique)* — Oranguru's signature Psychic-type status move that commands the target—typically an ally in Double Battles—to immediately reuse its last executed move.
 - **Trick Room** *(Uncommon)* — A Psychic-type field move that reverses turn order for five turns so slower Pokémon act first.
+

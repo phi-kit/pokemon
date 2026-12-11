@@ -2,6 +2,10 @@
 
 ![Rookidee](../../../Images/gen8/0821.jpg)
 
+## Description
+
+Rookidee is a tiny, plump songbird Pokémon with vivid cobalt-blue plumage across its head, wings, and short tail, paired with a bright yellow breast and belly. Bold white stripes wrap around its throat and eyes, creating a mask-like pattern around its keen crimson eyes and small, pointed black beak. Its compact silhouette is topped by a small tuft of blue crown feathers and supported by thin black talons.
+
 Fearless to a fault, this tiny songbird picks fights with towering predators and keeps returning to challenge any foe that bests it. The crisp white markings beneath its eyes are said to intimidate larger birds into flinching during split-second aerial clashes. Old Galarian knights painted Rookidee crests onto their training shields, honoring the principle that true courage is measured not by wingspan, but by refusing to stay grounded.
 
 ## Family
@@ -44,3 +48,4 @@ Rookidee can have Keen Eye, which prevents accuracy drops and ignores foe evasio
 
 - **Power Trip** *(Rare)* — A Dark-type physical attack whose base power increases by 20 for every positive stat stage boost Rookidee has accumulated.
 - **Hone Claws** *(Uncommon)* — Sharpens its talons to raise both Attack and Accuracy by one stage.
+

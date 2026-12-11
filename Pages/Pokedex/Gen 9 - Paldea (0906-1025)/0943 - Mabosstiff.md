@@ -2,6 +2,10 @@
 
 ![Mabosstiff](../../../Images/gen9/0943.jpg)
 
+## Description
+
+Mabosstiff is a large, imposing, quadrupedal mastiff Pokémon with a dark charcoal-gray coat, a thick, flowing dark-purple mane framing its shoulders, and pale gray fur on its muzzle and paws. Its long, drooping cheeks and heavy brow frame deep-set, shadowed eyes and a broad black nose, with two small fangs peeking from its mouth. Sturdy, muscular legs and a thick, tapered tail give it a powerful, stately stance.
+
 Gentle enough to tumble playfully with young children, Mabosstiff transforms into an intimidating sentinel the instant danger threatens its chosen family or pack. It stores immense kinetic energy inside its heavy dewlap, unleashing it all in a single thunderous burst that blows enemies off their feet. Beloved across Paldea for its unwavering devotion—immortalized by tales of wounded partners healing through sheer loyalty—it embodies the noblest side of the Guard Dog trait. Even hardened bandits think twice before crossing a silent Mabosstiff.
 
 ## Family
@@ -44,3 +48,4 @@ Mabosstiff has Intimidate (Uncommon) and Guard Dog (Rare), which raises its Atta
 
 - **Comeuppance** *(Rare)* — Retaliates with greater force against the foe that last damaged Mabosstiff that turn, dealing 1.5x the damage received.
 - **Jaw Lock** *(Rare)* — Clamps onto the target with Dark-type power, trapping both Pokémon on the field.
+

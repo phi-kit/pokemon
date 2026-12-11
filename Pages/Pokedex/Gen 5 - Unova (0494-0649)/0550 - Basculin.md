@@ -2,6 +2,10 @@
 
 ![Basculin](../../../Images/gen5/0550.jpg)
 
+## Description
+
+Basculin is a sleek, predatory fish Pokémon with a dark-green scaled body, pale belly, and jagged, angular fins. Depending on its stripe form, a bold crimson or bright-blue jagged stripe runs along its flanks, matching the color of its fierce eyes and accented fin tips. A heavy, underbite-jawed mouth lined with sharp teeth gives its tapered head a rugged profile.
+
 Red-Striped and Blue-Striped Basculin erupt into frantic brawls on sight, turning quiet Unovan rivers into churning arenas of snapping jaws—though oddball strays occasionally swim peacefully within rival schools. Surprisingly prized by chefs for its flaky flesh, it remains notoriously stubborn to reel in. Regional anglers compare its endless color feud to bitter river-town rivalries, while northern folklore remembers gentler White-Striped ancestors whose restless spirits still guide Basculegion upstream.
 
 ## Family
@@ -48,3 +52,4 @@ Basculin's abilities vary by stripe: Red-Striped has the Uncommon Reckless and R
 - **Final Gambit** *(Rare)* — Sacrifices Basculin to deal fixed Fighting-type damage strictly equal to its own current HP.
 - **Head Smash** *(Rare)* — A colossal 150-power Rock-type charge that deals heavy recoil, either boosted by Reckless or negated by Rock Head.
 - **Wave Crash** *(Uncommon)* — A 120-power recoil Water-type tackle that hits for immense damage when powered by Adaptability or Reckless.
+

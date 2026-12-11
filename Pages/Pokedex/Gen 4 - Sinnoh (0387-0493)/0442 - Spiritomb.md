@@ -2,6 +2,10 @@
 
 ![Spiritomb](../../../Images/gen4/0442.jpg)
 
+## Description
+
+Spiritomb is a ghostly, swirling vortex Pokémon anchored to a cracked, tan-colored geometric keystone at its base. Its intangible, billowing purple body is speckled with bright neon-green circular orbs arranged in a wide spiral around its outer edges. At its center glows a twisted, jagged neon-green mouth and sinister, asymmetrical spiral eyes that flicker against its dark violet mist.
+
 Bound to an Odd Keystone five centuries ago for endless misdeeds, Spiritomb is a swirling vortex of one hundred eight malevolent spirits fused into a single spectral consciousness. Emerging from cracks in weathered stone, it unleashes eerie psychic waves that chill nearby air and rattle ancient shrines. Sinnoh legends tie its number directly to earthly temptations, and cautious trainers whisper that cracking a keystone releases centuries of bottled malice upon the world.
 
 ## Family
@@ -45,3 +49,4 @@ Spiritomb's standard Ability is Pressure, an Uncommon Ability that drains two PP
 - **Poltergeist** *(Rare)* — Controls the target's held item to strike for 110 physical Ghost-type power, failing only if the target holds no item.
 - **Memento** *(Rare)* — Faints to harshly drop the opponent's Attack and Special Attack by two stages each.
 - **Sucker Punch** *(Uncommon)* — Strikes with +1 priority Dark-type damage whenever the opponent chooses an attacking move.
+

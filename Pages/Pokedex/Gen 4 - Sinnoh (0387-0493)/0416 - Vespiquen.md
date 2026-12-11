@@ -2,6 +2,10 @@
 
 ![Vespiquen](../../../Images/gen4/0416.jpg)
 
+## Description
+
+Vespiquen is a tall, regal wasp-like Pokémon with a sleek black-and-yellow striped torso, a wide, bell-shaped golden honeycomb skirt lined with hexagonal red-tinted cells, and a faceted ruby-red gem embedded in its forehead. Its angular black head features sharp crimson eyes and a crowned crest, while long, slender black arms end in yellow-banded claws. Two pairs of translucent, jagged-edged wings extend from its back, framing its towering, gown-like silhouette.
+
 Crowned by a blazing red gem, Vespiquen carries an entire bustling fortress inside her honeycomb abdomen, housing loyal grubs ready to swarm at a single pheromone command. With regal flicks of her wings, she dispatches defenders to form living shields, attackers to sting intruders, or nurses to mend her wounds mid-flight. Only the rarest female Combee earns this sovereign transformation, turning her royal robes into both palace and barracks. Ancient forest lore cautions against ever plucking honey near her throne, lest the canopy erupt in buzzing wrath.
 
 ## Family
@@ -47,3 +51,4 @@ Vespiquen has Pressure as its standard Ability, an Uncommon trait usually reserv
 - **Attack Order** *(Unique)* — Vespiquen's signature offensive move; summons its grubs to strike for 90 physical Bug-type power with a high critical-hit ratio.
 - **Defend Order** *(Unique)* — Vespiquen's signature defensive move; calls its underlings to form a living shield that raises both Defense and Special Defense by one stage.
 - **Heal Order** *(Unique)* — Vespiquen's signature recovery move; commands its grubs to tend to its wounds, restoring half of its maximum HP.
+

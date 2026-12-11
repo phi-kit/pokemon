@@ -2,6 +2,10 @@
 
 ![Persian](../../../Images/gen1/0053.jpg)
 
+## Description
+
+Persian is a sleek, long-limbed quadruped cougar covered in smooth, silky cream fur with dark-rimmed triangular ears and a subtle black lining around its pointed face. Three pairs of stiff whiskers flank its narrow snout, while a vivid crimson-red oval jewel gleams prominently at the center of its forehead above narrowed, feline eyes. Its lithe torso ends in a long, slender tail that curls gracefully at the tip.
+
 Adored by aristocrats and syndicate bosses alike for its supple, mirror-smooth coat, Persian stalks marble halls with icy poise and a glowing crimson forehead gem. Its six sensitive whiskers read subtle shifts in air currents, letting it strike in an instant if anyone foolishly touches its tail or wounds its pride. Underground rumors hold that its ruby jewel channels latent psychic focus, though keepers learn quickly that its affection is strictly conditional.
 
 ## Family
@@ -47,3 +51,4 @@ Persian possesses Limber (Uncommon, granting immunity to paralysis) and Technici
 - **Pay Day** *(Rare)* — Scatters gleaming coins at the opponent for 40 base Normal damage, boosted by Technician, while generating bonus money post-battle.
 - **Power Gem** *(Uncommon)* — Fires an 80-power special Rock beam from its forehead jewel, giving Persian rare special coverage.
 - **Parting Shot** *(Rare)* — Available to Alolan Persian; lowers the target's Attack and Special Attack by one stage before immediately switching out.
+

@@ -2,6 +2,10 @@
 
 ![Grookey](../../../Images/gen8/0810.jpg)
 
+## Description
+
+Grookey is a small, bipedal green monkey-like Pokémon with a round head, large orange-rimmed eyes, and an orange-yellow muzzle and ears. Two glossy green leaves sprout from the top of its head with a small brown wooden stick tucked between them, while its hands, feet, and the tip of its long tail are shaded in warm brown. Its compact, agile build features stubby limbs and a lively, rounded silhouette.
+
 Tapping a lively rhythm with the special wooden stick tucked into its leafy tuft, this spirited monkey infuses nearby foliage with revitalizing energy. As its drumming accelerates, wilted flowers perk up and barren twigs burst into vibrant green bloom around its feet. Galarian orchard keepers welcome wandering Grookey troops during spring thaws, convinced that a forest without their percussive morning chorus will yield a bitter, stunted harvest.
 
 ## Family
@@ -43,3 +47,4 @@ Grookey possesses the standard Grass-type starter Ability Overgrow, which boosts
 
 - **Grassy Glide** *(Uncommon)* — A Grass-type physical attack that gains +1 priority whenever Grassy Terrain is active, letting Grookey strike before faster foes.
 - **Branch Poke** *(Rare)* — A swift physical Grass-type poke originally exclusive to the Grookey line and Phantump, dealing reliable early-game damage.
+

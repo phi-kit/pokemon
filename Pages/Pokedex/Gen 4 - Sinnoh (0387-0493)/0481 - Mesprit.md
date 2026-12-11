@@ -2,6 +2,10 @@
 
 ![Mesprit](../../../Images/gen4/0481.jpg)
 
+## Description
+
+Mesprit is a small, floating sprite-like Pokémon with a sleek pearl-gray body, twin flowing gray tails studded with crimson gems, and four long, trailing magenta-pink head tendrils framing its face. Its large, expressive yellow eyes sit beneath a vivid crimson oval jewel embedded in its forehead, giving it a lively, delicate appearance. Tiny slender limbs and weightless, undulating ribbons define its graceful, airborne form.
+
 Slumbering in the cavern beneath Lake Verity, Mesprit is the Being of Emotion who taught humankind to feel sorrow, joy, and the bittersweet ache of longing. Its astral spirit frequently detaches from its physical body to skim playfully across the lake's surface, yet legend warns that anyone who touches it will have all feeling drained within three days. Storytellers view this paradox as Sinnoh's oldest cautionary fable: emotion must be witnessed and cherished freely, never captured or possessed.
 
 ## Family
@@ -44,3 +48,4 @@ Mesprit's sole Ability is Levitate, an Uncommon defensive trait that suspends th
 - **Mystical Power** *(Rare)* — Exclusive to the Lake Trio; fires 70-power Psychic energy that raises the user's Attack or Special Attack (whichever is higher) by one stage.
 - **Healing Wish** *(Rare)* — Mesprit faints to completely restore the HP and cure any status condition of the teammate switched in to replace it.
 - **Future Sight** *(Uncommon)* — Foreshadows a 120-power Psychic-type strike that hits the target's slot two turns later.
+

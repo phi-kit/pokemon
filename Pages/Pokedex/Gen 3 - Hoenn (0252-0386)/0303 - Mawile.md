@@ -2,6 +2,10 @@
 
 ![Mawile](../../../Images/gen3/0303.jpg)
 
+## Description
+
+A petite, humanoid figure with a pale yellow body, black dress-like lower torso, and crimson eyes peeking beneath drooping yellow hair-like ear flaps. Growing seamlessly from the back of its head is a colossal, pitch-black set of steel-like jaws lined with interlocking rows of sharp white teeth. Small, delicate hands and slender feet contrast starkly with its enormous rear appendage.
+
 Mawile disarms wary passersby with a demure, innocent gaze, only to whip around and clamp down with massive iron-chewing jaws forged from its own warped horns. Capable of snapping steel beams cleanly in half, this cave dweller relies on deception rather than brute pursuit to subdue prey. Mountain folklore warns never to follow a shy figure smiling from a shadowed trail, while cryptozoologists still debate whether that second, slavering mouth houses an independent appetite entirely its own.
 
 ## Family
@@ -50,3 +54,4 @@ Mawile has Hyper Cutter (preventing Attack drops) or Intimidate, with Sheer Forc
 - **Play Rough** *(Uncommon)* — Tumbles with the foe for strong Fairy-type physical damage with a 10% chance to lower Attack.
 - **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that lets slow Mawile—and Mega Mawile—KO faster attackers before they move.
 - **Stockpile** *(Uncommon)* — Builds up to three defensive charges that boost Defense and Special Defense and power Spit Up or Swallow.
+

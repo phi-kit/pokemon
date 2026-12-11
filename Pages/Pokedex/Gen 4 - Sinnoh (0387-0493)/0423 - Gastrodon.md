@@ -2,6 +2,10 @@
 
 ![Gastrodon](../../../Images/gen4/0423.jpg)
 
+## Description
+
+Gastrodon is a stout, heavy-bodied sea slug Pokémon with a broad, muscular mantle and a long, gently tapering tail, appearing in either pink-and-brown with white-rimmed rounded bumps or blue-and-green with yellow-rimmed pointed ridges. Its wide head sports two prominent horn-like stalks, three small black eyes—two forward-facing and one set on the forehead—and a wide, flat mouth. A pale, rippling foot runs the length of its underside, anchoring its low, slug-like frame.
+
 Millennia ago, Gastrodon's ancestors hauled heavy spiral shells across ancient reefs before discarding that stony armor in favor of supple, mucus-sheathed agility. Only faint vestigial shell fragments remain hidden beneath its spongy hide, still divided cleanly into western rose and eastern azure lineages. Should predators strike, sticky violet slime clogs their jaws while its earthy body drinks in incoming torrents. Competitive lore reveres this unassuming sea slug as a tranquil titan capable of absorbing oceanic blasts without flinching.
 
 ## Family
@@ -49,3 +53,4 @@ Gastrodon's standard Abilities are Sticky Hold, an Uncommon trait protecting its
 - **Muddy Water** *(Uncommon)* — Unleashes a 90-power wave of murky water across all opponents with a 30% chance to lower their accuracy.
 - **Recover** *(Uncommon)* — Instantly heals half of Gastrodon's maximum HP, giving it reliable staying power as a bulky tank.
 - **Clear Smog** *(Rare)* — Fires a clump of special mud that never misses and resets all of the target's stat changes back to normal.
+

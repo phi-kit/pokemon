@@ -2,6 +2,10 @@
 
 ![Sandygast](../../../Images/gen7/0769.jpg)
 
+## Description
+
+Sandygast is a small, conical mound of damp, golden-tan sand with a wide, gaping, dark-black hollow opening in its center resembling a cavernous mouth. Two tiny, glowing black-ringed white eyes peer from the upper slope of the sand pile, while a bright red plastic toy shovel sticks upright out of its peak like a crest. Loose grains and ripples texture its uneven, slumped silhouette.
+
 Born when lingering grudges possess a forgotten heap of beach sand, Sandygast waits motionless with a plastic shovel planted atop its mound, seizing control of any child who grabs the handle. Once enthralled, the victim piles on fresh sand until the living dune swells larger, while Sandygast drains vitality through its dark, gaping mouth. Beachside parents tell eerie twilight warnings about stray shovels left in the surf, and coastal ghost-hunters swear its shifting grains still hum with seaside regrets.
 
 ## Family
@@ -45,3 +49,4 @@ Sandygast has the Rare line-exclusive Ability Water Compaction and the Hidden Ab
 
 - **Shore Up** *(Rare)* — A Ground-type recovery move exclusive to the Sandygast line that restores 50% of max HP, increasing to two-thirds during a sandstorm.
 - **Earth Power** *(Uncommon)* — A Ground-type special attack that erupts the ground beneath the foe with a 10% chance to lower Special Defense.
+

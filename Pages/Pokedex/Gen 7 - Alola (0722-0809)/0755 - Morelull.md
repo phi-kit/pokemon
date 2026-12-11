@@ -2,6 +2,10 @@
 
 ![Morelull](../../../Images/gen7/0755.jpg)
 
+## Description
+
+Morelull is a tiny, whimsical mushroom Pokémon with a slender, pale-white stalk-like body supported by three thin, root-like tendrils at the base. Three luminous, bioluminescent lilac-pink mushroom caps of varying sizes sprout from its head, each rimmed with glowing pale-pink edges and tiny dark undersides. Two small, dark, oval eyes sit neatly on its smooth white face beneath the overlapping caps.
+
 Morelull drifts along damp jungle floors after twilight on slender, root-like tendrils, scattering luminous spores that lull pursuing predators into deep slumber. Because it drains nutrients from ancient tree roots, it frequently relocates overnight to avoid killing its hosts. Mycologists note these glowing marches brighten entire groves, inspiring the enduring island belief that Morelull are wandering forest lanterns guiding lost travelers—even though anyone foolish enough to inhale their shimmering dust simply wakes up hours later in the moss.
 
 ## Family
@@ -45,3 +49,4 @@ Morelull has Illuminate, Effect Spore, and the Hidden Ability Rain Dish. Effect 
 
 - **Strength Sap** *(Rare)* — A Grass-type status move introduced for Morelull's line that lowers the target's Attack by one stage and heals the user by an amount equal to the target's Attack stat.
 - **Spore** *(Rare)* — A 100%-accurate Grass-type status move that puts non-Grass targets straight to sleep.
+

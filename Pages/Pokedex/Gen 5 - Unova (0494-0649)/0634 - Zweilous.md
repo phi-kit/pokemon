@@ -2,6 +2,10 @@
 
 ![Zweilous](../../../Images/gen5/0634.jpg)
 
+## Description
+
+Zweilous is a medium-sized, quadrupedal dragon Pokémon with a dark-blue body, ragged black fur draping over its shoulders, and two distinct, shaggy-hooded heads sprouting from long necks. Each head features a thick black mane covering its eyes, a small magenta horn crest, and a jagged, toothed jaw, while two small, tattered black wings sprout from its back. Sturdy clawed legs and a short blue tail support its twin-headed frame.
+
 Once its two heads finish devouring every scrap of food within a territory, Zweilous abandons the barren valley in search of fresher hunting grounds. Neither head gets along with its twin; they constantly snap, hiss, and race to swallow prey first, growing stronger through bitter rivalry. Dragon scholars note how its black-and-indigo plumage already hints at treads and armor plates, echoing early design lore of a living siege tank. Campers who spot claw marks carved in double rows know to pack up before dusk.
 
 ## Family
@@ -45,3 +49,4 @@ Zweilous keeps the Uncommon Hustle as its exclusive ability, turning its physica
 
 - **Outrage** *(Uncommon)* — A 120-power Dragon-type rampage that hits for colossal damage under Hustle.
 - **Head Smash** *(Rare)* — A 150-power Rock-type smash capable of overwhelming even sturdy defensive walls.
+

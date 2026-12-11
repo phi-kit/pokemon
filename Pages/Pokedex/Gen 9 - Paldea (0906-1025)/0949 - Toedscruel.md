@@ -2,6 +2,10 @@
 
 ![Toedscruel](../../../Images/gen9/0949.jpg)
 
+## Description
+
+Toedscruel is a tall, imposing mushroom Pokémon crowned with a wide, dark-gray and crimson-red spotted cap featuring glowing red, orb-like nodules along its rim. Its pale cream body flares into a pleated, skirt-like gill collar from which ten long, black-and-tan tentacle-like root appendages extend downward. Narrow, intense black eyes peer out from beneath the overhanging brow of its cap.
+
 Dwelling in dense, shadowy colonies deep within old-growth forests, Toedscruel coils ten subterranean-looking tentacles around massive tree trunks to siphon rich nutrients directly from the wood. Intruders who trample near its fungal rings risk swift retaliation, though locals carefully harvest the plump, rosy folds on its cap as a prized gourmet delicacy. Field biologists have long marveled at how closely its convergent body plan mirrors oceanic Tentacruel despite having zero shared lineage. When agitated, its pulsing Mycelium Might spores command absolute stillness.
 
 ## Family
@@ -46,3 +50,4 @@ Toedscruel exclusively carries Mycelium Might (Unique to its line). Although thi
 - **Spore** *(Rare)* — Reliably puts non-Grass targets to sleep with 100% accuracy, overriding Ability immunities via Mycelium Might.
 - **Earth Power** *(Uncommon)* — Makes the ground erupt beneath the target for 90-power special Ground-type damage with a 10% chance to lower Special Defense.
 - **Power Whip** *(Uncommon)* — Lashes the foe with its tendrils for 120-power physical Grass-type damage.
+

@@ -2,6 +2,10 @@
 
 ![Mareanie](../../../Images/gen7/0747.jpg)
 
+## Description
+
+Mareanie is a small, bulbous sea-star Pokémon with a round, pale-blue upper dome topped by a spiky lavender-purple crown of ten pointed tentacles that drape around its body like jagged hair. Bright yellow-green eyes with dark pupils peer out from beneath its tentacle fringe, set on a pale-yellow inner core lined with small purple barbs. Its lower tentacles curve inward to support its compact, spiny form.
+
 Crawling across tropical reefs, Mareanie hunts Corsola relentlessly, injecting venom from its crown spikes before snapping off and devouring their crisp pink coral branches. Any limb torn from its own body regenerates rapidly, provided its central head remains intact. Ecological lore treats Mareanie as the reef's ruthless pruner: while Alolan Corsola regrow lost tips effortlessly, fans often speculate that relentless predation helped drive ancestral Galarian colonies toward ghostly extinction. Divers still watch tidepools for scattered purple spines.
 
 ## Family
@@ -43,3 +47,4 @@ Mareanie features Limber, the Rare line-exclusive Ability Merciless, and the Unc
 
 - **Venoshock** *(Uncommon)* — A Poison-type special attack whose power doubles from 65 to 130 against poisoned foes, synergizing with Merciless.
 - **Toxic Spikes** *(Uncommon)* — A Poison-type entry hazard that poisons opposing grounded Pokémon upon switching into battle.
+

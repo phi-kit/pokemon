@@ -2,6 +2,10 @@
 
 ![Comfey](../../../Images/gen7/0764.jpg)
 
+## Description
+
+Comfey is a tiny, floating fairy-like Pokémon with a small, plump orange-brown head, cream-colored face, dark oval eyes, and a single pale-green leaf sprouting from its brow. Extending from its minuscule green body is a long, looping, vine-like ring completely adorned with bright blossoms in shades of pink, yellow, white, and blue. The circular floral wreath trails behind and around it like a vibrant, floating lei.
+
 Plucking vibrant blossoms from sunlit meadows, Comfey threads them onto its sticky, nutrient-rich vine, infusing every petal with soothing aromatic oils that never wilt while it wears them. In hospitals across Alola, its Floral Healing and calming fragrance ease anxious patients better than bitter medicine. Folk healers cherish the custom of receiving a Comfey's handmade wreath as a blessing, believing the tiny fairy weaves subtle echoes of health and quiet joy into every knotted stem.
 
 ## Family
@@ -44,3 +48,4 @@ Comfey possesses the Rare Ability Flower Veil, the Unique Ability Triage, and th
 
 - **Floral Healing** *(Unique)* — Comfey's signature Fairy-type support move that restores 50% of an ally's maximum HP, or two-thirds when Grassy Terrain is active, boosted to +3 priority by Triage.
 - **Draining Kiss** *(Uncommon)* — A Fairy-type special attack that restores 75% of the damage dealt as HP and gains +3 priority from Triage.
+

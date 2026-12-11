@@ -2,6 +2,10 @@
 
 ![Garganacl](../../../Images/gen9/0934.jpg)
 
+## Description
+
+Garganacl is a towering, bipedal rock golem Pokémon built from massive, terraced beige stone blocks draped in thick, jagged layers of white rock salt across its shoulders, chest, and crown. Its rectangular head sits nestled between colossal shoulder ledges, featuring glowing orange-yellow eyes and a horizontal mouth seam. Heavy, blocky arms and pillar-like legs give it the unmistakable silhouette of a crystalline fortress.
+
 Standing like a terraced salt-stone citadel across craggy highlands, Garganacl gently rubs its massive fingertips together to shower injured Pokémon with healing, mineral-rich salt. Wounded wild creatures instinctively gather near its towering silhouette, drawn by the purifying aura that wards off ghostly curses and lingering toxins alike. Explorers have long debated whether Garganacl's ziggurat-like shoulders inspired lost cliffside temples or gradually absorbed the memory of ancient masonry. In battle, its Salt Cure slowly erodes even steel-plated foes from the inside out.
 
 ## Family
@@ -44,3 +48,4 @@ Garganacl is defined by Purifying Salt (Unique to its line), which renders it co
 - **Salt Cure** *(Unique)* — Signature to Naclstack and Garganacl, this Rock-type attack inflicts persistent residual damage every turn, doubling to 25% max HP per turn against Steel- and Water-types.
 - **Wide Guard** *(Uncommon)* — Protects Garganacl and its allies from multi-target spread attacks for the duration of the turn.
 - **Body Press** *(Uncommon)* — Converts Garganacl's massive Defense stat into a punishing Fighting-type physical attack.
+

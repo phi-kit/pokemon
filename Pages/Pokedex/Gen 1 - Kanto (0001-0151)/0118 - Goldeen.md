@@ -2,6 +2,10 @@
 
 ![Goldeen](../../../Images/gen1/0118.jpg)
 
+## Description
+
+Goldeen is an elegant, plump goldfish with a gleaming white body splashed with vibrant crimson-orange markings across its head, back, and flanks. A single long, smooth ivory horn juts gracefully from its forehead above large, expressive dark eyes and full pink lips. Long, flowing, sheer white fins—especially its broad, ruffled, fan-like tail fin—trail behind it like silk ribbons.
+
 Celebrated as the Water Queen, Goldeen glides effortlessly at five knots while its translucent tail billows through river currents like a silk ballroom gown. Yet beneath that serene elegance lies a sharp, solitary pride: confined to a cramped glass tank, it will smash straight through thick walls with a single thrust of its forehead horn. Every spring, riverbank villagers gather to watch thousands surge upstream in shimmering ribbons, heralding the return of warm rains.
 
 ## Family
@@ -43,3 +47,4 @@ Goldeen has Swift Swim (Uncommon) and Water Veil (Uncommon, granting immunity to
 
 - **Horn Drill** *(Rare)* — Impales the opponent with a spinning horn for an instant one-hit knockout if it connects.
 - **Megahorn** *(Rare)* — Rams the foe with its sharp horn for 120 base Bug damage.
+

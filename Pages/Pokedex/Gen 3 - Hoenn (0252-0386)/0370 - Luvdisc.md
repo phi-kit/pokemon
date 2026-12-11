@@ -2,6 +2,10 @@
 
 ![Luvdisc](../../../Images/gen3/0370.jpg)
 
+## Description
+
+A flat, petite pink fish shaped almost identically to a symmetrical heart, with smooth, featureless scales and pale-cream cheek markings. A small, upturned mouth and expressive, half-lidded eyes sit near its rounded upper curve. Tiny, delicate tail contours complete its simple, unmistakable silhouette.
+
 Schooling through sunlit coral gardens, Luvdisc weaves sheltered nests among branching Corsola and flashes rosy scales whenever two swim side by side. Coastal tradition holds that couples who glimpse a wild pair are blessed with lifelong devotion, making the heart-shaped fish a cherished engagement emblem. Off the romantic boardwalks, however, pragmatic trainers quietly chuckle at an open secret: relentless fishing for Luvdisc's coveted Heart Scales sustains half of Hoenn's battle tutors.
 
 ## Family
@@ -44,3 +48,4 @@ Luvdisc has Swift Swim (Uncommon), doubling its already brisk Speed in rain, and
 - **Heart Stamp** *(Rare)* — Delivers a forceful Psychic-type blow after a cute distraction, carrying a 30% chance to flinch.
 - **Soak** *(Uncommon)* — Drenches the foe to change its typing to pure Water, removing its original STAB and resistances.
 - **Wish** *(Rare)* — Heals the Pokémon in the user's slot on the following turn for half of Luvdisc's max HP.
+

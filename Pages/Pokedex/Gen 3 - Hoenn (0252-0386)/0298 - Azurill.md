@@ -2,6 +2,10 @@
 
 ![Azurill](../../../Images/gen3/0298.jpg)
 
+## Description
+
+A tiny, round blue rodent with oversized, rounded ears lined in bright pink and a wide, tearful expression on its face. Its short, zig-zagging black tail terminates in a massive, buoyant blue sphere larger than its entire body. Two stubby, flipper-like feet poke out beneath its compact torso.
+
 Tethered to a bouncy tail brimming with essential nutrients, tiny Azurill slings its orb like a lasso to catapult itself over thirty feet through the air or bob effortlessly atop rushing streams. When startled near riverbanks, it hurls that buoyant tail toward threats while letting out piercing cries for nearby Marill. Longtime Pokédex scholars still fondly recall an old biological quirk in which some female Azurill mysteriously shifted gender upon evolving—a quirk quietly smoothed over in modern records. Today, children simply delight in watching flocks bounce like rubber balls.
 
 ## Family
@@ -44,3 +48,4 @@ Azurill has Thick Fat (Uncommon) to halve Fire and Ice damage, or Huge Power (Ra
 
 - **Bounce** *(Uncommon)* — Springs high into the air on turn one and crashes down on turn two for Flying-type damage with a 30% paralysis chance.
 - **Splash** *(Uncommon)* — Hops and flops around harmlessly with no effect, showcasing its playful baby-stage nature.
+

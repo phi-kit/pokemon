@@ -2,6 +2,10 @@
 
 ![Weepinbell](../../../Images/gen1/0070.jpg)
 
+## Description
+
+Weepinbell is a bulbous, hovering yellow pitcher-plant body with a wide, gaping pink-lipped mouth lined with two small white upper fangs and wide, vacant yellow eyes. Two broad green leaves extend sideways from its rounded flanks like fins, while a thin brown vine tipped with a curled hook sprouts from the top of its head. Dark brownish-olive spots dot its lower backside.
+
 Suspending itself from jungle boughs by a hooked rear vine, Weepinbell dangles motionless like an overgrown blossom while secreting a protective fluid so its own stomach acids never melt its rim. Once a buzzing bug wanders within reach, it sprays a dissolving mist, slices the prey with razor-sharp leaves, and gulps the remnants whole. Forest guides warn campers never to sleep beneath low-hanging branches, lest a restless Weepinbell drop onto their tent at midnight.
 
 ## Family
@@ -44,3 +48,4 @@ Weepinbell features Chlorophyll (Uncommon) for sun-doubled Speed and the Hidden 
 
 - **Gastro Acid** *(Rare)* — Neutralizes the opponent's Ability with corrosive digestive fluid.
 - **Power Whip** *(Uncommon)* — Strikes with heavy vines for 120 base physical Grass damage at 85% accuracy.
+

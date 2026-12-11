@@ -2,6 +2,10 @@
 
 ![Azumarill](../../../Images/gen2/0184.jpg)
 
+## Description
+
+Azumarill is a stout, egg-shaped, sky-blue rabbit with a white scalloped belly speckled with small white bubble-like spots. Tall, elongated blue ears with vivid pink interiors rise from its head, framing wide black oval eyes and a small mouth. Short rounded arms, flat oval feet, and a black zig-zag tail tipped with a blue sphere complete its bulky silhouette.
+
 Azumarill’s long, streamlined ears act as sensitive sonar dishes, letting it pinpoint faint underwater rustles even in murky rapids. Its spotted, bubble-like belly pattern breaks up its silhouette against churning foam, while it inflates protective air bubbles to shield Azurill or rescue drowning creatures. River wardens tell of entire families saved from flash floods by a lone Azumarill wrapping lost travelers in buoyant spheres. Beneath its playful bounce lies immense natural power, enough to shatter boulders when defending its quiet riverside burrows.
 
 ## Family
@@ -45,3 +49,4 @@ Azumarill pairs Thick Fat and the Uncommon Hidden Ability Sap Sipper with the ic
 - **Belly Drum** *(Rare)* — Cuts its own HP in half to rocket its Attack to the maximum +6 stage, setting up devastating sweeps.
 - **Play Rough** *(Uncommon)* — Roughhouses with the target for heavy Fairy-type physical damage with a 10% chance to lower the foe's Attack.
 - **Aqua Jet** *(Uncommon)* — A priority Water-type strike that lets Azumarill bypass its low Speed to finish off faster opponents.
+

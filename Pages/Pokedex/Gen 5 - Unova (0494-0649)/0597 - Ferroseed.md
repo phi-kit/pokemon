@@ -2,6 +2,10 @@
 
 ![Ferroseed](../../../Images/gen5/0597.jpg)
 
+## Description
+
+Ferroseed is a small, spherical seed Pokémon encased in a rough, metallic gray shell banded by three vertical dark-green stripes. Rows of sharp, conical metallic green spikes protrude evenly from its rounded body in every direction. Nestled between two dark ridges on its front are a pair of intense, glowing yellow eyes.
+
 Ferroseed anchors itself onto damp cavern walls by driving heavy iron thorns straight into mineral-rich stone, steadily drinking dissolved ores through its spikes. When startled, it unleashes a rapid volley of metallic barbs in every direction before rolling clumsily away down sloping tunnels. Miners claim the quiet clinking inside deep iron veins sounds like dozens of Ferroseed steadily grazing in the dark. Over decades, thriving colonies can noticeably reshape the rocky walls of ancient caves.
 
 ## Family
@@ -46,3 +50,4 @@ Ferroseed possesses the Rare standard ability Iron Barbs, which inflicts one-eig
 
 - **Gyro Ball** *(Uncommon)* — Spins rapidly into the target, dealing Steel-type physical damage up to 150 base power the slower Ferroseed is than its foe.
 - **Leech Seed** *(Uncommon)* — Saps one-eighth of the target's max HP every turn to sustain Ferroseed's defensive walling.
+

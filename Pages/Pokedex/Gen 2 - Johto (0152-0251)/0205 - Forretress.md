@@ -2,6 +2,10 @@
 
 ![Forretress](../../../Images/gen2/0205.jpg)
 
+## Description
+
+Forretress is a heavy, spherical creature encased in two thick, pale-gray metallic half-shells with a jagged seam revealing a dark crimson inner body. Four short, red-rimmed tubular cannons protrude symmetrically from the sides of its armored casing. Two narrow, piercing yellow eyes stare out from the recessed dark gap at the front.
+
 Sealed behind armor as unyielding as forged steel, Forretress anchors itself to massive trunks and fires hardened shell fragments at approaching threats. Its carapace parts only for a split second to snatch passing prey—too brief for even high-speed cameras to capture what dwells within. Because no field biologist has documented its interior anatomy, campfires around the Ilex Forest still buzz with wild rumors of a pale, many-eyed creature peering out from that shadowed gap.
 
 ## Family
@@ -46,3 +50,4 @@ Forretress relies on Sturdy to guarantee setting hazards or spinning, paired wit
 - **Spikes** *(Uncommon)* — Lays razor-sharp hazard layers that punish grounded switch-ins for up to 25% of their max HP.
 - **Gyro Ball** *(Uncommon)* — Spins at high velocity into the target, dealing up to 150 base power Steel damage the slower Forretress is compared to its foe.
 - **Rapid Spin** *(Uncommon)* — Whirls rapidly to deal damage, boost its own Speed by one stage, and clear all entry hazards and Leech Seed from its side.
+

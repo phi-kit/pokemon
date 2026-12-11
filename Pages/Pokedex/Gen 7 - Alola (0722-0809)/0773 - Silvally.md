@@ -2,6 +2,10 @@
 
 ![Silvally](../../../Images/gen7/0773.jpg)
 
+## Description
+
+Silvally is a sleek, athletic chimerical Pokémon with a streamlined white-feathered head crowned by a sweeping, angular silver-and-black crest, revealing intense, sharp metallic-gray eyes and a pointed beak-like snout. Its body combines a dark-gray furred torso, scaly forelegs with sharp avian talons, muscular hind legs, and a broad, feathered white-and-blue tail fan. A metallic collar with glowing cyan accents wraps around its neck, harmonizing its lithe, agile silhouette.
+
 When Type: Null forms an unbreakable bond of trust with its partner, it shatters its heavy control mask and awakens as Silvally, whose RKS System shifts its elemental type through specialized memory drives. Freed from torment, its silver mane shimmers as it unleashes Multi-Attack with fierce, loyal precision. Trainers who study Aether's classified archives celebrate Silvally as redemption made flesh—a man-made mimic of the Original One whose true miracle lies not in artificial armor, but in chosen friendship.
 
 ## Family
@@ -46,3 +50,4 @@ Silvally possesses the Unique Ability RKS System, exclusive to itself. By holdin
 
 - **Multi-Attack** *(Unique)* — Silvally's signature high-power physical attack whose type automatically matches the Memory Silvally is holding.
 - **Parting Shot** *(Rare)* — A Dark-type pivoting status move that lowers the target's Attack and Special Attack by one stage before switching Silvally out.
+

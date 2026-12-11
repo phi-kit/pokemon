@@ -2,6 +2,10 @@
 
 ![Ivysaur](../../../Images/gen1/0002.jpg)
 
+## Description
+
+Ivysaur has a broader, stockier quadrupedal build than Bulbasaur, covered in deeper blue-green hide patterned with dark teal spots and supported by thicker three-clawed limbs. Its triangular ears have dark interiors, its narrow crimson eyes sit beneath a firmer brow, and two small upper fangs peek from its wide jaw. The bulb on its back has blossomed into a heavy, rounded pink flower bud cradled by four broad, drooping green leaves.
+
 As nutrient reserves swell within its back, the bud on Ivysaur sprouts large, serrated leaves whose weight forces its hind legs to thicken and bear the load, preventing it from standing upright. When evolution nears, the closed pink flower radiates a sweet, heady aroma that drifts across sunlit clearings and attracts wandering Bug-type Pokémon. Kanto rangers note that groves where multiple Ivysaur gather to sunbathe burst into early spring bloom, inspiring folklore that the scent briefly reawakens dormant forest spirits.
 
 ## Family
@@ -44,3 +48,4 @@ Ivysaur retains the Uncommon starter Ability Overgrow, amplifying Grass-type att
 
 - **Power Whip** *(Uncommon)* — Swings sturdy vines with tremendous force for 120 base power, hitting physical targets hard at the cost of 85% accuracy.
 - **Petal Dance** *(Uncommon)* — Unleashes a continuous storm of petals for two to three turns at 120 base power, leaving the user confused once the rampage ends.
+

@@ -2,6 +2,10 @@
 
 ![Dewpider](../../../Images/gen7/0751.jpg)
 
+## Description
+
+Dewpider is a small, spider-like Pokémon with a lime-green, spherical cephalothorax enclosed inside a crystal-clear, shimmering blue water bubble that acts as a helmet. Two bright blue eyes with yellow markings sit on its head beneath tiny yellow mandibles, while a dark navy-blue and yellow striped abdomen trails behind. Six thin, jointed green-and-yellow legs splay outward to carry its lightweight frame.
+
 Unable to breathe dry air, Dewpider encases its head in a glistening freshwater bubble that serves as both a respirator and a surprisingly tough helmet for headbutting rivals. At dusk, it ventures along Alolan stream banks, hunting smaller bugs before slipping back beneath the reeds. Local folklore holds that its water dome acts as a living lens, preserving shimmering reflections of every moonlit brook the spider has ever crossed, though researchers note it mostly deters opportunistic birds.
 
 ## Family
@@ -43,3 +47,4 @@ Dewpider possesses the Rare line-exclusive Ability Water Bubble alongside the Hi
 
 - **Liquidation** *(Uncommon)* — A Water-type physical attack with a 20% chance to lower the target's Defense, dealing enormous damage when doubled by Water Bubble.
 - **Spider Web** *(Rare)* — A Bug-type status move that ensnares the target in sticky silk, preventing it from switching out or fleeing.
+

@@ -2,6 +2,10 @@
 
 ![Cosmoem](../../../Images/gen7/0790.jpg)
 
+## Description
+
+Cosmoem is a compact, dense, floating Pokémon consisting of a glossy, pitch-black spherical core encased within an ornate, interlocking golden shell of curving, geometric rings and pointed celestial arcs. Four tiny, glowing cyan-and-yellow pixel-like eyes shimmer across its dark central face, framed by small, starry blue accents nestled inside the golden lattice. Its symmetrical, jewel-like silhouette hovers rigidly in midair.
+
 Encased in an impenetrable indigo-and-gold shell, Cosmoem rests in absolute stillness while harboring a tiny core denser than lead, weighing nearly a metric ton despite fitting in cupped hands. Though appearing lifeless, its casing feels faintly warm as it greedily drinks in ambient starlight to fuel its metamorphosis. Ancient Alolan monarchs venerated it as the Cocoon of the Stars, and modern cosmologists compare its impossible mass to a slumbering protostar suspended inside a handheld chrysalis.
 
 ## Family
@@ -43,3 +47,4 @@ Cosmoem possesses the Uncommon Ability Sturdy, guaranteeing that it survives any
 
 - **Cosmic Power** *(Rare)* — A Psychic-type defensive status move that raises both Defense and Special Defense by one stage, reflecting Cosmoem's dense protostar shell.
 - **Teleport** *(Uncommon)* — A Psychic-type status move allowing Cosmoem to withdraw safely from battle.
+

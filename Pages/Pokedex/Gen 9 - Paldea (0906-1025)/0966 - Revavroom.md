@@ -2,6 +2,10 @@
 
 ![Revavroom](../../../Images/gen9/0966.jpg)
 
+## Description
+
+Revavroom is a bulky, hovering, multi-cylinder engine Pokémon clad in gleaming silver-and-dark-gray metallic armor with six thick, protruding exhaust pipes arrayed along its flanks. Its elongated chassis rides above three heavy, black-treaded wheels—one large central front wheel and two wide rear wheels. At its prow sits a menacing yellow-and-black eye set into a jagged, toothed grille framing a purple-gray metallic tongue.
+
 By grafting extra cylinders onto its chassis, Revavroom unleashes deafening torque from its eight-piston body while spraying toxic exhaust through twin tailpipes. It intimidates rivals by sticking out its metallic tongue and revving until sparks shower across barren badlands. Starmobile engineers famously modified these engines into roaring mobile fortresses, fueling endless trainer rumors about whether the spirit inside prefers high-octane gasoline or pure volcanic sulfur.
 
 ## Family
@@ -47,3 +51,4 @@ Revavroom has Overcoat (Uncommon), blocking powder moves and weather chip damage
 - **Spin Out** *(Unique)* — Revavroom's signature 100-power Steel-type attack slams the target with furiously spinning tires, harshly lowering Revavroom's own Speed by two stages.
 - **Shift Gear** *(Rare)* — Rotates its mechanical parts to raise Attack by one stage and sharply boost Speed by two stages in a single turn.
 - **Gunk Shot** *(Uncommon)* — Launches toxic refuse for 120-power Poison-type physical damage with a 30% chance to poison.
+

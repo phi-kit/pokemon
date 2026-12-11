@@ -2,6 +2,10 @@
 
 ![Wigglytuff](../../../Images/gen1/0040.jpg)
 
+## Description
+
+Wigglytuff is a taller, plush, pear-shaped pink creature with a large white belly patch, short rounded arms, and flat pink feet. Two very long, upright rabbit-like ears with dark interiors rise from its head on either side of a big, curled tuft of forehead hair. Its oversized, gleaming teal-blue eyes and small gentle smile sit on a soft, bouncy-looking frame.
+
 Beneath its cloud-soft, plush pelt lies an astonishing lung capacity that allows Wigglytuff to inhale air until its body swells to twenty times its normal size. When rival Wigglytuff clash over territory, they bounce against one another like giant rubber spheres until the weaker contestant yields. Guild ballads sing of eccentric Wigglytuff explorers obsessed with Perfect Apples, concealing fierce battle cunning behind an irresistibly cheerful smile.
 
 ## Family
@@ -45,3 +49,4 @@ Wigglytuff features Cute Charm (Uncommon) and the Rare Competitive, punishing In
 - **Sing** *(Rare)* — Sings a soothing melody that puts the target to sleep when it lands.
 - **Hyper Voice** *(Uncommon)* — Emits a loud 90-power sound-based blast that strikes through Substitute and hits both foes in Double Battles.
 - **Wish** *(Rare)* — Makes a healing wish that restores half of Wigglytuff's massive max HP to whichever ally is active at the end of the next turn.
+

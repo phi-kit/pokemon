@@ -2,6 +2,10 @@
 
 ![Hypno](../../../Images/gen1/0097.jpg)
 
+## Description
+
+Hypno is a tall, lean, slightly hunched yellow humanoid tapir with pointed cat-like ears, narrowed sly eyes, and a long, curved yellow nose. A thick, shaggy ruff of pure white fur rings its neck and shoulders like a collar, contrasting with its smooth yellow limbs and five-fingered hands. It holds a gleaming silver circular pendulum dangling from a thin white string in one hand.
+
 Swinging its gleaming brass pendulum at a steady rhythm, Hypno induces deep hypnotic trances within three seconds, even putting well-rested adversaries fast asleep before stealing their dreams. In clinical settings it once assisted insomnia patients, yet a darker reputation haunts it ever since an incident where it lured a lost child away. Urban legends and eerie campfire songs—most famously 'Hypno's Lullaby'—cast it as a dusk-prowling bogeyman, reminding wanderers never to meet the swaying glint of its pendant.
 
 ## Family
@@ -44,3 +48,4 @@ Hypno retains Insomnia (Uncommon), the Rare Forewarn (scouting the opponent's st
 - **Hypnosis** *(Uncommon)* — Swings its pendulum to put the target to sleep.
 - **Future Sight** *(Uncommon)* — Projects a delayed 120-power Psychic blast that strikes two turns later.
 - **Belly Drum** *(Rare)* — An unexpected Egg/event move that halves HP to raise Hypno's Attack to +6 stages.
+

@@ -2,6 +2,10 @@
 
 ![Tadbulb](../../../Images/gen9/0938.jpg)
 
+## Description
+
+Tadbulb is a small, plump, tadpole-shaped Pokémon with a smooth yellow body, a glossy dark-brown dome on its head, and a bulbous, translucent cream underside. It has wide, round white eyes with dark pupils, a tiny dark mouth, and no limbs other than a flattened, wavy dark-brown and yellow tail fin. Two small, rounded yellow nubs protrude from the sides of its head.
+
 Drifting gracefully above muddy riverbanks, Tadbulb generates electricity by rapidly shaking its tail, inflating its plump body with stored charge until it floats like a glowing lantern. When danger approaches, its bulbous head flashes in rhythmic warning pulses that ripple across entire marshland schools after dusk. Rural anglers joke that a cluster of Tadbulb makes the world's most reliable—and easily startled—nightlight along foggy piers. Its Static skin ensures that any predator foolish enough to nip at it receives an immediate jolt.
 
 ## Family
@@ -43,3 +47,4 @@ Tadbulb has Own Tempo (Uncommon), blocking confusion and Intimidate, and Static 
 
 - **Parabolic Charge** *(Rare)* — Discharges electricity against every adjacent Pokémon and heals Tadbulb for half of the total damage dealt.
 - **Charge** *(Uncommon)* — Boosts Special Defense by one stage and doubles the power of the next Electric-type move Tadbulb uses.
+

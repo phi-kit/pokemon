@@ -2,6 +2,10 @@
 
 ![Skwovet](../../../Images/gen8/0819.jpg)
 
+## Description
+
+Skwovet is a plump, round squirrel-like Pokémon covered in warm tan-brown fur with a cream-colored belly, muzzle, and inner ears. Its oversized, puffed-out cheeks give its face a wide, rounded shape beneath small dark eyes, a tiny pink nose, and rounded brown ears. A large, bushy curled tail with a lighter cream tip rises behind its chubby body.
+
 Found throughout Galar's hedgerows and parks, this plump squirrel stuffs berries into its elastic cheek pouches until its face swells nearly twice its normal size. So single-minded is its appetite that it loses its composure the moment both cheeks are empty, frantically scavenging for another bite. Orchardists leave decoy nut piles along fence posts, swearing that a satisfied Skwovet forgets to raid the prized apple boughs.
 
 ## Family
@@ -42,3 +46,4 @@ Skwovet's standard Ability is Cheek Pouch (Uncommon), which restores an extra on
 
 - **Stuff Cheeks** *(Rare)* — Forces Skwovet to immediately eat its held Berry and sharply raise its Defense by two stages, triggering Cheek Pouch healing at the same time.
 - **Bullet Seed** *(Uncommon)* — Fires two to five rapid Grass-type seeds in a single turn, offering surprising coverage.
+

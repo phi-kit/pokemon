@@ -2,6 +2,10 @@
 
 ![Kyurem](../../../Images/gen5/0646.jpg)
 
+## Description
+
+Kyurem is a large, asymmetrical ice-dragon Pokémon with a hunched, dark-gray scaly body encased in jagged, uneven slabs of pale-blue ice across its head, wings, and tail. Its fierce yellow eyes glare from a frost-armored skull topped by a broken yellow crest, while its jagged frozen wings feature twin ice spikes on each edge. A heavy, asymmetrical ice-encrusted tail and spindly, clawed arms give it a raw, jagged silhouette.
+
 Waiting motionless within the frost-rimed crater of the Giant Chasm, Kyurem generates subzero gales powerful enough to freeze its own jagged body solid. Deprived of the fiery truth and electric ideals that departed as Reshiram and Zekrom, it remains the hollow, shivering husk of Unova’s Original Dragon. Lacunosa Town’s elders still bar their gates at dusk, terrified of ancient tales claiming a winged ice beast carried off wandering townsfolk. Only by absorbing one of its twin counterparts can its empty shell ever feel whole.
 
 ## Family
@@ -48,3 +52,4 @@ Base Kyurem has Pressure (draining two PP per targeted move), while Black Kyurem
 - **Glaciate** *(Unique)* — Kyurem's signature Ice-type spread attack that blasts all opposing Pokémon with freezing air and guarantees a one-stage Speed drop.
 - **Freeze-Dry** *(Rare)* — A special Ice-type attack that hits Water-types for super-effective damage, giving Kyurem nearly unresisted Ice/Ground or Ice/Dragon coverage.
 - **Freeze Shock** *(Unique)* — Black Kyurem's 140-power two-turn physical Ice attack with a 30% paralysis rate (counterpart to White Kyurem's 140-power Ice Burn).
+

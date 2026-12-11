@@ -2,6 +2,10 @@
 
 ![Kubfu](../../../Images/gen8/0891.jpg)
 
+## Description
+
+Kubfu is a small, compact bipedal bear-cub Pokémon covered in soft beige-brown fur with darker charcoal-gray fur across its torso, shoulders, and stubby limbs like a sleeveless martial-arts vest. Its round face features determined dark eyes beneath furrowed brows, a small black nose, and rounded ears, while two long, flowing white ribbon-like tufts of fur trail from the back of its head. A short, pale belt-like band of fur wraps around its waist.
+
 Training relentlessly atop misty cliffs in the Isle of Armor, Kubfu pulls the long white tufts of its fur to sharpen its focus before executing crisp martial strikes. Each movement channels internal fighting energy through specialized organs in its lower abdomen, slowly forging its disciplined stance. Disciples of Master Mustard believe a Kubfu chooses its future path not by strength alone, but by whether its heart leans toward sudden crushing force or flowing, relentless grace.
 
 ## Family
@@ -43,3 +47,4 @@ Kubfu has Inner Focus as its sole Ability, granting immunity to flinching as wel
 
 - **Detect** *(Uncommon)* — A Fighting-type protective stance that completely shields Kubfu from attacks for the turn.
 - **Dynamic Punch** *(Rare)* — A 100-power Fighting-type punch that guarantees confusion whenever it lands.
+

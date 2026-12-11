@@ -2,6 +2,10 @@
 
 ![Raichu](../../../Images/gen1/0026.jpg)
 
+## Description
+
+Raichu is a taller, sleeker bipedal rodent with rich orange fur, a white belly, and dark brown paws and long, flat hind feet with tan soles. Its large curled ears are brown on the outside with yellow interiors and spiraled tips, framing dark eyes and bright yellow circular cheek pouches. A very long, thin black tail trails behind it, ending in a broad, flat, jagged yellow lightning bolt.
+
 When its cheek pouches overflow with up to 100,000 volts of electricity, Raichu plants its spade-tipped tail into the earth to discharge excess current, leaving scorched rings around its nest. If its sacs run empty, it raises its tail to gather static from storm clouds while growing fiercely territorial. Kanto folklore whispers that those blackened clearings never regrow grass, and trainers still debate whether Raichu's sudden temper mirrors the lost evolutionary form Gorochu.
 
 ## Family
@@ -48,3 +52,4 @@ Raichu carries Static (Uncommon) to punish contact moves with paralysis and Ligh
 - **Volt Tackle** *(Unique)* — A signature reckless Electric tackle inherited from Pichu that inflicts 120 base damage, recoil, and a 10% paralysis chance.
 - **Nuzzle** *(Rare)* — A 20-power contact move that guarantees paralysis on any non-immune target.
 - **Stoked Sparksurfer** *(Unique)* — Alolan Raichu's exclusive Z-Move that deals 175 base special Electric damage and guarantees paralysis on the target.
+

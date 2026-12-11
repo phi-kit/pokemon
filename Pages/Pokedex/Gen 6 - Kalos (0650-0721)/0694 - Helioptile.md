@@ -2,6 +2,10 @@
 
 ![Helioptile](../../../Images/gen6/0694.jpg)
 
+## Description
+
+Helioptile is a small, bipedal lizard Pokémon with a slender, bright yellow body, dark charcoal-gray limbs, and a dark brown stripe running down its back and long tail. Two large, droopy black ear flaps patterned with yellow tips hang heavily from the sides of its rounded head, flaring open when extended. Bright blue eyes, a small pointed snout, and pale yellow toes complete its compact reptilian silhouette.
+
 Thriving in arid dunes, Helioptile unfurls twin black frills beside its head to absorb solar radiation, generating enough electricity to survive without eating a single bite of food. When startled by desert predators, it darts sideways across scorching sand before vanishing beneath sun-baked stones. Nomadic caravan guides treat basking Helioptile as living sundials, reading the angle of their flared frills to judge noon heat and locate hidden canyon shade.
 
 ## Family
@@ -44,3 +48,4 @@ Helioptile has the Uncommon Dry Skin (healing in rain and absorbing Water moves,
 
 - **Parabolic Charge** *(Rare)* — Introduced as the Helioptile line's signature Generation 6 move, discharging electricity at all surrounding Pokémon and healing the user for half of the total damage dealt.
 - **Electrify** *(Rare)* — Originally exclusive to the Helioptile line, this move converts the target's upcoming move into an Electric-type attack for the remainder of the turn.
+

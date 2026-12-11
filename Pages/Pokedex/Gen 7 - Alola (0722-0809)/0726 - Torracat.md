@@ -2,6 +2,10 @@
 
 ![Torracat](../../../Images/gen7/0726.jpg)
 
+## Description
+
+Torracat is a lithe, muscular feline Pokémon with a predominantly black and orange-red coat, featuring a cream-colored muzzle and underbelly alongside jagged red stripes on its limbs and forehead. A glowing, round golden-orange bell-like sac hangs prominently from its throat, nestled against thick spiky black cheek tufts and fierce yellow eyes. Large, sharp-clawed red forepaws and a long, tufted black-and-red tail emphasize its agile build.
+
 At the base of Torracat's throat hangs a volatile flame sac resembling a bell, which chimes brightly whenever it exhales fire or surges with battle spirit. Sensitive whiskers map subtle air currents in pitch darkness, guiding foreleg strikes strong enough to bend iron bars. Around trusted trainers it purrs and acts unexpectedly spoiled, yet Alolan street folklore warns that a distant ringing collar signals a fierce territorial ambush. Many scholars even view that glowing bell as the ancestral precursor to a champion's belt.
 
 ## Family
@@ -43,3 +47,4 @@ Torracat keeps Blaze as its standard Ability and Intimidate as its Uncommon Hidd
 
 - **Fire Fang** *(Uncommon)* — A fiery bite that deals solid Fire-type physical damage with small chances to burn or flinch the opponent.
 - **Flame Charge** *(Uncommon)* — A Fire-type physical rush that cloaks Torracat in flames and raises its Speed by one stage upon hitting.
+

@@ -2,6 +2,10 @@
 
 ![Delibird](../../../Images/gen2/0225.jpg)
 
+## Description
+
+Delibird is a stout, upright red-and-white penguin-like bird with a round body, short flippers, and webbed yellow feet. A ruffled white beard-like feather tuft wraps around its chin and chest, framing a sharp yellow beak and a three-pointed crest on its head. Its long, white-and-red tail curves forward and puffs into a large, hollow sack held over its shoulder.
+
 Nesting high on sheer frozen cliffs, Delibird spends bitter winters hauling rations tucked inside its hollow, sack-like tail to nourish chicks and stranded travelers alike. When cornered, it whips out wrapped parcels from that same pouch—infamous 'presents' just as likely to heal a stranger's wounds as detonate on impact. Alpine folklore casts this crimson-feathered courier as winter's unpredictable patron, debating whether its bottomless tail dispenses sheer holiday mercy or chaotic mountain mischief.
 
 ## Family
@@ -45,3 +49,4 @@ Delibird has Vital Spirit and Hustle, alongside the redundant standard Ability I
 
 - **Present** *(Unique)* — Delibird's signature move tosses a wrapped gift that randomly explodes for 40, 80, or 120 power—or unexpectedly heals the target by 25% HP.
 - **Destiny Bond** *(Uncommon)* — Links fates so an opponent knocking Delibird out faints alongside it.
+

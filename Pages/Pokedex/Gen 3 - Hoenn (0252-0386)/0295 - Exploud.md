@@ -2,6 +2,10 @@
 
 ![Exploud](../../../Images/gen3/0295.jpg)
 
+## Description
+
+A hulking, purple-bodied biped studded with hollow, yellow-rimmed pipe organs across its head, elbows, knees, and twin tail tubes. Its cavernous mouth yawns wide with four prominent fangs and a bright red tongue beneath fierce red eyes. Heavy, flat-footed legs and broad, clawed hands anchor its bulky frame.
+
 Lined with hollow acoustic pipes from head to tail, Exploud inhales vast lungsful of air to unleash roars powerful enough to trigger earth tremors six miles away. When calm, it bypasses deafening bellows altogether, singing melodic whistles through its body vents to converse softly with its troop. Mountain villagers read those distant bass hums like foghorns echoing across foggy valleys, while stadium lore celebrates how its seismic chords rattle rafters to their bolts. Surprisingly gentle off the battlefield, it simply hates unexpected silence.
 
 ## Family
@@ -43,3 +47,4 @@ Exploud carries Soundproof (Uncommon) normally, while its Hidden Ability Scrappy
 - **Boomburst** *(Rare)* — A monstrous 140-power sound-based Normal-type shockwave that hits every adjacent Pokémon through Substitutes—virtually unresisted with Scrappy.
 - **Hyper Voice** *(Uncommon)* — Unleashes a booming Normal-type sound wave that strikes all opposing Pokémon.
 - **Uproar** *(Uncommon)* — Attacks continuously for three turns while keeping all Pokémon on the field awake.
+

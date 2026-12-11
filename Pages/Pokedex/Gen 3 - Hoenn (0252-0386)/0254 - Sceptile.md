@@ -2,6 +2,10 @@
 
 ![Sceptile](../../../Images/gen3/0254.jpg)
 
+## Description
+
+A tall, muscular forest reptile with emerald-green scales, a red lower jaw and belly, and a thick yellow band across its waist. Two rows of bright yellow spherical pods line its back, while twin leafy blades extend from its forearms and curved claws tip its hands and feet. Its long, rigid tail fans out into a jagged, pine-branch silhouette.
+
 Lethal, razor-edged leaves along Sceptile’s forearms can cleave towering timber in a single sweeping stride, yet this apex predator is also the jungle’s most devoted caretaker. The luminous yellow orbs along its back brim with concentrated nutrients, which it scatters across barren soil to nurture towering new saplings. After basking in sunbeams to stoke its cold-blooded vigor, it patrols its territory with frightening speed. Local rangers regard Sceptile as a living orchard, believing the healthiest rainforests owe their towering canopies to its silent tending.
 
 ## Family
@@ -48,3 +52,4 @@ Sceptile carries Overgrow as its standard Ability and Unburden (Uncommon) as its
 - **Leaf Blade** *(Uncommon)* — Sceptile's iconic high-critical-hit Grass-type physical slash, originally exclusive to its evolutionary line in Generation 3.
 - **Frenzy Plant** *(Rare)* — A devastating Grass-type ultimate starter attack that slams the foe with colossal thorny roots, forcing the user to recharge on the following turn.
 - **Leaf Storm** *(Uncommon)* — Whips up a tempest of leaves for tremendous special Grass-type damage at the cost of harshly lowering the user's Special Attack.
+

@@ -2,6 +2,10 @@
 
 ![Boltund](../../../Images/gen8/0836.jpg)
 
+## Description
+
+Boltund is a sleek, athletic hound Pokémon with a streamlined yellow-and-green-tinted body, long muscular legs, and a white muzzle, chest, and lower paws. Sharp lime-green lightning-bolt markings streak across its flanks, brow, and ruff, framing its keen green eyes and tall, dark-backed pointed ears. A stiff, jagged yellow tail shaped like a crackling bolt of electricity extends straight behind its agile frame.
+
 Channeling raw electricity directly into its muscular legs, Boltund can tear across open plains at speeds topping fifty miles per hour for three straight days. Its relentless stamina and fierce loyalty make it a natural nemesis to cunning Thievul across countryside estates. Mail runners of old swore that a flash of yellow lightning along the hedgerows meant your letters would arrive long before sunset.
 
 ## Family
@@ -44,3 +48,4 @@ Boltund has Strong Jaw (Uncommon) as its standard Ability, empowering all of its
 - **Electrify** *(Rare)* — An Electric-type status move that turns the target's chosen move for the turn into an Electric-type attack if Boltund acts first.
 - **Thunder Fang** *(Uncommon)* — An Electric-type bite boosted to 97.5 effective power by Strong Jaw, with a 10% chance each to paralyze or flinch.
 - **Psychic Fangs** *(Rare)* — A Strong Jaw-boosted Psychic-type bite that shatters Light Screen, Reflect, and Aurora Veil.
+

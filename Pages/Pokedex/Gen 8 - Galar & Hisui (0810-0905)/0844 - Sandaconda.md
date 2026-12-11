@@ -2,6 +2,10 @@
 
 ![Sandaconda](../../../Images/gen8/0844.jpg)
 
+## Description
+
+Sandaconda is a thick-bodied, coiled viper Pokémon with patterned tan, dark brown, and cream scales spiraling tightly around its heavy, circular silhouette. An enormous, bulbous beige sand-pouch wraps completely around its neck and upper body like a giant doughnut-shaped tire, from which its fierce dark-brown head, glowing yellow eyes, and twin nostril vents emerge. A short, pointed tail pokes out from the tightly wound coils.
+
 Coiling its immense body like a tightening spring, Sandaconda compresses over two hundred twenty pounds of stored sand before blasting it out in a roaring cyclone. The swirling collar of grit around its throat shields its neck while intimidating rivals across dusty wastelands. Caravan guides warn novices that what looks like a sudden dust devil on the horizon is often just a territorial Sandaconda clearing its sinuses.
 
 ## Family
@@ -49,3 +53,4 @@ Sandaconda carries Sand Spit (Rare, shared only with Silicobra), summoning a San
 - **Coil** *(Rare)* — Raises Attack, Defense, and Accuracy by one stage, making high-power moves like Stone Edge far more reliable.
 - **Glare** *(Rare)* — A 100%-accurate Normal-type status move that paralyzes virtually any opponent regardless of typing.
 - **Scorching Sands** *(Rare)* — A Ground-type special attack that hurls searing sand with a 30% chance to burn the target.
+

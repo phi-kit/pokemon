@@ -2,6 +2,10 @@
 
 ![Electrike](../../../Images/gen3/0309.jpg)
 
+## Description
+
+A small, angular canine with bright lime-green fur and bold yellow lightning-bolt markings jaggedly streaking its flanks and brow. A streamlined, helmet-like ridge sweeps back from its forehead above intense crimson eyes and a pointed muzzle. Four slender green legs with yellow-banded paws give it a nimble, crouched stance.
+
 Electrike builds crackling reserves of static electricity inside its coarse fur, firing jolts into its own leg muscles to sprint faster than the human eye can track. Friction from the air turns its coat into a trail of blue sparks, especially when humid storm fronts gather over open plains. Countryside shepherds watch grazing packs closely before dusk, knowing that when Electrike fur begins snapping like dry kindling, lightning is sure to follow before midnight.
 
 ## Family
@@ -43,3 +47,4 @@ Electrike has Static (30% paralysis on contact) or Lightning Rod (Uncommon), whi
 
 - **Discharge** *(Uncommon)* — Releases a flare of electricity hitting every adjacent Pokémon with a 30% chance to paralyze.
 - **Electric Terrain** *(Uncommon)* — Electrifies the ground for five turns, preventing grounded Pokémon from sleeping and boosting Electric-type moves.
+

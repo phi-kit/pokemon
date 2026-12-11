@@ -2,6 +2,10 @@
 
 ![Melmetal](../../../Images/gen7/0809.jpg)
 
+## Description
+
+Melmetal is a towering, heavily muscled metallic giant composed of dense, liquid-silver body mass armored with massive, chunky golden-bronze hex nuts integrated into its broad shoulders, towering chest, thick forearms, and oversized three-fingered fists. Its relatively small head is formed by a single golden hex nut containing one glowing, dark spherical eye, flanked by a jagged crown of floating silver spikes. Two thin, bright-red wire-like tails protrude from its lower back above stout, hex-nut-ringed legs.
+
 Revered in ancient legends as a deity capable of forging steel from nothing, this colossal Pokémon awakens after three millennia of petrified slumber when countless Meltan merge as one. Its torso flows like molten mercury, propelling heavy hex-nut fists in spinning Double Iron Bash strikes unmatched in crushing force. Blacksmith guilds once built shrines beside iron veins in hopes a waking Melmetal might bless their anvils with indestructible ore.
 
 ## Family
@@ -48,3 +52,4 @@ Melmetal possesses the Uncommon Ability Iron Fist, which boosts the power of all
 
 - **Double Iron Bash** *(Unique)* — Melmetal's signature Steel-type physical attack that spins its hex-nut torso to strike twice—boosted by Iron Fist—with each hit carrying a 30% chance to flinch the target.
 - **Superpower** *(Uncommon)* — A massive Fighting-type physical strike that lowers Melmetal's own Attack and Defense by one stage after dealing heavy damage.
+

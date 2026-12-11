@@ -2,6 +2,10 @@
 
 ![Dragapult](../../../Images/gen8/0887.jpg)
 
+## Description
+
+Dragapult is a sleek, stealth-bomber-shaped spectral dragon Pokémon with a wide, sweeping triangular teal-green head that extends outward into twin hollow launcher-like horns housing two peering Dreepy. Its streamlined dark-teal torso features bright crimson chest stripes, slender clawed forelimbs, and a long, fading translucent ghost-like tail trailing behind it. Piercing yellow eyes and glowing red accents sharpen its aerodynamic, jet-like silhouette.
+
 Dragapult houses eager Dreepy inside hollow chambers along its sweeping, translucent horns, launching them like supersonic Dragon Darts whenever battle erupts. Because its ghostly tail fades into mist, observers along Galar's Lake of Outrage often spot only eerie glowing eyes streaking across twilight skies. Rumors among ace trainers claim the Dreepy inside actually beg to be fired at Mach speed, treating each devastating strike as an exhilarating rite of passage before evolving.
 
 ## Family
@@ -45,3 +49,4 @@ Dragapult features Clear Body (Uncommon) to ignore Intimidate and stat-lowering 
 - **Dragon Darts** *(Unique)* — Dragapult's signature two-hit Dragon-type physical attack (50 power per hit) that launches Dreepy at foes; in Double Battles, it smartly splits hits or redirects both onto a single vulnerable target.
 - **Phantom Force** *(Uncommon)* — Vanishes for one turn before striking for 90 physical Ghost damage, breaking through Protect and Detect.
 - **U-turn** *(Uncommon)* — Leverages Dragapult's blistering 142 base Speed to deal Bug-type damage and pivot out safely.
+

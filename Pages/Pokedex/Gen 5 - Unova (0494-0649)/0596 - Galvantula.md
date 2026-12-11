@@ -2,6 +2,10 @@
 
 ![Galvantula](../../../Images/gen5/0596.jpg)
 
+## Description
+
+Galvantula is a large, furry tarantula Pokémon with vibrant yellow fur across its head and abdomen contrasted against bold dark-purple striping and fuzzy blue leg segments. Four long, articulated yellow-and-blue legs end in sharp purple tips, while two curved purple-and-yellow mandibles frame its cluster of four glowing blue eyes. Two small spinneret-like blue projections extend from its striped abdomen.
+
 Galvantula weaves intricate webs spun from conductive silk, electrifying every strand to paralyze prey the instant they brush against the snare. Rather than biting immediately, it leaves immobilized victims suspended in glowing filaments like preserved curiosities for later meals. Inside cavernous habitats such as Chargestone Cave, overlapping Galvantula webs illuminate pitch-black tunnels with faint, crackling constellations of golden light. Spelunkers carry insulated boots whenever traversing ceilings draped in these living high-voltage nets.
 
 ## Family
@@ -44,3 +48,4 @@ Galvantula retains the Uncommon Compound Eyes, Unnerve, and Swarm. Compound Eyes
 - **Sticky Web** *(Rare)* — Galvantula's defining lead move, slowing all grounded opposing Pokémon that enter battle.
 - **Thunder** *(Uncommon)* — A 110-power Electric-type blast with a 30% paralysis chance that jumps to 91% accuracy thanks to Compound Eyes.
 - **Electroweb** *(Uncommon)* — Hits all opposing Pokémon with an electrified web that drops their Speed by one stage.
+

@@ -2,6 +2,10 @@
 
 ![Marowak](../../../Images/gen1/0105.jpg)
 
+## Description
+
+Marowak is a taller, sleeker brown bipedal dinosaur-like creature with a pale cream underbelly, two-clawed feet, and a longer, tapering tail. A sharper, more angular white skull is seamlessly fused over its head, featuring fierce triangular eyes, a pronounced snout ridge, and two swept-back horns. It wields a long, sturdy white bone club with flared knuckles in its clawed hand.
+
 Having hardened its fragile heart through loss, Marowak welds its mother’s skull seamlessly to its head and wields its bone club with lethal, boomerang-like precision. It drums sharp rhythms against cavern walls to warn kin of intruders and guards secret bone graveyards hidden deep in rocky badlands. According to Lavender Town folklore, a Marowak that perishes protecting its young lingers as an unyielding guardian spirit, inspiring enduring legends tying its lineage to fierce maternal Kangaskhan.
 
 ## Family
@@ -49,3 +53,4 @@ Marowak retains Rock Head (Rare), Lightning Rod (Uncommon), and Battle Armor (Un
 - **Bonemerang** *(Unique)* — Marowak's iconic dual-strike Ground move dealing 50 base power twice (100 total) and shattering Substitutes.
 - **Shadow Bone** *(Unique)* — Alolan Marowak's signature 85-power physical Ghost strike with a 20% chance to lower Defense.
 - **Bone Club** *(Unique)* — A signature bone strike dealing 65 base Ground damage with a 10% chance to flinch.
+

@@ -2,6 +2,10 @@
 
 ![Barbaracle](../../../Images/gen6/0689.jpg)
 
+## Description
+
+Barbaracle is a towering, armored bipedal Pokémon built from seven fused barnacle limbs anchored to a segmented, dark-gray rocky torso and broad, plated hips. Four thick, orange-and-brown banded arms and two sturdy legs terminate in massive, five-clawed hand-shaped extremities, each bearing a squinting eye in its palm. Its central head is a larger, upright hand-like crest with two glaring eyes, flanked by jagged blue-gray stone shoulder plates.
+
 Upon evolution, two Binacle multiply into seven distinct heads and limbs that fuse around a central armored torso, each appendage possessing its own independent brain. Normally those seven minds bicker endlessly, yet in battle they synchronize behind the main head's commands to unleash devastating Tough Claws strikes. Sailors along rocky straits claim Barbaracle occasionally mimics jagged sea stacks at low tide, fooling reckless smugglers before shattering hull planks with sevenfold fury.
 
 ## Family
@@ -46,3 +50,4 @@ Barbaracle has the Rare Tough Claws (boosting all contact moves by 30%) and the 
 - **Shell Smash** *(Rare)* — Sacrifices one stage of Defense and Special Defense to sharply boost Attack, Special Attack, and Speed by two stages, setting up devastating sweeps.
 - **Razor Shell** *(Rare)* — Slices with jagged shells for Tough Claws-boosted Water-type damage and a 50% chance to drop the target's Defense.
 - **Stone Edge** *(Uncommon)* — Stabs the target from below with sharpened stones for 100-base-power Rock-type STAB damage and a heightened critical-hit rate.
+

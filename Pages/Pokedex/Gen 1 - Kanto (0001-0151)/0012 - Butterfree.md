@@ -2,6 +2,10 @@
 
 ![Butterfree](../../../Images/gen1/0012.jpg)
 
+## Description
+
+Butterfree is a compact, dark purple-blue butterfly with a rounded torso, stubby pale blue feet, and two tiny forelegs tucked against its chest. Its head is dominated by oversized, multifaceted crimson-red eyes, small light-blue mandibles, and a pair of slender segmented antennae. Two pairs of large, broad white wings heavily veined in black extend from its back, with rounded outer edges and smaller hindwings.
+
 Dusted with fine, water-repellent scales that also carry toxic spores, Butterfree's broad white wings allow it to flutter steadily across rain-soaked meadows in search of sweet flower nectar. Using sensitive compound eyes and feathery antennae, it tracks blooming fields from miles away, gathering pollen into fuzzy tufts on its legs. Across Kanto and Johto, coastal watchers gather each autumn to witness shimmering clouds of migrating Butterfree cross the ocean at dusk, believing a pink-winged mate among them brings lifelong good fortune.
 
 ## Family
@@ -51,3 +55,4 @@ Butterfree's standard Ability is Compound Eyes, an Uncommon trait that multiplie
 - **Quiver Dance** *(Rare)* — Performs a mystical dance that simultaneously raises Special Attack, Special Defense, and Speed by one stage each.
 - **Pollen Puff** *(Rare)* — Fires an explosive pollen sphere that deals 90 base Bug damage to enemies or restores 50% of an ally's maximum HP in Double Battles.
 - **Sleep Powder** *(Uncommon)* — Scatters soporific dust that puts the target to sleep, rising from 75% to 97.5% accuracy thanks to Compound Eyes.
+

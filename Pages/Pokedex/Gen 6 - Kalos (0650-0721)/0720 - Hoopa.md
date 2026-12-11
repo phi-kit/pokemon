@@ -2,6 +2,10 @@
 
 ![Hoopa](../../../Images/gen6/0720.jpg)
 
+## Description
+
+Hoopa appears in two starkly contrasting forms, unified by glowing golden rings and vibrant magenta-and-lavender coloring. In its small Confined form, it is a floating, impish pink sprite with a pointed horn-like ponytail, mischievous green eyes, and floating detached hands ringed in gold, with a larger golden hoop encircling its waist. In its colossal Unbound form, it towers as a six-armed, muscular dark-magenta djinn with curved horns, a chest cavity ringed in gold, and a long, spiked tail.
+
 Hoopa wields floating golden rings capable of bending space at a whim, snatching distant treasures—or entire fortresses—across continents with effortless glee. In its diminutive Confined state, the trickster hoards shiny trinkets inside secret lairs, though sealing its true might inside a Prison Bottle barely restrains the towering, six-armed Unbound titan within. Desert storytellers compare it to a capricious djinn of ancient fables, warning travelers that any shimmering hoop hovering over dunes may drop a misplaced castle atop their camp.
 
 ## Family
@@ -49,3 +53,4 @@ Hoopa possesses the Rare Magician as its sole ability in both Confined and Unbou
 - **Hyperspace Hole** *(Unique)* — Hoopa's signature 80-base-power special Psychic-type attack that uses a dimensional warp to strike through Protect, Detect, and other protective barriers without missing.
 - **Hyperspace Fury** *(Unique)* — Hoopa Unbound's signature 100-base-power physical Dark-type assault that never misses and breaks through Protect and Substitutes at the cost of lowering Hoopa's Defense by one stage.
 - **Trick Room** *(Uncommon)* — Creates a five-turn spatial anomaly reversing turn order so slower Pokémon move first.
+

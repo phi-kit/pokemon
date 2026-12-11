@@ -2,6 +2,10 @@
 
 ![Abomasnow](../../../Images/gen4/0460.jpg)
 
+## Description
+
+Abomasnow is a towering, shaggy bipedal yeti-like Pokémon covered in thick, jagged snowy-white fur accented by deep-green evergreen needles sprouting across its chest, wrists, knees, and sweeping back fronds. Its broad, fierce face features glowing purple eyes set beneath heavy furrowed brows and a wide, grimacing mouth. Massive, pillar-like arms with huge claws and thick, heavily furred legs support its imposing, pine-draped bulk.
+
 Dreaded across snow-choked valleys as the "Ice Monster," Abomasnow conjures howling blizzards with a sweep of its massive arms, shrouding entire peaks in whiteout to conceal its towering form. Its hammer-heavy fists can shatter glacial boulders, yet its life follows a quiet seasonal rhythm—emerging when snow-flowers bloom and retreating into deep isolation once they fade. Mountain elders say those sudden, blinding squalls are not malice but vigilance, meant to seal off fragile alpine sanctuaries from careless trespassers.
 
 ## Family
@@ -49,3 +53,4 @@ Abomasnow possesses Snow Warning as its standard Ability, a Rare trait that summ
 - **Aurora Veil** *(Rare)* — Usable only during snow, erects a five-turn barrier that halves both physical and special damage taken by the user's team.
 - **Blizzard** *(Uncommon)* — A 110-power spread Ice-type attack that becomes 100% accurate under Abomasnow's Snow Warning.
 - **Wood Hammer** *(Uncommon)* — Strikes with full forested force for 120 physical Grass-type power while taking one-third recoil.
+

@@ -2,6 +2,10 @@
 
 ![Fennekin](../../../Images/gen6/0653.jpg)
 
+## Description
+
+Fennekin is a petite, quadrupedal fox-like Pokémon covered in sleek pale-yellow fur with bright white accents along its muzzle, cheeks, and chest. Its most prominent feature is a pair of enormous, triangular ears overflowing with vibrant red-orange tufts of shaggy fur. Large reddish-orange eyes sit above its delicate black nose, and a long, fluffy yellow tail tipped with orange trails behind its slender frame.
+
 Fennekin nibbles on dry twigs instead of ordinary berries, fueling an internal blaze that vents 390-degree gusts of hot air from its oversized ears. Quick-tempered when cornered, it nevertheless devotes fierce loyalty to trainers who earn its respect. Hearth-tales across Kalos claim village bakers once kept Fennekin beside stone ovens to judge the warmth of their embers. As the nimble apprentice mage of its starter trio, its flaring ears supposedly shimmer whenever deceit lurks nearby.
 
 ## Family
@@ -44,3 +48,4 @@ Fennekin features Blaze as its standard ability, boosting Fire-type move power b
 - **Psyshock** *(Uncommon)* — Materializes a peculiar psychic wave that uses Fennekin's Special Attack stat but calculates damage against the target's physical Defense.
 - **Magic Room** *(Uncommon)* — Creates a bizarre space for five turns in which all Pokémon's held items lose their effects.
 - **Will-O-Wisp** *(Uncommon)* — Launches a sinister bluish-white flame that inflicts a burn on the target, halving its physical attack output and dealing residual damage each turn.
+

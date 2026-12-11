@@ -2,6 +2,10 @@
 
 ![Stufful](../../../Images/gen7/0759.jpg)
 
+## Description
+
+Stufful is a small, plush-like red-panda Pokémon with soft pink fur across its body, a white face and belly, and dark charcoal-gray legs and ear tips. A thick white band wraps over its rounded ears like a headband, framing large, innocent dark eyes and a tiny black nose. A short, stubby pink-and-white striped tail with a small white fabric-like tag tucked beneath it completes its toy-like appearance.
+
 With button-like ears, rosy cheeks, and soft plush fur, Stufful looks like an irresistible stuffed toy, yet it despises being hugged or touched by strangers. The moment someone reaches out uninvited, it flails wildly with enough raw strength to crack tree trunks and send seasoned trainers flying. Alolan seamstresses joke that plush-makers originally modeled nursery dolls after Stufful—only to learn the hard way that the living original comes equipped with a hair-trigger temper and bone-rattling punches.
 
 ## Family
@@ -44,3 +48,4 @@ Stufful has the Rare Ability Fluffy, Klutz, and the Hidden Ability Cute Charm. F
 
 - **Hammer Arm** *(Uncommon)* — A heavy Fighting-type physical blow that deals high damage at the expense of lowering the user's Speed.
 - **Pain Split** *(Uncommon)* — A Normal-type status move that adds the user's and target's current HP together and divides the total evenly.
+

@@ -2,6 +2,10 @@
 
 ![Wiglett](../../../Images/gen9/0960.jpg)
 
+## Description
+
+Wiglett is a long, slender, pale-white garden-eel Pokémon whose smooth, tubular body emerges straight up from a small mound of rocky brown sand. Its rounded head bears two tiny, bead-like black eyes and a prominent, bulbous pink oval nose. Lacking limbs or fins, its flexible white neck stretches tall with a smooth, minimalist profile.
+
 Thrusting its pale, elastic body from coastal sandbars, Wiglett sniffs out sea breezes with an acute sense of smell capable of detecting Veluza scents from over sixty feet away. Despite an uncanny resemblance to Diglett, anatomical studies confirm the two evolved entirely independently through convergent adaptation to burrowing life. Beachcombers often mistake a swaying colony for bleached sea anemones, and longtime Kantonian visitors never fail to be startled when they pull one up.
 
 ## Family
@@ -43,3 +47,4 @@ Wiglett has Gooey (Rare), which lowers the Speed of attackers that make contact 
 
 - **Aqua Jet** *(Uncommon)* — Lunges at the target at blinding speed for +1 priority physical Water-type damage.
 - **Sucker Punch** *(Uncommon)* — Strikes before the foe with +1 priority Dark-type damage if the target is preparing an attack.
+

@@ -2,6 +2,10 @@
 
 ![Amaura](../../../Images/gen6/0698.jpg)
 
+## Description
+
+Amaura is a petite, quadrupedal sauropod Pokémon with a smooth, sky-blue body, rounded white belly, and four stubby legs. Two iridescent, sail-like fins shimmering in pastel pink, yellow, and cyan sweep backward from above its large, expressive blue eyes. Hexagonal, pale-blue crystalline gems are embedded symmetrically on each side of its flanks, complementing its graceful long neck and short tail.
+
 Resurrected from Sail Fossils embedded in glacial strata, Amaura thrives in subzero lands where gentle breezes ripple across its crystalline brow sails. Whenever this peaceful herbivore cries out, shimmering auroras bloom across the night sky in answer to its plaintive voice. Polar researchers like to believe herds of Amaura once sang in chorus along frozen coasts, weaving magnetic light curtains to guide migrating packs across endless winter plains.
 
 ## Family
@@ -45,3 +49,4 @@ Amaura's standard ability is the Rare Refrigerate—introduced as its evolutiona
 - **Freeze-Dry** *(Rare)* — Introduced in Generation 6, this special Ice-type move rapidly cools the target with a 10% chance to freeze and uniquely deals super-effective damage to Water-type Pokémon.
 - **Nature Power** *(Uncommon)* — Channels the power of nature to execute a different move depending on the current terrain, such as Tri Attack on standard ground.
 - **Aurora Beam** *(Uncommon)* — Fires a shimmering rainbow-colored Ice-type beam with a 10% chance to lower the target's Attack.
+

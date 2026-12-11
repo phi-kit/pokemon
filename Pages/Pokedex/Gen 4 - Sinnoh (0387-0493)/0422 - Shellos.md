@@ -2,6 +2,10 @@
 
 ![Shellos](../../../Images/gen4/0422.jpg)
 
+## Description
+
+Shellos is a small, soft-bodied sea slug Pokémon with a plump, tapering body that appears in either bright pink with white markings and curled horn-like head crests, or vivid blue-and-green with pointed ear-like lobes and a yellow-rimmed mantle. Its round face features two small black eyes and a tiny mouth, while a third spot-like mark sits on its forehead. A smooth, foot-like underside and ruffled dorsal ridges give it a squishy, undulating profile.
+
 Adapted to vastly different currents and temperatures on opposite flanks of Mount Coronet, Shellos evolved into rosy West Sea and sapphire East Sea varieties. When startled or squeezed, its squishy body secretes a harmless violet fluid that tastes foul to coastal predators. Naturalists prize Shellos as Sinnoh's clearest living textbook on geographic speciation, proving how one mountain range split a single ancestor into twin forms. Harbor towns on either coast still banter good-naturedly over whose colorful sea slug brings calmer tides.
 
 ## Family
@@ -47,3 +51,4 @@ Shellos can have Sticky Hold, an Uncommon Ability that prevents its held item fr
 
 - **Muddy Water** *(Uncommon)* — Sprays muddy water at all opposing Pokémon for 90 Water-type damage with a 30% chance to lower their accuracy.
 - **Recover** *(Uncommon)* — Regenerates cells to immediately restore half of the user's maximum HP.
+

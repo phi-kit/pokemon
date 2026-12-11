@@ -2,6 +2,10 @@
 
 ![Mankey](../../../Images/gen1/0056.jpg)
 
+## Description
+
+Mankey is a compact, spherical bipedal pig-monkey covered in shaggy, spiky off-white and pale cream fur with brown-tipped paws and feet. Its fierce face is defined by a flat pink pig-like snout, sharply angled red eyes with dark brows, and large triangular ears with pink interiors. A long, slender cream tail tipped in brown curls upward behind its round, furry torso.
+
 Agile and hair-trigger tempered, Mankey swings through canopy branches in rowdy troops where a single flaring nostril can ignite an entire forest brawl. The slightest provocation—even a passing hiker's accidental glance—sends this pig-monkey hybrid trembling in blind fury until it tires itself into an exhausted slumber. Woodsmen follow an old proverb never to stare into rustling treetops, knowing that when one Mankey loses its temper, dozens more will inevitably follow.
 
 ## Family
@@ -43,3 +47,4 @@ Mankey has Vital Spirit (Uncommon, preventing sleep) and Anger Point (Rare, maxi
 
 - **Cross Chop** *(Rare)* — Delivers a furious double-handed chop for 100 base Fighting damage with an elevated critical-hit ratio.
 - **Final Gambit** *(Rare)* — Sacrifices the user to inflict fixed damage equal to the user's remaining HP.
+

@@ -2,6 +2,10 @@
 
 ![Reuniclus](../../../Images/gen5/0579.jpg)
 
+## Description
+
+Reuniclus is a medium-sized, floating Pokémon suspended inside a thick, translucent pale-green gelatinous membrane that extends outward into two large, flexible, three-fingered arms. Inside the clear shell floats a soft pale-green body with small black eyes, a red diamond mouth, and floating golden-yellow spiral organs near its head and hands. Two rounded gel lobes cap its head like oversized ears.
+
 When Reuniclus clasps hands with its kin, their minds bridge into a unified neural network that exponentially amplifies their telekinetic reach. Though its fluid-filled arms appear soft and buoyant, they strike with enough concentrated force to shatter solid boulders in a single sweep. Alchemical folklore warns travelers never to drink the shimmering liquid inside its membrane, claiming it carries lethal psychic resonance for any ordinary creature. Legends say a circle of linked Reuniclus can sense storms forming across entire oceans.
 
 ## Family
@@ -44,3 +48,4 @@ Reuniclus boasts an extraordinary ability triad: the Uncommon Overcoat, the Rare
 - **Psyshock** *(Uncommon)* — Allows Calm Mind Reuniclus to break straight through opposing Special Defense walls by hitting their Defense stat.
 - **Trick Room** *(Uncommon)* — Twists dimensions for five turns so slower Pokémon move first, turning Reuniclus's 30 base Speed into an asset.
 - **Stored Power** *(Uncommon)* — Converts Acid Armor and Calm Mind boosts into a crushing Psychic-type special attack.
+

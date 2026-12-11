@@ -2,6 +2,10 @@
 
 ![Poochyena](../../../Images/gen3/0261.jpg)
 
+## Description
+
+A small, stocky canine with shaggy charcoal-gray fur covering its back and bushy tail, contrasting with pale silver fur on its muzzle, belly, and paws. Pointed dark ears frame yellow eyes with red sclera, and two sharp fangs peek from its lower jaw. A short, dark nose sits at the tip of its compact snout.
+
 Driven by stubborn curiosity and a razor-sharp nose, Poochyena clamps onto moving targets on instinct and relentlessly trails fleeing quarry until both collapse from exhaustion. Should a cornered opponent unexpectedly fight back, however, its bravado evaporates in an instant and it bolts with its bristled tail tucked low. Novice trainers along Hoenn’s country roads fondly recall outrunning packs of ankle-nipping pups that test every newcomer’s nerve. Folk wisdom claims finding a shed Poochyena fang along a trail promises a lucky journey.
 
 ## Family
@@ -44,3 +48,4 @@ Poochyena can have Run Away or Quick Feet (Uncommon), the latter boosting its Sp
 
 - **Sucker Punch** *(Uncommon)* — A high-priority Dark-type ambush that strikes before the opponent's attack, though it fails if the target is not preparing an offensive move.
 - **Yawn** *(Uncommon)* — Lets out an infectious yawn that makes the target drowsy, putting it to sleep at the end of the next turn unless it switches out.
+

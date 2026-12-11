@@ -2,6 +2,10 @@
 
 ![Noivern](../../../Images/gen6/0715.jpg)
 
+## Description
+
+Noivern is a large, sleek wyvern-like dragon Pokémon with a slender black-and-purple body, a voluminous white-furred mane enveloping its neck, and vast, jagged bat wings lined with bright teal membranes. Two massive, speaker-like circular ears patterned in black, crimson, and teal flare dramatically from the sides of its pointed head. Sharp yellow eyes, red-tipped wing claws, and a long, tapered purple tail with teal spikes define its predatory frame.
+
 Cruising through moonless nights without a flicker of hesitation, Noivern corners helpless prey in narrow gorges using sonic shockwaves from its ears strong enough to shatter solid boulders. Though its ferocious silhouette and razor fangs strike terror into alpine travelers, its temperament turns remarkably docile the moment it feasts on ripe fruit. Canyon lore speaks of fearless wyvern-tamers crossing pitch-dark passes safely with nothing more than a lantern and a satchel of honeyed figs.
 
 ## Family
@@ -47,3 +51,4 @@ Noivern retains Frisk and the Uncommon Infiltrator as standard abilities, lettin
 - **Boomburst** *(Rare)* — Unleashes an ear-shattering 140-base-power Normal-type sound wave that strikes every adjacent Pokémon and ignores Substitutes.
 - **Draco Meteor** *(Rare)* — Calls down draconic meteors for 130-base-power Dragon-type STAB damage while sharply lowering Noivern's Special Attack by two stages.
 - **Hurricane** *(Uncommon)* — Engulfs the foe in a 110-base-power Flying-type gale that carries a 30% chance of causing confusion and never misses in rain.
+

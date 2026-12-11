@@ -2,6 +2,10 @@
 
 ![Delphox](../../../Images/gen6/0655.jpg)
 
+## Description
+
+Delphox is a tall, stately bipedal fox Pokémon draped in a flowing, robe-like coat of thick crimson and dark-red fur that flares into wide sleeves and a long, layered hem. Creamy yellow fur covers its pointed face, tufted cheeks, and chest, contrasting with its long flame-orange ear tufts and piercing reddish eyes. A large, bushy yellow-and-orange tail sweeps behind its robes, and it holds a dark wooden wand in its slender paw.
+
 Gazing deeply into the flame atop its wooden wand, Delphox enters a serene trance that sharpens its psychic sight to glimpse events yet to unfold. With a flick of its fur-draped arm, it hurls telekinetic vortices scorching at over five thousand degrees. Completing Kalos's mythic mage archetype, Delphox embodies centuries of quiet scholarship rather than brute force. Old Kalosian mystics whisper that elder Delphox read the rise and fall of kingdoms inside a single drifting ember.
 
 ## Family
@@ -44,3 +48,4 @@ Delphox wields Blaze as its standard ability, strengthening its Fire-type spells
 - **Mystical Fire** *(Rare)* — Originally Delphox's signature Generation 6 move, breathing a special, hot fire that deals Fire-type damage and is guaranteed to lower the target's Special Attack by one stage.
 - **Future Sight** *(Uncommon)* — Focuses psychic energy to unleash a powerful delayed Psychic-type strike two turns later, punishing switch-ins and pressuring defensive cores.
 - **Magic Room** *(Uncommon)* — Establishes a five-turn mystical zone that suppresses the effects of every Pokémon's held item.
+

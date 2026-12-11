@@ -2,6 +2,10 @@
 
 ![Phantump](../../../Images/gen6/0708.jpg)
 
+## Description
+
+Phantump is a tiny, floating tree-stump Pokémon whose hollowed dark-brown wooden shell encases a wispy, jet-black shadowy body. Two small, crooked branches tipped with bright green leaves sprout from the top of its jagged wooden mask, while glowing crimson eyes shine through two oval eyeholes. Wispy black arms and a tapering smoky tail drift freely from beneath the rough bark.
+
 According to grim forest lore, Phantump arises when the wandering spirit of a child lost in deep timber inhabits a decaying tree stump. By mimicking a weeping voice along misty trails, it lures sympathetic travelers off the beaten path so it can gain new playmates—or keep them lost forever. Herbalists still whisper that its sprouting green leaves, steeped at midnight, brew a miraculous panacea, though few dare brave the haunted woods where its hollow eyes glow.
 
 ## Family
@@ -45,3 +49,4 @@ Phantump has Natural Cure (curing status upon switching out) and Frisk (revealin
 - **Forest's Curse** *(Rare)* — Signature to the Phantump and Trevenant line, this move adds the Grass type to the target's existing typing, creating new weaknesses.
 - **Horn Leech** *(Rare)* — Drains energy with its wooden horns for physical Grass-type STAB damage while healing Phantump for half the damage dealt.
 - **Phantom Force** *(Rare)* — Vanishes into the shadows on turn one and strikes on turn two for Ghost-type damage that breaks straight through Protect and Detect.
+

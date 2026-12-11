@@ -2,6 +2,10 @@
 
 ![Ledian](../../../Images/gen2/0166.jpg)
 
+## Description
+
+Ledian is a slender, upright crimson-and-black insectoid with a pale-yellow chest, four thin arms ending in white boxing-glove-like fists, and two long legs. Two sleek red elytra marked with black spots fold over its back, concealing translucent wings, while a black hood-like shell covers its head and neck. Oversized black oval eyes and two tall, angled antennae frame its pale-yellow face.
+
 Drawing sustenance directly from starlight, Ledian spreads a shimmering dust from its wings as it patrols moonlit clearings with rapid-fire barrages from its four nimble fists. Observers claim the dark spots across its crimson shell expand beneath clear, star-crowded skies and shrink under overcast clouds. Heroic comic folklore across Johto casts Ledian as a masked midnight vigilante, celebrating how its tiny punches defy predators twice its size. Rural star-gazers regard a glowing Ledian trail overhead as quiet confirmation that the night air is pristine.
 
 ## Family
@@ -46,3 +50,4 @@ Ledian carries Swarm and the Uncommon Ability Early Bird, waking twice as fast f
 
 - **Mach Punch** *(Uncommon)* — Throws a blindingly fast Fighting-type punch that always strikes first with +1 priority.
 - **Silver Wind** *(Uncommon)* — Whips up a gust of sparkling scales that carries a 10% chance to boost all of the user's stats.
+

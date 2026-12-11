@@ -2,6 +2,10 @@
 
 ![Roaring Moon](../../../Images/gen9/1005.jpg)
 
+## Description
+
+Roaring Moon is a massive, quadrupedal, prehistoric dragon Pokémon with sleek, dark indigo-blue scales, a crimson-red plated underside, and long, wild tufts of white feathers streaming from its head and neck. Towering over its back is a colossal, crescent-shaped pair of bright crimson wings lined with jagged cyan-and-yellow feather-like spikes along the outer edges. Glowing, fierce yellow eyes, sharp fangs, and heavy clawed limbs give it a savage, sweeping silhouette.
+
 Cataloged in the Scarlet Book as a ferocious winged beast from the distant past, Roaring Moon sweeps through Area Zero's deepest caverns on crescent crimson wings that scatter feathers at tremendous speed. Empowered by Protosynthesis under harsh sunlight, its primal savagery far outstrips modern dragons. Expedition researchers have long marveled at its uncanny resemblance to Mega Salamence, fueling theories that Mega Evolution reawakens latent ancient traits—or that Paradox Pokémon reflect primal archetypes drawn from both forgotten epochs and human imagination.
 
 ## Family
@@ -46,3 +50,4 @@ Roaring Moon has only Protosynthesis (Rare, shared among Ancient Paradox Pokémo
 - **Jaw Lock** *(Rare)* — Clamps down for 80-power Dark-type STAB damage while trapping both Roaring Moon and the target in battle.
 - **Acrobatics** *(Uncommon)* — Doubles to 110 base power once Booster Energy is consumed, providing lethal Flying-type coverage.
 - **Dragon Dance** *(Uncommon)* — Raises both Attack and Speed by one stage each to initiate a sweep.
+

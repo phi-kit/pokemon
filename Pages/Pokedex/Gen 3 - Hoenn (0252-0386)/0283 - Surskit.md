@@ -2,6 +2,10 @@
 
 ![Surskit](../../../Images/gen3/0283.jpg)
 
+## Description
+
+A tiny, bulbous blue bug balanced on four spindly, hair-thin black legs that splay outward beneath its spherical body. A single pointed yellow antenna rises from the crown of its head above wide white eyes with small black pupils. Soft pink circular markings dot each cheek beside its tiny mouth.
+
 Skating effortlessly across mirror-still ponds on slender legs, Surskit glides as though walking on air while hunting microscopic prey beneath the surface. When cornered by predators, it oozes a thick, sugary syrup from the tip of its head, distracting attackers or sweetening its territorial waters. Local children claim that droplet tastes faintly of lotus honey, though apothecaries advise against harvesting it from wild marshes. Whenever sudden ripples or rainstorms disturb its quiet sanctuary, the timid bug darts into submerged reeds.
 
 ## Family
@@ -43,3 +47,4 @@ Surskit has Swift Swim (Uncommon), doubling its Speed in rain to glide across wa
 
 - **Sticky Web** *(Rare)* — Weaves a sticky net around the opposing side of the field that lowers the Speed of any grounded foe switching in.
 - **Bubble Beam** *(Uncommon)* — Sprays a pressurized stream of bubbles for Water-type damage with a 10% chance to lower Speed.
+

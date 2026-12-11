@@ -2,6 +2,10 @@
 
 ![Heliolisk](../../../Images/gen6/0695.jpg)
 
+## Description
+
+Heliolisk is a lean, upright bipedal lizard Pokémon with a vibrant yellow torso, sleek dark-gray lower legs, and a long, tapering tail tipped with dark charcoal. A broad, jagged black neck frill lined with fiery orange-and-red lightning-bolt markings fans dramatically around its head like a solar collar. Slender forelimbs, sharp blue eyes, and a pointed yellow snout accentuate its agile, desert-adapted frame.
+
 Flaring its jagged yellow collar, Heliolisk converts sunlight into high-voltage charges capable of powering a towering skyscraper while accelerating its own muscles to blistering speeds. Because an ancient civilization supposedly revered it, traces of its solar-charging anatomy remain prized in modern renewable energy research. Desert mythographers still recount how vanished kingdoms collapsed after driving wild Heliolisk from their ziggurats, plunging sun-drenched citadels into sudden, breathless darkness overnight.
 
 ## Family
@@ -45,3 +49,4 @@ Heliolisk possesses the Uncommon Dry Skin and Sand Veil as standard abilities, a
 - **Parabolic Charge** *(Rare)* — Strikes every adjacent Pokémon with Electric-type energy and restores Heliolisk's HP by half of the combined damage inflicted.
 - **Electrify** *(Rare)* — Signature to the Helioptile and Heliolisk line in Generation 6, electrifying the target so that any move it uses later that turn becomes Electric-type.
 - **Eerie Impulse** *(Uncommon)* — Generates an unsettling electrical pulse that sharply lowers the target's Special Attack by two stages.
+

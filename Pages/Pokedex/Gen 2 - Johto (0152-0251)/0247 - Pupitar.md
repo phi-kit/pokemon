@@ -2,6 +2,10 @@
 
 ![Pupitar](../../../Images/gen2/0247.jpg)
 
+## Description
+
+Pupitar is a hard, slate-blue, teardrop-shaped pupa encased in a smooth, rock-like armored shell with no visible limbs. Two narrow, fierce crimson eyes peer from the upper front of its tapered casing, flanked by dark, symmetrical vent-like openings along its sides and base. Ridged horizontal plates band its lower shell, giving it a rugged, armored silhouette.
+
 Though encased in a rocky shell as dense as bedrock, Pupitar is far from motionless, blasting compressed internal gas to rocket through caves and shatter cliffs in its path. Beneath its scarred carapace, powerful limbs are already taking shape as its dormant body refines raw mineral energy. Mountain guides warn climbers never to kick an oddly warm boulder along highland ridges, lest a startled Pupitar launch upward like a stone-clad meteor.
 
 ## Family
@@ -46,3 +50,4 @@ Pupitar's sole Ability is the Uncommon Shed Skin, giving it a 30% chance at the 
 
 - **Thrash** *(Uncommon)* — Propels its hard shell in a reckless 120-power Normal-type rampage for two to three turns.
 - **Iron Defense** *(Uncommon)* — Hardens its carapace to sharply raise Defense by two stages.
+

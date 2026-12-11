@@ -2,6 +2,10 @@
 
 ![Pansear](../../../Images/gen5/0513.jpg)
 
+## Description
+
+Pansear is a small, lively monkey Pokémon with a crimson-red upper body, cream-colored lower torso, limbs, and face, and large rounded ears with orange insides. A flame-shaped tuft of red fur curls upward from the top of its head, above wide oval eyes and a small upturned nose. Its thin red tail ends in a compact, rounded fiery-shaped puff.
+
 When agitated or spoiling for a scuffle, the flaming tuft atop Pansear's head flares above six hundred degrees Fahrenheit, turning the playful primate into a living torch. Clever enough to roast bitter berries to sweet perfection before eating, it shares warm embers with shivering allies in mountain caves. Hearthside stories credit Pansear with teaching early Unovan settlers how to coax sparks from flint. Even asleep, its crown smolders like a comforting campfire beneath cool desert stars.
 
 ## Family
@@ -43,3 +47,4 @@ Pansear has Gluttony as its standard ability and the Uncommon Hidden Ability Bla
 
 - **Incinerate** *(Uncommon)* — Scorches all opposing Pokémon with flames that burn up any held Berries or Gems, preventing their use.
 - **Flame Burst** *(Uncommon)* — Launches a bursting fireball that deals special damage to the target and splashes residual fire damage onto adjacent foes.
+

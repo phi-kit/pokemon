@@ -2,6 +2,10 @@
 
 ![Dottler](../../../Images/gen8/0825.jpg)
 
+## Description
+
+Dottler is a compact, boxy beetle-pupa Pokémon encased in a thick, geometric orange-brown shell resembling a rugged dome or radome. Glowing triangular and circular yellow and blue light-like panels dot the sides of its armored shell, while a dark recess at the front reveals a pair of small, piercing white eyes. Tiny dark feet barely peek out from beneath its heavy, rounded carapace.
+
 Encased inside an immobile geometric shell, this pupal psychic barely eats or drinks while its growing brain maps the world through continuous telepathic pulses. It lies motionless beneath forest undergrowth, yet any footstep within yards registers sharply in its awakening mind. Hiking guides warn travelers never to kick strange moss-covered domes on Galarian trails, claiming a startled Dottler can broadcast an entire clearing's memories straight into your head.
 
 ## Family
@@ -44,3 +48,4 @@ Dottler features Swarm and Compound Eyes (Uncommon) as its standard Abilities, a
 
 - **Reflect** *(Uncommon)* — Erects a psychic barrier that halves physical damage taken by Dottler's team for five turns.
 - **Light Screen** *(Uncommon)* — Raises a wall of light that reduces incoming special attack damage for five turns.
+

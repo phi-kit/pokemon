@@ -2,6 +2,10 @@
 
 ![Pelipper](../../../Images/gen3/0279.jpg)
 
+## Description
+
+A stout, rotund pelican with white plumage, a pale blue crown, and broad wings tipped with vivid blue primary feathers. An enormous, boxy yellow lower beak forms a deep pouch that makes up most of its front silhouette, topped by small black eyes. Short, stubby blue webbed feet support its bottom-heavy frame.
+
 Skimming inches above whitecaps, Pelipper dips its cavernous bill into the surf to scoop up whole schools of fish alongside gallons of seawater, carrying the bounty back to cliffside chicks. Its elastic pouch comfortably transports small Pokémon, eggs, and parcels across treacherous straits, earning it a storied place as Hoenn's original sky courier. Coastal legends claim a Drizzle-summoning Pelipper brings sudden squalls merely to keep its feathers cool on long deliveries. Harbor folk still hang dried berries on pier posts to thank passing flocks.
 
 ## Family
@@ -46,3 +50,4 @@ Pelipper gained Drizzle (Rare) as a standard Ability alongside Keen Eye, automat
 - **Hurricane** *(Uncommon)* — A roaring 110-power Flying-type tempest that bypasses accuracy checks in Pelipper's own Drizzle rain and carries a 30% confusion chance.
 - **Tailwind** *(Uncommon)* — Whips up a turbulent breeze that doubles the Speed of the user's entire team for four turns.
 - **Stockpile** *(Uncommon)* — Stores up to three charges of energy, raising both Defense and Special Defense each time and fueling Spit Up or Swallow.
+

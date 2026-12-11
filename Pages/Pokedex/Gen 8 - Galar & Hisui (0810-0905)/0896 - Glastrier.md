@@ -2,6 +2,10 @@
 
 ![Glastrier](../../../Images/gen8/0896.jpg)
 
+## Description
+
+Glastrier is a massive, heavy-built warhorse Pokémon with a pristine snow-white coat, thick feathered fetlocks, and jagged, translucent ice-blue armor plating encasing its hooves, mane, and tail. A sharp, helmet-like mask of crystalline pale-blue ice covers its forehead and snout, framing its fierce, glowing cyan eyes. Its broad chest, muscular haunches, and towering posture create a formidable, glacial silhouette.
+
 Charging across frozen Crown Tundra peaks with ruthless, unbridled strength, Glastrier encases its hooves and muzzle in razor-sharp ice forged from its own frigid breath. Its temperament is ferocious and solitary, seizing anything it desires by freezing the ground solid before trampling obstacles to dust. Old Freezington tales recall an age when villagers left carrot offerings at mountain shrines, hoping to appease this cold-hearted steed before blizzards buried their cottages under permafrost.
 
 ## Family
@@ -48,3 +52,4 @@ Glastrier possesses only one Ability, Chilling Neigh (Unique). Whenever Glastrie
 - **Icicle Crash** *(Uncommon)* — An 85-power Ice-type physical strike with a 30% chance to flinch.
 - **High Horsepower** *(Uncommon)* — A 95-power Ground-type physical kick that covers Steel- and Fire-types.
 - **Close Combat** *(Uncommon)* — A 120-power Fighting-type strike that punishes opposing Steel- and Ice-types.
+

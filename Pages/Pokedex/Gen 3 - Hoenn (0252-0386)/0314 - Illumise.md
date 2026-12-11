@@ -2,6 +2,10 @@
 
 ![Illumise](../../../Images/gen3/0314.jpg)
 
+## Description
+
+A slender, bipedal firefly with a dark purple head, lavender-blue tunic-like body, and a ruffled crimson collar trimmed in pale yellow. Two swept-back yellow antennae curve above gentle, dark-lashed eyes, and twin translucent wings angle neatly behind its shoulders. Three small yellow dots pattern its rounded rear abdomen.
+
 Acting as the quiet choreographer of twilight, Illumise drifts through lakeside thickets and releases a sweet perfume that commands swarms of Volbeat to paint over two hundred shifting patterns across the night air. Though it rarely flashes as boldly as its counterparts, its scent carries the hidden score behind every aerial light show. Apiarists and perfumers alike tell tales of trying to distill its nectar, only to find their workshops flooded by glowing visitors by dawn.
 
 ## Family
@@ -44,3 +48,4 @@ Illumise has Oblivious (blocking infatuation, Taunt, and Intimidate) or Tinted L
 - **Flatter** *(Uncommon)* — Confuses the target while raising its Special Attack by one stage.
 - **Wish** *(Rare)* — Makes a wish that heals whichever Pokémon is in the user's slot for half of Illumise's max HP at the end of the next turn.
 - **Encore** *(Uncommon)* — Locks the opponent into repeating its previous move for three turns, gaining priority via Prankster.
+

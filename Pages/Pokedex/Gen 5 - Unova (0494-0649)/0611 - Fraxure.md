@@ -2,6 +2,10 @@
 
 ![Fraxure](../../../Images/gen5/0611.jpg)
 
+## Description
+
+Fraxure is a sleek, bipedal dragon Pokémon with dark charcoal-gray scales on its torso and limbs contrasted against bright green armor-like plates across its chest, head, and tail. Two long, curved ivory tusks tipped in crimson-red sweep outward from its lower jaw, matching the sharp red claws on its hands and feet. A high, angled green head crest and intense red eyes give it a fierce, streamlined profile.
+
 Unlike its younger form, Fraxure possesses razor-sharp tusks that never regrow once broken, forcing it to hone them meticulously against river boulders after every clash. Fierce turf wars erupt along rocky ravines whenever two rivals seek the same flat whetstone. Mountain ballads recount lone Fraxure standing motionless beside waterfalls for days, grinding steel-hard ivory until sparks hiss against the mist. Veteran trainers consider a Fraxure with unblemished blades a walking testament to ruthless discipline and unyielding pride.
 
 ## Family
@@ -43,3 +47,4 @@ Fraxure retains Rivalry, the Rare Mold Breaker, and the Hidden Ability Unnerve. 
 
 - **Dual Chop** *(Rare)* — Delivers two 40-power Dragon-type blows in one turn, shattering Substitutes and Disguise.
 - **First Impression** *(Rare)* — A +2 priority 90-power Bug-type ambush usable only on the first turn Fraxure enters battle.
+

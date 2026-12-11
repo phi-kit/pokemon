@@ -2,6 +2,10 @@
 
 ![Volcarona](../../../Images/gen5/0637.jpg)
 
+## Description
+
+Volcarona is a large, regal moth Pokémon with a fuzzy white torso, a dark-blue segmented abdomen, and six sweeping, radiant orange wings spotted with bold black markings. Four small, stubby legs tuck beneath its fluffy chest, while two curved red-orange horn-like antennae frame its bright blue compound eyes. Its wide, sun-like wingspan gives it a majestic, glowing silhouette.
+
 When volcanic ash once blotted out the sky and plunged the land into freezing darkness, Volcarona’s blazing wings served as a living replacement for the sun. As it beats its six leaf-shaped wings, clouds of burning scales scatter across the air like drifting embers. Worshiped inside the buried halls of Relic Castle, it appears in desert legends as both savior of crops and omen of wildfire. Many researchers marvel at how a humble moth rose to near-mythic stature in ancient murals.
 
 ## Family
@@ -46,3 +50,4 @@ Volcarona pairs Flame Body (a punishing 30% burn chance on contact attackers) wi
 - **Fiery Dance** *(Rare)* — Volcarona's signature 80-power Fire-type special attack that cloaks it in flames with a massive 50% chance to raise its Special Attack by one stage.
 - **Quiver Dance** *(Rare)* — Volcarona's iconic setup move, raising its Special Attack, Special Defense, and Speed simultaneously to turn it into an unstoppable sweeper.
 - **Bug Buzz** *(Uncommon)* — A 90-power sound-based Bug-type wave that bypasses Substitutes and has a 10% chance to lower Special Defense.
+

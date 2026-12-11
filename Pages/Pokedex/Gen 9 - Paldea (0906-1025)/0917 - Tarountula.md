@@ -2,6 +2,10 @@
 
 ![Tarountula](../../../Images/gen9/0917.jpg)
 
+## Description
+
+Tarountula is a tiny, round spider Pokémon whose dark gray, four-legged body is encased within a thick, crisscrossed ball of snowy white silk thread. Only its dark head, three-segmented pedipalps, red-and-yellow eyes, and small dark legs peek out from the top and bottom of the spherical cocoon. A red triangular marking sits on its forehead, giving it a compact, yarn-ball silhouette.
+
 Tarountula spins spools of elastic, shock-absorbing silk around its abdomen, creating a woven sphere sturdy enough to deflect even a Scyther's razor scythes. Dwelling among sunlit olive groves and forest canopies, it drops safely from towering branches by bouncing softly on its cushioned silk armor. Paldean weavers admire the shimmering sheen of shed Tarountula balls, though local superstition warns against unraveling an occupied cocoon lest the tiny weaver sew your boots shut overnight.
 
 ## Family
@@ -43,3 +47,4 @@ Tarountula has Insomnia as its standard Ability, preventing it from falling asle
 
 - **Sticky Web** *(Rare)* — Weaves a sticky net around the opposing team that lowers the Speed of grounded Pokémon switching in by one stage.
 - **Skitter Smack** *(Uncommon)* — Skittering behind the target to strike with Bug-type damage, this move also lowers the target's Special Attack by one stage.
+

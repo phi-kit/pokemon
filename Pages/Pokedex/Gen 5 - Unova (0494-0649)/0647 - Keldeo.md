@@ -2,6 +2,10 @@
 
 ![Keldeo](../../../Images/gen5/0647.jpg)
 
+## Description
+
+Keldeo is a small, agile colt-like Pokémon with a cream-colored body, sky-blue leg fur, and a bright crimson mane sweeping across its neck and tail. A curved, cream-colored horn juts from its forehead beneath large, expressive blue eyes and oversized, fluffy light-blue eyebrow tufts. Four sturdy, dark-blue hooves and a flowing, feathery blue-and-red tail complete its youthful equine frame.
+
 Skimming across lakes and oceans on pressurized jets of water blasted from its hooves, Keldeo darts effortlessly between rushing rapids. After a terrible forest fire separated it from its parents as a colt, the Swords of Justice raised and trained it in blade mastery. Whenever true resolve awakens, the horn upon its brow elongates into an azure sword capable of cleaving boulders in two. Folklore paints this spirited apprentice as proof that courage outgrows any scar of youth.
 
 ## Family
@@ -48,3 +52,4 @@ Keldeo possesses the Rare ability Justified, shared with its mentors the Swords 
 - **Secret Sword** *(Unique)* — Keldeo's signature 85-power special Fighting-type blade strike that uniquely calculates damage against the target's physical Defense stat.
 - **Sacred Sword** *(Rare)* — The shared 90-power Fighting-type slash of the Swords of Justice that ignores all Defense and evasion boosts on the target.
 - **Hydro Pump** *(Uncommon)* — Fires a 110-power Water-type torrent off Keldeo's strong 129 base Special Attack.
+

@@ -2,6 +2,10 @@
 
 ![Seaking](../../../Images/gen1/0119.jpg)
 
+## Description
+
+Seaking is a larger, bolder red-orange-and-white carp with thick black dorsal markings, darker edged fins, and a sturdy, streamlined fish silhouette. A stout, sharply pointed spiral horn extends from its brow above intense dark eyes and two small protruding fangs at the corners of its mouth. Broad, sweeping white fins edged in dark gray-black propel its powerful body.
+
 Come autumn, Seaking’s scales flush brilliant crimson as males perform dazzling leaps along mountain rapids to attract mates and claim spawning grounds. Using its heavy, drill-like horn, it bores snug hollows straight into solid riverbed boulders so swift currents never sweep its precious eggs downstream. Local anglers recount half-mythic tales of unstoppable veteran Seaking charging headlong through waterfalls—stubborn legends that have earned the rugged fish a cult following among river-folk.
 
 ## Family
@@ -44,3 +48,4 @@ Seaking retains Swift Swim (Uncommon), Water Veil (Uncommon), and the Hidden Abi
 - **Waterfall** *(Uncommon)* — Originally Goldeen and Seaking's Gen 1 signature move; charges for 80 base physical Water damage with a 20% flinch chance.
 - **Megahorn** *(Rare)* — A fierce 120-power physical Bug attack that punishes Grass-type counters.
 - **Horn Drill** *(Rare)* — A one-hit KO move that instantly faints targets of equal or lower level.
+

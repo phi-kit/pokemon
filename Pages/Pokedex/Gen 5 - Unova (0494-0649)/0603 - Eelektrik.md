@@ -2,6 +2,10 @@
 
 ![Eelektrik](../../../Images/gen5/0603.jpg)
 
+## Description
+
+Eelektrik is a long, serpentine eel Pokémon with a deep navy-blue body, a cream-colored underside, and a continuous row of glowing yellow circular spots running along its sides. A jagged, yellow-rimmed dorsal fin sweeps from the top of its head down its back, while small rounded pectoral fins sit behind its sharp red eyes. Its wide, circular mouth is lined with sharp white teeth.
+
 This sinuous hunter coils around prey in dark caverns and tidal reefs, paralyzing victims with jolts from the glowing yellow spots lining its flanks before swallowing them whole. Because its flexible body lacks true bones, Eelektrik slips effortlessly through narrow fissures where few predators can follow. Sailors along Unova's coast dread the eerie amber dots flickering beneath pier pilings at low tide, swearing they mimic drowned lanterns. Researchers note that its Levitate-born drift lets it glide seamlessly between briny shallows and magnetized rock.
 
 ## Family
@@ -43,3 +47,4 @@ Eelektrik's sole ability is the Uncommon Levitate, completely removing its only 
 
 - **Coil** *(Rare)* — Coils its eel-like body to raise Attack, Defense, and accuracy by one stage each in a single turn.
 - **Gastro Acid** *(Rare)* — Hurls stomach acid onto the target to suppress and nullify its ability for as long as it remains on the field.
+

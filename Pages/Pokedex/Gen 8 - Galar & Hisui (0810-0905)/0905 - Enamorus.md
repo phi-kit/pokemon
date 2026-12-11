@@ -2,6 +2,10 @@
 
 ![Enamorus](../../../Images/gen8/0905.jpg)
 
+## Description
+
+Enamorus is a striking, floating genie-like Pokémon with vibrant magenta-pink skin and a swirling, serpentine pale-pink cloud wrapping around its waist and shoulders. In its Incarnate Form, it has a slender humanoid upper body, a sweeping white heart-shaped hair crest, bright yellow eyes, and a long, spotted serpentine tail curling behind it; in its Therian Form, it transforms into a quadrupedal, soft-shelled turtle-like creature with a glossy pink carapace, wide wings, and a curling serpent tail.
+
 Riding vernal gales across frigid seas, Enamorus heralds the end of bitter winters by breathing fresh blooms across barren valleys. Though gentle toward blossoming life, this Fairy-type guardian unleashes merciless Springtide Storms upon anyone who carelessly tramples emerging sprouts or exploits the land. Rural myths often link its softshell Therian Forme to the Four Symbols of ancient eastern astrology, claiming its skyward patrols keep the tempestuous Forces of Nature locked in seasonal harmony.
 
 ## Family
@@ -50,3 +54,4 @@ Enamorus Incarnate Form has Cute Charm as its standard Ability and Contrary (Rar
 - **Springtide Storm** *(Unique)* — Enamorus's signature 100-power Fairy-type special spread move that has a 30% chance to lower foes' Attack (Incarnate Form) or raise all of Enamorus's stats by one stage (Therian Form).
 - **Superpower** *(Uncommon)* — A 120-power Fighting-type strike that raises Enamorus's Attack and Defense by one stage each when paired with Contrary.
 - **Mystical Fire** *(Rare)* — A 75-power Fire-type special move that lowers the target's Special Attack while providing crucial coverage against Steel-types.
+

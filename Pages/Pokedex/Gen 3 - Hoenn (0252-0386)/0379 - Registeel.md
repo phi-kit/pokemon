@@ -2,6 +2,10 @@
 
 ![Registeel](../../../Images/gen3/0379.jpg)
 
+## Description
+
+A heavy, spherical-torsoed golem forged from polished silver-gray metal with dark charcoal-gray limbs, broad rounded shoulders, and three thick metallic fingers on each hand. Seven glowing crimson dots form a compact hexagonal pattern across its shadowed, flat-visor face. Sturdy, cylindrical black legs with flat metallic feet support its smooth, bunker-like frame.
+
 Tempered beneath crushing subterranean pressure for tens of thousands of years, Registeel consists of a hollow, nameless alloy both harder than diamond and curiously supple. It never eats, yet its seven crimson eyes glow ceaselessly within the Ancient Tomb where fearful ancestors locked it away. Modern theorists link this enigmatic titan to humanity's Iron Age, speculating that its resilient, featureless shell was forged to survive catastrophic blasts and echo the ringing stillness of buried vaults.
 
 ## Family
@@ -45,3 +49,4 @@ Registeel has Clear Body (Uncommon) to prevent opposing stat reductions on its 1
 - **Iron Defense** *(Uncommon)* — Hardens its metallic body to sharply raise Defense by two stages, directly powering up Body Press.
 - **Body Press** *(Uncommon)* — Calculates Fighting-type physical damage using Registeel's boosted Defense stat.
 - **Zap Cannon** *(Rare)* — Fires a crackling Electric-type orb that always paralyzes on hit.
+

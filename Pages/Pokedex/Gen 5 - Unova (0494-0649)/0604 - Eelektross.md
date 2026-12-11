@@ -2,6 +2,10 @@
 
 ![Eelektross](../../../Images/gen5/0604.jpg)
 
+## Description
+
+Eelektross is a massive, sinuous lamprey-like eel Pokémon with a dark teal-blue body, pale-green belly, and bright yellow oval spots lighting up its sides and broad, finned arms. Its wide, jawless circular mouth opens to reveal sharp white teeth beneath fierce red eyes and a swept-back crimson crest. Two sturdy, three-clawed arms and a long, red-finned tail allow it to slither or rear upright with an imposing silhouette.
+
 Clinging to coastal cliffs and cavern ceilings with its sucker-lined mouth, Eelektross hauls itself ashore on muscular arms to drag unwary prey into the surf and stun it with devastating voltage. Despite dwelling in deep oceans, its airborne drift grants it no natural Ground weakness—a biological anomaly battle scholars call nature's cruelest loophole. Maritime folklore warns that great storms begin when elder Eelektross gather above abyssal trenches, braiding their limbs to siphon lightning straight from thunderheads into the sea.
 
 ## Family
@@ -44,3 +48,4 @@ Eelektross is famed for having the Uncommon Levitate as its exclusive ability on
 - **Coil** *(Rare)* — Boosts Eelektross's Attack, Defense, and accuracy simultaneously, making inaccurate coverage like Zap Cannon or Supercell Slam reliable.
 - **Drain Punch** *(Uncommon)* — A Fighting-type physical punch that heals Eelektross for half the damage dealt, enhancing its bulky Assault Vest or Coil sets.
 - **Gastro Acid** *(Rare)* — Disables the opponent's ability, neutralizing troublesome traits like Poison Heal, Magic Guard, or Mold Breaker.
+

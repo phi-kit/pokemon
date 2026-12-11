@@ -2,6 +2,10 @@
 
 ![Brambleghast](../../../Images/gen9/0947.jpg)
 
+## Description
+
+Brambleghast is a large, dense, spherical tumbleweed Pokémon woven from thick, gnarled dark-brown branches with a prominent, gaping horizontal cleft across its front. Inside the dark, hollow interior gleam two bright yellow-green eyes framed by jagged, tooth-like wooden spikes along the rim. A crown of twisted, spiky twigs erupts from its top like ragged hair.
+
 Drifting across desolate wastes like a restless storm of thorns, Brambleghast unfurls its tangled branches to envelop stray prey and drain away their life energy. Once satiated, it releases the withered husk and rides desert gusts onward, leaving barren trails behind its hollow silhouette. Frontier folklore warns travelers never to shelter inside seemingly sturdy brush piles at dusk lest the thorns quietly close around them. Like its pre-evolution, Brambleghast channels Wind Rider gales to slip past defenses with ghostly speed.
 
 ## Family
@@ -45,3 +49,4 @@ Brambleghast retains Wind Rider (Unique to its line), turning opposing wind atta
 - **Poltergeist** *(Rare)* — Controls the target's held item to strike for 110-power physical Ghost-type damage, failing only if the foe holds no item.
 - **Strength Sap** *(Rare)* — Drains the target's Attack stat by one stage while restoring Brambleghast's HP by an amount equal to the foe's Attack.
 - **Power Whip** *(Uncommon)* — Violently whirls its brambles to lash the target for massive 120-power physical Grass-type damage.
+

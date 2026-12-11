@@ -2,6 +2,10 @@
 
 ![Raticate](../../../Images/gen1/0020.jpg)
 
+## Description
+
+Raticate is a stocky, broad-shouldered rodent with coarse tawny-brown fur on its back and head and a pale cream belly, snout, and paws. Its head features small, ragged dark-rimmed ears, narrow dark eyes, three pairs of long cream whiskers, and massive, chisel-like white incisors that dominate its jaw. Webbed three-toed hind feet and a long, bare, scaly pinkish tail with a slightly tufted tip balance its heavy build.
+
 Balancing effortlessly on sturdy hind legs, Raticate sweeps its stiff whiskers to detect air currents and locate prey in pitch-black sewers, even swimming across swift rivers using its webbed hind toes. Its serrated fangs grow so relentlessly that it routinely chews through cinderblocks and ship hulls to keep them filed down. Dockworkers at Vermilion Harbor dread the sound of gnawing timbers in the night, attributing sunken smuggling barges to territorial Raticate packs that claim abandoned cargo holds as their own steel-chewing kingdoms.
 
 ## Family
@@ -47,3 +51,4 @@ Raticate retains Run Away and the Uncommon Guts, turning status ailments into a 
 - **Super Fang** *(Rare)* — Cuts the target's current HP in half with a single bite, effortlessly chunking bulky defensive walls.
 - **Hyper Fang** *(Rare)* — A signature rodent fang attack dealing 80 base Normal damage with a 10% flinch rate.
 - **Endeavor** *(Uncommon)* — Reduces the opponent's HP to match the user's current HP, enabling the infamous Focus Sash and Quick Attack combo.
+

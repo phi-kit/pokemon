@@ -2,6 +2,10 @@
 
 ![Bewear](../../../Images/gen7/0760.jpg)
 
+## Description
+
+Bewear is a towering, bulky bipedal bear Pokémon with a stark two-tone coat of soft bubble-gum pink on its head, chest, and rounded ears, and solid charcoal-black fur across its lower torso, thick arms, and stout legs. A white band arcs across its forehead like a headband, framing wide, glossy dark eyes and a white snout with a small black nose. Oversized, pink-clawed black paws and a short, striped black-and-pink tail give it an imposing yet deceptively cuddly build.
+
 Towering above forest paths with deceptively gentle eyes, Bewear expresses affection by wrapping friends and trainers in crushing embraces strong enough to snap trees in half and shatter spines. Rangers post warning signs near its habitats because even its playful back-pats can prove fatal without strict training. Community lore fondly dubs Bewear the terrifyingly loyal guardian of the woods, noting how even ruthless bandits flee at the sight of a pink bear calmly raising both paws for a hug.
 
 ## Family
@@ -44,3 +48,4 @@ Bewear features the Rare Ability Fluffy, Klutz, and the Hidden Ability Unnerve. 
 
 - **Hammer Arm** *(Uncommon)* — A powerful Fighting-type physical strike that swings with immense force while lowering Bewear's Speed by one stage.
 - **Superpower** *(Uncommon)* — An all-out Fighting-type physical attack that lowers Bewear's own Attack and Defense by one stage after striking.
+

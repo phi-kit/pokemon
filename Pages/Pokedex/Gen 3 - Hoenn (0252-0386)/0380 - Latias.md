@@ -2,6 +2,10 @@
 
 ![Latias](../../../Images/gen3/0380.jpg)
 
+## Description
+
+A sleek, jet-like crimson-and-white dragon with swept-back red wings, a tapered, aerodynamic lower body, and small, tucked-in white forelimbs. A bright sky-blue triangular emblem sits squarely on its white chest, while a smooth red helmet-like hood frames its white face and large golden eyes. Twin pointed red ears sweep backward from its streamlined head.
+
 Empathetic and extraordinarily intelligent, Latias understands human speech and projects its thoughts telepathically while refracting light across glass-like down feathers to vanish from sight. It prefers peaceful coastal skies, fleeing swiftly whenever it senses hostility, yet approaches kindhearted travelers with playful curiosity. Harbor legends inspired by the ancient city of Alto Mare speak of this crimson Eon Pokémon shedding its dragon guise to walk among townsfolk unseen, watching over sea-lanes as a gentle guardian spirit.
 
 ## Family
@@ -48,3 +52,4 @@ Latias—and Mega Latias—possesses Levitate (Uncommon) as its sole Ability, gr
 - **Mist Ball** *(Unique)* — Latias's signature Psychic-type attack, enveloping the foe in a flurry of glowing down with a 50% chance to lower Special Attack.
 - **Healing Wish** *(Rare)* — Latias faints to completely restore the HP and status of the next ally switched in.
 - **Stored Power** *(Uncommon)* — Escalates in Psychic-type power by 20 for every positive stat stage Latias accumulates with Calm Mind.
+

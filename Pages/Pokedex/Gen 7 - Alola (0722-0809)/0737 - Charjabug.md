@@ -2,6 +2,10 @@
 
 ![Charjabug](../../../Images/gen7/0737.jpg)
 
+## Description
+
+Charjabug is a boxy, rectangular insect Pokémon resembling a blocky green battery, encased in a smooth, lime-green carapace with dark-gray trim and yellow geometric markings. Its flat front face features a pair of bright cyan rectangular eyes, a gray grille-like frame, and two stubby, curved brown mandibles at the lower corners. Four tiny dark-gray feet peek out from beneath its rigid, squared-off shell.
+
 Sealed inside a tough rectangular carapace, Charjabug lies buried in forest humus, slowly digesting rotting leaves to generate and store electrical charge within its belly sac. Its Battery ability lets nearby allies draw extra power, while emergency crews in Alola rely on willing Charjabug to run camp lamps during typhoon blackouts. Though largely immobile, community lore cherishes its uncanny resemblance to a living transit bus or nine-volt block. Enthusiasts even host spirited Charjabug races across polished tracks.
 
 ## Family
@@ -43,3 +47,4 @@ Charjabug possesses the Unique Ability Battery, exclusive to itself. Battery act
 
 - **Spark** *(Uncommon)* — An Electric-type physical tackle carrying a 30% chance to paralyze the target.
 - **Discharge** *(Uncommon)* — An Electric-type special attack that shocks all adjacent Pokémon with a 30% chance to inflict paralysis.
+

@@ -2,6 +2,10 @@
 
 ![Falinks](../../../Images/gen8/0870.jpg)
 
+## Description
+
+Falinks is a coordinated troop of six small, spherical, helmeted Pokémon marching in tight single file, each encased in glossy yellow-gold armor with a dark red crest and a round, golden-rimmed white shield. The frontmost brass leader features a taller, spiky red-and-gold crest and a larger, spiked shield, while the five trailing troopers bear smaller round shields and matching stubby dark feet. Piercing pale-blue eyes gleam from the dark visor slits of every armored orb.
+
 Operating as six independent armored fighters—one commanding Brass and five obedient Troopers—Falinks marches in tight phalanx formation across Galar's rugged hills. When facing formidable opponents, the squad locks shields and executes No Retreat, sacrificing escape routes for an unbreakable surge of collective resolve. Military historians jokingly credit Falinks for inventing Galarian squad tactics centuries before human armies, noting that even off-duty Troopers refuse to cross a cobblestone street without waiting for the Brass's whistle.
 
 ## Family
@@ -44,3 +48,4 @@ Falinks has Battle Armor as its standard Ability, blocking critical hits. Its Hi
 - **No Retreat** *(Unique)* — Falinks's signature Fighting-type setup move that raises Attack, Defense, Special Attack, Special Defense, and Speed by one stage each while preventing Falinks from switching out.
 - **First Impression** *(Rare)* — A 90-power, +2 priority Bug-type strike usable only on Falinks's first turn in battle.
 - **Close Combat** *(Uncommon)* — A 120-power Fighting-type assault that pairs with No Retreat for tremendous immediate pressure.
+

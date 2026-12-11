@@ -2,6 +2,10 @@
 
 ![Clobbopus](../../../Images/gen8/0852.jpg)
 
+## Description
+
+Clobbopus is a compact, round-headed octopus Pokémon with vibrant peach-orange skin, a pale cream face, and bright blue band-like markings wrapping its head like a martial-arts headband. Intense dark eyes with yellow irises peer out from beneath its furrowed brow above a small circular mouth. Its short, thick tentacles end in bright blue, boxing-glove-shaped pads.
+
 Driven by an insatiable curiosity, this juvenile Fighting-type investigates everything on Galar's rocky shores by delivering swift, tentative punches with its supple tentacles. Whenever a tentacle snaps off in a scuffle, Clobbopus scarcely flinches, since the limb swiftly regenerates while the creature remains roughly as clever as a human toddler. Coastal anglers fondly joke that bruised shins on the pier are Galar's informal tidal tax, claiming a Clobbopus that boxes your boot considers you a worthy sparring partner.
 
 ## Family
@@ -43,3 +47,4 @@ Clobbopus has Limber, protecting it from paralysis, as its standard Ability. Its
 
 - **Power-Up Punch** *(Rare)* — A 40-power Fighting-type punch boosted by Technician that raises Clobbopus's Attack by one stage.
 - **Circle Throw** *(Rare)* — A 60-power Fighting-type throw (Technician-boosted) that forces the target to switch out.
+

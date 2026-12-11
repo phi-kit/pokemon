@@ -2,6 +2,10 @@
 
 ![Rabsca](../../../Images/gen9/0954.jpg)
 
+## Description
+
+Rabsca is a mystical, floating scarab Pokémon consisting of a sleek, golden-yellow and dark-bronze beetle body resting beneath a large, levitating translucent orb. Inside the glowing, iridescent sphere rests a curled, ethereal, pale-blue embryonic silhouette surrounded by swirling golden light. The beetle below displays intricate geometric golden wing-case engravings, glowing cyan eyes, and delicate, outstretched insect legs.
+
 Cradled within a shimmering psychic sphere, Rabsca's true body barely stirs, leaving its floating orb to guide every movement like a celestial pendulum. An infant rests asleep inside that luminous globe, leading ancient Paldean texts to revere the Pokémon as a vessel of rebirth and cosmic memory. Community scholars often compare its golden, scarab-like shell to ancient relic vaults, whispering that the dreaming core remembers skies from millennia before the Great Crater.
 
 ## Family
@@ -45,3 +49,4 @@ Rabsca has Synchronize, which passes burn, paralysis, or poison back onto the fo
 - **Revival Blessing** *(Rare)* — A remarkably rare healing move shared only with Pawmot that revives a fainted party member with half of its maximum HP.
 - **Trick Room** *(Uncommon)* — Creates a bizarre area for five turns in which slower Pokémon move first, playing directly to Rabsca's low Speed.
 - **Cosmic Power** *(Uncommon)* — Absorbs mystical power from space to raise both Defense and Special Defense by one stage each.
+

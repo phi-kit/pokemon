@@ -2,6 +2,10 @@
 
 ![Naclstack](../../../Images/gen9/0933.jpg)
 
+## Description
+
+Naclstack is a sturdy, quadrupedal rock Pokémon composed of stacked, stepped brown stone blocks encrusted with gleaming white salt crystals along its back and brow. Its blocky head juts forward with bright orange, glowing square eyes set beneath a heavy white crystal overhang. Four thick, rectangular pillar-like legs support its compact, terraced torso.
+
 Naclstack compresses raw rock salt within its dense, stepped frame until it can fire crystalline pellets forceful enough to pierce solid iron sheets. In rocky badlands, it hunts by pelting prey with rapid volleys and curing its catch in natural mineral crusts to preserve it for lean seasons. Fans often point out its uncanny resemblance to blocky desert architecture, sparking theories that ancient frontier builders modeled stone granaries after resting Naclstack. Its Sturdy build lets it weather punishing blows without crumbling.
 
 ## Family
@@ -43,3 +47,4 @@ Naclstack shares the signature Ability Purifying Salt (Unique to its evolutionar
 
 - **Salt Cure** *(Unique)* — A signature Rock-type move of the Naclstack and Garganacl line that coats the foe in salt, draining 1/8 max HP each turn—or 1/4 against Steel- and Water-types.
 - **Recover** *(Uncommon)* — Restores up to half of Naclstack's maximum HP by regenerating its mineral body.
+

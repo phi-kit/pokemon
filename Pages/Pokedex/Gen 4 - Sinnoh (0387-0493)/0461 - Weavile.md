@@ -2,6 +2,10 @@
 
 ![Weavile](../../../Images/gen4/0461.jpg)
 
+## Description
+
+Weavile is a sleek, agile bipedal weasel Pokémon with dark slate-blue fur, an ornate fan-like crimson feather crest crowning its head, and matching red plumes flaring from its ears and tail. A bright golden oval jewel gleams on its forehead above sharp, cunning red eyes and a smirking, fanged mouth, while a three-tiered crimson ruff encircles its chest. Long, slender arms and legs end in razor-sharp, gleaming white claws.
+
 Thriving in frigid forests and glacial crags, Weavile hunts in tight-knit packs of four or five, coordinating devastating ambushes against prey far larger than itself. Across frostbitten tree trunks and icy boulders, pack members carve intricate claw marks—over five hundred distinct patterns that serve as a silent language to warn rivals or mark trails. Rangers who study these scarred pines liken the glyphs to a shadowy thieves' cant, fueling legends of cunning packs capable of felling even a towering Mamoswine.
 
 ## Family
@@ -46,3 +50,4 @@ Weavile's standard Ability is Pressure, an Uncommon trait that forces opponents 
 - **Triple Axel** *(Rare)* — A consecutive three-kick Ice-type attack whose power escalates from 20 to 40 to 60 (120 total) if all three kicks connect.
 - **Ice Shard** *(Uncommon)* — Hurls flash-frozen chunks of ice with +1 priority to pick off faster foes and Dragon types.
 - **Night Slash** *(Uncommon)* — Slashes swiftly for 70 physical Dark-type damage with an elevated critical-hit ratio.
+

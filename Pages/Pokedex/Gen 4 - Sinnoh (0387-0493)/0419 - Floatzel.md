@@ -2,6 +2,10 @@
 
 ![Floatzel](../../../Images/gen4/0419.jpg)
 
+## Description
+
+Floatzel is a tall, lean otter-like Pokémon with bright orange fur, a cream-colored belly and snout, and a thick, bright yellow flotation sac wrapping around its neck and cascading down its back in two long streamers. Broad blue fins extend from its forearms, complemented by two cream spots on its back and dark streaks beneath its sharp, focused eyes. Its agile limbs, webbed cream feet, and long, forked orange-and-cream tail emphasize its swift silhouette.
+
 Evolving an elongated flotation sac that wraps over its shoulders like an inflated life raft, Floatzel patrols stormy seas as a tireless natural lifeguard. It easily buoys struggling swimmers safely back to harbor, then deflates its buoyant collar in a flash to plunge deep after fleeing prey. Canalave mariners still toast the amber-furred guardians said to emerge through gale-force fog whenever shipwrecks strike rocky shoals. Sleek and swift, its twin-tail propellers turn even churning whirlpools into open highways.
 
 ## Family
@@ -44,3 +48,4 @@ Floatzel has Swift Swim as its standard Ability, doubling its already high Speed
 - **Wave Crash** *(Rare)* — A devastating 120-power physical Water-type tackle that deals one-third recoil damage and hits extraordinarily hard in rain.
 - **Aqua Jet** *(Uncommon)* — A +1 priority Water-type lunge that lets Floatzel pick off weakened foes before they can act.
 - **Ice Spinner** *(Rare)* — Covers its feet in thin ice and spins into the foe for 80 Ice-type damage while destroying any active Terrain.
+

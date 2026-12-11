@@ -2,6 +2,10 @@
 
 ![Hatterene](../../../Images/gen8/0858.jpg)
 
+## Description
+
+Hatterene is a tall, regal, cloak-like Pokémon draped in flowing layers of pastel pink and pale blue hair-like tresses that form a sweeping conical gown around its slender, hidden core. A wide, pointed witch-hat-shaped blue crest sweeps gracefully to one side atop its head, while a single massive, curled pink-and-blue tentacle arm extends forward from the crown. Only its small, serene face with pale blue eyes peeks out from beneath its voluminous pastel veil.
+
 Known across Galar as the Forest Witch, Hatterene detests clamor so deeply that it unleashes psychic beams strong enough to cause splitting headaches and tears victims apart with the claws on its single hair-tentacle. Anyone who disturbs its silent domain risks being obliterated without warning, leaving only scorched earth and broken branches behind. Folklorists compare its towering, robe-like hair cloak to ancient woodland hexes, whispering that peaceful travelers may pass unharmed only if they match the forest's hushed stillness.
 
 ## Family
@@ -50,3 +54,4 @@ Hatterene has Healer (Uncommon) and Anticipation as standard Abilities, but its 
 - **Magic Powder** *(Unique)* — Hatterene's signature Psychic-type status move that scatters enchanted dust to change the target's typing to pure Psychic.
 - **Mystical Fire** *(Rare)* — A 75-power Fire-type special attack that lowers the target's Special Attack by one stage and covers Steel-types.
 - **Trick Room** *(Uncommon)* — Twists dimensions for five turns so slower Pokémon act first, letting Hatterene dominate with its low Speed.
+

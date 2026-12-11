@@ -2,6 +2,10 @@
 
 ![Torchic](../../../Images/gen3/0255.jpg)
 
+## Description
+
+A tiny, plump chick covered in soft orange down, with a bright yellow three-feathered crest sprouting from the top of its head. It has large, dark oval eyes, a short cream-colored beak, and a ruff of pale yellow feathers ringing its neck. Tiny, stubby wings and slender yellow three-toed feet complete its round silhouette.
+
 Inside Torchic’s downy belly smolders an internal ember sac that keeps its body toasty to the touch, much like a living hearthstone. Startled by shadows, it clings closely to its Trainer after dusk and spits 1,800-degree fireballs whenever darkness obscures its view. Mountain couriers once treasured its warmth on icy passes, though veteran breeders warn against startling a sleeping chick mid-dream. Because its stubby wings cannot yet lift it skyward, it channels all its restless energy into frantic, hopping sprints.
 
 ## Family
@@ -43,3 +47,4 @@ Torchic possesses the standard Fire-type starter Ability Blaze, boosting Fire mo
 
 - **Mirror Move** *(Uncommon)* — Counters the opponent by copying and executing the last move the target used against it.
 - **Flame Charge** *(Uncommon)* — Cloaks itself in fire to tackle the foe, dealing Fire-type damage while raising the user's Speed by one stage.
+

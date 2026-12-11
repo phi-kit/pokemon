@@ -2,6 +2,10 @@
 
 ![Bonsly](../../../Images/gen4/0438.jpg)
 
+## Description
+
+Bonsly is a small, compact bipedal Pokémon resembling a miniature potted bonsai tree, with a smooth brown body shaped like a flared clay pot and a narrow waist encircled by a yellow-green rim. A brown trunk-like stalk rises from its head, crowned by three plump, glossy green spheres resembling foliage. Large, expressive dark eyes, a tiny mouth, and two stubby brown feet complete its playful, upright silhouette.
+
 Despite resembling a potted sapling, Bonsly is a living stone Pokémon that weeps salty droplets from its eyes to expel excess body moisture. Because dampness weakens its rocky frame, it seeks arid ridges and mimics motionless flora to evade unsuspecting predators. Gardeners amused by its theatrical sobs often mistake its biological drainage for heartbreak, inspiring gentle folklore that a crying Bonsly brings clear, dry skies to travelers.
 
 ## Family
@@ -43,3 +47,4 @@ Bonsly has Sturdy, blocking OHKO moves and ensuring survival with 1 HP from full
 
 - **Mimic** *(Rare)* — Copies the last move used by the target until switching out, serving as Bonsly's evolution requirement into Sudowoodo.
 - **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that hits first if the opponent selects an attacking move.
+

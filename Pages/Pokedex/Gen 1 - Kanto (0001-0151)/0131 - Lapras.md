@@ -2,6 +2,10 @@
 
 ![Lapras](../../../Images/gen1/0131.jpg)
 
+## Description
+
+Lapras is a large, gentle marine plesiosaur with smooth sky-blue skin mottled with darker blue spots and a pale cream chest and belly. A long, graceful neck supports a soft-featured head with warm brown eyes, tightly curled spiral ears, and a small blunt forehead horn. Four broad, paddle-like flippers extend from its sides, while a heavy, domed gray shell studded with rounded blunt knobs covers its entire back.
+
 Gentle and deeply empathetic, Lapras glides across frigid oceans while carrying travelers upon its rugged, notched shell, singing resonant melodies that echo for miles beneath the waves. Once driven to the brink of extinction by ruthless poaching, strict conservation laws have recently allowed thriving pods to return to Alolan and Galarian shipping lanes. Sailors revere its haunting, whale-like songs as omens of safe harbor, believing each pod remembers the faces of lost mariners across generations.
 
 ## Family
@@ -49,3 +53,4 @@ Lapras has Water Absorb (Uncommon, healing 25% HP from Water moves) and Shell Ar
 - **Freeze-Dry** *(Rare)* — A 70-power special Ice move with a 10% freeze chance that is uniquely super-effective against Water-type Pokémon.
 - **Perish Song** *(Rare)* — Lapras's haunting chorus that faints all Pokémon on the field in three turns unless they switch out.
 - **Sheer Cold** *(Rare)* — A sub-zero one-hit knockout move that instantly faints non-Ice targets when its 30% accuracy lands.
+

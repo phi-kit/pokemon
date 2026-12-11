@@ -2,6 +2,10 @@
 
 ![Monferno](../../../Images/gen4/0391.jpg)
 
+## Description
+
+Monferno is a lean, agile bipedal primate Pokémon with bright orange fur, pale-cream skin on its face, chest, hands, and feet, and a long prehensile tail tipped with a blazing flame. Its distinctive facial mask features vibrant blue markings over the brow and nose bridge bordered by red streaks around its intense eyes, topped by an upright tuft of orange hair. White fur rings encircle its wrists and ankles, giving its slender limbs a nimble, athletic silhouette.
+
 Flaring or banking its tail flame at will, Monferno dictates the exact distance of every duel while vaulting off cliff walls and cavern ceilings to strike from unexpected angles. Within its mountain troop, social rank is worn openly—the brightest cobalt facial markings and grandest plumes of fire belong to proven leaders. Martial artists study its rhythmic leaps as natural acrobatics, and Sinnoh folklore paints bold Monferno bands as fiery-tailed sentinels guarding secluded highland passes.
 
 ## Family
@@ -44,3 +48,4 @@ Monferno carries Blaze, an Uncommon starter Ability that powers up Fire-type att
 
 - **Mach Punch** *(Uncommon)* — Strikes the target with blinding speed using a Fighting-type punch that has +1 priority.
 - **Flame Wheel** *(Uncommon)* — A fiery rolling tackle that can thaw a frozen user and has a 10% chance to burn the target.
+

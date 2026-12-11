@@ -2,6 +2,10 @@
 
 ![Absol](../../../Images/gen3/0359.jpg)
 
+## Description
+
+A sleek, quadruped beast draped in pristine white fur contrasting sharply with its dark navy-blue face, legs, and sharp, blade-like tail. A single curved, scythe-like dark horn sweeps cleanly from the right side of its head, balanced by a tuft of white fur flowing over its left eye. Piercing crimson eyes and dark, three-clawed paws sharpen its striking silhouette.
+
 Solitary and fleet-footed along jagged peaks, Absol uses its scythe-like horn to detect faint tremors in earth and atmosphere long before quakes or landslides strike. Whenever it descends to warn villages of impending calamity, fearful onlookers historically mistook the messenger for the cause, branding it the ominous Disaster Pokémon. Modern ecologists and sympathetic mountain folk now view Absol as a tragic sentinel, leaving bowls of sweet berries on high passes in quiet gratitude for its thankless vigilance.
 
 ## Family
@@ -49,3 +53,4 @@ Absol has Pressure (Uncommon) or Super Luck (Uncommon), which raises its critica
 - **Night Slash** *(Uncommon)* — Slashes the target the instant an opening arises, featuring a heightened critical-hit ratio that synergizes with Super Luck.
 - **Perish Song** *(Rare)* — A foreboding melody that faints all active Pokémon after three turns unless they switch out.
 - **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type ambush that punishes attacking foes before they can act.
+

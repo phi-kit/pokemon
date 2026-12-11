@@ -2,6 +2,10 @@
 
 ![Skiploom](../../../Images/gen2/0188.jpg)
 
+## Description
+
+Skiploom is a small, bright-green spherical creature with a round face, short stubby limbs, a petite tail, and curved leaf-shaped ears. A single large, multi-petaled yellow dandelion blossom blooms squarely from the crown of its head. Bright red eyes and a small mouth give its smooth green silhouette an airy, buoyant look.
+
 As soon as the afternoon warmth climbs past sixty-four degrees, the golden flower atop Skiploom’s head unfurls wide, drinking in sunlight as the Pokémon bobs higher toward the sky. Whenever rain clouds gather, it snaps its petals shut and tucks itself beneath broad tree canopies to keep dry. Rural hikers rely on blooming Skiploom as living thermometers, knowing frost has truly retreated once their yellow crowns open across the hills. Children love chasing their drifting shadows, convinced they always guide wanderers toward the sunniest meadows.
 
 ## Family
@@ -46,3 +50,4 @@ Skiploom combines Chlorophyll and Leaf Guard with the Uncommon Hidden Ability In
 
 - **Memento** *(Rare)* — Faints itself to harshly lower the target's Attack and Special Attack by two stages each, creating setup space for allies.
 - **Acrobatics** *(Uncommon)* — Strikes with nimble aerial agility, doubling from 55 to 110 base power when the user holds no item.
+

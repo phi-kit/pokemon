@@ -2,6 +2,10 @@
 
 ![Armaldo](../../../Images/gen3/0348.jpg)
 
+## Description
+
+A tall, bipedal armored crustacean encased in overlapping blue-gray plates trimmed with bold red and yellow geometric markings. Thick, segmented arms end in massive, serrated three-clawed gauntlets, while six feathered crimson-and-yellow plumes jut from the sides of its neck. Prominent yellow eyes sit on short stalks flanking its angular, helmeted head above a long plated tail.
+
 Adapting from ancient oceans to primeval coastlines, Armaldo clambers ashore encased in overlapping armor plates sturdy enough to deflect shattering impacts. Its colossal, retractable claws extend with explosive force, capable of skewering prey or cleaving thick iron slabs cleanly in two. Paleontology buffs revere Armaldo as a living monument to life's daring conquest of dry land, picturing armored titans claiming steaming prehistoric beaches beneath towering primeval ferns.
 
 ## Family
@@ -44,3 +48,4 @@ Armaldo retains Battle Armor (Uncommon) to prevent critical hits and Hidden Abil
 - **Crush Claw** *(Rare)* — Rends the target with armored claws, carrying a 50% chance to drop Defense.
 - **Stone Edge** *(Uncommon)* — Stabs the foe from below with sharpened stones for high-critical-hit Rock-type damage.
 - **Liquidation** *(Uncommon)* — Strikes with a pressurized Water-type blow that may lower Defense and hits even harder in rain.
+

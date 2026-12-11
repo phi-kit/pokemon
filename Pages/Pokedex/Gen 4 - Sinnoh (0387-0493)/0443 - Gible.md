@@ -2,6 +2,10 @@
 
 ![Gible](../../../Images/gen4/0443.jpg)
 
+## Description
+
+Gible is a small, stout bipedal shark-like dinosaur Pokémon with a rounded slate-blue body, a vivid red underbelly stretching from its jaw to its abdomen, and a prominent dorsal fin rising from its back. Its disproportionately massive head is mostly a wide, toothy mouth beneath fierce yellow eyes with black sclerae, flanked by two stubby, horn-like jet appendages jutting from its cheeks. Short blue arms, chunky feet with white claws, and a thick tapered tail complete its stocky silhouette.
+
 Nesting inside geothermal caverns warmed by volcanic vents, Gible leaps from rocky shadows to clamp onto anything moving with jaws strong enough to chip iron. Though it occasionally breaks a tooth during reckless lunges, fresh fangs grow back within days, keeping its appetite endlessly fierce. Cave explorers call it a "land shark" in miniature, sharing fond tales of lost miners guided toward warm tunnels by Gible's curious, toothy sniffs.
 
 ## Family
@@ -45,3 +49,4 @@ Gible has Sand Veil as its standard Ability, an Uncommon weather trait that rais
 
 - **Dragon Rush** *(Uncommon)* — Tackles the foe with overwhelming menace for 100 physical Dragon-type power and a 20% chance to flinch.
 - **Sand Tomb** *(Uncommon)* — Traps the opponent in a raging vortex of sand for four to five turns, dealing residual damage each turn.
+

@@ -2,6 +2,10 @@
 
 ![Clefable](../../../Images/gen1/0036.jpg)
 
+## Description
+
+Clefable is a taller, fuller-bodied pastel pink biped with longer pointed ears tipped in dark brown, a prominent curled forelock, and gentle oval black eyes above faint rosy cheeks. Its stubby three-fingered hands and broad, two-toed feet give it a sturdy yet buoyant stance. Two sizable, notched three-pointed pink wings extend from its shoulders above a large, tightly coiled spiral tail.
+
 Possessing hearing acute enough to catch a pin dropping over half a mile away, Clefable retreats deep into mist-shrouded peaks whenever footsteps approach. It skips lightly across starlit lakes as though gravity scarcely touches its soles, vanishing before travelers can confirm whether they glimpsed a fairy or a trick of lunar fog. Folklorists often compare its silhouette to Gengar's grinning frame, fueling endless tavern rumors of a shadow cast by moonlight.
 
 ## Family
@@ -45,3 +49,4 @@ Clefable possesses Cute Charm (Uncommon) and the Rare Magic Guard, granting tota
 - **Metronome** *(Rare)* — Waggles a finger to summon a completely random attack from across the Pokémon movepool.
 - **Cosmic Power** *(Rare)* — Absorbs mystical power from space to raise both Defense and Special Defense by one stage each.
 - **Moonlight** *(Uncommon)* — Restores HP using lunar light, healing 50% normally, two-thirds in harsh sunlight, and 25% in other weather.
+

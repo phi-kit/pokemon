@@ -2,6 +2,10 @@
 
 ![Ditto](../../../Images/gen1/0132.jpg)
 
+## Description
+
+Ditto is a small, amorphous, soft lavender-pink blob of malleable gel with a smooth, undulating puddle-like base and stubby, rounded pseudopod nubs along its sides. Its simple, minimal face consists solely of two tiny black dot eyes and a thin, wide, cheerful curved mouth. Its entire form lacks bones, edges, or fixed anatomy.
+
 Ditto can rearrange its amorphous cellular structure in an instant to mirror the exact appearance, weight, and abilities of anything it observes, though laughter breaks its concentration and exposes its gummy form. When sleeping, it shifts into a stone to avoid predators, yet trainers often spot its telltale bead-like eyes staring back from imperfect disguises. Long-standing rumors around Cinnabar Island claim Ditto are discarded, unstable clones spawned during the botched experiments that ultimately created Mewtwo.
 
 ## Family
@@ -41,3 +45,4 @@ Ditto's standard Ability is Limber (Uncommon, paralysis immunity). Its Hidden Ab
 ### Signature, Rare & Uncommon Attacks
 
 - **Transform** *(Rare)* — Ditto's signature move (shared only with Mew), permanently copying the target's species, typing, Ability, stats (except HP), stat stages, and moveset with 5 PP each.
+

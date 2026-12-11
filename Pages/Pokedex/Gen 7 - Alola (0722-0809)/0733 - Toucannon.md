@@ -2,6 +2,10 @@
 
 ![Toucannon](../../../Images/gen7/0733.jpg)
 
+## Description
+
+Toucannon is a robust, heavy-billed toucan Pokémon clad in sleek black feathers across its body and wings, accented by a bright white chest and vivid yellow throat. Its enormous, curved, serrated beak displays a bold gradient from bright yellow at the base through fiery orange to a deep red tip, framed by stern blue eyes ringed with yellow skin and blue eyelids. Short dark-gray feet and a squared-off black tail with red undertail coverts complete its striking silhouette.
+
 Before launching its signature Beak Blast, Toucannon ignites internal gases to superheat its massive bill past boiling temperatures, firing seeds with enough explosive pressure to shatter boulders. Loyal pairs mate for life, tenderly tapping bills in silent greeting and using gentle residual warmth to incubate their clutches. Community lore delights in its perpetually deadpan stare, which betrays nothing even as heat ripples off its crest. Old island smiths once revered nesting groves as living forges of the tropical canopy.
 
 ## Family
@@ -44,3 +48,4 @@ Toucannon features Keen Eye, the Uncommon Ability Skill Link, and the Uncommon H
 
 - **Beak Blast** *(Unique)* — Toucannon's signature Flying-type physical attack that heats its beak at the start of the turn—burning any foe that makes contact—before unleashing a powerful strike at reduced priority.
 - **Rock Blast** *(Uncommon)* — A Rock-type multi-hit move that consistently deals five consecutive hits when combined with Skill Link.
+

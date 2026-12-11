@@ -2,6 +2,10 @@
 
 ![Jirachi](../../../Images/gen3/0385.jpg)
 
+## Description
+
+A tiny, floating white-bodied sprite crowned by a large, three-pointed golden star-shaped head with a pale-blue wish tag dangling from each tip. Two flowing, ribbon-like white streamers trail gracefully from its shoulders behind small, delicate hands. Large, starry dark eyes with soft blue lower markings and a curved, closed third-eye seam on its belly complete its celestial frame.
+
 Sleeping inside a protective crystalline shell for a thousand years at a time, Jirachi awakens for just seven days beneath the Millennium Comet to grant wishes inscribed on its head tags. Even in battle it fights while slumbering, only rarely opening the hidden third eye on its abdomen to unleash blinding starlight. Inspired by star-festival folklore, dreamers write hopeful prayers on paper strips, though wary mythologists warn that cosmic wishes often bend fate in ways mortals never quite foresaw.
 
 ## Family
@@ -46,3 +50,4 @@ Jirachi's sole Ability is Serene Grace (Rare), which doubles the probability of 
 - **Doom Desire** *(Unique)* — Jirachi's signature 140-power Steel-type attack that gathers intense light and strikes the target's position two turns later.
 - **Wish** *(Rare)* — Channels Jirachi's wish-granting lore to restore 50% of its max HP to whichever Pokémon occupies its slot on the next turn.
 - **Healing Wish** *(Rare)* — Jirachi faints to fully restore the HP and status of the next ally switching in.
+

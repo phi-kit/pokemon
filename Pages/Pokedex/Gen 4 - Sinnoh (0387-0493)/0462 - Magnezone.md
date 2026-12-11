@@ -2,6 +2,10 @@
 
 ![Magnezone](../../../Images/gen4/0462.jpg)
 
+## Description
+
+Magnezone is a large, hovering saucer-shaped metallic Pokémon with a smooth, heavy gunmetal-gray central hull and two smaller spherical side pods flanking its body. A single glowing crimson eye sits at the front of the central dome, while two smaller dark eyes peer from the side spheres, all framed by three massive U-shaped horseshoe magnets with red-and-blue poles. A golden-yellow lightning-rod antenna rises from its crown, completing its formidable, mechanical silhouette.
+
 Forged when intense planetary magnetism fuses three Magnemite into a single hovering sentinel, Magnezone radiates electromagnetic waves so fierce they scramble nearby compasses and radar screens. Its central crimson eye sweeps the horizon while its flanking units fire coordinated beams, and it endlessly broadcasts cryptic radio pulses into the upper atmosphere. Skywatchers near Mt. Coronet have long mistaken its glowing silhouette at midnight for an alien craft, whispering that Magnezone is answering signals beamed down from distant stars.
 
 ## Family
@@ -47,3 +51,4 @@ Magnezone has Magnet Pull, a Rare trapping Ability that prevents opposing Steel-
 - **Zap Cannon** *(Rare)* — Fires an electromagnetic 120-power Electric-type blast with 50% accuracy that guarantees paralysis whenever it hits.
 - **Tri Attack** *(Uncommon)* — Strikes with a simultaneous three-element beam for 80 Normal-type power and a 20% chance to burn, freeze, or paralyze.
 - **Discharge** *(Uncommon)* — Emits an 80-power electrical surge hitting all adjacent Pokémon with a 30% chance to paralyze.
+

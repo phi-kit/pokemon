@@ -2,6 +2,10 @@
 
 ![Slaking](../../../Images/gen3/0289.jpg)
 
+## Description
+
+A massive, heavy-set gorilla with tousled brown fur, a thick pale-tan collar ringing its neck, and a wide cream belly. A tuft of white hair sweeps back from its brow above heavy-lidded eyes, a broad pink nose, and a thick white beard-like ruff. Enormous muscular arms end in blunt fingers, and a small white tuft marks its short tail.
+
 Sprawled sideways on forest clearings, Slaking grazes lazily on whatever grass grows within arm's reach, rolling over only after stripping the earth bare. Though it appears helplessly slothful, its slumbering muscles hold enough explosive power to level hills in a single retaliatory blow. Trainers half-seriously claim its Truant habit is a blessing for Hoenn's geography, shuddering at folklore of ancient brawls where clever allies stripped away its laziness. Until provoked, however, the colossal ape remains perfectly content simply watching clouds drift past.
 
 ## Family
@@ -43,3 +47,4 @@ Slaking's sole Ability is Truant (Rare), which forces it to loaf around every ot
 - **Giga Impact** *(Uncommon)* — Charges with colossal force for 150-power Normal-type damage; its recharge turn naturally overlaps with Slaking's Truant loafing turn.
 - **Slack Off** *(Uncommon)* — Recovers half of Slaking's massive HP pool in a single turn.
 - **Hammer Arm** *(Uncommon)* — Slams the opponent with a heavy Fighting-type blow that lowers the user's Speed.
+

@@ -2,6 +2,10 @@
 
 ![Polteageist](../../../Images/gen8/0855.jpg)
 
+## Description
+
+Polteageist is a spectral, floating Pokémon formed from rich, dark-violet ghostly tea that pours out of an ornate, cracked porcelain teapot decorated with cobalt-blue filigree and gold trim. Its swirling purple spirit body extends from the spout and lid, forming a grinning face with bright yellow eyes, two slender misty arms, and a small curled plume rising beneath the floating lid. The rounded teapot serves as its sturdy, decorative shell.
+
 Making its home inside antique teapots, Polteageist brews its own swirling body from dark, aromatic tea, generously offering a single taste only to Trainers it genuinely trusts. Beware drinking too deeply, however, as excessive sips induce violent chills and nausea—a hazard compounded by its Weak Armor defense and knack for multiplying inside neglected tea sets. Estate caretakers swear every forgotten heirloom service in Galar eventually awakens, turning dusty drawing rooms into spectral tea parties where the host never runs dry.
 
 ## Family
@@ -49,3 +53,4 @@ Polteageist features Weak Armor (Uncommon) as its standard Ability, granting a m
 - **Teatime** *(Unique)* — Polteageist's signature Normal-type status move that compels every Pokémon on the field to immediately consume its held Berry.
 - **Shell Smash** *(Rare)* — Shatters Polteageist's defenses to sharply raise its Attack, Special Attack, and Speed, setting up devastating sweeps.
 - **Stored Power** *(Uncommon)* — A Psychic-type special attack that gains +20 base power for every stat boost, reaching huge damage immediately after Shell Smash.
+

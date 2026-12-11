@@ -2,6 +2,10 @@
 
 ![Nihilego](../../../Images/gen7/0793.jpg)
 
+## Description
+
+Nihilego is a translucent, glass-like jellyfish Pokémon with a wide, bell-shaped pale-white umbrella rimmed with delicate, ruffled cyan edges and speckled with glowing, star-like white spots. Hanging beneath the glowing dome is a slender, dress-like cluster of flowing, semi-transparent tentacles and a smaller, veil-like inner mantle that drapes like ghostly hair. Entirely devoid of visible eyes or facial features, its eerie, floating form shimmers with a pale, crystalline sheen.
+
 Emerging from the Ultra Deep Sea, the crystalline jellyfish Nihilego drifts like a mindless phantom whose translucent bells mimic the silhouette of a young girl. It latches onto hosts and injects a potent neurotoxin that strips away inhibitions while flooding the brain with manic euphoria, twisting victims to serve its survival instincts. Community theories obsess over whether UB-01 shapes itself after a target's deepest longing, turning this glass-bodied parasite into a tragic mirror of obsession.
 
 ## Family
@@ -45,3 +49,4 @@ Nihilego possesses the Rare Ability Beast Boost, shared exclusively by the Ultra
 
 - **Power Gem** *(Uncommon)* — A reliable Rock-type special attack that fires crystalline rays of light.
 - **Acid Spray** *(Uncommon)* — A Poison-type special attack that harshly lowers the target's Special Defense by two stages.
+

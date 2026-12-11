@@ -2,6 +2,10 @@
 
 ![Poipole](../../../Images/gen7/0803.jpg)
 
+## Description
+
+Poipole is a small, floating, vibrant purple Pokémon with an oversized, bulbous, rounded head topped by a sharp, needle-like metallic syringe horn and flanked by two stubby ear-like nubs. Bright cyan eyes glow cheerfully beneath a pale-pink forehead marking, while a jagged pale-pink ruffle rings its narrow neck above a slender, tapering torso. Thin purple arms with tiny claws and a sleek, curved tail tipped in cyan complete its playful alien profile.
+
 Native to another dimension, this cheerful Ultra Beast fires sticky, glowing venom from the large needle crowning its skull while laughing with mischievous delight. In the luminous reaches of Ultra Megalopolis, travelers prize it as a loyal partner Pokémon whose expressive chirps brighten lightless skies. Researchers note its playful nature masks an extraordinary evolutionary trigger, while interdimensional lore claims its iridescent toxins once served as both lantern ink and boundary markers across Ultra Space.
 
 ## Family
@@ -43,3 +47,4 @@ Poipole possesses the Rare Ultra Beast Ability Beast Boost, raising its highest 
 
 - **Dragon Pulse** *(Uncommon)* — A Dragon-type special shockwave that Poipole must know in order to evolve into Naganadel.
 - **Venom Drench** *(Rare)* — A Poison-type status move that lowers the Attack, Special Attack, and Speed of poisoned opponents.
+

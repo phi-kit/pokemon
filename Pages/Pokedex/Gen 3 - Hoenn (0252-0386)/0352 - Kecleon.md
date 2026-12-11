@@ -2,6 +2,10 @@
 
 ![Kecleon](../../../Images/gen3/0352.jpg)
 
+## Description
+
+A slender, bipedal chameleon with bright lime-green scales, a vivid red zigzag stripe circling its waist, and a jagged yellow fringe running along its neck and back. Large, protruding yellow-rimmed eyes sit on either side of its pointed head beneath a tall, swept-back green crest. A long, tightly spiraled tail and grasping, mitten-like hands complete its arboreal frame.
+
 Kecleon shifts the pigments across its hide to vanish effortlessly into forest foliage, yet the jagged crimson stripe on its belly never fades. Wild individuals ambush prey with a whip-like tongue and flush vivid shades with every flicker of mood. Among seasoned explorers, however, tavern lore warns never to steal from a Kecleon-tended market stall, claiming its unmasked crimson band marks a guardian whose wrath rivals that of legendary beasts.
 
 ## Family
@@ -43,3 +47,4 @@ Kecleon's standard Ability is Color Change (Unique), transforming its typing to 
 - **Camouflage** *(Rare)* — Changes the user's typing to match the current terrain or environment.
 - **Shadow Sneak** *(Uncommon)* — A +1 priority Ghost-type strike that—when paired with Protean—lets Kecleon dodge Fighting-type moves by turning Ghost-type on demand.
 - **Synchronoise** *(Rare)* — Emits a Psychic shockwave that damages targets sharing a type with the user, synergizing cleverly with Color Change.
+

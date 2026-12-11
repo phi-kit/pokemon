@@ -2,6 +2,10 @@
 
 ![Kangaskhan](../../../Images/gen1/0115.jpg)
 
+## Description
+
+Kangaskhan is a large, sturdy bipedal marsupial with warm brown hide, a cream-colored belly and lower jaw, and thick cream-toned armor-like plates across its shoulders, head, and knees. It has pointed ears, fierce dark eyes, sharp claws on its hands and feet, and a thick, powerful tail. Tucked safely inside a prominent pouch on its front belly is a small, lavender-purple infant with big curious eyes and rounded ears.
+
 Fiercely devoted to the joey nestled safely inside its belly pouch, Kangaskhan sleeps sitting upright so it never crushes its young and fights relentlessly against any threat. The young rarely ventures out to forage until roughly three years old, watching every battle from behind protective claws. Alongside the poignant Cubone orphan myth, old Kanto sailors swap strange coastal legends of ghostly sea anomalies along Cinnabar’s shore somehow twisting into protective Kangaskhan.
 
 ## Family
@@ -47,3 +51,4 @@ Kangaskhan has Early Bird (Uncommon) and Scrappy (Rare, allowing Normal and Figh
 - **Dizzy Punch** *(Rare)* — Kangaskhan's classic 70-power Normal punch with a 20% chance to confuse the target.
 - **Power-Up Punch** *(Rare)* — Deals 40 base Fighting damage while raising Attack by one stage; with Mega Kangaskhan's Parental Bond, it triggers twice for a +2 Attack boost.
 - **Fake Out** *(Uncommon)* — A +3 priority flinching opener that hits even Ghost-types through Scrappy or breaks Focus Sash via Parental Bond.
+

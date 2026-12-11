@@ -2,6 +2,10 @@
 
 ![Audino](../../../Images/gen5/0531.jpg)
 
+## Description
+
+Audino is a plump, bipedal fairy-like Pokémon with a soft pink upper body, cream-colored belly, lower face, and feet, and large oval blue eyes. Its wide, rounded ears feature long, curled cream-colored feelers dangling from their lower edges. Stubby arms, a rounded tail, and a gentle pear-shaped torso give it a plush, rounded appearance.
+
 By pressing its sensitive ear feelers against a creature, Audino reads heartbeats and emotional tremors with clinical precision, making it an indispensable partner inside Pokémon Centers. Its acute hearing catches the faintest rustle of distant footsteps across quiet meadows. Though seasoned trainers sheepishly joke that rustling grass lures them into relentless battles for rapid experience, regional folklore insists a wild Audino willingly endures these bouts to toughen promising youths.
 
 ## Family
@@ -47,3 +51,4 @@ Audino has the Uncommon abilities Healer (30% chance each turn to cure an ally's
 - **Heal Pulse** *(Uncommon)* — Emits a soothing wave of aura that restores half of the target's maximum HP, making Audino a premier doubles healer.
 - **Entrainment** *(Rare)* — Performs a rhythmic dance that overwrites the target's ability with Audino's own.
 - **Last Resort** *(Rare)* — A 140-power Normal-type strike usable only after every other move in Audino's set has been executed.
+

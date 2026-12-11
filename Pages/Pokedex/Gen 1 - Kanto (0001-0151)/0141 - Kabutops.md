@@ -2,6 +2,10 @@
 
 ![Kabutops](../../../Images/gen1/0141.jpg)
 
+## Description
+
+Kabutops is a sleek, upright bipedal armored crustacean covered in smooth, chitinous brown plating with a wide, flat, crescent-shaped head shield overhanging two fierce, narrow red eyes. Its lean, segmented torso features sharp armored ribs, a long pointed tail, and agile two-toed legs. Extending from its forearms are two massive, curved, razor-sharp ivory scythe blades built for slicing.
+
 Streamlined for lethal pursuit, Kabutops evolved from seabed crawler to swift amphibious hunter, slicing open prey with twin razor-edged scythes and draining their fluids. As prehistoric reefs shifted, its gills began adapting for terrestrial breathing, though sudden climate upheavals cut that transition short. Fringe researchers still compare its sleek silhouette and sickle forearms to Team Plasma's resurrected Genesect, fueling enduring speculation that ancient Kabutops was the biological template for an armored cybernetic weapon.
 
 ## Family
@@ -46,3 +50,4 @@ Kabutops retains Swift Swim (Uncommon), Battle Armor (Uncommon), and Weak Armor 
 - **Stone Edge** *(Uncommon)* — Strikes with sharpened rock blades for 100 base physical Rock damage and an elevated critical-hit ratio.
 - **Aqua Jet** *(Uncommon)* — A +1 priority 40-power Water strike that finishes off weakened faster threats.
 - **Leech Life** *(Uncommon)* — Slashes for 80 base Bug damage while restoring 50% of the damage dealt as HP.
+

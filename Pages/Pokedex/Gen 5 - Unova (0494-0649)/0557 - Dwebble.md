@@ -2,6 +2,10 @@
 
 ![Dwebble](../../../Images/gen5/0557.jpg)
 
+## Description
+
+Dwebble is a tiny, orange-red hermit-crab Pokémon with four pointed insectoid legs, two small rounded pincers, and dark oval eyes set on its compact body. Its entire hindquarters are tucked inside a rough, spiral-shaped light-brown rock shell that dwarfs its soft frame. Short antennae and a shy, compact silhouette define its look.
+
 Dwebble searches rocky shorelines for a stone of just the right heft, then secretes an acidic fluid from its mouth to carve out a snug doorway and hollow chamber. Without a shell overhead, this timid crustacean grows restless and exposed, frantically hunting for a replacement boulder. Coastal hikers often recount sitting down to rest on a smooth seaside rock, only to watch their seat sprout six spindly legs and scuttle briskly toward the tide.
 
 ## Family
@@ -43,3 +47,4 @@ Dwebble has Sturdy (guaranteeing survival at 1 HP from full health) and the Unco
 
 - **Shell Smash** *(Rare)* — Cracks open its shell to lower Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages.
 - **Rock Wrecker** *(Rare)* — Hurls a massive boulder for 150-power physical Rock-type damage, requiring a recharge turn afterward.
+

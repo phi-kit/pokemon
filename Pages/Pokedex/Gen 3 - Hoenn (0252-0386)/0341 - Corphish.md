@@ -2,6 +2,10 @@
 
 ![Corphish](../../../Images/gen3/0341.jpg)
 
+## Description
+
+A small, stocky crimson crustacean with a cream-colored underside, a spiky three-pronged crest atop its head, and large, rounded white eyes. Oversized red pincers jut forward on jointed arms, while four short legs and a wide, fan-like triple-lobed tail support its armored shell. Two long, sweeping antennae curve back from its brow.
+
 Originally imported from distant lands as an exotic pet before thriving in the wild, Corphish is hardy enough to flourish even in stagnant, polluted canals. Once its jagged claws clamp onto a target with Hyper Cutter strength, it refuses to release its grip no matter the struggle. Coastal towns share cautionary folklore of a single escaped pet conquering entire harbors, celebrating the scrappy crustacean as an unstoppable emblem of invasive resilience.
 
 ## Family
@@ -43,3 +47,4 @@ Corphish has Hyper Cutter (blocking Attack drops) or Shell Armor (Uncommon, bloc
 
 - **Crabhammer** *(Rare)* — Slams the foe with a massive pincer for 100-power Water-type physical damage and an elevated critical-hit ratio.
 - **Aqua Jet** *(Uncommon)* — A +1 priority Water-type lunge that hits far harder under Adaptability.
+

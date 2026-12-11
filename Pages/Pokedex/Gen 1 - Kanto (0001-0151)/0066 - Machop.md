@@ -2,6 +2,10 @@
 
 ![Machop](../../../Images/gen1/0066.jpg)
 
+## Description
+
+Machop is a compact, leanly muscled blue-gray humanoid with a smooth, broad head crowned by three rigid, fin-like tan ridges running front to back. It has fierce, red-irised eyes, a flat snout, well-defined pectoral and abdominal muscles, and sturdy five-fingered hands and toeless feet. A short, tapered blue-gray tail extends smoothly from its lower back.
+
 Possessing dense, tireless muscle fibers that never grow sore, Machop spends every waking hour hoisting boulders and tossing Graveler as casually as pebbles. Despite standing no taller than a young child, this pint-sized powerhouse can hurl a hundred grown adults without breaking a sweat. Construction crews revere Machop as tireless site apprentices, while biologists quietly debate why a reptile-snouted brawler shares such eerily human posture.
 
 ## Family
@@ -43,3 +47,4 @@ Machop has Guts (Uncommon, boosting Attack by 50% when statused) and No Guard (R
 
 - **Dynamic Punch** *(Rare)* — A 100-power Fighting punch that guarantees confusion; No Guard completely eliminates its 50% accuracy downside.
 - **Cross Chop** *(Rare)* — Delivers a fierce 100-power Fighting chop with an increased critical-hit ratio.
+

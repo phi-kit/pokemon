@@ -2,6 +2,10 @@
 
 ![Braviary](../../../Images/gen5/0628.jpg)
 
+## Description
+
+Braviary is a large, majestic eagle Pokémon with broad, dark-blue wings accented in crimson, a bright-red chest, and a sweeping crest of white feathers tipped with vivid red and blue plumes. Its proud face features sharp yellow eyes, a heavy hooked yellow beak, and a dark blue brow ridge. Long, feathered legs ending in powerful yellow talons and a wide, striped red-white-and-blue tail fan complete its commanding avian build.
+
 Revered as a skyward guardian, Braviary earns greater respect within its flock for every battle scar marking its chest and wings. Capable of hoisting a full-grown car across open canyons, it dives relentlessly to shield wounded companions from danger. Unovan folklore holds that lone travelers lost in jagged peaks may be guided home by the shadow of its crimson crest. Trainers often view its stoic gaze as an unspoken oath never to abandon an ally in flight.
 
 ## Family
@@ -49,3 +53,4 @@ Braviary upgrades Hustle into the Rare Hidden Ability Defiant (boosting Attack b
 - **Brave Bird** *(Uncommon)* — A heroic 120-power Flying-type crash driven by Braviary's 123 base Attack and Defiant boosts.
 - **Superpower** *(Uncommon)* — Crushes Rock- and Steel-type counters with 120-power Fighting damage at the cost of Attack and Defense drops.
 - **Tailwind** *(Uncommon)* — Doubles the Speed of Braviary's entire team for four turns, reinforcing its doubles utility.
+

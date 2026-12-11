@@ -2,6 +2,10 @@
 
 ![Psyduck](../../../Images/gen1/0054.jpg)
 
+## Description
+
+Psyduck is a plump, bipedal golden-yellow duckling with a broad, flat cream-colored bill, wide vacant eyes with tiny black pupils, and three spiky black hairs sprouting from the top of its head. Its rounded torso connects to short, three-clawed arms often raised toward its temples and flat, webbed cream feet. A short, tapered yellow tail juts from its rear.
+
 Perpetually clutching its temples against blinding migraines, Psyduck wanders marshy banks with a vacant stare that belies the storm inside its skull. Whenever the throbbing peaks, it unwittingly unleashes devastating telekinetic waves, only to wake moments later with no memory of the havoc. Veteran researchers still debate an old classification quirk—joking that a golden swimmer stole its rightful name—while folklore warns travelers never to startle a weeping duck near quiet water.
 
 ## Family
@@ -43,3 +47,4 @@ Psyduck has Damp (Uncommon, blocking Explosion and Self-Destruct) and Cloud Nine
 
 - **Amnesia** *(Uncommon)* — Empties its mind to sharply raise Special Defense by two stages.
 - **Soak** *(Rare)* — Douses the target in a torrent of water, changing the opponent's typing to pure Water.
+

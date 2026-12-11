@@ -2,6 +2,10 @@
 
 ![Tyrantrum](../../../Images/gen6/0697.jpg)
 
+## Description
+
+Tyrantrum is a massive, imposing bipedal tyrannosaur Pokémon covered in rich crimson-red scales, dark gray plating along its back and tail, and a regal, ruff-like white feathered mane framing its neck and lower jaw. A sharp, golden-orange crown of horn-like spikes juts from its heavy brow above piercing orange eyes and huge, jagged fangs. Powerful, clawed hind legs support its towering frame, balanced by a long, thick tail and tiny two-fingered forearms.
+
 Reigning unchallenged over the primeval world a hundred million years ago, Tyrantrum crushed thick metal sheets and armored rivals effortlessly between colossal, serrated jaws. Crowned with a rocky crest and a shaggy collar reminiscent of a monarch's mantle, it exudes regal ferocity even in modern fossil laboratories. Paleo-lore buffs still debate whether its once-lush feathering vanished as global climates shifted, leaving behind the bare, scarred tyrant immortalized in stone.
 
 ## Family
@@ -45,3 +49,4 @@ Tyrantrum retains the Rare Strong Jaw as its standard ability, amplifying biting
 - **Head Smash** *(Rare)* — A devastating 150-base-power Rock-type STAB attack that normally deals massive recoil, but becomes completely recoil-free when paired with Tyrantrum's Rock Head ability.
 - **Dragon Claw** *(Uncommon)* — Rips into the foe with sharp claws for consistent physical Dragon-type STAB damage.
 - **Horn Drill** *(Uncommon)* — Stabs the target with a rotating horn-like strike that causes an instant one-hit knockout if it connects.
+

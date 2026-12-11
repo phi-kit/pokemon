@@ -2,6 +2,10 @@
 
 ![Taillow](../../../Images/gen3/0276.jpg)
 
+## Description
+
+A small, sleek swallow with deep navy-blue plumage across its back, wings, and forked tail, contrasted by a crisp white belly. A bright crimson mask covers its forehead and throat, framing sharp dark eyes and a short pale beak. Slender, pale-pink feet tuck beneath its compact, streamlined chest.
+
 Despite its small stature, this migratory swallow crosses 180 miles a day to escape the cold, crying shrilly whenever hunger dampens its spirits. It fearlessly challenges predators like Skarmory without backing down, drawing fierce strength from adversity through its Guts. Hoenn villagers call this stubbornness 'sparrow's pride,' joking that a Taillow only surrenders when its stomach outvotes its heart. Coastal sailors still listen for its sharp calls as a sure omen of returning warm winds.
 
 ## Family
@@ -44,3 +48,4 @@ Taillow's standard Ability is Guts (Uncommon), which boosts its Attack by 50% wh
 
 - **Endeavor** *(Uncommon)* — Cuts the target's HP down to match the user's current HP, turning low-health situations into sudden comebacks.
 - **Brave Bird** *(Uncommon)* — Tucks in its wings and dives at reckless speed for massive Flying-type damage, inflicting one-third recoil damage on the user.
+

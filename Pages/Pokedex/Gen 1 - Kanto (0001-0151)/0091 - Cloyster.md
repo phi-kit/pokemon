@@ -2,6 +2,10 @@
 
 ![Cloyster](../../../Images/gen1/0091.jpg)
 
+## Description
+
+Cloyster is a large, heavily armored purple-and-lavender bivalve encased in twin thick, scalloped outer shells bristling with long, sharp spikes, nested around a smoother inner pale-gray shell. Peering from the vertical shadowy slit at its center is a glossy black pearl-like head with narrow, menacing white eyes and a mischievous grin. A prominent curved horn juts straight upward from the top of its inner shell.
+
 Guarded by a spiked black carapace impervious even to napalm blasts, Cloyster fires jagged icicles and shells at foes, keeping its true soft innards hidden from view. Nobody has ever pried open its layered armor to see the dark orb-like core inside. That enduring mystery fueled a famous fan theory: because Cloyster's shadowy face bears an uncanny resemblance to Gastly, some naturalists joke that the Ghost-type is simply an unbound Cloyster pearl drifting free of its armored vault.
 
 ## Family
@@ -45,3 +49,4 @@ Cloyster features Shell Armor (Uncommon) and the Rare Skill Link, which forces m
 - **Shell Smash** *(Rare)* — Doubles Cloyster's offenses and Speed in a single turn at the expense of one stage of Defense and Special Defense.
 - **Icicle Spear** *(Uncommon)* — Launches sharp icicles for 25 base Ice damage per hit; Skill Link guarantees all 5 hits (125 total power) and breaks Focus Sash and Substitute.
 - **Clamp** *(Unique)* — Cloyster's classic Gen 1 signature binding move that squeezes the opponent in its shell for four to five turns.
+

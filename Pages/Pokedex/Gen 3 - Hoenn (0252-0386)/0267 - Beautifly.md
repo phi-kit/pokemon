@@ -2,6 +2,10 @@
 
 ![Beautifly](../../../Images/gen3/0267.jpg)
 
+## Description
+
+A slender, dark-bodied butterfly with four expansive wings patterned in jet-black borders, bright yellow panels, and vibrant red and blue geometric spots. A long, curled proboscis extends from beneath its large blue eyes, and thin black antennae curve upward from its head. Small pale legs tuck neatly beneath its compact thorax.
+
 Dazzling meadows with stained-glass wings that shimmer in afternoon sunlight, Beautifly glides gracefully from blossom to blossom, uncoiling its slender proboscis to sip fragrant nectar. Beneath that delicate charm, however, lurks an unexpectedly fierce predator that stabs startled rivals with its needle-sharp mouthpart to drain their vital fluids. Entomologists warn admirers not to disturb feeding swarms, especially after spring downpours when their territorial temper flares brightest. Local poets often cite Beautifly as a reminder that nature’s loveliest spectacles carry hidden thorns.
 
 ## Family
@@ -47,3 +51,4 @@ Beautifly has Swarm as its standard Ability, boosting Bug-type moves by 50% at l
 - **Quiver Dance** *(Rare)* — Performs a mystical, graceful dance that simultaneously raises the user's Special Attack, Special Defense, and Speed by one stage each.
 - **Silver Wind** *(Uncommon)* — Scatters glistening scales at the target for Bug-type special damage with a 10% chance to raise all five of the user's main stats.
 - **Morning Sun** *(Uncommon)* — Restores the user's HP based on current weather—50% normally and up to two-thirds in harsh sunlight.
+

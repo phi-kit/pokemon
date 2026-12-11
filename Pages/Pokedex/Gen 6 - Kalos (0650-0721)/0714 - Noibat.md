@@ -2,6 +2,10 @@
 
 ![Noibat](../../../Images/gen6/0714.jpg)
 
+## Description
+
+Noibat is a small, winged bat-like Pokémon with a fuzzy, deep-purple torso, dark charcoal wings, and bright teal accents lining its wing membranes and tiny feet. Its oversized, cone-shaped ears resemble acoustic speakers, detailed with concentric black, purple, and teal rings that dwarf its compact head. Fierce yellow eyes, a wide upturned pink snout, and a tufted purple ruff around its neck complete its agile silhouette.
+
 Inhabiting pitch-black limestone caverns, Noibat sweeps its oversized, speaker-like ears across the darkness to unleash ultrasonic blasts exceeding 200,000 hertz—powerful enough to leave seasoned fighters dizzy. Beyond hunting, it uses delicate sonar pings to gauge the ripeness of orchard fruit, plucking only the sweetest berries under cover of night. Cave guides rely on flocks of roosting Noibat as living barometers, while fruit farmers hang tin wind chimes along trellises to scramble the playful bat's nocturnal echolocation.
 
 ## Family
@@ -47,3 +51,4 @@ Noibat has Frisk and the Uncommon Infiltrator (allowing moves to bypass Reflect,
 - **Boomburst** *(Rare)* — Introduced in Generation 6, this devastating 140-base-power sound-based Normal-type attack hits all adjacent Pokémon and bypasses Substitutes with no drawbacks.
 - **Super Fang** *(Uncommon)* — Bites down with sharp fangs to immediately halve the target's remaining HP.
 - **Hurricane** *(Uncommon)* — Whips up a fierce 110-base-power Flying-type tempest with a 30% chance to confuse the target.
+

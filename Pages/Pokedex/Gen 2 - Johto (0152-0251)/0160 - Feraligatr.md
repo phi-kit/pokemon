@@ -2,6 +2,10 @@
 
 ![Feraligatr](../../../Images/gen2/0160.jpg)
 
+## Description
+
+Feraligatr is a massive, hunched, blue crocodilian biped with broad shoulders, heavily muscled arms, and thick clawed legs. Large, boxy cream-colored scales plate its chest, belly, and lower jaw, while dark-blue rectangular patches accent its limbs and snout. Rows of jagged crimson dorsal plates run from its brow ridges down its back and heavy, sweeping tail.
+
 Massive and armored in jagged crimson plates, Feraligatr intimidates rivals by flaring its cavernous jaws before crushing them with devastating aquatic force. Though its heavy frame forces it to lumber low on all fours across dry land, it surges through rivers and short lunges with startling, predatory velocity. Swamp legends tell of elder Feraligatr carving hidden eddies into Johto's estuaries, acting as territorial apex guardians that sink poaching skiffs with a single tail-slam. Trainers respect its cold gaze as the mark of untamed primal patience.
 
 ## Family
@@ -44,3 +48,4 @@ Feraligatr pairs its standard Water-starter Ability Torrent with the Rare Hidden
 - **Hydro Cannon** *(Rare)* — An ultimate Water-type starter move that blasts the foe with a pressurized 150-power watery torrent, requiring a recharge turn.
 - **Dragon Dance** *(Uncommon)* — Performs a vigorous, mystical dance that simultaneously raises the user's Attack and Speed by one stage.
 - **Liquidation** *(Uncommon)* — Slams into the target using a full-force blast of water, carrying a 20% chance to lower the target's Defense.
+

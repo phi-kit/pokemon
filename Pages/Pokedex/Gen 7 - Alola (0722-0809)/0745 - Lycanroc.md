@@ -2,6 +2,10 @@
 
 ![Lycanroc](../../../Images/gen7/0745.jpg)
 
+## Description
+
+Lycanroc is a lean, athletic wolf-like Pokémon whose Midday Form features sleek light-brown fur, a cream belly and face, and a thick, spiky white mane bristling with four sharp, dark-gray stone spikes around its neck. Piercing sky-blue eyes, tall dark-tipped ears, and a pointed snout give its head an angular profile. Slender, muscular legs with cream paws and a bushy, cream-tipped tail complete its swift quadrupedal silhouette.
+
 Shaped by the light claiming its evolution, Lycanroc takes three fierce forms: swift, blade-maned Midday; reckless, blood-eyed Midnight; and the elusive Dusk form uniting calm discipline with burning resolve. Midday packs strike like desert wind and obey worthy trainers loyally, whereas Midnight scorns timid orders to bait devastating counterblows. Alolan canyon lore links each silhouette to a distinct omen—guided off cliffs by sunlit scouts, challenged by lunar berserkers, or briefly watched by green-eyed Dusk sentinels at sunset's emerald flash.
 
 ## Family
@@ -47,3 +51,4 @@ Lycanroc's Abilities vary by form: Midday Form has Keen Eye, Sand Rush, and Stea
 
 - **Accelerock** *(Unique)* — Midday and Dusk Lycanroc's signature Rock-type physical attack that always strikes first with +1 priority.
 - **Counter** *(Uncommon)* — A Fighting-type retaliating move learned upon evolving into Midnight Form that returns double the physical damage taken that turn.
+

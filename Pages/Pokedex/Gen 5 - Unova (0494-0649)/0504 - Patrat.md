@@ -2,6 +2,10 @@
 
 ![Patrat](../../../Images/gen5/0504.jpg)
 
+## Description
+
+Patrat is a small, slender chipmunk-like Pokémon with brown fur, a tan face mask, and a lighter tan underbelly. Its oversized, round eyes feature concentric red and yellow rings, set above puffed cheeks and a tiny black nose. Short, dark-pawed limbs and an upright, tufted tail with a cream tip give it an alert, upright stance.
+
 Extremely cautious by nature, Patrat stuffs days of spare berries into its elastic cheek pouches so it can stand motionless watch without breaking for meals. Colonies post lookouts in shifts around burrow mounds, though one twitching ear leaves their blind spot famously vulnerable from behind. Rural Unovans joke that Patrat's unblinking crimson stare has kept more sleepless farmers awake than any nocturnal Ghost-type. Community lore even paints them as tiny, paranoid guild sentries guarding hidden clover vaults.
 
 ## Family
@@ -42,3 +46,4 @@ Patrat has the common abilities Run Away and Keen Eye, plus the Rare Hidden Abil
 
 - **Super Fang** *(Uncommon)* — Bites down with ferocious incisors to cut the target's current HP strictly in half regardless of its Defense.
 - **After You** *(Uncommon)* — A support move that allows a chosen ally to act immediately after the user, bypassing normal Speed order.
+

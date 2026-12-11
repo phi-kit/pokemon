@@ -2,6 +2,10 @@
 
 ![Jellicent](../../../Images/gen5/0593.jpg)
 
+## Description
+
+Jellicent is a large, floating jellyfish Pokémon with a massive, bulbous bell-shaped head, a tiny crown-like crest on top, and voluminous, undulating skirt-like tentacles below. Males are bright blue with a huge, billowing white mustache covering their lower face and fierce red-rimmed eyes, while females are soft pink with a wide, fluffy white collar, plump heart-shaped lips, and large curled eyelashes. Long, ribbon-thin arms drift from their broad bodies.
+
 Composed almost entirely of churning seawater, Jellicent jets across ocean currents by forcefully expelling water absorbed into its buoyant, crown-topped bell. Any ship unfortunate enough to stray into its haunted waters risks being dragged beneath the foam to join a growing graveyard of sunken hulls. Coastal legends whisper of regal phantom monarchs holding court inside ruined cabins, their glowing eyes shining like distant lighthouses in the abyss. Sailors still toss offerings overboard when crossing deep channels under a full moon.
 
 ## Family
@@ -45,3 +49,4 @@ Jellicent retains the Uncommon abilities Water Absorb and Cursed Body alongside 
 - **Water Spout** *(Rare)* — Jellicent's devastating 150-power Water-type spread move, especially lethal under Trick Room at full health.
 - **Strength Sap** *(Rare)* — Cripples physical attackers with an Attack drop while massively healing Jellicent.
 - **Hex** *(Uncommon)* — A Ghost-type special attack that doubles in power from 65 to 130 against burned or poisoned foes.
+

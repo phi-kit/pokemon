@@ -2,6 +2,10 @@
 
 ![Ambipom](../../../Images/gen4/0424.jpg)
 
+## Description
+
+Ambipom is a lithe, bipedal monkey Pokémon with vibrant purple fur, a pale-tan face, belly, and inner ears, and a prominent tuft of two spiked purple hairs rising from its forehead. Large, rounded ears frame its wide-grinned face and expressive black-and-white eyes, while its slender limbs end in stubby tan paws. Its most striking anatomical feature is a pair of long, flexible purple tails, each terminating in an oversized three-fingered tan hand accented with red rings.
+
 Having all but retired its actual hands, Ambipom relies on two dexterous, hand-tipped tails to scale jungle canopies, crack nuts, and snatch berries with dizzying speed. Troops often braid their tails together into sweeping, acrobat rings that signal lasting trust and pack solidarity. Despite its playful bowl-cut crest and goofy grin, battle lore warns of its blistering double-tail slaps—and a legendary aptitude for table tennis. Explorers who have a hat whisked off mid-stride learn fast that an Ambipom never misses an easy grab.
 
 ## Family
@@ -43,3 +47,4 @@ Ambipom has Technician, an Uncommon offensive Ability that boosts moves of 60 ba
 - **Double Hit** *(Rare)* — Slams the target twice with its twin tails for 35 power per hit—boosted by Technician to 105 total power—and serves as Aipom's evolution trigger.
 - **Fake Out** *(Uncommon)* — A +3 priority slap that only works on the user's first turn out, guaranteeing a flinch and gaining a 50% boost from Technician.
 - **Last Resort** *(Rare)* — A massive 140-power Normal-type attack that can only be used after every other move in the user's moveset has been used in battle.
+

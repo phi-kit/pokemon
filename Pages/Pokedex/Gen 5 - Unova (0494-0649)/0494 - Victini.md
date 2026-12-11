@@ -2,6 +2,10 @@
 
 ![Victini](../../../Images/gen5/0494.jpg)
 
+## Description
+
+Victini is a small, bipedal rabbit-like Pokémon with a cream-colored body and vivid orange markings on its ears, hands, and feet. Two large, pointed ears rise from the top of its head in a prominent V-shape, framing its round face, wide blue eyes, and tiny fanged mouth. Two small, cream-colored wing-like tails sprout from its lower back, completing its compact, buoyant silhouette.
+
 Generating boundless thermal and psychic energy within its tiny frame, Victini shares a surge of power with any ally it touches, guaranteeing triumph against impossible odds. Its V-shaped ears blaze brightly when unleashing V-create, yet this playful creature prefers quiet hiding spots and sweet treats over constant battle. Unova's folklore preserves a poignant irony around Liberty Garden: the very Pokémon symbolizing inevitable victory once had to be hidden beneath an island lighthouse to shield it from greedy conquerors.
 
 ## Family
@@ -43,3 +47,4 @@ Victini possesses the Unique ability Victory Star, which boosts the accuracy of 
 
 - **V-create** *(Unique)* — A devastating 180-power Fire-type physical strike that unleashes incandescent flames from Victini's forehead, lowering its Defense, Special Defense, and Speed by one stage each after impact.
 - **Searing Shot** *(Unique)* — Victini's signature Fire-type special attack that engulfs every other Pokémon on the field in scarlet flames with a 30% chance to inflict a burn.
+

@@ -2,6 +2,10 @@
 
 ![Pignite](../../../Images/gen5/0499.jpg)
 
+## Description
+
+Pignite is a stout, bipedal boar Pokémon with a round orange torso encased in a black-and-gold wrestling-singlet pattern across its chest and belly. Its stocky limbs end in dark hooves and stubby three-fingered hands, while its broad head bears large pointed ears, a red snout, and small white tusks jutting from its lower jaw. A thin, curly black tail tipped with a tuft of orange fur sprouts from its back.
+
 Stoking a blazing furnace deep within its belly, Pignite converts every hearty meal into explosive speed and fiery punches on the battlefield. Whenever cornered, its internal flames surge wildly, billowing thick smoke while sharpening its reflexes for a sudden counterattack. Fans affectionately view Pignite as a boisterous wrestler in its prime bulking phase, pointing to the golden swirls across its singlet-like hide as the badge of an emerging martial champion.
 
 ## Family
@@ -44,3 +48,4 @@ Pignite combines the standard Blaze ability with the Uncommon Hidden Ability Thi
 
 - **Arm Thrust** *(Uncommon)* — Pignite's signature early Fighting-type move that delivers two to five open-palmed strikes in a single turn.
 - **Heat Crash** *(Uncommon)* — Crushes the opponent under a flaming body slam whose power scales up to 120 based on the weight ratio between user and target.
+

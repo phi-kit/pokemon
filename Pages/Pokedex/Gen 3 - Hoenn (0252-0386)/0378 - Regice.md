@@ -2,6 +2,10 @@
 
 ![Regice](../../../Images/gen3/0378.jpg)
 
+## Description
+
+A tall, crystalline golem sculpted entirely from translucent, faceted sky-blue glacial ice with sharp, jagged shoulder spikes and pointed crystal shards jutting from its back. Seven glowing yellow dots arranged in a horizontal plus-shaped pattern gleam across its smooth, angular face. Tapered, icicle-like legs and blocky crystal arms give it a razor-sharp geometric form.
+
 Sculpted from glacial ice during a forgotten ice age, Regice maintains a core temperature below minus three hundred degrees Fahrenheit, refusing to melt even when submerged in molten magma. Cloaked in frigid air that flash-freezes anything nearby, it drifts silently through sea caverns marked with ancient Braille warnings. Scholars of prehistoric myth equate its seven-eyed crystalline visage with the Ice Age itself, claiming that trapped bubbles within its frost still preserve the howling winds of a frozen world.
 
 ## Family
@@ -44,3 +48,4 @@ Regice features Clear Body (Uncommon) to block stat drops against its towering 2
 - **Blizzard** *(Uncommon)* — Calls forth a howling 110-power Ice-type storm that hits all opposing foes and bypasses accuracy checks in snow or hail.
 - **Zap Cannon** *(Rare)* — Blasts the target with an Electric-type cannon that guarantees paralysis upon connecting.
 - **Lock-On** *(Uncommon)* — Ensures the user's next attack—such as Zap Cannon or Blizzard—cannot miss.
+

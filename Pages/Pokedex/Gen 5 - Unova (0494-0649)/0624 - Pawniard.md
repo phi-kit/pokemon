@@ -2,6 +2,10 @@
 
 ![Pawniard](../../../Images/gen5/0624.jpg)
 
+## Description
+
+Pawniard is a small, sleek humanoid Pokémon clad in sharp, crimson-and-black steel armor plates with protruding silver-white blades jutting from its torso and wrists. Its round crimson head is topped by a razor-sharp silver axe-like crest, framing its intense yellow eyes and dark face plate. Slender black legs ending in pointed blade-like feet give it a crisp, metallic silhouette.
+
 Covered from crown to heel in razor-edged steel blades, Pawniard hurls itself fearlessly at foes and retreats only to hone dull edges against jagged river stones. Entire squads move in silent formation across rocky hills, obeying a commanding Bisharp's every subtle gesture. Chess-minded strategists delight in how these armored foot soldiers mirror pawns marching across a board, sacrificing themselves without flinching to trap stronger prey. Campers who hear rhythmic metallic scraping at night know a Pawniard pack is sharpening for dawn.
 
 ## Family
@@ -45,3 +49,4 @@ Pawniard features the Rare standard ability Defiant (raising Attack by two stage
 
 - **Sucker Punch** *(Uncommon)* — A priority Dark-type strike that lands before attacking foes, threatening instant knockouts after a Defiant boost.
 - **Guillotine** *(Rare)* — A lethal one-hit knockout attack reflecting Pawniard's razor-sharp body blades.
+

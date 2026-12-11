@@ -2,6 +2,10 @@
 
 ![Palafin](../../../Images/gen9/0964.jpg)
 
+## Description
+
+Palafin is a dolphin Pokémon with two distinct physical silhouettes: its Zero Form mirrors Finizen closely except for a bright pink heart emblem emblazoned on its white chest. In its Hero Form, it transforms into a towering, heavily muscled, bipedal humanoid figure with deep navy-blue skin, a broad sculpted torso, and massive arms wrapped in sleek cyan-and-white forearm fins. A sweeping dark-blue cape-like crest and white chest heart frame its heroic, chiseled face and glowing cyan eyes.
+
 While its Zero Form looks virtually identical to Finizen save for a faint heart crest, Palafin transforms unseen the moment an ally cries for help. Emerging as Hero Form, its water-wrapped muscles condense into titanic strength capable of hoisting cruise ships and shattering icebergs with a single Jet Punch. Maritime legends swear no human has ever witnessed the transformation mid-frame, inspiring countless fan theories that its hidden shift obeys old superhero vows.
 
 ## Family
@@ -48,3 +52,4 @@ Palafin exclusively possesses the signature Ability Zero to Hero (Unique). When 
 - **Jet Punch** *(Unique)* — Palafin's signature +1 priority Water-type punching attack boasts a hefty 60 base power, hitting with astonishing force in Hero Form.
 - **Wave Crash** *(Uncommon)* — Shrouds itself in water and slams into the target for 120-power Water-type damage at the cost of one-third recoil.
 - **Flip Turn** *(Uncommon)* — Deals Water-type damage and pivots out immediately, smoothly triggering Zero to Hero on turn one.
+

@@ -2,6 +2,10 @@
 
 ![Seedot](../../../Images/gen3/0273.jpg)
 
+## Description
+
+A tiny, acorn-shaped creature with a glossy brown lower body and a textured, dark gray cap crowned by a short curved stem. A pale beige band wraps around its brow, framing small black eyes perched just below the rim of its cap. Two stubby beige feet poke directly out from its tapered base.
+
 Hanging motionless from oak boughs by its sturdy stem, Seedot mimics an ordinary acorn so flawlessly that foraging squirrels and birds scarcely notice it until it drops beside them with a startling thud. It drinks tree sap and morning moisture directly through its stem, swelling until its shell gleams like polished mahogany, then fastidiously buffs its cap with fallen leaves each day. Autumn tales warn children gathering acorns in Petalburg Woods to check twice before pocketing any nut that feels unusually warm.
 
 ## Family
@@ -43,3 +47,4 @@ Seedot has Chlorophyll (Uncommon), doubling its Speed in harsh sunlight, or Earl
 
 - **Nature Power** *(Uncommon)* — Transforms into an environment-dependent move based on the active terrain or battle location.
 - **Bide** *(Uncommon)* — Endures incoming attacks for two turns before retaliating with double the total damage received.
+

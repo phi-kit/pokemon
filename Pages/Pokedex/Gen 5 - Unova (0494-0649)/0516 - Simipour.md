@@ -2,6 +2,10 @@
 
 ![Simipour](../../../Images/gen5/0516.jpg)
 
+## Description
+
+Simipour is a lean, graceful ape Pokémon with bright turquoise fur across its upper body, cream-colored face and limbs, and long, dreadlock-like blue tresses cascading from its head past its shoulders. Its serene face features closed, curved eyes, large oval ears, and a delicate smile. Wavy blue fur drapes around its hips like a short skirt, and a slender tail tipped with a droplet tuft trails behind.
+
 Simipour prefers tranquil lakeshores and misty cascades, drawing water up through its tail to unleash high-pressure jets strong enough to shatter concrete walls. Its flowing cerulean locks sway gracefully even mid-leap, giving every battle the poised rhythm of a water dancer. Theorists often connect the elemental monkey trio to Unova's classic hear-no-evil, speak-no-evil, and see-no-evil parables, casting Simipour as the serene keeper of quiet reflection. When angered, however, its gentle ripples surge into crushing whirlpools.
 
 ## Family
@@ -43,3 +47,4 @@ Simipour retains Gluttony and the Uncommon Hidden Ability Torrent, empowering it
 
 - **Scald** *(Uncommon)* — Blasts the opponent with scalding water that deals solid special damage and carries a dangerous 30% burn chance.
 - **Brine** *(Uncommon)* — Strikes with concentrated saltwater, doubling in power to 130 against weakened foes at half HP or less.
+

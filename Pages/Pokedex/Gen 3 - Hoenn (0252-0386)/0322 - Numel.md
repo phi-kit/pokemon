@@ -2,6 +2,10 @@
 
 ![Numel](../../../Images/gen3/0322.jpg)
 
+## Description
+
+A small, plump camel with shaggy pale-yellow fur, a large rounded green hump on its back, and a matching green ring encircling its eyes. Droopy, half-closed eyes and a blunt snout give it a sluggish expression, flanked by small, flat ears. Four stubby yellow legs with dark hooves support its rounded frame.
+
 Carrying a reservoir of 2,200-degree magma inside its furry hump, Numel plods faithfully across volcanic slopes and dusty canyons while shrugging off heavy packs. So famously dull-witted and stoic is its nervous system that it often takes several seconds to notice a blow, slowing down only when rain cools its inner blaze or hunger empties its belly. Desert caravaners cherish its unshakeable calm, often warming chilled fingers against its steaming flank during freezing highland nights.
 
 ## Family
@@ -45,3 +49,4 @@ Numel has Oblivious or Simple (Rare), an extraordinary Ability that doubles the 
 
 - **Lava Plume** *(Uncommon)* — Erupts with scorching magma that hits every adjacent Pokémon and carries a 30% chance to burn.
 - **Earth Power** *(Uncommon)* — Makes the ground beneath the foe erupt for Ground-type special damage with a 10% chance to lower Special Defense.
+

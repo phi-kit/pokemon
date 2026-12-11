@@ -2,6 +2,10 @@
 
 ![Dusknoir](../../../Images/gen4/0477.jpg)
 
+## Description
+
+Dusknoir is a towering, floating spectral Pokémon with a heavy, dark charcoal-gray torso patterned with bold yellow zigzag bands that form a gaping, tooth-like mouth across its wide belly. A single glowing crimson eye gleams inside the hollow, dark opening of its rounded head, topped by a curved yellow disc-like antenna. Large, detached five-fingered gray hands with yellow wrist bands hover beside its broad shoulders, while its lower body tapers into a wispy, ghost-like tail.
+
 Guided by the antenna atop its head, Dusknoir receives mysterious transmissions from the spirit world instructing it to ferry lost souls across the veil. Its pliable, hollow torso splits open at the belly like a second maw, swallowing wandering spirits whole before releasing them safely into the afterlife. Though ancient superstition paints it as a grim reaper, ghost-type scholars view Dusknoir as a stoic psychopomp bound by its Reaper Cloth—a solemn warden rumored in folk tales to answer directly to the guardians of time itself.
 
 ## Family
@@ -45,3 +49,4 @@ Dusknoir's standard Ability is Pressure, an Uncommon Ability that doubles the PP
 - **Poltergeist** *(Rare)* — Manipulates the target's held item to strike for 110 physical Ghost-type power, synergizing with Frisk to confirm item presence.
 - **Shadow Punch** *(Uncommon)* — Throws a ghostly fist from the shadows for 60 physical Ghost-type damage that bypasses accuracy checks.
 - **Destiny Bond** *(Rare)* — Links Dusknoir's fate to the attacker so that if Dusknoir faints from a foe's move before its next turn, the attacker faints too.
+

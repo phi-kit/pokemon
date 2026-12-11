@@ -2,6 +2,10 @@
 
 ![Quilava](../../../Images/gen2/0156.jpg)
 
+## Description
+
+Quilava is a lean, agile quadruped with a long, flexible body colored cream along its belly and dark blue-green across its back and limbs. Its narrow, fox-like snout and long pointed ears give it a streamlined profile, framed by sharp crimson eyes. Vivid orange-and-yellow flames flare from vents on top of its head and at the base of its rump, forming a blazing mane and tail.
+
 Cloaked in sleek, fireproof fur, Quilava deliberately turns its back toward opponents so the roaring jets on its head and haunches can intimidate challengers with blistering heat. Agile enough to weave between incoming strikes, it senses shifts in air currents through the scorched bristles along its spine. Mountain folk whisper that Quilava descend into obsidian craters to temper their coats, explaining why even stray embers slide harmlessly off their pelts. In folk duels, a Quilava's flickering crest is said to mirror the exact courage of its trainer.
 
 ## Family
@@ -43,3 +47,4 @@ Quilava uses Blaze to heighten its Fire-type output when its health falls low. I
 
 - **Flame Wheel** *(Uncommon)* — A fiery rolling tackle that thaws the user from freeze and has a 10% chance to burn the target.
 - **Inferno** *(Rare)* — Engulfs the target in an intense, low-accuracy blast of fire that guarantees a burn whenever it connects.
+

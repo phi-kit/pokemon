@@ -2,6 +2,10 @@
 
 ![Miraidon](../../../Images/gen9/1008.jpg)
 
+## Description
+
+Miraidon is a sleek, hovering, serpentine robotic dragon Pokémon clad in glossy, metallic violet-and-indigo plating accented by glowing electric-blue circuit lines and gold trim. Two sweeping, jagged metallic horn crests charged with cyan lightning frame its streamlined head and pixelated yellow LED eyes, while a glowing neon-blue ring-like jet thruster forms its chest. Sleek, hover-capable limb stabilizers and a segmented, glowing tail tip give it a hyper-modern, aerodynamic profile.
+
 Dubbed the Iron Serpent in futuristic accounts, Miraidon is an advanced relative of Cyclizar whose Hadron Engine electrifies the battlefield beneath glowing plasma thrusters. In Ultimate Mode, it hovers above terrain on twin jet plumes and fires devastating Electro Drifts with surgical accuracy. Though sleek metallic scales shield its frame from lightning, researchers note its pixelated eyes soften visibly when offered a well-packed sandwich. Fans often theorize Miraidon descends from a Cyclizar lineage cybernetically adapted to traverse storm-wracked megacities of a distant tomorrow.
 
 ## Family
@@ -49,3 +53,4 @@ Miraidon possesses the signature Ability Hadron Engine (Unique), which sets Elec
 - **Electro Drift** *(Unique)* — Miraidon's signature 100-power special Electric-type attack surges at futuristic speed and deals an extra 33% damage whenever it strikes super-effectively.
 - **Parabolic Charge** *(Rare)* — Damages all adjacent Pokémon with terrain-boosted Electric power while healing Miraidon for half the damage dealt.
 - **Volt Switch** *(Uncommon)* — Deals massive Electric-type STAB damage under Hadron Engine before pivoting out to a teammate.
+

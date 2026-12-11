@@ -2,6 +2,10 @@
 
 ![Espurr](../../../Images/gen6/0677.jpg)
 
+## Description
+
+Espurr is a small, bipedal feline Pokémon with a plump, pale lavender-gray body, darker gray paws, and a short, fluffy tail. Its oversized round head features wide, staring pale-violet eyes with dark pupils and large, folded triangular ears that curve downward over its temples. A tiny, flat mouth and stubby limbs give its compact silhouette an eerie, doll-like stillness.
+
 Behind Espurr's wide, unblinking stare lies enough raw psychic energy to blast apart everything within three hundred feet. It keeps its folded ears pressed tightly shut over dual psychic organs to contain the pressure, releasing the seals only in desperate self-defense. Community legends whisper that its hollow gaze perceives every timeline simultaneously, explaining why this solitary wanderer stares right through walls as though watching invisible ghosts drift across abandoned Kalosian alleys.
 
 ## Family
@@ -44,3 +48,4 @@ Espurr has Keen Eye and the Uncommon Infiltrator as standard abilities, with Inf
 - **Psyshock** *(Uncommon)* — Generates an odd psychic wave that inflicts special Psychic-type damage calculated against the target's physical Defense.
 - **Fake Out** *(Uncommon)* — A +3 priority strike usable only on the user's first turn out that deals light Normal-type damage and guarantees a flinch.
 - **Disarming Voice** *(Uncommon)* — Lets out a charming Fairy-type cry that bypasses Substitutes and never misses its target.
+

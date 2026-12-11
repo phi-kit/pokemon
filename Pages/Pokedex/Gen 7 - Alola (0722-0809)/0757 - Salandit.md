@@ -2,6 +2,10 @@
 
 ![Salandit](../../../Images/gen7/0757.jpg)
 
+## Description
+
+Salandit is a sleek, low-slung lizard Pokémon with smooth charcoal-black skin covering its slender body, long limbs, and tapered tail. A bright orange-red diamond-and-stripe pattern runs down its lower back and tail base, contrasting with a dark-gray mask-like hood over its head and narrow, mischievous pale-purple eyes. Its long, nimble toes and curved posture give it a stealthy reptilian profile.
+
 Lurking on sun-baked volcanic slopes, Salandit ignites flammable bodily gases from the base of its tail to produce sweet-smelling toxic fumes that disorient foes far larger than itself. Because males must surrender most of their scavenged food to dominant females, they rarely gather enough nutrition to evolve. Island rangers tell newcomers that catching a faint scent of scorched honey among basalt boulders means a pack of Salandit is already circling silently behind their boots.
 
 ## Family
@@ -45,3 +49,4 @@ Salandit possesses the Rare Ability Corrosion alongside the Hidden Ability Obliv
 
 - **Toxic** *(Uncommon)* — A Poison-type status move that badly poisons the target; paired with Corrosion, it bypasses the usual Poison and Steel immunities.
 - **Venoshock** *(Uncommon)* — A Poison-type special attack that doubles in power when striking a poisoned foe.
+

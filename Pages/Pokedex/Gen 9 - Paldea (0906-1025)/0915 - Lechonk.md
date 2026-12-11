@@ -2,6 +2,10 @@
 
 ![Lechonk](../../../Images/gen9/0915.jpg)
 
+## Description
+
+Lechonk is a plump, quadrupedal pig Pokémon covered in dark charcoal-brown fur with a lighter brown snout and triangular ear flaps hanging over its eyes. Pale yellow streaks run vertically beneath its drowsy eyes, and it has a flat, dark-pink oval nose along with short legs tipped in cloven hooves. Its rounded body ends in a tiny, curled tail with a small brown tuft.
+
 Foraging from dawn until dusk, Lechonk relies on a hyper-sensitive snout to sniff out only the most fragrant wild herbs and sun-ripened berries. Though its round silhouette looks plump, constant rambling packs its frame with dense, stubborn muscle, while its herb-infused musk naturally repels bothersome Bug-types. Paldean farmers treasure it as an unmistakable orchard barometer, joking that wherever a wild Lechonk settles for an afternoon nap, the sweetest harvest on the hill grows nearby.
 
 ## Family
@@ -42,3 +46,4 @@ Lechonk has Aroma Veil (Uncommon), which protects itself and allies from move-li
 
 - **Covet** *(Uncommon)* — Endearingly approaches the target before striking and stealing its held item if Lechonk is not already holding one.
 - **Stuff Cheeks** *(Rare)* — Eats its held Berry immediately to trigger its effect and sharply raises Defense by two stages.
+

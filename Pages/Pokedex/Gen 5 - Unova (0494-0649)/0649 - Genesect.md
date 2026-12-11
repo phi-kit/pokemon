@@ -2,6 +2,10 @@
 
 ![Genesect](../../../Images/gen5/0649.jpg)
 
+## Description
+
+Genesect is a sleek, bipedal insectoid Pokémon clad in segmented, deep-purple metallic armor with glowing crimson visor-like eyes set into a flat, saucer-shaped head. Mounted prominently across its back is a massive, cylindrical metallic cannon fitted with a colored drive cassette slot. Long, articulated limbs with sharp scissor-like claws and angular purple plating give it a streamlined, cybernetic silhouette.
+
 Feared 300 million years ago as the planet’s apex insectoid hunter, Genesect was resurrected from a fossil and weaponized by Team Plasma’s engineers. A massive high-output cannon now crowns its armored back, firing elemental beams tailored by interchangeable drives. Persistent community theories compare its sleek, scythe-armed silhouette to an ancient ancestor of Kabutops reshaped by cold cybernetics. Though programmed for ruthless efficiency, echoes of its wild prehistoric instincts still flicker behind glowing red visors.
 
 ## Family
@@ -50,3 +54,4 @@ Genesect possesses the Rare ability Download, which compares the opponent's Defe
 - **Techno Blast** *(Unique)* — Genesect's signature 120-power special cannon blast whose type changes from Normal to Water, Electric, Fire, or Ice depending on the Drive held.
 - **Shift Gear** *(Rare)* — An event-exclusive setup move that raises Genesect's Attack by one stage and Speed by two stages, fueling devastating physical sweeps.
 - **Extreme Speed** *(Rare)* — A +2 priority 80-power Normal-type strike available to shiny event Genesect, pairing lethally with an Attack-boosting Download.
+

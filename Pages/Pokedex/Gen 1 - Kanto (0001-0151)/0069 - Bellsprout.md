@@ -2,6 +2,10 @@
 
 ![Bellsprout](../../../Images/gen1/0069.jpg)
 
+## Description
+
+Bellsprout is a tall, spindly plant-like creature with a thin, winding brown vine-like stem for a body and two slender brown root-like legs. Two broad, pointed emerald-green leaves sprout symmetrically from its midsection like arms. Topping the curving stem is a bulbous, golden-yellow bell-shaped head featuring tiny black beady eyes and a wide, puckered pink-rimmed mouth.
+
 Swaying on a supple, vine-thin stem, Bellsprout bends effortlessly around incoming blows while spitting corrosive acid potent enough to dissolve iron. To replenish moisture, it sinks its root-like feet deep into damp soil, anchoring itself immobile until twilight cools the earth. Johto pilgrims still venerate the towering wooden pillar of Sprout Tower, said by temple legend to have grown from a single Bellsprout that stretched a hundred feet skyward.
 
 ## Family
@@ -44,3 +48,4 @@ Bellsprout's standard Ability is Chlorophyll, an Uncommon weather trait doubling
 
 - **Power Whip** *(Uncommon)* — Lashes out with tough vines for 120 base physical Grass damage.
 - **Gastro Acid** *(Rare)* — Hurls stomach acid at the foe to suppress and nullify its Ability for as long as it remains in battle.
+

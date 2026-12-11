@@ -2,6 +2,10 @@
 
 ![Dreepy](../../../Images/gen8/0885.jpg)
 
+## Description
+
+Dreepy is a tiny, floating dragon-ghost Pokémon with a flat, triangular teal-green head, wide yellow eyes, and bright red-pink cheek stripes. Its slender, dark-teal serpentine body tapers into a translucent, smoky ghost-like tail tip, flanked by two minuscule stubby arms tucked beneath its chin. Small, swept-back fin-like horns give its head a sleek, dart-shaped profile.
+
 Weak enough on its own to be startled by a child, Dreepy was once an ancient aquatic species before rebirth transformed it into a restless Dragon-type spirit. It lingers near wetlands and lakeshores, instinctively nipping at anything nearby while yearning for the companionship of stronger kin. Local fishers say schools of Dreepy still gather above sunken riverbeds where their prehistoric ancestors swam, awaiting the moment they grow fierce enough to ride inside a Dragapult's horns.
 
 ## Family
@@ -44,3 +48,4 @@ Dreepy has Clear Body (Uncommon), preventing opponents from lowering its stats, 
 
 - **Infestation** *(Uncommon)* — Traps the foe in a Bug-type swarm for four to five turns, dealing chip damage each turn.
 - **Astonish** *(Uncommon)* — A Ghost-type physical strike with a 30% chance to flinch the target.
+

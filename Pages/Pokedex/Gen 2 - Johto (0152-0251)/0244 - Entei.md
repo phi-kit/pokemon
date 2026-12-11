@@ -2,6 +2,10 @@
 
 ![Entei](../../../Images/gen2/0244.jpg)
 
+## Description
+
+Entei is a massive, regal, brown-furred mastiff-lion quadruped with thick, sturdy legs cuffed in dark-gray iron-like bands. A voluminous, shaggy light-gray smoke-like mane billows along its back and shoulders, contrasting with a prominent crimson mask-like plate and golden crest on its face. Three white mustache-like cheek spikes frame its jaw, and thick dark fur plates wrap its chest.
+
 Overflowing with magma-hot energy it can scarcely contain, Entei gallops tirelessly across continents, with legend claiming a volcano erupts somewhere in the world each time it barks. Reborn alongside its kin from the embers of Johto's Burned Tower, it carries the untamed fury of the fire that once consumed the sacred spire. Mountaineers whisper that slumbering peaks rumble in reverence whenever Entei passes, recognizing the roaring guardian as living flame.
 
 ## Family
@@ -44,3 +48,4 @@ Entei carries Pressure to drain opposing PP and the Uncommon Hidden Ability Inne
 - **Sacred Fire** *(Rare)* — A mystical 100-power Fire-type attack shared only with Ho-Oh that thaws the user and boasts a devastating 50% burn chance.
 - **Extreme Speed** *(Rare)* — Charges at blinding +2 priority speed, outpacing almost every other priority move in the game.
 - **Eruption** *(Rare)* — Unleashes a volcanic 150-power blast at full HP that scorches all adjacent opponents.
+

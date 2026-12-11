@@ -2,6 +2,10 @@
 
 ![Elekid](../../../Images/gen2/0239.jpg)
 
+## Description
+
+Elekid is a small, plump, bright-yellow biped with a wide, oval body patterned with a bold black lightning-bolt emblem across its chest and black stripes wrapping its rounded arms. Two tall, black, flat-bladed prongs rise from the top of its head like an electrical plug. Narrow, squinty eyes and a mischievous grin sit on its broad, chinless face.
+
 Even in calm weather, Elekid windmills its stout arms to build an internal charge, emitting bright blue sparks between its pronged horns whenever excitement takes hold. Unable to store vast reserves for long, it delights in violent thunderstorms, dancing openly beneath lightning-lit clouds to drink in raw static. Countryside residents treat the giggling spark-plug as a living storm gauge, joking that a gathering of Elekid on a hilltop guarantees an electric night.
 
 ## Family
@@ -43,3 +47,4 @@ Elekid possesses Static, giving a 30% chance to paralyze contact attackers. Its 
 
 - **Cross Chop** *(Uncommon)* — Delivers a double-handed Fighting-type chop with 100 base power and a high critical-hit ratio.
 - **Discharge** *(Uncommon)* — Releases a flare of electricity striking all adjacent Pokémon with a 30% chance to paralyze.
+

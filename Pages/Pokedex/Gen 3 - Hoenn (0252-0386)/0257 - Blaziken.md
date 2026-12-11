@@ -2,6 +2,10 @@
 
 ![Blaziken](../../../Images/gen3/0257.jpg)
 
+## Description
+
+A tall, athletic avian fighter with crimson plumage across its chest and powerful legs, paired with sweeping pale yellow feathers cascading from its head and shoulders like a mane. A sharp V-shaped yellow crest rises from its brow above intense blue eyes and a small hooked beak. Its gray arms end in three white claws, and thick gray cuffs ring its ankles.
+
 When Blaziken squares off against a worthy rival, superheated flames erupt from its wrists, burning fiercer and brighter as the battle escalates. Its spring-loaded legs can vault clean over a thirty-story skyscraper in one effortless bound, turning vertical terrain into its arena. Every few years it molts its scorched plumage, shedding brittle feathers to unveil sleek, fire-resistant down beneath. City folklore celebrates silhouettes glimpsed leaping across twilight rooftops, trailing ribbons of cinder like a restless martial spirit seeking its next test.
 
 ## Family
@@ -49,3 +53,4 @@ Blaziken's standard Ability is Blaze, while its Hidden Ability—and its Mega Ev
 - **Blaze Kick** *(Rare)* — Originally Blaziken's signature move, this fiery martial-arts kick deals strong Fire-type physical damage with a high critical-hit ratio and a 10% chance to burn.
 - **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack that engulfs the target in an immense fiery explosion, requiring the user to recharge next turn.
 - **Sky Uppercut** *(Rare)* — A leaping Fighting-type uppercut that hits airborne foes executing Fly or Bounce.
+

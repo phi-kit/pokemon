@@ -2,6 +2,10 @@
 
 ![Sizzlipede](../../../Images/gen8/0850.jpg)
 
+## Description
+
+Sizzlipede is a flat, elongated centipede-like Pokémon with bright crimson upper segments edged in fiery orange and a bright yellow underside lined with rows of tiny, stubby yellow legs. Two glowing yellow circular heat spots adorn its forehead and each back segment, while curved yellow whisker-like antennae extend from its dark-eyed face. Its slender, ribbon-like body tapers smoothly toward a small yellow tail tip.
+
 Generating intense heat from flammable gas stored within its segmented body, Sizzlipede constricts prey in glowing yellow coils that sear like red-hot irons. Once its target is thoroughly cooked and subdued, this voracious centipede strips away every bite with merciless precision. Long before modern radiators reached Motostoke, thrifty households kept tame Sizzlipede curled beside cast-iron hearths, treating the crackling bugs as living heating coils.
 
 ## Family
@@ -45,3 +49,4 @@ Sizzlipede possesses Flash Fire (Uncommon), granting immunity to Fire attacks wh
 
 - **Fire Lash** *(Rare)* — An 80-power Fire-type physical whip strike that guarantees a one-stage Defense drop on the target.
 - **Coil** *(Rare)* — Raises Attack, Defense, and Accuracy by one stage in a single turn.
+

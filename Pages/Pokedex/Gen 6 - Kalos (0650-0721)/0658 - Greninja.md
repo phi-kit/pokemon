@@ -2,6 +2,10 @@
 
 ![Greninja](../../../Images/gen6/0658.jpg)
 
+## Description
+
+Greninja is a tall, lithe, bipedal amphibian Pokémon with a streamlined dark-blue body, pale yellow chest, and angular white shuriken-shaped markings on its upper thighs. Its sleek head features broad, fin-like blue ear extensions with white accents, sharp red eyes, and a long, bright pink tongue wrapped tightly around its neck like a flowing scarf. Large, webbed hands and feet with distinct pale pads complete its sharply angled, athletic silhouette.
+
 Moving like a phantom across moonlit water, Greninja compresses swirling currents into razor-edged Water Shuriken capable of cleaving solid metal. It wraps its own long tongue around its neck like a scarf and shifts typing at will through Protean mastery. Celebrated as the stealthy assassin of the Kalos starter trio, stories of a bond-forged Greninja rivaling legendary titans remain iconic among fans. Folk ballads still recount a lone shadow turning the tide of an ancient mountain siege.
 
 ## Family
@@ -49,3 +53,4 @@ Greninja's standard ability is Torrent, while its Hidden Ability is the Rare Pro
 - **Water Shuriken** *(Rare)* — Greninja's signature Generation 6 priority move that throws stars of compressed water two to five times in a single turn; when powered by Battle Bond's Ash-Greninja form, it always hits three times with increased base power.
 - **Mat Block** *(Rare)* — Originally exclusive to Greninja, this move flips up a pulled-up mat to shield the user and its allies from damaging moves on the user's first turn on the field.
 - **Night Slash** *(Uncommon)* — Delivers a swift Dark-type slash with an increased critical-hit rate, pairing cleanly with Greninja's high speed and type-shifting abilities.
+

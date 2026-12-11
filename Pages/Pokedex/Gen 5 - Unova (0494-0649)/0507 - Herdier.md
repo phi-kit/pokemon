@@ -2,6 +2,10 @@
 
 ![Herdier](../../../Images/gen5/0507.jpg)
 
+## Description
+
+Herdier is a sturdy, medium-sized terrier Pokémon with sandy-brown legs and face contrasted against a thick, shaggy cape of dark-blue fur draping over its back. A dense, bushy cream-colored mustache and chin beard cover its lower muzzle, leaving its black nose and dark eyes visible beneath shaggy brows. Short pointed ears and a compact, tufted tail finish its boxy canine frame.
+
 Cloaked in a dense, dark cape of coarse fur that shrugs off fangs and claws, Herdier serves as both tireless farmhand and fearless protector. It learns complex spoken commands rapidly, helping early human settlements herd wild Mareep and Bouffalant across unforgiving plains. Countryside ballads praise Herdier as the true backbone of frontier homesteads, noting how its thick ruff cushions lost children through freezing nights. Loyal to a fault, it refuses to rest until every member of its pack sleeps safely.
 
 ## Family
@@ -42,3 +46,4 @@ Herdier upgrades to the potent standard ability Intimidate alongside the Uncommo
 
 - **Retaliate** *(Uncommon)* — A loyal vengeance strike that hits for 140 base power after an ally faints, capable of hitting Ghost-types when paired with Scrappy.
 - **Last Resort** *(Rare)* — A 140-power Normal-type finisher that can only be executed once every other move in the user's moveset has been used in battle.
+

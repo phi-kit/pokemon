@@ -2,6 +2,10 @@
 
 ![Wimpod](../../../Images/gen7/0767.jpg)
 
+## Description
+
+Wimpod is a small, flat, oval isopod Pokémon covered in overlapping lavender-gray armored plates along its rounded back and a pale-purple segmented underside. Two long, thin, whip-like gray antennae extend forward from its head, flanked by a pair of tiny, worried dark eyes and a row of stubby, pale-yellow legs beneath its shell. A short, jagged, forked tail trails from its rear plate.
+
 Scuttling nervously across tide pools and rubble, Wimpod devours anything rotting or discarded, acting as an indispensable coastal scavenger that leaves beaches sparkling clean. At the slightest hint of danger, its Wimp Out instinct triggers a frantic dash while spraying foul-smelling liquid to cover its escape. Seaside villagers admire Wimpod's thankless cleanup duty yet chuckle at its legendary cowardice, noting that even a falling seashell can send an entire swarm skittering backward into the surf.
 
 ## Family
@@ -43,3 +47,4 @@ Wimpod possesses the Unique Ability Wimp Out, exclusive to itself. When Wimpod's
 
 - **Struggle Bug** *(Uncommon)* — A Bug-type special attack that hits all opposing Pokémon and lowers their Special Attack by one stage.
 - **Sand Attack** *(Uncommon)* — A Ground-type status move that kicks sand in the opponent's face to lower its accuracy.
+

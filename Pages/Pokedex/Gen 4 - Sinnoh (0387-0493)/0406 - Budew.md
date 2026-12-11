@@ -2,6 +2,10 @@
 
 ![Budew](../../../Images/gen4/0406.jpg)
 
+## Description
+
+Budew is a tiny, teardrop-shaped plant Pokémon with a bright green body shaped like an unopened flower bud and two tiny stubby green feet. Its round yellow face peers out from beneath a dark-green leafy hood, featuring small closed or half-lidded eyes and a tiny curved mouth. Two tightly folded green leaves rise from the top of its head, curling inward to form a pointed bud silhouette.
+
 Nestling beside clear ponds, Budew keeps its twin petals tightly clasped against winter's chill until warm spring sunshine coaxes its bud open. Once unfurled, it scatters mildly irritating pollen on morning breezes, announcing the thaw with a chorus of sneezes. Floaroma gardeners treat emerging Budew as living almanacs, delaying seed sowing until the little Pokémon basks open along stream banks. Old orchard lore even insists that inhaling its first gentle pollen brings an entire season of thriving blossoms.
 
 ## Family
@@ -44,3 +48,4 @@ Budew has Natural Cure, an Uncommon Ability that heals status conditions upon sw
 
 - **Worry Seed** *(Uncommon)* — Plants a seed of anxiety on the target, replacing its current Ability with Insomnia so it cannot fall asleep.
 - **Giga Drain** *(Uncommon)* — Drains nutrients from the target for 75 special Grass-type damage, restoring half of the damage dealt as HP.
+

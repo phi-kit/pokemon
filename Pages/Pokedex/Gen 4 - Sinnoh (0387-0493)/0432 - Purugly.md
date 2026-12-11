@@ -2,6 +2,10 @@
 
 ![Purugly](../../../Images/gen4/0432.jpg)
 
+## Description
+
+Purugly is a large, heavily built feline Pokémon with a bulky blue-gray body, a broad white belly, and puffy white fur frills encircling its wide cheeks and stubby legs. Its thick, twin-tipped gray tail wraps tightly around its waist like a belt, accentuating its stout, barrel-chested frame. Jagged purple-tipped ears, slanted yellow eyes, and a scowling pink-nosed muzzle complete its burly silhouette.
+
 Cinching its twin tails tight around its waist, Purugly puffs up its muscular bulk to intimidate rivals twice its size and usurp comfortable nests. Though surprisingly swift when pouncing through alleyways, it spends afternoons lounging arrogantly in territories stolen from gentler Pokémon. Urban folklore paints it as a shameless neighborhood bully, yet veteran caretakers insist its blustery swagger masks deep territorial insecurity beneath layers of plush, stubborn fur.
 
 ## Family
@@ -42,3 +46,4 @@ Purugly has Thick Fat, an Uncommon defensive Ability that halves incoming Fire- 
 
 - **Fake Out** *(Uncommon)* — Uses its deceptive speed on turn one for a +3 priority flinching strike.
 - **Body Slam** *(Uncommon)* — Drops its full body weight onto the target for 85 Normal-type power with a 30% chance to paralyze.
+

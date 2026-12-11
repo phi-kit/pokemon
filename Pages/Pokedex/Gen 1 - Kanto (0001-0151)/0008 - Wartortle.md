@@ -2,6 +2,10 @@
 
 ![Wartortle](../../../Images/gen1/0008.jpg)
 
+## Description
+
+Wartortle is a sturdier, slightly taller indigo-blue turtle biped with sharper crimson eyes, small upper fangs, and a darker brown shell bordered in white over a segmented yellow plastron. Its most distinctive features are two feathery, wing-like white-and-blue ears swept back from its head and a large, billowing, pale blue fur-like tail curled tightly behind it. Its thicker arms and legs end in three sharp white claws.
+
 Recognized by its furry, wing-like ears and thick, curling tail, Wartortle uses its buoyant plumage to steer deftly beneath turbulent currents and store reserves of oxygen during deep dives. Algae often colonizes the older scratches across its dark shell, a proud badge of survival prized by maritime trainers. Because tales say it can live for ten thousand years, coastal elders revere mossy, battle-scarred Wartortle as living symbols of longevity, believing each ring of barnacles on their carapaces records a century of tides.
 
 ## Family
@@ -43,3 +47,4 @@ Wartortle features the Uncommon starter Ability Torrent, boosting Water attacks 
 
 - **Skull Bash** *(Uncommon)* — Raises Defense while preparing on turn one, then delivers a heavy 130-power headbutt on turn two.
 - **Wave Crash** *(Uncommon)* — Shrouds itself in water and charges for 120 base physical Water damage, suffering recoil equal to one-third of the damage dealt.
+

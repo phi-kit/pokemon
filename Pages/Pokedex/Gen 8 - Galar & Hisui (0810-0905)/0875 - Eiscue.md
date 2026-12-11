@@ -2,6 +2,10 @@
 
 ![Eiscue](../../../Images/gen8/0875.jpg)
 
+## Description
+
+Eiscue is a stout, bipedal penguin Pokémon with a sleek, navy-blue-and-white body, stubby flipper wings, and bright orange webbed feet. In its Ice Face form, its entire head is encased inside a huge, translucent sky-blue block of solid ice topped with a single curled hair-like strand, showing simple dark dot eyes and a small frown; in its Noice Face form, the ice shatters to reveal a tiny, round, anxious-looking blue head with a curved tuft.
+
 Drifting south on ocean currents from frigid seas, Eiscue encases its tiny, nervous head in a solid block of ice that absorbs physical shocks through its Ice Face ability. Whenever warm weather or heavy blows shatter the cube, the exposed bird furiously paddles away while frantically freezing its single hair-antenna to sculpt a fresh mask. Coastal birdwatchers joke that Eiscue wears the ultimate poker face—always looking stone-cold and unbothered until its helmet cracks and reveals wide-eyed panic underneath.
 
 ## Family
@@ -48,3 +52,4 @@ Eiscue possesses only one Ability, Ice Face (Unique). Its icy head completely ab
 - **Belly Drum** *(Rare)* — Halves Eiscue's HP to maximize its Attack stat by six stages, safely executed behind Ice Face's physical shield.
 - **Icicle Crash** *(Uncommon)* — An 85-power Ice-type physical barrage with a 30% chance to flinch the target.
 - **Freeze-Dry** *(Rare)* — A 70-power Ice-type special attack that hits Water-types for super-effective damage.
+

@@ -2,6 +2,10 @@
 
 ![Yamask](../../../Images/gen5/0562.jpg)
 
+## Description
+
+Yamask is a small, floating shadow-like Pokémon with a wispy, pitch-black body, two thin trailing arms, and large, glowing red eyes set directly into its dark head. Extending downward from its tail-like lower body is a flat, golden-yellow human-like mask with hollow eye slits and a serene expression. Its delicate, hovering silhouette contrasts the dark wisp against the gleaming gold faceplate.
+
 Born from the lingering spirit of a human laid to rest in ancient tombs, Yamask drifts through shadowy corridors cradling a golden mask carved in the likeness of its former living face. Explorers sometimes catch it staring silently at the mask's features, weeping soft tears for memories it can no longer quite piece together. Tomb folklore sternly warns never to touch a discarded mask on a pedestal, lest you see your own reflection staring back.
 
 ## Family
@@ -48,3 +52,4 @@ Yamask possesses the Rare signature ability Mummy (shared only with its evolutio
 
 - **Grudge** *(Rare)* — If Yamask faints from an opponent's attack on the same turn, all PP of the move that knocked it out is completely drained to zero.
 - **Destiny Bond** *(Uncommon)* — Links Yamask's fate with the attacker so that if Yamask is knocked out before its next move, the foe faints as well.
+

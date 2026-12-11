@@ -2,6 +2,10 @@
 
 ![Duosion](../../../Images/gen5/0578.jpg)
 
+## Description
+
+Duosion is a small, floating Pokémon encased in a glowing, translucent green gelatinous shell that bulges into two rounded lobes along its upper edge. Inside the clear membrane sits a pale-green body with a divided, two-lobed yellow-green brain-like structure floating above its small dark eyes and diamond red mouth. Two tiny pale-green stubs serve as rudimentary arms within the gel.
+
 Duosion houses two separate brains inside a single gelatinous sphere, causing it to drift erratically as each hemisphere pursues contradictory impulses. On the rare occasions both minds align on a single thought, its psychic output spikes dramatically enough to bend nearby metal. Observers often compare its restless floating to an endless silent argument echoing behind frosted glass. Old Unovan field guides advise Trainers to offer two identical berries at once to avoid triggering an argument.
 
 ## Family
@@ -43,3 +47,4 @@ Duosion retains the Uncommon Overcoat, the Rare Magic Guard, and the Uncommon Hi
 
 - **Psyshock** *(Uncommon)* — Hits Special Defense walls hard by targeting their physical Defense with Psychic-type energy.
 - **Recover** *(Uncommon)* — Restores half of Duosion's maximum HP on demand, fueling long-term setup sweeps.
+

@@ -2,6 +2,10 @@
 
 ![Appletun](../../../Images/gen8/0842.jpg)
 
+## Description
+
+Appletun is a squat, quadrupedal dragon Pokémon with a round, pie-crust-patterned tan back topped by two broad, glossy green leaf flaps resembling lattice vents. Its wide, plump apple-green body rests on four stubby legs, and its floppy, helmet-like red apple-rind ears droop heavily over its face, covering its eyes unless lifted. A short, rounded green tail and a gentle, wide snout give it a cozy, hefty silhouette.
+
 Evolving after feasting on a sweet apple, Appletun exudes a rich, honeyed nectar across its back that lures in unsuspecting bug Pokémon for an effortless meal. Long ago, village children would gently peel away strips of its sugary, crust-like dorsal skin as a favorite autumn treat. Bakers still swear that a faint whiff of warm cinnamon drifting through misty orchards means a contented Appletun is napping nearby.
 
 ## Family
@@ -50,3 +54,4 @@ Appletun has Ripen (Rare) and Gluttony (Uncommon) as its standard Abilities, whi
 - **Apple Acid** *(Unique)* — Appletun's signature 80-power Grass-type special attack that sprays tart juice, guaranteeing a one-stage Special Defense drop on the target.
 - **Recover** *(Uncommon)* — Restores up to half of Appletun's maximum HP, anchoring its role as a bulky special tank.
 - **Dragon Pulse** *(Uncommon)* — Fires an 85-power Dragon-type shockwave that pairs cleanly with Apple Acid's Special Defense drops.
+

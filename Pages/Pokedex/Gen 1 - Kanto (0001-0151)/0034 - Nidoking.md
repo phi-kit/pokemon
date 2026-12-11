@@ -2,6 +2,10 @@
 
 ![Nidoking](../../../Images/gen1/0034.jpg)
 
+## Description
+
+Nidoking is a massive, broad-shouldered purple reptilian biped with a cream-colored ribbed chest and belly, a thick spiked tail, and a long, deadly horn jutting from its brow. Its jagged ears are lined in dark teal, framing narrow crimson eyes, a fanged jaw, and spiny cheek ridges. Large pointed spikes line its spine, and its bulky arms and legs end in heavy white claws.
+
 With a tail thick enough to snap iron girders in a single sweep, Nidoking rules jagged crags through sheer physical dominance and relentless pride. Its steel-hard hide shrugs off heavy blows while its horn crushes boulders into dust, yet legends claim only a gentle trainer or a fiercely loyal Nidoqueen can calm its rampages. Old miners spoke of Nidoking smashing open buried Moon Stone veins, mistaking the glowing ore for fallen fragments of sky.
 
 ## Family
@@ -46,3 +50,4 @@ Nidoking possesses Poison Point (Uncommon) and Rivalry (Uncommon), and unlocks t
 - **Megahorn** *(Rare)* — Rams the opponent with its massive horn for 120 base physical Bug damage at 85% accuracy.
 - **Earth Power** *(Uncommon)* — Deals 90 base special Ground damage, soaring in strength under Sheer Force as a premier wallbreaking STAB move.
 - **Horn Drill** *(Rare)* — A one-hit KO attack that instantly faints the target on a successful strike.
+

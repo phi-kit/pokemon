@@ -2,6 +2,10 @@
 
 ![Farfetch'd](../../../Images/gen1/0083.jpg)
 
+## Description
+
+Farfetch'd is a compact, sturdy brown duck with a cream-colored belly, white chest, and a bold black V-shaped marking centered on its forehead above sharp, determined eyes. A small crest of three upright feathers rises from its crown behind a pale yellow beak, while webbed yellow feet support its plump frame. It carries a long, thick green-and-white leek stalk tucked firmly in one wing.
+
 Never seen without a crisp green stalk gripped in its wing or beak, Farfetch'd treats its chosen leek as both weapon and prized nest material. Because wild populations grow only near patches of these specific plants, habitat loss and a long culinary history—where travelers famously carried their own garnish straight into the pot—drove Kanto's Farfetch'd to near-extinction. Conservation lore credits clever breeders with saving the species, though rumors persist of proud individuals dueling lumberjacks over especially sturdy reeds.
 
 ## Family
@@ -49,3 +53,4 @@ Farfetch'd has Keen Eye and Inner Focus (Uncommon), plus the Rare Hidden Ability
 - **Leaf Blade** *(Uncommon)* — Slashes with its leek stalk for 90 base Grass damage with an elevated critical-hit ratio, guaranteeing crits when holding the Leek item.
 - **First Impression** *(Rare)* — A +2 priority, 90-power Bug strike usable only on the first turn Farfetch'd enters battle.
 - **Night Slash** *(Uncommon)* — Strikes for 70 base Dark damage with a high critical-hit rate that pairs seamlessly with its signature Leek.
+

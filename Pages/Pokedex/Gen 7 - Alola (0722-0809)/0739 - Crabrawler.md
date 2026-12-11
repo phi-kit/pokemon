@@ -2,6 +2,10 @@
 
 ![Crabrawler](../../../Images/gen7/0739.jpg)
 
+## Description
+
+Crabrawler is a compact, violet-shelled crab Pokémon with an asymmetrical pair of oversized, dark-blue boxing-glove-like pincers trimmed with pale-blue markings. Its rounded purple carapace features a dark-blue crest resembling a pompadour, one squinted eye, and one wide-open eye set above a toothy grimace. Four jointed purple walking legs support its broad, stocky torso.
+
 Driven by an obsession with standing above every rival, Crabrawler scales palm trunks and human legs alike, slugging bark with granite-hard pincers to shake loose ripe Berries. It constantly tests its guard against boulders until its claws snap off—a delicacy prized by island chefs, though the feisty crustacean regrows them swiftly. Alolan dock lore warns fishermen never to admire a Crabrawler's height challenge too closely. Even towering Exeggutor frequently find these stubborn bantamweights shadowboxing their trunks.
 
 ## Family
@@ -43,3 +47,4 @@ Crabrawler has Hyper Cutter, the Uncommon Ability Iron Fist, and the Uncommon Hi
 
 - **Power-Up Punch** *(Uncommon)* — A Fighting-type punching attack boosted by Iron Fist that raises Crabrawler's Attack stat by one stage each time it hits.
 - **Crabhammer** *(Rare)* — A high-power Water-type physical blow delivered with a heavy pincer that features an increased critical-hit ratio.
+

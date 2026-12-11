@@ -2,6 +2,10 @@
 
 ![Tapu Fini](../../../Images/gen7/0788.jpg)
 
+## Description
+
+Tapu Fini is a graceful, floating, black-bodied guardian Pokémon wrapped in a smooth, deep-purple and sky-blue shell shaped like the sleek, curved head of a swordfish when closed. Flowing, translucent lavender hair-like tendrils frame its serene, cyan-eyed face, topped by a sweeping purple-and-cyan crest adorned with angular white patterns. Delicate, fin-like shell plates extend from its slender arms, tapering into a sleek, ribbon-like lower tail.
+
 Dwelling within thick sea fog around Poni Island, Tapu Fini distills pure water said to wash away any impurity of body or mind. Disdainful of greedy visitors, it cloaks invaders in disorienting Misty Surge illusions that turn allies against one another, emerging only for those who pass its trials with unclouded intent. Poni mariners whisper that its twilight haze thins the veil between the living and the departed, carrying whispered farewells across the tide.
 
 ## Family
@@ -44,3 +48,4 @@ Tapu Fini has the Unique Ability Misty Surge and the Hidden Ability Telepathy. M
 
 - **Nature's Madness** *(Rare)* — A Fairy-type special attack shared only by the four Tapu guardians that halves the target's current HP.
 - **Muddy Water** *(Uncommon)* — A Water-type spread special attack that hits all opposing Pokémon with a 30% chance to lower their accuracy.
+

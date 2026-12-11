@@ -2,6 +2,10 @@
 
 ![Kricketune](../../../Images/gen4/0402.jpg)
 
+## Description
+
+Kricketune is a slender, tall bipedal cricket Pokémon with a vivid crimson exoskeleton, black striped markings along its waist and abdomen, and a tan-colored chest plate shaped like a violin body. Its head features a sweeping, handlebar-shaped tan mustache, large pale-yellow eyes, and two long, curved dark-brown antennae. Instead of hands, its forearms terminate in broad, scythe-like crimson blades, while slender black-accented legs support its upright frame.
+
 Crossing its scimitar-like forelimbs over its chest, Kricketune turns its hollow abdomen into a living soundbox capable of projecting resonant, cello-rich melodies for miles. No two performances sound alike, as each insect improvises shifting cadences to express joy, warning, or territorial pride. Trainers everywhere know its booming, unmistakable trill—affectionately mimicked in folk chants across Sinnoh—as the true herald of twilight. According to Jubilife luthiers, ancient instrument makers modeled their earliest viols directly after Kricketune's resonant thorax and sweeping silhouette.
 
 ## Family
@@ -44,3 +48,4 @@ Kricketune's standard Ability is Swarm, which powers up Bug-type moves by 50% wh
 - **Perish Song** *(Rare)* — Sings a haunting melody that causes every Pokémon who hears it to faint in three turns unless they switch out.
 - **Fell Stinger** *(Rare)* — A 50-power Bug-type jab boosted by Technician that drastically raises the user's Attack by three stages if it knocks out the target.
 - **Sticky Web** *(Rare)* — Weaves an entry hazard on the opponent's side of the field that lowers the Speed of grounded foes switching in by one stage.
+

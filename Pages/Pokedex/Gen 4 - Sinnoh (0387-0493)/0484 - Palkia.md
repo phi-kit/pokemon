@@ -2,6 +2,10 @@
 
 ![Palkia](../../../Images/gen4/0484.jpg)
 
+## Description
+
+Palkia is a towering, bipedal theropod-like dragon Pokémon with pale pearl-white and soft lilac armored plating etched with glowing dark-purple linear markings across its torso, limbs, and long neck. Two large, smooth spherical pink pearls ringed in silver armor sit embedded in its broad, rounded shoulders, while a sweeping, fin-like metallic crest crowns its fierce, red-eyed head. Large, angular wing-like fins extend from its back above muscular legs, sharp white claws, and a heavy, tapering tail.
+
 Revered across Sinnoh as the master of space, Palkia warps distances and carves gateways between parallel dimensions with its signature Spacial Rend. It dwells within a rift between realities, where each calm breath stabilizes the fabric of the cosmos and prevents worlds from tearing apart. Theorists famously link Palkia's Water typing to the fluid, pearl-borne currents of space-time—completing a primordial elemental triad alongside Dialga's solid steel and Giratina's shadowy antimatter.
 
 ## Family
@@ -49,3 +53,4 @@ Palkia has Pressure as its standard Ability, an Uncommon Legendary trait doublin
 - **Spacial Rend** *(Unique)* — Palkia's signature move; tears apart the target and the space around it for 100 special Dragon-type damage with an elevated critical-hit ratio.
 - **Hydro Pump** *(Uncommon)* — Blasts the opponent with a 110-power torrent of pressurized Water-type STAB energy.
 - **Aura Sphere** *(Rare)* — Releases a concentrated 80-power Fighting-type sphere of aura that bypasses accuracy checks.
+

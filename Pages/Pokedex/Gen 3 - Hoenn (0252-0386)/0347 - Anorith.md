@@ -2,6 +2,10 @@
 
 ![Anorith](../../../Images/gen3/0347.jpg)
 
+## Description
+
+A flat, segmented prehistoric shrimp armored in slate-gray and teal carapace plates with red-trimmed, feathered swimming blades fanning out along both sides. Two large, glowing red eyes protrude on short stalks from the sides of its tapered head, flanked by a pair of curved, sharp-edged foreclaws. A wide, fan-shaped green tail plate flares behind its narrow abdomen.
+
 Revived from ancient Claw Fossils, Anorith once cruised warm prehistoric seas propelled by eight feathered appendages rippling smoothly like rhythmic oars. Protected by tough Battle Armor plates, it swept wide eyes across rocky ocean floors and snapped extendable front claws at trilobite-like prey. Fossil enthusiasts admire its striking kinship with primordial marine apex predators, imagining how those undulating swimming fins might have slowly heralded the distant evolution of insect wings.
 
 ## Family
@@ -43,3 +47,4 @@ Anorith has Battle Armor (Uncommon), blocking all critical hits against it. Its 
 
 - **Crush Claw** *(Rare)* — Slashes the opponent with sharp claws for Normal-type damage and a 50% chance to lower Defense.
 - **X-Scissor** *(Uncommon)* — Carves the foe with crossed claws for reliable Bug-type physical damage.
+

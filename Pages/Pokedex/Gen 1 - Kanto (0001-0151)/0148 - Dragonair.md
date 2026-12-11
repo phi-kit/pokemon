@@ -2,6 +2,10 @@
 
 ![Dragonair](../../../Images/gen1/0148.jpg)
 
+## Description
+
+Dragonair is a long, sleek, serpentine sapphire-blue dragon with a smooth white belly and an ethereal, ribbon-like silhouette. A small, blunt white horn juts from its forehead above deep purple eyes, flanked by elegant, feathery white wing-like ears. Three luminous, glossy blue crystal orbs—one nestled beneath its chin and two spaced near the end of its long tapering tail—give it a jewel-like elegance.
+
 Cloaked in a gentle aura of pure energy, Dragonair stores vast mystical power within the shimmering crystalline orbs resting beneath its throat and tail tip. By subtly shifting those spheres, it alters local weather patterns, summoning gentle rains or parting storm clouds over quiet seas. Admirers often marvel at how this sleek, serpentine guardian embodies celestial grace—making its eventual metamorphosis into a stout, winged Dragonite one of Pokémon biology's most beloved puzzles.
 
 ## Family
@@ -43,3 +47,4 @@ Dragonair retains Shed Skin (Uncommon, periodic status cure) and the Rare Hidden
 
 - **Dragon Dance** *(Rare)* — Raises Attack and Speed by one stage apiece to prepare a sweep.
 - **Extreme Speed** *(Rare)* — A +2 priority, 80-power Normal attack passed down from special Dragonite lines.
+

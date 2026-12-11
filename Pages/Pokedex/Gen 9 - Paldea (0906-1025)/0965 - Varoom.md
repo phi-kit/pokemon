@@ -2,6 +2,10 @@
 
 ![Varoom](../../../Images/gen9/0965.jpg)
 
+## Description
+
+Varoom is a compact, floating, metallic Pokémon shaped like a single-cylinder dark-gray engine block mounted horizontally on a thick, treaded black tire. Two angled, tubular silver exhaust pipes jut from its rear, while a glowing yellow-and-black cyclopean eye gleams on its front housing. A jagged, pale-gray tongue-like metal flap curls beneath its front grille.
+
 Born when a mysterious poison spirit possessed a discarded engine block in a scrapyard, Varoom races across gravel roads by converting rocks and oil into raw fuel. Its single gleaming eye flashes like a headlamp as it clings to cliff faces and belches foul exhaust at anything blocking its path. Mechanics in Starfall Street workshops swear that leaving rusty pistons overnight invites a whole pack, and some joke that its rattle sounds suspiciously like a misfiring two-stroke.
 
 ## Family
@@ -46,3 +50,4 @@ Varoom has Overcoat (Uncommon), granting immunity to sandstorm damage and powder
 
 - **Gyro Ball** *(Uncommon)* — Tackles the target with a high-speed spin that deals greater Steel-type damage the slower Varoom is than the foe.
 - **Toxic** *(Uncommon)* — Inflicts bad poisoning that drains escalating HP from the target every turn.
+

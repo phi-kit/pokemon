@@ -2,6 +2,10 @@
 
 ![Smeargle](../../../Images/gen2/0235.jpg)
 
+## Description
+
+Smeargle is a lean, beige-and-brown bipedal beagle with floppy dark-brown ears, brown bands around its wrists and ankles, and a flat cap-like brown crest on its head resembling a beret. Two small brown paw-print spots mark its back. Its long, flexible tail terminates in a thick, bushy paintbrush-like tuft soaked in bright-green paint.
+
 Oozing an emotional, pigment-rich fluid from the tip of its brush-like tail, Smeargle stakes out territory by painting thousands of intricate, unmistakable emblems across walls and rocks. What it observes in battle, it memorizes instantly, reproducing even legendary techniques with a flick of its tail. Street muralists and seasoned battlers alike revere its cryptic sigils as a living gallery, wondering whether wild packs secretly chronicle regional history in layers of vibrant paint.
 
 ## Family
@@ -41,3 +45,4 @@ Smeargle has Own Tempo, the Rare Ability Technician (boosting moves of 60 power 
 ### Signature, Rare & Uncommon Attacks
 
 - **Sketch** *(Unique)* — Smeargle's iconic signature move permanently copies almost any move used on the battlefield, allowing Smeargle to build any imaginable moveset in existence.
+

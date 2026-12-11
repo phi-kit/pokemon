@@ -2,6 +2,10 @@
 
 ![Chimecho](../../../Images/gen3/0358.jpg)
 
+## Description
+
+A slender, ribbon-like pale-blue wind chime with a small, rounded head topped by a large, glowing crimson suction cup. A flat, yellow-accented red ribbon drapes beneath its tiny body, fluttering alongside two trailing pale-blue tail strips. Small, closed-looking dark eyes and a tiny cheerful mouth sit softly on its delicate face.
+
 Drifting lightly along autumn gusts, Chimecho anchors itself beneath tree limbs and temple eaves using the small suction cup atop its head. By resonating air inside its hollow bell-like frame, it chimes in seven distinct pitches or unleashes concussive ultrasonic waves to scatter threats. Modeled in spirit after traditional wind chimes, rural shrines welcome nesting Chimecho as living talismans, believing their crystalline melodies cleanse stagnant air and keep spiteful Ghost-types away from sleeping households.
 
 ## Family
@@ -44,3 +48,4 @@ Chimecho's sole Ability is Levitate (Uncommon), protecting it from Ground-type m
 - **Healing Wish** *(Rare)* — Sacrifices itself to fully restore the HP and cure the status condition of the incoming teammate.
 - **Heal Bell** *(Uncommon)* — Rings a soothing chime that heals all status ailments across the entire party.
 - **Synchronoise** *(Rare)* — Sends out a Psychic shockwave that hits targets sharing a type with Chimecho.
+

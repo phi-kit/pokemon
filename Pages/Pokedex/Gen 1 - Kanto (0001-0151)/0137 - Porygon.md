@@ -2,6 +2,10 @@
 
 ![Porygon](../../../Images/gen1/0137.jpg)
 
+## Description
+
+Porygon is a crisp, angular, low-polygon geometric waterfowl-like creature composed entirely of sharp flat planes and faceted edges, with no curves anywhere on its body. Its head, pointed beak, and blocky torso are bright coral-pink, contrasting with a cyan-blue faceted chest, flat angular feet, and a sharp, upward-angled cyan tail. Geometric white-and-black hexagonal eyes sit cleanly on the flat sides of its head.
+
 Crafted entirely from programming code by Silph Co. engineers at the Cinnabar Lab, Porygon was the first artificial Pokémon engineered to roam freely inside digital cyberspace. Its rigid, polygonal body needs no oxygen, allowing it to slip through encrypted networks and even enter outer space unscathed. In trainer lore, Porygon remains an unfairly exiled pioneer—whispered to have been blamed and quarantined from public broadcasts for electrical flashes caused by another Pokémon's thunderbolts.
 
 ## Family
@@ -43,3 +47,4 @@ Porygon has Trace (Uncommon, copying an opponent's Ability on entry) and Downloa
 - **Conversion** *(Unique)* — Exclusive to the Porygon line: changes the user's typing to match the type of the first move in its moveset.
 - **Conversion 2** *(Unique)* — Exclusive to the Porygon line: shifts the user's type to one that resists or is immune to the last attack used against it.
 - **Tri Attack** *(Rare)* — Fires an 80-power Normal beam with a 20% chance to burn, freeze, or paralyze.
+

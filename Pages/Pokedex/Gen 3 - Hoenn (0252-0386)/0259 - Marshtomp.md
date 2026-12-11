@@ -2,6 +2,10 @@
 
 ![Marshtomp](../../../Images/gen3/0259.jpg)
 
+## Description
+
+A stout, bipedal mud-dweller with bright blue skin, a pale cream belly, and a thick black vertical fin running along the top of its head. Jagged orange cheek gills project outward beneath wide, round eyes, while a matching black caudal fin flares behind its torso. Its thick limbs end in webbed, three-digited hands and sturdy flat feet.
+
 Coated in a slick, glistening film that shields its body from parching winds, Marshtomp thrives in churning tidal flats where dry-land creatures instantly bog down. It charges through knee-deep mud faster than a sprinter on solid pavement, using sturdy hind legs and clear vision to ambush prey beneath turbid waters. Marshland travelers joke about its famously blank, unblinking stare, yet seasoned guides rely on its freshly pressed footprints to locate firm crossings. Whenever drought threatens, it burrows deep underground to preserve its vital moisture.
 
 ## Family
@@ -44,3 +48,4 @@ Marshtomp keeps Torrent for emergency Water-type firepower and Damp (Uncommon) a
 
 - **Mud Shot** *(Uncommon)* — Hurls a glob of thick mud at the target, dealing Ground-type damage while guaranteeing a one-stage drop in the target's Speed.
 - **Muddy Water** *(Uncommon)* — Washes over opposing Pokémon with a torrent of silt-laden water that may reduce their accuracy.
+

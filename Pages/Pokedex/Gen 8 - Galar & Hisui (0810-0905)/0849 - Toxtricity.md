@@ -2,6 +2,10 @@
 
 ![Toxtricity](../../../Images/gen8/0849.jpg)
 
+## Description
+
+Toxtricity is a lean, bipedal lizard Pokémon with deep violet skin, spiky limbs, and a prominent, ribbed breastplate of six string-like protrusions across its chest. Its angular head features half-lidded eyes, flared cheek spikes, and a striking electric-bolt mohawk—bright yellow with an upright posture in its Amped Form, or cool cyan-blue with a slouched stance in its Low Key Form. Jagged, lightning-shaped markings run down its arms, tail, and thighs, giving it a punk-rock silhouette.
+
 Guzzling stagnant water to brew potent toxins, Toxtricity claws the protrusions along its chest to unleash fifteen-thousand-volt shockwaves that sound remarkably like a distorted electric guitar. Whether bristling in its fiery Amplified Form or brooding in its cool Low Key Form, it thrives on sheer volume and defiant attitude. Street legends around Spikemuth claim Galar's underground punk scene was born the night a stray Toxtricity hijacked a broken amplifier.
 
 ## Family
@@ -49,3 +53,4 @@ Toxtricity's signature standard Ability is Punk Rock (Unique), which boosts the 
 - **Overdrive** *(Unique)* — Toxtricity's signature 80-power Electric-type sound attack that strikes all adjacent foes and receives a massive boost from Punk Rock.
 - **Boomburst** *(Rare)* — A deafening 140-power Normal-type sound move hitting all adjacent Pokémon, amplified to staggering power by Punk Rock.
 - **Shift Gear** *(Rare)* — A Steel-type setup move (learned by Amped Form) that raises Attack by one stage and sharply boosts Speed by two stages.
+

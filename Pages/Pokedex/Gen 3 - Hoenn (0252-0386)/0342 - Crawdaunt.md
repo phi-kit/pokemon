@@ -2,6 +2,10 @@
 
 ![Crawdaunt](../../../Images/gen3/0342.jpg)
 
+## Description
+
+A broad, menacing crimson lobster armored in jagged dark-red plates with a prominent golden star crest jutting from its brow. Massive, notched red-and-blue pincers loom in front of its cream-striped torso, lined along the inside with sharp serrated edges. Fierce yellow eyes glare from a shadowed visor above four armored legs and a flared, triple-finned tail.
+
 Notoriously aggressive, Crawdaunt patrols murky ponds like a scarred ruffian, hurling any intruder out of its territory with crushing pincers and Adaptability-fueled fury. Yet whenever it sheds its crimson carapace, the newly exposed shell turns soft and vulnerable, forcing the tyrant to cower deep inside burrows until it hardens. Marshland lore delights in this seasonal humility, whispering that even the fiercest pond bully trembles beneath sunken logs after molting.
 
 ## Family
@@ -45,3 +49,4 @@ Crawdaunt has Hyper Cutter and Shell Armor (Uncommon) normally, while its Hidden
 - **Crabhammer** *(Rare)* — Hammers the target with a heavy claw for 100-power Water-type damage and a high critical-hit rate, devastating foes under Adaptability.
 - **Aqua Jet** *(Uncommon)* — A +1 priority Water-type strike that lets slow Crawdaunt pick off weakened faster foes.
 - **Knock Off** *(Uncommon)* — Slaps away the target's held item while dealing 50% bonus Dark-type damage—supercharged by Adaptability.
+

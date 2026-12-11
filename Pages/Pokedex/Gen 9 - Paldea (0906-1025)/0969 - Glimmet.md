@@ -2,6 +2,10 @@
 
 ![Glimmet](../../../Images/gen9/0969.jpg)
 
+## Description
+
+Glimmet is a small, floating crystalline Pokémon shaped like a downward-facing, hexagonal cyan-and-indigo mineral bloom with translucent, jagged petal-like shards. Emerging from beneath its faceted crystal cap is a dark, slender indigo core marked with two glowing, wide yellow eyes. Its symmetrical, gem-like silhouette sparkles with sharp, angular edges.
+
 Clinging to damp cavern ceilings deep beneath Paldea, Glimmet crystallizes toxic cave minerals into translucent petals that catch lantern light like stained glass. When threatened, it scatters shimmering poison pollen while firing focused beams from its central core. Spelunkers treat a cluster of Glimmet as a warning that deeper Tera-rich veins lie nearby, and explorers whisper that its eerie, mineral bloom echoes the crystalline heart of Area Zero itself.
 
 ## Family
@@ -45,3 +49,4 @@ Glimmet features the signature Ability Toxic Debris (Unique to its line), which 
 
 - **Venoshock** *(Uncommon)* — Drenches the target in a special liquid whose Poison-type base power doubles from 65 to 130 if the target is poisoned.
 - **Stealth Rock** *(Uncommon)* — Sets levitating pointed stones around the opposing team to damage switch-ins.
+

@@ -2,6 +2,10 @@
 
 ![Tauros](../../../Images/gen1/0128.jpg)
 
+## Description
+
+Tauros is a massive, heavily muscled tan bull quadruped with a thick, shaggy dark-brown mane blanketing its broad neck and shoulders. Three small, glossy silver metallic studs align vertically across its forehead between two sharply curved, upward-pointing gray horns. Slender, powerful legs ending in dark hooves support its charging frame, trailing three long, whip-like tails tipped with dark brown tufts.
+
 Driven by boundless stamina, wild Tauros thrashes itself across open plains with its three segmented tails before charging headlong at speeds rivaling a locomotive. Bulls within a herd constantly lock horns to prove dominance, proudly wearing battle scars as badges of status among their kind. Kanto ranchers tell tales of wandering herds whose thunderous stampedes reshape dry riverbeds overnight, and Safari Zone wardens still debate why every Tauros spotted in the wild appears fiercely male.
 
 ## Family
@@ -47,3 +51,4 @@ Tauros has Intimidate (Uncommon, lowering opposing Attack on entry) and Anger Po
 - **Raging Bull** *(Unique)* — Tauros's signature 90-power charging attack that shatters Reflect, Light Screen, and Aurora Veil and changes type for Paldean forms.
 - **Body Slam** *(Uncommon)* — An 85-power Normal slam that becomes a massive 110.5-power recoil-free Life Orb nuke under Sheer Force.
 - **Hyper Beam** *(Uncommon)* — Tauros's legendary Generation 1 finisher: a 150-power Normal beam that historically required no recharge if it scored a knockout.
+

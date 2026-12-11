@@ -2,6 +2,10 @@
 
 ![Poltchageist](../../../Images/gen9/1012.jpg)
 
+## Description
+
+Poltchageist is a tiny, floating ghostly Pokémon residing inside a small, cylindrical, dark-brown ceramic tea caddy painted with delicate gold-and-green floral patterns and topped with a wooden lid. Emerging from the cracked rim of the canister is a swirling, pale matcha-green mist shaped into a mischievous face with glowing, lidded yellow eyes and a curved green swirl atop its head. A delicate curl of powdery green vapor trails beneath the floating vessel.
+
 Convergently mimicking Sinistea while sharing no bloodline, Poltchageist inhabits an antique tea caddy and sprinkles powdery matcha spun from its own life force over food. Any victim tricked into sipping the fragrant dust quickly loses vitality as the spirit siphons energy to patch chipped porcelain and repair crumbling walls. Kitakami elders say it arose from a strict tea master's lingering regrets over sloppy etiquette. Today, careful hosts still inspect every ceramic jar before whisking ceremonial tea for unexpected guests.
 
 ## Family
@@ -48,3 +52,4 @@ Poltchageist features the signature Ability Hospitality (Unique to its line), wh
 
 - **Strength Sap** *(Rare)* — Heals Poltchageist by an amount equal to the target's Attack stat while lowering that Attack by one stage.
 - **Hex** *(Uncommon)* — Deals Ghost-type STAB damage that doubles to 130 power if the target has a status condition.
+

@@ -2,6 +2,10 @@
 
 ![Chansey](../../../Images/gen1/0113.jpg)
 
+## Description
+
+Chansey is a plump, egg-shaped pastel pink creature with short, stubby arms, oval dark-pink feet, and a stubby tail. Three soft, drooping ear-like pink tendrils tipped in darker pink flank each side of its smooth, rounded head, framing tiny cheerful black eyes and a gentle smile. Nestled snugly inside a dark-pink pouch on its lower belly is a large, smooth white egg.
+
 Celebrated as a bringer of luck and comfort, the gentle Chansey cradles a nutrient-rich egg in its belly pouch and gladly offers it to wounded travelers. Despite its round frame, it sprints swiftly away from greedy poachers who prize those restorative eggs, ensuring its gift reaches only kindhearted souls. Safari Zone veterans whisper that Chansey’s rare willingness to trust healers forged the timeless bond with Nurse Joy, turning wild altruism into a cornerstone of Pokémon Centers.
 
 ## Family
@@ -43,3 +47,4 @@ Chansey has Natural Cure (Uncommon, healing all status conditions upon switching
 - **Soft-Boiled** *(Unique)* — Chansey and Blissey's iconic signature recovery move, instantly restoring 50% of its enormous maximum HP.
 - **Healing Wish** *(Rare)* — Faints the user to fully restore the HP and cure the status of the next ally switched in.
 - **Seismic Toss** *(Uncommon)* — Inflicts fixed Fighting damage equal to Chansey's level, bypassing its tiny Attack stat.
+

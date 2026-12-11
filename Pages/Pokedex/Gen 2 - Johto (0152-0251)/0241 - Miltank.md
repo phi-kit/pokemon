@@ -2,6 +2,10 @@
 
 ![Miltank](../../../Images/gen2/0241.jpg)
 
+## Description
+
+Miltank is a plump, bipedal pink-and-cream cow with a large, round cream belly, black-tipped hooves, and a slender black-tipped tail ending in a small dark orb. Four pink udders sit prominently along its lower abdomen, while dark-black patches frame its floppy ears, neck, and hips. Two tiny pale-yellow horns sprout atop its broad, cheerful face.
+
 Producing over five gallons of rich, velvety milk each day, Miltank yields nourishment prized by healers for restoring exhausted travelers and injured Pokémon alike. Grazing on lush, sunlit meadows sweetens its yield, though a mother Miltank becomes a rolling juggernaut if anything threatens the calves in her herd. Ranchers swear that a chilled bottle tastes like liquid morning, and pastoral folklore claims clover grows thicker wherever a contented Miltank hums.
 
 ## Family
@@ -43,3 +47,4 @@ Miltank carries Thick Fat, halving Fire and Ice damage, and the Rare Ability Scr
 - **Milk Drink** *(Rare)* — Miltank's signature restorative move drinks its own nutritious milk to heal 50% of its max HP (and can also share HP with allies outside battle).
 - **Heal Bell** *(Uncommon)* — Rings a soothing chime to cure every status condition across the user's party.
 - **Rollout** *(Uncommon)* — Rolls into the target for up to five consecutive turns, doubling in power with each successive hit—made notorious by Whitney's Miltank.
+

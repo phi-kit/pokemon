@@ -2,6 +2,10 @@
 
 ![Carbink](../../../Images/gen6/0703.jpg)
 
+## Description
+
+Carbink is a small, floating crystalline Pokémon with a faceted, rocky gray upper head and a jagged, pale-blue diamond-studded lower body. A thick, fluffy white collar of cloud-like fur wraps around its midsection, separating its stone face from its gleaming azure crystal base. Two long, flat stone ears flank its sharp, glowing turquoise diamond-shaped eyes, with a single crimson-pink gem embedded in its forehead.
+
 Forged by crushing heat and tectonic pressure miles beneath the earth, Carbink spends eons slumbering motionless inside forgotten limestone caverns. When startled by miners or cave-ins, the crystalline gem embedded in its forehead flares with defensive beams while its stone collar sheds glittering dust. Deep-earth prospectors treat a waking Carbink as a sacred omen of untouched diamond veins, and gemologists still debate the ancient legend that one Carbink in ten thousand spontaneously mutates into a sovereign Diancie.
 
 ## Family
@@ -46,3 +50,4 @@ Carbink has Clear Body as its standard ability, preventing opponents from loweri
 - **Power Gem** *(Uncommon)* — Fires a ray of light sparkling like gemstones for reliable 80-base-power special Rock-type STAB damage.
 - **Moonblast** *(Uncommon)* — Draws upon lunar energy for 95-base-power Fairy-type damage with a 30% chance to lower the foe's Special Attack.
 - **Skill Swap** *(Uncommon)* — Uses psychic power to exchange abilities with the target, disrupting ability-reliant opponents or passing Clear Body to a teammate.
+

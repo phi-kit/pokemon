@@ -2,6 +2,10 @@
 
 ![Meowscarada](../../../Images/gen9/0908.jpg)
 
+## Description
+
+Meowscarada is a tall, lithe, bipedal feline Pokémon draped in a dark green, cape-like coat of fur that splits into long, pointed tails behind its pale green legs. Its pale green face is concealed by a dark green, leaf-shaped masquerade mask over sharp magenta eyes, accented by tall ears and a bright red flower-like ruff at its collar. Long, slender arms with dark green forearms and clawed hands frame a floating, pink-petaled flower bud suspended nearby.
+
 A master of theatrical misdirection, Meowscarada uses the mirror-like lining of its leafy cape to mask the vine suspending its pollen-packed flower bomb in midair. While dazzled onlookers track its nimble footwork, the hidden blossom slips behind its target and detonates in an unavoidable burst of Flower Trick. Stagehands across Paldea swear that envious Meowscarada secretly sabotage rival magicians' props, yet remain fiercely devoted to trainers who applaud their every encore.
 
 ## Family
@@ -45,3 +49,4 @@ Meowscarada has Overgrow as its standard Ability and the Hidden Ability Protean 
 
 - **Flower Trick** *(Unique)* — Meowscarada's signature Grass-type physical attack throws a rigged bouquet that never misses and always results in a critical hit.
 - **Night Slash** *(Uncommon)* — Slashes the target the instant an opportunity arises with a Dark-type strike that has an increased critical-hit ratio.
+

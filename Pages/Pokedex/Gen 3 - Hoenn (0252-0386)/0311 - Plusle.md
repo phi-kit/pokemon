@@ -2,6 +2,10 @@
 
 ![Plusle](../../../Images/gen3/0311.jpg)
 
+## Description
+
+A petite, cream-colored bipedal rodent with long, red-tipped rabbit ears, matching red paws, and a flat tail shaped like a red plus sign. Bright red circular cheek pouches marked with pale plus symbols accent its cheerful face and round black eyes. Its compact, upright body balances on two small cream feet.
+
 Overflowing with positive static, Plusle ignites crackling pom-poms from its paws to rally weary allies, weeping openly whenever a teammate falters. It recharges by scaling utility poles to sip stray voltage, giving off a cheerful hum that turns Double Battles into electric spectacles. Electrical crews around Mauville City blame unexplained brownouts on overly enthusiastic Plusle sneaking midnight boosts before big stadium matches.
 
 ## Family
@@ -44,3 +48,4 @@ Plusle's standard Ability is Plus (Uncommon), boosting its Special Attack by 50%
 - **Helping Hand** *(Uncommon)* — Cheers on an ally with +5 priority, increasing the power of that teammate's attack by 50% for the turn.
 - **Nasty Plot** *(Uncommon)* — Stimulates its brain with clever schemes to sharply raise its Special Attack by two stages.
 - **Baton Pass** *(Rare)* — Switches out while passing its accumulated Special Attack or Agility boosts to a teammate.
+

@@ -2,6 +2,10 @@
 
 ![Amoonguss](../../../Images/gen5/0591.jpg)
 
+## Description
+
+Amoonguss is a stout, wide-bodied mushroom Pokémon with a thick, gray-white stem base, small dark eyes, and a wide, red-and-white Poké Ball-patterned umbrella cap. Two thick, cylindrical arms rise from its sides, each capped with a smaller matching Poké Ball-patterned shield disk. A dark band and subtle spots mark its sturdy, flat-bottomed stalk.
+
 Towering silently over shadowy bogs, Amoonguss sways its twin Poké Ball-capped arms in a slow, hypnotic dance meant to entice unsuspecting prey within striking range. Though its oversized disguise rarely fools seasoned Trainers, startled woodland creatures still wander straight into its suffocating clouds of slumbering spores. Competitive lore celebrates this deceptive fungus as a master of redirection, drawing every reckless blow toward itself while allies strike unchecked. Old marsh tales warn hikers never to follow swaying red-and-white lights through fog.
 
 ## Family
@@ -45,3 +49,4 @@ Amoonguss pairs Effect Spore with its defining Uncommon Hidden Ability Regenerat
 - **Spore** *(Rare)* — The premier 100%-accurate sleep move in Pokémon, allowing Amoonguss to neutralize threats effortlessly.
 - **Rage Powder** *(Rare)* — Redirects opposing single-target moves toward Amoonguss in doubles, shielding fragile allies while they set up.
 - **Pollen Puff** *(Rare)* — A versatile 90-power Bug-type projectile that damages enemies when targeted at foes, or restores 50% max HP when fired at an ally.
+

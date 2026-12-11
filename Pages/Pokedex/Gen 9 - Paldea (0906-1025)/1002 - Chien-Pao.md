@@ -2,6 +2,10 @@
 
 ![Chien-Pao](../../../Images/gen9/1002.jpg)
 
+## Description
+
+Chien-Pao is a sleek, lithe, quadrupedal snow-leopard Pokémon sculpted from glistening white snow and jagged translucent ice, with a long, sinuous body and sharp, icy claws. Two colossal, broken, metallic-silver sword blades jut downward from its upper jaw like oversized saber-tooth fangs, framing fierce, glowing crimson-and-yellow eyes. A dark, shadowed collar and a long, undulating tail of packed snow accentuate its razor-sharp silhouette.
+
 Chien-Pao coalesced when the hatred of warriors slain by a broken royal sword possessed heavy snowdrifts atop Paldea's jagged peaks. Wrapping a saber-toothed form of frost around the fractured twin blades serving as its fangs, this predator bounds across avalanches it triggers at will. Its Sword of Ruin chills the resolve of opponents before it even strikes. Mountain travelers whisper that its glowing ice mirrors battlefields past, and that the missing hilt of its weapon still rests in an unmarked Paldean tomb.
 
 ## Family
@@ -46,3 +50,4 @@ Chien-Pao possesses the signature Ability Sword of Ruin (Unique), lowering the D
 - **Ruination** *(Rare)* — Exclusive to the Treasures of Ruin, this Dark-type move slices away exactly half of the target's remaining HP.
 - **Sacred Sword** *(Rare)* — Strikes with a 90-power Fighting-type blade that ignores any Defense or evasion boosts the target has accumulated.
 - **Icicle Crash** *(Uncommon)* — Drops heavy icicles for 85-power Ice-type STAB damage with a 30% flinch chance, amplified by Sword of Ruin.
+

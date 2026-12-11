@@ -2,6 +2,10 @@
 
 ![Larvitar](../../../Images/gen2/0246.jpg)
 
+## Description
+
+Larvitar is a small, stout, olive-green dinosaurian biped with a thick, stubby tail and a bright-red diamond-shaped patch across its belly. A tall, jagged horn juts upward from the crown of its head, and small dark triangular markings sit beneath its sharp red eyes. Several small, diamond-shaped holes dot its rocky green hide near its neck and tail.
+
 Hatched deep beneath the earth's crust, Larvitar begins life chewing steadily through bedrock and soil, unable to meet its parents' gaze until it has devoured a mountain's worth of earth. Once its subterranean feast is complete, the exhausted hatchling burrows upward into daylight and immediately enters a deep sleep to transform. Veteran miners who hear steady crunching behind cave walls often reroute their tunnels out of quiet respect for a youngster's first journey.
 
 ## Family
@@ -46,3 +50,4 @@ Larvitar has the Uncommon Ability Guts, boosting its Attack by 50% when afflicte
 
 - **Dragon Dance** *(Uncommon)* — A fierce dance that boosts Attack and Speed by one stage simultaneously.
 - **Outrage** *(Uncommon)* — Unleashes a 120-power Dragon-type rampage lasting two to three turns.
+

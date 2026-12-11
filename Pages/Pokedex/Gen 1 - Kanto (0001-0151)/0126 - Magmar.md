@@ -2,6 +2,10 @@
 
 ![Magmar](../../../Images/gen1/0126.jpg)
 
+## Description
+
+Magmar is a stout, fiery bipedal duck-like humanoid with vibrant crimson-red and bright yellow plumage, a pale yellow duck-like beak, and fierce, narrowed eyes. Two prominent, rounded flame-shaped crests bulge symmetrically from the top of its forehead, while a spiky golden-yellow collar of flame-like feathers rings its neck and shoulders. Thick black iron-like bands encircle its ankles, and a long, jagged tail tipped with a blazing flame trails behind it.
+
 Born in the fiery depths of active volcanoes, Magmar burns at temperatures exceeding 2,200 degrees Fahrenheit, cloaking itself in shimmering heat haze that renders its silhouette almost indistinguishable from living flame. When wounded, it submerges in pools of molten magma to mend its scorching hide, exhaling embers that ignite surrounding brush into sudden wildfires. Ancient volcanic folklore claims Magmar is the fiery counterpart to Electabuzz, locked in an elemental rivalry over tectonic rifts, and travelers swear its blazing crest flares brightest just before an eruption.
 
 ## Family
@@ -43,3 +47,4 @@ Magmar's standard Ability is Flame Body (Uncommon, 30% burn chance on contact an
 
 - **Follow Me** *(Rare)* — Redirects all opposing single-target moves to Magmar, making it a prized Eviolite support partner in Doubles.
 - **Lava Plume** *(Uncommon)* — Erupts scarlet flames hitting all adjacent Pokémon for 80 base Fire damage with a high 30% burn chance.
+

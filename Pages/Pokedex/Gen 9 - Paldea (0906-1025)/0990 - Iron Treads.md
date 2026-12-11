@@ -2,6 +2,10 @@
 
 ![Iron Treads](../../../Images/gen9/0990.jpg)
 
+## Description
+
+Iron Treads is a compact, quadrupedal robotic elephant Pokémon encased in glossy, metallic silver-gray armor with a dark, curved black rubber-like tread running continuously down its spine and trunk. Its flat, visor-like black faceplate displays glowing, pixelated red LED eyes above two sharp, angular metallic tusks. Sturdy, segmented gray legs and glowing neon-red accents along its flanks give it a sleek, futuristic armored profile.
+
 Curled into a sleek, metallic wheel with glowing digital eyes, Iron Treads carves scorched trenches straight through bedrock and desert dunes alike. The Violet Book records whispers that this relentless Future Paradox Pokémon is a weaponized rover dispatched by alien surveyors from distant stars. Others speculate that Area Zero's crystalline core forged its titanium treads from humanity's own anxieties over automated machines outliving flesh. Regardless of origin, when its crimson LED visor locks onto a target, nothing in the Asado Desert can slow its rolling fury.
 
 ## Family
@@ -46,3 +50,4 @@ Iron Treads possesses only Quark Drive (Rare, shared among Future Paradox Pokém
 - **Steel Roller** *(Rare)* — A massive 130-power physical Steel-type attack that can only be used while terrain is active, destroying the terrain upon impact.
 - **Rapid Spin** *(Uncommon)* — Removes entry hazards from its side of the field while dealing Normal-type damage and boosting Speed.
 - **Earthquake** *(Uncommon)* — Triggers a 100-power Ground-type quake hitting all adjacent Pokémon.
+

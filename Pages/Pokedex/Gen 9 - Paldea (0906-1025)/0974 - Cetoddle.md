@@ -2,6 +2,10 @@
 
 ![Cetoddle](../../../Images/gen9/0974.jpg)
 
+## Description
+
+Cetoddle is a stout, bipedal whale-like Pokémon with a chubby, pure-white body, pale pink belly markings, and stubby, flipper-like arms and legs. Its oversized, rounded head features a wide smiling mouth filled with blunt triangular teeth, small dark eyes, and five sharp, icy-pink horn-like ridges across its snout and brow. A flat, horizontal white tail fluke extends neatly behind its compact torso.
+
 Waddling in chubby herds across Glaseado Mountain's snowfields, Cetoddle stays warm beneath thick blubber and five stubby, sturdy legs built for gripping slick ice. When startled, it opens its cavernous pink mouth wide or blasts freezing mist to deter hungry mountain predators. Mountaineers love spotting them tumbling harmlessly down powder drifts like living snowballs, and local lore claims Cetoddle's ancestors once swam far offshore before adapting to alpine blizzards.
 
 ## Family
@@ -43,3 +47,4 @@ Cetoddle has Thick Fat (Uncommon), halving Fire- and Ice-type damage, and Snow C
 
 - **Ice Spinner** *(Uncommon)* — Covers its feet in thin ice and spins into the target for 80-power Ice-type damage while destroying active terrain.
 - **Belly Drum** *(Rare)* — Sacrifices half of its max HP to maximize its Attack stat to +6 stages in a single turn.
+

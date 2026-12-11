@@ -2,6 +2,10 @@
 
 ![Vikavolt](../../../Images/gen7/0738.jpg)
 
+## Description
+
+Vikavolt is a sleek, angular stag-beetle Pokémon with a streamlined navy-blue exoskeleton highlighted by bright yellow accents and sharp geometric ridges. Two massive, glowing yellow-edged pincer mandibles project forward from its head like twin prongs, framing fierce glowing-blue eyes and small dark antennae. Four translucent, jagged yellow wings extend from its back over a tapered, jet-like abdomen.
+
 Weaving through dense canopies at dazzling angles, Vikavolt channels electricity generated in its abdomen through twin jaw-railguns to unleash searing energy beams. During prolonged dogfights, it clutches a Charjabug in its legs as an external fuel cell, releasing its passenger only when sharp evasive rolls demand full agility. Fandom lore celebrates it as an insectoid starfighter dropping spent booster pods mid-sortie. Alolan legends add that magnetic currents in Vast Poni Canyon mysteriously hasten its dramatic metamorphosis.
 
 ## Family
@@ -43,3 +47,4 @@ Vikavolt trades Battery for the Uncommon Ability Levitate, granting it complete 
 
 - **Zap Cannon** *(Rare)* — A high-power, low-accuracy Electric-type special blast that guarantees paralysis whenever it connects.
 - **Bug Buzz** *(Uncommon)* — A sound-based Bug-type special attack that bypasses Substitute and has a 10% chance to lower the target's Special Defense.
+

@@ -2,6 +2,10 @@
 
 ![Grafaiai](../../../Images/gen9/0945.jpg)
 
+## Description
+
+Grafaiai is a slender, hunched, lemur-like Pokémon with dark gray fur, a pale off-white chest, and a hood-like flap of gray skin draped over its head. Its wide, staring eyes feature bright yellow-green irises with ringed pupils, set above a pointed snout and tiny sharp teeth. Long, gangly limbs end in disproportionately elongated, brightly colored middle fingers painted in neon green, pink, and yellow, paired with a long, banded tail.
+
 Guided by a diet of wild berries that shifts the hue of its venomous saliva, Grafaiai coats its nimble fingers to paint vivid, swirling patterns across forest trunks. Each individual repeats its own signature motif throughout its entire life, releasing a sweet, alluring fragrance that lures unsuspecting bug prey right before immobilizing them. Art historians and Pokémon fans alike marvel at its cryptic woodland galleries, debating whether the murals warn off rivals or map hidden berry groves. Up close, its glowing eyes and Poison Touch make every brushstroke perilous.
 
 ## Family
@@ -45,3 +49,4 @@ Grafaiai has Unburden (Uncommon) and Poison Touch (Uncommon), which gives contac
 - **Doodle** *(Unique)* — Grafaiai's signature status move captures the essence of a target's Ability and overwrites both Grafaiai's and its ally's Abilities with it.
 - **Parting Shot** *(Rare)* — Debuffs the target's offensive stats and switches out immediately, gaining +1 priority with Prankster.
 - **Gunk Shot** *(Uncommon)* — Hurls filthy garbage for 120-power Poison-type physical damage with a 30% chance to poison.
+

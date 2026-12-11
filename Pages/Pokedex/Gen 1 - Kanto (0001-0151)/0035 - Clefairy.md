@@ -2,6 +2,10 @@
 
 ![Clefairy](../../../Images/gen1/0035.jpg)
 
+## Description
+
+Clefairy is a small, plump, star-shaped pink creature with stubby arms, short feet, and a soft, rounded silhouette. It has pointed pink ears tipped in dark brown, small oval black eyes, rosy cheek ovals, and a prominent curled tuft of hair resting on its forehead. A pair of tiny, scalloped pink wings sprout from its back above a thick, tightly spiraled pink tail.
+
 Shy by day inside the echoing caverns of Mount Moon, Clefairy emerges on nights of the full moon to link hands and dance in luminous rings. Absorbing lunar light through the wings on its back lets it float effortlessly above mossy clearings as spectators watch in hushed awe. Astral theorists have long whispered that Clefairy arrived aboard an ancient meteoroid, pointing to its starlike silhouette and uncanny reverence for Moon Stones.
 
 ## Family
@@ -45,3 +49,4 @@ Clefairy has Cute Charm (Uncommon, 30% chance to infatuate opposite-gender attac
 - **Metronome** *(Rare)* — Clefairy's iconic move that waggles a finger to randomly execute almost any move in the game.
 - **Follow Me** *(Rare)* — Draws all single-target opposing attacks toward itself for the turn, protecting allies alongside Friend Guard.
 - **Moonblast** *(Uncommon)* — Channels lunar power for 95 base special Fairy damage with a 30% chance to lower the target's Special Attack.
+

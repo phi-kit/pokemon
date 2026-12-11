@@ -2,6 +2,10 @@
 
 ![Nuzleaf](../../../Images/gen3/0274.jpg)
 
+## Description
+
+A lean, woodland biped with warm brown skin, a broad beige torso band, and a dark brown cap topped by a single upright green leaf. A long, pointed nose projects from its cream-masked face between sharp, narrow eyes. Simple mitten-like hands and two-toed feet give it a wiry, nimble posture.
+
 Slipping silently among shadowy old-growth trunks, Nuzleaf plucks broad blades of grass to blow unsettling, high-pitched melodies that echo through twilight forests. Folklore links its eerie pipings to mischievous woodland spirits that lure distracted hikers off beaten trails before vanishing upward into the branches. Despite its agile leaps and sly demeanor, grabbing its long, prominent nose instantly saps its bravado and drains its strength. Woodcutters leave brightly colored ribbons on trail markers whenever restless reed-whistles drift through the mist.
 
 ## Family
@@ -45,3 +49,4 @@ Nuzleaf carries Chlorophyll (Uncommon) for sun-boosted Speed or Early Bird (Unco
 
 - **Extrasensory** *(Uncommon)* — Attacks the foe with a strange, unseen Psychic-type force that has a 10% chance to cause flinching.
 - **Razor Wind** *(Uncommon)* — Whips up a whirlwind on the first turn and unleashes blades of wind with an elevated critical-hit rate on the second.
+

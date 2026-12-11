@@ -2,6 +2,10 @@
 
 ![Passimian](../../../Images/gen7/0766.jpg)
 
+## Description
+
+Passimian is a lean, athletic lemur-like Pokémon with sleek white fur covering its torso and limbs, bold black markings across its shoulders and legs, and a long, bushy black-and-white striped tail. A dark-green half-shell of a hard fruit sits atop its head like a helmet, while leafy green cuffs wrap around its wrists and waist. Sharp golden eyes set in a black facial mask and a round, melon-like green berry cradled in its hands complete its sporty build.
+
 Passimian travels in tightly drilled troops of twenty or thirty, tossing hardened berries in crisp formations under the strict command of a scarred leader marked by distinct shoulder berries. Rather than trusting just any trainer, it tests prospective partners by hurling fruit at tricky angles to judge both posture and spirit. Island athletes revere these synchronized packs as the original inventors of team ball sports, claiming a Passimian troop's passing drill never drops a single berry in heavy rain.
 
 ## Family
@@ -43,3 +47,4 @@ Passimian has the Unique Ability Receiver and the Uncommon Hidden Ability Defian
 
 - **Close Combat** *(Uncommon)* — A high-power Fighting-type physical barrage that lowers Passimian's Defense and Special Defense by one stage after striking.
 - **Fling** *(Uncommon)* — A Dark-type physical move that hurls Passimian's held item at the target, reflecting its berry-tossing teamwork.
+

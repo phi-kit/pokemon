@@ -2,6 +2,10 @@
 
 ![Bergmite](../../../Images/gen6/0712.jpg)
 
+## Description
+
+Bergmite is a compact, quadrupedal ice Pokémon completely encased in a jagged, faceted chunk of translucent pale-blue glacial ice shaped like a spiked crystal shell. Two fierce, glowing yellow eyes peer out from a dark recess beneath the pointed icicle horn on its brow. Four sturdy, frosty blue legs support its low, angular crystalline body.
+
 Clad in jagged glacial armor, Bergmite exhales air chilled to minus 150 degrees Fahrenheit, flash-freezing ambient mist to patch any cracks chipped from its shell during skirmishes. Young herds travel wedged along the flat backs of elder Avalugg, sliding across frozen straits in silent formation like drifting ice floes. Polar explorers warn that what looks like a harmless field of frost-covered boulders may suddenly sprout glowing yellow eyes and stampede in unison beneath a blizzard.
 
 ## Family
@@ -44,3 +48,4 @@ Bergmite has Own Tempo (preventing confusion) and Ice Body (restoring 1/16 max H
 - **Avalanche** *(Uncommon)* — A -4 priority physical Ice-type move whose 60 base power doubles to 120 if Bergmite took damage from the target earlier in the turn.
 - **Rapid Spin** *(Uncommon)* — Spins rapidly to clear entry hazards and binding effects from the user's side of the field while dealing light Normal-type damage.
 - **Recover** *(Uncommon)* — Restores its icy body to heal up to 50% of its maximum HP.
+

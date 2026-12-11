@@ -2,6 +2,10 @@
 
 ![Bounsweet](../../../Images/gen7/0761.jpg)
 
+## Description
+
+Bounsweet is a tiny, spherical fruit Pokémon with a smooth, magenta-pink lower body and a creamy-white upper dome topped by a bright yellow-green four-pointed leafy calyx and a curled stem. Two small, cheerful yellow eyes sit close together on its white upper face above a tiny smile. Two stubby, rounded pink nubs at its base serve as its tiny feet.
+
 Resembling a plump mangosteen, Bounsweet radiates a delicious tropical aroma that constantly tempts hungry Toucannon and other bird Pokémon, forcing it to flee by bouncing clumsily on tiny legs. Its frantic hopping looks so cheerful that onlookers rarely realize the poor Pokémon is running for its life. Local folklore claims that tasting a drop of Bounsweet's sugary sweat brings good fortune, though island elders swiftly scold anyone caught chasing the terrified fruit across sunlit clearings.
 
 ## Family
@@ -43,3 +47,4 @@ Bounsweet has Leaf Guard, Oblivious, and the Uncommon Hidden Ability Sweet Veil.
 
 - **Aromatic Mist** *(Rare)* — A Fairy-type support move that raises an ally's Special Defense by one stage.
 - **Teeter Dance** *(Rare)* — A Normal-type dance move that confuses all other Pokémon on the battlefield.
+

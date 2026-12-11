@@ -2,6 +2,10 @@
 
 ![Chewtle](../../../Images/gen8/0833.jpg)
 
+## Description
+
+Chewtle is a small, squat snapping-turtle Pokémon with a disproportionately large, blocky pale-blue head and a stout, dark-green-shelled body. A single pointed yellow horn protrudes from its forehead above intense yellow-ringed eyes, while one sharp, buck-toothed fang juts upward from its heavy lower jaw. Short, stubby blue legs and a tiny pointed tail complete its low, chunky silhouette.
+
 Driven by the constant itch of growing incisors, Chewtle compulsively latches onto sticks, stones, and passing boots with its oversized front teeth. When it isn't clamping down on riverbanks, it butts targets with its rocky horn in clumsy mock battles. Local anglers joke that every scarred wooden oar in Galar bears at least one stubborn Chewtle bite mark—proof of a teething terror that refuses to let go.
 
 ## Family
@@ -43,3 +47,4 @@ Chewtle has Strong Jaw (Uncommon), increasing the power of biting moves by 50%, 
 
 - **Jaw Lock** *(Rare)* — An 80-power Dark-type biting attack boosted by Strong Jaw that traps both Chewtle and the target in battle.
 - **Liquidation** *(Uncommon)* — A physical Water-type strike with a 20% chance to lower the target's Defense.
+

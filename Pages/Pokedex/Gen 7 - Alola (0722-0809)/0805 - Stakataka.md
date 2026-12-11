@@ -2,6 +2,10 @@
 
 ![Stakataka](../../../Images/gen7/0805.jpg)
 
+## Description
+
+Stakataka is a towering, fortress-like rectangular Pokémon constructed from hundreds of stacked, interlocking dark-gray stone bricks that form a hollow, four-legged monolithic tower. Four thick, square pillar-like legs support its massive, crenelated cuboid body, while dozens of luminous cyan eyes glow eerily from the dark mortar gaps between the individual stone blocks. Its flat, jagged top rim and rigid, architectural silhouette resemble a walking medieval battlement.
+
 Though mistaken for a haunted stone fortress, this Ultra Beast is actually a hive colony composed of roughly one hundred fifty individual brick-like organisms stacked in precarious harmony. When threatened or agitated, the glowing blue eyes on each block flare crimson as the entire tower shifts its interlocking plates to crush intruders. Old Alolan tales compare it to living temple masonry brought to life by stray Ultra Wormhole energy, moving with eerie architectural patience.
 
 ## Family
@@ -46,3 +50,4 @@ Stakataka has the Rare Ultra Beast Ability Beast Boost. With careful stat tuning
 
 - **Gyro Ball** *(Uncommon)* — A Steel-type physical attack that deals maximum damage thanks to Stakataka's extraordinarily low Speed.
 - **Trick Room** *(Uncommon)* — A Psychic-type field move that turns Stakataka's sluggish Speed into an overwhelming first-strike advantage.
+

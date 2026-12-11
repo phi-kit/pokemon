@@ -2,6 +2,10 @@
 
 ![Tapu Lele](../../../Images/gen7/0786.jpg)
 
+## Description
+
+Tapu Lele is a small, buoyant, black-bodied guardian Pokémon wearing a smooth, pink-and-white scalloped shell shaped like a delicate butterfly cocoon that wraps around its torso and flares into a wide, petal-like skirt. A stylized, crown-like pink crest with bright cyan and dark-pink geometric motifs tops its head, framing large, luminous blue eyes and flowing, ribbon-like pink cheek curls. Slender black arms with tiny hands and a graceful, floating posture define its airy silhouette.
+
 Dancing above Akala Island's lush valleys, Tapu Lele scatters radiant Psychic Surge scales that instantly mend wounds and invigorate weary travelers. Yet this butterfly-shelled guardian is guilelessly cruel, delighting in battles while remaining indifferent that absorbing too much of its healing dust overwhelms and shatters mortal bodies. Akalan folklore warns wanderers never to follow shimmering trails through midnight jungles, reminding islanders that paradise's most dazzling miracles often conceal indifferent peril.
 
 ## Family
@@ -45,3 +49,4 @@ Tapu Lele features the Rare Ability Psychic Surge and the Hidden Ability Telepat
 
 - **Nature's Madness** *(Rare)* — A signature Fairy-type special move of the four Tapu guardians that reliably halves the target's current HP.
 - **Psyshock** *(Uncommon)* — A Psychic-type special attack boosted by Psychic Terrain that calculates damage against the target's physical Defense.
+

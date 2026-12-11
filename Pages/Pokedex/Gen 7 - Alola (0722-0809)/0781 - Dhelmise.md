@@ -2,6 +2,10 @@
 
 ![Dhelmise](../../../Images/gen7/0781.jpg)
 
+## Description
+
+Dhelmise is a large, weathered marine Pokémon composed of a rusted, dark-bronze ship's anchor and a cracked wooden ship's steering wheel bound together by thick, tangled strands of dark-green and teal seaweed. A single glowing yellow compass-like eye with a dark crosshair pupil stares out from the center of the wheel's hub, while a corroded metal chain links the wheel to the massive, notched anchor fluke. Trailing green kelp fronds hang loosely from its iron-and-wood silhouette.
+
 Contrary to appearances, Dhelmise's true body is not the rusted ship's anchor or broken helm, but the spectral green seaweed clinging to them. Animated by lingering soul energy, this seaweed swings its salvaged iron with devastating Steelworker force, ensnaring even massive Wailord to drain their vitality. Old sailors whisper that Dhelmise sprouts from the drowned resentment of wrecked armadas, turning sunken galleons into creeping reef predators whenever a compass needle spins without wind.
 
 ## Family
@@ -44,3 +48,4 @@ Dhelmise possesses the Unique Ability Steelworker, exclusive to itself. Steelwor
 
 - **Anchor Shot** *(Unique)* — Dhelmise's signature Steel-type physical attack—boosted by Steelworker—that entangles the target with its chain to prevent it from switching out.
 - **Power Whip** *(Uncommon)* — A high-power Grass-type physical lash that deals heavy damage using Dhelmise's kelp vines.
+

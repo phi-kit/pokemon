@@ -2,6 +2,10 @@
 
 ![Lokix](../../../Images/gen9/0920.jpg)
 
+## Description
+
+Lokix is a lean, bipedal locust Pokémon clad in glossy black-and-gray segmented armor with bold, angular ridges resembling a visor and chest plate. Its large, fiery red compound eyes sit beneath sweeping, blade-like black antennae, while jagged mandibles frame its lower face. A folded third pair of heavily serrated, gray-and-black hind legs rests tucked vertically against its back like twin scythes.
+
 Normally stalking rocky scrublands upright on two legs, Lokix unfolds its folded third pair of limbs to enter relentless Showdown Mode. Once anchored in that high-power stance, this Bug/Dark fighter unleashes blistering Axe Kicks capable of overwhelming larger foes, though the surge rapidly drains its stamina. Young trainers across Paldea revere it like a masked tokusatsu hero, trading painted wooden figurines modeled after Lokix's dramatic, scarved silhouette.
 
 ## Family
@@ -45,3 +49,4 @@ Lokix has Swarm as its standard Ability and Tinted Lens (Rare) as its Hidden Abi
 - **Axe Kick** *(Unique)* — Lokix's signature high-powered Fighting-type kick has a 30% chance to confuse the target, though missing deals half of Lokix's max HP in crash damage.
 - **First Impression** *(Rare)* — Delivers a blistering +2 priority Bug-type blow on the first turn Lokix enters the field, devastating faster threats.
 - **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority Dark-type damage if the target has selected an attacking move for that turn.
+

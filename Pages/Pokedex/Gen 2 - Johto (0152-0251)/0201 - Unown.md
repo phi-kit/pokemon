@@ -2,6 +2,10 @@
 
 ![Unown](../../../Images/gen2/0201.jpg)
 
+## Description
+
+Unown is a flat, wafer-thin, jet-black glyph-like creature shaped like a stylized alphabetic letter or punctuation mark. A single large, circular white eye with a dark pupil is embedded directly in the center of its slender, angular silhouette. Its stark two-dimensional form has no limbs, mouth, or additional appendages.
+
 Resembling ancient hieroglyphs pressed flat against cavern walls, Unown drift silently through forgotten sanctuaries like the Ruins of Alph. Though solitary specimens possess almost negligible psychic strength, gathering in swarms allows them to warp space, bend dreams, and resonate through cryptic radio waves. Scholars and folklore alike whisper that these twenty-eight living glyphs are not mere Pokémon at all, but fragments of Arceus's original creation script. Wherever Unown cluster in silent formation, reality itself seems to await a newly spelled command.
 
 ## Family
@@ -46,3 +50,4 @@ Unown has only one Ability, the Uncommon Levitate, which keeps it floating above
 ### Signature, Rare & Uncommon Attacks
 
 - **Hidden Power** *(Rare)* — The only move Unown can ever learn, unleashing a special attack whose elemental type varies dynamically based on the user's Individual Values (and always hits super effectively in Legends: Arceus).
+

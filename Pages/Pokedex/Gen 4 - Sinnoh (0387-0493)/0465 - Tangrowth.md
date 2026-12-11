@@ -2,6 +2,10 @@
 
 ![Tangrowth](../../../Images/gen4/0465.jpg)
 
+## Description
+
+Tangrowth is a massive, hulking bipedal Pokémon composed of a dense, tangled mass of thick, dark-blue vines completely shrouding its rotund body. Two large white eyes with dark pupils peer out from the pitch-black shadow within the center of its vine-covered face, while long, thick vine arms extend outward with vivid magenta-red tips. Stubby, red-tipped feet peek out beneath the cascading tangle of foliage, anchoring its broad, looming silhouette.
+
 Swathed in an overgrown mantle of resilient green vines, Tangrowth stretches its fibrous arms with startling reach to snare passing prey or swing across dense forest canopies. During warm, rainy summers its foliage thickens so rapidly that even its peering eyes vanish, leaving it indistinguishable from an ancient, moss-covered thicket. If a predator snaps off a vine, Tangrowth feels no pain and regrows it seamlessly—inspiring woodsmen's lore that the oldest forests walk slowly under cover of fog.
 
 ## Family
@@ -44,3 +48,4 @@ Tangrowth has Chlorophyll, an Uncommon trait doubling Speed in harsh sunlight, a
 - **Power Whip** *(Uncommon)* — Lashes out with dense vines for 120 physical Grass-type power.
 - **Ancient Power** *(Uncommon)* — Attacks with prehistoric Rock-type energy carrying a 10% chance to raise all five stats—and required for Tangela to evolve.
 - **Giga Drain** *(Uncommon)* — Siphons vitality for 75 special Grass-type damage, healing half the damage dealt to pair with Regenerator's longevity.
+

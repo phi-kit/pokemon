@@ -2,6 +2,10 @@
 
 ![Cutiefly](../../../Images/gen7/0742.jpg)
 
+## Description
+
+Cutiefly is a tiny, fuzzy, bee-fly Pokémon with a plump, spherical pale-yellow body covered in soft down and a small brown-tipped proboscis extending like a needle from its face. Two oversized, teardrop-shaped translucent white wings sprout from its back, larger than its entire torso, alongside a pair of curled, pale-yellow ear-like tufts on its head. Large, shiny dark eyes and four delicate, hair-thin brown legs finish its diminutive form.
+
 Weighing barely half a pound, Cutiefly flits across Alolan meadows using keen aura-sensing antennae to locate flowers bursting with nectar and living beings radiating bright emotions. Joyful crowds unwittingly draw shimmering swarms that dance harmlessly above their heads like golden pollen motes. Because gloomy or hostile auras repel them instantly, island florists treat Cutiefly as delicate, winged mood rings. Rural folklore even claims a Cutiefly alighting on a traveler's sleeve foretells an unexpected romance or reunion.
 
 ## Family
@@ -45,3 +49,4 @@ Cutiefly has Honey Gather, Shield Dust, and the Uncommon Hidden Ability Sweet Ve
 
 - **Pollen Puff** *(Rare)* — A versatile Bug-type special move that damages enemies or heals an ally for half of its maximum HP when targeted at a teammate.
 - **Aromatherapy** *(Uncommon)* — A soothing Grass-type status move that cures all status conditions across the user's entire party.
+

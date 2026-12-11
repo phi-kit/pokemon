@@ -2,6 +2,10 @@
 
 ![Caterpie](../../../Images/gen1/0010.jpg)
 
+## Description
+
+Caterpie is a small, segmented green caterpillar with a smooth yellow underside, a row of bright yellow oval spots running down its flanks, and four stubby yellow suction-cup feet. Its oversized rounded head features wide black eyes ringed in white and a bright red Y-shaped antenna rising prominently from its forehead. Its body tapers smoothly to a small, upward-tilted yellow tail tip.
+
 Voracious and remarkably fast-growing, Caterpie devours its own body weight in leaves daily using sharp mandibles before shedding its bright green skin to prepare for metamorphosis. When cornered by hungry Pidgey, it rears up and releases an acrid, eye-watering stench from the forked red antenna on its crown. Young Bug Catchers affectionately call it the apprentice's first teacher, while old naturalists joke that every Viridian oak owes its tidy canopy pruning to generations of tireless, leaf-chomping Caterpie.
 
 ## Family
@@ -43,3 +47,4 @@ Caterpie's standard Ability is Shield Dust, an Uncommon defensive trait that com
 
 - **Electroweb** *(Uncommon)* — Captures opposing Pokémon in an electrified silk net that deals 55 base Electric damage and lowers their Speed by one stage.
 - **Bug Bite** *(Uncommon)* — Bites the target for 60 base Bug damage and immediately consumes any Berry the target is holding to gain its effect.
+

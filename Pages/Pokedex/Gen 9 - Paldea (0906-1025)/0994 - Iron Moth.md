@@ -2,6 +2,10 @@
 
 ![Iron Moth](../../../Images/gen9/0994.jpg)
 
+## Description
+
+Iron Moth is a sleek, levitating, mechanical moth Pokémon with a glossy, pale cream-and-crimson metallic abdomen and a dark-gray head bearing bright cyan digital eyes beneath twin metallic antennae. Six detached, diamond-shaped orange-and-black solar-panel wings hover symmetrically around its body without physical joints. Glowing neon-orange geometric patterns pulse across its floating wing plates, creating a sharp, futuristic silhouette.
+
 Orbited by six floating solar-panel wings, Iron Moth hovers silently above Area Zero, harvesting radiant energy to fuel scorching, toxic bursts. Unlike benevolent Volcarona—once revered as a savior sun—this cold Future Paradox Pokémon remains utterly aloof and refuses to bond with humans. Paranormal journals in the Violet Book insist it is an unblinking reconnaissance UFO sent by unseen watchers to catalog our civilization. As its venomous heat ripples across the crater sky, observers feel less like trainers and more like specimens under glass.
 
 ## Family
@@ -46,3 +50,4 @@ Iron Moth carries Quark Drive (Rare, shared among Future Paradox Pokémon) as it
 - **Fiery Dance** *(Rare)* — Cloaks itself in flame for an 80-power Fire-type STAB attack with a 50% chance to raise its own Special Attack by one stage.
 - **Acid Spray** *(Uncommon)* — Spits Poison-type fluid that harshly lowers the target's Special Defense by two stages, breaking through bulky walls.
 - **Sludge Wave** *(Uncommon)* — Strikes all adjacent Pokémon with a 95-power wave of toxic sludge with a 10% chance to poison.
+

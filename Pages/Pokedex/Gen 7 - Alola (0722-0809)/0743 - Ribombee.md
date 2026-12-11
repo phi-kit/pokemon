@@ -2,6 +2,10 @@
 
 ![Ribombee](../../../Images/gen7/0743.jpg)
 
+## Description
+
+Ribombee is a tiny, slender insect Pokémon with a smooth yellow body, big glossy dark eyes, and a long, tufted brown scarf-like band of fuzz draped loosely around its neck and trailing behind it. Two large, scalloped, semi-transparent white wings flutter from its back, balanced by long, drooping pale-yellow antenna-like tufts on its head. Four slender dark-brown limbs end in small, rounded tips.
+
 Kneading sweet nectar and golden pollen into compact Pollen Puffs, Ribombee carries healing spheres to revive weakened allies alongside volatile capsules that burst violently on foes. Because damp squalls mat its velvety fuzz and ground its flight, it reads subtle humidity shifts hours before rain arrives. Alolan apothecary folklore reveres it as a miniature meadow alchemist whose prized confections fetch steep market prices. Still, seasoned rangers joke that confusing a soothing puff for an explosive one ruins dinner fast.
 
 ## Family
@@ -45,3 +49,4 @@ Ribombee retains Honey Gather, Shield Dust, and the Uncommon Hidden Ability Swee
 
 - **Pollen Puff** *(Rare)* — Ribombee's signature-style Bug-type special move that either explodes on foes for high damage or restores 50% of an ally's maximum HP.
 - **Quiver Dance** *(Rare)* — A premier Bug-type setup move that simultaneously raises Special Attack, Special Defense, and Speed by one stage.
+

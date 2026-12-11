@@ -2,6 +2,10 @@
 
 ![Gossifleur](../../../Images/gen8/0829.jpg)
 
+## Description
+
+Gossifleur is a petite, delicate plant Pokémon with a bright yellow flower-like head crowned by five broad red-orange petals and a lush green leafy collar around its neck. Its face bears simple, dark oval eyes, rosy cheek dots, and a tiny cheerful mouth, while a slender green stem-like body ends in a small, tapered green base with two tiny leaf arms. Its overall silhouette resembles a freshly bloomed wildflower.
+
 Anchoring its single delicate foot into sunny soil, Gossifleur drinks up light and moisture while swaying joyfully to gentle breezes. When winds grow brisk, it spins aloft like a bright blossom, scattering restorative pollen long steeped into soothing herbal teas for sick children. Country apothecaries say a field filled with singing Gossifleur is an unmistakable omen of a healthy harvest and a mild, prosperous spring.
 
 ## Family
@@ -43,3 +47,4 @@ Gossifleur's primary Ability is Cotton Down (Rare, exclusive to its evolutionary
 
 - **Leaf Tornado** *(Rare)* — Envelops the target in a vortex of sharp leaves with a 30% chance to lower its accuracy.
 - **Aromatherapy** *(Rare)* — Releases a soothing Grass-type scent that cures major status conditions for the entire party.
+

@@ -2,6 +2,10 @@
 
 ![Fidough](../../../Images/gen9/0926.jpg)
 
+## Description
+
+Fidough is a small, quadrupedal puppy Pokémon with a smooth, pale beige body resembling raw yeast dough. Two plump, spiraled beige bread-roll buns sit on either side of its head in place of ears, framing its glossy black eyes and tiny brown nose. It has a chubby torso, four short legs, and a small, curled dough-like tail.
+
 With smooth, springy skin that yields like freshly kneaded dough, Fidough inhabits bustling Paldean towns where its yeast-laden breath quietly ferments everything nearby. Bakers have treasured this Puppy Pokémon for generations, insisting that loaves proofed beside a dozing Fidough rise with unmatched lightness. When startled, it puffs itself up to look imposing, though trainers joke it is simply trying not to get baked. Old culinary folklore even claims every great pastry kitchen owes its starter culture to a stray Fidough's nap.
 
 ## Family
@@ -44,3 +48,4 @@ Fidough has Own Tempo (Uncommon), granting immunity to confusion and Intimidate.
 
 - **Baby-Doll Eyes** *(Uncommon)* — Stares at the target with adorable eyes at +1 priority to lower its Attack by one stage.
 - **Play Rough** *(Uncommon)* — Plays rough with the target for heavy Fairy-type physical damage with a 10% chance to lower its Attack.
+

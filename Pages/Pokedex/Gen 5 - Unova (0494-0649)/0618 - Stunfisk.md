@@ -2,6 +2,10 @@
 
 ![Stunfisk](../../../Images/gen5/0618.jpg)
 
+## Description
+
+Stunfisk is a completely flat, flounder-like Pokémon with a rough, muddy-brown upper body patterned with a bold yellow exclamation-mark-like motif on its tail fin and a yellow V-shape on its back. Both of its staring white eyes sit side by side on top of its flattened face next to a wide, upturned pink-lipped mouth. Jagged, fin-like yellow edges border its pancake-thin brown silhouette.
+
 Burying its flat, mud-brown body in tidal flats and stagnant marshes, Stunfisk lies motionless until prey steps overhead, then unleashes a paralyzing shock strong enough to fell a sumo wrestler. Its leathery hide easily endures the weight of heavy beasts, cracking into a smug grin whenever its ambush lands. Wetland guides call stepping on a muddy pancake an inevitable rite of passage across Icirrus bogs. Evolutionary theorists suspect its ancestors once swam upright before flattening to hide beneath ancient seafloors.
 
 ## Family
@@ -49,3 +53,4 @@ Stunfisk has Static (30% paralysis on contact) and Limber (paralysis immunity), 
 - **Discharge** *(Uncommon)* — Emits an electric flare hitting every other Pokémon on the field with a 30% chance to paralyze.
 - **Fissure** *(Rare)* — Opens a chasm beneath the target for an instant one-hit knockout Ground-type attack.
 - **Pain Split** *(Uncommon)* — Adds Stunfisk's and the opponent's remaining HP together and divides them equally, providing tricky recovery.
+

@@ -2,6 +2,10 @@
 
 ![Flabébé](../../../Images/gen6/0669.jpg)
 
+## Description
+
+Flabébé is a minuscule, fairy-like Pokémon with a smooth white upper body, tiny pointed ears, and a green lower torso shaped like a small leaf bud. Two golden bead-like accents adorn its rounded head beside its cheerful dark eyes, while a slender green stem-like tail curls behind it. It perches atop a vibrant, five-petaled blossom that comes in red, yellow, orange, blue, or white hues.
+
 Tiny Flabébé binds itself to a single chosen blossom shortly after birth, riding springtime breezes while drawing out the flower's hidden power. Through Symbiosis and Flower Veil, it fiercely safeguards both its petal sanctuary and nearby Grass-type companions. Kalosian gardeners deliberately leave wildflower borders untrimmed in hopes a drifting Flabébé might adopt a bloom. Local superstition insists any courtyard chosen by one will stay free of blight all summer.
 
 ## Family
@@ -49,3 +53,4 @@ Flabébé's standard ability is the Rare Flower Veil, which prevents allied Gras
 - **Misty Terrain** *(Rare)* — Blankets the ground in mist for five turns, shielding grounded Pokémon from status conditions and halving incoming Dragon-type damage.
 - **Aromatherapy** *(Uncommon)* — Releases a soothing floral scent that cures all status conditions afflicting Flabébé and its entire party.
 - **Moonblast** *(Uncommon)* — Channels lunar energy into a 95-base-power Fairy-type blast with a 30% chance to lower the target's Special Attack.
+

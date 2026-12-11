@@ -2,6 +2,10 @@
 
 ![Greedent](../../../Images/gen8/0820.jpg)
 
+## Description
+
+Greedent is a stout, heavy-bodied squirrel Pokémon clad in rich chestnut-brown fur with a broad cream belly, pale paws, and huge, bulging cream-colored cheeks. Its face features two prominent buck teeth, small half-lidded eyes with thick dark brows, and rounded ears set atop a wide head. An enormous, plush reddish-brown tail with a jagged cream band curls up behind its bulky frame.
+
 Hoarding mountains of berries inside its bushy tail, this gluttonous rodent possesses teeth hard enough to crack the toughest Galarian nuts without slowing down. Its greed often turns comical when its overstuffed tail drags behind it, dropping fruit at every step without the dim-witted hoarder ever noticing. Berry farmers call shaking orchard trees a Greedent's tax, joking that half its winter stash ends up feeding the very seedlings it forgets.
 
 ## Family
@@ -43,3 +47,4 @@ Greedent features Cheek Pouch (Uncommon) as its standard Ability, healing an add
 - **Stuff Cheeks** *(Rare)* — Greedent eats its held Berry on command to gain its effect while sharply boosting its Defense by two stages.
 - **Belch** *(Rare)* — A 120-power Poison-type special attack that can only be used after Greedent has consumed a Berry during the battle.
 - **Body Press** *(Uncommon)* — A Fighting-type physical slam that calculates damage using the user's Defense stat instead of Attack, synergizing with Stuff Cheeks.
+

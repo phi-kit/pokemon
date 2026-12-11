@@ -2,6 +2,10 @@
 
 ![Squawkabilly](../../../Images/gen9/0931.jpg)
 
+## Description
+
+Squawkabilly is a compact, bipedal parakeet Pokémon with bright green, blue, yellow, or white plumage depending on its flock, accented by a white chest and dark tail feathers. Its most prominent feature is a tall, glossy black pompadour crest swept forward over its forehead above sharp, dark-ringed eyes and a hooked orange beak. It has slender gray legs with gripping talons and folded, tapered wings.
+
 Filling coastal cities and canyon cliffs with raucous chatter, Squawkabilly divides into four distinct plumage colors—Green, Blue, Yellow, and White—that wage noisy territorial rivalries over prime roosts. Green-feathered flocks dominate urban rooftops with sheer numbers, while rarer White flocks rely on cunning teamwork and sheer audacity. City dwellers jokingly compare their morning squabbles to rival street gangs negotiating air-traffic rights above bustling plazas. Driven by fierce Hustle or Guts, even a lone Squawkabilly refuses to back down when defending its chosen perch.
 
 ## Family
@@ -48,3 +52,4 @@ Squawkabilly has Intimidate (Uncommon) and Hustle (Uncommon) as standard Abiliti
 
 - **Parting Shot** *(Rare)* — Taunts the target to lower both its Attack and Special Attack by one stage before immediately switching out.
 - **Brave Bird** *(Uncommon)* — Tucks in its wings and charges from a low altitude for heavy Flying-type damage at the cost of recoil.
+

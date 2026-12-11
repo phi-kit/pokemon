@@ -2,6 +2,10 @@
 
 ![Kyogre](../../../Images/gen3/0382.jpg)
 
+## Description
+
+A titanic, deep-sea leviathan with glossy sapphire-blue skin, a pale white chin and underside, and glowing crimson linear runes tracing its massive body. Two colossal, paddle-like pectoral fins tipped with four white claws extend from its broad sides, mirrored by a wide, four-ribboned tail fin. Small, fierce yellow eyes glare above a wide jaw lined with sharp white teeth.
+
 Slumbering within lightless oceanic trenches, Kyogre commands the power to summon sky-darkening storm fronts and expand the world's seas with torrential downpours. Whenever its ancient rivalry with Groudon reignites, cataclysmic tempests rage across continents until nature itself is forced to intervene. Seafarers tell hushed tales of a sapphire leviathan glowing beneath the abyssal crust, believing every sudden monsoon carries the waking breath of a primordial sea god testing how much dry land remains.
 
 ## Family
@@ -48,3 +52,4 @@ Kyogre's standard Ability is Drizzle (Rare), summoning rain upon entry to superc
 - **Origin Pulse** *(Unique)* — Kyogre's signature 110-power Water-type spread move, blasting all opposing foes with countless beams of abyssal blue light.
 - **Water Spout** *(Rare)* — A 150-power Water-type deluge at full HP that reaches terrifying power under Drizzle or Primordial Sea.
 - **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that scores an instant one-hit knockout if it connects.
+

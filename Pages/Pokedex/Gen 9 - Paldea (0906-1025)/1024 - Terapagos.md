@@ -2,6 +2,10 @@
 
 ![Terapagos](../../../Images/gen9/1024.jpg)
 
+## Description
+
+Terapagos is a crystalline, turtle-like Pokémon whose Normal Form is a small, cute, sky-blue tortoise with a translucent, sparkling hexagonal gem shell and wide, starry blue eyes. In its Terastal Form, it expands into a larger, radiant turtle floating atop a vast, multi-faceted, iridescent crystal carapace mosaic tiled with all eighteen glowing type emblems. Its Stellar Form crowns it with a massive, levitating, prismatic crystal globe radiating rainbow light around a glowing, star-patterned turtle silhouette.
+
 Once an ancient species thought lost beneath Paldea's Great Crater, Terapagos awakens from crystalline hibernation when Tera Shift blooms a shimmering hexagonal carapace across its shell. In its Stellar Form, Teraform Zero erases storms and terrain alike while Tera Starstorm rains prism light across every type. Researchers believe this tiny tortoise is the true wellspring behind Terastallization and Area Zero's paradoxical rifts. Legends even whisper its eighteen-typed shell mirrors the cosmic balance forged at the dawn of the Pokémon world.
 
 ## Family
@@ -47,3 +51,4 @@ Terapagos features three exclusive signature Abilities across its forms: Tera Sh
 - **Tera Starstorm** *(Unique)* — Terapagos's signature 120-power special move deals Normal-type damage normally, but when Terastallized into Stellar Form it becomes a Stellar-type spread attack that hits Terastallized foes super-effectively.
 - **Rapid Spin** *(Uncommon)* — Clears entry hazards from its side of the field while boosting Speed by one stage.
 - **Calm Mind** *(Uncommon)* — Raises Special Attack and Special Defense by one stage each, synergizing with Tera Shell for safe setup.
+

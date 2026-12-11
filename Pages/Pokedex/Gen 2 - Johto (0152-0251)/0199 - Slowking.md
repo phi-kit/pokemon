@@ -2,6 +2,10 @@
 
 ![Slowking](../../../Images/gen2/0199.jpg)
 
+## Description
+
+Slowking is a hefty, bipedal pink creature with a rounded cream-striped belly, stubby clawed limbs, and a long tapering tail. Encircling its neck is a wide, ruffled red-and-white collar resembling a jester's ruff. Perched squarely on its head is a tall, gray, spiral-grooved conical shell studded with a single gleaming red gem at the front and small eyes along its rim.
+
 When a Shellder clamps onto a Slowpoke’s brow infused with a King’s Rock, potent venom surges into its brain, awakening dazzling intellect and regal composure. Unflappable even in chaos, Slowking spends quiet hours pondering deep mysteries and engaging Oranguru in silent battles of wits. Coastal scholars tell of rare individuals so learned they seemed to echo human speech, though legend warns all that hard-won brilliance vanishes instantly if the Shellder detaches. Its crown is both a blessing and a fragile borrowed throne.
 
 ## Family
@@ -48,3 +52,4 @@ Slowking has Oblivious and Own Tempo as standard Abilities. Its Rare Hidden Abil
 - **Chilly Reception** *(Unique)* — Slowking's signature move tells a painfully unfunny joke that summons five turns of snow before immediately pivoting out to an ally.
 - **Trump Card** *(Rare)* — A Normal-type attack whose power surges dramatically as its remaining PP drops, reaching 200 base power on its final PP.
 - **Slack Off** *(Uncommon)* — Relaxes completely to recover half of its maximum HP in a single turn.
+

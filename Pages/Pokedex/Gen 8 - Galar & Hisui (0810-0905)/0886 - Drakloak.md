@@ -2,6 +2,10 @@
 
 ![Drakloak](../../../Images/gen8/0886.jpg)
 
+## Description
+
+Drakloak is a mid-sized, hovering spectral dragon Pokémon with a sleek, triangular teal-green head, bright yellow eyes, and flared red-accented cheek crests that resemble a stealth jet's nose. Its slender, dark-teal body tapers into a misty, translucent tail, with long, slim arms and a pale yellow belly. Perched snugly atop the flat crown of its head sits a tiny, alert Dreepy.
+
 Gliding silently at speeds exceeding one hundred twenty miles per hour, Drakloak relentlessly hunts shoreline prey while fiercely cradling a single Dreepy atop its head. If separated from its tiny passenger, it grows panicked and frantically replaces the lost rider with any small Pokémon it can scoop up. Galarian folklore affectionately calls Drakloak the phantom nanny of misty moors, noting that this tender guardianship mirrors the protective instincts its extinct marine ancestors once showed their young.
 
 ## Family
@@ -44,3 +48,4 @@ Drakloak inherits Clear Body (Uncommon) to block Intimidate and stat drops, Infi
 
 - **Dragon Pulse** *(Uncommon)* — Fires an 85-power Dragon-type shockwave with reliable accuracy.
 - **Phantom Force** *(Uncommon)* — A two-turn 90-power Ghost-type physical strike that vanishes on turn one and pierces Protect on turn two.
+

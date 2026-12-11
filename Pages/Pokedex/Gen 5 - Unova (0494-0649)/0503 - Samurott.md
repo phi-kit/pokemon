@@ -2,6 +2,10 @@
 
 ![Samurott](../../../Images/gen5/0503.jpg)
 
+## Description
+
+Samurott is a large, quadrupedal sea-lion Pokémon with a dark-blue body, white-bearded muzzle, and heavy beige armor plates encasing its head, legs, and tail. A long, ridged cream-colored horn juts forward from its helmet-like crest, while thick white mustache-like whiskers sweep outward from its snout. Layered shell-like seamitars sheath its forelegs, and a broad, finned tail extends behind its sturdy hindquarters.
+
 Samurott commands quiet terror with a single icy glare, sheathing twin razor seamitars inside the heavy armor plates guarding its forelegs. With one fluid sweep, it can unsheathe a blade, cleave an adversary, and return the weapon to its scabbard before the water settles. Unovan historians debate whether ancient samurai modeled their lacquered armor after Samurott's crested helm or the Pokémon adapted to honor fallen warlords. Even on four legs, its battle cry rallies entire coastal herds into unbreakable formation.
 
 ## Family
@@ -48,3 +52,4 @@ Samurott has the standard ability Torrent and the Uncommon Hidden Ability Shell 
 - **Razor Shell** *(Uncommon)* — Carves through the opponent with seamitar blades drawn from its forelegs, carrying a 50% chance to drop the target's Defense.
 - **Hydro Cannon** *(Rare)* — An ultimate 150-power Water-type special blast reserved for fully evolved Water starters that leaves the user unable to act on the next turn.
 - **Sacred Sword** *(Rare)* — A precise Fighting-type blade strike that ignores all of the target's Defense and evasion stat changes.
+

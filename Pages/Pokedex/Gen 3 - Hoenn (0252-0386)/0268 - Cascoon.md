@@ -2,6 +2,10 @@
 
 ![Cascoon](../../../Images/gen3/0268.jpg)
 
+## Description
+
+A compact, orb-shaped cocoon spun from lavender-pink silk with delicate strands radiating outward from its rounded shell. Wispy tufts of pale pink thread flare along its sides, softening its globular contour. A narrow central opening exposes its gleaming crimson eyes with tiny black pupils.
+
 Tucked beneath damp forest mulch or wedged inside shadowy bark crevices, Cascoon wraps itself in silk that dries almost as hard as tempered steel. Though it appears utterly lifeless from the outside, it remains hyper-aware of every bump, scratch, or predator’s peck against its armored shell. Woodsfolk tell cautionary tales against prodding these violet cocoons, insisting Cascoon memorizes the scent of any tormentor with chilling clarity. Once it finally bursts free, that stored resentment fuels a relentless pursuit for payback.
 
 ## Family
@@ -42,3 +46,4 @@ Cascoon's sole Ability is Shed Skin (Uncommon), providing a 30% chance each turn
 ### Signature, Rare & Uncommon Attacks
 
 - **Harden** *(Uncommon)* — Reinforces its outer cocoon to increase its Defense by one stage, allowing it to weather attacks until evolution.
+

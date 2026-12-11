@@ -2,6 +2,10 @@
 
 ![Litten](../../../Images/gen7/0725.jpg)
 
+## Description
+
+Litten is a compact, quadrupedal feline Pokémon with sleek charcoal-black fur marked by vivid red horizontal stripes along its legs, a red lower jaw, and a bold red fork-like marking across its forehead. Two long tufts of black fur flare out from each cheek, framing large yellow eyes with dark vertical pupils and a tiny black nose. Its slender black tail ends in a spiky tuft of fur tipped with red.
+
 Cool-headed and fiercely guarded, Litten keeps strangers at paw's length while fastidiously licking oil-rich fur that ignites effortlessly on command. As it grooms, swallowed tufts accumulate in its belly until it hacks them back up as blazing fireballs, and come shedding season it torches its old coat in one dramatic burst of flame. Trainers say earning a Litten's loyalty requires patience worthy of an alley cat—push for affection too eagerly, and you earn nothing but soot and a cold stare.
 
 ## Family
@@ -43,3 +47,4 @@ Litten possesses the standard Fire starter Ability Blaze and the Uncommon Hidden
 
 - **Fire Fang** *(Uncommon)* — A Fire-type biting attack that carries separate 10% chances to either burn the target or make it flinch.
 - **Flare Blitz** *(Uncommon)* — A devastating Fire-type tackle that cloaks the user in flames, thawing frozen users and risking a burn at the cost of heavy recoil damage.
+

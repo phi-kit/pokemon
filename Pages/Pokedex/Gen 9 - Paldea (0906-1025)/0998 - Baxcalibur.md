@@ -2,6 +2,10 @@
 
 ![Baxcalibur](../../../Images/gen9/0998.jpg)
 
+## Description
+
+Baxcalibur is a towering, heavily built, bipedal dragon Pokémon covered in dark charcoal-gray scales accented by pale icy-blue chest armor and crimson-red clawed gauntlets. Dominating its entire back is a colossal, straight, sword-like dark-gray dorsal fin resembling a giant double-edged blade. Its angular head bears glowing yellow eyes, a crimson brow ridge, and a sharp jaw, balanced by thick, powerful legs and a long, heavy tail.
+
 Crowned with a colossal dorsal greatsword, Paldea's apex pseudo-legendary Baxcalibur breathes cryogenic gales cold enough to flash-freeze molten magma. In battle, it flips upside down and fires a roaring jet of frost from its jaws, rocketing headlong through the air to cleave targets with Glaive Rush. Mountain folklore remembers an ancient Baxcalibur whose comet-like dive split Glaseado's twin peaks during a territorial war. Fans and scholars alike revere its thunderous posture as a living tribute to classic silver-screen ice-kaiju.
 
 ## Family
@@ -44,3 +48,4 @@ Baxcalibur boasts Thermal Exchange (Unique to its line), granting complete immun
 - **Glaive Rush** *(Unique)* — Baxcalibur's signature 120-power physical Dragon-type attack charges recklessly at the target, leaving Baxcalibur vulnerable to double damage and guaranteed hits until its next move.
 - **Icicle Spear** *(Uncommon)* — Launches sharp icicles two to five times in one turn, becoming a devastating STAB option when holding Loaded Dice.
 - **Dragon Dance** *(Uncommon)* — Boosts both Attack and Speed by one stage each to set up unstoppable sweeps.
+

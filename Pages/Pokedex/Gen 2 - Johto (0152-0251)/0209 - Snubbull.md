@@ -2,6 +2,10 @@
 
 ![Snubbull](../../../Images/gen2/0209.jpg)
 
+## Description
+
+Snubbull is a small, stocky, pink bipedal bulldog with a disproportionately large head, drooping jowls, and two prominent lower fangs jutting upward from its scowling underbite. Dark-blue triangular ears fold down over the sides of its head, matching the blue-polka-dotted, collar-like pink dress frill around its waist and shoulders. Short arms and stubby feet complete its grumpy, compact silhouette.
+
 Beneath its ferocious scowl and protruding lower fangs lies one of the most affectionate, easily startled temperaments in Johto. Snubbull bares its teeth in hopes of intimidating strangers, yet bolts behind its trainer's ankles the moment a foe refuses to flinch. Wealthy aristocrats in Goldenrod City adore keeping it in silk-lined parlors, joking that this 'scowling guardian' drives off nosy gossips at the front gate while whining shamelessly for treats and belly rubs inside.
 
 ## Family
@@ -44,3 +48,4 @@ Snubbull carries Intimidate, lowering opposing Attack on entry, and Run Away. It
 
 - **Play Rough** *(Uncommon)* — Tackles the foe with boisterous Fairy-type force and a 10% chance to lower Attack.
 - **Heal Bell** *(Uncommon)* — Chimes a soothing bell that cures status conditions across the entire team.
+

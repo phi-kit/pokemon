@@ -2,6 +2,10 @@
 
 ![Venipede](../../../Images/gen5/0543.jpg)
 
+## Description
+
+Venipede is a stout, segmented centipede Pokémon with a rounded, armored magenta-red carapace banded in dark green-black rings and dotted with bright green markings. Its hunched head features heavy-lidded yellow eyes, short spiked feelers, and twin pincer-like mandibles, balanced by matching tail spikes at its rear. Rows of short, stubby black legs carry its arched, beetle-like body.
+
 Venipede sweeps the feelers on its head and tail to detect faint vibrations, snapping blindly with venomous fangs at anything foolish enough to cross its path. Its toxin is potent enough to paralyze swooping bird Pokémon in seconds, deterring aerial hunters across dense thickets. While Galarian naturalists trace its ancient territorial feud with Sizzlipede, Unovan hikers know its crimson carapace as Lostlorn Forest's clearest warning sign: look, never touch.
 
 ## Family
@@ -44,3 +48,4 @@ Venipede has Poison Point and Swarm, but its Rare Hidden Ability Speed Boost is 
 
 - **Steamroller** *(Rare)* — Originally introduced as the signature move of Venipede's line, curling into a spiked wheel to crush the target with a 30% flinch chance.
 - **Venoshock** *(Uncommon)* — Drenches the target in a special toxin whose base power doubles from 65 to 130 if the foe is poisoned.
+

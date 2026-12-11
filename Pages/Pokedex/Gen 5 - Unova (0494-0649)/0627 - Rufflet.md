@@ -2,6 +2,10 @@
 
 ![Rufflet](../../../Images/gen5/0627.jpg)
 
+## Description
+
+Rufflet is a small, plump eaglet Pokémon with fluffy white head feathers, slate-blue body plumage, and short, rounded wings tipped in dark blue. A single large, red-tipped white feather rises boldly from the crown of its head above fierce, yellow-rimmed eyes and a hooked yellow beak. Sturdy yellow talons and a stubby tail complete its stout, bold silhouette.
+
 Fearless to a fault, Rufflet challenges predators twice its size simply to test the strength of its newly sharpened talons. It crushes tough wild Berries underfoot before swallowing them, a habit that builds the crushing grip needed for cliffside hunts. Mountain rangers fondly call these downy chicks 'unfeathered knights' because they refuse to back down even after tumbling down scree slopes. Veteran falconers claim a Rufflet’s bruised pride heals far faster than its reckless appetite for battle.
 
 ## Family
@@ -44,3 +48,4 @@ Rufflet has Keen Eye and the Uncommon Sheer Force (boosting moves with secondary
 
 - **Crush Claw** *(Uncommon)* — Rips into the target with sharp talons, carrying a 50% chance to lower Defense—or a 30% Sheer Force power boost.
 - **Brave Bird** *(Uncommon)* — A reckless 120-power Flying-type dive that inflicts one-third recoil damage.
+

@@ -2,6 +2,10 @@
 
 ![Tepig](../../../Images/gen5/0498.jpg)
 
+## Description
+
+Tepig is a plump, quadrupedal pig Pokémon with bright orange fur across its body and dark brown patches over its ears, rump, and hooves. Its round head sports two tall, pointed ears, a flat red-pink snout, and a broad yellow band curving across its nose bridge. A coiled black tail extends from its rear, tipped with a glossy red orb.
+
 Nimble on its hooves despite its round frame, Tepig dodges incoming blows while firing bursts of flame straight from its twitching pink snout. It loves roasting forest Berries before eating them, though excessive excitement often leaves its snacks charred black—and a common cold reduces its fiery sneezes to puffs of soot. Trainers fondly view Tepig as the most earnestly affectionate of Unova's starters, a warmhearted companion whose tiny tail-orb flickers like a hearthfire.
 
 ## Family
@@ -43,3 +47,4 @@ Tepig's standard ability is Blaze, amplifying Fire-type attacks in a pinch. Its 
 
 - **Heat Crash** *(Uncommon)* — Slams into the target with a blazing body, dealing greater physical Fire-type damage the heavier the user is compared to the foe.
 - **Flame Charge** *(Uncommon)* — Cloaks the user in fire to strike the target while raising the user's Speed by one stage.
+

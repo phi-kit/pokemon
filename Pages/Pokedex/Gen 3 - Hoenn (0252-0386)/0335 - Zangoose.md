@@ -2,6 +2,10 @@
 
 ![Zangoose](../../../Images/gen3/0335.jpg)
 
+## Description
+
+A muscular, bipedal mongoose with stark white fur slashed across its face, chest, and left ear by jagged crimson lightning-like scars. Fierce red eyes glare beneath sharp brows above a pointed, fanged snout, while long, razor-sharp black claws extend from its forepaws. Its bushy white tail flares dramatically behind its crouched, battle-ready stance.
+
 Locked in a bitter, generational blood feud with Seviper, Zangoose snaps upright onto its hind legs at the faintest scent of its serpentine rival, every crimson-streaked hair bristling like needles. Its razor-sharp claws slash faster than the eye can track, while natural Immunity shields it from lethal venom. Field lore portrays its lightning-like scarlet scars as ancestral war-paint, whispering that two primordial titans first split their valley and cursed every descendant to battle forever.
 
 ## Family
@@ -43,3 +47,4 @@ Zangoose has Immunity (Uncommon), preventing it from ever being poisoned. Its Hi
 - **Crush Claw** *(Rare)* — Originally Zangoose's signature attack, this Normal-type claw slash carries a 50% chance to lower the target's Defense.
 - **Facade** *(Uncommon)* — Doubles to 140 base power when poisoned—combining with Toxic Boost for astronomical STAB physical damage.
 - **Belly Drum** *(Rare)* — Sacrifices half its HP to instantly maximize Attack to +6 stages.
+

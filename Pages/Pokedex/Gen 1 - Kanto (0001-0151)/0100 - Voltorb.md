@@ -2,6 +2,10 @@
 
 ![Voltorb](../../../Images/gen1/0100.jpg)
 
+## Description
+
+Voltorb is a smooth, perfectly spherical mechanical orb divided cleanly along its horizontal equator into a bright red upper hemisphere and a solid white lower hemisphere. It has no limbs, tail, or visible mouth, giving it the exact silhouette of a Poké Ball. Two sharply angled, fierce eyes with black pupils glare upward from the lower edge of its red top half.
+
 First sighted inside a Poké Ball factory, Voltorb rolls across power plants and burrows into utility tunnels, self-destructing at the slightest bump or surge of static. Because its sphere-like body contains components unknown in nature and mimics standard capture gear down to the seam, careless looters frequently grab one expecting free supplies. A beloved community theory holds that Voltorb was born when a mischievous Haunter possessed an empty Poké Ball and became trapped inside—explaining both its furious glare and explosive temper.
 
 ## Family
@@ -47,3 +51,4 @@ Voltorb has Soundproof (Uncommon, granting total immunity to sound-based moves l
 
 - **Explosion** *(Rare)* — Detonates for 250 base Normal damage against all adjacent Pokémon while fainting the user.
 - **Mirror Coat** *(Rare)* — Reflects special damage back at the attacker for double the damage taken.
+

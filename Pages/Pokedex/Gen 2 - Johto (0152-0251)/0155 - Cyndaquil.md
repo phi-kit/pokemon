@@ -2,6 +2,10 @@
 
 ![Cyndaquil](../../../Images/gen2/0155.jpg)
 
+## Description
+
+Cyndaquil is a small, hunched, bipedal echidna-like creature with a cream underside and a deep blue-green back. Its elongated, pointed snout tapers sharply forward, and its eyes remain perpetually squinted into thin curved lines. Four bright-red circular vents sit along its lower back, from which jagged orange and yellow flames erupt in a fiery crest.
+
 Usually timid and hunched with permanently squinted eyes, Cyndaquil curls into a tight sphere when startled, erupting in sudden plumes of fire from the four vents along its back. When healthy, those flames roar brightly to deter predators, though exhaustion reduces them to sputtering sparks. Campfire folklore insists that wild Cyndaquil gather around dormant hot springs on frosty nights, syncing their back-vents like living lanterns to warm their burrows. Patient trainers discover that beneath its skittish posture lies a fiercely loyal hearth-guardian.
 
 ## Family
@@ -43,3 +47,4 @@ Cyndaquil has the standard Fire-starter Ability Blaze, boosting Fire-type attack
 
 - **Flame Wheel** *(Uncommon)* — Cloaks the user in fire to charge the foe, capable of thawing the user if frozen and carrying a 10% burn chance.
 - **Lava Plume** *(Uncommon)* — Unleashes a torrent of scarlet flames against all adjacent Pokémon with a high 30% chance to inflict a burn.
+

@@ -2,6 +2,10 @@
 
 ![Snorlax](../../../Images/gen1/0143.jpg)
 
+## Description
+
+Snorlax is a colossal, heavily rounded bipedal bear-like creature with deep teal-blue fur across its head, back, and limbs, contrasting with a massive, pale cream belly and face. Its wide head features pointed triangular ears, perpetually shut crescent eyes, and two small white lower fangs peeking from its mouth. Short, five-clawed arms and huge, flat cream feet with three claws and brown pads anchor its immense bulk.
+
 Snorlax follows a relentless daily cycle of eating nearly nine hundred pounds of food and falling immediately into a deep, immovable slumber. Armed with stomach acids strong enough to dissolve virulent poisons and spoiled scraps, it casually snacks on thorny brambles or molding berries without discomfort. Rural travelers curse its habit of snoozing squarely across mountain passes—only waking for the melody of a Poké Flute—while urban myths insist an undisturbed Snorlax can sleep straight through an earthquake.
 
 ## Family
@@ -47,3 +51,4 @@ Snorlax has Immunity (Uncommon, preventing poison) and Thick Fat (Uncommon, halv
 - **Belly Drum** *(Rare)* — Halves Snorlax's immense HP to immediately max Attack to +6, triggering Gluttony pinch Berries to heal right back up.
 - **Pulverizing Pancake** *(Unique)* — Snorlax's exclusive 210-power Normal Z-Move upgraded from Giga Impact, crashing down on the foe with earth-shattering force.
 - **Curse** *(Uncommon)* — Raises Attack and Defense by one stage while lowering Speed, powering the iconic 'Curselax' strategy.
+

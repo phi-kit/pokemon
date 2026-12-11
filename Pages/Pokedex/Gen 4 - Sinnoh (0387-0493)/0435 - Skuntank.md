@@ -2,6 +2,10 @@
 
 ![Skuntank](../../../Images/gen4/0435.jpg)
 
+## Description
+
+Skuntank is a hefty, quadrupedal skunk Pokémon with dark-purple fur, a cream-colored face mask and broad dorsal stripe, and an enormous, bushy purple-and-cream tail that arches high over its back to hang right above its head. Its flat, pug-like muzzle features small red-rimmed yellow eyes, a wide scowling mouth, and dark-purple ear tufts. Thick, clawed cream paws and a stocky torso give it a heavy, grounded silhouette.
+
 Tipping its long tail forward over its head, Skuntank fires pressurized streams of putrid fluid over one hundred sixty feet with pinpoint accuracy. Because the chemical worsens the longer it ferments inside its belly, older individuals command instant respect from packmates and predators alike. Camping folklore warns hikers never to mistake its silhouetted tail-crest for a harmless bush, as cornering a Skuntank leaves clothes, gear, and pride thoroughly ruined.
 
 ## Family
@@ -45,3 +49,4 @@ Skuntank features Stench, an Uncommon trait adding a 10% flinch chance to damagi
 - **Belch** *(Rare)* — A potent 120-power special Poison-type move unlocked once Skuntank eats its held Berry in battle.
 - **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that punishes foes attempting to attack Skuntank directly.
 - **Memento** *(Rare)* — Sacrifices the user to sharply drop the opponent's Attack and Special Attack by two stages each.
+

@@ -2,6 +2,10 @@
 
 ![Celebi](../../../Images/gen2/0251.jpg)
 
+## Description
+
+Celebi is a tiny, fairy-like, lime-green humanoid with a sleek, bulbous onion-shaped head that tapers smoothly to a curved point in the back. Two delicate, translucent white wings sprout from its back, while slender, curved antennae tipped in sky-blue rise from its forehead. Oversized, expressive blue eyes ringed in black dominate its petite, gentle face.
+
 Known as the Voice of the Forest, this time-traveling Pokémon drifts through ancient woodlands, reviving withered foliage and leaving vibrant greenery in its wake. Legends say it only reveals itself during eras of peace, occasionally leaving behind an egg retrieved from another century. Rural shrine keepers in Johto whisper that every Celebi across history is actually the same individual, endlessly looping back whenever a sacred grove faces ruin. Botanists note that trees touched by its passing briefly bear blossoms and autumn leaves at once.
 
 ## Family
@@ -45,3 +49,4 @@ Celebi possesses the Uncommon Ability Natural Cure as its sole Ability, instantl
 - **Heal Bell** *(Uncommon)* — Chimes a crystalline forest bell to cure status ailments across the entire party.
 - **Perish Song** *(Rare)* — Sings an ethereal forest melody that forces all Pokémon on the field to faint after three turns unless they switch.
 - **Future Sight** *(Uncommon)* — Reaches across time to schedule a 120-power Psychic strike two turns later.
+

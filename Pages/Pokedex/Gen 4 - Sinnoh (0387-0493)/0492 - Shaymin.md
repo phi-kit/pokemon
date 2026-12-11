@@ -2,6 +2,10 @@
 
 ![Shaymin](../../../Images/gen4/0492.jpg)
 
+## Description
+
+Shaymin is a tiny, compact hedgehog-like Pokémon with a smooth snowy-white body, stubby legs, and a dense carpet of lush bright-green grass covering its entire back. Two delicate pink gracidea flowers with yellow centers bloom on either side of its head above bright dark eyes and a tiny nose. In its Sky Forme, it transforms into a sleek, deer-like white-and-green quadruped with sweeping ear-like wings, a bright red petal-like scarf around its neck, and a brisk, aerodynamic posture.
+
 Camouflaged among meadows like a humble tuft of grass, Shaymin inhales airborne toxins and breaks them down internally before bursting them outward in purifying Seed Flare blooms that turn scorched earth into flowerbeds. Usually shy and elusive in its Land Forme, it transforms into the daring, airborne Sky Forme whenever it scents a Gracidea blossom. Folklorists cherish Shaymin as a living barometer of thankfulness, believing its sudden appearance—like Floaroma Town's legendary spring—only rewards hearts radiating genuine gratitude.
 
 ## Family
@@ -48,3 +52,4 @@ Shaymin's Land Forme has Natural Cure, an Uncommon Ability that heals status con
 - **Seed Flare** *(Unique)* — Shaymin's signature move; generates a 120-power Grass-type shock wave with a 40% chance—doubled to 80% in Sky Forme—to harshly lower the target's Special Defense by two stages.
 - **Air Slash** *(Uncommon)* — Learned in Sky Forme; deals 75 Flying-type STAB damage with a 30% flinch rate that skyrockets to 60% under Serene Grace.
 - **Aromatherapy** *(Rare)* — Releases a soothing fragrance that cures all status ailments across Shaymin's entire party.
+

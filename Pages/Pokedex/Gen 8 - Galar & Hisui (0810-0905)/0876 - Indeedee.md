@@ -2,6 +2,10 @@
 
 ![Indeedee](../../../Images/gen8/0876.jpg)
 
+## Description
+
+Indeedee is a petite, bipedal Pokémon with velvety purple-and-white fur arranged like a neat uniform, accented by long, curved, horn-like purple ears. Males feature upward-curling horns, a broader white chest, and a focused, sharp-eyed expression, while females have downward-drooping horns, a wider white apron-like skirt pattern, and gentle, rounded eyes. Both have compact paws and a short, slender white tail.
+
 Sensing emotions through the twin horns crowning its head, Indeedee thrives on gratitude and positive feelings, dedicating itself as a tireless attendant in both woodland clearings and sprawling manor halls. Males act as stoic bodyguards and attentive valets, while females excel as nurturing caretakers who keep their charges healthy and calm. Old Galarian estate legends even whisper that an Indeedee's Psychic Terrain manifests only where hospitality is genuine, turning harsh guests away with invisible, comforting pressure.
 
 ## Family
@@ -49,3 +53,4 @@ Indeedee has Inner Focus (Male) or Own Tempo (Female) alongside Synchronize as s
 - **Expanding Force** *(Rare)* — An 80-power Psychic-type special attack that gains a 50% power boost and hits both opposing foes in Double Battles while Psychic Terrain is active.
 - **Follow Me** *(Rare)* — Exclusive to Female Indeedee, this Normal-type redirection move draws all single-target attacks onto itself for the turn.
 - **Healing Wish** *(Rare)* — Faints Indeedee to fully restore the health and status of an incoming teammate.
+

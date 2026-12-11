@@ -2,6 +2,10 @@
 
 ![Whimsicott](../../../Images/gen5/0547.jpg)
 
+## Description
+
+Whimsicott is a small, bipedal sprite-like Pokémon with a warm brown body crowned by an enormous, billowing mane of curly white cotton fluff that cascades down its back. Two curved, dark-brown ram-like horns curl out from the sides of its fluffy head, framing its mischievous orange eyes and wide grin. A green star-shaped collar rings its neck, and tiny brown feet peek beneath its puffy tail.
+
 Riding playful whirlwinds like a living breeze, Whimsicott compresses its fluffy body to slip straight through keyhole gaps and window cracks into locked homes. Once inside, it delights in scrambling furniture, hiding trinkets, and leaving tufts of stray cotton before vanishing on the next draft. Competitive trainers revere it as the grinning herald of Prankster Tailwind chaos, while domestic folklore blames every missing sock and rattled shutter on an unseen Whimsicott.
 
 ## Family
@@ -46,3 +50,4 @@ Whimsicott is famed for its Rare standard ability Prankster, which grants +1 pri
 - **Tailwind** *(Uncommon)* — Whips up a turbulent wind that doubles the entire team's Speed for four turns, executed with +1 priority through Prankster.
 - **Cotton Guard** *(Rare)* — Raises Whimsicott's Defense by three stages in a single turn by shielding itself in dense cotton.
 - **Moonblast** *(Uncommon)* — Channels lunar power into a 95-power Fairy-type special attack with a 30% chance to lower the target's Special Attack.
+

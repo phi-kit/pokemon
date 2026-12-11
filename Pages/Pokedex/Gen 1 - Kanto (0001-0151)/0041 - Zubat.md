@@ -2,6 +2,10 @@
 
 ![Zubat](../../../Images/gen1/0041.jpg)
 
+## Description
+
+Zubat is a small, eyeless blue bat with a compact, tapered body, two thin pointed ears with purple interiors, and a wide mouth armed with four sharp white fangs. Two large, scalloped bat wings with dark blue topsides and rich purple membranes stretch wide from its torso. Instead of legs, two long, thin, tail-like streamers trail neatly behind its lower body.
+
 Deprived of functioning eyes in the pitch-black vaults of limestone caves, Zubat navigates jagged stalactites by emitting sharp ultrasonic clicks from its gaping mouth. By day it clings upside down in damp clusters, waiting for dusk to swarm out over moonlit orchards in search of warm blood. Weary cave hikers curse its relentless ambush patterns, joking that every unexplored tunnel in Kanto harbors an endless colony waiting beyond the next bend.
 
 ## Family
@@ -45,3 +49,4 @@ Zubat's standard Ability is Inner Focus, an Uncommon trait granting immunity to 
 
 - **Leech Life** *(Uncommon)* — Drains the target's blood for 80 base physical Bug damage and heals the user for half of the damage dealt.
 - **Haze** *(Uncommon)* — Creates a black haze that immediately resets all stat changes for every Pokémon currently on the field.
+

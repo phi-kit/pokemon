@@ -2,6 +2,10 @@
 
 ![Weedle](../../../Images/gen1/0013.jpg)
 
+## Description
+
+Weedle is a tiny, segmented yellowish-brown grub with a pale cream underbelly and small pink round feet lining each segment of its plump body. Its oversized spherical head sports tiny beady black eyes, a prominent round pink nose, and a sharp, conical white stinger jutting straight from its forehead. A second matching conical stinger caps the tapered rear tip of its body.
+
 Equipped with a sharp, two-inch venomous stinger atop its head and another at its tail, Weedle burrows under fallen leaves in Viridian Forest, using its bulbous red nose to sniff out its favorite bitter foliage. Though small and timid, it lashes out instinctively with its horn whenever footsteps crunch too close to its feeding ground. Veteran trail hikers smear crushed mint on their boots to mask their scent, while local myth insists a Weedle's bright warning hue reflects the potency of forest herbs it consumes.
 
 ## Family
@@ -44,3 +48,4 @@ Weedle's standard Ability is Shield Dust, an Uncommon trait that negates seconda
 
 - **Poison Sting** *(Uncommon)* — Stabs the foe with a venomous barb for 15 base Poison damage with a 30% chance to inflict poison.
 - **Bug Bite** *(Uncommon)* — Chomps the target for 60 base Bug damage and steals the effect of any Berry the opponent holds.
+

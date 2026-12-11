@@ -2,6 +2,10 @@
 
 ![Okidogi](../../../Images/gen9/1014.jpg)
 
+## Description
+
+Okidogi is a towering, heavily muscled, bipedal hound Pokémon with dark charcoal-black fur, a pale gray muzzle, and massive, bulging forearms wrapped in glowing, toxic-purple chains. A thick, bright-green leafy ruff and a luminous purple chain collar drape across its broad shoulders, framing fierce yellow-and-pink eyes and a snarl of sharp fangs. Its bulky torso tapers into a dark waist with sturdy, clawed hind legs and a spiky, tufted tail.
+
 Worshipped in Kitakami folklore as one of the Loyal Three, Okidogi owes its towering, muscle-bound frame to the glowing Toxic Chain draped around its neck. Once a scrawny, short-tempered brute, it gained explosive strength by devouring Pecharunt's binding mochi and now crushes boulders with reckless brawling force. Its Toxic Chain toxins seep into every punch, leaving rivals badly poisoned. Though villagers erected statues honoring its supposed heroism, historians now recognize the brawny ruffian as a manipulated thug driven by covetous hunger.
 
 ## Family
@@ -46,3 +50,4 @@ Okidogi carries the signature Ability Toxic Chain (Rare, shared by the Loyal Thr
 - **Drain Punch** *(Uncommon)* — Delivers a Fighting-type STAB punch that heals Okidogi for half the damage dealt and can trigger Toxic Chain.
 - **Gunk Shot** *(Uncommon)* — Hurls toxic garbage for 120-power Poison-type STAB damage with a strong chance to poison.
 - **Bulk Up** *(Uncommon)* — Raises both Attack and Defense by one stage each, reinforcing Okidogi's physical dominance.
+

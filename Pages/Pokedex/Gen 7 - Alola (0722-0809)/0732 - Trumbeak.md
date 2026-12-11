@@ -2,6 +2,10 @@
 
 ![Trumbeak](../../../Images/gen7/0732.jpg)
 
+## Description
+
+Trumbeak is a medium-sized, sturdy avian Pokémon with a sleek black head, back, and wings, a bright white cheek and throat patch, and a pale-gray belly banded with black stripes. Its long, slightly curved orange-yellow beak features a dark tip and a red-rimmed base, complemented by a swept-back red head crest and piercing blue eyes with yellow eyelids. A forked black tail and stout gray feet support its upright, confident frame.
+
 By bending its supple beak, Trumbeak modulates over a hundred distinct trumpet calls, forming raucous flocks capable of drowning out coastal surf. It swallows Berries whole and hoards their hard seeds in its throat pouch, firing rapid-fire volleys whenever predators intrude. Naturalists observe that its shrill fanfares summon nearby Pikipek whenever rich orchards are discovered. According to rural Alolan lore, rival flocks occasionally settle border disputes with thunderous dawn brass duels rather than physical clashes.
 
 ## Family
@@ -44,3 +48,4 @@ Trumbeak maintains Keen Eye, the Uncommon Ability Skill Link, and the Hidden Abi
 
 - **Rock Blast** *(Uncommon)* — A multi-strike Rock-type attack that breaks through Focus Sashes and Sturdy when maximized by Skill Link.
 - **Pluck** *(Uncommon)* — A Flying-type physical move that pecks the target and steals and consumes any Berry it is holding.
+

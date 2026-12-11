@@ -2,6 +2,10 @@
 
 ![Gholdengo](../../../Images/gen9/1000.jpg)
 
+## Description
+
+Gholdengo is a tall, lean, bipedal humanoid Pokémon whose entire gleaming body is composed of stacked, fused metallic gold coins with faint horizontal seams along its torso and limbs. Long, flowing, metallic dreadlocks of golden coins sweep back from its head, framing wide, cheerful dark-blue eyes and a broad, toothy grin. A dark-red belt buckled with a miniature treasure chest wraps around its waist, while its slender arms and legs end in smooth golden hands and feet.
+
 Forged when Gimmighoul unites a thousand gleaming coins, Gholdengo stands as a radiant milestone—and a surprisingly cheerful, laid-back friend to anyone it meets. Rather than lurking in dusty ruins, this Steel/Ghost surfer conjures a gilded board of coins to glide over roads and rivers while raining dazzling barrages of treasure in battle. Treasured by trainers as a joyous monument to the Pokédex's thousandth entry, its transformation proves that wealth hoarded in darkness shines brightest when shared. With a gleaming grin, it turns greed itself into pure, unstoppable momentum.
 
 ## Family
@@ -46,3 +50,4 @@ Gholdengo possesses the extraordinary signature Ability Good as Gold (Unique), w
 - **Make It Rain** *(Unique)* — Gholdengo's signature 120-power Steel-type spread attack showers opposing Pokémon in golden coins, lowering Gholdengo's Special Attack by one stage and scattering prize money.
 - **Shadow Ball** *(Uncommon)* — Fires an 80-power Ghost-type STAB orb with a 20% chance to drop the target's Special Defense.
 - **Recover** *(Uncommon)* — Restores half of Gholdengo's maximum HP, capitalizing on its Steel/Ghost resistances and status immunity.
+

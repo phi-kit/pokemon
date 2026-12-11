@@ -2,6 +2,10 @@
 
 ![Regieleki](../../../Images/gen8/0894.jpg)
 
+## Description
+
+Regieleki is a floating, humanoid electric-golem Pokémon with a compact, rounded bright-yellow core body ringed by dark blue-gray insulating bands across its waist and shoulders. Seven glowing pale-blue dots arranged in an X-shaped braille pattern illuminate its featureless front face. Two long, crackling yellow lightning-bolt arms sweep outward, while two pointed, tip-toeing yellow legs taper sharply downward.
+
 Composed entirely of pure electrical energy bound by insulating rings forged by Regigigas in ages past, Regieleki can supposedly generate enough power to illuminate all of Galar. Ancient peoples feared its blinding velocity so deeply that they sealed its chamber within the Split-Decision Ruins to prevent catastrophic blackouts. Archaeologists and lore keepers alike note that its rubbery bands function like mystical circuit breakers—hinting that Regigigas sculpted it to embody the modern age of electricity.
 
 ## Family
@@ -44,3 +48,4 @@ Regieleki possesses only one Ability, Transistor (Unique). Transistor boosts the
 - **Thunder Cage** *(Unique)* — Regieleki's signature 80-power Electric-type special attack that traps the target in an electrified cage for four to five turns, dealing 1/8 max HP damage each turn.
 - **Electro Ball** *(Uncommon)* — An Electric-type special orb that scales up to 150 base power based on how much faster Regieleki is than its target—leveraging its record-breaking 200 base Speed.
 - **Volt Switch** *(Uncommon)* — A Transistor-boosted Electric-type pivot move that deals heavy chip damage and switches Regieleki out.
+

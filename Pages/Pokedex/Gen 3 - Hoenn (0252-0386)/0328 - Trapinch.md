@@ -2,6 +2,10 @@
 
 ![Trapinch](../../../Images/gen3/0328.jpg)
 
+## Description
+
+A small, squat antlion with a bright orange armored body, a cream-colored belly, and four stubby legs. Its enormous, blocky head makes up over half its mass, split horizontally by a jagged, interlocking set of massive jaws. Tiny, gleaming dark eyes with pale pupils sit high on the sides of its oversized cranium.
+
 Lurking at the bottom of a steep conical sand pit, Trapinch waits motionless in scorching deserts for wandering prey to slide straight into its boulder-crushing jaws. Its oversized head accounts for most of its weight, forcing it to rely on Arena Trap rather than pursuit while surviving days without a single drop of water. Caravan guides dub these funnels 'dune-fangs' and tell cautious tales of travelers who mistook the creature's exposed orange crown for a desert stone.
 
 ## Family
@@ -44,3 +48,4 @@ Trapinch has Hyper Cutter or Arena Trap (Rare), an iconic trapping Ability that 
 
 - **Fissure** *(Rare)* — Opens a deep chasm beneath the foe to score an instant one-hit knockout if it connects.
 - **Superpower** *(Uncommon)* — Strikes with full physical force for 120-power Fighting damage while lowering the user's Attack and Defense.
+

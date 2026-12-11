@@ -2,6 +2,10 @@
 
 ![Aipom](../../../Images/gen2/0190.jpg)
 
+## Description
+
+Aipom is a small, slender purple monkey with a tan face, belly, and inner ears, sporting a single tuft of fur on top of its round head. Its oversized, wide-eyed face features a broad, toothy grin and large semicircular ears. Its most striking feature is an exceptionally long purple tail that ends in a large, three-fingered tan hand.
+
 Living high in sun-dappled canopies, Aipom relies so completely on its agile, hand-like tail for swinging and plucking berries that its true front paws have grown remarkably clumsy. It anchors itself securely to high branches with that prehensile tip before dozing off beneath the leaves. Orchard keepers know its wide, mischievous grin well, often blaming sudden fruit disappearances on chattering troops darting overhead. Naturalists marvel at this playful acrobat as a textbook puzzle of specialization, where a fifth limb steadily outgrew the original four.
 
 ## Family
@@ -42,3 +46,4 @@ Aipom has Run Away and Pickup as standard Abilities. Its Rare Hidden Ability, Sk
 
 - **Double Hit** *(Rare)* — Slams the target twice in one turn with its prehensile tail, serving as the evolutionary trigger for Ambipom.
 - **Fling** *(Uncommon)* — Hurls its held item at the target, with damage and secondary effects determined by the thrown object.
+

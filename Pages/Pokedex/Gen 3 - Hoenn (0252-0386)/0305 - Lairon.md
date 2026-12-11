@@ -2,6 +2,10 @@
 
 ![Lairon](../../../Images/gen3/0305.jpg)
 
+## Description
+
+A heavy, four-legged armored beast with a dark slate body covered by overlapping, bolted silver plates across its head, back, and flanks. A jagged ridge of metallic spikes runs along its spine, and a thick silver visor frames its gleaming light-blue eyes. Stocky, pillar-like legs with armored knees give it a low, tank-like posture.
+
 Lairon tempers its burgeoning steel hide by dining on dense iron ore and lapping up mineral-rich spring water from subterranean seams. To claim rich veins of metal, rivals charge headlong into boulders and one another, sending showers of white-hot sparks cascading through dark caverns. Prospectors claim they can judge the purity of hidden ore just by the pitch of a Lairon's echoing clangor, believing the creatures' brutal sparring matches literally hammer their own armor into finer alloy.
 
 ## Family
@@ -46,3 +50,4 @@ Lairon retains Sturdy and Rock Head (Uncommon) to spam recoil moves safely, alon
 
 - **Metal Burst** *(Rare)* — Returns 1.5 times the damage dealt by the most recent attacker that turn.
 - **Heavy Slam** *(Uncommon)* — Crushes the target under its massive steel bulk, scaling up to 120 power against lighter foes.
+

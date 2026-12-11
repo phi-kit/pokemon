@@ -2,6 +2,10 @@
 
 ![Guzzlord](../../../Images/gen7/0799.jpg)
 
+## Description
+
+Guzzlord is a colossal, monstrous, dark-navy and yellow Pokémon dominated by a cavernous, gaping black maw lined with rows of jagged, glowing yellow teeth and two massive, articulated pincer-like tongues that shoot out from within. A tiny, wide-eyed head with glowing cyan pupils perches just above the gigantic upper jaw, flanked by two stubby, armored arms with yellow-striped claws and a sprawling, heavy lower body. Massive, serrated yellow-and-black dorsal fins and a thick, spiked club-like tail complete its gargantuan silhouette.
+
 Driven by bottomless hunger, Guzzlord extends twin grappling tongues from a cavernous maw to devour boulders, skyscrapers, and entire oceans whole. Remarkably, its digestive tract leaves zero waste behind, annihilating everything it swallows directly into raw energy. Survivors' tales from the devastated Ultra Ruin fuel chilling theories that UB-05 Glutton is no mere alien invader, but a living apocalypse born from a ruined world's unchecked pollution—forever screaming for a meal that can never satisfy.
 
 ## Family
@@ -45,3 +49,4 @@ Guzzlord features the Rare Ultra Beast Ability Beast Boost, raising its highest 
 
 - **Dragon Rush** *(Uncommon)* — A ferocious Dragon-type physical charge carrying a 20% chance to make the target flinch.
 - **Belch** *(Rare)* — A high-power Poison-type special attack that can only be used after Guzzlord has consumed a Berry in battle.
+

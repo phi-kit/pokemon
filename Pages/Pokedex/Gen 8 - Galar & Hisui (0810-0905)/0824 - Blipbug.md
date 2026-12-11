@@ -2,6 +2,10 @@
 
 ![Blipbug](../../../Images/gen8/0824.jpg)
 
+## Description
+
+Blipbug is a small, segmented larval insect Pokémon with a rounded blue-violet carapace and a pale yellow underbelly lined with tiny stubby legs. Its oversized head features huge, expressive white-and-blue eyes framed by dark spectacles-like rims, a tiny orange mouth, and a pair of small yellow antennae tipped with red-orange tufts. A prominent crimson tuft of bristle-like hair sits atop its forehead.
+
 Covered in fine sensory hairs that detect subtle vibrations in air and soil, this studious grub spends nearly every waking hour quietly gathering data on its surroundings. Though physically weak and easily toppled, its alert gaze tracks shifting weather and approaching predators with uncanny patience. Countryside tutors fondly nick-named diligent pupils after Blipbug, joking that their oversized craniums swell from absorbing too many field notes at once.
 
 ## Family
@@ -43,3 +47,4 @@ Blipbug has Swarm, boosting Bug-type moves at low HP, and Compound Eyes (Uncommo
 
 - **Struggle Bug** *(Uncommon)* — A Bug-type special attack that hits all adjacent foes and guarantees a one-stage Special Attack drop.
 - **Sticky Web** *(Rare)* — A Bug-type entry hazard learned via Egg Move that lowers the Speed of opposing grounded Pokémon by one stage upon switching in.
+

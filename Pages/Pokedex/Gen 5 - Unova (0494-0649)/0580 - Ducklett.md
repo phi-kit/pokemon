@@ -2,6 +2,10 @@
 
 ![Ducklett](../../../Images/gen5/0580.jpg)
 
+## Description
+
+Ducklett is a small, plump waterfowl Pokémon with soft sky-blue feathers across its head and wings, a pale cream breast, and darker blue tail and wingtips. A wide, rounded yellow bill and bright dark eyes sit on its smooth head, topped by a single curling blue feather tuft. Bright yellow webbed feet support its buoyant, rounded duckling frame.
+
 More comfortable beneath the surface than in the sky, Ducklett dives deep into murky wetlands to graze on tender peat moss along the riverbed. Whenever startled by predators, it shakes furiously to erupt in a blinding mist of water droplets from every downy feather. Local marshland folk tell tales of clumsy Ducklett outswimming sleek river hunters by darting through sunken reeds. Children often leave breadcrumbs by muddy banks, hoping to spot one's comical, unblinking stare.
 
 ## Family
@@ -45,3 +49,4 @@ Ducklett has Keen Eye and Big Pecks, alongside the Uncommon Hidden Ability Hydra
 
 - **Hurricane** *(Uncommon)* — A 110-power Flying-type tempest with a 30% confusion chance that never misses in rain.
 - **Feather Dance** *(Uncommon)* — Envelops the target in down feathers to harshly lower its Attack stat by two stages.
+

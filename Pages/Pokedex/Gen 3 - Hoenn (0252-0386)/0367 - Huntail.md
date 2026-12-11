@@ -2,6 +2,10 @@
 
 ![Huntail](../../../Images/gen3/0367.jpg)
 
+## Description
+
+A long, sinuous deep-sea eel with sleek teal scales across its back, a pale cream underside, and rows of vibrant orange circular spots lining its flanks. A jagged, blade-like orange dorsal fin runs along its spine, while its narrow tail ends in a glowing pink-and-orange fish-shaped lure. Sharp, protruding teeth and fierce, angled yellow eyes dominate its pointed jaw.
+
 Dwelling in lightless trenches where crushing pressure would flatten surface creatures, Huntail relies on a reinforced spine and keen night vision to stalk the abyss. It waves its bioluminescent, fish-shaped tail tip like a flickering decoy, waiting until curious prey drifts within range of its cavernous, unhinging jaws. Veteran submariners tell chilling tales of novice divers chasing a faint blue glimmer in the gloom, mistaking Huntail's lethal lure for a friendly Chinchou.
 
 ## Family
@@ -44,3 +48,4 @@ Huntail has Swift Swim (Uncommon), doubling its Speed in rain, and Hidden Abilit
 - **Shell Smash** *(Rare)* — Sharply boosts Attack, Special Attack, and Speed by two stages each at the cost of lowering defenses.
 - **Baton Pass** *(Rare)* — Switches out while passing its massive Shell Smash stat boosts directly to a teammate.
 - **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike to finish off faster foes.
+

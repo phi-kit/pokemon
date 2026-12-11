@@ -2,6 +2,10 @@
 
 ![Croconaw](../../../Images/gen2/0159.jpg)
 
+## Description
+
+Croconaw is a stocky, blue-scaled bipedal alligator with a heavy lower jaw, protruding fangs, and thick, muscular thighs. A cream-colored, tunic-like pattern speckled with dark-blue spots wraps around its torso and waist, resembling a draped pelt. Jagged red spines crest the top of its head and continue down its spine to the tip of its stout tail.
+
 Forty-eight backward-slanting fangs line Croconaw's jaws like barbed fishhooks, ensuring that whatever it clamps onto cannot wriggle free without tearing loose. Whenever a tooth snaps during a struggle, a sharper replacement swiftly grows back into its socket, keeping its bite perpetually lethal. Because its bumpy yellow-and-blue hide mimics a prehistoric tunic, popular lore imagines ancient hunters fashioning garments after Croconaw's pattern to channel river-predator ferocity. Beneath murky reeds, it waits motionless, betraying its presence only by two watchful ridges above the waterline.
 
 ## Family
@@ -43,3 +47,4 @@ Croconaw carries Torrent as its standard Ability to bolster Water attacks in eme
 
 - **Crunch** *(Uncommon)* — Bites down with crushing jaw force, dealing Dark-type damage with a 20% chance to reduce the target's Defense.
 - **Superpower** *(Uncommon)* — Strikes the target with overwhelming physical strength at 120 base power, lowering the user's Attack and Defense by one stage afterward.
+

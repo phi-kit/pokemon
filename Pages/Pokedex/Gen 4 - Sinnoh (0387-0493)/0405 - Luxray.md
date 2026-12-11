@@ -2,6 +2,10 @@
 
 ![Luxray](../../../Images/gen4/0405.jpg)
 
+## Description
+
+Luxray is a powerful, lion-like quadrupedal Pokémon with a sleek blue torso and legs engulfed by a massive, jagged black mane stretching across its head, neck, and shoulders. Fierce golden eyes with crimson sclerae gleam beneath heavy black fur spikes, complemented by large rounded ears with yellow interiors. Twin golden rings mark its blue forelegs, sharp white claws tip its black paws, and its long black tail terminates in a crisp four-pointed yellow star.
+
 When Luxray's golden irises ignite, its X-ray vision pierces thick walls and dense undergrowth, letting the apex feline track hidden prey or lost cubs. Sustaining that power drains vast bio-electricity, forcing it to sleep away long afternoons. Observers often wonder why so shadowy a hunter lacks the Dark typing, theorizing its black pelt instead traps solar heat to recharge between sprints. To travelers lost in northern fog, those luminous eyes appear as a guardian's lantern.
 
 ## Family
@@ -44,3 +48,4 @@ Luxray features Rivalry, an Uncommon Ability that alters damage based on the foe
 - **Electric Terrain** *(Uncommon)* — Electrifies the ground for five turns, preventing grounded Pokémon from falling asleep and boosting their Electric-type moves by 30%.
 - **Wild Charge** *(Uncommon)* — A reckless 90-power physical Electric-type charge that inflicts one-quarter recoil on the user.
 - **Crunch** *(Uncommon)* — Crunches down with sharp fangs for 80 Dark-type damage and a 20% chance to lower the target's Defense.
+

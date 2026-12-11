@@ -2,6 +2,10 @@
 
 ![Machoke](../../../Images/gen1/0067.jpg)
 
+## Description
+
+Machoke is a tall, heavily built humanoid powerhouse with dense blue-gray skin, sculpted musculature, and three prominent tan ridges crowning its broad skull. Vivid crimson vertical stripes run down the outside of its bulging forearms and calves, contrasting with its sleek black briefs and a thick black-and-gold championship belt buckled around its waist. Fierce red eyes and sharp lower fangs accentuate its imposing upper body.
+
 Strapped tightly around its waist, Machoke's heavy championship belt is no mere trophy—it is a vital limiter restraining strength that would otherwise tear through steel and stone. Polite and dependable on moving crews and construction sites, it shoulders massive girders without a single bead of sweat. Yet seasoned trainers swap hushed warnings about the day a Machoke's clasp gives out, and whether that belt is manufactured gear or living tissue.
 
 ## Family
@@ -43,3 +47,4 @@ Machoke carries Guts (Uncommon), the Rare No Guard (making all moves 100% accura
 
 - **Dynamic Punch** *(Rare)* — Strikes for 100 base Fighting damage with a guaranteed confusion effect, never missing under No Guard.
 - **Vital Throw** *(Rare)* — A -1 priority, 70-power Fighting throw that always hits regardless of accuracy or evasion.
+

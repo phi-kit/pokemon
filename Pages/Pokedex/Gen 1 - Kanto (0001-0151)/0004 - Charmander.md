@@ -2,6 +2,10 @@
 
 ![Charmander](../../../Images/gen1/0004.jpg)
 
+## Description
+
+Charmander is a slender, upright bipedal lizard with bright orange-red scales along its back and head and a smooth cream-colored belly extending down the underside of its tail. It has large teal-blue eyes, a rounded snout with tiny nostrils, and short arms and legs tipped with small white claws. A steady, flickering yellow-and-orange flame burns perpetually at the tip of its tapered tail.
+
 A steady flame burns at the tip of Charmander's tail from the moment it hatches, flaring brightly when excited and flickering weakly when exhausted or caught in cold rain. In rocky mountain valleys, young Charmander huddle beneath overhangs during storms, listening to the crackle of their tails for reassurance. Trainers have long debated whether the flame truly governs its lifespan or simply mirrors its metabolic heat, though mountain guides swear a dying ember still refuses to go out while its partner keeps fighting.
 
 ## Family
@@ -43,3 +47,4 @@ Charmander's standard Ability is Blaze, an Uncommon starter Ability that powers 
 
 - **Flare Blitz** *(Uncommon)* — Cloaks the user in fire for a reckless 120-power charge that deals recoil damage, thaws the user if frozen, and may inflict a burn.
 - **Inferno** *(Rare)* — Engulfs the target in an intense firestorm with 100 base power and 50% accuracy that guarantees a burn whenever it connects.
+

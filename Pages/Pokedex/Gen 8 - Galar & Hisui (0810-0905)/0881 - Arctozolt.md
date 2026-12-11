@@ -2,6 +2,10 @@
 
 ![Arctozolt](../../../Images/gen8/0881.jpg)
 
+## Description
+
+Arctozolt is a quirky, lopsided chimera Pokémon pairing the small, bright yellow-and-green avian upper half of a raptor with a bulky, icy pale-blue marine lower body. Its shivering yellow head features drooping eyes, rosy cheeks, and a frozen blue droplet hanging from its beak, contrasting with its thick, ice-crusted blue hindquarters. Wide, flipper-like hind fins and a broad, flat blue tail fin extend from its frosty lower half.
+
 Arctozolt's trembling, ice-encrusted upper half continually shivers to generate electric charges stored inside the frozen fat of its bulky lower body. Because its mismatched halves move at wildly different speeds, it waddles awkwardly across snowy tundras, pausing to catch its breath between sparks. Researchers examining Galar's fossil records suspect the true prehistoric Pokémon that donated these pieces were once apex rivals—or symbiotic Ice Age neighbors—forced together by hasty modern excavation.
 
 ## Family
@@ -44,3 +48,4 @@ Arctozolt features Volt Absorb (Uncommon) to absorb Electric attacks and Static 
 - **Bolt Beak** *(Rare)* — Shared only with Dracozolt, this 85-power Electric-type strike doubles to 170 base power whenever Arctozolt strikes before its target.
 - **Freeze-Dry** *(Rare)* — A 70-power Ice-type special attack that breaks through Water- and Ground-type walls.
 - **Icicle Crash** *(Uncommon)* — An 85-power Ice-type physical attack with a 30% flinch rate, completing the coveted BoltBeam coverage.
+

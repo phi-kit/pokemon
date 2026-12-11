@@ -2,6 +2,10 @@
 
 ![Bombirdier](../../../Images/gen9/0962.jpg)
 
+## Description
+
+Bombirdier is a large, gangly stork Pokémon with crisp white body plumage, broad black-tipped wings, and long, thin dark-gray legs. Its long, sharp, pale-gray beak is accented by a bold black mask around fierce yellow eyes and a spiky white head crest. Hanging from its throat and chest is a wide, apron-like pouch of white and dark-gray feathers folded upward into a deep sling.
+
 Soaring effortlessly over rocky cliffs, Bombirdier folds its feathered chest apron into a makeshift pouch loaded with pebbles, shells, and glittering stones. It delights in dropping heavy payloads from great heights just to hear the crash below, sometimes scattering rocks across mountain trails for sheer amusement. Hikers in West Province wear reinforced hats during nesting season, and folklore claims a Bombirdier that drops a shiny stone near your camp is testing your reflexes.
 
 ## Family
@@ -45,3 +49,4 @@ Bombirdier has Big Pecks and Keen Eye as standard Abilities, but shines with its
 - **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before immediately switching Bombirdier out.
 - **Stone Edge** *(Uncommon)* — Stabs the target with sharpened stones for high-crit Rock-type damage, heavily amplified by Rocky Payload.
 - **Knock Off** *(Uncommon)* — Deals boosted Dark-type STAB damage while stripping away the target's held item.
+

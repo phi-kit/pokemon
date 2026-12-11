@@ -2,6 +2,10 @@
 
 ![Oshawott](../../../Images/gen5/0501.jpg)
 
+## Description
+
+Oshawott is a small, bipedal sea-otter Pokémon with a round white head, light blue torso, and dark blue stubby feet and flat tail. Its face features small dark-blue triangular ears, an oval brown nose, dark oval eyes, and three tiny freckles on each cheek. A pale yellow, scalloped shell called a scalchop rests prominently in the center of its belly.
+
 Oshawott keeps a detachable scalchop on its belly grown from the exact same keratinous material as its sharp claws, drawing it like a miniature blade to slice open tough berries or parry incoming strikes. Along Unova's misty riverbanks, young otters polish their shells with river silt until they gleam like porcelain. Riverfolk folklore claims that a cracked scalchop never heals whole; instead, older Oshawott bequeath chipped shells to fledglings as lucky talismans before vanishing downstream to train.
 
 ## Family
@@ -43,3 +47,4 @@ Oshawott has the standard starter ability Torrent, strengthening Water-type atta
 
 - **Razor Shell** *(Uncommon)* — Originally the signature move of Oshawott's line, slashing the target with a sharp scalchop shell with a 50% chance to lower its Defense.
 - **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water that deals special damage and has a 20% chance to confuse the foe.
+

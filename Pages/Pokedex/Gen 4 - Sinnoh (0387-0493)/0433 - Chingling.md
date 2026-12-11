@@ -2,6 +2,10 @@
 
 ![Chingling](../../../Images/gen4/0433.jpg)
 
+## Description
+
+Chingling is a tiny, floating bell-shaped Pokémon with a glossy golden-yellow spherical body, a wide red-and-white striped cord tied around its upper rim with two trailing ends, and a small rounded loop atop its head. Its cheerful face features wide, curved dark eyes and a tiny open mouth, while two miniature stubby yellow limbs jut from its sides. Inside its hollow lower rim sits a small round clapper, completing its miniature bell anatomy.
+
 Each hop of a Chingling rings the orb-like bell nestled in its throat, sending high-frequency chimes that deafen predators and echo across mountain valleys. Communicating with companions through complex rhythmic patterns, it leaps tirelessly between bamboo groves and temple eaves. Shrine keepers treasure its clear, resonant voice as an omen of good fortune, and rural superstition holds that hearing three rapid chimes at midnight signals a hidden spirit nearby.
 
 ## Family
@@ -43,3 +47,4 @@ Chingling's sole Ability is Levitate, an Uncommon Ability that keeps it suspende
 
 - **Uproar** *(Uncommon)* — Attacks in a three-turn sonic outburst that wakes sleeping Pokémon and prevents any Pokémon on the field from falling asleep.
 - **Last Resort** *(Rare)* — A 140-power Normal-type finisher usable only after every other known move has been executed in battle.
+

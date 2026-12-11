@@ -2,6 +2,10 @@
 
 ![Sylveon](../../../Images/gen6/0700.jpg)
 
+## Description
+
+Sylveon is a graceful, quadrupedal fox-like Pokémon covered in creamy white fur with soft pastel-pink accents on its long rabbit-like ears, lower legs, and fluffy curved tail. Two intricate, pale-pink and white bows—one perched behind its left ear and another around its neck—each sprout a pair of long, flowing pink-and-blue-tipped ribbons. Large, luminous sky-blue eyes with white highlights and a delicate cat-like smile define its gentle face.
+
 Wrapping ribbon-like feelers gently around its trainer's arm, Sylveon releases a soothing aura that erases hostility and mends tense hearts on contact. In battle, those deceptively delicate ribbons lash out with Pixilate-charged fury, easily overpowering dragons many times its size. Fairy-tale scholars note that medieval Kalosian tapestries depict Sylveon slaying rampaging wyrms not through brute rage, but by calming the beasts just long enough to strike unguarded scales.
 
 ## Family
@@ -45,3 +49,4 @@ Sylveon has Cute Charm as its standard ability, giving contact attackers of the 
 - **Misty Terrain** *(Rare)* — Covers the ground in fairy mist for five turns, protecting grounded Pokémon from status ailments and halving incoming Dragon-type damage.
 - **Hyper Voice** *(Uncommon)* — A sound-based spread attack that bypasses Substitutes and, when paired with Pixilate, becomes Sylveon's premier Fairy-type STAB weapon.
 - **Moonblast** *(Uncommon)* — Channels lunar light for 95-base-power Fairy-type damage with a 30% chance to lower the target's Special Attack.
+

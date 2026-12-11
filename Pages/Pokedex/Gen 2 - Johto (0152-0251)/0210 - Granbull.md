@@ -2,6 +2,10 @@
 
 ![Granbull](../../../Images/gen2/0210.jpg)
 
+## Description
+
+Granbull is a burly, lavender-purple bipedal bulldog with thick forearms, broad shoulders, and a heavy, underslung jaw sporting two massive white lower tusks. Black spiked bands wrap around its neck and wrists like heavy collars and cuffs. Small, dark-tipped drooping ears and stern, shadowed eyes give its blocky face an imposing profile.
+
 Weighed down by a massive jaw and formidable tusks, Granbull often tilts its head backward just to stay balanced. Though its fearsome silhouette sends muggers sprinting down alleyways, it is remarkably gentle and timid, biting only in sheer panic when ambushed from behind. Street folklore affectionately celebrates it as the ultimate gentle giant—a soft-hearted guardian that lets neighborhood children drape flower garlands over its fangs while scaring off trouble with a single sleepy yawn.
 
 ## Family
@@ -44,3 +48,4 @@ Granbull possesses Intimidate and the Uncommon Ability Quick Feet, which boosts 
 
 - **Play Rough** *(Uncommon)* — Unleashes a powerful physical Fairy-type mauling with a 10% chance to reduce the target's Attack.
 - **Outrage** *(Uncommon)* — Rampages with 120-power Dragon-type fury for two to three turns before becoming confused.
+

@@ -2,6 +2,10 @@
 
 ![Sunkern](../../../Images/gen2/0191.jpg)
 
+## Description
+
+Sunkern is a tiny, plump, teardrop-shaped yellow seed with three vertical dark-brown stripes running down its rounded body. A single slender green sprout with two small leaves emerges from the very top of its pointed crown. Small black eyes and a tiny mouth sit cleanly on the smooth front of its hull.
+
 Descending softly from morning skies onto dewy meadows, Sunkern sustains itself almost entirely on droplets trembling beneath broad leaves. Defenseless against hungry Spearow, it can only rattle its tiny sprout in desperate protest while conserving every ounce of energy for growth. Trainers have long joked about its legendary frailty, once ranking it the weakest creature in the known Pokédex, yet gardeners revere its quiet patience. Given nothing more than morning dew and a Sun Stone, this humble seed holds an entire bloom inside.
 
 ## Family
@@ -43,3 +47,4 @@ Sunkern possesses Chlorophyll and the Uncommon Ability Solar Power, which boosts
 
 - **Endeavor** *(Uncommon)* — Cuts the target's HP down to match the user's own remaining HP, dangerous when Sunkern is at 1 HP.
 - **Synthesis** *(Uncommon)* — Absorbs sunlight to recover HP, healing two-thirds of its health under harsh sun.
+

@@ -2,6 +2,10 @@
 
 ![Rolycoly](../../../Images/gen8/0837.jpg)
 
+## Description
+
+Rolycoly is a small, craggy lump-of-coal Pokémon composed of jagged, charcoal-black rock with a single glowing crimson eye set deep into its faceted front face. Its lower half forms a rounded, wheel-like rocky base rimmed with a bright orange-red fiery edge. Uneven stony ridges jut from its top and sides, giving it a rough, mineral silhouette.
+
 Rolling swiftly over jagged cavern floors on its single wheel-like foot, Rolycoly pierces pitch-black mineshafts with the glowing crimson light of its solitary eye. Centuries ago, every Galarian cottage relied on chunks of coal shed from its rocky body to keep winter hearths burning bright. Miners still tap their lanterns in salute whenever one whirs past, believing a sighted Rolycoly brings steady air and safe tunnels.
 
 ## Family
@@ -43,3 +47,4 @@ Rolycoly features Steam Engine (Rare, exclusive to its evolutionary line), which
 
 - **Smack Down** *(Uncommon)* — Hurls a rock to deal damage and ground Flying-type or Levitating targets.
 - **Rapid Spin** *(Uncommon)* — Spins rapidly to remove entry hazards while boosting Speed by one stage.
+

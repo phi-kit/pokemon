@@ -2,6 +2,10 @@
 
 ![Crustle](../../../Images/gen5/0558.jpg)
 
+## Description
+
+Crustle is a massive, heavy-bodied crab Pokémon with a terracotta-orange exoskeleton, six thick, pointed legs, and two oversized, blocky pincers. Resting squarely atop its back is a towering, rectangular slab of stratified brown and tan sedimentary rock, complete with a cracked, grassy-gray top edge. Its small head peeks out from beneath the colossal stone block, showing stern eyes and short antennae.
+
 Hoisting layered geological slabs weighing hundreds of pounds, Crustle marches endlessly across arid badlands, using its boulder both as mobile fortress and battering ram. When two rivals clash over territory, they slam their stone shells together with thunderous cracks until one fractures and forces the defeated carrier to retreat in shame. Geologists marvel at how its strata record ancient landscapes, while desert tales describe whole rocky outcrops uprooting themselves like living mesas at dusk.
 
 ## Family
@@ -44,3 +48,4 @@ Crustle retains Sturdy, the Uncommon Shell Armor, and the Uncommon Hidden Abilit
 - **Shell Smash** *(Rare)* — Crustle's signature setup move, boosting Attack, Special Attack, and Speed by two stages at once—reliably triggered behind Sturdy.
 - **Rock Wrecker** *(Rare)* — Fires an enormous slab of rock for 150 physical base power, forcing Crustle to recharge on the following turn.
 - **X-Scissor** *(Uncommon)* — Slashes the target with crossed claws for reliable 80-power physical Bug-type STAB damage.
+

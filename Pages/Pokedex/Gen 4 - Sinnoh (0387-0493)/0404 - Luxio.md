@@ -2,6 +2,10 @@
 
 ![Luxio](../../../Images/gen4/0404.jpg)
 
+## Description
+
+Luxio is a lithe, medium-sized feline Pokémon with sky-blue fur on its head, back, and legs, and thick black fur forming a jagged ruff around its neck, belly, and hindquarters. Its angular head features large rounded ears with yellow interiors, sharp yellow eyes with red sclerae, and a spiky blue-and-black crest. Twin yellow bands wrap around its forelegs, black paws tipped with white claws anchor its stride, and a slender black tail finishes in a bright yellow star.
+
 Sharp claws laced with surging voltage allow Luxio to fell prey with a single grazing swipe, yet this proud lynx rarely hunts alone. Members of a pride clasp their star-tipped tails together, sharing steady electrical pulses like a living circuit to coordinate ambushes and comfort wounded kin. Trainers often compare its unruly mane and fierce stance to a spirited adolescent testing its newfound spark. Mountain folklore warns that when a pack's linked tails glow in unison, lightning soon answers from above.
 
 ## Family
@@ -43,3 +47,4 @@ Luxio's standard Abilities are Rivalry, an Uncommon gender-based damage modifier
 
 - **Thunder Fang** *(Uncommon)* — Chomps with charged fangs for 65 physical Electric-type damage with separate 10% chances to paralyze or flinch.
 - **Wild Charge** *(Uncommon)* — Shrouds the user in electricity for a 90-power physical tackle that deals one-quarter recoil damage.
+

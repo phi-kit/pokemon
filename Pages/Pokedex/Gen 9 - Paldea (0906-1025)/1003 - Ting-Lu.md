@@ -2,6 +2,10 @@
 
 ![Ting-Lu](../../../Images/gen9/1003.jpg)
 
+## Description
+
+Ting-Lu is a colossal, quadrupedal moose-like Pokémon built from massive, cracked slabs of dark brown earth and jagged obsidian-gray rock. Resting securely atop its broad, rocky head like a heavy crown is a weathered, turquoise-and-bronze ritual vessel with ornate relief carvings, framing glowing, pale-yellow slit eyes. Its colossal, boulder-like shoulders, pillar-like legs, and jagged rocky antlers create a monumental, earthen silhouette.
+
 Forged from the fear poured into an ancient ritual vessel over centuries, Ting-Lu wears a massive bronze-like bowl atop its stony elk-like head. Whenever it brings its heavy skull crashing down, fissures yawn open across canyons and its Vessel of Ruin dulls the special power of nearby rivals. Though it moves with ponderous calm, geologists speculate its subterranean tremors once reshaped Paldea's northern badlands. Local legends claim the cracks in its earthen hide leak dark sediment whenever the land itself remembers an old famine.
 
 ## Family
@@ -45,3 +49,4 @@ Ting-Lu features the signature Ability Vessel of Ruin (Unique), reducing the Spe
 - **Ruination** *(Rare)* — Shared exclusively by the Treasures of Ruin, this move guarantees halving the target's current HP regardless of its bulk.
 - **Fissure** *(Uncommon)* — Opens a chasm in the earth that instantly knocks out grounded targets if it lands.
 - **Whirlwind** *(Uncommon)* — Forces the target to switch out to a random party member, racking up entry hazard damage.
+

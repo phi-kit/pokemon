@@ -2,6 +2,10 @@
 
 ![Cherubi](../../../Images/gen4/0420.jpg)
 
+## Description
+
+Cherubi is a tiny, round plant Pokémon consisting of two glossy crimson-pink cherry spheres joined by a shared green stem topped with a single bright-green leaf. The larger sphere serves as its main body, featuring big cheerful dark eyes, a tiny smile, and two stubby pink feet beneath it. The smaller, secondary sphere hangs to the side with a sleepy, closed-eye expression, giving the Pokémon a distinctive twin-cherry profile.
+
 Swinging cheerfully beside its main head, Cherubi's smaller twin berry swells with concentrated sunlight and mouthwatering sweetness. As that secondary sphere ripens to a glossy crimson, it fuels the little Pokémon's growth until evolution nears—yet it also makes Cherubi a prized target for hungry Starly. Community lore often chuckles over the odd paradox of a living battery that doubles as a renewable orchard delicacy. Orchard keepers nevertheless guard wild Cherubi fiercely, believing orchards where they thrive yield the juiciest summer harvests.
 
 ## Family
@@ -43,3 +47,4 @@ Cherubi's sole Ability is Chlorophyll, an Uncommon sun-synergy trait that double
 
 - **Morning Sun** *(Rare)* — Restores the user's HP based on the weather, healing two-thirds of its maximum HP under harsh sunlight.
 - **Petal Dance** *(Uncommon)* — Attacks continuously with a 120-power Grass-type storm for two to three turns before confusing the user.
+

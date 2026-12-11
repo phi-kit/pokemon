@@ -2,6 +2,10 @@
 
 ![Runerigus](../../../Images/gen8/0867.jpg)
 
+## Description
+
+Runerigus is a floating, spectral Pokémon composed of dark, smoky shadow-matter binding together five cracked, weathered gray stone slabs etched with glowing crimson Nordic-style rune carvings. The ancient stone fragments align to form a rough serpent-dragon silhouette with a curling tail, jagged jaws, and a fierce, glaring red eye shining from within the dark smoky core. Wispy black tendrils bridge the gaps between the levitating carved stones.
+
 Awakened when a wandering Yamask absorbed a wicked ancient curse carved into stone tablets, Runerigus binds its shattered slate fragments together with twisting shadow-energy. Should anyone brush against its glowing crimson runes, the creature forces them to witness the horrific memories etched across its stone plates. Ruin explorers in the Dusty Bowl treat every cracked rune slab with reverent dread, believing the jagged serpent motif warns trespassers that Galar's oldest tombs remember every thief who disturbed their slumber.
 
 ## Family
@@ -46,3 +50,4 @@ Runerigus possesses only one Ability, Wandering Spirit (Unique). Whenever an opp
 - **Poltergeist** *(Rare)* — A 110-power Ghost-type physical attack that animates the target's held item against it, failing only if the foe holds no item.
 - **Memento** *(Rare)* — Causes Runerigus to faint in order to harshly lower the target's Attack and Special Attack by two stages.
 - **Trick Room** *(Uncommon)* — Reverses turn order for five turns, letting slow Runerigus move first.
+

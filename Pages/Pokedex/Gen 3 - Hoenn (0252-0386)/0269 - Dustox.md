@@ -2,6 +2,10 @@
 
 ![Dustox](../../../Images/gen3/0269.jpg)
 
+## Description
+
+A stout, purple-bodied moth with four broad lime-green wings edged in jagged red scallops and marked with bold crimson oval spots. Thick, feathery yellow antennae sweep out from its head above large, glowing yellow eyes and a small red snout. Four tiny green legs extend from its plump abdomen.
+
 Drawn irresistibly toward glowing streetlamps after dusk, nocturnal Dustox swarms descend upon unsuspecting towns, stripping boulevard trees bare before dawn breaks. Each beat of its broad, moth-like wings sheds clouds of microscopic toxic powder that paralyze foes and choke the night air, while twin feathery antennae home in on distant leaves. Yet despite its pestilent reputation among city groundskeepers, nostalgic folklore paints a gentler portrait of Dustox fluttering across moonlit lakes, scattering faint bioluminescent motes during seasonal migrations.
 
 ## Family
@@ -45,3 +49,4 @@ Dustox possesses Shield Dust (Uncommon) to negate secondary attack effects like 
 - **Quiver Dance** *(Rare)* — A potent setup dance that boosts Special Attack, Special Defense, and Speed by one stage each.
 - **Silver Wind** *(Uncommon)* — Attacks with powdery Bug-type energy that carries a 10% chance to boost Attack, Defense, Special Attack, Special Defense, and Speed.
 - **Moonlight** *(Uncommon)* — Draws upon lunar light to restore 50% of its maximum HP in normal weather, or two-thirds in harsh sunlight.
+

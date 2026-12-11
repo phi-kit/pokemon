@@ -2,6 +2,10 @@
 
 ![Zamazenta](../../../Images/gen8/0889.jpg)
 
+## Description
+
+Zamazenta is a powerful, heavily built wolf-like Pokémon with deep crimson fur across its torso and limbs, a navy-blue-and-gold crest framing its head, and flowing cyan-blue accents along its flanks and tail. In its Hero of Many Battles form, its scarred cheek and muscular frame appear unarmored; in its Crowned Shield form, an immense, ornate golden-and-red shield-like mane encases its entire front chest, shoulders, and face like heavy fortress armor. Intense yellow eyes and thick, sturdy legs anchor its stalwart silhouette.
+
 Clad in gleaming golden armor that deflects even the fiercest Max Moves, Zamazenta earned the title Fighting Master's Shield during Galar's first Darkest Day. When cornered, it transforms into a living fortress of steel and crimson fur, charging headlong like a meteor to shatter enemy ranks. Old tavern ballads around Wedgehurst claim its scarred snout was earned shielding frightened villagers from falling wishing stars, standing motionless through three nights of scarlet lightning.
 
 ## Family
@@ -48,3 +52,4 @@ Zamazenta possesses only one Ability, Dauntless Shield (Unique). Upon entering b
 - **Behemoth Bash** *(Unique)* — Zamazenta's signature 100-power Steel-type physical slam (transformed from Iron Head in Crowned Shield form) that deals double damage to Dynamaxed targets.
 - **Wide Guard** *(Rare)* — Protects Zamazenta and its allies from multi-target spread moves for the turn.
 - **Body Press** *(Uncommon)* — Harnesses Zamazenta's Dauntless Shield-boosted Defense stat to deliver crushing Fighting-type STAB damage.
+

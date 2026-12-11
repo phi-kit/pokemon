@@ -2,6 +2,10 @@
 
 ![Darumaka](../../../Images/gen5/0554.jpg)
 
+## Description
+
+Darumaka is a small, round, roly-poly Pokémon with bright red-orange fur, a cream-colored face, and three glowing yellow oval spots aligned across its belly. Thick, jagged flame-shaped yellow eyebrows arch over its wide, dark oval eyes and broad toothy grin. Tiny stubby hands and feet tuck easily against its plump, egg-shaped body.
+
 Driven by an internal furnace burning past a thousand degrees, Darumaka bounces tirelessly across arid ridges until its flames subside, at which point it tucks in its limbs and drifts into stone-still slumber. Ancient travelers treasured its remarkably warm droppings as pocket hand-warmers during bitter mountain crossings. In mountain villages, families still paint wishing charms modeled on its round silhouette, believing a sleeping Darumaka beside the hearth stores good fortune until its fire wakes again.
 
 ## Family
@@ -47,3 +51,4 @@ Darumaka has the Uncommon ability Hustle, which raises its Attack by 50% at the 
 
 - **Belly Drum** *(Rare)* — Sacrifices half of Darumaka's maximum HP to immediately maximize its Attack stat to +6 stages.
 - **Flare Blitz** *(Uncommon)* — Cloaks Darumaka in blazing fire for a 120-power physical charge with recoil and a 10% burn chance.
+

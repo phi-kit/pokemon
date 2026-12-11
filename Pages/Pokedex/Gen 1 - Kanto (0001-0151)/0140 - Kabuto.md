@@ -2,6 +2,10 @@
 
 ![Kabuto](../../../Images/gen1/0140.jpg)
 
+## Description
+
+Kabuto is a small, low-slung horseshoe-crab-like creature completely covered by a smooth, domed, dark brown elliptical carapace marked with two small black dot-like eyespots on top. Hidden beneath its protective shell is a shadowy black underside housing four short, pointed yellow legs and two glowing, fiery red eyes peering out from the darkness.
+
 Skittering along dimly lit seabeds three hundred million years ago, Kabuto relied on its dome-shaped carapace for protection while hiding motionless under silt. Even when buried, a pair of luminescent secondary eyes atop its shell kept watch for approaching threats, and rare living specimens are still rumored to lurk in isolated coastal caves. Fossil hunters treat intact Kabuto imprints as austere omens of order, contrasting sharply with the rowdy folklore surrounding its spiral-shelled rival.
 
 ## Family
@@ -45,3 +49,4 @@ Kabuto has Swift Swim (Uncommon, doubling Speed in rain) and Battle Armor (Uncom
 
 - **Rapid Spin** *(Uncommon)* — Clears entry hazards from the user's side while raising Speed by one stage.
 - **Aqua Jet** *(Uncommon)* — Lunges with +1 priority for 40 base physical Water damage.
+

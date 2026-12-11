@@ -2,6 +2,10 @@
 
 ![Munchlax](../../../Images/gen4/0446.jpg)
 
+## Description
+
+Munchlax is a stout, chubby bipedal Pokémon with shaggy dark-teal fur, a cream-colored face and lower jaw, and a jagged cream patch on its rounded belly. Its wide, rounded head features two pointed triangular ears, large dark eyes, and a wide mouth with two tiny pointed fangs peeking from the upper lip. Short, stubby arms and flat, clawed cream feet support its heavy, pear-shaped build.
+
 Swallowing whole meals without chewing, Munchlax hides emergency snacks inside its shaggy fur and digests even rotten scraps thanks to formidable stomach acids. It wanders forest trails at a sleepy pace, forgetting the food tucked into its coat until hunger strikes again. Ranchers view its bottomless appetite with bewildered fondness, passing around playful folklore that a Munchlax once slept through a blizzard simply by dreaming of berry orchards.
 
 ## Family
@@ -42,3 +46,4 @@ Munchlax can have Pickup or Thick Fat, an Uncommon defensive Ability that halves
 
 - **Belly Drum** *(Rare)* — Cuts the user's HP in half to immediately maximize its Attack stat to +6 stages.
 - **Recycle** *(Uncommon)* — Recovers a previously consumed held item, such as a Berry, so it can be used again.
+

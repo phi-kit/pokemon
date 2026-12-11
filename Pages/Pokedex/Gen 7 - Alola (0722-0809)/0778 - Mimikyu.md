@@ -2,6 +2,10 @@
 
 ![Mimikyu](../../../Images/gen7/0778.jpg)
 
+## Description
+
+Mimikyu is a small, hunched Pokémon entirely shrouded in a tattered, pale-yellow rag crudely fashioned to resemble a lopsided Pikachu, complete with scrawled black-crayon eyes, scribbled orange-red cheeks, a jagged mouth, and a drooping, bent-over ear. Two tiny, glowing dark eyes peer out through a pair of small pinholes in the lower chest of the ragged cloth, while a dark, shadowy mass peeks from beneath the frayed hem. A flat, lightning-bolt-shaped wooden stick juts out from its rear like a makeshift tail.
+
 Shunning sunlight to preserve its fragile form, Mimikyu drapes itself in a hand-stitched rag resembling Pikachu in a desperate bid for human affection. Its Disguise absorbs a single blow by snapping the costume's wooden neck, while anyone foolish enough to peek beneath the cloth reportedly falls ill or perishes from terror. Community lore endlessly speculates whether the shadow inside is a forgotten spirit or an eldritch parasite born of envy, and urban legends warn of abandoned supermarkets echoing with lonely sewing needles.
 
 ## Family
@@ -48,3 +52,4 @@ Mimikyu possesses the Unique Ability Disguise, exclusive to itself. Disguise com
 
 - **Play Rough** *(Uncommon)* — A Fairy-type physical attack that roughhouses the target with a 10% chance to lower its Attack.
 - **Shadow Sneak** *(Uncommon)* — A +1 priority Ghost-type physical strike that extends Mimikyu's shadow to finish off weakened opponents.
+

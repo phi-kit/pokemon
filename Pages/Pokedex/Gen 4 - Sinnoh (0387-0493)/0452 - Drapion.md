@@ -2,6 +2,10 @@
 
 ![Drapion](../../../Images/gen4/0452.jpg)
 
+## Description
+
+Drapion is a massive, heavily armored scorpion Pokémon with a dark-purple segmented exoskeleton, pale-lilac armored bands, and an imposing, wide-shouldered upper body mounted on a thick, quadrupedal lower torso. Two extraordinarily long, accordion-like segmented arms sprout from the sides of its head, each ending in huge, spiked pincers, while its thick tail curves behind it with a jagged twin-pronged stinger. Slanted red-and-black eyes glare above a serrated, fanged jaw, completing its formidable silhouette.
+
 Known across ancient desert trade routes as the "Demon of the Sands," Drapion trades its pre-evolved vulnerability for thick, obsidian-hued armor capable of shrugging off heavy blows. Its colossal arms possess enough hydraulic force to crumple a steel vehicle into scrap, while a 180-degree rotating neck leaves no blind spot for flanking foes. Caravan folklore warns that whenever dusk winds carry the dry click of shifting carapace plates, travelers must extinguish their lanterns or face an ambush without warning.
 
 ## Family
@@ -45,3 +49,4 @@ Drapion carries Battle Armor, an Uncommon trait protecting against critical hits
 - **Cross Poison** *(Uncommon)* — A high-crit 70-power Poison-type slash with a 10% poison chance that hits devastatingly hard when paired with Sniper.
 - **Night Slash** *(Uncommon)* — A swift 70-power Dark-type slash with an increased critical-hit ratio designed to trigger Sniper.
 - **Toxic Spikes** *(Uncommon)* — Lays down venomous entry hazards that poison—or badly poison with two layers—grounded foes entering battle.
+

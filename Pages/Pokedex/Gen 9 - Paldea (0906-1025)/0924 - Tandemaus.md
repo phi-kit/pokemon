@@ -2,6 +2,10 @@
 
 ![Tandemaus](../../../Images/gen9/0924.jpg)
 
+## Description
+
+Tandemaus is a pair of identical, tiny, bipedal mouse Pokémon standing side by side with pale off-white fur and oversized, rounded ears. Each mouse has simple black dot eyes, a minuscule pink nose, pale gray torso markings resembling a shirt or shorts, and stubby little arms and feet. Their smooth, rounded silhouettes are completed by short, thin tails curving neatly behind them.
+
 Functioning seamlessly as a single inseparable duo, Tandemaus shares every crumb of scavenged food down to the exact half. Their razor-sharp incisors slice fallen cloth and bark into tidy bedding, enabling them to build cozy burrows almost anywhere in Paldea. Curious researchers still puzzle over how this pair operates in uncanny psychic-like unison, joking that two mice sharing one Poké Ball invented cooperative multitasking long before humans did.
 
 ## Family
@@ -42,3 +46,4 @@ Tandemaus has Run Away and Pickup as standard Abilities. Its Hidden Ability, Own
 
 - **Double Hit** *(Uncommon)* — Slams the target twice in a row with synchronized Normal-type strikes, breaking Focus Sashes and Substitutes.
 - **Super Fang** *(Uncommon)* — Chomps down hard with sharp front teeth to cut the target's remaining HP directly in half.
+

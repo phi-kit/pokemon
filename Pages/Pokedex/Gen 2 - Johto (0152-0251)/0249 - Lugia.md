@@ -2,6 +2,10 @@
 
 ![Lugia](../../../Images/gen2/0249.jpg)
 
+## Description
+
+Lugia is a colossal, sleek, silver-white avian-dragon with a long, smooth neck, a pale-blue underbelly, and immense, hand-like wings ending in broad, finger-like feathers. Dark-blue, jagged armored plates line its spine down to its long tail, which ends in two dark-blue spikes. Sharp dark-blue masks sweep backward from its narrow, fierce eyes, giving its streamlined head an aerodynamic profile.
+
 Known as the guardian of the seas, Lugia slumbers in deep oceanic trenches precisely because even a gentle beat of its massive silver wings can level houses and stir forty-day storms. Once perched atop Ecruteak's twin spires before fire shattered the peace, it retreated beneath the waves to spare the surface world from its terrible might. Sailors stranded in Whirl Islands tempests still pray for a telepathic whisper in the gale—the calm sign that Lugia is guiding them home.
 
 ## Family
@@ -46,3 +50,4 @@ Lugia has Pressure as its standard Ability to exhaust opponents' PP. Its Rare Hi
 - **Aeroblast** *(Unique)* — Lugia's signature 100-power Flying-type vortex fires a concentrated blast of air with an elevated critical-hit ratio.
 - **Whirlwind** *(Uncommon)* — Blows the target away with a gale from its wings, forcing it to switch out and erasing any stat boosts.
 - **Recover** *(Uncommon)* — Restores 50% of its max HP, repeatedly reactivating Multiscale to wall even the strongest Legendary attackers.
+

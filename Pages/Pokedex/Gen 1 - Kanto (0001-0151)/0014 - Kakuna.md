@@ -2,6 +2,10 @@
 
 ![Kakuna](../../../Images/gen1/0014.jpg)
 
+## Description
+
+Kakuna is a stout, teardrop-shaped yellow cocoon with a smooth, slightly segmented shell that tapers to a pointed crown and a rounded lower tip. Two flat, wing-like armor plates fold across its torso like a high-collared cloak, subtly outlining tucked-in limbs beneath. Its narrow, triangular black eyes peer menacingly from a shadowed brow near the top of its casing.
+
 Suspended silently beneath mossy boughs, Kakuna appears lifeless while its internal organs rapidly reorganize, generating so much metabolic heat that its pale yellow husk feels feverishly warm to the touch. Though practically immobile, it can still twitch subtly and extend a hidden poison barb if careless travelers poke its shell. Woodland guides warn novices never to disturb silent clusters of hanging Kakuna, whispering that the faint, rhythmic hum vibrating inside their shells is actually a coordinated hive countdown before a swarm emerges.
 
 ## Family
@@ -44,3 +48,4 @@ Kakuna's only Ability is Shed Skin, an Uncommon trait providing a 30% chance at 
 
 - **Iron Defense** *(Uncommon)* — Reinforces its outer shell to sharply boost Defense by two stages while awaiting evolution.
 - **Electroweb** *(Uncommon)* — Shoots an electrified net that damages foes and slows them down by one stage.
+

@@ -2,6 +2,10 @@
 
 ![Gourgeist](../../../Images/gen6/0711.jpg)
 
+## Description
+
+Gourgeist is a slender, upright pumpkin-ghost Pokémon with a bulbous, striped orange-and-brown gourd forming its lower body and a sleek, pale-cream upper torso shaped like a high-collared bodice. Its small, round head bears glowing yellow eyes, a mischievous smile, and two enormous, braided dark-pink hair-like appendages that curl downward into clawed, hand-like tips. Like its pre-evolution, its physical height and bulk span four distinct size classes.
+
 On moonless autumn nights, Gourgeist drifts down quiet cobblestone lanes chanting an enchanting, sorrowful melody that is said to lay a wasting curse upon anyone who listens too long. Should a victim fall within reach, it coils its hair-like arms tightly around them and hums in cheerful rhythm as their vitality ebbs away. Old almanacs warn families never to unlatch the door when a rhythmic knocking echoes after midnight, lest a wandering Gourgeist invite itself inside for harvest.
 
 ## Family
@@ -49,3 +53,4 @@ Gourgeist carries Pickup and Frisk as standard abilities, scouting opposing held
 - **Trick-or-Treat** *(Rare)* — Signature to the Pumpkaboo line, bestowing the Ghost type onto the target in addition to its existing types.
 - **Phantom Force** *(Rare)* — Vanishes on turn one and delivers a 90-base-power Ghost-type strike on turn two, shattering protective moves like Protect and Detect.
 - **Explosion** *(Uncommon)* — Detonates in a massive 250-base-power Normal-type blast hitting all adjacent Pokémon at the cost of fainting the user.
+

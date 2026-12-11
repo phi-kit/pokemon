@@ -2,6 +2,10 @@
 
 ![Dragalge](../../../Images/gen6/0691.jpg)
 
+## Description
+
+Dragalge is a tall, sinuous sea-dragon Pokémon with a narrow, segmented purple-and-brown body and a long, coiling tail edged in tattered fins. Expansive, frond-like crimson and maroon appendages sprout from its crown, shoulders, and spine, flaring outward like drifting seaweed. A long, slender snout tipped with red sits below fierce, narrow crimson eyes, giving its floating silhouette an ornate, aquatic majesty.
+
 Lurking within cold, sunless trenches, Dragalge spews a virulent toxin capable of corroding a tanker's steel hull in moments, turning entire shipwrecks into its exclusive domain. Sailors dread crossing the jagged coral reefs it claims, as trespassers rarely return with intact vessels. Popular community lore treats Dragalge as the vengeful guardian of polluted seas, imagining its Dragon/Poison venom as the ocean's immune response against industrial spills and careless mariners.
 
 ## Family
@@ -45,3 +49,4 @@ Dragalge features Poison Point and the Uncommon Poison Touch as standard abiliti
 - **Venom Drench** *(Rare)* — Showers any poisoned opposing Pokémon in toxic fluid, reducing their Attack, Special Attack, and Speed by one stage.
 - **Draco Meteor** *(Rare)* — Summons comets from the sky for 130-base-power Dragon-type damage—supercharged by Adaptability—while sharply lowering Dragalge's Special Attack by two stages.
 - **Sludge Wave** *(Uncommon)* — Strikes all surrounding Pokémon with a heavy wave of Adaptability-boosted sludge that carries a 10% chance to poison.
+

@@ -2,6 +2,10 @@
 
 ![Gloom](../../../Images/gen1/0044.jpg)
 
+## Description
+
+Gloom is a stout, dark indigo-blue biped with short, rounded arms, stubby legs, and closed, downturned eyes above a wide, slack mouth dripping a thick amber droplet of nectar. Perched atop its head is a heavy, dull reddish-brown flower with four wide, pale-spotted petals surrounding a bulbous brown center. Four broad, dark green leaves droop outward beneath the bloom like a collar.
+
 Drooling sweet-looking nectar that reeks like rotting fruit from over a mile away, Gloom uses its overwhelming stench to repel predators while luring careless insects near. Curiously, a rare handful of perfumers prize its thick sap, diluting it into coveted luxury scents that sell for fortunes in Celadon City. Botanists argue that Gloom's perpetual tearful expression reflects no sorrow at all, merely a reflex to clear its stinging pollen.
 
 ## Family
@@ -44,3 +48,4 @@ Gloom features Chlorophyll (Uncommon) for doubled Speed in sunlight and the Hidd
 
 - **Petal Dance** *(Uncommon)* — Attacks continuously for two to three turns with a 120-power petal barrage before confusing the user.
 - **Strength Sap** *(Rare)* — Drains the opponent's physical strength to drop its Attack and restore a large chunk of HP.
+

@@ -2,6 +2,10 @@
 
 ![Meowth](../../../Images/gen1/0052.jpg)
 
+## Description
+
+Meowth is a small, slender bipedal feline with soft cream-colored fur, dark brown-tipped ears, and brown hind paws. Its wide, rounded head features large slanted eyes, four long whiskers, a tiny pink nose, and a prominent, shiny golden oval coin embedded directly into its forehead. A long, thin cream tail with a brown tip curls tightly upward into a neat spiral.
+
 Nocturnal and relentlessly drawn to anything round and gleaming, Meowth spends daylight hours curled in shadows before prowling city alleys with its razor claws retracted in silent pursuit. Its prized forehead charm resembles an ancient koban coin, inspiring centuries of merchant folklore that gifting a wandering Meowth stray pocket change brings boundless prosperity. Street rumors even whisper of a remarkably stubborn few who forfeited the instinct to evolve just to master human speech.
 
 ## Family
@@ -46,3 +50,4 @@ Meowth has Pickup (Uncommon, scavenging items after battles) and Technician (Unc
 
 - **Pay Day** *(Rare)* — Meowth's classic signature move that hurls coins for 40 base Normal damage (60 with Technician) and awards extra prize money after battle.
 - **Fake Out** *(Uncommon)* — A +3 priority, 40-power strike usable only on the first turn out that guarantees the target flinches and receives a Technician boost.
+

@@ -2,6 +2,10 @@
 
 ![Poliwrath](../../../Images/gen1/0062.jpg)
 
+## Description
+
+Poliwrath is a broad-shouldered, heavily muscled bipedal blue frog with sharply narrowed, intense eyes peering over a massive chest dominated by a bold black spiral on a white belly. Its thick, powerful arms end in large, clenched white mitten-like fists, while its sturdy legs feature broad, flat feet. Its dense, top-heavy frame radiates raw physical power.
+
 Sculpted from dense muscle with scarcely an ounce of fat, Poliwrath powers through icy ocean swells using crisp butterfly and crawl strokes that leave Olympic swimmers behind. Capable of crossing an entire ocean without pausing for breath, it delivers bone-rattling punches honed against crashing surf. Sailors share tall tales of Poliwrath pacing cargo vessels mid-typhoon, and naturalists still marvel at how a Water Stone locks this eternal tadpole into pure martial fury.
 
 ## Family
@@ -44,3 +48,4 @@ Poliwrath retains Water Absorb (Uncommon), Damp (Uncommon), and the Hidden Abili
 - **Dynamic Punch** *(Rare)* — Throws a wild 100-power Fighting punch at 50% accuracy that guarantees confusion whenever it connects.
 - **Belly Drum** *(Rare)* — Halves max HP to maximize Attack to +6 stages, turning Poliwrath into a terrifying physical sweeper.
 - **Circle Throw** *(Rare)* — Hurls the opponent for 60 base Fighting damage with -6 priority, forcing the target to switch out to a random teammate.
+

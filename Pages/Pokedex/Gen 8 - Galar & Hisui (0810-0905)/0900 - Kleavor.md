@@ -2,6 +2,10 @@
 
 ![Kleavor](../../../Images/gen8/0900.jpg)
 
+## Description
+
+Kleavor is a rugged, bipedal mantis-like Pokémon with a rocky, weathered charcoal-and-tan exoskeleton patterned with jagged stone plates across its broad chest, shoulders, and angular head. Piercing yellow eyes glare beneath a heavy, stony brow ridge and sharp jaw plates, while ragged white-gray tufts line its neck and waist. Its most dramatic feature is a pair of massive, chipped obsidian-black stone axes forming its oversized forearms.
+
 When exposed to sharp Black Augurite scattered across Hisui's Obsidian Fieldlands, Scyther undergoes a volatile evolution that encases its limbs in jagged stone axes. Volatile and relentless, Kleavor carves territorial warning signs into towering evergreens and cleaves boulders apart with a single ruthless swing. Ancient Pearl and Diamond Clan records note that fallen flakes of its mineral armor were prized as whetstones, while modern researchers suspect the depletion of Black Augurite quietly erased it from contemporary Sinnoh.
 
 ## Family
@@ -44,3 +48,4 @@ Kleavor has Swarm and Sheer Force (Uncommon), boosting moves with secondary effe
 - **Stone Axe** *(Unique)* — Kleavor's signature 65-power Rock-type slicing attack (boosted by Sharpness) that automatically sets Stealth Rock on the opponent's side of the field upon hitting.
 - **X-Scissor** *(Uncommon)* — An 80-power Bug-type slicing slash amplified to 120 base power by Sharpness.
 - **Night Slash** *(Uncommon)* — A 70-power Dark-type slicing strike with a high critical-hit rate, also boosted by Sharpness.
+

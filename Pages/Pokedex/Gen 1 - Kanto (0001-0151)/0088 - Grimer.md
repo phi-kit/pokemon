@@ -2,6 +2,10 @@
 
 ![Grimer](../../../Images/gen1/0088.jpg)
 
+## Description
+
+Grimer is a lumpy, amorphous mound of thick, glossy purple sludge with a broad, melting base and no legs. Two wide, uneven white eyes with small dark pupils glare above a cavernous, gaping purple mouth with a drooping lower lip. Two thick, dripping globs of slime extend from its sides as crude arms ending in three gooey finger-like blobs.
+
 Born when industrial sludge was bathed in lunar X-rays, Grimer creeps through sewers and polluted alleys, leaving behind foul-smelling fragments that sprout into new Grimer. Its gelatinous body teems with noxious bacteria, yet wherever it passes, weeds wither and germs multiply unchecked—forcing cities to deploy Alolan variants or sanitation crews to contain outbreaks. Urban folklore adds an ironic twist: despite its toxic reputation, early waste-treatment workers viewed Grimer as nature's desperate attempt to digest human pollution before it poisoned the sea.
 
 ## Family
@@ -47,3 +51,4 @@ Grimer has Stench (Uncommon, 10% flinch chance on attacks) and Sticky Hold (Unco
 
 - **Minimize** *(Rare)* — Shrinks its sludge body to sharply raise evasion by two stages.
 - **Gunk Shot** *(Uncommon)* — Hurls filthy sludge for 120 base physical Poison damage with a 30% poison chance.
+

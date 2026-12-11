@@ -2,6 +2,10 @@
 
 ![Scatterbug](../../../Images/gen6/0664.jpg)
 
+## Description
+
+Scatterbug is a tiny, segmented caterpillar Pokémon with a plump dark-gray body, pale gray underside, and a fluffy, jagged white collar encircling its neck. Its round head bears oversized, square-pupiled eyes and three slender black antennae tipped with small white bristles. Six stubby gray legs line its lower body, giving it a compact, rounded silhouette.
+
 Scatterbug thrives across forests, tundras, and deserts alike, regulating its body heat by shedding fine black scales that double as toxic defense against hungry birds. Its Compound Eyes miss little motion beneath fallen leaves despite its sluggish crawl. Historical Kalosian weavers reportedly studied those fallen scales to craft weather-resistant traveling cloaks. Entomologists still marvel that so humble a larva encodes the geographic memory for twenty distinct wing patterns.
 
 ## Family
@@ -44,3 +48,4 @@ Scatterbug has Shield Dust (blocking secondary effects of incoming attacks) and 
 - **Rage Powder** *(Rare)* — Scatters an irritating cloud of scales that redirects opposing single-target attacks onto Scatterbug for the rest of the turn.
 - **Bug Bite** *(Uncommon)* — Bites the target for physical Bug-type damage and immediately eats and gains the effect of any Berry the target is holding.
 - **Stun Spore** *(Uncommon)* — Releases a numbing powder that paralyzes the target, halving its Speed and giving it a chance to be unable to move.
+

@@ -2,6 +2,10 @@
 
 ![Bisharp](../../../Images/gen5/0625.jpg)
 
+## Description
+
+Bisharp is a tall, sharp-edged humanoid Pokémon armored in crimson-red and dark-black metallic plating with twin horizontal silver blades protruding from both sides of its ribcage. A towering, double-edged golden-and-silver axe blade rises vertically from its crimson helmet above narrow, piercing yellow eyes. Long, blade-armed forearms and armored black-and-red boots complete its lethal, knightly profile.
+
 Commanding packs of Pawniard with ruthless tactical discipline, Bisharp stalks battlefields like a cold-blooded chessmaster, stepping in personally to deliver the decisive, merciless finishing blow once prey is cornered. Fierce duels erupt between rival leaders for dominance over territory; a single chipped crest strips the loser of its entire following overnight. Unovan knights once modeled tournament helms after its crimson-plated silhouette, admiring a warrior that prizes ruthless precision above brute rage. Where Bisharp rules a valley, even apex predators tread softly past the ridgeline.
 
 ## Family
@@ -46,3 +50,4 @@ Bisharp carries the Rare standard ability Defiant alongside Inner Focus and the 
 - **Sucker Punch** *(Uncommon)* — Bisharp's defining priority Dark-type finisher, punishing faster threats that attempt to attack it directly.
 - **Iron Head** *(Uncommon)* — A reliable 80-power Steel-type physical strike with a 30% chance to cause flinching.
 - **Guillotine** *(Rare)* — A classic one-hit KO blade attack that immediately fells any non-Ghost, non-Sturdy target it connects with.
+

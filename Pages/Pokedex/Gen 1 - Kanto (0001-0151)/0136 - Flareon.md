@@ -2,6 +2,10 @@
 
 ![Flareon](../../../Images/gen1/0136.jpg)
 
+## Description
+
+Flareon is a plush, compact quadrupedal fox with vibrant reddish-orange fur, long pointed ears lined in dark brown, and expressive dark eyes. Thick, billowing clouds of golden-yellow fluff form a lush curly tuft atop its head, an oversized shaggy mane around its chest and neck, and a huge, flame-like bushy tail. Slender orange legs end in soft, dark-padded paws.
+
 Within Flareon's chest lies an internal flame sac that heats inhaled air to roughly 1,700 degrees Fahrenheit before expelling it as searing fireballs. Its dense, plush mane and tail continuously radiate excess body heat so the Pokémon does not overheat after intense sprints or battles. Hearthside legends say ancient nomads sheltered beside sleeping Flareon during brutal blizzards, though seasoned handlers warn that fluffing its coat too vigorously can spark an accidental blaze.
 
 ## Family
@@ -43,3 +47,4 @@ Flareon's standard Ability is Flash Fire (Uncommon, absorbing Fire moves for a 5
 
 - **Flare Blitz** *(Uncommon)* — Charges enveloped in fire for 120 base physical Fire damage, finally utilizing Flareon's massive base 130 Attack.
 - **Facade** *(Uncommon)* — Doubles from 70 to 140 base Normal power when poisoned or burned, synergizing explosively with Toxic Orb and Guts.
+

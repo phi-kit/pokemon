@@ -2,6 +2,10 @@
 
 ![Gogoat](../../../Images/gen6/0673.jpg)
 
+## Description
+
+Gogoat is a large, muscular quadrupedal mountain goat Pokémon covered in thick brown fur with pale tan markings on its face, belly, and shaggy legs. Lush, vibrant green foliage forms a thick mane around its neck and shoulders, trailing down its spine to a leafy tail tuft. Two sweeping, ridged dark-gray horns curl gracefully backward from its brow, framing its sharp amber eyes and pointed goatee.
+
 Gogoat roams rugged peaks in tightly knit herds led by the champion of fierce horn-clashing bouts. Sensing subtle shifts in heartbeat and grip through its horns, it moves in seamless harmony with trusted riders across rocky trails and bustling streets alike. Lumiose City couriers affectionately insist a veteran Gogoat memorizes every cobblestone alley better than any map. Folklore adds that an experienced mount leans into corners an instant before its rider even decides.
 
 ## Family
@@ -44,3 +48,4 @@ Gogoat features the Uncommon Sap Sipper as its standard ability, absorbing Grass
 - **Horn Leech** *(Rare)* — Strikes with its sturdy horns for 75-base-power Grass-type damage and heals Gogoat for 50% of the damage inflicted.
 - **Milk Drink** *(Rare)* — Recovers 50% of Gogoat's maximum HP, sustaining its bulky build through prolonged battles.
 - **Leaf Blade** *(Uncommon)* — Slices the opponent with a razor-sharp Grass-type blow that carries an elevated chance to land a critical hit.
+

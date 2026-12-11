@@ -2,6 +2,10 @@
 
 ![Quaxly](../../../Images/gen9/0912.jpg)
 
+## Description
+
+Quaxly is a small, bipedal duckling Pokémon with snowy white plumage, bright blue webbed feet, and a short yellow bill. Its most distinctive feature is a thick, glossy blue crest of feathers swept neatly across the top of its head like a stylized cap. It has large, expressive blue-and-black eyes, petite flipper-like wings, and a rounded, fluffy tail.
+
 Having migrated to Paldea from distant shores generations ago, Quaxly keeps its neatly swept crest immaculate with a glossy, water-repellent gel secreted by its feathers. Though fastidious enough to panic over a single smudge of mud, it possesses remarkably muscular legs built for paddling tirelessly against river currents. Dockhands laughingly insist that a Quaxly staring at its own reflection is not merely vain, but inspecting its hydrodynamic trim before an ocean crossing.
 
 ## Family
@@ -43,3 +47,4 @@ Quaxly has the standard starter Ability Torrent, boosting Water-type moves by 50
 
 - **Aqua Jet** *(Uncommon)* — Lunges at the target at blinding speed for a Water-type physical strike with +1 priority.
 - **Wing Attack** *(Uncommon)* — Strikes the target cleanly with wide-spread wings in a dependable Flying-type physical attack.
+

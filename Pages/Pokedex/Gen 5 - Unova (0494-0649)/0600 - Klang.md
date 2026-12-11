@@ -2,6 +2,10 @@
 
 ![Klang](../../../Images/gen5/0600.jpg)
 
+## Description
+
+Klang is a floating mechanical Pokémon made of a large, eight-toothed gray gear interlocked with a smaller six-toothed gear, backed by a larger ringed outer cog. The larger front gear sports a white X-shaped eye, a staring round eye, a blue core rivet, and a frowning mouth, while the smaller gear has matching eyes and a green nose rivet. Its layered metallic structure gives it a dense, industrial silhouette.
+
 Evolving a larger central ring alongside a detachable satellite cog, Klang signals every shift in mood through sudden changes in rotational speed and tilted alignments. In combat, it slings its smaller gear outward like a whirling buzzsaw, though failing to retrieve that vital piece leaves the main ring slowly fading away. Industrial folklore tells of forgotten subterranean factories whose massive turbines kept turning for centuries thanks to sleeping Klang nested inside the machinery. A truly furious Klang spins until its steel frame whistles.
 
 ## Family
@@ -44,3 +48,4 @@ Klang retains the Uncommon abilities Plus, Minus, and its Hidden Ability Clear B
 
 - **Gear Grind** *(Rare)* — Strikes twice with spinning steel gears for 100 combined base power, cleanly breaking Substitutes and Focus Sashes.
 - **Shift Gear** *(Rare)* — An elite setup move that boosts Klang's Attack by one stage and Speed by two stages simultaneously.
+

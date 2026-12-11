@@ -2,6 +2,10 @@
 
 ![Cyclizar](../../../Images/gen9/0967.jpg)
 
+## Description
+
+Cyclizar is a sleek, quadrupedal reptilian Pokémon with vibrant emerald-green scales, a dark charcoal-gray belly, and a curled, wheel-like black-and-white throat sac resting beneath its chest. Swept-back white-and-gray horn crests extend from the sides of its streamlined head, framing sharp yellow eyes and a smooth snout. Its long, muscular legs end in three-toed clawed feet, and its curled tail mirrors the rounded wheel contour of its chest.
+
 Since ancient times, Paldeans have ridden astride Cyclizar's supple, warm back, relying on its seventy-mile-per-hour sprints to cross mountains and coastal highways alike. Its curled tail and inflatable throat sac mimic rolling tires, stabilizing riders even on sharp hairpin turns without startling the docile Dragon. Scholars who compare it to Koraidon and Miraidon suspect Cyclizar is the living bridge between Paldea's primeval past and chrome-plated future, cherished as both mount and family companion.
 
 ## Family
@@ -45,3 +49,4 @@ Cyclizar has Shed Skin (Uncommon) for passive status curing, and the prized Hidd
 - **Shed Tail** *(Rare)* — Sacrifices half of Cyclizar's max HP to create a Substitute and immediately switches out, passing that protective Substitute to an incoming ally.
 - **Rapid Spin** *(Uncommon)* — Clears entry hazards from its side of the field while dealing Normal-type damage and boosting Speed.
 - **U-turn** *(Uncommon)* — Strikes the target and pivots out to a teammate, activating Regenerator healing.
+

@@ -2,6 +2,10 @@
 
 ![Drifblim](../../../Images/gen4/0426.jpg)
 
+## Description
+
+Drifblim is a large, spherical hot-air-balloon Pokémon with a deep purple body, a billowing white cloud-like mass crowning its head, and a bold yellow X-shaped marking centered between its glowing red eyes. Four long, ribbon-like purple-and-yellow striped tendrils hang symmetrically from its base, functioning as trailing arms. A small yellow ring encircles the bottom of its inflated body, accentuating its stately, floating silhouette.
+
 Drifblim drifts silently across dusk skies, propelled by pressurized gases generated from the souls it absorbs, though it cannot steer against strong winds. Known as the "Signpost for Wandering Spirits," it vanishes whenever noticed, leaving its true destination a chilling mystery. Rural Sinnoh folklore warns travelers never to follow a drifting flock at twilight, while community theorists whisper that its hollow balloon body acts as a living purgatory ferrying lost spirits toward an unseen afterlife.
 
 ## Family
@@ -46,3 +50,4 @@ Drifblim carries Aftermath, a Rare Ability that punishes contact-move KOs with 2
 - **Phantom Force** *(Rare)* — Vanishes on turn one and strikes on turn two for 90 Ghost-type power, bypassing Protect and Detect.
 - **Strength Sap** *(Rare)* — Drains the foe's strength to heal massive HP based on the target's Attack while dropping its Attack by one stage.
 - **Destiny Bond** *(Rare)* — Forces an opponent that knocks out Drifblim before its next turn to faint alongside it.
+

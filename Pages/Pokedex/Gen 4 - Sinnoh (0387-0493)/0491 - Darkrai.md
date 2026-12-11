@@ -2,6 +2,10 @@
 
 ![Darkrai](../../../Images/gen4/0491.jpg)
 
+## Description
+
+Darkrai is a tall, hovering shadowy Pokémon with a sleek pitch-black body, a billowing, tattered cloak-like lower form, and a sweeping plume of snowy-white smoky hair flowing back over one side of its face. A jagged, crimson collar-like ring of spikes encircles its neck beneath a single piercing, icy-blue eye peering from its shadowed head. Long, slender black arms extend from tattered shoulder shrouds, ending in sharp, three-clawed hands.
+
 Cloaked in jagged shadows, Darkrai wanders on moonless nights, inadvertently plunging nearby people and Pokémon into agonizing, inescapable nightmares. Though terrifying tales brand it an omen of dread, canonical records reveal it retreats to barren Newmoon Island solely to spare others from its involuntary Dark Void aura. To many trainers and storytellers, Darkrai endures as Pokémon's quintessential tragic outcast—a misunderstood sentinel yearning for company yet forever exiled by the terror of its own dreams.
 
 ## Family
@@ -45,3 +49,4 @@ Darkrai's sole Ability is Bad Dreams, a Unique signature Ability that torments e
 - **Dark Void** *(Unique)* — Darkrai's signature move; drags all opposing Pokémon into a world of total darkness to put them to sleep (and cannot be executed by any other Pokémon).
 - **Dark Pulse** *(Uncommon)* — Radiates a horrible 80-power aura of dark thoughts with a 20% chance to make the target flinch.
 - **Dream Eater** *(Uncommon)* — Devours the dreams of a sleeping opponent for 100 Psychic-type power, healing Darkrai for half the damage dealt.
+

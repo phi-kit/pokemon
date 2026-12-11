@@ -2,6 +2,10 @@
 
 ![Mantine](../../../Images/gen2/0226.jpg)
 
+## Description
+
+Mantine is a broad, graceful manta ray with sweeping, slate-blue triangular wings, a pale sky-blue underside, and a long, whip-like blue tail. Two curved cephalic fins extend forward from either side of its wide, smiling face, framing small dark eyes. A light-gray Remoraid-like fish is consistently seen clinging closely beneath the underside of its left wing.
+
 Gliding effortlessly through open ocean currents, Mantine can gather enough speed to launch its broad, kite-like body cleanly out of the crests of rolling waves. It pays no mind to the Remoraid clinging beneath its pectoral fins, sharing leftover scraps with its tiny passengers in a bond essential for the next generation's growth. Coastal sailors call breaching Mantine living omens of fair winds, whispering that the clinging fish act as miniature navigators reading the sea's hidden tides.
 
 ## Family
@@ -46,3 +50,4 @@ Mantine pairs Swift Swim (doubling Speed in rain) with the Uncommon Ability Wate
 - **Wide Guard** *(Uncommon)* — Protects the user and all allies from multi-target spread moves like Earthquake and Rock Slide for the turn.
 - **Tailwind** *(Uncommon)* — Creates a rushing slipstream that doubles its team's Speed for four turns.
 - **Mirror Coat** *(Rare)* — Leverages Mantine's massive Special Defense to bounce back special attacks for double damage.
+

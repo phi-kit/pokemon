@@ -2,6 +2,10 @@
 
 ![Stoutland](../../../Images/gen5/0508.jpg)
 
+## Description
+
+Stoutland is a large, broad-chested canine Pokémon enveloped in an expansive, flowing cream-colored mustache and beard that cascades down its chest and flanks. Deep navy-blue fur forms a heavy, cape-like coat across its back and hind legs, accented by tan paws and a small cream-tipped tail. Its wide face shows a red-brown nose, dark eyes beneath thick brows, and large, fur-draped ears.
+
 Wrapped in a sweeping, luxurious beard and warm cloak of shaggy fur, Stoutland braves howling blizzards to rescue stranded travelers on frozen peaks and shipwrecked sailors in icy seas. Its coat insulates so well that hikers buried beside one survive subzero nights without frostbite. Mountain folklore holds that Stoutland can smell a fading heartbeat beneath ten feet of avalanche snow. Trainers who raise one from a Lillipup often swear its wise amber eyes understand unspoken human grief.
 
 ## Family
@@ -42,3 +46,4 @@ Stoutland shares Herdier's exceptional triad of Intimidate, the Uncommon Sand Ru
 
 - **Retaliate** *(Uncommon)* — Channels avenging momentum for 140 base power following an ally's defeat, becoming unblocked by Ghost-types with Scrappy.
 - **Last Resort** *(Rare)* — An all-out 140-power physical Normal-type assault usable only after all other known moves have been performed.
+

@@ -2,6 +2,10 @@
 
 ![Karrablast](../../../Images/gen5/0588.jpg)
 
+## Description
+
+Karrablast is a small, upright beetle Pokémon with a bright blue body, yellow-striped belly, and a sharp, conical blue horn rising straight up from the top of its head. Its determined face features glowing yellow eyes, small pointed mandibles, and stubby little arms and legs. A smooth, rounded carapace covers its compact back.
+
 Though small and unarmored, Karrablast defends itself in grassy clearings by spitting corrosive acid capable of melting through dense undergrowth and sturdy shells alike. It exhibits a strange biological fixation on Shelmet, relentlessly pursuing the armored snail whenever the two cross paths in damp meadows. Entomologists marvel at how an electrical discharge during close encounters triggers Karrablast to claim its rival's shed shell as lifelong armor. Rural storytellers cast this tiny beetle as a scrappy squire forever hunting for knightly plate.
 
 ## Family
@@ -43,3 +47,4 @@ Karrablast features Swarm and Shed Skin, plus the Rare Hidden Ability No Guard. 
 
 - **Megahorn** *(Rare)* — A 120-power Bug-type horn charge whose accuracy drawback is completely eliminated by No Guard.
 - **Drill Run** *(Uncommon)* — Bores into the foe with Ground-type physical damage and an increased critical-hit ratio.
+

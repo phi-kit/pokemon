@@ -2,6 +2,10 @@
 
 ![Tranquill](../../../Images/gen5/0520.jpg)
 
+## Description
+
+Tranquill is a sleek, medium-sized dove Pokémon with gray-brown wings, a pale gray breast, and a dark black ruff of feathers around its neck and crown. Sharp yellow eyes and a small yellow-rimmed beak protrude from its rounded head, while a white heart-shaped marking adorns its chest. Its long, tapering tail feathers and slender pink legs give it a streamlined build.
+
 Endowed with an uncanny internal compass, Tranquill never loses its sense of direction even after crossing storm-tossed oceans or featureless skies. Though bold enough to perch near human settlements, enduring folklore insists a hidden forest sanctuary exists deep in the mountains where Tranquill flocks live free from all conflict. Couriers once prized them as unerring message bearers across fog-bound valleys. Their quiet, steady wingbeats seem to carry an echo of untouched wilderness wherever they fly.
 
 ## Family
@@ -44,3 +48,4 @@ Tranquill carries Big Pecks, the Uncommon Super Luck, and the Hidden Ability Riv
 
 - **Sky Attack** *(Rare)* — Glows with harsh light on the first turn before diving for 140-power physical Flying damage with a high critical-hit rate.
 - **Razor Wind** *(Rare)* — Whips up a whirlwind on turn one and unleashes sharp blades of air on turn two with an increased critical-hit ratio.
+

@@ -2,6 +2,10 @@
 
 ![Ludicolo](../../../Images/gen3/0272.jpg)
 
+## Description
+
+A tall, rotund, pineapple-shaped biped covered in shaggy beige fur with alternating green and cream zigzag bands encircling its wide torso. A broad, ridged lily pad rests on its head like a sombrero, framing a cheerful face with dark eyes and a wide cream beak. Short arms and stubby green legs protrude from its buoyant, pear-shaped body.
+
 The moment cheerful music drifts across a riverbank, Ludicolo’s cellular chemistry surges with irrepressible vigor, compelling it to break into wild, high-stepping dances. Even when battered in fierce battles, upbeat rhythms instantly rekindle its stamina, turning exhaustion into rhythmic celebration. Rural harvest festivals in Hoenn intentionally play lively brass tunes near wetlands, hoping wild Ludicolo will wander in to splash puddles and bless the season’s crops. Trainers who travel alongside one swear no rainy camp ever stays gloomy for long.
 
 ## Family
@@ -45,3 +49,4 @@ Ludicolo is a premier rain specialist thanks to Swift Swim (Uncommon) for double
 - **Teeter Dance** *(Rare)* — Performs a wobbly, chaotic dance that confuses every other Pokémon on the battlefield simultaneously.
 - **Fake Out** *(Uncommon)* — Strikes first with +3 priority on the first turn in battle to flinch a target and seize tempo.
 - **Giga Drain** *(Uncommon)* — Drains the opponent's vitality for solid Grass-type damage while recovering half the damage dealt as HP.
+

@@ -2,6 +2,10 @@
 
 ![Furret](../../../Images/gen2/0162.jpg)
 
+## Description
+
+Furret is a long, slender, ferret-like quadruped whose elongated, tubular body blends seamlessly into an equally long tail. Cream-colored fur alternates with broad, warm-brown bands wrapping around its torso, limbs, and tail, ending in a dark-brown tip. Small rounded ears, dark button eyes, and short stubby paws accent its nimble silhouette.
+
 With a lithe, tubular frame where torso blurs seamlessly into tail, Furret burrows labyrinthine tunnels deep beneath grassy plains to pursue Rattata and evade bulky predators. Though its stubby limbs look disarmingly cute, it slips through tight soil passages with effortless, ribbon-like speed, curling around its young in warm subterranean coils. Beloved in trainer folklore as the unstoppable, cheerful walker of winding trails, Furret's upbeat trot has inspired countless campfire songs. Farmers welcome its burrows around grain silos, valuing its relentless appetite for pests.
 
 ## Family
@@ -42,3 +46,4 @@ Furret retains Run Away and Keen Eye as standard Abilities, alongside the Uncomm
 
 - **Follow Me** *(Rare)* — Acts as a lightning rod in multi-battles, redirecting opposing single-target attacks onto itself with high priority.
 - **Baton Pass** *(Uncommon)* — Switches the user out of battle while passing all accumulated stat boosts and certain volatile effects to its replacement.
+

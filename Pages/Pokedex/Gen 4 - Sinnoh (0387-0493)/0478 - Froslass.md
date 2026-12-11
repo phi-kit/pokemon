@@ -2,6 +2,10 @@
 
 ![Froslass](../../../Images/gen4/0478.jpg)
 
+## Description
+
+Froslass is a slender, floating humanoid ice Pokémon resembling a white kimono-draped figure with a narrow waist encircled by a vivid crimson sash tied in a bow at the back. Its hollow, mask-like icy-blue face features fierce yellow eyes with pale-blue irises, framed by two sweeping purple crystalline horns and a rounded white cowl. Flat, wing-like white kimono sleeves extend directly from its head-and-shoulder line, ending in delicate icy-blue fingertips.
+
 Born when a female Snorunt touches a Dawn Stone, Froslass conceals a hollow, spectral body beneath what appears to be an elegant snow-white kimono. During howling blizzards, it exhales -58°F breath to flash-freeze unsuspecting hikers and Pokémon, arranging its victims like prized ice sculptures inside hidden mountain caverns. Rural alpine legends trace its origins to women lost in winter storms, and mountaineers whisper that Froslass builds its frozen galleries not out of malice, but from an aching, frostbitten loneliness.
 
 ## Family
@@ -45,3 +49,4 @@ Froslass has Snow Cloak as its standard Ability, an Uncommon weather trait raisi
 - **Destiny Bond** *(Rare)* — Capitalizes on Froslass's high Speed to force an opponent that knocks it out into fainting alongside it.
 - **Spikes** *(Uncommon)* — Scatters up to three layers of sharp hazards on the foe's field to damage grounded switch-ins.
 - **Hex** *(Uncommon)* — Relentlessly assaults the target with ghostly energy whose base power doubles from 65 to 130 against statused foes.
+

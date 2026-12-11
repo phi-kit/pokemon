@@ -2,6 +2,10 @@
 
 ![Arctibax](../../../Images/gen9/0997.jpg)
 
+## Description
+
+Arctibax is a medium-sized, hunched, bipedal dragon Pokémon with dark slate-gray scales, a light icy-blue underside, and a wide, frozen collar of jagged pale-blue ice crystals encircling its neck and shoulders. A prominent, dark metallic-gray dorsal ridge sweeps down its back, while a red-tipped fin crests its angular snout above intense yellow eyes. Heavy, clawed hands and sturdy, dark-scaled legs give it a stocky, armored stance.
+
 As Frigibax matures into Arctibax, it exhales supercooled mist that hardens into an armored ice mask across its face and razor-edged frost blades along its arms. Nimble enough to flip backward through biting gales, it cleaves snowdrifts and rivals alike with its honed dorsal fin. Glaseado guides call this disciplined adolescent the Frost Squire, noting how it polishes its icy visor daily before sparring on sheer cliffs. Every acrobatic leap hints at the colossal titan slumbering within its frozen hide.
 
 ## Family
@@ -43,3 +47,4 @@ Arctibax retains Thermal Exchange (Unique to its line), converting incoming Fire
 
 - **Icicle Crash** *(Uncommon)* — Drops large icicles onto the target for 85-power physical Ice-type STAB damage with a 30% flinch chance.
 - **Dragon Claw** *(Uncommon)* — Rakes the target with draconic claws for reliable 80-power Dragon-type damage.
+

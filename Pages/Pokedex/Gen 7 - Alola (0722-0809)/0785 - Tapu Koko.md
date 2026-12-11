@@ -2,6 +2,10 @@
 
 ![Tapu Koko](../../../Images/gen7/0785.jpg)
 
+## Description
+
+Tapu Koko is a sleek, floating, black-bodied guardian Pokémon adorned with bright yellow geometric markings, a wild, spiky white mohawk-like crest, and two massive, hinged orange-yellow shell halves mounted on its arms. When closed together, the ornate, angular shells form the stylized profile of a rooster's head complete with jagged red-and-black tribal patterns and a sweeping crest. Its piercing blue eyes and tapering, legless lower body accentuate its sharp, avian silhouette.
+
 Guardian deity of Melemele Island, Tapu Koko summons thunderclouds overhead and channels raw lightning through its twin shells, snapping them shut into a sleek totem visage. Infamously curious and mercurial, it aids travelers who catch its interest yet turns ferocious without warning when displeased. Island elders leave offerings at the Ruins of Conflict to court its capricious favor, viewing its Electric Surge storms as both the spark of human ingenuity and nature's untamed whim.
 
 ## Family
@@ -44,3 +48,4 @@ Tapu Koko has the Rare Ability Electric Surge and the Hidden Ability Telepathy. 
 
 - **Nature's Madness** *(Rare)* — A Fairy-type special attack shared exclusively by Alola's four guardian deities that cuts the target's remaining HP in half.
 - **Discharge** *(Uncommon)* — An Electric-type spread special attack amplified by Electric Terrain with a 30% chance to paralyze.
+

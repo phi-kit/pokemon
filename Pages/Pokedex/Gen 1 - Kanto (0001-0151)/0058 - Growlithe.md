@@ -2,6 +2,10 @@
 
 ![Growlithe](../../../Images/gen1/0058.jpg)
 
+## Description
+
+Growlithe is a sturdy, energetic quadrupedal puppy with bright orange fur boldly striped in black across its back, flanks, and legs. Thick, fluffy cream-colored fur forms a bushy crest atop its head, a ruff around its chest, and a plump, curled tail. It has large, rounded brown-lined ears, warm dark eyes, a black button nose, and soft two-clawed paws with pink pads.
+
 Fiercely loyal and utterly fearless, Growlithe stands its ground before foes many times its size, barking fiercely to defend its chosen territory and pack. Its acute sense of smell locks onto a scent forever, making it an indispensable partner to law enforcement and mountain rangers alike. Inspired by ancient stone guardian lions, coastal folklore tells of faithful Growlithe waiting by weathered shrine gates long after their original keepers have passed.
 
 ## Family
@@ -47,3 +51,4 @@ Growlithe has Intimidate (Uncommon, dropping opposing Attack by one stage on ent
 
 - **Flare Blitz** *(Uncommon)* — Charges wrapped in roaring fire for 120 base damage, dealing recoil damage with a 10% burn chance.
 - **Morning Sun** *(Rare)* — Restores HP using sunlight, recovering 50% normally or two-thirds under harsh sunlight.
+

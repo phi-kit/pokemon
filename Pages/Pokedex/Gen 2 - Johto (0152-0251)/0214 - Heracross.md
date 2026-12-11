@@ -2,6 +2,10 @@
 
 ![Heracross](../../../Images/gen2/0214.jpg)
 
+## Description
+
+Heracross is a sturdy, upright, deep-blue rhinoceros beetle with a glossy carapace, thick clawed forearms, and powerful hind legs. A single massive, T-shaped horn rises from the center of its brow, flanked by two short, curled antennae and wide yellow eyes. Armored wing casings cover its back, and small spikes protrude from its wrists and thighs.
+
 Mild-mannered while lapping sweet tree sap, Heracross turns unstoppable whenever its meal or pride is challenged. Digging hooked claws firmly into forest soil for traction, it can heave rivals weighing a hundred times its own mass straight over its shoulder with one mighty horn. Woodland legends celebrate its honorable rivalries with Pinsir beneath ancient oaks, though every Bug Catcher knows the fierce champion instantly lowers its guard at the faintest whiff of honey.
 
 ## Family
@@ -49,3 +53,4 @@ Heracross features Swarm and the Uncommon Ability Guts, which boosts Attack by 5
 - **Megahorn** *(Rare)* — Originally Heracross's signature attack, thrusting its massive horn into the foe for a ferocious 120-power Bug-type strike.
 - **Pin Missile** *(Uncommon)* — Fires sharp Bug-type needles two to five times—guaranteed to hit all five times for 125 total power on Mega Heracross.
 - **Close Combat** *(Uncommon)* — Abandons guard to deliver a 120-power Fighting assault at the cost of lowering its own Defense and Special Defense.
+

@@ -2,6 +2,10 @@
 
 ![Jigglypuff](../../../Images/gen1/0039.jpg)
 
+## Description
+
+Jigglypuff is a round, balloon-like pastel pink creature with tiny stubby arms, short oval feet, and pointed cat-like ears with black interiors. Its most striking features are enormous, luminous teal-blue eyes with white highlights and a large, curled tuft of pink hair sweeping across its forehead. Its smooth, spherical body has no visible neck or tail, giving it a perfectly bouncy silhouette.
+
 Inflating its elastic body like a floating balloon, Jigglypuff captivates audiences with wide turquoise eyes before weaving a soothing, variable-wavelength lullaby. Listeners drift into helpless slumber almost instantly, though anyone who dares walk away mid-performance invites puffed cheeks and an indignant slap. Campfire tales warn of a wandering Jigglypuff armed with a charcoal-stained reed, forever scribbling markings across the faces of sleepers who failed to applaud.
 
 ## Family
@@ -45,3 +49,4 @@ Jigglypuff has Cute Charm (Uncommon) and Competitive (Rare, sharply boosting Spe
 - **Sing** *(Rare)* — Jigglypuff's iconic lullaby that lulls the opponent into a deep sleep at 55% accuracy.
 - **Perish Song** *(Rare)* — Any Pokémon that hears this eerie chorus faints in three turns unless it switches out of battle.
 - **Hyper Voice** *(Uncommon)* — Unleashes a resounding 90-power sound wave that hits all opposing targets and bypasses Substitute.
+

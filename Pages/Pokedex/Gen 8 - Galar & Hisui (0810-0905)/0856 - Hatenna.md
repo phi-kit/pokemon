@@ -2,6 +2,10 @@
 
 ![Hatenna](../../../Images/gen8/0856.jpg)
 
+## Description
+
+Hatenna is a tiny, whimsical Pokémon whose petite white body is almost entirely hidden beneath a tall, pointed pale-blue hat-like growth tipped with a curled pink-and-blue tuft. Long, floppy pale-pink ear-like flaps hang down on either side of its small face, leaving only its gentle dark oval eyes and tiny smile visible. Its stubby white feet peek out neatly from beneath its ruffled pastel silhouette.
+
 Using the sensitive protrusion atop its head, Hatenna constantly reads the emotional ripples of nearby creatures, fleeing at once if it detects hostility or loud chaos. Only beside calm, gentle souls will this tiny Psychic-type relax enough to approach, thriving in quiet woodland clearings away from bustling towns. Rural herbalists call it a living barometer of peace, telling restless children that whenever a Hatenna vanishes from the garden hedge, someone indoors is nursing an unspoken grudge.
 
 ## Family
@@ -43,3 +47,4 @@ Hatenna has Healer (Uncommon), which has a 30% chance to cure an ally's status e
 
 - **Life Dew** *(Rare)* — A Water-type support move that restores 25% of maximum HP to Hatenna and its allies.
 - **Aromatic Mist** *(Rare)* — Raises an ally's Special Defense by one stage using a mystical Fairy-type scent.
+

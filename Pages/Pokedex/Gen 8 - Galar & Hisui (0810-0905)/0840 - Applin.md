@@ -2,6 +2,10 @@
 
 ![Applin](../../../Images/gen8/0840.jpg)
 
+## Description
+
+Applin is a tiny, worm-like wyrm Pokémon curled almost entirely inside a glossy, bright red apple with a small brown stem and single green leaf on top. Only its two slender, lime-green eyestalks with yellow-rimmed eyes peek out from the top of the fruit, while a short green tail tip pokes through a small hole near the base. Its silhouette appears nearly indistinguishable from an ordinary apple at a glance.
+
 Immediately after hatching, this tiny wyrm burrows deep inside an apple, hollowing out a cozy shelter that hides it from hungry bird Pokémon. Sustaining itself on the fruit's crisp flesh, Applin strengthens its scales while mimicking an ordinary windfall on the orchard floor. Galarian romantics famously gift an Applin to a crush—a cheeky nod to the old saying that true affection hides something magical beneath a sweet exterior.
 
 ## Family
@@ -45,3 +49,4 @@ Applin features Ripen (Rare, exclusive to the Applin family), which doubles the 
 
 - **Astonish** *(Uncommon)* — A Ghost-type physical surprise attack with a 30% chance to make the target flinch.
 - **Rollout** *(Uncommon)* — A five-turn Rock-type attack that doubles in power with each consecutive hit.
+

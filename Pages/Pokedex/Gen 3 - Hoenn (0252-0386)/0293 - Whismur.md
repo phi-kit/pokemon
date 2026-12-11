@@ -2,6 +2,10 @@
 
 ![Whismur](../../../Images/gen3/0293.jpg)
 
+## Description
+
+A tiny, round pink creature with oversized, drooping oval ears patterned with bright yellow X-shaped markings on the inside. Small yellow X-marks also replace its closed-looking eyes above a wide, simple mouth, and a tiny yellow circular vent sits on its rear. Stubby feet and short arms give it a plump, compact build.
+
 Timid and soft-spoken, Whismur usually murmurs at a volume barely louder than rustling grass, hiding quietly inside dark caves like Rusturf Tunnel. When startled, however, it claps its ears shut and unleashes shrieks as deafening as a jet engine, breathing through hidden ear canals so it never needs to pause for air. Hoenn miners carry thick earmuffs and speak in hushed tones underground, joking that one dropped wrench turns a peaceful cavern into an echo chamber of panic. Once exhausted, it quickly cries itself asleep.
 
 ## Family
@@ -42,3 +46,4 @@ Whismur has Soundproof (Uncommon) as its standard Ability, granting total immuni
 
 - **Uproar** *(Uncommon)* — Unleashes a three-turn vocal tantrum that deals Normal-type damage and prevents any Pokémon on the field from falling asleep.
 - **Echoed Voice** *(Uncommon)* — A sound-based Normal attack that grows progressively stronger every consecutive turn it is used.
+

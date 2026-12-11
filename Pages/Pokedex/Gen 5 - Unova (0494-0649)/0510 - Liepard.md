@@ -2,6 +2,10 @@
 
 ![Liepard](../../../Images/gen5/0510.jpg)
 
+## Description
+
+Liepard is a lean, graceful leopard-like Pokémon with deep purple fur patterned with bright yellow spots and sweeping cream markings along its belly, legs, and muzzle. Its slender head has pointed ears, slanted green eyes with pink-rimmed eyelids, and delicate whisker tufts. A long, whip-thin tail coils tightly at the end into a sharp, sickle-shaped pink tip.
+
 Graceful and eerily silent, Liepard stalks prey using supple muscles that allow it to vanish into tall grass without rustling a single blade. Its spotted violet coat shimmers like bruised twilight, making its sudden pounce feel like an ambush by living shadow. Urban legends claim jewel thieves once trained Liepard to slip through mansion skylights while leaving sleeping hounds undisturbed. Though prized by aristocrats for its poise, this aloof predator never truly surrenders its wild, untamable streak.
 
 ## Family
@@ -45,3 +49,4 @@ Liepard retains Limber, the Uncommon Unburden, and its defining Rare Hidden Abil
 - **Foul Play** *(Uncommon)* — A Dark-type physical strike that calculates damage using the target's Attack stat instead of Liepard's own.
 - **Sucker Punch** *(Uncommon)* — A priority Dark-type ambush that strikes before the opponent if the target is preparing a damaging attack.
 - **Copycat** *(Rare)* — Mimics the last move used in battle, gaining +1 priority when triggered via Liepard's Prankster ability.
+

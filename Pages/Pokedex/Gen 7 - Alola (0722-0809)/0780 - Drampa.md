@@ -2,6 +2,10 @@
 
 ![Drampa](../../../Images/gen7/0780.jpg)
 
+## Description
+
+Drampa is a large, serpentine, cloud-like dragon Pokémon with a long, pale seafoam-green neck and body draped in billowing, shaggy white fur across its head, cheeks, and tail. Heavy-lidded, drooping eyes with thick yellow eyebrows sit above a broad, rounded pink snout and a flowing white mustache, giving it a gentle, wizened face. Broad, tufted white wing-like forearms with stubby claws and two stout hind legs support its elongated, plush-looking frame.
+
 Dwelling in cloud-wrapped peaks ten thousand feet above sea level, the gentle Drampa descends to valleys solely to befriend and play with human children. Though ordinarily placid and affectionate, its Berserk fury awakens if any child under its care is mistreated, prompting it to fly to the bully's home and reduce it to ashes. Mountain villagers regard warm evening breezes as a sign of this guardian elder watching over playgrounds, immortalizing it in folklore as the fiercest protector of childhood.
 
 ## Family
@@ -44,3 +48,4 @@ Drampa features the Rare Ability Berserk, Sap Sipper, and the Hidden Ability Clo
 
 - **Hyper Voice** *(Uncommon)* — A strong Normal-type sound-based special attack that hits all adjacent foes and bypasses Substitute.
 - **Dragon Pulse** *(Uncommon)* — A reliable Dragon-type special attack that scales fiercely once Berserk activates.
+

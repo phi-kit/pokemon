@@ -2,6 +2,10 @@
 
 ![Rhyhorn](../../../Images/gen1/0111.jpg)
 
+## Description
+
+Rhyhorn is a heavy, low-slung quadrupedal rhinoceros covered in thick, angular, interlocking plates of rugged gray stone armor. Its broad, blocky head features narrow red eyes, pointed triangular ears, and a prominent, sharp conical horn rising from the tip of its snout. Four stout, pillar-like legs with two blunt claws each support its dense, tank-like frame.
+
 Clad in jagged tectonic plates capable of shattering steel, Rhyhorn possesses immense raw power paired with a notoriously tiny brain and fleeting attention span. Once its stubborn eyes lock onto a target, it barrels forward in an unstoppable straight line, frequently forgetting why it began charging halfway through the stampede. Veteran rangers joke that surviving a Rhyhorn ambush requires only a sharp sidestep, while Kanto historians honor its lineage as the blueprint for ancient guardian statues.
 
 ## Family
@@ -46,3 +50,4 @@ Rhyhorn has Lightning Rod (Uncommon, redirecting Electric moves) and Rock Head (
 
 - **Horn Drill** *(Rare)* — Impales the opponent with a spinning horn for a one-hit knockout when it connects.
 - **Megahorn** *(Rare)* — Charges with a massive horn for 120 base physical Bug damage.
+

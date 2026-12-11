@@ -2,6 +2,10 @@
 
 ![Hippopotas](../../../Images/gen4/0449.jpg)
 
+## Description
+
+Hippopotas is a small, stocky quadrupedal hippo Pokémon with a stout, sandy-tan and brown patterned body—darker brown on females—and a wide, flat snout topped with two large, raised nostrils. Its heavy head features two rounded ears, prominent bulbous eyes set high on its brow, and a broad, blunt jaw. Short, chunky legs with blunt toes and a tiny tufted tail complete its compact, low-slung silhouette.
+
 Submerging itself beneath shifting desert dunes with only nostrils and wide eyes exposed, Hippopotas sweats gritty grains of sand instead of moisture to stay cool. It travels in small herds across arid wastes, plugging its nostrils tightly whenever howling sandstorms sweep the horizon. Desert nomads watch for ripples beneath the dunes to avoid startling resting herds, sharing lore that a sneezing Hippopotas can trigger a miniature localized dust devil.
 
 ## Family
@@ -44,3 +48,4 @@ Hippopotas's standard Ability is Sand Stream, a Rare weather-setting Ability tha
 
 - **Slack Off** *(Rare)* — Takes a breather to instantly restore half of the user's maximum HP.
 - **Yawn** *(Uncommon)* — Lets loose a huge yawn that lulls the target into falling asleep at the end of the next turn.
+

@@ -2,6 +2,10 @@
 
 ![Golbat](../../../Images/gen1/0042.jpg)
 
+## Description
+
+Golbat is a larger, fierce blue bat with small, narrow white eyes, pointed triangular ears with purple interiors, and an enormously wide, cavernous mouth filled with four prominent white fangs and a dark tongue. Its broad, jagged blue wings feature dark purple undersides and sharp wing-joints. Two short, stout blue legs ending in tiny two-toed feet dangle beneath its bulky, open-mouthed silhouette.
+
 Silently gliding through nocturnal air, Golbat sinks four hollow, razor-sharp fangs into sleeping prey to siphon over ten ounces of blood in a single feeding. Sometimes it drinks so greedily that its bloated frame grows too heavy to fly, leaving it grounded beside startled herds. Rural shepherds once feared Golbat as an omen of famine, though nocturnal rangers note its fierce loyalty whenever a trainer earns its trust.
 
 ## Family
@@ -45,3 +49,4 @@ Golbat shares Inner Focus (Uncommon, blocking flinch and Intimidate) and the Hid
 
 - **Super Fang** *(Rare)* — Bites down to halve the target's current HP regardless of its defensive stats.
 - **Leech Life** *(Uncommon)* — Deals 80 base Bug damage while recovering 50% of the damage inflicted as HP.
+

@@ -2,6 +2,10 @@
 
 ![Goodra](../../../Images/gen6/0706.jpg)
 
+## Description
+
+Goodra is a tall, plump bipedal dragon Pokémon with a smooth, glistening pale-lavender body, a darker purple belly, and a thick, tapering tail. Bright green, droplet-shaped spots line its cheeks and flanks, while two long, curled antennae sweep gracefully from its head and thick, gooey slime drips from its chin and rounded arms. Large, gentle green eyes and a wide, friendly smile soften its bulky, towering silhouette.
+
 When rain clouds gather over Kalosian marshes, Goodra emerges joyfully to embrace travelers and trainers alike, drenching them in thick, affectionate slime. Behind that docile smile lies astonishing power: its retractable horns strike with the force of a hundred heavyweight boxers, and a single whip of its viscous tail can topple heavy trucks. Country legends hold that an abandoned Goodra weeps hard enough to summon weeklong downpours, contrasting its tender heart with the ruthless ferocity of other pseudo-legendary dragons.
 
 ## Family
@@ -48,3 +52,4 @@ Goodra features the Uncommon Sap Sipper (granting Grass immunity and an Attack b
 - **Power Whip** *(Uncommon)* — Violently lashes the opponent with its sticky feelers for massive 120-base-power physical Grass-type coverage.
 - **Muddy Water** *(Uncommon)* — Strikes all adjacent foes with a surge of muddy water, offering a 30% chance to lower their accuracy.
 - **Outrage** *(Uncommon)* — Rampages for two to three turns with 120-base-power physical Dragon-type STAB attacks before becoming confused.
+

@@ -2,6 +2,10 @@
 
 ![Glalie](../../../Images/gen3/0362.jpg)
 
+## Description
+
+A floating, spherical dark-slate boulder encased in a jagged mask of pale-blue glacial ice that flares into twin conical horns at the top of its head. Fierce, glowing sky-blue eyes glare beneath a heavy icy brow, while a gaping mouth lined with sharp, blocky white teeth dominates its lower face. Rough, rocky patches show through the cracked ice shell along its sides.
+
 Beneath a jagged mask of unmelting glacial armor, Glalie conceals a living boulder core suspended on freezing drafts. It breathes subzero vapor to flash-freeze atmospheric moisture into geometric ice lattices, immobilizing prey inside glittering prisons before devouring them at leisure. Mountaineers regard its sudden evolution from gentle Snorunt as a stark reminder of alpine cruelty, whispering that ancient Shoal Cave legends link Glalie's horn-crowned visage to frostbound oni spirits.
 
 ## Family
@@ -48,3 +52,4 @@ Glalie has Inner Focus, Ice Body (Uncommon), and the infamous Hidden Ability Moo
 - **Sheer Cold** *(Rare)* — Triggers an absolute-zero blast that knocks out non-Ice targets in a single hit if it connects.
 - **Freeze-Dry** *(Rare)* — Rapidly cools the target for Ice-type special damage that is uniquely super effective against Water-type Pokémon.
 - **Explosion** *(Uncommon)* — Detonates for massive 250-power damage—becoming a terrifying Ice-type nuke under Mega Glalie's Refrigerate.
+

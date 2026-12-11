@@ -2,6 +2,10 @@
 
 ![Smoliv](../../../Images/gen9/0928.jpg)
 
+## Description
+
+Smoliv is a tiny, oval-bodied plant Pokémon with smooth pale-green skin and two tiny, stubby dark-green feet. A bright yellow-green, droplet-shaped olive fruit sits perched atop its head between two small, pointed dark-green leaves. Its simple face features small, slightly worried dark eyes and a tiny curved mouth.
+
 Basking quietly in sunlit olive groves, Smoliv stores water and nutrients inside the emerald fruit crowning its head, enabling it to endure a full week without eating or drinking. Startled by approaching predators, it sprays an intensely bitter, astringent oil to slow pursuers before bolting across the orchard floor. Trainers fondly marvel at its perpetual look of mild panic, turning the little Grass-type into a beloved symbol of anxious determination. Rural growers say a grove bustling with Smoliv always yields the most resilient summer crop.
 
 ## Family
@@ -44,3 +48,4 @@ Smoliv has Early Bird, which halves the duration of sleep. Its Hidden Ability, H
 
 - **Terrain Pulse** *(Rare)* — Channels the power of active terrain to change type and double in base power when Smoliv is grounded.
 - **Leech Seed** *(Uncommon)* — Plants a draining seed on the target that saps one-eighth of its max HP each turn to heal Smoliv.
+

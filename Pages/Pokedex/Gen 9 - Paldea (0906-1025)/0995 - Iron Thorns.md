@@ -2,6 +2,10 @@
 
 ![Iron Thorns](../../../Images/gen9/0995.jpg)
 
+## Description
+
+Iron Thorns is a towering, bipedal, robotic dinosaur Pokémon clad in gleaming, dark-green metallic armor plates with a glossy black chest core and glowing neon-green circuits. Sharp, jagged silver-and-green metallic spikes run down its head, spine, and heavy, segmented tail, framing a dark visor with glowing yellow LED eyes. Massive, clawed metallic arms and sturdy, armored legs give it a formidable, mecha-kaiju build.
+
 Towering in emerald-and-silver plating, Iron Thorns resembles a cybernetic Tyranitar engineered a billion years in the future. Unlike its hot-blooded modern cousin, this calm and calculating Paradox Pokémon avoids needless brawls, preferring to neutralize threats swiftly with high-voltage spikes. Film buffs across Unova and Paldea playfully swear its silhouette was copied straight from Pokéstar Studios' iconic mecha-monster reels. Yet beneath its gleaming, electric armor beats a quiet patience that makes every calculated step feel like a walking fortress.
 
 ## Family
@@ -46,3 +50,4 @@ Iron Thorns has only Quark Drive (Rare, shared among Future Paradox Pokémon). W
 - **Pin Missile** *(Uncommon)* — Fires sharp spikes two to five times in a single turn, pairing well with Loaded Dice for consistent multi-hit Bug coverage.
 - **Dragon Dance** *(Uncommon)* — Performs a vigorous mystical dance to raise both Attack and Speed by one stage each.
 - **Wild Charge** *(Uncommon)* — Charges recklessly cloaked in electricity for 90-power physical Electric-type STAB damage with slight recoil.
+

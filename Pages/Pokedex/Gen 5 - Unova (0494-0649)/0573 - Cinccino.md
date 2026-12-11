@@ -2,6 +2,10 @@
 
 ![Cinccino](../../../Images/gen5/0573.jpg)
 
+## Description
+
+Cinccino is a small, slender chinchilla Pokémon draped in long, flowing white scarves of silky fur that sweep down from its head, neck, and hips like a layered shawl. Its soft gray body, tiny delicate paws, and oversized pink-lined ears peek out from beneath the voluminous white fur. Large dark eyes and a tiny nose give its round face a gentle, tidy look.
+
 Draped in impossibly soft white fur coated with natural frictionless oil, Cinccino deflects both clinging dust and heavy physical strikes so smoothly that blows slide harmlessly past its coat. This same protective sheen repels static electricity, keeping its billowing scarf-like tail pristine even amid stormy burrows. Unovan fashion houses tell humbling tales of tailors who tried harvesting shed Cinccino tufts, only to watch scissors and needles skate helplessly off the satin-slick strands.
 
 ## Family
@@ -43,3 +47,4 @@ Cinccino pairs Cute Charm and the Uncommon Technician with its signature Rare Hi
 - **Tail Slap** *(Rare)* — Cinccino's signature Normal-type multi-hit assault, guaranteed to hit five times for 125 STAB base power with Skill Link.
 - **Triple Axel** *(Rare)* — A three-kick Ice-type combination whose power escalates from 20 to 40 to 60 with each consecutive hit.
 - **Tidy Up** *(Rare)* — Sweeps away hazards and Substitutes across the battlefield while granting Cinccino an Attack and Speed boost.
+

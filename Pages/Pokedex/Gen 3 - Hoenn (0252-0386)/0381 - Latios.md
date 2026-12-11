@@ -2,6 +2,10 @@
 
 ![Latios](../../../Images/gen3/0381.jpg)
 
+## Description
+
+A larger, sharper aerodynamic dragon with gleaming cobalt-blue wings, a sleek white upper torso, and a pointed, jet-inspired tail silhouette. A bold crimson triangular emblem marks its chest, while swept-back blue ears and angular crest fins streamline its white face and fierce red eyes. Slender, clawed blue arms tuck close to its swift, elongated frame.
+
 Though docile by nature and reluctant to fight, Latios folds its forelegs to tear through the stratosphere faster than a supersonic jet whenever those it trusts are threatened. Using telepathic sight-sharing, it projects vivid memories directly into the minds of companions across vast distances. Maritime folklore recalls a noble azure protector whose crystallized spirit became a luminous Soul Dew, and coastal mariners still credit twin contrails high above stormy waters to Eon siblings steering ships clear of hidden reefs.
 
 ## Family
@@ -48,3 +52,4 @@ Latios—and Mega Latios—has Levitate (Uncommon) as its sole Ability, immunizi
 - **Luster Purge** *(Unique)* — Latios's signature Psychic-type blast of blinding light, carrying a 50% chance to lower the target's Special Defense.
 - **Draco Meteor** *(Rare)* — Calls down meteors for devastating 130-power Dragon-type special damage at the cost of harshly lowering Special Attack.
 - **Simple Beam** *(Rare)* — Changes the target's Ability to Simple, doubling its future stat changes.
+

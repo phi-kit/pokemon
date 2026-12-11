@@ -2,6 +2,10 @@
 
 ![Exeggcute](../../../Images/gen1/0102.jpg)
 
+## Description
+
+Exeggcute is a tight cluster of six pale pink, egg-shaped seeds huddled closely together, each sporting its own distinct, expressive cartoon-like face with dark eyes and varied mouths. Several of the eggs bear jagged surface cracks, and one egg at the back is deeply fractured at the top, revealing a crinkled, brain-like yellow yolk interior.
+
 Though routinely mistaken for a clutch of speckled eggs, Exeggcute is actually a telepathic cluster of six botanical seeds bonded so tightly that removing even one triggers an immediate psychic search. The group communicates in silent frequency pulses while basking in sunny clearings, and when hairline fractures spread across their shells, evolution is imminent. Ecologists and Kanto folklore alike debate whether the permanently cracked sixth member reveals true inner yolk or serves as a decoy mind anchoring the brood’s collective will.
 
 ## Family
@@ -44,3 +48,4 @@ Exeggcute's standard Ability is Chlorophyll, an Uncommon weather trait doubling 
 
 - **Barrage** *(Unique)* — Historically the Exeggcute line's signature move, hurling round egg-like seeds two to five times for 15 base Normal damage per hit.
 - **Leech Seed** *(Uncommon)* — Plants a draining seed on the opponent that siphons one-eighth of its max HP every turn.
+

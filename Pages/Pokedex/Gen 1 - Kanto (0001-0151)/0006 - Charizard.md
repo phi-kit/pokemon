@@ -2,6 +2,10 @@
 
 ![Charizard](../../../Images/gen1/0006.jpg)
 
+## Description
+
+Charizard is a tall, muscular draconic biped with vibrant orange scales, a cream-colored chest and underbelly, and a long sinuous neck and tail. Two pointed horns sweep back from its ridged skull above fierce teal eyes and a fanged snout, while two large bat-like wings with dark teal membranes and single wing-claws spread wide from its shoulders. Its powerful arms and legs end in sharp claws, and a roaring flame crowns the tip of its tail.
+
 Soaring on broad, leathery wings up to altitudes of nearly five thousand feet, Charizard scours the horizon for formidable foes, refusing to waste its white-hot breath on weaker creatures. Its intense fire can melt solid glacial rock and accidentally ignite dry mountain forests when its temper flares. Despite lacking the Dragon type naturally, battle historians point to its proud chivalry and draconic lineage as proof of an ancient, lost kinship with true dragons, celebrated in Johto tapestries as the Flame of Valor.
 
 ## Family
@@ -51,3 +55,4 @@ Charizard has the Uncommon starter Ability Blaze and the Rare Hidden Ability Sol
 - **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack that unleashes a fiery explosion of 150 base power, forcing the user to recharge on the next turn.
 - **Heat Wave** *(Uncommon)* — Exhales scorching wind across all opposing Pokémon in multi-battles for 95 base power with a 10% chance to inflict a burn.
 - **Flare Blitz** *(Uncommon)* — Charges at the foe engulfed in intense flames for 120 base power, dealing heavy recoil damage with a chance to burn.
+

@@ -2,6 +2,10 @@
 
 ![Drilbur](../../../Images/gen5/0529.jpg)
 
+## Description
+
+Drilbur is a small, compact mole Pokémon with a dark charcoal-gray body patterned with jagged light-blue stripes across its back and cheeks. Its pointed, pale-pink nose juts forward beneath small white eyes, and its oversized, curved silver claws dominate its short forelimbs. Sturdy, clawed hind feet and a short stubby tail anchor its stout underground-dweller frame.
+
 Pressing its iron-hard claws together above its snout, Drilbur corkscrews through packed earth at over thirty miles per hour, rivaling a speeding automobile underground. Farmers dread its appetite for tender roots and tubers, yet rural folklore credits its relentless tunneling with aerating exhausted fields before spring planting. Veteran Unovan cavers still watch for sudden, swirling dust clouds along cavern floors—sure proof a Drilbur is spiraling upward for an ambush.
 
 ## Family
@@ -44,3 +48,4 @@ Drilbur possesses two potent Uncommon weather abilities—Sand Rush (doubling Sp
 
 - **Drill Run** *(Uncommon)* — Spins like a high-speed drill to bore into the target with Ground-type physical damage and an increased critical-hit ratio.
 - **Horn Drill** *(Rare)* — A one-hit knockout Normal-type attack that skewers the target with a spinning drill strike if it connects.
+

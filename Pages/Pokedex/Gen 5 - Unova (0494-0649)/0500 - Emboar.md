@@ -2,6 +2,10 @@
 
 ![Emboar](../../../Images/gen5/0500.jpg)
 
+## Description
+
+Emboar is a massive, hulking bipedal boar Pokémon with heavy dark-brown limbs, thick red-orange thighs, and ornate gold swirl patterns decorating its black chest and waist. A roaring collar of bright orange and yellow flames wraps continuously around its thick neck and shoulders, framing its tusked jaw, red snout, and fierce red eyes. Broad, flame-banded wrists and a tufted tail complete its imposing, wide-shouldered build.
+
 Igniting its massive fists directly against the roaring beard of fire encircling its jaw, Emboar unleashes rapid, devastating punches that shatter boulders on impact. Beneath its intimidating, armor-patterned silhouette beats a deeply loyal heart, for it battles fiercest when defending friends and younger Pokémon in its pack. Drawing inspiration from legendary warrior-generals of ancient epics, Emboar stands as a proud, fiery guardian—proving true martial mastery burns brightest when tempered by brotherhood.
 
 ## Family
@@ -45,3 +49,4 @@ Emboar carries the standard ability Blaze, but its Uncommon Hidden Ability Reckl
 - **Heat Crash** *(Uncommon)* — Originally introduced as the signature attack of Emboar's line, slamming the target with fiery weight-based physical power up to 120.
 - **Flare Blitz** *(Uncommon)* — A reckless 120-power Fire-type charge that deals recoil damage, amplified even further by Emboar's Reckless ability.
 - **Blast Burn** *(Rare)* — An ultimate 150-power Fire-type special move exclusive to fully evolved Fire starters that forces the user to recharge on the following turn.
+

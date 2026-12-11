@@ -2,6 +2,10 @@
 
 ![Sirfetch'd](../../../Images/gen8/0865.jpg)
 
+## Description
+
+Sirfetch'd is a proud, bipedal white duck Pokémon with crisp, snowy-white plumage, sharp dark brows over stern crimson eyes, and a flat yellow bill. A thick, pale-green leek stalk shaped like a long jousting lance rests in its right wing, while broad, layered dark-green leek leaves form a sturdy triangular shield held in its left wing. Its sturdy yellow webbed feet and upright, knightly posture give it a chivalrous silhouette.
+
 Only a Galarian Farfetch'd that endures countless grueling battles evolves into Sirfetch'd, wielding its thickest green leek like a heavy lance and stripping the leaves into a crisp, round shield. Calm, noble, and famously depicted beside Escavalier in chivalric paintings, it fights with unwavering Scrappy honor until its prized stalk finally withers and forces retirement. Galarian squires say no knight's education is complete until they witness a Sirfetch'd duel at dawn, where a clean Meteor Assault settles grudges without malice.
 
 ## Family
@@ -44,3 +48,4 @@ Sirfetch'd has Steadfast as its standard Ability, raising Speed whenever it flin
 - **Meteor Assault** *(Unique)* — Sirfetch'd's signature 150-power Fighting-type physical thrust that deals immense damage at the cost of requiring a recharge turn afterward.
 - **First Impression** *(Rare)* — A 90-power, +2 priority Bug-type physical strike that only works on the first turn Sirfetch'd enters battle.
 - **Leaf Blade** *(Uncommon)* — A 90-power Grass-type slash with a high critical-hit ratio, guaranteeing crits when holding a Leek.
+

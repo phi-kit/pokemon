@@ -2,6 +2,10 @@
 
 ![Chandelure](../../../Images/gen5/0609.jpg)
 
+## Description
+
+Chandelure is a large, floating chandelier Pokémon with a spherical, white-striped glass head enclosing a glowing violet flame and two piercing yellow eyes, topped by a jagged black iron crown. Four ornate, curving black wrought-iron arms sweep outward from its central frame, each holding a smaller dish burning with bright purple-blue fire. Its symmetrical, gothic metalwork silhouette hovers effortlessly in midair.
+
 Swinging its branched arms like a phantom ballroom fixture, Chandelure hypnotizes prey with ghostly flames that burn away the spirit while leaving the body coldly intact. Mansions claimed by its violet radiance find their hearth fires extinguished and every shadow leaning toward the ceiling. Ghost-type scholars still debate whether Chandelure was born from a cursed noble heirloom or serves as an ancient ferryman for wandering souls. Those who escape its spell remember only silent chandeliers and distant, echoing waltzes.
 
 ## Family
@@ -46,3 +50,4 @@ Chandelure pairs Flash Fire and Flame Body with the Uncommon Hidden Ability Infi
 - **Inferno** *(Rare)* — A 100-power Fire-type eruption with a guaranteed 100% burn rate upon hitting.
 - **Overheat** *(Uncommon)* — A 130-power Fire-type nuke off Chandelure's massive 145 Special Attack, scorching through neutral targets at the cost of a Special Attack drop.
 - **Poltergeist** *(Rare)* — Possesses the opponent's held item to strike for 110-power Ghost damage, failing only if the target holds no item.
+

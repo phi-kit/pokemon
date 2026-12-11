@@ -2,6 +2,10 @@
 
 ![Grimmsnarl](../../../Images/gen8/0861.jpg)
 
+## Description
+
+Grimmsnarl is a towering, heavily muscled ogre-like Pokémon whose massive frame is tightly wrapped in dense, corded black hair that mimics rippling armor plating across its broad chest, shoulders, and thick limbs. Pale mint-green skin shows along its fierce, fanged face, huge clawed hands, and broad feet, accented by long, swept-back black horns and blazing red-yellow eyes. A dramatic, jagged crimson-and-black mantle of hair flares around its collar and waist.
+
 Wrapping its lean body in coiled, muscle-dense hair, Grimmsnarl boosts its physical strength enough to overwhelm even a Machamp in close-quarters brawls. Operating under the canopy of Glimwood Tangle, it uses Spirit Break and Prankster trickery to baffle intruders while standing watch over mischievous packs of Impidimp. Ancient Galarian ballads depict it as a brooding bogeyman of twilight woods, though seasoned rangers note that a well-raised Grimmsnarl guards its Trainer's household with the fierce loyalty of a fairy-tale knight.
 
 ## Family
@@ -50,3 +54,4 @@ Grimmsnarl's signature competitive Ability is Prankster (Uncommon), giving prior
 - **Spirit Break** *(Rare)* — Originally Grimmsnarl's signature 75-power Fairy-type physical strike that guarantees a one-stage Special Attack drop on the target.
 - **False Surrender** *(Unique)* — An 80-power Dark-type physical stab exclusive to Grimmsnarl and Morgrem that bypasses accuracy checks completely.
 - **Parting Shot** *(Rare)* — Drops both of the foe's offensive stats and pivots Grimmsnarl out with Prankster priority.
+

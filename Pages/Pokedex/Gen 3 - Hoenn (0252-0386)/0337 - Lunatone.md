@@ -2,6 +2,10 @@
 
 ![Lunatone](../../../Images/gen3/0337.jpg)
 
+## Description
+
+A floating, crescent-shaped meteorite sculpted from smooth, pitted tan stone with deep circular craters dotting its curved surface. A single piercing crimson eye with a narrow vertical pupil sits squarely on each side of its curved profile. A pointed, beak-like ridge protrudes gently from its inner crescent.
+
 First unearthed forty years ago beside a smoking meteorite impact site, Lunatone drifts silently through caverns on eerie waves of Levitate energy. Its vitality swells dramatically under a full moon, when its glowing crimson eyes transfix nocturnal onlookers with paralyzing dread. Stargazers around Meteor Falls whisper that Lunatone is no mere living rock, but an ancient lunar sentinel fallen from orbit to quietly measure the tides and secrets of terrestrial nights.
 
 ## Family
@@ -44,3 +48,4 @@ Lunatone's sole Ability is Levitate (Uncommon), granting immunity to Ground-type
 - **Moonblast** *(Uncommon)* — Draws upon lunar energy for strong Fairy-type special damage with a 30% chance to lower the target's Special Attack.
 - **Cosmic Power** *(Uncommon)* — Absorbs mystical power from space to boost both Defense and Special Defense by one stage.
 - **Power Gem** *(Uncommon)* — Fires a sparkling beam of Rock-type special energy.
+

@@ -2,6 +2,10 @@
 
 ![Ampharos](../../../Images/gen2/0181.jpg)
 
+## Description
+
+Ampharos is a tall, sleek, bright-yellow bipedal creature with a slender neck, a white belly patch, and broad, flipper-like arms and sturdy feet. Thick black rings band its neck, its pointed ears, and its long, tapering tail. A glossy red spherical gem sits embedded in the center of its forehead, mirrored by a second glowing red orb at the very tip of its tail.
+
 Smooth-skinned and towering, Ampharos produces a beacon from the orb on its tail so radiant it can guide ships through dense fog and even be spotted from outer space. For generations, coastal towns have relied on its steady glare as a living lighthouse to bring sailors safely to harbor. Maritime ballads speak of a dormant draconic majesty sleeping within its cells, awakened only when storm-tossed waves demand ancient strength. On clear nights, mariners still tip their hats to the distant glow flickering along rocky headlands.
 
 ## Family
@@ -48,3 +52,4 @@ Ampharos carries Static and the Uncommon Hidden Ability Plus, while its Mega Evo
 - **Dragon Pulse** *(Uncommon)* — Unleashes a shockwave of draconic energy from its glowing beacon, reflecting its latent Dragon-type heritage.
 - **Cotton Guard** *(Rare)* — Drastically boosts Defense by three stages, granting Ampharos immense physical resilience.
 - **Magnetic Flux** *(Rare)* — Manipulates magnetic fields to raise the Defense and Special Defense of all allies with the Plus or Minus Abilities.
+

@@ -2,6 +2,10 @@
 
 ![Buzzwole](../../../Images/gen7/0794.jpg)
 
+## Description
+
+Buzzwole is a massive, hyper-muscular mosquito-like humanoid Pokémon covered in glossy crimson-red exoskeleton plating that bulges with enormous, translucent, vein-laced sacs pulsing with glowing white fluid. Its tiny, angular red head sports two jagged black-and-white antennae, dark compound eyes, and a long, needle-sharp silver proboscis, while four translucent orange-tinted insect wings sprout from its broad back. Four thick, heavily muscled limbs end in sharp, dark claws.
+
 Arriving through Ultra Wormholes from the Ultra Jungle, Buzzwole displays grotesque, translucent muscles harder than forged steel that swell visibly as it drains energy through its proboscis. It possesses enough raw force to smash a dump truck flat in a single blow, yet inexplicably pauses mid-rampage to strike dramatic bodybuilder poses. Researchers and fans alike speculate that this flamboyant flexing is UB-02 Absorption's native language—an alien display of dominance and vitality mistaken by humans for theatrical vanity.
 
 ## Family
@@ -44,3 +48,4 @@ Buzzwole has the Rare Ultra Beast Ability Beast Boost, which raises its highest 
 
 - **Lunge** *(Uncommon)* — A Bug-type physical strike that lowers the opponent's Attack stat by one stage upon hitting.
 - **Leech Life** *(Uncommon)* — A revitalized high-power Bug-type physical attack that heals Buzzwole for half of the damage dealt.
+

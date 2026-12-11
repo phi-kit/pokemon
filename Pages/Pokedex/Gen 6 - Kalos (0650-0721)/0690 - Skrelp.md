@@ -2,6 +2,10 @@
 
 ![Skrelp](../../../Images/gen6/0690.jpg)
 
+## Description
+
+Skrelp is a small, seahorse-like aquatic Pokémon with a slender, undulating body colored in muted shades of purple, brown, and sickly olive-green. Ragged, kelp-like brown fins trail from its back, snout, and tightly curled tail, mimicking drifting sea debris. Large, drooping red eyes sit behind a long, tubular snout, topped by a leafy, frond-shaped crest.
+
 Disguised as drifting strips of rotting kelp, Skrelp bobs motionless amid murky reefs until unsuspecting prey swims within range of its venomous spray. By blending seamlessly into tangled seaweed beds, this fragile Poison/Water dweller conserves energy while waiting for the tides to deliver its next meal. Maritime legends warn novice divers never to pull on tattered brown fronds near sunken galleons, lest an entire colony awaken in a cloud of stinging ink.
 
 ## Family
@@ -44,3 +48,4 @@ Skrelp has Poison Point and the Uncommon Poison Touch (giving contact moves a 30
 - **Venom Drench** *(Rare)* — Introduced in Generation 6, this move drenches poisoned opponents in an odd liquid to lower their Attack, Special Attack, and Speed by one stage each.
 - **Camouflage** *(Rare)* — Blends into the battlefield to change Skrelp's type based on the surrounding terrain.
 - **Acid Armor** *(Uncommon)* — Alters its cellular structure to become liquid, sharply raising its Defense stat by two stages.
+

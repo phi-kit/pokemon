@@ -2,6 +2,10 @@
 
 ![Omanyte](../../../Images/gen1/0138.jpg)
 
+## Description
+
+Omanyte is a small, ancient marine cephalopod nestled inside a heavy, tightly spiraled pale tan-and-brown nautilus shell marked with crisp concentric ridges. Emerging from the shell's wide front opening is a soft cyan-blue body featuring two large, wide white eyes with dark pupils and a cluster of ten short, wriggling blue tentacles fanning outward.
+
 Revived from ancient spiral fossils, Omanyte paddled across primordial oceans using ten nimble tentacles while regulating buoyancy through pressurized gas chambers inside its heavy shell. It feasted on drifting plankton and retreated behind its calcified whorl whenever apex predators stalked the seabed. Among modern trainers, the revived fossil has attained playful cult reverence as "Lord Helix," turning this humble prehistoric mollusk into an enduring symbol of chaotic triumph and fateful chance.
 
 ## Family
@@ -45,3 +49,4 @@ Omanyte has Swift Swim (Uncommon, doubling Speed in rain) and Shell Armor (Uncom
 
 - **Shell Smash** *(Rare)* — Lowers Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages.
 - **Spikes** *(Uncommon)* — Scatters up to three layers of sharp spikes on the opposing side to damage grounded foes switching in.
+

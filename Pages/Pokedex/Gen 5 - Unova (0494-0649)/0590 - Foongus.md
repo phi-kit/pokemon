@@ -2,6 +2,10 @@
 
 ![Foongus](../../../Images/gen5/0590.jpg)
 
+## Description
+
+Foongus is a tiny, squat mushroom Pokémon with a stout, cream-colored stem body and a large, domed cap patterned exactly like a red-and-white Poké Ball with a central dark button. Its simple face sits directly on the pale stalk, featuring small oval eyes and a tiny, round pink mouth. Two small, stubby nubs on its sides give it a compact, stationary shape.
+
 Crouched motionless among damp fallen leaves, Foongus lures curious travelers closer with a mushroom cap patterned identically to a classic Poké Ball. The moment a hand reaches down to claim the prize, it puffs a dense cloud of toxic spores and waddles away into the brush. Researchers still fiercely debate one of Pokécology's greatest riddles: whether Foongus mimicked modern human technology or inspired the Poké Ball's original design. Cautious explorers always tap suspicious spheres with a long stick first.
 
 ## Family
@@ -44,3 +48,4 @@ Foongus has Effect Spore (30% chance to inflict poison, paralysis, or sleep on c
 
 - **Spore** *(Rare)* — Scatters hypnotic spores that put any non-Grass, non-Overcoat target to sleep with 100% accuracy.
 - **Rage Powder** *(Rare)* — A high-priority doubles redirection move that forces opposing single-target attacks onto the user.
+

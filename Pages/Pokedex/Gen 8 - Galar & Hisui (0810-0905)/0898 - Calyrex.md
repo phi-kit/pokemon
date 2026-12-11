@@ -2,6 +2,10 @@
 
 ![Calyrex](../../../Images/gen8/0898.jpg)
 
+## Description
+
+Calyrex is a slender, regal hare-like Pokémon with a delicate sage-green torso, long thin limbs, and an extraordinarily large, spherical green crown-like bud perched atop its head. A ruffled collar of pale yellow-green petals rings its neck, while intricate golden-and-green leaf markings adorn its narrow face and calm, wise dark eyes. Two long, upright leaf-shaped ears and three glowing blue crystal-like spheres encircling its massive floral crown complete its majestic silhouette.
+
 Once revered as the King of Bountiful Harvests across ancient Galar, Calyrex possesses immense psychic intellect capable of reading the past, present, and future simultaneously. When weakened by centuries of forgotten worship, it relies on human faith and the Reins of Unity to bond once more with its fierce glacial or spectral steed. Folklore in Freezington still remembers the emerald king lifting an entire forest from barren ice, proving its gentle mercy outlasted every crumbling monument.
 
 ## Family
@@ -49,3 +53,4 @@ Base Calyrex has Unnerve (Uncommon), blocking opponent Berries, while its Ice Ri
 - **Glacial Lance** *(Unique)* — Ice Rider Calyrex's signature 120-power (130 in Gen 8) Ice-type physical spread move with 100% accuracy that hits both opposing foes.
 - **Astral Barrage** *(Unique)* — Shadow Rider Calyrex's signature 120-power Ghost-type special spread move with 100% accuracy that strikes all adjacent opponents.
 - **Trick Room** *(Uncommon)* — Reverses turn order for five turns, letting Ice Rider Calyrex sweep unimpeded.
+

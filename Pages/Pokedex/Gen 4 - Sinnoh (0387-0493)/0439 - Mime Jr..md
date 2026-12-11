@@ -2,6 +2,10 @@
 
 ![Mime Jr.](../../../Images/gen4/0439.jpg)
 
+## Description
+
+Mime Jr. is a tiny, whimsical bipedal Pokémon with a round, pale-pink head, a plump blue torso shaped like a jester's tunic, and a tall, floppy blue nightcap-like crest ending in a white pom-pom. A bright red spherical nose sits at the center of its face between rosy red cheeks and wide, expressive dark eyes. A ruffled white collar rings its neck, and slender pink limbs end in tiny rounded white hands and curled blue shoes.
+
 Mime Jr. studies the posture and facial expressions of every creature it meets, copying their gestures with uncanny precision to distract predators while it escapes. When excited or startled, it performs frantic, soundless pantomimes alongside its caretakers in sunlit plazas. Street performers call it a natural prodigy, and Sinnoh tavern tales claim a clever Mime Jr. once mimicked a burglar so convincingly that the town guard arrested the wrong shadow.
 
 ## Family
@@ -45,3 +49,4 @@ Mime Jr. has Soundproof, an Uncommon Ability conferring immunity to sound-based 
 
 - **Teeter Dance** *(Rare)* — Performs a wobbly dance that confuses every other Pokémon on the battlefield.
 - **Mimic** *(Rare)* — Replicates the target's last used move and enables Mime Jr. to evolve into Mr. Mime upon leveling up.
+

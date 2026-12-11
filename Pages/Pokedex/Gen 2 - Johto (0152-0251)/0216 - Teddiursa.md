@@ -2,6 +2,10 @@
 
 ![Teddiursa](../../../Images/gen2/0216.jpg)
 
+## Description
+
+Teddiursa is a small, plump, orange-brown teddy-bear cub with a round head, small circular ears, and stubby clawed paws. A vivid, pale-yellow crescent moon marking sits squarely in the center of its forehead above its dark button eyes and cream-colored muzzle. A tiny, round, fluffy tail pokes out from its lower back.
+
 When Teddiursa uncovers a trove of golden honey, the crescent moon on its forehead glows with pure delight. It blends sweet berries with Beedrill pollen to coat its own paws, licking them endlessly until each palm develops a distinct flavor. Though unbearably cute, wilderness rangers warn hikers never to drop their guard: if you spot a tiny bear cub hiding honey inside hollow logs before winter, an overprotective parent is never far behind.
 
 ## Family
@@ -42,3 +46,4 @@ Teddiursa possesses Pickup and the Uncommon Ability Quick Feet, granting a 50% S
 
 - **Belly Drum** *(Rare)* — Sacrifices half its HP to maximize its Attack stat to +6 stages immediately.
 - **Sweet Scent** *(Uncommon)* — Releases a sugary aroma that harshly lowers the evasiveness of opposing Pokémon.
+

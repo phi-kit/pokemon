@@ -2,6 +2,10 @@
 
 ![Altaria](../../../Images/gen3/0334.jpg)
 
+## Description
+
+A graceful, swan-like dragon with a long, slender sky-blue neck, a small head crowned by twin trailing blue plumes, and a smooth blue belly. Dense, voluminous white cotton-like plumage wraps completely around its torso and expands into wide, cloud-shaped wings. Slender blue tail feathers trail softly behind its petite, pale-footed body.
+
 Gliding effortlessly among towering cumulus banks, Altaria blends seamlessly into the sky while singing in a resonant soprano voice that leaves listeners dreamily entranced. When it bonds deeply with a person, it wraps them gently in its billowing cotton wings and hums lullabies rich with quiet dragon-born warmth. Sky-farers tell legends of ancient tempest dragons mellowing into these serene cloud-weavers, using soaring melodies to soothe raging storms and guide lost airships safely home.
 
 ## Family
@@ -51,3 +55,4 @@ Altaria features Natural Cure (Uncommon) and Hidden Ability Cloud Nine (Rare) to
 - **Cotton Guard** *(Rare)* — Boosts Altaria's Defense by a staggering three stages at once, turning it into a physical wall.
 - **Sky Attack** *(Uncommon)* — Charges on turn one before diving with a 140-power Flying-type strike that has high critical-hit and flinch rates.
 - **Perish Song** *(Rare)* — Forces all active Pokémon on the field to faint in three turns unless they switch out.
+

@@ -2,6 +2,10 @@
 
 ![Pikachu](../../../Images/gen1/0025.jpg)
 
+## Description
+
+Pikachu is a small, plump yellow mouse with a rounded body, long pointed ears tipped in black, and bright circular crimson cheeks. It has dark button eyes, a tiny triangular nose, small five-fingered forepaws, and long three-toed hind feet. Two horizontal brown stripes cross its lower back just above a flat, jagged lightning-bolt-shaped yellow tail with a brown base.
+
 Plump crimson cheeks house twin electrical sacs that Pikachu recharges overnight while sleeping, venting excess static in bright sparks or sudden bolts when startled in forest thickets. When storm clouds gather, wild Pikachu cluster in woodland clearings and raise their lightning-bolt tails to draw energy directly from the sky, leaving patches of scorched grass behind. Countless trainers cherish its playful loyalty, yet campfire legends whisper of wild groves lit all night by synchronized Pikachu herds dancing beneath summer lightning.
 
 ## Family
@@ -48,3 +52,4 @@ Pikachu's standard Ability is Static, an Uncommon contact trait with a 30% chanc
 - **Volt Tackle** *(Unique)* — The Pikachu line's signature high-voltage charge, dealing 120 base Electric damage with one-third recoil and a 10% chance to paralyze.
 - **Zippy Zap** *(Unique)* — A Partner Pikachu exclusive move with +2 priority that deals 80 base Electric damage and always lands a critical hit.
 - **Nuzzle** *(Rare)* — Rubs electrified cheeks against the target for 20 base Electric damage with a 100% guaranteed paralysis effect.
+

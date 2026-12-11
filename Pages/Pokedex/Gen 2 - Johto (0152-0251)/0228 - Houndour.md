@@ -2,6 +2,10 @@
 
 ![Houndour](../../../Images/gen2/0228.jpg)
 
+## Description
+
+Houndour is a sleek, compact, jet-black canine with a dark-orange muzzle, belly, and paws. Smooth, pale bone-like ridges crown the top of its head, wrap around its ankles like cuffs, and form three curved rib-like bands across its back. Piercing red eyes, small triangular ears, and a short pointed tail accentuate its lean build.
+
 Hunting under twilight skies, Houndour coordinates stealthy ambushes with a rich vocabulary of barks that only its packmates can decipher. Though fierce when cornering prey, it shows unwavering loyalty to its family, carefully dividing every catch fairly among the pack. Rural folklore warns travelers never to mistake a lone Houndour's eerie howl on a misty moor for solitude, claiming its bone-patterned flanks mark it as a herald whose unseen brethren are already closing the circle.
 
 ## Family
@@ -44,3 +48,4 @@ Houndour has the Uncommon Ability Early Bird and Flash Fire, which absorbs Fire-
 
 - **Inferno** *(Rare)* — Blasts the foe with an intense, low-accuracy jet of fire that always inflicts a burn upon hitting.
 - **Sucker Punch** *(Uncommon)* — Ambushes an attacking foe with +1 priority Dark-type damage.
+

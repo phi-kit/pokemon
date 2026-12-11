@@ -2,6 +2,10 @@
 
 ![Quaxwell](../../../Images/gen9/0913.jpg)
 
+## Description
+
+Quaxwell is a lean, upright avian Pokémon with white body feathers, long dark-blue legs ending in webbed feet, and a smooth yellow beak. A sleek, swept-back blue feather crest covers its head and extends into two sharp points at the back, framing narrowed blue eyes. Its torso tapers into a dark blue lower plumage with a pale blue waist band and long, slender white wings.
+
 Quaxwell spends hours running through shallow riverbeds, conditioning its powerful legs while trading rapid-fire kicks with flockmates to sharpen its footwork. Whenever training scatters dust across its swept-back plumage, it immediately smooths the crest back into place with fresh coats of slick aquatic gel. Martial arts instructors along the Paldean coast say its rhythmic splashing forms an ancient cadence, noting how even young Quaxwell instinctively mirror the posture of seasoned dancers.
 
 ## Family
@@ -43,3 +47,4 @@ Quaxwell retains Torrent as its standard Ability and Moxie (Rare) as its Hidden 
 
 - **Low Sweep** *(Uncommon)* — Makes a swift Fighting-type attack on the target's legs, lowering its Speed by one stage to control turn order.
 - **Feather Dance** *(Uncommon)* — Covers the target in a flurry of down feathers that harshly lowers its Attack by two stages.
+

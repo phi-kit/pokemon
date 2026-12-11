@@ -2,6 +2,10 @@
 
 ![Swanna](../../../Images/gen5/0581.jpg)
 
+## Description
+
+Swanna is a tall, graceful swan Pokémon with gleaming white plumage, an elongated S-curved neck, and broad, sweeping wings. Two bright blue, wing-like feather crests frame its narrow face, sitting just above its slender yellow-and-black beak and dark eyes. A crisp white ruffle encircles its chest, and dark webbed feet anchor its slender legs.
+
 At the break of dawn, Swanna flocks gather over mirror-still lakes to perform synchronized dances that herald calm weather across the valleys. Despite its serene posture, a single whip of its long neck delivers a bill strike forceful enough to crack seasoned timber. Unovan bridge keepers swear that watching Swanna glide beneath crimson sunsets brings safe passage for travelers heading westward. Classical choreographers have spent centuries trying to imitate the effortless poise of its leading formation.
 
 ## Family
@@ -45,3 +49,4 @@ Swanna retains Keen Eye, Big Pecks, and the Uncommon Hidden Ability Hydration. I
 
 - **Hurricane** *(Uncommon)* — Unleashes a 110-power windstorm that gains perfect accuracy under rain and has a 30% chance to confuse.
 - **Aqua Ring** *(Uncommon)* — Surrounds Swanna with a veil of water that restores one-sixteenth of its max HP every turn.
+

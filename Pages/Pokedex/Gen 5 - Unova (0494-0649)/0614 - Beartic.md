@@ -2,6 +2,10 @@
 
 ![Beartic](../../../Images/gen5/0614.jpg)
 
+## Description
+
+Beartic is a massive, broad-shouldered polar-bear Pokémon covered in dense white fur with pale-blue markings across its lower muzzle and legs. A jagged, frozen beard of sharp pale-blue icicles hangs heavily from its chin, framing its dark nose and narrow, stern eyes. Enormous paws armed with long, translucent ice claws and a thick, hunched upper back emphasize its towering arctic build.
+
 Freezing its own breath into jagged fangs and curving ice claws, Beartic prowls bleak northern seas with quiet, unstoppable power. A tireless swimmer across icy straits, it carves entire shelters from glacial walls whenever polar blizzards strike. Arctic mariners swear the jagged ice beard beneath its jaw glints sapphire just before sudden squalls descend. Among northern clans, glimpsing a towering Beartic upright upon a drifting floe is revered as an encounter with winter's true sovereign.
 
 ## Family
@@ -44,3 +48,4 @@ Beartic combines the Rare Snow Cloak and the Uncommon Slush Rush with the Uncomm
 - **Icicle Crash** *(Uncommon)* — Originally introduced alongside Beartic, slamming foes with freezing icicles and a 30% flinch rate off its 130 Attack.
 - **Aqua Jet** *(Uncommon)* — A priority Water-type lunge that pairs cleanly with Swift Swim rain teams to finish off weakened foes.
 - **Sheer Cold** *(Rare)* — Freezes the target solid in a single hit-or-miss Ice-type one-hit KO blast.
+

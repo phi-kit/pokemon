@@ -2,6 +2,10 @@
 
 ![Kilowattrel](../../../Images/gen9/0941.jpg)
 
+## Description
+
+Kilowattrel is a large, angular frigatebird Pokémon with dark charcoal-black feathers across its wide, sweeping wings and back, paired with a bright yellow head crest, throat pouch, and jagged wing markings. Its long, sharp dark beak curves slightly downward at the tip, sitting beneath fierce black-ringed eyes. A deeply forked black tail and long, razor-edged wingtips give it a sleek, glider-like silhouette.
+
 Inflating its vibrant throat sac to amplify the current stored in its wing bones, Kilowattrel soars across transoceanic jet streams at speeds reaching four hundred thirty miles per hour. Because its legs are weak on solid ground, it spends vast stretches aloft, snatching stunned prey from cresting waves without breaking stride. Storm chasers tell tales of towering thunderheads flashing gold as Kilowattrel flocks surf hurricane eyewalls for pure exhilaration. Powered by Wind Power and tailwinds, its Electro Ball strikes like a falling bolt from clear skies.
 
 ## Family
@@ -45,3 +49,4 @@ Kilowattrel retains Wind Power (Rare), charging its next Electric move when hit 
 - **Hurricane** *(Uncommon)* — Wraps the target in a fierce 110-power Flying-type gale with a 30% chance to confuse and perfect accuracy in rain.
 - **Volt Switch** *(Uncommon)* — Fires an Electric-type attack and immediately pivots out to a teammate, keeping offensive pressure high.
 - **Tailwind** *(Uncommon)* — Creates a swift tailwind that doubles its team's Speed for four turns.
+

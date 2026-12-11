@@ -2,6 +2,10 @@
 
 ![Probopass](../../../Images/gen4/0476.jpg)
 
+## Description
+
+Probopass is a large, hovering stone-head Pokémon with a broad, slate-gray metallic body, a massive, glowing crimson magnetic nose, and a thick, bushy black iron-filing mustache sweeping widely across its face. A tall, dome-shaped red-rimmed cap crowns its head above small, serious eyes, while three miniature floating nose-like gray pods orbit around its sides and rear. Its blocky, statue-like silhouette is accented by crisp red geometric trim along its base.
+
 Evolving within the high-altitude magnetic anomalies of Mt. Coronet, Probopass commands three detachable Mini-Noses that hover in formation to hunt prey and ward off intruders. Its iron-sand mustache constantly shifts in response to invisible geomagnetic currents, while its body emits waves potent enough to scramble compasses and fry nearby electronics. Among Sinnoh mountaineers, folklore holds that a Probopass pointing all three Mini-Noses skyward heralds an oncoming geomagnetic storm, and researchers playfully debate whether the trio operates like a living triangulation array.
 
 ## Family
@@ -47,3 +51,4 @@ Probopass has Sturdy, blocking OHKOs from full HP, and Magnet Pull, a Rare trapp
 - **Zap Cannon** *(Rare)* — Blasts the foe with a 120-power electromagnetic orb that is guaranteed to inflict paralysis if its 50% accuracy connects.
 - **Power Gem** *(Uncommon)* — Attacks with a ray of sparkling gemstone light for reliable 80-power special Rock-type damage.
 - **Lock-On** *(Rare)* — Takes dead aim at the target so the user's very next move—such as Zap Cannon—is guaranteed to hit.
+

@@ -2,6 +2,10 @@
 
 ![Pangoro](../../../Images/gen6/0675.jpg)
 
+## Description
+
+Pangoro is a towering, broad-shouldered bipedal panda Pokémon with a heavily muscled cream-and-gray torso and thick, dark-gray arms and legs ending in broad paws. A jagged, coat-like mantle of dark charcoal fur drapes over its shoulders and arms, contrasting with its lighter gray belly and cream head. Heavy dark brow patches shadow its glaring eyes, two round black ears sit on its head, and a small leafy twig juts from its scowling mouth.
+
 Gruff, hot-blooded, and intolerant of bullies, Pangoro snaps utility poles with a single Iron Fist punch yet senses incoming blows through the bamboo leaf clenched in its jaw. Despite its menacing Fighting/Dark aura, it fiercely shields weaker Pokémon while hiding any hint of tenderness. Fans fondly celebrate it as a classic banchō delinquent with a heart of gold. Back-alley rumors across Kalos claim Pangoro silently shadows wandering Pancham from rooftops until they mature.
 
 ## Family
@@ -47,3 +51,4 @@ Pangoro possesses the Uncommon Iron Fist (amplifying punching moves by 20%) and 
 - **Parting Shot** *(Rare)* — Originally exclusive to the Pancham and Pangoro line, this parting taunt lowers the target's Attack and Special Attack by one stage and pivots Pangoro out to an ally.
 - **Hammer Arm** *(Uncommon)* — Slams a heavy, Iron Fist-boosted Fighting-type blow into the opponent while reducing Pangoro's own Speed by one stage.
 - **Sky Uppercut** *(Uncommon)* — Launches a rising Fighting-type punch boosted by Iron Fist that reaches airborne foes using Fly or Bounce.
+

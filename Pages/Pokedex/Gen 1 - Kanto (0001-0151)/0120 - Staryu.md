@@ -2,6 +2,10 @@
 
 ![Staryu](../../../Images/gen1/0120.jpg)
 
+## Description
+
+Staryu is a crisp, five-pointed golden-brown sea star with a smooth, symmetrical, rigid body split into five tapered arms. Mounted prominently at the center of its front face is a circular metallic gold ring housing a large, faceted crimson-red jewel. A matching gold band wraps cleanly around its upper-left arm.
+
 Though its five-pointed limbs regrow swiftly even after violent clashes with marine predators, Staryu’s true vitality resides inside the jewel-like red core pulsing at its center. Whenever night falls over quiet tidepools, flocks rise to the surface and flash rhythmic crimson signals skyward toward distant constellations. Beachcombers and astronomers alike wonder whether those synchronized beacons merely mimic twinkling starlight or quietly relay reports home to an unseen civilization beyond the stratosphere.
 
 ## Family
@@ -43,3 +47,4 @@ Staryu has Illuminate (Uncommon, preventing accuracy drops) and Natural Cure (Un
 
 - **Cosmic Power** *(Rare)* — Draws upon starlight to raise both Defense and Special Defense by one stage each.
 - **Rapid Spin** *(Uncommon)* — Spins at high speed to clear entry hazards and raise Speed by one stage.
+

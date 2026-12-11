@@ -2,6 +2,10 @@
 
 ![Tropius](../../../Images/gen3/0357.jpg)
 
+## Description
+
+A towering, quadrupedal sauropod with smooth brown-and-tan hide, a long, slender neck, and a bright green leafy helmet framing its gentle eyes. Four massive, broad emerald banana leaves sprout from its back as soaring wings, while a cluster of ripe yellow fruit hangs directly beneath its chin. Thick, pillar-like legs and a leafy-tipped tail support its massive, tropical build.
+
 Towering above humid tropical canopies, Tropius beats four broad, sun-drinking leaves like heavy wings to carry its immense sauropod frame from grove to grove. Generations of gorging on sweet jungle produce supposedly caused luscious, twice-yearly banana clusters to sprout directly from its own throat—a favorite snack among island children. Evolutionary scholars cite this gentle giant as living proof of Lamarckian adaptation, while coastal villagers follow its seasonal flights to locate the richest, untamed fruit valleys.
 
 ## Family
@@ -47,3 +51,4 @@ Tropius has Chlorophyll (Uncommon) to double Speed in sunlight or Solar Power (R
 - **Leaf Storm** *(Uncommon)* — Unleashes a powerful tempest of leaves for heavy Grass-type special damage while harshly lowering Special Attack.
 - **Synthesis** *(Uncommon)* — Restores 50% of its max HP normally, rising to two-thirds under harsh sunlight.
 - **Dragon Dance** *(Uncommon)* — Boosts Attack and Speed by one stage each, enabling unexpected physical sweeps.
+

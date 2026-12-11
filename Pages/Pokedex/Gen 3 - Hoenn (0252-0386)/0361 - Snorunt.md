@@ -2,6 +2,10 @@
 
 ![Snorunt](../../../Images/gen3/0361.jpg)
 
+## Description
+
+A tiny, triangular figure bundled inside a thick, pointed yellow-and-orange cloak trimmed with dark gray bands around its lower hem. Only its round black head pokes out from the dark opening of the hood, featuring wide sky-blue eyes and a chattering row of tiny white teeth. Two stubby dark hands and small feet barely peek from beneath its conical mantle.
+
 Cloaked in a conical mantle resembling woven winter straw, Snorunt thrives in subzero blizzards down to minus one hundred degrees Celsius, subsisting purely on fresh snow and ice. Groups huddle silently beneath frozen leaves to wait out whiteouts, shivering rhythmically to regulate their frost-bitten metabolism. Northern folklore holds that any household visited by a wandering Snorunt will prosper for generations, inspiring families to leave bowls of clean powder on snowy thresholds as winter offerings.
 
 ## Family
@@ -43,3 +47,4 @@ Snorunt has Inner Focus (preventing flinching and Intimidate) or Ice Body (Uncom
 
 - **Frost Breath** *(Uncommon)* — Blows freezing air that always lands a critical hit, bypassing the target's Defense boosts.
 - **Spikes** *(Uncommon)* — Scatters sharp spikes around the opposing side of the field to damage grounded foes upon switching in.
+

@@ -2,6 +2,10 @@
 
 ![Pawmi](../../../Images/gen9/0921.jpg)
 
+## Description
+
+Pawmi is a small, quadrupedal rodent Pokémon covered in bright orange-yellow fur with fluffy tufts on its head and cheeks. It has large, rounded ears with dark brown interiors, wide black eyes, pale yellow cheek sacs, and cream-colored paw pads on its stubby forepaws. Its compact, plump body ends in a short, jagged cream-colored tail.
+
 Because the electric sacs inside Pawmi's plump cheeks remain underdeveloped, it generates static by vigorously rubbing its face with soft forepaws. Once its paw pads crackle with stored voltage, it lunges on all fours to shock startled predators before scurrying under mossy roots. Academy students frequently compare its timid cheek-rubbing habit to nervous fidgeting, noting that tame Pawmi happily recharge drained Rotom Phones when offered sweet apples.
 
 ## Family
@@ -43,3 +47,4 @@ Pawmi has Static, which may paralyze attackers on contact, and Natural Cure, whi
 
 - **Nuzzle** *(Uncommon)* — Rubs its electrified cheeks against the target to deal light Electric-type damage with a guaranteed 100% chance of paralysis.
 - **Spark** *(Uncommon)* — Throws an electrically charged tackle at the target that carries a 30% chance to inflict paralysis.
+

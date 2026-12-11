@@ -2,6 +2,10 @@
 
 ![Tinkaton](../../../Images/gen9/0959.jpg)
 
+## Description
+
+Tinkaton is a petite, pink-skinned humanoid Pokémon topped with massive, billowing twin-tails of bright pink hair that spill down past its shoulders. Its mischievous face features huge, sparkling blue eyes and a wide grin, contrasting with its small purple tunic and slender arms. Effortlessly hoisted beside its tiny frame is a colossal, jagged, dark-steel warhammer reinforced with bolted pink-and-gray scrap plates.
+
 Wielding a colossal 220-pound hammer forged from scavenged steel, this deceptively cheerful Fairy swings its weapon with effortless grace to hurl boulders into the sky. Its favorite target is passing Corviknight, whose gleaming armor serves as both irresistible trophy metal and high-altitude target practice. Because its hunts have disrupted Paldea's flying taxi routes, regional lore treats Tinkaton as a pint-sized menace, though fans fondly admire its unhinged devotion to artisanal weaponry.
 
 ## Family
@@ -46,3 +50,4 @@ Tinkaton has Mold Breaker (Uncommon), letting its moves and Stealth Rock ignore 
 - **Gigaton Hammer** *(Unique)* — Tinkaton's signature 160-power Steel-type physical attack swings its enormous hammer with devastating force, though it cannot be used twice in a row.
 - **Fake Out** *(Uncommon)* — Delivers a +3 priority flinch on the first turn Tinkaton enters battle, providing crucial utility in both Singles and Doubles.
 - **Knock Off** *(Uncommon)* — Removes the target's held item while dealing boosted Dark-type damage.
+

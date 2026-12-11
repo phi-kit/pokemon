@@ -2,6 +2,10 @@
 
 ![Glimmora](../../../Images/gen9/0970.jpg)
 
+## Description
+
+Glimmora is a large, levitating, floral crystalline Pokémon built from six sweeping, deeply faceted cyan-blue mineral petals arrayed in a radiating star pattern. At its center rests a dark indigo, conical core accented by pink crystal highlights and a pair of piercing, glowing yellow eyes. Slender, jagged crystalline tendrils hang beneath the blossom, giving it an ornate, chandelier-like profile.
+
 Unfurling petal-shaped crystals charged with Terastal energy, Glimmora drifts silently through subterranean vaults until danger forces its mineral bloom open. When struck, its brittle shell sheds Toxic Debris across the battlefield before unleashing devastating crystalline beams from its radiant eye. Because wild specimens cluster almost exclusively inside the Great Crater, theorists widely regard Glimmora as a living mineral conduit tied directly to Terapagos and Area Zero's ancient anomalies.
 
 ## Family
@@ -46,3 +50,4 @@ Glimmora possesses the signature Ability Toxic Debris (Unique to its line), auto
 - **Mortal Spin** *(Unique)* — Glimmora's signature Poison-type spinning attack damages all opposing Pokémon, clears entry hazards and binding moves from its own side, and guarantees poison on targets.
 - **Spiky Shield** *(Rare)* — Protects Glimmora from incoming attacks for the turn and deals 1/8 max HP damage to foes that make direct contact.
 - **Power Gem** *(Uncommon)* — Fires a ray of light sparkling like gemstones for reliable 80-power special Rock-type STAB damage.
+

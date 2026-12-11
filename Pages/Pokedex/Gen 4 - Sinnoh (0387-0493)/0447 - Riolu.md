@@ -2,6 +2,10 @@
 
 ![Riolu](../../../Images/gen4/0447.jpg)
 
+## Description
+
+Riolu is a small, agile bipedal jackal-like Pokémon with bright cobalt-blue fur across its head, torso, and tail, and black fur covering its legs, arms, and mask-like markings around its vivid red eyes. A bright yellow collar-like band encircles its neck, while rounded white bumps sit on the backs of its black paws. Sweeping blue ear-like appendages, a short muzzle, and a slender blue tail give it a nimble, athletic silhouette.
+
 Small yet tireless, Riolu senses the emotions of allies and foes as shimmering waves of aura, allowing it to sprint across mountain passes all night without losing heart. When frightened or determined, its aura surges brightly to warn companions of hidden danger. Martial artists revere its unyielding spirit, and Sinnoh dojo lore tells of wild Riolu testing wandering students in secret before deeming them worthy of lifelong partnership.
 
 ## Family
@@ -43,3 +47,4 @@ Riolu has Steadfast, an Uncommon Ability that raises Speed by one stage whenever
 
 - **Force Palm** *(Uncommon)* — Strikes with an aura-infused shock wave for 60 Fighting-type damage and a 30% chance to paralyze.
 - **Final Gambit** *(Rare)* — Sacrifices all of the user's remaining HP to deal that exact amount as fixed Fighting-type damage.
+

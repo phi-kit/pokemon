@@ -2,6 +2,10 @@
 
 ![Shinx](../../../Images/gen4/0403.jpg)
 
+## Description
+
+Shinx is a small, quadrupedal lynx cub Pokémon with bright sky-blue fur across its head, forelegs, and upper body, and charcoal-black fur covering its hindquarters and belly. Large, rounded blue ears lined with yellow star-shaped interiors frame its bright yellow eyes and tiny red nose, while a spiky tuft of fur crowns its head. Yellow band markings encircle its forelegs, and its thin black tail ends in a four-pointed yellow star.
+
 Every stride Shinx takes flexes specialized forelimb muscles that build up crackling static electricity inside its slate-blue pelt. When cornered by predators, it unleashes a blinding flash from every follicle, buying precious seconds to dart into cover. Ecological lore holds that wild cubs blink their star-tipped tails like embers through dusk meadows so wandering prides never lose track of one another. In old Oreburgh stories, superstitious miners even cherished Shinx as faithful pocket lanterns whose sudden flares foretold shifting stone.
 
 ## Family
@@ -43,3 +47,4 @@ Shinx can have Rivalry, an Uncommon Ability that increases damage by 25% against
 
 - **Thunder Fang** *(Uncommon)* — Bites with electrified fangs, carrying a 10% chance to paralyze and a 10% chance to make the target flinch.
 - **Discharge** *(Uncommon)* — Releases a flare of electricity hitting all adjacent Pokémon with a 30% chance to inflict paralysis.
+

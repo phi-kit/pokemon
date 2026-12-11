@@ -2,6 +2,10 @@
 
 ![Bidoof](../../../Images/gen4/0399.jpg)
 
+## Description
+
+Bidoof is a round, stocky beaver-like Pokémon covered in shaggy medium-brown fur with a cream-colored muzzle and a ruff of four puffy fur tufts around its cheeks. Two prominent buck teeth protrude from its small mouth beneath a red nose and round, beady black eyes, flanked by small rounded ears. Its stubby dark-brown paws and a compact, bulbous dark-brown tail composed of clustered tufts accentuate its chubby silhouette.
+
 Endowed with nerves of steel and an endlessly growing set of incisors, Bidoof gnaws tirelessly on timber and river stones to keep its teeth filed while damming woodland streams. Though it looks plump and unassuming, it bursts into surprising agility whenever predators threaten its riverside burrow. Beloved in Sinnoh folklore and trainer humor alike as an unflappable folk hero, stories joke that even world-ending legends barely elicit more than a placid blink from this humble carpenter.
 
 ## Family
@@ -42,3 +46,4 @@ Bidoof has Simple, a Rare Ability that doubles the effect of all stat changes ap
 
 - **Super Fang** *(Uncommon)* — Chomps down with sharp incisors to halve the target's current HP regardless of defensive stats.
 - **Curse** *(Uncommon)* — Raises Attack and Defense while lowering Speed—an effect doubled to +2 Attack and +2 Defense when paired with Simple.
+

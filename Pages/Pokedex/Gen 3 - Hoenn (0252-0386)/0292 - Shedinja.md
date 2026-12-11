@@ -2,6 +2,10 @@
 
 ![Shedinja](../../../Images/gen3/0292.jpg)
 
+## Description
+
+A hollow, tan cicada husk suspended upright with a smooth, rounded head, empty dark eye slits, and a ragged circular opening gaping in its back. Four stiff, pale-gray translucent wings extend from its sides, and a thin, glowing golden halo floats just above its crown. Its segmented lower shell tapers gently without visible feet.
+
 Born when a Nincada's discarded husk inexplicably animates beside an empty Poké Ball, Shedinja hovers silently without breathing, blinking, or ever beating its stiff wings. Protected by an eerie Wonder Guard barrier, it shrugs off ordinary blows as though existing half outside the physical world. Whispered Trainer lore warns never to peek into the dark fissure along its hollow back, lest the empty shell draw out your soul to replace what flew away. Collectors still shudder whenever an extra Poké Ball clicks shut unprompted.
 
 ## Family
@@ -45,3 +49,4 @@ Shedinja's sole Ability is Wonder Guard (Unique), making it completely immune to
 - **Grudge** *(Rare)* — If the user faints from an opponent's move on the same turn, the PP of that move is completely depleted to zero.
 - **Shadow Sneak** *(Uncommon)* — Extends its shadow to strike first with +1 priority for Ghost-type physical damage.
 - **Phantom Force** *(Uncommon)* — Vanishes on turn one and strikes on turn two for heavy Ghost-type damage, breaking straight through Protect and Detect.
+

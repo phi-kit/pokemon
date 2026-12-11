@@ -2,6 +2,10 @@
 
 ![Milcery](../../../Images/gen8/0868.jpg)
 
+## Description
+
+Milcery is a tiny, buoyant cream-drop Pokémon made entirely of glossy, off-white liquid cream with a rounded, swirling droplet-shaped head. Two small, bright cream-colored eyes and delicate, wispy eyebrows decorate its smooth face, while two tiny stubby arms extend from its soft, melting lower body. Small floating droplets of cream hover lightly around its airy silhouette.
+
 Condensed from sweet-scented airborne moisture, Milcery's body consists of fresh cream that smells faintly of vanilla and grows richer when raised with genuine affection. Bakers consider a Milcery wandering into a kitchen a sign of peak pastry fortune, as its Sweet Veil aura wards off drowsiness while infusing desserts with delicate aroma. Culinary folklore across Wedgehurst holds that Galar's finest whipped toppings were never invented by chefs at all, but gifted by wild Milcery dancing over warm teacups.
 
 ## Family
@@ -44,3 +48,4 @@ Milcery has Sweet Veil (Uncommon) as its standard Ability, preventing itself and
 
 - **Aromatic Mist** *(Rare)* — Wafts a sweet Fairy-type mist that raises an ally's Special Defense by one stage.
 - **Acid Armor** *(Uncommon)* — Liquefies Milcery's body to sharply increase its Defense by two stages.
+

@@ -2,6 +2,10 @@
 
 ![Pidove](../../../Images/gen5/0519.jpg)
 
+## Description
+
+Pidove is a plump, compact pigeon Pokémon with soft gray plumage, darker gray wingtips, and a white belly. A distinctive heart-shaped pink cere wraps over the base of its short black beak, set between small round yellow eyes. Slender pink legs with three-toed feet and a short, dark-tipped tail complete its classic bird silhouette.
+
 Thriving in bustling plazas and quiet parks alike, Pidove eagerly follows trainers' commands yet frequently misunderstands anything beyond simple gestures. Flocks gather around fountains hoping for dropped breadcrumbs, ruffling their slate-gray plumage in comical confusion when city crowds scatter them. Locals joke that Pidove's soft cooing carries neighborhood gossip faster than radio broadcasts, while observant trainers notice the heart-shaped patch on its chest. Despite its scatterbrained charm, it fiercely defends cramped rooftop nests.
 
 ## Family
@@ -44,3 +48,4 @@ Pidove has Big Pecks (preventing Defense drops) and the Uncommon ability Super L
 
 - **Air Cutter** *(Uncommon)* — Launches razor-like blades of wind at all opposing Pokémon with an elevated critical-hit ratio.
 - **Sky Attack** *(Rare)* — A two-turn 140-power Flying-type charge with a high critical-hit ratio and a 30% chance to make the target flinch.
+

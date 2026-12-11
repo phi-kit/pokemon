@@ -2,6 +2,10 @@
 
 ![Eternatus](../../../Images/gen8/0890.jpg)
 
+## Description
+
+Eternatus is a colossal, skeletal alien-dragon Pokémon composed of jagged, dark purple-gray bony segments and translucent crimson crystalline plates that form a hollow, ribcage-like torso. A blazing, glowing pinkish-red energy core pulses inside its open chest cavity, flanked by five massive, claw-like crimson-and-black wing spines and a long, segmented tail ending in a glowing energy spike. Its sharp, angular skull features glowing white-blue eyes and sweeping, jagged horns.
+
 Arriving inside a meteorite twenty thousand years ago, Eternatus absorbs ambient Galar particles through the glowing core within its ribcage to unleash catastrophic Dynamax storms. In its terrifying Eternamax form, its skeletal silhouette coils across the clouds like an alien hand reaching down to rewrite local physics. Many theorists suspect it is no terrestrial Pokémon at all, but an extradimensional cosmic parasite related to Ultra Beasts whose dormant energy fuels every Power Spot across the island.
 
 ## Family
@@ -49,3 +53,4 @@ Eternatus has Pressure as its sole Ability, forcing opponents targeting it to ex
 - **Dynamax Cannon** *(Unique)* — Eternatus's signature 100-power Dragon-type special beam that deals double damage to Dynamaxed Pokémon.
 - **Eternabeam** *(Unique)* — A colossal 160-power Dragon-type special laser exclusive to Eternatus that requires a recharge turn after firing.
 - **Cosmic Power** *(Rare)* — Raises both Defense and Special Defense by one stage, making Eternatus extraordinarily difficult to break.
+

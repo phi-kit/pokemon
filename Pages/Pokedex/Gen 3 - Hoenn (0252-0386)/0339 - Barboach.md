@@ -2,6 +2,10 @@
 
 ![Barboach](../../../Images/gen3/0339.jpg)
 
+## Description
+
+A sleek, slimy silver-gray loach with a long, cylindrical body marked by a jagged black zigzag stripe running down both flanks. Two pairs of long, slender dark-blue whiskers trail from its blunt snout below tiny, beady black eyes. Small blue dorsal and pectoral fins and a forked blue tail fin streamline its slippery profile.
+
 Draped in a slick, foul-tasting slime that slips straight through a predator's grasp, Barboach spends its days buried in murky riverbeds with only its keen whiskers protruding. Those sensitive barbels sweep like organic radar through silt too dark for sight, detecting tiny aquatic prey and subtle shifts in current. Riverbank anglers tell fond tales of its impossible slipperiness, while farmers watch Barboach scatter upstream as a sure warning before sudden monsoon floods.
 
 ## Family
@@ -44,3 +48,4 @@ Barboach has Oblivious or Anticipation (Uncommon), which warns the trainer if an
 
 - **Muddy Water** *(Uncommon)* — Strikes all opposing foes with a wave of murky water that has a 30% chance to lower accuracy.
 - **Fissure** *(Rare)* — Splits the earth to knock out the target in a single hit if it lands.
+

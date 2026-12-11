@@ -2,6 +2,10 @@
 
 ![Boldore](../../../Images/gen5/0525.jpg)
 
+## Description
+
+Boldore is a heavy, quadrupedal mineral Pokémon made of jagged dark-blue rock pierced by clusters of bright orange crystal shards protruding from its back and flanks. Two curved, red-orange crystal ridges form brow-like arches above its central hexagonal cavity and narrow eyes. Its four thick, tan-brown stone legs end in broad, stubby rocky feet.
+
 As subterranean pressure builds inside Boldore, raw energy leaks through cracks in its stony hide and crystallizes into glowing orange mineral chunks. So dense with power are these jagged shards that a single fractured crystal can fuel heavy dump trucks for days. Cave explorers judge a Boldore's mood by how brightly its ore gleams in pitch darkness before it fires compressed rock blasts. Legend says deep-cavern veins of sun-colored crystal mark where ancient Boldore herds slumbered.
 
 ## Family
@@ -43,3 +47,4 @@ Boldore shares Sturdy, Weak Armor, and the Uncommon Hidden Ability Sand Force. S
 
 - **Power Gem** *(Uncommon)* — Attacks with sparkling beams of compressed energy radiating from its orange crystal growths.
 - **Explosion** *(Uncommon)* — Detonates with massive 250-power Normal-type force, hitting every other Pokémon on the field at the cost of fainting.
+

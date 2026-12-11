@@ -2,6 +2,10 @@
 
 ![Lotad](../../../Images/gen3/0270.jpg)
 
+## Description
+
+A small, blue, six-legged water-dweller with a smooth, rounded body topped by a wide, notched green lily pad. Its flat face features wide, blank eyes and a broad, pale yellow duck-like bill. Short, stubby legs support its low-slung, dish-capped silhouette.
+
 Drifting motionlessly across quiet ponds, Lotad disguises itself so convincingly among floating lily pads that weary insects and tiny Pokémon often hop atop its broad head-leaf to hitch a ride across the water. So long as its mossy dish stays brimming with moisture, it remains buoyant and serene; if drought parches its leaf, it rapidly wilts and grows sluggish. Rural pond-keepers prize Lotad as gentle ferrymen of the reeds, claiming clear, healthy waters always echo with their soft, bubbly croaks at twilight.
 
 ## Family
@@ -44,3 +48,4 @@ Lotad can have Swift Swim (Uncommon), doubling its Speed in rain, or Rain Dish (
 
 - **Nature Power** *(Uncommon)* — Channels the surrounding terrain or environment to unleash a different attack—such as Energy Ball, Thunderbolt, or Moonblast—depending on the battlefield.
 - **Giga Drain** *(Uncommon)* — Siphons nutrients from the foe for Grass-type special damage, healing the user for half of the damage dealt.
+

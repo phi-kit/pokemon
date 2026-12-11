@@ -2,6 +2,10 @@
 
 ![Oinkologne](../../../Images/gen9/0916.jpg)
 
+## Description
+
+Oinkologne is a bulky, quadrupedal boar Pokémon with glossy dark-brown fur on the male and lighter pinkish-tan fur on the female, accented by a bright pink snout and cloven hooves. Thick, wavy fur sweeps back from its forehead and cascades over its eyes, while pale yellow teardrop-shaped markings curve beneath its lids. It has a barrel-shaped torso, short sturdy legs, and a tufted, swishing tail.
+
 Oinkologne flaunts striking differences between the sexes, from glossy, prideful males displaying thick muscles to gentle females leaping gracefully over vineyard fences. Both rely on gland-secreted perfumes, one rich and earthy, the other delicately floral, to lull rivals or overwhelm foes with Lingering Aroma. Rural storytellers claim high-society perfumers once tried bottling their essence, only to abandon the project after every test vial made wild herd leaders charge straight through town.
 
 ## Family
@@ -46,3 +50,4 @@ Oinkologne has gender-specific standard Abilities: males have Lingering Aroma (U
 
 - **Stuff Cheeks** *(Rare)* — Consumes its held Berry on the spot and sharply boosts Defense by two stages, enhancing its physical bulk.
 - **Belch** *(Uncommon)* — Lets out a powerful Poison-type belch at the target, usable only after Oinkologne has eaten a held Berry during battle.
+

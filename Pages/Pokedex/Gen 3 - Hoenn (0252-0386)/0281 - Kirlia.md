@@ -2,6 +2,10 @@
 
 ![Kirlia](../../../Images/gen3/0281.jpg)
 
+## Description
+
+A graceful, ballerina-like biped with a crisp white body, slender lime-green legs, and a layered white skirt flared around its waist. Emerald-green hair sweeps into twin pigtails framing large red eyes, while two flat crimson horns jut from the sides of its head like hairpins. Delicate white arms poise outward in an airy, poised stance.
+
 Fueled by its Trainer's joy, Kirlia amplifies psychokinetic waves through its twin red horns, growing more radiant and expressive as positive emotions overflow. On sunny mornings, it twirls gracefully across sunlit clearings, using subtle telekinesis to bend light and conjure shimmering mirages in the air. Hoenn stage dancers credit its effortless leaps with inspiring centuries of classical choreography, while woodland rangers warn that startled Kirlia can subtly warp space to conceal forest paths. Its dance only falters when sorrow clouds the hearts nearby.
 
 ## Family
@@ -45,3 +49,4 @@ Kirlia shares Synchronize (Uncommon) and Trace (Uncommon) as standard Abilities,
 
 - **Draining Kiss** *(Uncommon)* — Steals the target's energy with a Fairy-type kiss, restoring an impressive 75% of the damage dealt as HP.
 - **Calm Mind** *(Uncommon)* — Quiets the mind to raise both Special Attack and Special Defense by one stage.
+

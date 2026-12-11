@@ -2,6 +2,10 @@
 
 ![Swablu](../../../Images/gen3/0333.jpg)
 
+## Description
+
+A tiny, plump robin-like bird with smooth sky-blue feathers across its round body, tail, and head, topped by two sweeping blue crest feathers. Enormous, billowing white cloud-like wings puff out from both sides of its small torso, dwarfing its delicate frame. Tiny black eyes, a short white beak, and miniature pale feet complete its airy silhouette.
+
 Obsessively tidy, Swablu buffs away dust with its fluffy, cotton-cloud wings and promptly washes in clear mountain streams whenever its plumage smudges. It delights in alighting softly atop people's heads like a living winter cap, soothing frayed nerves with Natural Cure. Countryside folklore holds that a Swablu choosing your crown foretells fair skies ahead, while distant villagers often mistake whole resting flocks along ridgelines for low-drifting summer cumulus.
 
 ## Family
@@ -44,3 +48,4 @@ Swablu's standard Ability is Natural Cure (Uncommon), automatically curing statu
 
 - **Cotton Guard** *(Rare)* — Wraps itself in fluffy down to drastically boost its Defense by three stages in a single turn.
 - **Perish Song** *(Rare)* — Sings a haunting chorus that causes every Pokémon that hears it to faint after three turns unless they switch out.
+

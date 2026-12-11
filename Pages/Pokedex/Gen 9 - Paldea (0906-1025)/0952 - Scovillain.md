@@ -2,6 +2,10 @@
 
 ![Scovillain](../../../Images/gen9/0952.jpg)
 
+## Description
+
+Scovillain is a medium-sized, bipedal plant-reptile Pokémon with two distinct long-necked heads emerging from a leafy dark-green collar atop a shared green body. The right head is bright crimson-red with yellow eyes and a fierce, jagged jaw, while the left head is vivid green with orange eyes and an equally toothy grin. Its slender green torso has a dark-green leafy skirt, small clawed arms, and sturdy two-toed legs.
+
 Exposing Capsakid to a Fire Stone triggers a botanical split, producing a green head steeped in cold cunning and a scarlet head burning with boundless aggression. The red jaw turns harsh spicy chemicals into searing flames, while its twin keeps lookout and quarrels endlessly over prey. Paldean cooks warn never to harvest its fallen seeds bare-handed, and competitive battlers still debate whether the two brains truly cooperate or merely share a rootstock.
 
 ## Family
@@ -45,3 +49,4 @@ Scovillain carries Chlorophyll (Uncommon), doubling its Speed under harsh sunlig
 - **Spicy Extract** *(Unique)* — Scovillain's signature status move emits an extremely spicy extract that sharply raises the target's Attack by two stages while harshly lowering its Defense by two stages.
 - **Overheat** *(Uncommon)* — Unleashes an intense 130-power Fire-type blast at the cost of harshly lowering Scovillain's Special Attack by two stages.
 - **Solar Beam** *(Uncommon)* — Fires a 120-power beam of concentrated sunlight immediately without charging when harsh sunlight is active.
+

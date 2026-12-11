@@ -2,6 +2,10 @@
 
 ![Hydrapple](../../../Images/gen9/1019.jpg)
 
+## Description
+
+Hydrapple is a large, bizarre dragon Pokémon formed from a colossal, glossy crimson-red candied apple pierced by a swirling, multi-headed cluster of seven bright chartreuse-green, long-necked serpentine wyrms. Five sleek green dragon heads with golden-yellow eyes and red-and-yellow syrup crests emerge from openings around the apple, crowned by a towering central neck draped in a dripping, ruby-red syrup hood. Thick, glistening syrupy rings pool around its base, giving it a dramatic, hydra-like silhouette.
+
 Mastering Dragon Cheer unites seven serpent-like syrpents inside a colossal candied apple to form Hydrapple, with the central leader commanding six unruly companions from beneath a golden crown-like stem. Usually bickering in disharmony, all seven heads lunge together in a devastating Fickle Beam whenever their moods align. Its Supersweet Syrup coats battlegrounds in cloying mist while Regenerator heals bruised fruit rind after retreat. Orchard folklore compares Hydrapple to a royal council whose squabbling voices somehow safeguard the grove.
 
 ## Family
@@ -46,3 +50,4 @@ Hydrapple carries Supersweet Syrup (Unique to Dipplin and Hydrapple), lowering o
 - **Fickle Beam** *(Unique)* — Hydrapple's signature 80-power special Dragon-type attack has a 30% chance for all seven syrpents to fire together, doubling its base power to an overwhelming 160.
 - **Syrup Bomb** *(Unique)* — Signature to Dipplin and Hydrapple, this Grass-type move coats the foe in sticky syrup that lowers its Speed for three consecutive turns.
 - **Nasty Plot** *(Uncommon)* — Sharply boosts Hydrapple's 120 Special Attack by two stages to break through defensive cores.
+

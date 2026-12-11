@@ -2,6 +2,10 @@
 
 ![Petilil](../../../Images/gen5/0548.jpg)
 
+## Description
+
+Petilil is a tiny, bulb-shaped plant Pokémon with a pale yellow-green pear-shaped body and a smooth cream-colored face featuring oval red-brown eyes. Three upright bright-green leaves sprout from the crown of its head, while a ring of dark-green ruffled leaf-like projections circles its base like small stubby feet. Its compact, rounded form resembles a sprouting flower bulb.
+
 Petilil seeks out fertile, moisture-rich earth, making any meadow where a cluster settles famous for bountiful harvests. Though the leaves crowning its head taste intensely bitter, nibbling a fresh tip restores weary travelers to peak stamina, prompting Petilil to carefully shed and regrow older shoots. Unovan farmers welcome it as a living barometer of healthy soil, while apothecary lore insists tea brewed from willingly gifted leaves wards off winter fatigue.
 
 ## Family
@@ -43,3 +47,4 @@ Petilil has Chlorophyll (doubling Speed in harsh sunlight) and the Uncommon abil
 
 - **Quiver Dance** *(Rare)* — A mystical dance that simultaneously raises Special Attack, Special Defense, and Speed by one stage each.
 - **Entrainment** *(Rare)* — Dances to overwrite the opponent's ability with Petilil's own, disrupting ability-dependent threats.
+

@@ -2,6 +2,10 @@
 
 ![Seismitoad](../../../Images/gen5/0537.jpg)
 
+## Description
+
+Seismitoad is a large, heavy-set bipedal toad Pokémon with a bright blue body studded with bulbous, dark-blue spherical nodules across its head, forearms, shoulders, and knees. A pale teal-blue belly and striped black-and-blue thighs contrast with its vivid red eyes and wide, frowning mouth. Thick, muscular arms ending in three-fingered hands and broad webbed feet anchor its imposing, hunched stance.
+
 Seismitoad sprays neurotoxic fluid from the bulging glands across its body while channeling furious, rapid-fire vibrations into its fists to pulverize boulders in one strike. Paradoxically, elderly villagers prize domesticated Seismitoad because those same tremors, dialed down to a gentle purr, work wonders as deep-tissue massages. Long celebrated by trainers alongside Swampert and Quagsire as a cornerstone of the storm-defying Water-and-Ground guild, it commands marsh territories like a living seismic bassline.
 
 ## Family
@@ -44,3 +48,4 @@ Seismitoad has Swift Swim, Poison Touch (an Uncommon ability adding a 30% poison
 
 - **Muddy Water** *(Uncommon)* — Unleashes a spread wave of churning muddy water that damages all foes and may lower their accuracy.
 - **Drain Punch** *(Uncommon)* — A physical Fighting-type punch that restores HP and can trigger Poison Touch on contact.
+

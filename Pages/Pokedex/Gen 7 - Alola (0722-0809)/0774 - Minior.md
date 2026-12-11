@@ -2,6 +2,10 @@
 
 ![Minior](../../../Images/gen7/0774.jpg)
 
+## Description
+
+Minior is a compact, spherical, meteor-like Pokémon encased in a rugged, craggy light-brown rocky shell dotted with glowing, angular fissures and jagged triangular facets. Two small, dark-rimmed triangular eye openings peek through the outer crust, hinting at the smooth, brightly colored, star-nosed core sealed inside. Small orbiting rocky fragments and uneven craters texture its floating, geometric silhouette.
+
 Born in the ozone layer from cosmic dust and stellar nanoparticles, Minior plummets through the atmosphere whenever its rocky shell grows too heavy, cracking open below half health to reveal a pastel star-shaped core. Unless captured swiftly after impact, its exposed core evaporates into thin air like fading stardust. Night-sky watchers wish upon falling Minior streaks as living shooting stars, sharing an old Alolan legend that each brightly colored core remembers a different constellation from the void above.
 
 ## Family
@@ -48,3 +52,4 @@ Minior has the Unique Ability Shields Down, exclusive to itself. While above 50%
 
 - **Shell Smash** *(Rare)* — A high-risk Normal-type setup move that sharply raises Attack, Special Attack, and Speed by two stages while lowering Defense and Special Defense.
 - **Power Gem** *(Uncommon)* — A Rock-type special attack that fires a dazzling ray of gemstone-like light.
+

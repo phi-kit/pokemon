@@ -2,6 +2,10 @@
 
 ![Gumshoos](../../../Images/gen7/0735.jpg)
 
+## Description
+
+Gumshoos is a stout, upright mongoose Pokémon covered in coarse, light-brown fur with a cream-colored belly and a thick, swept-back mane of bright yellow fur cascading over its forehead and down its back. Narrow, furrowed eyes sit beneath a heavy brow above a wide jaw lined with jagged teeth and a small pink nose. Stubby arms, sturdy hind legs with sharp claws, and a bushy brown tail tipped in yellow define its stocky stance.
+
 Leaving behind its pre-evolution's frantic pacing, Gumshoos locks onto a target's trail and stakes it out with stony patience, enduring blazing midday heat without a single blink. Its keen sense of scent and crushing jaws punish any creature foolish enough to stumble into its ambush. Because overwhelming drowsiness strikes the moment sunset falls, Alolan folklore paints it as a grizzled noir detective forever missing its quarry's midnight shift. Only deeply bonded trainers can coax this stubborn sentinel past twilight.
 
 ## Family
@@ -42,3 +46,4 @@ Gumshoos shares the Rare Ability Stakeout, the Uncommon Ability Strong Jaw, and 
 
 - **Hyper Fang** *(Uncommon)* — A Normal-type biting strike amplified by Strong Jaw or Adaptability that also carries a 10% chance to flinch the target.
 - **Super Fang** *(Uncommon)* — A signature-style gnawing attack that cuts the opponent's current HP in half.
+

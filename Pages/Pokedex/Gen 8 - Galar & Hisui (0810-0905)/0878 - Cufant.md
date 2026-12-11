@@ -2,6 +2,10 @@
 
 ![Cufant](../../../Images/gen8/0878.jpg)
 
+## Description
+
+Cufant is a compact, quadrupedal calf-elephant Pokémon with an angular, metallic bronze-orange hide accented by oxidized verdigris-green plating across its flat back and thick, blocky feet. Its oversized, flat-tipped trunk curls upward with a bright green rim, flanked by broad, rectangular bronze ears and small, gentle yellow-ringed eyes. A short, stubby tail completes its sturdy, boxy metallic silhouette.
+
 Born with a sturdy copper-rich hide that gleams warm orange before oxidizing into verdigris, Cufant effortlessly hauls five-ton loads across quarries and construction sites. Its broad, trunk-like snout doubles as a pickaxe and a compass, sniffing out mineral veins deep beneath Galarian soil. Historians and fans alike point to its foreign origins—long theorized to lie in a distant region's ancient trade routes—as proof that early explorers imported Cufant to build Galar's earliest stone bridges.
 
 ## Family
@@ -44,3 +48,4 @@ Cufant's standard Ability is Sheer Force (Uncommon), removing secondary effects 
 
 - **High Horsepower** *(Uncommon)* — A 95-power Ground-type physical strike that hits single targets cleanly without hitting allies in Doubles.
 - **Play Rough** *(Uncommon)* — A 90-power Fairy-type attack boosted to 117 power by Sheer Force.
+

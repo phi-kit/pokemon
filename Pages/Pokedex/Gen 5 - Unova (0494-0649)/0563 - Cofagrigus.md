@@ -2,6 +2,10 @@
 
 ![Cofagrigus](../../../Images/gen5/0563.jpg)
 
+## Description
+
+Cofagrigus is a towering, floating sarcophagus Pokémon crafted from ornate gold and deep-blue striped plating patterned with stylized pharaoh features and glowing red eyes peering from a dark crack beneath its headpiece. Four long, shadowy black arms ending in wispy five-fingered hands emerge from the sides of its heavy coffin body. Its rigid, angular outer casing starkly frames its fluid, smoky appendages.
+
 Disguised as an ornate, gold-inlaid sarcophagus, Cofagrigus waits motionlessly in forgotten vaults until greedy treasure hunters pry open its lid, whereupon shadowy hands drag them inside to be mummified. It devours raw gold nuggets to repair and polish its gleaming exterior shell. While tomb raiders whisper terrifying tales of living coffins stalking Relic Castle, historians wonder if Cofagrigus hoards treasure simply to preserve the dignity of the ancient rulers it still guards.
 
 ## Family
@@ -45,3 +49,4 @@ Cofagrigus carries the Rare signature ability Mummy, spreading itself onto any P
 - **Guard Split** *(Rare)* — Averages the user's Defense and Special Defense stats with those of the target, crippling bulky foes or evening out defenses.
 - **Body Press** *(Uncommon)* — Weaponizes Cofagrigus's towering 145 Defense stat as a physical Fighting-type attack, further amplified by Iron Defense.
 - **Destiny Bond** *(Uncommon)* — Takes down the opposing Pokémon alongside Cofagrigus if it falls to an attack on the same turn.
+

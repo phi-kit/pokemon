@@ -2,6 +2,10 @@
 
 ![Haunter](../../../Images/gen1/0093.jpg)
 
+## Description
+
+Haunter is a hovering, jagged dark-purple phantom with a triangular, spiky head silhouette swept back into three sharp ear-like horns on each side. Fierce, glowing white triangular eyes glare above a wide, jagged, pale-pink grinning mouth filled with spiky dark teeth. Two disembodied, three-fingered purple clawed hands float detached in front of its tapering, wispy lower body.
+
 Lurking in pitch-black rooms with disembodied hands hovering beside its spectral grin, Haunter stalks lone travelers from the shadows and drains their life force with an icy lick. Anyone brushed by its freezing tongue suffers relentless trembling until they collapse. Rumors among Kanto ghost-hunters claim Haunter refuses to leave its shadowy roosts unless traded away, whispering that the eerie gap between its floating claws and jagged form once bridged the mortal world and the Distortion realm.
 
 ## Family
@@ -45,3 +49,4 @@ Haunter's sole Ability is Levitate (Uncommon), floating above the ground to avoi
 
 - **Destiny Bond** *(Rare)* — Takes down the opposing Pokémon with it if Haunter is knocked out before its next action.
 - **Dream Eater** *(Uncommon)* — Devours a sleeping target's dreams for 100 base Psychic damage while healing for half the damage dealt.
+

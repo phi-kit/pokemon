@@ -2,6 +2,10 @@
 
 ![Dunsparce](../../../Images/gen2/0206.jpg)
 
+## Description
+
+Dunsparce is a plump, pale-yellow serpentine creature with a thick, banded blue-and-yellow back and a creamy chin spiked with two small barbels. Tiny, delicate white wings sprout just behind its neck, while its narrow, heavy-lidded eyes remain half-closed. Its tapered tail terminates in a spiraled, cone-shaped white drill.
+
 Inspired by mythical serpentine cryptids, Dunsparce hides deep within subterranean tunnels, boring backward into earth with its drill-tipped tail the instant a flashlight beam sweeps near. Its minuscule wings can lift it barely an inch off the cavern floor, making it seem laughably clumsy in daylight. Yet generations of explorers have whispered that Dunsparce is a dormant dragon-spirit stripped of flight, biding its time beneath bedrock until ancient caverns echo once more with forgotten thunder.
 
 ## Family
@@ -43,3 +47,4 @@ Dunsparce pairs Run Away and the Uncommon Hidden Ability Rattled with the Rare A
 - **Hyper Drill** *(Rare)* — Charges forward with its spinning tail drill for 100-power Normal damage that breaks right through Protect and Detect, also triggering evolution into Dudunsparce.
 - **Glare** *(Rare)* — Intimidates the target with its belly patterns to inflict paralysis with 100% accuracy, even affecting Ground-type Pokémon.
 - **Coil** *(Uncommon)* — Coils its body tightly to simultaneously raise Attack, Defense, and Accuracy by one stage.
+

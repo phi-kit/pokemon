@@ -2,6 +2,10 @@
 
 ![Gligar](../../../Images/gen2/0207.jpg)
 
+## Description
+
+Gligar is a compact, violet-pink scorpion-bat creature with a broad, flattened torso and wide purple gliding membranes stretching between its clawed forearms and legs. Large pointed ears, a wide tongue-lolling grin, and sharp white fangs define its impish face. A long, segmented purple tail curves high over its back, tipped with a sharp, curved stinger.
+
 Roosting along sheer canyon cliffs, Gligar catches rising updrafts and glides noiselessly through twilight skies with outstretched membranes. Once it locks onto startled prey, it latches squarely onto the victim's face, delivers a numbing sting from its barbed tail, and vanishes back toward the crags. Seasoned mountaineers treat its silhouette like a living gargoyle of the peaks, claiming that whenever the canyon wind drops dead silent, a Gligar is already gliding directly overhead.
 
 ## Family
@@ -45,3 +49,4 @@ Gligar has Hyper Cutter and Sand Veil as standard Abilities. Its Uncommon Hidden
 
 - **Guillotine** *(Rare)* — A vicious, low-accuracy pincer grip that instantly knocks out the target in a single hit if it connects.
 - **Acrobatics** *(Uncommon)* — Glides swiftly into the target, doubling to 110 base power when holding no item.
+

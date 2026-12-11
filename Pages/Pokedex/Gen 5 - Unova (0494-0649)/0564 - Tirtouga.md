@@ -2,6 +2,10 @@
 
 ![Tirtouga](../../../Images/gen5/0564.jpg)
 
+## Description
+
+Tirtouga is a small, quadrupedal sea-turtle Pokémon with a sky-blue body, broad paddle-like flippers, and a heavy, dark-gray domed shell rimmed with a ridged edge. A thick dark-blue mask-like band crosses its face, highlighting its large, serious eyes and blunt, slightly hooked beak. Short hind flippers and a stubby tail complete its sturdy aquatic silhouette.
+
 Revived from ancient Cover Fossils dating back a hundred million years, Tirtouga once paddled effortlessly through prehistoric seas before hauling itself onto rocky beaches to ambush shoreline prey. Capable of diving over half a mile beneath crushing ocean depths, its dense stone shell withstood pressures that would flatten modern hulls. Marine paleontologists romanticize it as the ancestral mariner of Unova's oceans, a bridge between primordial abysses and the earliest coastal tidepools.
 
 ## Family
@@ -45,3 +49,4 @@ Tirtouga features the Uncommon Solid Rock (reducing super-effective damage by 25
 
 - **Shell Smash** *(Rare)* — Shatters its defensive posture to double-boost Attack, Special Attack, and Speed while dropping both defenses by one stage.
 - **Aqua Jet** *(Uncommon)* — A priority Water-type strike that lets Tirtouga pick off faster foes even before setting up.
+

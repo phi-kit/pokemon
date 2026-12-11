@@ -2,6 +2,10 @@
 
 ![Iron Boulder](../../../Images/gen9/1022.jpg)
 
+## Description
+
+Iron Boulder is a bulky, quadrupedal, robotic bull Pokémon clad in gleaming, dark bronze-and-gray metallic armor plates lined with glowing neon-cyan energy seams. Two massive, curved, translucent glowing-cyan crystal horns sweep forward from its armored brow above a glossy black visor displaying bright cyan LED eyes. Thick, segmented mechanical legs and a rugged, boxy torso give it an immovable, armored-ram silhouette.
+
 First glimpsed in grainy occult periodicals as a cybernetic Terrakion, Iron Boulder charges along rocky crags with glowing optic visors and a gleaming horned frame. Driven by Quark Drive on Electric Terrain, it delivers Mighty Cleave straight through protective barriers without slowing its relentless momentum. Researchers suspect its dense alloy plating was forged to demolish fortifications in an automated future. Some theorists even claim the Swords of Justice were rebuilt as robotic peacekeepers after biological guardians faded from memory.
 
 ## Family
@@ -44,3 +48,4 @@ Iron Boulder has only Quark Drive (Rare, shared among Future Paradox Pokémon). 
 - **Mighty Cleave** *(Unique)* — Iron Boulder's signature 95-power 100%-accurate physical Rock-type slicing attack cuts straight through Protect, Detect, and other protective moves.
 - **Sacred Sword** *(Rare)* — Delivers 90-power Fighting-type coverage that ignores the target's Defense boosts.
 - **Swords Dance** *(Uncommon)* — Performs a frenetic dance to sharply raise its Attack by two stages.
+

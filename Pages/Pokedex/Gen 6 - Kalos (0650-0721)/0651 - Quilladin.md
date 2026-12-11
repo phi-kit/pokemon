@@ -2,6 +2,10 @@
 
 ![Quilladin](../../../Images/gen6/0651.jpg)
 
+## Description
+
+Quilladin has a bulky, nearly spherical body encased in a thick, segmented green shell that resembles an overgrown chestnut husk. Pale cream fur covers its face and short, sturdy limbs, while three sharp, red-tipped spikes jut upward from its crown and two more protrude from its hips. Small brown ears poke through its leafy armor, complementing its triangular pink nose, upturned mouth, and stubby tail.
+
 Quilladin relies on a thick, spiked husk to deflect predator strikes, strengthening its stout frame by playfully slamming into herd mates beneath woodland canopies. Despite its bristling armor, it avoids picking fights and prefers quiet clearings rich with berries. Kalosian woodsmen say spotting two Quilladin clashing shells at dusk foretells a gentle winter. Among trainers, its rounded silhouette is affectionately celebrated as the awkward squire stage before true knighthood.
 
 ## Family
@@ -44,3 +48,4 @@ Quilladin retains Overgrow as its standard ability, strengthening Grass-type att
 - **Needle Arm** *(Rare)* — Strikes the target with thorny limbs for physical Grass-type damage and carries a 30% chance to make the opponent flinch.
 - **Wood Hammer** *(Uncommon)* — Charges recklessly with its reinforced shell to deal massive Grass-type damage at the cost of one-third recoil damage.
 - **Spikes** *(Uncommon)* — Scatters sharp caltrops around the opposing team's side of the field, damaging grounded Pokémon each time they switch in.
+

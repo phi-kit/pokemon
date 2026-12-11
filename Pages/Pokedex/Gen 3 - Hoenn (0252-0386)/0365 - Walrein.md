@@ -2,6 +2,10 @@
 
 ![Walrein](../../../Images/gen3/0365.jpg)
 
+## Description
+
+A massive, heavy-bodied walrus with deep blue-gray hide, pale white spots along its flanks, and a voluminous, flowing white mane draping across its neck and shoulders. Two colossal, curved ivory tusks jut downward from its thick mustache beneath fierce yellow eyes and a wrinkled brow. Broad, powerful flippers and a wide tail fluke anchor its imposing arctic bulk.
+
 Crowned with twin ivory tusks capable of cleaving ten-ton icebergs in a single charge, Walrein rules frozen sea shelves as an implacable herd guardian. Thick layers of resilient blubber turn aside biting winds and enemy fangs alike, allowing scarred bulls to patrol freezing waters without faltering. Maritime legends honor veteran Walrein that shatter winter pack ice ahead of stranded vessels, and coastal tribes once carved their naturally shed tusks into talismans of endurance.
 
 ## Family
@@ -45,3 +49,4 @@ Walrein utilizes Thick Fat (Uncommon) to resist Fire and Ice moves or Ice Body (
 - **Sheer Cold** *(Rare)* — An absolute-zero one-hit KO Ice-type move that bypasses bulk when it connects.
 - **Ice Ball** *(Uncommon)* — Rolls into the target for up to five consecutive turns, escalating in damage each round.
 - **Blizzard** *(Uncommon)* — Summons a howling Ice-type storm that hits all opposing foes and never misses in hail or snow.
+

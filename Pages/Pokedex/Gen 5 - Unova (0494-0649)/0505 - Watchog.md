@@ -2,6 +2,10 @@
 
 ![Watchog](../../../Images/gen5/0505.jpg)
 
+## Description
+
+Watchog is a tall, lanky meerkat-like Pokémon with reddish-brown fur striped across its torso and tail in bright yellow bands rimmed with black. Its narrow head features large, staring eyes ringed in red and yellow, small rounded ears, and a tan snout with a prominent black nose. Long, thin arms and a straight, upright tail accentuate its lean, rigid silhouette.
+
 When startled in the dark, Watchog puffs out its chest and ignites glowing luminescent bands along its body to dazzle predators while spitting stored berry seeds like pellets. Standing ramrod straight atop tall grass, it scans twilight highways with keen eyes that pierce thick fog. Country drivers tell eerie tales of mistaking a lone Watchog's neon stripes for a floating lantern warning travelers away from haunted crossroads. Its nervous vigilance is so contagious that entire routes fall silent when one shrieks.
 
 ## Family
@@ -42,3 +46,4 @@ Watchog has Illuminate (which raises accuracy and prevents accuracy drops in mod
 
 - **Super Fang** *(Uncommon)* — Chomps the target with glowing-cheek fury to halve its remaining HP in a single bite.
 - **Retaliate** *(Uncommon)* — A Normal-type physical attack whose base power doubles from 70 to 140 if an allied Pokémon fainted on the previous turn.
+

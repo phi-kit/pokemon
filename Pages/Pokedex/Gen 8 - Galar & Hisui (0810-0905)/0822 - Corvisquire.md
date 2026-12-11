@@ -2,6 +2,10 @@
 
 ![Corvisquire](../../../Images/gen8/0822.jpg)
 
+## Description
+
+Corvisquire is a sleek, mid-sized corvid Pokémon with glossy midnight-blue and black feathers across its streamlined wings, back, and tail, contrasted by a pale blue belly. A dark black mask frames its sharp red eyes and sturdy pointed beak, while spiky dark feathers sweep back from its crown and throat. Its lean, aerodynamic body rests on slender, dark clawed feet.
+
 Far shrewder than its reckless fledgling stage, this sharp-eyed raven memorizes terrain features and drops stones or loose twigs from high altitudes to flush out prey. Using its talons and beak with practiced finesse, it solves puzzle latches and even strips berries from thorny briars like a seasoned tool-user. Postal couriers in rural Galar distrust shiny buttons around Corvisquire roosts, knowing every glint on a uniform invites an opportunistic raid.
 
 ## Family
@@ -44,3 +48,4 @@ Corvisquire inherits Keen Eye and Unnerve (Uncommon) as its standard Abilities, 
 
 - **Drill Peck** *(Uncommon)* — A reliable 80-power Flying-type physical strike with perfect accuracy and no recoil.
 - **Brave Bird** *(Uncommon)* — A reckless 120-power Flying-type dive that inflicts one-third of the damage dealt as recoil.
+

@@ -2,6 +2,10 @@
 
 ![Basculegion](../../../Images/gen8/0902.jpg)
 
+## Description
+
+Basculegion is a large, powerful spectral fish Pokémon with a sleek, dark charcoal-green armored body, a fierce jagged lower jaw, and intense glowing eyes. Billowing plumes of ghostly energy—crimson-red in males and pale icy-white in females—stream dramatically from its gill fins, dorsal ridge, and sweeping tail fin like ethereal ribbons. Bold, jagged spirit markings streak along its armored flanks, completing its haunting aquatic silhouette.
+
 Basculegion emerges when a White-Striped Basculin survives an arduous upstream migration and becomes possessed by the lingering souls of fallen schoolmates. Fueled by their collective spirit, it surges effortlessly against roaring waterfalls and unleashes devastating phantom-powered strikes without ever tiring. Riverfolk whisper that the spectral mist trailing its fins carries faint, rhythmic echoes of its lost companions, and that tossing cedar blossoms onto swift rapids will calm its grieving wrath during stormy spawning seasons.
 
 ## Family
@@ -49,3 +53,4 @@ Basculegion has Swift Swim (Uncommon) for double Speed in rain and Adaptability 
 - **Wave Crash** *(Rare)* — Originally Basculegion's signature 120-power Water-type physical tackle that deals one-third recoil damage.
 - **Last Respects** *(Rare)* — A Ghost-type physical attack starting at 50 power that gains +50 base power for every fainted teammate on Basculegion's side.
 - **Flip Turn** *(Rare)* — A Water-type physical strike that pivots Basculegion out while dealing Adaptability-boosted chip damage.
+

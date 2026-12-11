@@ -2,6 +2,10 @@
 
 ![Skarmory](../../../Images/gen2/0227.jpg)
 
+## Description
+
+Skarmory is a tall, lean, metallic-gray avian armored in sleek, blade-like steel plumage with a long, curved neck and sharp talons. Its wide, jagged wings are composed of layered silver feathers lined with vivid crimson undersides. A sharp, sweeping metallic crest juts backward from its head, matching its pointed steel beak and narrow, piercing yellow eyes.
+
 Despite its gleaming suit of steel-hard armor, Skarmory possesses hollow bones that keep it light enough to cleave the sky at nearly two hundred miles per hour. It raises its chicks within thorny bramble thickets, where constant scratches temper the youngsters' skin into metallic plating. For centuries, mountain smiths have prized its naturally shed wing feathers as gifts from the heavens, honing the razor-edged plumes into ceremonial blades said to carry the keen edge of an aerial duel.
 
 ## Family
@@ -46,3 +50,4 @@ Skarmory carries Keen Eye and Sturdy, guaranteeing survival from full HP against
 - **Steel Wing** *(Uncommon)* — Strikes with razor-sharp metallic wings, carrying a 10% chance to boost Skarmory's already colossal Defense.
 - **Spikes** *(Uncommon)* — Scatters steel caltrops on the opponent's field to shred grounded switch-ins.
 - **Body Press** *(Uncommon)* — Uses Skarmory's 140 base Defense instead of Attack to slam foes with heavy Fighting-type damage.
+

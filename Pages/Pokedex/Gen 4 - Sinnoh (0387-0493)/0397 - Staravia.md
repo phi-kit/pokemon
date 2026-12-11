@@ -2,6 +2,10 @@
 
 ![Staravia](../../../Images/gen4/0397.jpg)
 
+## Description
+
+Staravia is a sleek, medium-sized avian Pokémon with brownish-gray feathers over its back and wings, a black head and neck, and a white mask covering its cheeks and chest. A prominent curled black crest with a white tip arches forward from its forehead above intense yellow-ringed eyes and a pointed orange beak with a black tip. Long, tapered wings, a black-and-white tail, and slender orange talons emphasize its streamlined silhouette.
+
 Recognizing that strength lies in numbers, Staravia patrols forests and grasslands in vigilant flocks while constantly bickering with rivals whenever hunting grounds overlap. Its swept-back crest bristles indignantly during loud aerial squabbles over prized Bug Pokémon, announcing territorial boundaries across open pastures. Sinnoh birdwatchers affectionately liken its dramatic quiff and combative streak to rebellious youth, noting that a lone Staravia screeching from a fencepost is rarely as harmless as its size suggests.
 
 ## Family
@@ -44,3 +48,4 @@ Staravia gains Intimidate as its standard Ability, lowering opposing Pokémon's 
 
 - **Brave Bird** *(Uncommon)* — A reckless 120-power Flying-type dive that inflicts one-third of the damage dealt back onto the user.
 - **Final Gambit** *(Rare)* — The user faints to deal fixed Fighting-type damage equal to its remaining HP.
+

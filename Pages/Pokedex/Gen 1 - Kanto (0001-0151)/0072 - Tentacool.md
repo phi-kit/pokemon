@@ -2,6 +2,10 @@
 
 ![Tentacool](../../../Images/gen1/0072.jpg)
 
+## Description
+
+Tentacool is a translucent-looking sky-blue jellyfish with a domed, bell-shaped head studded with three large, glossy crimson-red jewel-like orbs—two flanking its sides and a smaller one centered on its brow. Narrow, fierce eyes peer from beneath a dark blue band separating its head from its slender lower body. Two long, trailing pale gray-blue tentacles dangle symmetrically beneath it.
+
 Composed of ninety-nine percent seawater and a single percent of potent venom-producing tissue, Tentacool drifts effortlessly on warm currents with trailing, barbed tentacles. Twin crimson orbs atop its translucent bell focus sunlight into piercing beams, though it often strands at low tide and shrivels into a brittle husk—only to revive instantly when tossed back to sea. Swimmers everywhere dread summer blooms when endless shoals turn tranquil coastlines into stinging gauntlets.
 
 ## Family
@@ -43,3 +47,4 @@ Tentacool has Clear Body (Uncommon, preventing opponents from lowering its stats
 
 - **Toxic Spikes** *(Uncommon)* — Scatters poison traps on the opposing side that poison grounded Pokémon switching in.
 - **Acid Armor** *(Uncommon)* — Liquefies its cellular structure to sharply raise Defense by two stages.
+

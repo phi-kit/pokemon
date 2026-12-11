@@ -2,6 +2,10 @@
 
 ![Iron Hands](../../../Images/gen9/0992.jpg)
 
+## Description
+
+Iron Hands is a massive, heavy-set, bipedal robotic sumo Pokémon with a broad, dark charcoal-and-yellow metallic torso, glowing blue energy lines, and a sleek black visor displaying bright yellow digital eyes. Its most striking feature is a pair of enormous, detached, floating yellow-and-black mechanical gauntlets hovering effortlessly beside its stubby upper arms. Thick, pillar-like dark metallic legs support its imposing, wide-stanced frame.
+
 Hovering with disconnected, electromagnetically tethered gauntlets, Iron Hands crushes boulders with thunderous palm strikes that rattle Area Zero's depths. According to eerie rumors in the Violet Book, this colossal Future Paradox Pokémon was once a gravely injured martial artist rebuilt as a cyborg to cheat death. Whether born from cybernetic salvation or a distant century's wrestling circuit, its Belly Drum battle stance radiates an athlete's unbroken pride. Those enormous floating palms no longer feel pain—only the electric thrill of an honorable clash.
 
 ## Family
@@ -44,3 +48,4 @@ Iron Hands exclusively has Quark Drive (Rare, shared among Future Paradox Pokém
 - **Belly Drum** *(Rare)* — Halves its massive 154 base HP to maximize Attack to +6 stages in a single turn.
 - **Drain Punch** *(Uncommon)* — Delivers a Fighting-type STAB punch that heals Iron Hands for half of the damage dealt.
 - **Fake Out** *(Uncommon)* — Strikes first with +3 priority on turn one to guarantee a flinch, providing elite control in Double Battles.
+

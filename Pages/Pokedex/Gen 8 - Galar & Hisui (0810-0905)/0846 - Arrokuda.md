@@ -2,6 +2,10 @@
 
 ![Arrokuda](../../../Images/gen8/0846.jpg)
 
+## Description
+
+Arrokuda is a sleek, torpedo-shaped barracuda Pokémon with a dark olive-brown upper body, silvery-white belly, and a sharply pointed, protruding lower jaw. Two wide, blank yellow eyes sit near the front of its streamlined head, accented by small pink pectoral fins and a sharp dorsal ridge. Its tapered tail ends in a compact, propeller-like fin set with two small white blades.
+
 Propelling itself with furious bursts from its tail fin, Arrokuda darts straight toward anything that catches its eye, jabbing with its razor-sharp lower jaw. Its bold, headstrong rushes often end once its belly swells, slowing the gluttonous fish into an easy snack for patrolling Cramorant. Galarian skippers affectionately call schools of Arrokuda 'silver darts,' tossing breadcrumbs overboard just to watch the water erupt in reckless streaks.
 
 ## Family
@@ -43,3 +47,4 @@ Arrokuda's standard Ability is Swift Swim (Uncommon), doubling its already blist
 
 - **Aqua Jet** *(Uncommon)* — A +1 priority Water-type physical lunge that strikes before opponents can react.
 - **Flip Turn** *(Rare)* — A Water-type physical attack that deals damage and pivots Arrokuda out to a teammate.
+

@@ -2,6 +2,10 @@
 
 ![Frogadier](../../../Images/gen6/0657.jpg)
 
+## Description
+
+Frogadier is a lean, upright frog Pokémon with a cobalt-blue torso, lighter blue limbs, and sleek dark-navy markings running down its thighs and forearms. A voluminous, scarf-like mass of white foam coils around its neck and billows over its chest, contrasting with its sharp yellow eyes and twin crest-like ridges on its head. Long, slender arms and legs terminate in pale three-fingered hands and large, nimble webbed feet.
+
 Frogadier scales sheer two-thousand-foot towers in under a minute, bounding from ledge to ledge with effortless grace. In combat, it coats small stones in buoyant foam and flings them with enough accuracy to strike tin cans from a hundred feet away. Trainers admire its silent, shinobi-in-training discipline as it adapts swiftly to any terrain. Town legends picture wild Frogadier running across rain-slicked rooftops after dark, using frothy scarves to muffle every splash.
 
 ## Family
@@ -44,3 +48,4 @@ Frogadier retains Torrent as its standard ability for low-HP Water boosts. Its H
 - **Camouflage** *(Rare)* — Changes Frogadier's type according to the current battlefield environment or active Terrain.
 - **Night Slash** *(Uncommon)* — Slashes the target the instant an opportunity arises, dealing physical Dark-type damage with a heightened critical-hit ratio.
 - **Bounce** *(Uncommon)* — Springs skyward on turn one and strikes on turn two for Flying-type damage with a 30% chance to inflict paralysis.
+

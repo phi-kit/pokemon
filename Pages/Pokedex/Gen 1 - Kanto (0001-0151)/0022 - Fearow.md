@@ -2,6 +2,10 @@
 
 ![Fearow](../../../Images/gen1/0022.jpg)
 
+## Description
+
+Fearow is a large, gaunt bird of prey with an elongated, sinuous brown neck, a jagged crimson comb running down its crown, and a long, narrow, sharply pointed pale beak. Its massive, broad brown wings feature pale cream undersides and ragged flight feathers, paired with a dense, shaggy ruff of cream-colored feathers around its neck and shoulders. Long, forked tail feathers and sturdy three-taloned pink feet complete its towering wingspan.
+
 Borne aloft by vast, rugged wings, Fearow glides effortlessly on high-altitude currents for an entire day without landing, scanning barren canyons with cold, calculating eyes. When prey appears, it folds its wings and rockets earthward, driving its elongated, spear-like beak straight down to pluck victims cleanly from rocky crevices. Archeologists studying ancient Sinnoh and Kanto murals point to Fearow's unchanging silhouette as proof it has ruled barren cliffs since prehistory, while canyon shepherds call its shadow the sky's silent scythe.
 
 ## Family
@@ -44,3 +48,4 @@ Fearow has Keen Eye as its standard Ability and the Rare Sniper as its Hidden Ab
 
 - **Drill Peck** *(Rare)* — Strikes with a rapidly spinning beak for a reliable 80 base physical Flying damage.
 - **Drill Run** *(Uncommon)* — Charges while rotating like a drill for 80 base Ground damage and a heightened critical-hit ratio that pairs well with Sniper.
+

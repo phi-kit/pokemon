@@ -2,6 +2,10 @@
 
 ![Toedscool](../../../Images/gen9/0948.jpg)
 
+## Description
+
+Toedscool is a lean, upright mushroom Pokémon with a domed, pale tan cap ringed by dark-brown ridges and a narrow, cream-white stem-like body. Beneath its broad cap, two small, black, angry-looking eyes stare out from a shadowed face, while two thin, pale tentacles hang like arms. Two extraordinarily long, spindly beige legs extend downward, giving it a gangly, runner-like silhouette.
+
 Despite sharing an uncanny silhouette with the marine Tentacool, Toedscool is a classic marvel of convergent evolution—a forest-dwelling Ground-and-Grass fungus rather than a sea creature. It scuttles across damp woodland floors on slender, springy legs at thirty miles per hour, startling hikers who mistake its bobbing cap for a floating jellyfish. While its Mycelium Might ensures status moves strike cleanly through stubborn abilities, Paldean chefs value the chewy, savory flaps peeling off its body. Wild colonies vanish into mossy shadows before dawn.
 
 ## Family
@@ -45,3 +49,4 @@ Toedscool possesses the signature Ability Mycelium Might (Unique to its line). M
 
 - **Spore** *(Rare)* — Scatters clouds of sleep-inducing spores with 100% accuracy, piercing Ability-based immunities thanks to Mycelium Might.
 - **Rapid Spin** *(Uncommon)* — Clears entry hazards and binding moves from its side of the field while boosting its Speed by one stage.
+

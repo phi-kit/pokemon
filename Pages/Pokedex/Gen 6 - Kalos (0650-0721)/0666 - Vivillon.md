@@ -2,6 +2,10 @@
 
 ![Vivillon](../../../Images/gen6/0666.jpg)
 
+## Description
+
+Vivillon is a delicate, winged butterfly Pokémon with a slender black body, a fluffy white collar around its neck, and long, curved antennae ending in tiny spheres. Its enormous, scalloped wings display bold, geometric pixelated patterns framed in black borders, with vibrant color palettes that vary by region. Large, rounded eyes with square white pupils sit prominently on its small, dark-gray head.
+
 Vivillon unfurls mosaic wings whose colors shift dramatically according to the climate and soil of its native homeland. Though delicate in appearance, it beats those wings to scatter bright, toxic scales across sunlit meadows. Infamous among fans for sharing Pokédex number 666—earning tongue-in-cheek nicknames as a gentle "chaos butterfly"—it actually brings communities together. Worldwide trainers exchange regional Vivillon like living postcards celebrating distant skies.
 
 ## Family
@@ -51,3 +55,4 @@ Vivillon has Shield Dust and Compound Eyes as standard abilities, with Compound 
 - **Powder** *(Unique)* — Vivillon's signature move that coats the target in explosive scales with +1 priority; if the target uses a Fire-type move that turn, the move fails and the target loses 25% of its max HP.
 - **Quiver Dance** *(Rare)* — Performs a mystical, graceful dance that simultaneously raises Vivillon's Special Attack, Special Defense, and Speed by one stage each.
 - **Hurricane** *(Uncommon)* — Wraps the target in a fierce 110-base-power Flying-type windstorm with a 30% chance to confuse, boosted to 91% accuracy by Compound Eyes.
+

@@ -2,6 +2,10 @@
 
 ![Cryogonal](../../../Images/gen5/0615.jpg)
 
+## Description
+
+Cryogonal is a large, floating snowflake Pokémon formed from an intricate, symmetrical crystalline hexagon of pale blue and white ice. Its flat, geometric face features sharp, glowing blue angular eyes and a jagged, frowning icy mouth set directly into the central crystal lattice. Delicate, translucent ice-chain filaments extend from the edges of its crystalline frame.
+
 Born inside winter thunderclouds where moisture crystallizes around freezing air currents, Cryogonal ambushes warm-blooded prey with icy chains forged from its own shifting vapor. Whenever summer heat climbs, it dissolves completely into mist, only to recondense when frost returns to Twist Mountain's peaks. Naturalists marvel at its unblinking blue gaze and stern, snow-carved visage, while folklore calls it the frozen grief of forgotten mountaineers. Miners report hearing crystalline chimes drift down icy shafts moments before the cavern walls glaze over.
 
 ## Family
@@ -44,3 +48,4 @@ Cryogonal's sole ability is the Uncommon Levitate, granting it immunity to Groun
 - **Freeze-Dry** *(Rare)* — Chills the opponent with Ice-type energy that uniquely strikes Water-type Pokémon for super-effective damage.
 - **Sheer Cold** *(Rare)* — Unleashes an absolute-zero blast capable of an instant one-hit knockout.
 - **Rapid Spin** *(Uncommon)* — Spins away entry hazards on Cryogonal's side of the field while raising its already high Speed by one stage.
+

@@ -2,6 +2,10 @@
 
 ![Shiinotic](../../../Images/gen7/0756.jpg)
 
+## Description
+
+Shiinotic is a slender, humanoid mushroom Pokémon crowned with a massive, bulbous, pale-lavender mushroom cap studded with glowing magenta spots and a ruffled cream underside. Its thin, pale-purple torso tapers into a ruffled white-and-purple skirt-like flare, with long, delicate, cream-colored arms ending in glowing, multi-pronged spore-like fingertips. Small, dark, glassy eyes and a faint smile rest on its pale face beneath the wide overhanging cap.
+
 Deep within unlit Alolan woods, Shiinotic pulses with hypnotic bioluminescence that beckons wandering travelers and fellow Pokémon off the trail, only to drain their vitality once its drifting spores drag them into dreamless sleep. Territorial battles with Parasect over prime mossy shade leave whole clearings littered with spent fungal dust. Superstitious hikers warn never to follow a rhythmic woodland glow after midnight, suspecting Shiinotic's flickering cap mimics lost campfires to lure exhausted souls straight into its fairy ring.
 
 ## Family
@@ -45,3 +49,4 @@ Shiinotic retains Illuminate, Effect Spore, and Rain Dish. Effect Spore discoura
 
 - **Strength Sap** *(Rare)* — A signature-style Grass-type recovery move that cuts the foe's Attack stat while restoring HP equal to the opponent's Attack before the drop.
 - **Spore** *(Rare)* — A perfectly accurate sleep-inducing move that gives Shiinotic reliable battlefield control.
+

@@ -2,6 +2,10 @@
 
 ![Skiddo](../../../Images/gen6/0672.jpg)
 
+## Description
+
+Skiddo is a sturdy, quadrupedal goat-like Pokémon with a shaggy dark-brown coat, cream-colored muzzle, and thick, dark hooves. A dense mantle of bright green, leafy foliage drapes across its neck, shoulders, and back like a natural cape, accented by a leafy tuft on its stubby tail. Two curved, dark-gray horns arch backward from its forehead between its floppy brown ears and round dark eyes.
+
 Docile and sure-footed, Skiddo sustains itself on sunlight and pure water through the leaves sprouting along its back, bolstered by Sap Sipper resilience. It reads a rider's shifting emotions the moment hands grasp its curved horns, making it one of humanity's earliest mountain mounts. Alpine herders claim a Skiddo's horns grow noticeably warm whenever its passenger feels uneasy above sheer drops. To travelers, its calm gallop feels like riding a living hillside.
 
 ## Family
@@ -44,3 +48,4 @@ Skiddo has the Uncommon Sap Sipper as its standard ability, granting immunity to
 - **Horn Leech** *(Rare)* — Drains energy with its horns to inflict physical Grass-type damage while restoring half of the damage dealt as HP.
 - **Milk Drink** *(Rare)* — Restores up to half of Skiddo's maximum HP on demand, providing dependable recovery in battle.
 - **Leaf Blade** *(Uncommon)* — Slashes the target with a sharp leaf-like strike for 90-base-power Grass-type damage and a heightened critical-hit ratio.
+

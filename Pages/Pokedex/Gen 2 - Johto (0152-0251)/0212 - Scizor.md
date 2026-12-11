@@ -2,6 +2,10 @@
 
 ![Scizor](../../../Images/gen2/0212.jpg)
 
+## Description
+
+Scizor is a sleek, crimson-red armored insectoid biped with a segmented metallic exoskeleton, thin waist, and tall, three-crested head. Its long, slender forearms terminate in massive, heavy round pincers decorated with menacing yellow-and-black eye-like markings. Two pairs of translucent, veined wings fold tightly against its back, and sharp yellow eyes gleam beneath its ridged brow.
+
 Clad in crimson steel plates, Scizor abandons high-altitude flight, instead vibrating its wings at blistering speeds to vent excess body heat during grueling battles. Its heavy pincers bear painted eyespots to rattle opponents before snapping shut with enough force to pulverize boulders. Among competitive trainers, Scizor is mythologized as the 'Crimson Duelist,' a living suit of knightly armor said to trade its pre-evolution's whirlwind agility for cold, disciplined precision in every strike.
 
 ## Family
@@ -50,3 +54,4 @@ Scizor has Swarm and the Rare Ability Technician, which boosts the power of move
 - **Bullet Punch** *(Uncommon)* — A signature Technician-boosted +1 priority Steel-type punch that strikes first with devastating reliability.
 - **Dual Wingbeat** *(Uncommon)* — Strikes the foe twice with 40-power Flying blows, each boosted to 60 power by Technician to break sashes and Substitutes.
 - **Bug Bite** *(Uncommon)* — Bites the target with Technician-amplified Bug damage while stealing and consuming any Berry the target holds.
+

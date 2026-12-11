@@ -2,6 +2,10 @@
 
 ![Fletchling](../../../Images/gen6/0661.jpg)
 
+## Description
+
+Fletchling is a diminutive, round-bodied songbird Pokémon with a bright reddish-orange head, plump gray belly, and dark charcoal-gray wings accented with white spots. A small pointed crest rises from the back of its head, while pale yellow triangular markings sit beside its round dark eyes and sharp black beak. Its long, dark forked tail displays a distinct white V-shaped band near the base.
+
 Fletchling endears itself to townsfolk with bright, melodic chirps, communicating effortlessly with companions through subtle flicks of its tail feathers. Yet beneath that friendly song lies fierce territorial pride, enabling it to superheat its body and strike with blistering Flame Charge rushes. Rural mail-runners claim a Fletchling tapping softly on windowpanes warns of sudden coastal squalls. Seasoned trainers joke that its cheerful whistle is merely a polite warning before blinding Gale Wings speed.
 
 ## Family
@@ -45,3 +49,4 @@ Fletchling has Big Pecks as its standard ability, preventing opponents from lowe
 - **Flame Charge** *(Uncommon)* — Cloaks itself in flame to attack the target while raising its own Speed by one stage.
 - **Acrobatics** *(Uncommon)* — Strikes nimbly with Flying-type damage whose base power doubles to 110 when Fletchling is not holding an item.
 - **Tailwind** *(Uncommon)* — Whips up a turbulent whirlwind that doubles the Speed of Fletchling's entire team for four turns.
+

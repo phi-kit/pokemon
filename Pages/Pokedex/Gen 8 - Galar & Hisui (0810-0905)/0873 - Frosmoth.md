@@ -2,6 +2,10 @@
 
 ![Frosmoth](../../../Images/gen8/0873.jpg)
 
+## Description
+
+Frosmoth is an elegant, snowy-white moth Pokémon with a slender pale-blue torso, fluffy white collar fur, and four expansive, translucent icy-white wings patterned with delicate crystalline diamond and circle motifs. Two feathery, pale-blue antennae sweep back gracefully from its small head above dark, calm oval eyes. Its broad, frosty wings drape downward like a regal winter cape.
+
 Spreading translucent wings cooled to minus 290 degrees Fahrenheit, Frosmoth scatters freezing, snow-like scales across Galarian mountains as it glides silently beneath moonlight. Despite its delicate grace and Ice Scales resilience, this nocturnal sentinel shows zero mercy to anyone who tramples snowy fields or pollutes pristine springs, whipping up blinding blizzards in retribution. Alpine folklore reveres Frosmoth as winter's quiet judge, teaching hikers to leave snowdrifts unscarred lest icy wings extinguish their campfire.
 
 ## Family
@@ -45,3 +49,4 @@ Frosmoth carries Shield Dust (Uncommon) as its standard Ability, blocking second
 - **Quiver Dance** *(Rare)* — A premier Bug-type setup move that simultaneously boosts Special Attack, Special Defense, and Speed by one stage.
 - **Tailwind** *(Uncommon)* — Whips up a four-turn whirlwind that doubles the Speed of Frosmoth's entire team.
 - **Blizzard** *(Uncommon)* — A 110-power Ice-type tempest hitting all adjacent foes that bypasses accuracy checks in snow or hail.
+

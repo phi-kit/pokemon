@@ -2,6 +2,10 @@
 
 ![Annihilape](../../../Images/gen9/0979.jpg)
 
+## Description
+
+Annihilape is a muscular, bipedal primate Pokémon with shaggy, ash-gray fur, dark slate limbs, and a wild, billowing mane of ethereal silver-and-white ghostly hair flaring upward from its head. Heavy, shattered iron shackles cling to its thick wrists and ankles, while a dark, shadowed brow frames fierce, glowing red eyes and a snarling, fanged mouth. Its broad, hunched shoulders and clenched, dark-furred fists project raw, spectral intensity.
+
 When Primeape's legendary fury finally exceeds what its mortal body can contain, its spirit shatters the boundary between life and death to awaken as Annihilape. Freed from physical limits, it channels spectral wrath through broken shackles and billowing, ash-gray hair to deliver devastating Rage Fists. Researchers and veteran trainers alike marvel at how this evolution fulfills Kanto's oldest grim legends of Primeape perishing from sheer rage. Yet rather than finding peace in the afterlife, its unbound soul returned—calmer in gaze, yet infinitely more terrifying in battle.
 
 ## Family
@@ -46,3 +50,4 @@ Annihilape has Vital Spirit (blocking sleep) and Inner Focus (blocking flinching
 - **Rage Fist** *(Unique)* — Signature to the Primeape and Annihilape line, this Ghost-type punch starts at 50 power and permanently gains +50 power every time Annihilape is hit during the battle, capping at 350.
 - **Drain Punch** *(Uncommon)* — Delivers a Fighting-type punch that restores Annihilape's HP by half the damage dealt, helping it survive hits to charge Rage Fist.
 - **Bulk Up** *(Uncommon)* — Tenses its muscles to raise both Attack and Defense by one stage each.
+

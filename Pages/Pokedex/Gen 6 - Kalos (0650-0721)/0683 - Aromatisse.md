@@ -2,6 +2,10 @@
 
 ![Aromatisse](../../../Images/gen6/0683.jpg)
 
+## Description
+
+Aromatisse is a medium-sized, bipedal fairy Pokémon with a wide, fluffy pink torso that flares outward like a voluminous feathered gown accented with dark purple trim. A bright magenta bow-like crest sits atop its round head, framing its white, beak-shaped facial mask and heavy-lidded red eyes. Two delicate pink arms rest against its ruffled body, while a single exposed black-stockinged leg with a heeled pink foot peeks out from the hem.
+
 Capable of brewing scents ranging from soothing floral bouquets to noxious fumes strong enough to turn the tide of battle, Aromatisse shrouds itself in heavy perfume clouds. Its thick, velvety feathers trap volatile oils, letting it dazzle rivals or disguise its own movements behind swirling fragrant mists. Urban folklore in Lumiose City warns against following an unusually sweet trail down lamp-lit lanes, claiming Aromatisse lulls curious wanderers into daydreaming until dawn breaks.
 
 ## Family
@@ -45,3 +49,4 @@ Aromatisse carries Healer as its standard ability to cure allies' status conditi
 - **Aromatic Mist** *(Rare)* — Signature to the Spritzee and Aromatisse line in Generation 6, raising a chosen ally's Special Defense by one stage.
 - **Trick Room** *(Uncommon)* — Creates a bizarre five-turn dimension where slower Pokémon move first, guaranteed not to be interrupted by Taunt when paired with Aroma Veil.
 - **Moonblast** *(Uncommon)* — Strikes with a potent Fairy-type beam that carries a 30% chance of reducing the target's Special Attack.
+

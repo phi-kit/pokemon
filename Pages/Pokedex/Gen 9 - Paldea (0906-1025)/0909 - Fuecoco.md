@@ -2,6 +2,10 @@
 
 ![Fuecoco](../../../Images/gen9/0909.jpg)
 
+## Description
+
+Fuecoco is a stout, bipedal crocodilian Pokémon with a bright red body, a white heart-shaped facial mask, and a pale yellow square patch on its belly and tail tip. It has a rounded snout with a single visible triangular tooth, small black eyes, and two wispy yellow tufts rising from the crown of its head. Stubby arms and thick hind legs with white-clawed toes give it a plump, bottom-heavy silhouette.
+
 Basking lazily atop sun-baked boulders, Fuecoco absorbs ambient warmth through its square belly scales and converts it into internal flame energy. Because its tiny fire sac cannot contain excess heat, flickering embers constantly spill from the crest of its head, dancing faster whenever it spots snacks. Ranchers fondly attribute its blank, head-empty stare to an ancient proverb: a single hungry thought leaves no room in Fuecoco's skull for worry or fear.
 
 ## Family
@@ -43,3 +47,4 @@ Fuecoco has the standard starter Ability Blaze, boosting Fire-type moves by 50% 
 
 - **Incinerate** *(Uncommon)* — Attacks opposing Pokémon with fire and destroys any held Berry or Gem, preventing the target from using it.
 - **Yawn** *(Uncommon)* — Lets loose a huge yawn that lulls the target into drowsiness, putting it to sleep at the end of the following turn.
+

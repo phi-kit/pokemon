@@ -2,6 +2,10 @@
 
 ![Skorupi](../../../Images/gen4/0451.jpg)
 
+## Description
+
+Skorupi is a small, segmented scorpion-like insect Pokémon with a glossy violet carapace, pale-lavender joint bands, and a long, curved segmented tail ending in a pair of sharp pincers. Its wide, angular head bears two menacing white eyes with dark pupils and a prominent mouth, while two large, articulated purple claws extend forward from its sides. Four slender purple legs support its compact, armored thorax.
+
 Buried beneath arid sands with only its twin tail-claws poised above the dunes, Skorupi waits motionless for unsuspecting prey to wander within striking range. Once it latches on with its pincers, it injects a virulent neurotoxin and refuses to let go until the venom takes hold, enduring up to a year without food in harsh deserts. Desert nomads whisper that sudden cold snaps render these ambushers sluggish as stone, turning the feared stalkers into slumbering relics beneath the frost.
 
 ## Family
@@ -44,3 +48,4 @@ Skorupi has Battle Armor, an Uncommon defensive trait blocking critical hits, an
 
 - **Cross Poison** *(Uncommon)* — Slashes with venomous pincers for 70 Poison-type power, boasting a high critical-hit ratio and a 10% chance to poison.
 - **Fell Stinger** *(Rare)* — A 50-power Bug-type sting that drastically raises the user's Attack by three stages if it finishes off the target.
+

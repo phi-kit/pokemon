@@ -2,6 +2,10 @@
 
 ![Talonflame](../../../Images/gen6/0663.jpg)
 
+## Description
+
+Talonflame is a large, powerful falcon-like Pokémon with a streamlined scarlet-orange head, back, and chest that transitions into a pale gray lower belly speckled with dark spots. Its expansive wings feature layered dark-gray flight feathers tipped with fiery red-orange, while a sharp crest sweeps back from its hooked yellow-and-black beak. Long, muscular yellow legs end in curved black talons, balanced by a long, forked black tail banded with bright yellow stripes.
+
 Diving from high crags at speeds surpassing three hundred miles per hour, Talonflame delivers devastating aerial kicks before carrying off stunned prey. Gaps between its plumage vent stray sparks as it banks sharply across mountain thermals. Revered in battle lore for its once-unrivaled Gale Wings priority, it remains a symbol of pure skyward supremacy. Highland falconers speak softly of a crimson blur patrolling Route 10, leaving scorched feathers drifting like autumn embers.
 
 ## Family
@@ -47,3 +51,4 @@ Talonflame has Flame Body as its standard ability, punishing contact attackers w
 - **Brave Bird** *(Uncommon)* — Tucks in its wings and dives at reckless speed for 120-base-power Flying-type damage, dealing one-third recoil damage and gaining priority via Gale Wings.
 - **Flare Blitz** *(Uncommon)* — Engulfs itself in fire for a 120-base-power Fire-type charge that deals one-third recoil, thaws the user if frozen, and has a 10% chance to burn.
 - **Tailwind** *(Uncommon)* — Creates a four-turn tailwind that doubles the Speed of Talonflame and its allies, acting with priority under Gale Wings.
+

@@ -2,6 +2,10 @@
 
 ![Torkoal](../../../Images/gen3/0324.jpg)
 
+## Description
+
+A stout, quadrupedal tortoise with reddish-orange scaly skin, thick banded legs, and a heavy, dark charcoal domed shell dotted with glowing orange-rimmed vents. A long, wrinkled neck holds up its small, blunt head with droopy eyes and a wide, notched beak. A stubby orange tail protrudes from the rear of its rocky carapace.
+
 Digging through abandoned mountain shafts for anthracite, Torkoal stokes a roaring furnace inside its stony shell and vents thick plumes of soot through its nostrils and carapace ports. If its inner embers ever gutter low, it grows lethargic, yet when cornered it blasts blinding black smoke to cover its retreat. Old railway engineers treat Torkoal as a kindred spirit of the boiler room, swearing its whistling vents can sense bad air deep underground.
 
 ## Family
@@ -44,3 +48,4 @@ Torkoal has White Smoke (Rare), preventing opposing stat drops, and Drought (Rar
 - **Eruption** *(Rare)* — A devastating 150-power Fire-type spread move at full HP that becomes nuclear under Torkoal's own Drought sunlight and Trick Room.
 - **Shell Smash** *(Rare)* — Shatters its defenses by one stage each to sharply raise Attack, Special Attack, and Speed by two stages each.
 - **Lava Plume** *(Uncommon)* — Scorches all adjacent Pokémon with a 30% chance to inflict burn.
+

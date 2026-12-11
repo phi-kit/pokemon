@@ -2,6 +2,10 @@
 
 ![Quaquaval](../../../Images/gen9/0914.jpg)
 
+## Description
+
+Quaquaval is a tall, flamboyant avian Pokémon with deep blue plumage, a white chest, long muscular legs, and bright yellow webbed feet accented by red ankle bands. Its head bears a sweeping blue-and-teal feathered crest with a red gem-like diamond on the forehead and a sleek yellow beak. Behind its waist fans out a dazzling, translucent tail train of rippling blue water-like plumes tipped with glowing cyan and red oval spots.
+
 Fusing exotic rhythms from distant continents into ferocious martial arts, Quaquaval sweeps across battlefields with fanning ribbons of water-made tail feathers. A single spinning kick from its honed legs can send a parked cargo truck tumbling end over end, while each Aqua Step builds intoxicating momentum. Carnival troupes in Levincia consider seeing wild Quaquaval dance along moonlit surf an omen of good fortune, often weaving fallen iridescent plumes into parade headdresses.
 
 ## Family
@@ -43,3 +47,4 @@ Quaquaval has Torrent as its standard Ability and Moxie (Rare) as its Hidden Abi
 
 - **Aqua Step** *(Unique)* — Quaquaval's signature Water-type dance attack strikes the target with light, fluid footwork and raises its own Speed by one stage.
 - **Close Combat** *(Uncommon)* — Fights the target up close without guarding itself for massive Fighting-type damage, lowering its own Defense and Special Defense by one stage.
+

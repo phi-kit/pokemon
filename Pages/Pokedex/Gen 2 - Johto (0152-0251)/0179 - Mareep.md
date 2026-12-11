@@ -2,6 +2,10 @@
 
 ![Mareep](../../../Images/gen2/0179.jpg)
 
+## Description
+
+Mareep is a small, quadrupedal sheep encased in a thick, billowing coat of pale-yellow fleece that covers its torso and curls into a fluffy tuft on its head. Deep blue skin shows on its rounded face, stubby legs, and cone-shaped ears striped with yellow rings. A long blue-and-yellow striped tail extends from its rear, tipped with a glowing orange spherical orb.
+
 Mareep’s plush fleece constantly gathers static charge from friction and dry air, doubling in volume until the bulb on its tail glows like an amber lantern. Whenever summer heat arrives, it sheds its electrified coat, leaving shepherds to weave remarkably resilient, static-free cloth. Pasture folklore holds that on moonless Johto nights, entire flocks huddle atop grassy ridges to synchronize their tail lights like earthly constellations. Trainers who bury their hands in that warm wool swear they can hear faint, soothing crackles echoing distant storms.
 
 ## Family
@@ -43,3 +47,4 @@ Mareep has Static as its standard Ability, risking paralysis on physical attacke
 
 - **Cotton Spore** *(Uncommon)* — Releases clingy cotton-like spores that harshly lower the target's Speed by two stages.
 - **Cotton Guard** *(Rare)* — Wraps itself in thick, insulating fleece to drastically boost its Defense by three full stages.
+

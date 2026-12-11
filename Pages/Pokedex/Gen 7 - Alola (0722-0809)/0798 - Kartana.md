@@ -2,6 +2,10 @@
 
 ![Kartana](../../../Images/gen7/0798.jpg)
 
+## Description
+
+Kartana is a diminutive, razor-thin, origami-like Pokémon folded from crisp sheets of bright white paper accented with vibrant orange-red inner linings and sharp, geometric yellow-gold highlights. Its angular, humanoid torso flares into pointed, pleated skirt-like panels, while its slender arms unfold into long, flat, white katana-like blades. A folded, multi-pointed yellow star-like crest forms its head, devoid of conventional eyes.
+
 Weighing barely a hundred grams and standing just a foot tall, Kartana resembles a delicate origami figure folded from living metal. Though passive unless provoked, every edge of its paper-thin body slices cleaner than a forged katana, effortlessly severing steel towers in a single sweep. Emerging from the serene shrines of the Ultra Forest, UB-04 Blade has become a symbol in martial folklore of Zen precision—where even a passing breeze can turn folded paper into an undefeated swordsman.
 
 ## Family
@@ -46,3 +50,4 @@ Kartana possesses the Rare Ability Beast Boost, making it a terrifying physical 
 
 - **Sacred Sword** *(Rare)* — A Fighting-type slashing attack that ignores the target's Defense and evasion stat boosts.
 - **Leaf Blade** *(Uncommon)* — A razor-sharp Grass-type physical slash with a heightened critical-hit ratio.
+

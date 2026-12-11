@@ -2,6 +2,10 @@
 
 ![Tornadus](../../../Images/gen5/0641.jpg)
 
+## Description
+
+Tornadus is a muscular, humanoid genie-like Pokémon with bright green skin, dark-purple chest markings, and a white billowing cloud enveloping its lower body instead of legs. A thick, flowing white mustache and pointed white hair tuft frame its stern, scowling face, topped by two sharp purple horns. A long, curling purple tail studded with green bead-like orbs trails behind its hovering cloud.
+
 Enveloped in howling green gales, Tornadus tears across the horizon atop a churning tail cloud at nearly two hundred miles per hour. Its furious gusts uproot ancient oaks and flatten rooftops, leaving bewildered villagers peering at suddenly clear skies. In both Unovan harvest myths and Therian sky-bird lore, this mischievous storm spirit embodies the untamable whim of spring tempests. Farmers once tied colorful ribbons to barn rafters, hoping to appease its passing squalls.
 
 ## Family
@@ -49,3 +53,4 @@ Tornadus Incarnate has the Rare Prankster (giving +1 priority to Tailwind, Rain 
 - **Bleakwind Storm** *(Unique)* — Tornadus's signature 100-power Flying-type spread tempest that hits all opposing Pokémon with a 30% chance to lower Speed and never misses in rain.
 - **Hurricane** *(Uncommon)* — A ferocious 110-power Flying-type windstorm with a 30% confusion chance and perfect accuracy in rain.
 - **Tailwind** *(Uncommon)* — Doubles team Speed for four turns—executed with +1 priority by Incarnate Tornadus's Prankster.
+

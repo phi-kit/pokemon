@@ -2,6 +2,10 @@
 
 ![Brionne](../../../Images/gen7/0729.jpg)
 
+## Description
+
+Brionne is a graceful, pale-blue sea lion Pokémon with a slender torso accented by layered, ruffled cyan-and-white frills around its waist and hips resembling a tiered skirt. Long, drooping ear-like appendages shaped like twin pale-blue pigtails are cinched with white bubble-like spheres, framing its expressive dark-blue eyes and small pink nose. Broad white-edged foreflippers and a delicate split tail fin complete its buoyant silhouette.
+
 Brionne masters complex choreography with startling speed, spinning between rhythmic steps to lob explosive water balloons that detonate in dazzling cascades. Outwardly radiant, it maintains a bright, encouraging smile even when overwhelmed by grief, entrusting its tears only to lifelong companions and trainers. Coastal folklore often compares it to a tireless stage idol hiding a tender heart behind sea-spray applause. Islanders whisper that sighting a lone Brionne dancing in moonlit tidepools signals a quiet farewell to a vanished podmate.
 
 ## Family
@@ -43,3 +47,4 @@ Brionne retains Torrent and the Rare line-exclusive Hidden Ability Liquid Voice.
 
 - **Hyper Voice** *(Uncommon)* — A loud sound-based special attack that hits both opponents and bypasses Substitute, turning Water-type when paired with Liquid Voice.
 - **Encore** *(Uncommon)* — A tactical status move that forces the target to repeat its most recently used move for three turns.
+

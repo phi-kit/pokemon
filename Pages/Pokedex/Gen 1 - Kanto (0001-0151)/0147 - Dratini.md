@@ -2,6 +2,10 @@
 
 ![Dratini](../../../Images/gen1/0147.jpg)
 
+## Description
+
+Dratini is a slender, sinuous pale-blue aquatic serpent with a smooth white underbelly and a gentle, rounded snout. Its small head features glossy dark purple eyes, a tiny white oval gem-like spot on its forehead, and two small, feathery white wing-like fins flanking its cheeks. Its long, tapering tail curls smoothly behind its graceful body.
+
 Long dismissed as a mere mirage by skeptical naturalists, Dratini dwells in rushing waterfall basins where it sheds its supple skin repeatedly to accommodate rapid, continuous growth. Because it remains fragile while juvenile, it hides behind misting cascades, feeding cautiously until its strength matures. Veteran anglers who finally snag this elusive dragon in the Safari Zone treat the catch as a lifelong badge of patience, while folklore claims its sightings bless nearby rivers with clear waters.
 
 ## Family
@@ -43,3 +47,4 @@ Dratini's standard Ability is Shed Skin (Uncommon, 30% chance each turn to cure 
 
 - **Extreme Speed** *(Rare)* — An inherited +2 priority, 80-power Normal attack that strikes ahead of almost all other priority moves.
 - **Dragon Dance** *(Rare)* — Boosts both Attack and Speed by one stage each in a single turn.
+

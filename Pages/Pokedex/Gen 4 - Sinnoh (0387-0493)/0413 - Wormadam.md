@@ -2,6 +2,10 @@
 
 ![Wormadam](../../../Images/gen4/0413.jpg)
 
+## Description
+
+Wormadam is a compact, hovering bagworm Pokémon whose black insectoid head, slender black arms, and curled head crest emerge from a heavy, bell-shaped cloak covering its lower body. Its cloak is richly layered—formed from lush green leaves studded with tiny pink buds, textured ochre sand, or voluminous pink fluff—giving it a wide, dress-like silhouette. Bright yellow eyes and a small mouth accent its dark face beneath its rounded, hanging form.
+
 Exclusively female, Wormadam undergoes a metamorphosis that permanently fuses whatever makeshift cloak she wore as a Burmy into living armor. A woodland coat becomes lush foliage, coastal grit hardens into earthen plates, and salvaged urban insulation turns into durable steel plating. Biologists marvel at how a single childhood habitat dictates her adult typing forever, a rare case of environment carved directly into bone and shell. In Sinnoh folklore, spotting all three forms side by side symbolizes nature's unbroken bond with clay, leaf, and city alike.
 
 ## Family
@@ -50,3 +54,4 @@ Wormadam's standard Ability is Anticipation, an Uncommon trait that warns the tr
 - **Quiver Dance** *(Rare)* — Performs a mystical dance that simultaneously raises Special Attack, Special Defense, and Speed by one stage each.
 - **Metal Burst** *(Rare)* — Exclusive to Trash Cloak Wormadam, reflects 1.5 times the damage of the last attack that hit it during the same turn.
 - **Leaf Storm** *(Uncommon)* — Exclusive to Plant Cloak Wormadam, unleashes a 130-power whirlwind of sharp leaves that sharply lowers Special Attack.
+

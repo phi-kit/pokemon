@@ -2,6 +2,10 @@
 
 ![Scolipede](../../../Images/gen5/0545.jpg)
 
+## Description
+
+Scolipede is a massive, towering centipede Pokémon with a segmented, deep magenta-red exoskeleton striped with dark purple bands and bright teal-blue circular markings. Its upright front torso raises a fiercely horned head with sharp yellow eyes and twin curved antennae high above the ground, while four pairs of clawed purple legs support its heavy lower body. Two long, sharp tail horns mirror its head crests at the rear.
+
 Towering over forest undergrowth, Scolipede chases prey at blistering speed before pinning it with venomous neck claws that deliver a swift, lethal sting. Relentlessly territorial, it fights furious turf wars against rivals like Centiskorch and rarely retreats until one contender collapses. Though feared as a relentless predator, Bug-type specialists prize its Speed Boost fury as a 'briar steed,' echoing ancient Unovan tales of messengers riding armored Scolipede through thorny wilds.
 
 ## Family
@@ -45,3 +49,4 @@ Scolipede pairs Poison Point and Swarm with the elite Rare Hidden Ability Speed 
 - **Megahorn** *(Rare)* — A brutal 120-power Bug-type horn charge that hits harder than almost any other Bug move in the game.
 - **Steamroller** *(Rare)* — The signature rolling crush of Scolipede's line, dealing Bug-type damage with a 30% flinch chance.
 - **Baton Pass** *(Uncommon)* — Switches Scolipede out while passing its accumulated Speed Boost and Swords Dance stat stages to an incoming ally.
+

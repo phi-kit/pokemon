@@ -2,6 +2,10 @@
 
 ![Whiscash](../../../Images/gen3/0340.jpg)
 
+## Description
+
+A plump, heavy-bodied catfish with smooth navy-blue skin, a pale gray underside, and a bright yellow W-shaped emblem emblazoned on its broad forehead. Two exceptionally long, undulating yellow whiskers stream outward from its wide, flat-lipped mouth. Stubby blue fins and a broad, rounded tail fin balance its rotund silhouette.
+
 Fiercely territorial over entire lakes and marshes, Whiscash defends its domain by thrashing so violently that seismic shockwaves ripple outward for miles. Remarkably, this massive catfish can also sense impending geological tremors before instruments stir, swallowing unsuspecting foes whole in murky depths. Rooted in Namazu folklore, mountain villages once believed an ancient Whiscash slumbered beneath the earth itself, waking to topple castles whenever mortals grew careless near sacred waters.
 
 ## Family
@@ -45,3 +49,4 @@ Whiscash retains Oblivious and Anticipation (Uncommon) alongside Hidden Ability 
 - **Dragon Dance** *(Uncommon)* — Boosts both Attack and Speed by one stage each, turning bulky Whiscash into a surprise physical sweeper.
 - **Fissure** *(Rare)* — Triggers a massive earthquake that scores an instant one-hit KO upon connecting.
 - **Muddy Water** *(Uncommon)* — Washes over foes with muddy water that may drop their accuracy.
+

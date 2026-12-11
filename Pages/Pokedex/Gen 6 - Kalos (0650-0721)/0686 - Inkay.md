@@ -2,6 +2,10 @@
 
 ![Inkay](../../../Images/gen6/0686.jpg)
 
+## Description
+
+Inkay is a small, floating squid-like Pokémon with a translucent pale-blue mantle, a white bell-shaped lower rim, and a bright pink-and-yellow striped underside. Eight slender, undulating tentacles dangle beneath its body, while two round, glowing yellow spots gleam across its forehead above large, glossy dark eyes. A tiny white beak sits between its eyes, and a ruffled pink crest crowns its rounded head.
+
 Drifting silently through coastal currents and twilight forests, Inkay flashes rhythmic pulses from luminescent spots above its eyes to sap an attacker's fighting spirit. It flips upside down whenever it prepares to evolve or confuses predators with disorienting patterns of light. Deep-water anglers tell uncanny stories of whole schools of Inkay rising beneath fishing boats at midnight, flickering in unison like sunken stars to lure crews off their compass bearings.
 
 ## Family
@@ -45,3 +49,4 @@ Inkay has Suction Cups and the Rare Contrary as standard abilities, with Contrar
 - **Topsy-Turvy** *(Rare)* — Originally the signature move of the Inkay line in Generation 6, inverting every single stat stage change on the target so setup sweepers are crippled instantly.
 - **Superpower** *(Uncommon)* — Strikes with 120-base-power Fighting-type force; when used with Contrary, its usual Attack and Defense drops reverse into +1 boosts to both stats.
 - **Foul Play** *(Uncommon)* — Turns the opponent's strength against it by calculating Dark-type damage using the target's own Attack stat.
+

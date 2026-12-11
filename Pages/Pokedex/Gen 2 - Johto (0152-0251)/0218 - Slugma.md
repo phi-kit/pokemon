@@ -2,6 +2,10 @@
 
 ![Slugma](../../../Images/gen2/0218.jpg)
 
+## Description
+
+Slugma is a small, legless, amorphous gastropod composed entirely of bright-red molten lava, with a dripping, undulating body that pools at its base. Two tall, flickering flame-like crests rise from the top of its head above huge, bright-yellow oval eyes with tiny black pupils. Bubbles and ripples constantly shift across its glowing, viscous orange-red surface.
+
 Circulating molten magma in place of blood, Slugma never truly rests; if it slows down too long in cool mountain air, its fiery hide begins stiffening into brittle stone. To stay fluid, it oozes tirelessly around volcanic vents and geothermal cracks, leaving faint glowing trails across dark basalt. Old caldera miners treat sudden gatherings of Slugma as living warnings of rising heat below, claiming the earth itself breathes through their simmering bodies.
 
 ## Family
@@ -43,3 +47,4 @@ Slugma has the Uncommon Ability Magma Armor, preventing freeze and halving Egg h
 
 - **Lava Plume** *(Uncommon)* — Sends a wave of boiling magma across all adjacent Pokémon with a 30% chance to inflict burns.
 - **Shell Smash** *(Rare)* — Shatters its defenses by one stage to sharply boost Attack, Special Attack, and Speed by two stages each.
+

@@ -2,6 +2,10 @@
 
 ![Pawmot](../../../Images/gen9/0923.jpg)
 
+## Description
+
+Pawmot is a stout, bipedal rodent Pokémon covered in thick, tousled orange fur with a large, jagged cowlick curling from the top of its head. Its round face displays wide black eyes, a tiny dark nose, and glowing yellow cheek sacs flanked by broad, dark-lined ears. It has bulky, cream-padded forepaws, strong hind feet, and a stubby, spiky cream tail.
+
 Evolving only after walking a thousand devoted steps beside its Trainer, Pawmot stores enough electricity inside its plush fur to match an electric car's battery. Though normally unhurried, it moves at lightning speed in battle, risking all its Electric-type energy in Double Shock or reviving fainted allies with Revival Blessing. Veteran paramedics honor it as a miraculous field medic, while trainers joke that its thousand-step bond counts as Paldea's gentlest endurance trial.
 
 ## Family
@@ -44,3 +48,4 @@ Pawmot has Volt Absorb (Uncommon) and Natural Cure as standard Abilities, plus I
 - **Double Shock** *(Unique)* — Pawmot's signature 120-power Electric-type attack discharges all stored electricity, causing Pawmot to lose its Electric typing until it switches out.
 - **Revival Blessing** *(Rare)* — An extraordinary support move shared only with Rabsca that revives one fainted party Pokémon with half of its maximum HP.
 - **Mach Punch** *(Uncommon)* — Throws a blindingly fast Fighting-type punch with +1 priority, boosted further by Iron Fist.
+

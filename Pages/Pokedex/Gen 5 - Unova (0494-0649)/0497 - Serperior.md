@@ -2,6 +2,10 @@
 
 ![Serperior](../../../Images/gen5/0497.jpg)
 
+## Description
+
+Serperior is a long, limbless serpentine Pokémon with a cream-colored underside, rich dark-green back, and ornate yellow scrollwork curling down its flanks. A high, flared leafy collar rises behind its narrow head, which features piercing red eyes and a regal, pointed snout. The tip of its sinuous tail branches into three overlapping pointed leaves.
+
 Towering with aristocratic poise, Serperior subdues lesser challengers with a single freezing glare and only unleashes its full coiled power against foes worthy of respect. By raising its crested head toward the sun, it channels intense solar energy through its slender body to overwhelm defenses. Modeled after gilded royalty, Serperior is celebrated by strategists for its Contrary temperament—a proud sovereign that somehow grows ever stronger the harder rivals try to diminish it.
 
 ## Family
@@ -44,3 +48,4 @@ Serperior has the standard ability Overgrow and the Rare Hidden Ability Contrary
 - **Leaf Storm** *(Rare)* — Serperior's signature tactical nuke that deals heavy Grass-type special damage while raising its Special Attack by two stages whenever Contrary is active.
 - **Glare** *(Rare)* — Intimidates the target with a piercing royal stare to inflict paralysis, uniquely capable of paralyzing Ground-type Pokémon.
 - **Frenzy Plant** *(Rare)* — An ultimate 150-power Grass-type special move reserved for fully evolved Grass starters that requires a recharge turn after striking.
+

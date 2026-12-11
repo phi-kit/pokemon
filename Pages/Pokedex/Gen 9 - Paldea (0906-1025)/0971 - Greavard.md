@@ -2,6 +2,10 @@
 
 ![Greavard](../../../Images/gen9/0971.jpg)
 
+## Description
+
+Greavard is a small, quadrupedal ghost-dog Pokémon covered in thick, shaggy off-white fur that completely hides its eyes beneath heavy, drooping bangs. A pale purple wax candle tipped with a small, flickering cyan-purple flame protrudes directly from the crown of its head. Its dark gray lower jaw juts out slightly with a playful expression, supported by four stubby, fur-covered legs and a short fluffy tail.
+
 Buried up to the flickering ghostly candle atop its skull, Greavard waits patiently in graveyards and moonlit fields for someone to notice its lonely whimper. The moment a traveler shows it a flicker of kindness, this overly affectionate pup leaps up for belly rubs while unwittingly draining their life force. Caretakers say you should never pet one for too long without snacks on hand, yet ghost-type trainers still call it the sweetest hazard in Paldea.
 
 ## Family
@@ -44,3 +48,4 @@ Greavard has Pickup as its standard Ability. Its Hidden Ability, Fluffy (Rare), 
 
 - **Phantom Force** *(Uncommon)* — Vanishes on turn one and strikes on turn two with a Ghost-type attack that breaks through Protect and Detect.
 - **Play Rough** *(Uncommon)* — Tackles the foe in rough play for 90-power physical Fairy-type coverage.
+

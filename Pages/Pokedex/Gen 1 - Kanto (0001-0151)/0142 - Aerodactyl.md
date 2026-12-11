@@ -2,6 +2,10 @@
 
 ![Aerodactyl](../../../Images/gen1/0142.jpg)
 
+## Description
+
+Aerodactyl is a large, fierce prehistoric pterosaur with sleek slate-gray skin, a sharp jagged jaw packed with white fangs, and intense yellow eyes beneath two pointed swept-back head horns. Two enormous, angular bat-like wings with vibrant purple membranes and sharp wing-claws stretch wide from its muscular shoulders. Slender three-taloned feet and a long, thin gray tail ending in a sharp arrow-shaped barb complete its predatory silhouette.
+
 Reconstructed from genetic fragments trapped inside golden amber, Aerodactyl terrorized prehistoric skies with jagged, saw-like fangs built to tear straight through armored prey. Despite its unmatched ferocity aloft, it moved clumsily on solid ground, forcing it to nest atop jagged canyon spires. Modern scholars note that Mega Evolution awakens jagged stony spikes along its limbs, suggesting the fossil revivals humans know are merely smoothed-over shadows of its true primordial terror.
 
 ## Family
@@ -49,3 +53,4 @@ Aerodactyl has Rock Head (Rare, negating recoil) and Pressure (Rare, forcing foe
 - **Dual Wingbeat** *(Uncommon)* — Strikes twice for 40 base Flying damage per hit, receiving a 30% contact boost from Mega Aerodactyl's Tough Claws.
 - **Sky Drop** *(Rare)* — Carries the target into the sky on turn one—immobilizing it—before slamming it down for 60 base Flying damage on turn two.
 - **Stone Edge** *(Uncommon)* — Unleashes a high-crit 100-power physical Rock strike.
+

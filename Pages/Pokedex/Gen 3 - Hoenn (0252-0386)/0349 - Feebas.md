@@ -2,6 +2,10 @@
 
 ![Feebas](../../../Images/gen3/0349.jpg)
 
+## Description
+
+A scrawny, tattered beige fish with rough, mottled brown spots, hollow-looking wide eyes, and a drooping, expressionless mouth. Ragged, frayed sky-blue fins—including a torn dorsal fin and an uneven forked tail—jut awkwardly from its bony, compressed body. Its unkempt scales and dull coloration give it a distinctly weathered appearance.
+
 With ragged fins and mottled scales, Feebas is routinely dismissed as shabby, yet its ironclad vitality lets it thrive in weed-choked, stagnant waters on almost any scraps. Though Swift Swim lets it dart away from nets, it tends to gather inexplicably in tiny, shifting pockets of fast-flowing rivers. Anglers along Route 119 trade fevered rumors about those elusive 'six lucky tiles,' insisting only patient souls worthy of true transformation ever reel one in.
 
 ## Family
@@ -43,3 +47,4 @@ Feebas can have Swift Swim (Uncommon), doubling its Speed in rain, or Oblivious.
 
 - **Flail** *(Uncommon)* — Thrashes wildly for Normal-type damage that scales up to 200 base power as Feebas's HP drops critically low.
 - **Splash** *(Uncommon)* — Flops around with no effect, mirroring Magikarp's humble beginnings before its majestic evolution.
+

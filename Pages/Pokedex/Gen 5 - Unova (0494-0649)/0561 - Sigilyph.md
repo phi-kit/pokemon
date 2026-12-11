@@ -2,6 +2,10 @@
 
 ![Sigilyph](../../../Images/gen5/0561.jpg)
 
+## Description
+
+Sigilyph is a surreal, floating avian-totem Pokémon with a round, black-and-teal core decorated with a single large white eye-like emblem in the center of its torso. A slender, yellow-and-black stalk rises from its body bearing two additional eyes and a triple-pronged crown, flanked by wide, angular wings patterned in teal, black, and yellow geometric stripes. A triple-forked tail and dangling, glyph-like appendages complete its striking, symmetrical silhouette.
+
 Repeating the exact aerial patrol routes etched into its psychic memory millennia ago, Sigilyph drifts silently above desert ruins as an unblinking sentinel of an ancient metropolis. Its single central eye scans the dunes below, unleashing telekinetic blasts against anyone who trespasses near buried walls. Enthusiasts of Unovan myth believe Sigilyph are living glyphs left by twin ancient kings—immortal guardians still waiting for citizens who vanished into sand centuries ago.
 
 ## Family
@@ -46,3 +50,4 @@ Sigilyph has two exceptionally Rare standard abilities: Wonder Skin (halving the
 - **Stored Power** *(Uncommon)* — Sigilyph's iconic win condition alongside Cosmic Power, turning accumulated defense boosts into overwhelming Psychic damage.
 - **Psycho Shift** *(Rare)* — Transfers Sigilyph's own status condition—such as a Flame Orb burn safely ignored by Magic Guard—onto the opponent.
 - **Cosmic Power** *(Rare)* — Absorbs mystical power from space to raise both Defense and Special Defense by one stage each.
+

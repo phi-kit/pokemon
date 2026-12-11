@@ -2,6 +2,10 @@
 
 ![Empoleon](../../../Images/gen4/0395.jpg)
 
+## Description
+
+Empoleon is a tall, regal penguin-like Pokémon with a sleek navy-blue and black tuxedo-patterned body, a white lower belly, and a large golden three-pronged trident crest extending upward from its yellow beak. Its broad, wing-like flippers are edged with sharp metallic light-blue blades, and a tall white-rimmed collar rises behind its head. Sturdy golden-yellow webbed feet with three clawed toes anchor its imposing, broad-shouldered frame.
+
 Crowned with a golden trident crest whose span marks the undisputed leader of a colony, Empoleon slices effortlessly through drifting pack ice at speeds rivaling a jet boat. Its razor-edged steel wings avoid pointless quarrels, yet any intruder that wounds its royal pride faces swift, merciless retaliation. Named in legend after conquering emperors and sea kings alike, coastal chronicles describe resolute Empoleon parting frozen channels ahead of stranded fishing fleets during Sinnoh's harshest winters.
 
 ## Family
@@ -46,3 +50,4 @@ Empoleon retains Torrent as its standard Ability, an Uncommon Water-starter trai
 - **Hydro Cannon** *(Rare)* — An ultimate Water-type starter blast with 150 base power that forces the user to recharge on the following turn.
 - **Drill Peck** *(Uncommon)* — A corkscrewing beak strike that delivers reliable 80-power Flying-type damage with no drawbacks.
 - **Wave Crash** *(Rare)* — Shrouds the user in water to ram the target for 120 physical Water-type damage while taking one-third recoil.
+

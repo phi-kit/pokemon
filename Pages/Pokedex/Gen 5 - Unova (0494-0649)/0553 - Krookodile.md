@@ -2,6 +2,10 @@
 
 ![Krookodile](../../../Images/gen5/0553.jpg)
 
+## Description
+
+Krookodile is a large, heavily built bipedal crocodile Pokémon with deep crimson-red scales, a white underbelly, and jagged black bands across its back, shoulders, and thick tail. Its elongated, heavily toothed jaws taper to a ridged snout, framed by angular black eye markings resembling dark sunglasses around its sharp eyes. A row of blunt black dorsal spines runs down its back, complemented by powerful, three-clawed arms and legs.
+
 Nicknamed the Bully of the Sands, Krookodile commands desert basins with telescope-keen eyes capable of magnifying distant targets across shimmering heat hazes. Once its Vice Grip jaws clamp shut with enough force to crumple steel vehicles, it twists violently until nothing remains standing. Desert folklore whispers that its crimson scales were dyed by iron-rich canyon dust in ancient times, and trainers say a single glare from this apex predator can cow rival packs before a blow is struck.
 
 ## Family
@@ -45,3 +49,4 @@ Krookodile pairs the staple Intimidate with the Uncommon Moxie and the Rare Hidd
 - **Power Trip** *(Rare)* — Escalates from 20 base power into a game-ending Dark-type blow as Moxie or Anger Point stacks Attack boosts.
 - **Foul Play** *(Uncommon)* — Punishes physically boosted opponents by calculating Dark-type damage from the target's Attack stat.
 - **Outrage** *(Uncommon)* — A rampaging 120-power Dragon-type physical assault lasting two to three turns before confusing the user.
+

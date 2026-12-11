@@ -2,6 +2,10 @@
 
 ![Pidgeotto](../../../Images/gen1/0017.jpg)
 
+## Description
+
+Pidgeotto is a sleek, mid-sized raptor with rich brown upper plumage, a cream-colored chest and underside, and broader, more pointed wings than Pidgey. A long, flowing crest of vibrant crimson-pink feathers sweeps back from its forehead, accompanied by sharp black eye-markings and a hooked pinkish beak. Its fanned tail alternates bold red and yellow feathers, and its sturdy feet end in curved dark talons.
+
 Fiercely territorial, Pidgeotto patrols expansive woodland domains spanning more than sixty miles, circling high on thermal updrafts while razor-sharp eyesight spots the faintest rustle of an Exeggcute or Magikarp below. Once locked onto prey, it folds its wings and plunges at breathtaking speed, snatching victims in steel-like talons before carrying them to cliffside nests. Rangers view its shrill midday cry as nature's perimeter alarm, and legends whisper that wild Pidgeotto sometimes escort lost children out of Viridian Forest from just above the treetops.
 
 ## Family
@@ -44,3 +48,4 @@ Pidgeotto shares Keen Eye and the Uncommon Tangled Feet, which boosts evasion du
 
 - **Feather Dance** *(Uncommon)* — Envelops the foe in soft feathers, cutting its Attack by two stages.
 - **Hurricane** *(Uncommon)* — Wraps the target in a fierce 110-power Flying windstorm with a 30% confusion chance and perfect accuracy in rain.
+

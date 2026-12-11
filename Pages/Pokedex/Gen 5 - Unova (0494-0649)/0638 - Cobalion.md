@@ -2,6 +2,10 @@
 
 ![Cobalion](../../../Images/gen5/0638.jpg)
 
+## Description
+
+Cobalion is a tall, slender stag-like Pokémon with a sleek sky-blue body, dark navy-blue legs, and yellow-gold band markings across its joints and torso. A thick, fluffy white neck tuft hangs from its chest like a cravat, while two jagged, lightning-bolt-shaped blue horns curve back from its proud, pointed head. Slender, pointed hooves and a high, arched stance give it an aristocratic, steel-edged frame.
+
 Forged in solitude with a heart and body of cold steel, Cobalion leads the Swords of Justice with a single glare that cows unruly beasts. Legends recount how it rallied its companions to rescue trapped wild Pokémon from a devastating forest fire ignited by human warfare. Its forehead horn projects a luminous blade of aura, yet it prefers stern intimidation over needless bloodshed. Forest elders still whisper that Cobalion watches remote trails whenever human ambition threatens untamed sanctuaries.
 
 ## Family
@@ -45,3 +49,4 @@ Cobalion possesses the Rare signature ability of the Swords of Justice, Justifie
 
 - **Sacred Sword** *(Rare)* — The signature Fighting-type blade strike of the Swords of Justice, dealing 90 physical damage while ignoring all Defense and evasion boosts on the target.
 - **Body Press** *(Uncommon)* — Harnesses Cobalion's high 129 base Defense stat to deal heavy Fighting-type physical damage.
+

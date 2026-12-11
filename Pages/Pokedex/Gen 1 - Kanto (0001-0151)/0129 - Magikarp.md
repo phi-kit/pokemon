@@ -2,6 +2,10 @@
 
 ![Magikarp](../../../Images/gen1/0129.jpg)
 
+## Description
+
+Magikarp is a plump, bright reddish-orange fish with large, wide, blank staring eyes, a gaping pink mouth, and two long, drooping yellow-and-pink barbels trailing from its cheeks. A stiff, jagged three-pointed golden crown-like dorsal fin rises from its back, paired with a spiky ventral fin underneath. Its pale white pectoral fins and large, flat white tail fin complete its ungainly, flopping silhouette.
+
 Widely mocked as the weakest creature in any watershed, Magikarp survives purely through staggering reproductive resilience, flopping helplessly across riverbanks and puddles alike. Despite lacking offensive power today, ancient fossils suggest its primeval ancestors were formidable predators whose armored scales gradually atrophied over millennia of complacency. Coastal folklore claims a Magikarp that miraculously leaps over a towering mountain waterfall earns the blessing of dragon spirits, transforming in a blinding surge of pent-up fury.
 
 ## Family
@@ -43,3 +47,4 @@ Magikarp's standard Ability is Swift Swim (Uncommon, doubling Speed in rain). It
 
 - **Splash** *(Rare)* — Magikarp's world-famous signature flop that famously has no effect in normal battle, though Z-Splash sharply raises Attack by three stages.
 - **Flail** *(Uncommon)* — A desperate Normal attack that scales up to a staggering 200 base power when Magikarp is reduced to 1 HP.
+

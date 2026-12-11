@@ -2,6 +2,10 @@
 
 ![Solosis](../../../Images/gen5/0577.jpg)
 
+## Description
+
+Solosis is a tiny, floating cell-like Pokémon consisting of a round, pale-green nucleus encased inside a translucent, gelatinous green sphere. Its inner core features tiny dark oval eyes, a small diamond-shaped red mouth, and a curled yellow-green ribbon-like curl on its forehead. A subtle seam-like division runs down its smooth, glossy outer membrane.
+
 Suspended within a resilient, nutrient-rich membrane, Solosis drifts effortlessly through forests and arid wastes alike without ever fearing extreme temperatures. It communicates solely through delicate telepathic pulses, though any predator foolish enough to bite its translucent casing triggers a concussive burst of psychic energy. Popular ecological theories suggest this cellular Pokémon arrived on ancient meteorites as living cosmic spores. When gathered in quiet ponds at dusk, colonies synchronize their glows like floating starlight.
 
 ## Family
@@ -43,3 +47,4 @@ Solosis features the Uncommon Overcoat (blocking weather damage and powder moves
 
 - **Psyshock** *(Uncommon)* — Deals special Psychic-type damage that targets the opponent's Defense stat rather than Special Defense.
 - **Wonder Room** *(Rare)* — Warps battle space for five turns so that every Pokémon's Defense and Special Defense stats are swapped.
+

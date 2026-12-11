@@ -2,6 +2,10 @@
 
 ![Steelix](../../../Images/gen2/0208.jpg)
 
+## Description
+
+Steelix is a colossal, serpentine giant composed of massive, interlocking dull-gray metallic boulders that taper toward a spiked, flat-bladed tail. Several of its mid-body segments sprout pairs of large, jagged rectangular metal ridges jutting outward at sharp angles. Its huge, armored head features an oversized, blocky lower jaw, flat square teeth, and fierce, glowing red eyes.
+
 Forged beneath crushing subterranean heat and pressure, Steelix tunnels deeper toward the planet's mantle than any Onix could endure. By devouring iron-rich boulders, it coats its serpentine plates in an alloy harder than diamond, capable of chewing straight through solid granite. Veteran spelunkers tell haunting tales of lost miners following a dazzling silver glint into uncharted depths, only to realize the shimmering cavern wall is actually a Steelix's polished flank reflecting their lantern light.
 
 ## Family
@@ -50,3 +54,4 @@ Steelix has the Uncommon Ability Rock Head, negating recoil from Double-Edge, an
 - **Gyro Ball** *(Uncommon)* — Exploits Steelix's rock-bottom Speed to smash faster foes for up to 150 base power Steel-type damage.
 - **Body Press** *(Uncommon)* — Weaponizes Steelix's colossal 200 base Defense stat in place of Attack to deal crushing Fighting-type damage.
 - **Autotomize** *(Rare)* — Sheds heavy metallic scales to sharply raise Speed by two stages while slashing its weight by 100 kg.
+

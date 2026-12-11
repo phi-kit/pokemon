@@ -2,6 +2,10 @@
 
 ![Vanillite](../../../Images/gen5/0582.jpg)
 
+## Description
+
+Vanillite is a tiny, floating icicle Pokémon whose lower half resembles a faceted, pale-blue ice cone topped with a swirling scoop of fluffy white snow. Its cheerful face sits directly on the snowy top, featuring bright blue oval eyes, small icy-blue cheek patches, and a smiling mouth. Two small, crystalline ice shards jut outward from the sides of its snowy head.
+
 Born when jagged icicles absorb the first rays of morning sunlight, Vanillite cloaks its true crystalline head beneath a fluffy cap of freshly fallen snow. Exhaling breath colder than minus fifty degrees, it conjures localized flurries to conceal itself inside deep winter drifts. Northern folklore warns careless travelers and hungry predators alike that its deceptively appetizing silhouette hides solid, frostbite-inducing ice. Bakeries in cold mountain towns still shape winter pastries in its cheerful likeness for good luck.
 
 ## Family
@@ -43,3 +47,4 @@ Vanillite has Ice Body (healing in hail/snow) and the Rare ability Snow Cloak (r
 
 - **Freeze-Dry** *(Rare)* — A special Ice-type attack that rapidly cools the target and is uniquely super-effective against Water-type Pokémon.
 - **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that causes an instant one-hit knockout if it connects.
+

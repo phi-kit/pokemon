@@ -2,6 +2,10 @@
 
 ![Zorua](../../../Images/gen5/0570.jpg)
 
+## Description
+
+Zorua is a small, quadrupedal fox Pokémon with sleek charcoal-gray fur, a dark black ruff encircling its neck, and bright crimson tips on its ears, paws, and bushy head tuft. Its sharp face displays bright teal-blue eyes lined with red eye markings and small rounded red brows. A short, fluffy gray tail and delicate, nimble paws finish its compact vulpine build.
+
 Timid by nature despite its mischievous streak, Zorua cloaks itself in seamless illusions of other Pokémon—or even silent human children—to evade predators and slip away from trouble. When startled, its concentration flickers, briefly revealing glowing teal eyes or a crimson tuft peeking beneath the disguise. Hikers wandering misty Lostlorn Forest share uncanny tales of quiet youngsters pointing them down winding trails, only to vanish in a swirl of dark mist and giggles.
 
 ## Family
@@ -48,3 +52,4 @@ Zorua possesses the Rare signature ability Illusion (exclusive to the Zorua and 
 
 - **Night Daze** *(Rare)* — The signature Dark-type special attack of Zorua's line, unleashing a pitch-black shock wave with a 40% chance to lower the target's accuracy.
 - **Foul Play** *(Uncommon)* — Exploits the opponent's own Attack stat for Dark-type physical damage, catching fooled foes off guard.
+

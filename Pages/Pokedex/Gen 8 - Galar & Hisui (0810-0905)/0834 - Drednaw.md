@@ -2,6 +2,10 @@
 
 ![Drednaw](../../../Images/gen8/0834.jpg)
 
+## Description
+
+Drednaw is a bulky, armored snapping-turtle Pokémon with a rugged, jagged dark-gray shell edged in pale beige plating and ringed by a spiny collar around its thick neck. Its fierce pale-blue head features a sharp, curved reddish-orange horn on its snout, glowing red-yellow eyes, and massive jagged stone-like jaws capable of clamping shut tightly. Thick, clawed blue-gray legs and a short, spiked tail anchor its heavy, low-slung build.
+
 With jagged, iron-shearing jaws and a thick rocky carapace, Drednaw lunges from murky shallows to crush river boulders in a single snap. Its ill-tempered nature makes it notoriously difficult to tame, often driving inexperienced Trainers to release it back into coastal marshes. Riverfolk whisper that ancient stone bridges across Galar weren't dismantled by storms, but bitten cleanly in half by territorial Drednaw claiming the waterways.
 
 ## Family
@@ -50,3 +54,4 @@ Drednaw possesses Strong Jaw (Uncommon) for a 50% boost to biting attacks and Sh
 - **Jaw Lock** *(Rare)* — Originally Drednaw's signature move, this Dark-type bite deals 80 base power (boosted by Strong Jaw) and prevents both Pokémon from switching out.
 - **Head Smash** *(Rare)* — A colossal 150-power Rock-type physical collision that inflicts half of the damage dealt as recoil.
 - **Shell Smash** *(Rare)* — Drops Defense and Special Defense by one stage to sharply raise Attack, Special Attack, and Speed by two stages.
+

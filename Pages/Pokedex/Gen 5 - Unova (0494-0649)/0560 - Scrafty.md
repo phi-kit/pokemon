@@ -2,6 +2,10 @@
 
 ![Scrafty](../../../Images/gen5/0560.jpg)
 
+## Description
+
+Scrafty is a lean, upright lizard Pokémon with orange-yellow skin, a tall, jagged crimson mohawk crest sweeping back from its head, and dark-rimmed, scowling eyes. A baggy, hooded fold of loose crimson skin drapes over its shoulders and upper back, while a matching saggy fold of pale yellow skin hangs loosely around its hips and thighs. Long, three-clawed hands and a thick tail tipped in red complete its slouchy silhouette.
+
 Swaggering through craggy alleys in territorial gangs, Scrafty hoists its tough shed skin like cuffed armor that cushions incoming blows while fueling devastating High Jump Kicks. Whoever boasts the tallest crimson head-crest rules the pack, spitting corrosive fluid to warn off encroaching rivals. Though city legends paint them as reckless hoodlums, seasoned researchers note their fierce loyalty, as pack leaders secretly stand watch all night over sleeping Scraggy tucked behind weathered brick walls.
 
 ## Family
@@ -47,3 +51,4 @@ Scrafty combines Shed Skin, the Uncommon Moxie, and the premier Hidden Ability I
 - **High Jump Kick** *(Uncommon)* — A soaring 130-power Fighting-type strike that hits tremendously hard at the risk of severe crash damage on a miss.
 - **Drain Punch** *(Uncommon)* — Restores half of the Fighting-type damage dealt, extending Scrafty's impressive longevity.
 - **Dragon Dance** *(Uncommon)* — Raises Scrafty's Attack and Speed by one stage each, turning it into a dangerous late-game sweeper.
+

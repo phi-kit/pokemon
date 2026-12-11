@@ -2,6 +2,10 @@
 
 ![Araquanid](../../../Images/gen7/0752.jpg)
 
+## Description
+
+Araquanid is a tall, spindly arachnid Pokémon with a large, translucent sky-blue water dome enveloping its dark-green head, which holds glowing cyan eyes and small yellow mouthparts. A bulbous, dark-teal abdomen striped with bright yellow bands rises at its rear, suspended high above the ground on six long, slender, jointed green legs banded in black and yellow. Two shorter front legs with pale-blue bubble-like cuffs extend near its face.
+
 Despite its intimidating size and razor-sharp legs, Araquanid often gently scoops up struggling Dewpider or small Pokémon inside its massive head bubble—an ambiguous gesture that can either shelter weak allies or drown unsuspecting prey. Protected by its Water Bubble ability, which halves fire damage and empowers aquatic strikes, it patrols misty marshes with eerie grace. Coastal storytellers whisper that lost travelers occasionally wake inside an Araquanid's dome, spared from floodwaters by a silent guardian whose true motives remain unreadable.
 
 ## Family
@@ -43,3 +47,4 @@ Araquanid has the Rare Ability Water Bubble (shared only with Dewpider) and the 
 
 - **Liquidation** *(Uncommon)* — A Water-type physical strike that becomes extraordinarily powerful under Water Bubble and carries a 20% chance to drop the target's Defense.
 - **Lunge** *(Uncommon)* — A Bug-type physical attack that crashes into the target and reliably lowers its Attack stat by one stage.
+

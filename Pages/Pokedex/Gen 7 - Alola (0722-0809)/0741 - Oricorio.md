@@ -2,6 +2,10 @@
 
 ![Oricorio](../../../Images/gen7/0741.jpg)
 
+## Description
+
+Oricorio is a slender, expressive songbird Pokémon whose Baile Style form is adorned in vibrant crimson-red plumage with black markings across its wingtips, tail, and ruffled neck feathers. A layered, ruffled skirt of bright red and black feathers flares around its lower body, while sweeping black-and-red fan-like wings frame its narrow white beak and dark, poised eyes. Delicate black legs and a swept-back crimson crest complete its graceful dancer silhouette.
+
 Depending on which Alolan meadow's nectar it sips, Oricorio transforms across four distinct styles—fiery Baile, electric Pom-Pom, psychic Pa'u, or spectral Sensu—mirroring the islands' iconic adaptive radiation. Its Dancer ability compels it to echo any opponent's rhythmic footwork mid-battle, turning combat into an intense duet of wingbeats and elemental energy. Local folklore treats Oricorio as living emblems of each island's soul, comparing their divergent dances to Darwinian finches shaped not only by blossoms, but by ancestral island songs.
 
 ## Family
@@ -50,3 +54,4 @@ Oricorio possesses the Unique Ability Dancer, exclusive to its species. Whenever
 
 - **Revelation Dance** *(Unique)* — Oricorio's signature special attack whose type automatically matches Oricorio's primary type (Electric, Fire, Psychic, or Ghost depending on its style).
 - **Feather Dance** *(Uncommon)* — A Flying-type dance move that envelops the target in down to sharply lower its Attack by two stages.
+

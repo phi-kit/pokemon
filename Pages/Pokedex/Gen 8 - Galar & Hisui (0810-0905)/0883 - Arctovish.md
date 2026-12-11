@@ -2,6 +2,10 @@
 
 ![Arctovish](../../../Images/gen8/0883.jpg)
 
+## Description
+
+Arctovish is an unusual, marine chimera Pokémon merging a sleek, frost-covered pale-blue aquatic torso and broad flippers with an upside-down, armored red-and-blue prehistoric fish head. Its icy blue body features a broad, flattened tail fin and rugged frost plating along its belly, while its upside-down head places its fierce jagged jaws above its small yellow eyes and spiky blue cheek fins. The inverted head gives its swimming silhouette an unmistakable, surreal profile.
+
 Arctovish freezes its surroundings with chilling breath before snapping at prey, though the awkward placement of its mouth atop its head makes eating a clumsy ordeal. Its icy armor insulates it against attacks, yet its heavy, flipper-bound body can barely propel itself through frigid seas without losing balance. Marine biologists frequently cite its absurd anatomy as cautionary evidence against irresponsible fossil splicing, wondering what graceful oceanic hunter those frozen halves belonged to before excavation.
 
 ## Family
@@ -45,3 +49,4 @@ Arctovish features Water Absorb (Uncommon) and Ice Body (Uncommon) as its standa
 - **Fishious Rend** *(Rare)* — Shared only with Dracovish, this 85-power Water-type biting attack doubles to 170 base power when Arctovish moves before the target.
 - **Freeze-Dry** *(Rare)* — A 70-power Ice-type special move that hits opposing Water-types for super-effective damage.
 - **Aurora Veil** *(Rare)* — Sets a five-turn barrier in snow or hail that halves both physical and special damage taken by the team.
+

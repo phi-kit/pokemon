@@ -2,6 +2,10 @@
 
 ![Corsola](../../../Images/gen2/0222.jpg)
 
+## Description
+
+Corsola is a small, round, pastel-pink coral creature with a smooth white underbelly and four tiny stubby legs. Four branched, blunt-tipped pink coral horns sprout upward from its back and crown, giving it a jagged, reef-like silhouette. Bright black eyes, rosy cheeks, and a small cheerful smile sit on its rounded face.
+
 Thriving only in crystal-clear tropical currents, Corsola draws nourishment through the glowing coral branches crowning its head, regenerating broken tips within days. Harbor towns prize its shed coral as protective charms, though this peaceful Pokémon faces relentless predation from Mareanie and sudden ocean pollution. Seafarers view flourishing Corsola clusters as the ocean's truest pulse—and in whispered maritime lore, fading pink reefs serve as a solemn warning that the seas are falling ill.
 
 ## Family
@@ -50,3 +54,4 @@ Corsola features Hustle and the Uncommon Ability Natural Cure, which heals statu
 - **Mirror Coat** *(Rare)* — Reflects special attacks back at the foe for double the damage taken.
 - **Power Gem** *(Uncommon)* — Fires a shimmering Rock-type beam from its sparkling coral branches.
 - **Recover** *(Uncommon)* — Regenerates its coral structure to restore half of its maximum HP.
+

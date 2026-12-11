@@ -2,6 +2,10 @@
 
 ![Bouffalant](../../../Images/gen5/0626.jpg)
 
+## Description
+
+Bouffalant is a massive, heavy-built bison Pokémon with shaggy dark-brown fur across its shoulders and an enormous, spherical afro-like mane of dense brown wool enveloping its head. Two thick, curved gray horns encircled by bright golden rings burst outward from the sides of its fluffy mane, framing its dark eyes and broad snout. Sturdy, dark-hoofed legs and a short tufted tail anchor its solid bovine frame.
+
 Thundering across Unova’s golden plains, Bouffalant channels devastating headbutts capable of derailing a moving train without bruising its own skull. Its dense, curly wool absorbs shock so completely that its horns barely feel the impact of shattering boulders. Frontier ranchers tell stories of herds parting like storm clouds only for trainers brave enough to match their stubborn pride. Many Pokédex scholars suspect Bouffalant and Tauros diverged from a common ancestral bovid adapted to wildly different grasslands.
 
 ## Family
@@ -42,3 +46,4 @@ Bouffalant has the Uncommon Reckless (raising the power of recoil moves by 20%) 
 
 - **Head Charge** *(Unique)* — Bouffalant's signature 120-power Normal-type wild charge that deals one-quarter recoil damage and receives a 20% boost from Reckless.
 - **Megahorn** *(Rare)* — Gores the opponent with its heavy horns for 120-power physical Bug-type coverage.
+

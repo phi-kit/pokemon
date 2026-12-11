@@ -2,6 +2,10 @@
 
 ![Spectrier](../../../Images/gen8/0897.jpg)
 
+## Description
+
+Spectrier is a sleek, slender phantom-stallion Pokémon with a glossy charcoal-black coat accented by deep indigo-purple wisps along its flowing mane, fetlocks, and sweeping tail. Its elongated, dark head features luminous, pale-blue spectral eyes and glowing violet-white markings along its muzzle and brow. Long, graceful legs and a floating, ethereal aura give it a ghostly, nocturnal silhouette.
+
 As silent as a winter shadow, Spectrier gallops through moonlit valleys by absorbing the life force of sleeping creatures instead of relying on sight. Its spectral kicks allegedly strip souls from wandering bodies, leaving frost-bitten travelers waking in cold sweats without remembering their dreams. Crown Tundra ghost stories whisper that Spectrier was once Calyrex's loyal warhorse felled in ancient battle, lingering as an ethereal stallion drawn only to solitary graves and spectral carrots.
 
 ## Family
@@ -49,3 +53,4 @@ Spectrier possesses only one Ability, Grim Neigh (Unique). Each time Spectrier k
 - **Hex** *(Uncommon)* — A 65-power Ghost-type special attack whose power doubles to 130 against statused targets, pairing cleanly with Will-O-Wisp.
 - **Will-O-Wisp** *(Uncommon)* — Inflicts a burn on the target, halving its physical Attack and setting up double-power Hex.
 - **Nasty Plot** *(Uncommon)* — Sharply boosts Spectrier's Special Attack by two stages in one turn.
+

@@ -2,6 +2,10 @@
 
 ![Togepi](../../../Images/gen2/0175.jpg)
 
+## Description
+
+Togepi is a tiny, pale-yellow creature whose oval torso is encased inside a smooth white eggshell speckled with red and blue triangular rings. Its small head peeks from the jagged top rim of the shell, crowned with five blunt, spike-like tufts. Tiny stubby arms, oval feet with brown soles, and wide black eyes complete its compact silhouette.
+
 Encased in a patterned eggshell said to brim with pure joy, Togepi totters upright on stubby legs and radiates soothing good fortune toward anyone who treats it with gentleness. When it senses kindness, it releases stored energy from the spiked crown of its head, lifting gloomy spirits across crowded rooms. Widely whispered fan lore ties Togepi's red-and-blue shell markings to Latias and Latios, fueling playful theories about shared ancient symbology, while royal courts have long treasured its presence as a living talisman of peace.
 
 ## Family
@@ -44,3 +48,4 @@ Togepi possesses Hustle, trading 20% physical accuracy for 50% more Attack, and 
 
 - **Metronome** *(Rare)* — Waggles its stubby arms to randomly trigger nearly any attack or status move in existence.
 - **Ancient Power** *(Uncommon)* — Strikes with prehistoric Rock-type force, carrying a 10% chance—doubled to 20% by Serene Grace—to boost all five primary stats.
+

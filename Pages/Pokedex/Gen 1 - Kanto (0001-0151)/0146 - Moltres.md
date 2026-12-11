@@ -2,6 +2,10 @@
 
 ![Moltres](../../../Images/gen1/0146.jpg)
 
+## Description
+
+Moltres is a tall, graceful, golden-tan phoenix with a long slender neck, a sharp red beak, and a sweeping crest of blazing orange-and-yellow flames flaring from the back of its head. Its enormous, outstretched wings and long, trailing tail are formed entirely from roaring, sculpted tongues of bright red, orange, and yellow fire. Lean, dark-reddish legs tipped with sharp talons complete its incandescent avian silhouette.
+
 Moltres streaks across twilight skies like a living comet, scattering brilliant embers with every beat of its flame-shrouded wings. When wounded in battle or worn down by harsh winters, it plunges deep into active volcanic craters to bathe in magma and restore its incandescent vigor. Legends say the arrival of Moltres heralds an early spring, melting snowpacks overnight, though ancient mountaineers once mistook its fiery descent near Mt. Silver for a falling star.
 
 ## Family
@@ -51,3 +55,4 @@ Moltres features Pressure (Rare, doubling opposing PP consumption) and the Hidde
 - **Fiery Wrath** *(Unique)* — Galarian Moltres's signature 90-power special Dark attack that hits all opposing foes with a 20% chance to flinch.
 - **Sky Attack** *(Rare)* — Charges glowing energy on turn one before diving for 140 base Flying damage with a high critical-hit rate and 30% flinch chance.
 - **Burn Up** *(Rare)* — Blasts for 130 base Fire damage while temporarily removing Moltres's Fire typing, stripping away its 4x Rock weakness.
+

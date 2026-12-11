@@ -2,6 +2,10 @@
 
 ![Zygarde](../../../Images/gen6/0718.jpg)
 
+## Description
+
+Zygarde manifests in distinct, scaly dark-green and black forms accented by luminous hexagonal cells glowing in lime-green, red, and blue. Its signature 50% Forme is a massive, hooded serpent with a flaring, five-spiked cobra-like frill, white glowing hexagonal eyes, and a fanned, ribbon-like tail. It also takes a sleek, canine 10% Forme with a flowing green scarf-like tail, or a colossal, winged humanoid Complete Forme with four radiant, hexagonal wing-crests.
+
 Scattered across soil and sky as countless microscopic Cells and watchful Cores, Zygarde acts as the biosphere's hidden immune system, monitoring ecological harmony from sunless caves. Whenever reckless ambition or clashing legends pushes nature toward collapse, those scattered fragments converge into a swift hound, a coiled serpent, or a towering armored colossus to restore order. Folklorists recognize Norse triad myths in its shifting forms, whispering that even tiny green Cells quietly observe every reckless step trainers take.
 
 ## Family
@@ -50,3 +54,4 @@ Zygarde has two Unique signature abilities: Aura Break, which reverses the effec
 - **Thousand Arrows** *(Unique)* — One of Zygarde's signature 90-base-power physical Ground-type spread moves; it uniquely hits Flying-type and Levitating Pokémon and knocks them down to the ground.
 - **Thousand Waves** *(Unique)* — A signature 90-base-power Ground-type spread attack that sends rippling waves across the ground, preventing affected foes from fleeing or switching out.
 - **Core Enforcer** *(Unique)* — Zygarde's signature 100-base-power special Dragon-type beam that hits all opposing Pokémon and suppresses the target's ability if it has already acted that turn.
+

@@ -2,6 +2,10 @@
 
 ![Corviknight](../../../Images/gen8/0823.jpg)
 
+## Description
+
+Corviknight is an imposing, heavily armored raven-like Pokémon encased in sleek, metallic blue-black steel plating that forms layered wing feathers, a ridged chestplate, and a crested helmet-like head. Piercing crimson eyes glow beneath its dark metallic brow ridge above a thick, hooked iron beak. Massive, sharp-edged wings and powerful, heavily clawed steel talons give it a commanding, knightly silhouette.
+
 Ruling Galar's skies with gleaming black steel plumage, this formidable raven is so unmatched in aerial combat that local flying services entrust it with ferrying passengers between towns. Its keen intellect and intimidating roar deter almost every skyborne predator, except in Paldea, where roving Tinkaton hurl boulders to harvest its metal feathers for their hammers. Aviators consider a Corviknight's calm glance over its shoulder the surest sign of safe airspace.
 
 ## Family
@@ -50,3 +54,4 @@ Corviknight has Pressure and Unnerve (Uncommon) as its standard Abilities, weari
 - **Steel Wing** *(Uncommon)* — A Steel-type physical slash with hardened wings that has a 10% chance to raise Corviknight's Defense by one stage.
 - **Body Press** *(Uncommon)* — Uses Corviknight's towering Defense stat to deal heavy Fighting-type physical damage, especially after Iron Defense boosts.
 - **Roost** *(Uncommon)* — Restores half of Corviknight's maximum HP while temporarily removing its Flying typing for the remainder of the turn.
+

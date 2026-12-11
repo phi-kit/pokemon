@@ -2,6 +2,10 @@
 
 ![Furfrou](../../../Images/gen6/0676.jpg)
 
+## Description
+
+Furfrou is a sleek, medium-sized quadrupedal poodle Pokémon with a slender black body, pointed snout, and piercing red eyes. In its natural form, thick, shaggy white fur blankets its head, neck, torso, and tail, leaving only its dark face, long pointed ears, and lower paws exposed. Its dense coat can also be sculpted into elaborate, symmetrical trims featuring pom-poms, ruffs, or dyed geometric patterns.
+
 Once tasked with guarding the ancient kings of Kalos, Furfrou sports a dense, rapidly growing white coat that naturally cushions physical blows via its Fur Coat ability. Trimming its fleece into aristocratic patterns reveals its sleek black hide and strengthens its bond with discerning trainers, though neglected coats quickly tangle into wild, shaggy manes. Kalosian folklore claims its stylized trims originated as royal heraldic ciphers, letting courtiers identify rival noble houses across crowded palace gardens at a glance.
 
 ## Family
@@ -47,3 +51,4 @@ Furfrou has only one ability: the Rare Fur Coat, which was introduced as its sig
 - **Cotton Guard** *(Rare)* — Wraps itself in plush fur to drastically raise its Defense stat by three stages in a single turn, stacking with Fur Coat to make Furfrou nearly impervious to physical hits.
 - **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority for Dark-type damage if the target has selected a damaging move for that turn.
 - **Baby-Doll Eyes** *(Uncommon)* — Stares at the target with +1 priority to lower its Attack stat by one stage before it can strike.
+

@@ -2,6 +2,10 @@
 
 ![Chatot](../../../Images/gen4/0441.jpg)
 
+## Description
+
+Chatot is a vibrant, small parrot-like Pokémon with a black head shaped distinctly like a musical eighth note—complete with a sweeping flag-like crest—and bright sky-blue wings with yellow undersides. A crisp white collar rings its neck above a vivid green chest and bright pink lower belly, while a small yellow beak and circular white eye-patches highlight its face. Its slender, metronome-like black tail and tiny pink feet accentuate its lively avian silhouette.
+
 Perched high in coastal canopies, Chatot mimics human speech and Pokémon cries by curling its tongue like a reed, weaving decoys that confuse hungry predators. Its metronome-shaped tail keeps strict musical time as flocks harmonize through evening breezes. Sailors once kept Chatot aboard ship to echo distant harbor bells, and popular trainer lore warns against teaching it secrets, as a bored Chatot will broadcast gossip across an entire plaza.
 
 ## Family
@@ -45,3 +49,4 @@ Chatot has Keen Eye, preventing accuracy drops, and Tangled Feet, an Uncommon Ab
 - **Chatter** *(Unique)* — Chatot's signature sound-based Flying-type attack that deals 65 damage, bypasses Substitute, and is guaranteed to confuse the target.
 - **Boomburst** *(Rare)* — Unleashes a deafening 140-power Normal-type sound wave hitting all adjacent Pokémon without any drawbacks.
 - **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage each before immediately switching the user out.
+

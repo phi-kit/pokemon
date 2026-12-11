@@ -2,6 +2,10 @@
 
 ![Metagross](../../../Images/gen3/0376.jpg)
 
+## Description
+
+A colossal, spider-like steel-blue colossus with a massive, flattened hexagonal body anchored by four enormously thick, three-clawed metallic legs. A bold, riveted silver X spans its entire face, framing piercing crimson eyes and a narrow, jagged metallic jaw. Heavy armor plates and sharp rear vents emphasize its dense, fortress-like engineering.
+
 Forged from the magnetic fusion of two Metang, Metagross links four brains into a neural network faster than any supercomputer. Folding its steel legs to levitate via electromagnetism, it crushes prey beneath its massive body and feeds through the mouth on its underside. Hoenn mountaineers whisper that its cross-shaped face plate acts as an ancient seal, theorizing that forgotten civilizations consulted these calculating titans as living observatories long before human machines existed.
 
 ## Family
@@ -50,3 +54,4 @@ Metagross possesses Clear Body (Uncommon) to stay immune to Intimidate and stat 
 - **Meteor Mash** *(Rare)* — Metagross's iconic Steel-type signature punch, dealing 90-power physical damage with a 20% chance to boost Attack—amplified by Mega Metagross's Tough Claws.
 - **Bullet Punch** *(Uncommon)* — A +1 priority Steel-type punch that finishes off faster opponents cleanly.
 - **Zen Headbutt** *(Uncommon)* — A Psychic-type contact strike with a 20% flinch rate that benefits directly from Tough Claws.
+

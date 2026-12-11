@@ -2,6 +2,10 @@
 
 ![Pidgeot](../../../Images/gen1/0018.jpg)
 
+## Description
+
+Pidgeot is a large, majestic bird of prey with muscular brown wings, a cream belly, and a dramatic, sweeping crest of long golden-yellow and crimson-red feathers cascading well past its neck. Crisp black bands frame its fierce, focused eyes above a sharp pinkish-gray beak, while its broad tail fans out in rich crimson plumage. Powerful pinkish-gray legs tipped with sharp black talons anchor its aerodynamic, regal silhouette.
+
 Sweeping across the sky at Mach 2 speeds, Pidgeot whips up gale-force gusts capable of bending mature cedar trees with a single beat of its glossy, crimson-and-gold wings. Its sleek plumage gleams brightly enough to dazzle predators while it skims lake surfaces to pluck startled Magikarp from the waves. Champion Trainers and sky-race historians revere Pidgeot as the living benchmark of aerial grace, and an oft-told Indigo myth claims a swift enough Pidgeot can outfly the rolling thunder of an approaching squall.
 
 ## Family
@@ -49,3 +53,4 @@ Pidgeot has Keen Eye, Tangled Feet (Uncommon), and the Hidden Ability Big Pecks 
 - **Hurricane** *(Uncommon)* — Unleashes a 110-power tempest with a 30% chance to confuse, bypassing its 70% accuracy flaw when Mega Pidgeot activates No Guard.
 - **Heat Wave** *(Uncommon)* — Sends a blast of hot air over opposing Pokémon for 95 base Fire damage with a 10% burn chance.
 - **Feather Dance** *(Uncommon)* — Blankets the opponent in feathers to harshly drop its Attack by two stages.
+

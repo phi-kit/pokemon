@@ -2,6 +2,10 @@
 
 ![Golduck](../../../Images/gen1/0055.jpg)
 
+## Description
+
+Golduck is a tall, athletic bipedal duck-like swimmer with sleek cobalt-blue skin, a narrow, sharply pointed cream beak, and fierce, focused red eyes. Four pointed crests fan backward from the crown of its head, and a bright crimson circular jewel gleams directly in the center of its forehead. Its muscular arms and legs feature prominent cream-colored webbing between its clawed digits, balanced by a long, powerful blue tail.
+
 Gliding through turbulent rapids faster than any human champion, Golduck slices the water with webbed limbs and a sleek, hydrodynamic frame. When the crimson jewel on its forehead flares, it unleashes focused psychic force despite carrying no Psychic typing—a lingering puzzle alongside the old theory that its name was swapped with Psyduck's. Riverside villagers once mistook its silhouette in moonlit mist for a mythic kappa, weaving tales of both rescued sailors and perilous river spirits.
 
 ## Family
@@ -44,3 +48,4 @@ Golduck retains Damp (Uncommon) and the Rare Cloud Nine, shutting down Sun, Rain
 - **Soak** *(Rare)* — Changes the target's type to pure Water, stripping away its STAB bonuses and immunities.
 - **Simple Beam** *(Rare)* — Fires a mysterious beam that changes the target's Ability to Simple, doubling any stat changes it receives.
 - **Hydro Pump** *(Uncommon)* — Blasts the foe with a massive 110-power torrent of water at 80% accuracy.
+

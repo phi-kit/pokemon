@@ -2,6 +2,10 @@
 
 ![Octillery](../../../Images/gen2/0224.jpg)
 
+## Description
+
+Octillery is a plump, bright-red octopus with a large, bulbous dome-shaped head studded with small yellow bumps and a prominent tubular snout. Eight thick, curling red tentacles line its base, each underside studded with rows of pale-yellow suction cups. Stern, angled eyes with heavy yellow brows sit above its pursed, nozzle-like mouth.
+
 Squeezing its boneless body into cramped tidepool crevices and sunken pots, Octillery ambushes prey with rock-crushing tentacles and a stony head made for battering rams. When threatened, its tubular mouth fires blasts of blinding black ink and boulders with cannon-like recoil before it slips back into narrow hollows. Maritime folklore dubs it the 'Trench Cannoneer,' preserving old coastal jokes that this stubborn cephalopod fights with the tactical discipline of an armored field battery.
 
 ## Family
@@ -44,3 +48,4 @@ Octillery possesses Suction Cups, preventing forced switches, and the Rare Abili
 - **Octazooka** *(Rare)* — Octillery's longtime signature attack blasts thick ink into the foe's face with a 50% chance to lower accuracy.
 - **Soak** *(Rare)* — Drenches the target in water, altering its type to pure Water.
 - **Water Spout** *(Rare)* — Fires a massive 150-power pressurized water torrent when at full health.
+

@@ -2,6 +2,10 @@
 
 ![Electrode](../../../Images/gen1/0101.jpg)
 
+## Description
+
+Electrode is a larger, perfectly spherical metallic orb with its color scheme inverted from Voltorb—a solid white upper hemisphere meeting a bright red lower hemisphere along a crisp horizontal seam. Sharp, narrowed eyes with subtle eyebrows sit above an enormous, smug, toothy white grin spanning the upper white face. Like Voltorb, it has no arms, legs, or protrusions.
+
 Packed near bursting with volatile electrical charge, Electrode spends its restless days drifting on substation winds and detonating for sheer amusement whenever it reaches full capacity. Power-plant engineers dread its deceptive red-and-white shell, which mimics an upturned Poké Ball so closely that careless Trainers still mistake it for stray gear. Longtime researchers whisper the famous theory that this inverted sphere was born when a Silph Co. prototype absorbed a rogue Haunter’s essence, leaving a permanent grin etched into its pressurized casing.
 
 ## Family
@@ -48,3 +52,4 @@ Electrode has Soundproof (Uncommon, blocking all sound-based attacks), Static (U
 - **Explosion** *(Rare)* — Triggers a massive 250-power Normal detonation at blistering Speed, fainting Electrode to blast every adjacent Pokémon.
 - **Chloroblast** *(Unique)* — Hisuian Electrode's signature 150-power special Grass attack that blasts accumulated chlorophyll at the cost of 50% of the user's max HP.
 - **Eerie Impulse** *(Uncommon)* — Generates an eerie electric pulse to harshly lower the target's Special Attack by two stages.
+

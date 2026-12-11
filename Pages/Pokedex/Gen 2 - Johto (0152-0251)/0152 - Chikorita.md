@@ -2,6 +2,10 @@
 
 ![Chikorita](../../../Images/gen2/0152.jpg)
 
+## Description
+
+Chikorita is a small, pale-green quadruped with a rounded, pear-shaped body, a stubby tail, and four short legs tipped with single white nails. Its oversized head bears large crimson eyes and a collar of small dark-green buds ringing its neck. A single broad, bright-green leaf grows from its crown, curling backward past the length of its body.
+
 Chikorita waves the large, sun-loving leaf atop its crown to measure ambient warmth and humidity while radiating a sweet, soothing fragrance that calms hostile foes. Because it spends hours basking on sunlit clearings, its pale green hide smells faintly of crushed herbs and morning dew. Rural Johto orchardists swear that a Chikorita's aroma subtly accelerates fruit ripening, turning wild groves into peaceful sanctuaries where predators refuse to hunt. Trainers often note its stubbornly affectionate nature, as it guards favored sunny patches like tiny royal gardens.
 
 ## Family
@@ -43,3 +47,4 @@ Chikorita possesses the standard starter Ability Overgrow, which boosts Grass-ty
 
 - **Aromatherapy** *(Uncommon)* — Releases a soothing floral scent that cures all status conditions affecting the user and its entire party.
 - **Synthesis** *(Uncommon)* — Restores the user's HP by absorbing light, healing 50% normally and up to two-thirds in harsh sunlight.
+

@@ -2,6 +2,10 @@
 
 ![Buizel](../../../Images/gen4/0418.jpg)
 
+## Description
+
+Buizel is a sleek, amphibious weasel-like Pokémon with vivid orange fur, a cream-colored muzzle, belly, and twin-tipped tail, and a bright yellow inflatable collar encircling its neck. Two blue fin-like blades project from the backs of its forearms, while dark facial markings frame its sharp eyes and a small black nose sits atop its snout. A distinctive double-pronged tail and webbed cream-colored feet complete its streamlined, aquatic build.
+
 Swelling the bright flotation collar around its neck, Buizel bobs effortlessly atop choppy waves while scanning below for darting fish. When it dives, twin tails whip around like twin ship screws, carving through roaring river rapids while keeping its streamlined body arrow-straight. Sailors along Pastoria's marshy coast tell of proud Buizel challenging passing speedboats just to test their own wake. Always spoiling for a worthy spar, this fiery sea weasel refuses to back down until its opponent earns its fierce respect.
 
 ## Family
@@ -43,3 +47,4 @@ Buizel's standard Ability is Swift Swim, doubling its Speed during rain. Its Hid
 
 - **Aqua Jet** *(Uncommon)* — Lunges at the target at blinding speed for a +1 priority Water-type strike.
 - **Wave Crash** *(Rare)* — Envelops itself in crashing water for a 120-power physical Water-type assault that inflicts one-third recoil.
+

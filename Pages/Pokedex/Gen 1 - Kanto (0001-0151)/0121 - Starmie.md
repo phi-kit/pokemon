@@ -2,6 +2,10 @@
 
 ![Starmie](../../../Images/gen1/0121.jpg)
 
+## Description
+
+Starmie is a striking, geometric ten-pointed violet-purple starfish formed by two offset five-pointed stars stacked back to back, with the rear star angled neatly between the points of the front. At the exact center of its body sits a brilliant, multifaceted red gemstone framed by an ornate, angular golden metallic casing. Its crisp, jewel-like symmetry gives it an alien, crystalline silhouette.
+
 Honored by coastal dwellers as the Gem of the Sea, Starmie spins its twin star-shaped frames like high-speed propellers to carve through surf while unleashing cutting psychic waves. Its central core shimmers across seven shifting hues, broadcasting faint, structured radio signals into deep space beneath midnight skies. Ufologists and seaside mystics alike suspect this crystalline voyager arrived from distant nebulae ages ago, quietly charting ocean currents as an interstellar beacon.
 
 ## Family
@@ -44,3 +48,4 @@ Starmie retains Illuminate (Uncommon), Natural Cure (Uncommon), and the Rare Hid
 - **Rapid Spin** *(Uncommon)* — Removes Stealth Rock and Spikes from Starmie's side while increasing its Speed by one stage.
 - **Cosmic Power** *(Rare)* — Fortifies both Defense and Special Defense by one stage simultaneously.
 - **Recover** *(Uncommon)* — Regenerates its cellular body to immediately restore 50% of its maximum HP.
+

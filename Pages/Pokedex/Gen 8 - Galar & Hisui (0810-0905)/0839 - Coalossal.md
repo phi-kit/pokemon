@@ -2,6 +2,10 @@
 
 ![Coalossal](../../../Images/gen8/0839.jpg)
 
+## Description
+
+Coalossal is a towering, bipedal kaiju-like Pokémon forged from jagged, charcoal-black stone plates with molten orange-red magma glowing intensely through deep fissures across its chest, shoulders, and knees. A massive, smoldering mound of black coal and bright fiery embers crowns its broad shoulders and upper back, framing its angular horned head and blazing red eyes. Its thick, pillar-like arms and heavy clawed feet give it a colossal, volcanic silhouette.
+
 Normally calm and protective of its cavern home, Coalossal erupts in fury if vandals defile the mines, igniting the coal mound on its back at twenty-seven hundred degrees Fahrenheit. As embers swirl around its towering stone frame, its furnace-like core radiates heat strong enough to warp nearby steel. Old colliers revered this living forge as an industrial guardian spirit, claiming Motostoke's great boilers first sparked to life from a single borrowed ember.
 
 ## Family
@@ -50,3 +54,4 @@ Coalossal's signature standard Ability is Steam Engine (Rare, exclusive to its l
 - **Tar Shot** *(Unique)* — Coalossal's signature Rock-type status move that coats the target in sticky tar, lowering its Speed by one stage and making it weak to Fire-type attacks.
 - **Meteor Beam** *(Rare)* — A two-turn 120-power Rock-type special blast that raises Special Attack by one stage on the charging turn.
 - **Heat Crash** *(Rare)* — Uses Coalossal's massive weight to crush lighter opponents for up to 120 base power Fire-type damage.
+

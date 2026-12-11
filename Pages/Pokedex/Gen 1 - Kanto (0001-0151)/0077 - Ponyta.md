@@ -2,6 +2,10 @@
 
 ![Ponyta](../../../Images/gen1/0077.jpg)
 
+## Description
+
+Ponyta is a slender, graceful cream-colored pony with long, nimble legs ending in dark gray hooves and expressive, wide dark eyes. Blazing tongues of bright orange and yellow flame erupt from its head as a flowing mane, flare around its lower ankles, and stream behind it as a fiery tail. Its sleek equine silhouette contrasts sharply with the dancing fire crowning its neck and spine.
+
 Born weak and barely able to stand, a newborn Ponyta strengthens its legs within hours by chasing after its mother across open prairies. Its hooves are ten times harder than diamond, enabling it to leap towering heights and land without injury, while its mane blazes with intense fire only toward those it distrusts. Rural folklore tells of lost travelers warmed through freezing nights by a trusting Ponyta whose flames miraculously refuse to burn human skin. Riders earn that gentler warmth through patience.
 
 ## Family
@@ -47,3 +51,4 @@ Ponyta has Run Away and Flash Fire (Uncommon, absorbing Fire moves for a 50% Fir
 
 - **Flare Blitz** *(Uncommon)* — Charges engulfed in blazing flames for 120 base Fire damage with recoil and a 10% burn chance.
 - **Morning Sun** *(Rare)* — Restores HP based on weather, healing 50% normally or two-thirds in harsh sunlight.
+

@@ -2,6 +2,10 @@
 
 ![Hitmonchan](../../../Images/gen1/0107.jpg)
 
+## Description
+
+Hitmonchan is a compact, athletic humanoid boxer with warm tan skin, a stylized lavender-pink tunic resembling a skirted boxing singlet, and a jagged, five-pointed crown-like crest atop its brown head. Broad, shoulder-pad-like ridges flank its upper arms, which end in oversized, glossy crimson-red boxing gloves permanently fitted over its hands. Slender legs clad in matching lavender-and-red boxing shoes anchor its nimble stance.
+
 Possessed by the indomitable spirit of a championship boxer, Hitmonchan unleashes corkscrew punches so fast they slice the air and leave faint scorch marks behind. Despite its relentless flurry, the disciplined fighter strictly pauses to catch its breath after every three minutes of continuous combat, mirroring championship ring rules. Saffron Dojo legends hold that its pleated tunic conceals weighted training wraps, and that no trainer has ever pried off its crimson gloves to see the hands beneath.
 
 ## Family
@@ -44,3 +48,4 @@ Hitmonchan has Keen Eye and Iron Fist (Rare, boosting punching moves by 20%, whi
 - **Sky Uppercut** *(Rare)* — An 85-power Iron Fist-boosted Fighting uppercut capable of striking opponents even during the airborne turn of Fly or Bounce.
 - **Drain Punch** *(Uncommon)* — Strikes for 75 base Fighting damage (90 with Iron Fist) while healing the user for 50% of the damage dealt.
 - **Mach Punch** *(Uncommon)* — Throws a +1 priority, 40-power Fighting jab powered up by Iron Fist.
+

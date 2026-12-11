@@ -2,6 +2,10 @@
 
 ![Toxel](../../../Images/gen8/0848.jpg)
 
+## Description
+
+Toxel is a tiny, pudgy purple-and-white reptilian baby Pokémon with a round head, large sleepy yellow eyes, and a short, jagged yellow lightning-bolt crest atop its skull. Its plump lower body is wrapped in a cream-colored diaper-like membrane, contrasting with its glossy lilac skin and tiny stubby purple limbs. Two small oval purple spots mark its belly, and a short, rounded tail sits behind it.
+
 Storing volatile poison inside an internal sac, Toxel triggers chemical reactions that crackle across its skin whenever it throws a startled tantrum. Though its venom can numb careless hands, this fussy baby Pokémon is surprisingly delicate, sipping only pure rainwater or dew lest stagnant puddles upset its stomach. Nursery breeders affectionately joke that raising a Toxel feels like tending a tiny rockstar—equal parts grumpy wails and sudden static shocks.
 
 ## Family
@@ -44,3 +48,4 @@ Toxel can have Rattled (Uncommon), boosting Speed when hit by Bug, Dark, or Ghos
 
 - **Nuzzle** *(Rare)* — Rubs electrified cheeks against the opponent to guarantee paralysis.
 - **Belch** *(Rare)* — A 120-power Poison-type special blast usable only after consuming a Berry.
+

@@ -2,6 +2,10 @@
 
 ![Torterra](../../../Images/gen4/0389.jpg)
 
+## Description
+
+Torterra is a massive, quadrupedal tortoise Pokémon with a broad olive-green body, a pale-yellow lower jaw, and thick, pillar-like legs tipped with three gray claws. Its expansive dark-brown and gray shell resembles a terraced landmass, featuring three jagged stone-gray peaks along the right side and a gnarled, full-crowned tree rising from the left. Two pointed white spikes jut from each side of its wide head, framing its red eyes and heavy, rounded snout.
+
 So vast and motionless when resting that small Pokémon build lifelong nests among the branches atop its shell, Torterra forms a thriving miniature ecosystem wherever its herd migrates in search of water. Its massive body resembles a rolling hill crowned with an ancient tree and jagged stones. Sinnoh creation myths echo the World Turtle legend, recalling ancestors who believed the entire continent rested upon a slumbering Torterra—and hikers still double-check suspiciously shady knolls before pitching camp.
 
 ## Family
@@ -46,3 +50,4 @@ Torterra possesses Overgrow, an Uncommon Ability shared by Grass-type starters t
 - **Wood Hammer** *(Uncommon)* — Slams the target with a rugged, heavy body for massive physical Grass-type damage at the cost of one-third recoil.
 - **Frenzy Plant** *(Rare)* — An ultimate Grass-type starter technique that blasts the foe with giant roots for 150 base power, requiring a turn to recharge afterward.
 - **Headlong Rush** *(Rare)* — Charges into the target with full-body Ground-type force for 120 base power, lowering the user's Defense and Special Defense by one stage.
+

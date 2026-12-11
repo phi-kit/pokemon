@@ -2,6 +2,10 @@
 
 ![Snover](../../../Images/gen4/0459.jpg)
 
+## Description
+
+Snover is a small, conical evergreen-like Pokémon with a snowy-white upper body, dark-brown bark-like legs and lower waist, and a jagged collar of deep green pine needles around its midsection. Its rounded white head features bright yellow eyes, a wide green mouth, and a drooping dark-green pine-leaf cap topped with a small cone-like point. Stubby brown-and-green arms and a broad, sturdy brown base give it a chunky, tree-shaped silhouette.
+
 Inhabiting high, snowbound ridges, Snover displays an irrepressible curiosity toward humankind, emerging from frosted pines to inspect booted footprints left along mountain trails. Each spring, frosty white berries resembling chilled confections sprout around its waist, drawing hungry Pokémon and grateful travelers alike to its icy branches. Alpine folklore tells of lonely hikers waking inside snowbound shelters to find a single frozen berry resting beside their packs—a silent token of goodwill from a watchful Snover.
 
 ## Family
@@ -44,3 +48,4 @@ Snover's standard Ability is Snow Warning, a Rare weather-setting Ability that a
 
 - **Blizzard** *(Uncommon)* — Unleashes a howling 110-power Ice-type storm hitting all opponents that bypasses accuracy checks in the snow summoned by Snow Warning.
 - **Wood Hammer** *(Uncommon)* — Slams the target with a rugged 120-power physical Grass-type blow at the cost of one-third recoil damage.
+

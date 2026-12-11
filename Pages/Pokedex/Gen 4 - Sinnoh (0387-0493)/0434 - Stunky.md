@@ -2,6 +2,10 @@
 
 ![Stunky](../../../Images/gen4/0434.jpg)
 
+## Description
+
+Stunky is a small, stocky quadrupedal skunk Pokémon with shaggy dark-purple fur, a broad cream-colored stripe running from its forehead down its back and sweeping up into a huge, curved tail, and cream-colored paws. Its rounded face features a short cream muzzle, a small red nose, and furrowed, slanted yellow eyes beneath rounded purple ears. Short, sturdy legs support its compact, low-slung body.
+
 Stunky defends its woodland burrows by firing a noxious, oily fluid from beneath its tail that lingers for days and drives off even starving Ursaring. The foul mist burns eyes and nostrils from over a mile away, warning curious travelers away from thorny thickets. Outdoor guides joke that its scent is Sinnoh's most effective boundary marker, and old ranger lore claims a single whiff can spoil a hunter's sense of smell for an entire season.
 
 ## Family
@@ -44,3 +48,4 @@ Stunky has Stench, an Uncommon Ability giving its attacks a 10% chance to make t
 
 - **Belch** *(Rare)* — Unleashes a 120-power special Poison-type blast that can only be used after the user consumes a held Berry.
 - **Memento** *(Rare)* — The user faints to harshly lower both the target's Attack and Special Attack by two stages.
+

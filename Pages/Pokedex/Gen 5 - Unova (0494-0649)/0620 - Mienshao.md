@@ -2,6 +2,10 @@
 
 ![Mienshao](../../../Images/gen5/0620.jpg)
 
+## Description
+
+Mienshao is a tall, graceful bipedal ermine-like Pokémon with sleek white fur across its torso, vivid purple fur along its legs, shoulders, and ear tips, and long yellow whisker-like crests sweeping back from its narrow head. Enormous, flowing white fur sleeves drape from its forearms down past its knees, tapering into whip-like tassels. A long white tail tipped with a purple tuft balances its poised, slender silhouette.
+
 Wielding the long, fur-trimmed sleeves on its arms like twin silk whips, Mienshao unleashes flurries so blindingly fast that air snaps like thunder behind every strike. Once battle begins, it enters an untouchable trance, shedding unnecessary fur to gain even greater agility when cornered. Travelers passing high mountain shrines tell of mist parting cleanly in crescent arcs after a wandering master trained there at midnight. Among martial artists, witnessing Mienshao's unbroken combo is likened to watching calligraphy painted in lightning.
 
 ## Family
@@ -44,3 +48,4 @@ Mienshao retains Inner Focus, the Uncommon Regenerator, and the Uncommon Hidden 
 - **High Jump Kick** *(Uncommon)* — Mienshao's signature martial-arts strike, reaching 156 effective base power with Reckless before STAB.
 - **U-turn** *(Uncommon)* — Pivots out immediately after dealing Bug-type damage, triggering Regenerator to heal Mienshao by 33%.
 - **Aura Sphere** *(Uncommon)* — Unleashes an unerring blast of aura that never misses, giving Mienshao reliable special Fighting coverage.
+

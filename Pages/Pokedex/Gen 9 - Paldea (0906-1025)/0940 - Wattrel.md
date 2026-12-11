@@ -2,6 +2,10 @@
 
 ![Wattrel](../../../Images/gen9/0940.jpg)
 
+## Description
+
+Wattrel is a small, streamlined seabird Pokémon with sleek, charcoal-black plumage on its head, back, and long pointed wings, contrasted by bright yellow feathers across its chest, wingtips, and lower face. It has sharp, dark eyes, a slender dark-gray hooked beak, and webbed black feet tucked beneath its compact torso. Its long, forked tail feathers taper to crisp points.
+
 Nesting high on windswept coastal cliffs, Wattrel relies on hollow, specialized bones in its wings that generate electrical charges whenever ocean updrafts catch its feathers. It folds its wings and dives straight into churning surf, delivering crisp shocks to stun schooling fish before skimming back into the salt spray. Sailors once relied on flocks of Wattrel riding storm fronts as living compasses that signaled shifting barometric pressure. Thanks to Wind Power, the fiercer the coastal gale blows, the brighter its next aerial strike crackles.
 
 ## Family
@@ -44,3 +48,4 @@ Wattrel has Wind Power (Rare), which charges its next Electric-type move wheneve
 
 - **Tailwind** *(Uncommon)* — Whips up a turbulent whirlwind that doubles the Speed of all allied Pokémon for four turns.
 - **Electro Ball** *(Uncommon)* — Hurls an electric orb that deals greater damage the faster Wattrel is compared to the target.
+

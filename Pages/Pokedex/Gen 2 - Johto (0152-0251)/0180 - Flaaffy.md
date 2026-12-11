@@ -2,6 +2,10 @@
 
 ![Flaaffy](../../../Images/gen2/0180.jpg)
 
+## Description
+
+Flaaffy is a bipedal, bubblegum-pink sheep with smooth, hairless limbs and torso, retaining a thick white wool mane around its neck and shoulders plus a fluffy tuft on its crown. Its cone-shaped ears and tail are banded in black-and-pink rings, ending in a smooth, luminous blue orb at the tail tip. Small black eyes and a gentle muzzle sit on its rounded face.
+
 Having stored more electricity than its fleece could safely hold, Flaaffy lost wool across much of its body, revealing smooth, rubbery pink skin that naturally insulates it from its own shocks. Its remaining tufts crackle with concentrated voltage, while the luminous blue orb on its tail signals shifts in mood and charge. Mountain herders say this awkward middle stage reflects centuries of adaptation to lightning-scarred highlands, trading warmth for resilience. On humid evenings, sparks dance gently between its horn-like ears as if tuning into approaching thunderheads.
 
 ## Family
@@ -43,3 +47,4 @@ Flaaffy retains Static to punish contact moves and the Uncommon Hidden Ability P
 
 - **Cotton Guard** *(Rare)* — Buffers its body with dense wool to raise Defense by three stages in a single turn.
 - **Power Gem** *(Uncommon)* — Fires a sparkling ray of Rock-type light from the glowing orb on its tail.
+

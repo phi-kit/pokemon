@@ -2,6 +2,10 @@
 
 ![Impidimp](../../../Images/gen8/0859.jpg)
 
+## Description
+
+Impidimp is a small, mischievous goblin-like Pokémon with bright magenta-pink skin, a large, pointed nose, and wide, wickedly grinning jaws showcasing a bright blue tongue. Oversized, angular ears jut out from its round head alongside a single sharp black horn and wide, yellow-ringed dark eyes. Its skinny, hunched body features long, lanky arms, stubby legs, and a short, spade-tipped tail.
+
 Thriving on frustration and spite, Impidimp sneaks into homes at dusk to filch shiny trinkets and inhale the negative emotions of startled residents through its nose. With Prankster-fueled mischief and a sharp tongue, it delights in minor chaos, yet grows noticeably sluggish if deprived of exasperated victims for too long. Galarian parents often blame missing keys and tangled shoelaces on an invisible Impidimp, joking that losing your temper over a prank only serves it a second helping.
 
 ## Family
@@ -45,3 +49,4 @@ Impidimp's premier standard Ability is Prankster (Uncommon), giving +1 priority 
 
 - **Fake Out** *(Uncommon)* — A high-priority Normal-type slap usable only on the first turn in battle that guarantees a flinch.
 - **Flatter** *(Rare)* — Confuses the target while raising its Special Attack by one stage, gaining priority via Prankster.
+

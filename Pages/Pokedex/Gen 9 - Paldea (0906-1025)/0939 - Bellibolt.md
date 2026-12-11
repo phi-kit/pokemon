@@ -2,6 +2,10 @@
 
 ![Bellibolt](../../../Images/gen9/0939.jpg)
 
+## Description
+
+Bellibolt is a large, rotund, bipedal frog Pokémon with a bright lime-green, bouncy body and a prominent, round pale-yellow belly. Two oversized, circular white-and-black eye-like bumps bulge from the sides of its head, while its true tiny yellow eyes sit closely together above a wide, smiling mouth. It has stubby green arms, thick short legs with two-toed feet, and a short, plump tail.
+
 Bellibolt famously tricks onlookers with the two bright white bumps on its head, which are decoy organs while its real, tiny eyes sit right above its wide grin. Squishing its elastic belly churns an internal dynamo, supercharging its Electromorphosis power whenever an attacker strikes it along damp riverbanks. Streamers and trainers adore its unbothered expression, joking that it runs on pure vibes and surplus voltage. At dusk, booming croaks echo across marshes as it vents excess electricity.
 
 ## Family
@@ -44,3 +48,4 @@ Bellibolt features the signature Ability Electromorphosis (Unique), which automa
 - **Parabolic Charge** *(Rare)* — Hits all adjacent Pokémon with Electric-type damage while recovering 50% of the damage dealt, becoming formidable when boosted by Electromorphosis.
 - **Slack Off** *(Uncommon)* — Restores half of Bellibolt's max HP, keeping it healthy to repeatedly trigger Electromorphosis.
 - **Soak** *(Uncommon)* — Shoots a torrent of water that changes the target's type to pure Water, leaving it vulnerable to Electric attacks.
+

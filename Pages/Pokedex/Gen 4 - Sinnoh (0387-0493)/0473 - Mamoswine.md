@@ -2,6 +2,10 @@
 
 ![Mamoswine](../../../Images/gen4/0473.jpg)
 
+## Description
+
+Mamoswine is a colossal, heavily built quadrupedal mammoth Pokémon covered in thick, shaggy dark-brown fur that drapes in heavy layers over its hulking shoulders and flanks. A stark sky-blue mask-like marking with white trim encircles its narrow eyes above a wide pink pig-like snout, flanked by two massive, curving ivory-white tusks. Four stout, pillar-like brown legs and a small hump along its back anchor its massive, prehistoric frame.
+
 Long thought extinct after the last Ice Age retreated, Mamoswine re-emerged when ancient, ten-thousand-year-old specimens thawed from glacial permafrost—and when modern Piloswine remembered the primeval strength of Ancient Power. Its colossal twin tusks consist of solid ice that grows thicker and more formidable the colder the climate becomes. Cave paintings deep inside Sinnoh's caverns depict entire herds shaking the frozen tundra, fueling legends that Mamoswine carries the living memory of an unbroken winter world.
 
 ## Family
@@ -45,3 +49,4 @@ Mamoswine has Oblivious, blocking infatuation, Taunt, and Intimidate, and Snow C
 - **Icicle Crash** *(Uncommon)* — Drops massive icicles onto the target for 85 physical Ice-type power and a 30% chance to cause flinching.
 - **Ice Shard** *(Uncommon)* — Fires a +1 priority shard of ice that lets Mamoswine snipe faster Dragon, Flying, and Grass opponents.
 - **Ancient Power** *(Uncommon)* — Channels primordial Rock-type power with a 10% chance to boost all five primary stats—required for Piloswine to evolve.
+

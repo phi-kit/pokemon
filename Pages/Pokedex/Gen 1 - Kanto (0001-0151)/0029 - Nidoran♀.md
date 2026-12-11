@@ -2,6 +2,10 @@
 
 ![Nidoran♀](../../../Images/gen1/0029.jpg)
 
+## Description
+
+Nidoran♀ is a tiny, low-slung pale blue-gray quadruped with a plump body mottled with slightly darker blue-gray spots and a short row of small dorsal spines. Its oversized, rounded ears have teal interiors, framing wide red eyes, a tiny blunt snout with whisker-like markings, and a single prominent upper incisor. Four stubby three-clawed feet support its compact silhouette, with a very short stubby horn on its forehead.
+
 Small and cautious in tall grasslands, Nidoran♀ relies on sensitive whiskers to detect approaching footsteps long before predators close in. Though reluctant to fight, the tiny horn on its forehead secretes a potent venom capable of numbing threats many times its size. Countryside mothers warn children never to disturb its clover-lined warrens, and folklorists link its pale blue hide to moonlit fertility charms once traded along Kanto's Route 3.
 
 ## Family
@@ -43,3 +47,4 @@ Nidoran♀ possesses Poison Point (Uncommon, 30% chance to poison on contact) an
 
 - **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes around the opposing field that poison grounded foes switching in, or badly poison them with two layers.
 - **Double Kick** *(Uncommon)* — Delivers two quick 30-power Fighting kicks in a single turn, breaking through Focus Sash and Substitute.
+

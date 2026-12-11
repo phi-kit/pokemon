@@ -2,6 +2,10 @@
 
 ![Sandy Shocks](../../../Images/gen9/0989.jpg)
 
+## Description
+
+Sandy Shocks is a tall, bipedal, metallic Pokémon formed from three fused, weathered gray iron spheres studded with thick screws and accented by jagged, rust-black iron-filing tufts resembling spiky fur. Two oversized, U-shaped horseshoe magnets with red-and-blue tips serve as long, spindly walking legs, while smaller magnets flank its central core. Each sphere bears a wide, glowing yellow eye, creating an eerie, primitive mechanical silhouette.
+
 Striding across Area Zero's rocky slopes on spindly legs formed from magnetized iron sand, Sandy Shocks resembles a savage, ancient Magneton. Jarring bolts and horseshoe magnets jut from its three fused spheres, crackling with wild ground-born static whenever intruders approach. Skeptical scholars marvel at how a supposedly ten-thousand-year-old creature sports metallic screws, joking that natural lodestones somehow dreamed up modern machinery ahead of schedule. When it unleashes violent sandstorms charged with electricity, no compass within miles can point true north.
 
 ## Family
@@ -45,3 +49,4 @@ Sandy Shocks has only Protosynthesis (Rare, shared among Ancient Paradox Pokémo
 - **Earth Power** *(Uncommon)* — Erupts the earth beneath the target for 90-power special Ground-type STAB damage with a 10% chance to lower Special Defense.
 - **Volt Switch** *(Uncommon)* — Strikes with special Electric-type STAB damage and immediately pivots out to a teammate.
 - **Gravity** *(Rare)* — Intensifies gravity for five turns, grounding Flying-types and Levitate users so Earth Power hits them and boosting move accuracy.
+

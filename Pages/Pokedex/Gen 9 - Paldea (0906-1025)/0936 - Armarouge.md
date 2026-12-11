@@ -2,6 +2,10 @@
 
 ![Armarouge](../../../Images/gen9/0936.jpg)
 
+## Description
+
+Armarouge is a tall, bipedal knight-like Pokémon clad in sleek, crimson-and-gold plate armor over a dark indigo inner body. Oversized, curved crimson shoulder pauldrons with gold trim dominate its upper silhouette, while a blazing golden-yellow flame crest streams backward from its visored helmet. Its glowing orange-and-cyan eyes peer through a dark faceplate, and its long gauntlets end in slender articulated fingers.
+
 Clad in gleaming crimson armor forged for a distinguished warrior of old, Armarouge channels both blazing fire and disciplined psychic energy into devastating blasts from its signature Arm Cannon. It lives by an unyielding code of honor, refusing underhanded tactics even when cornered by overwhelming foes in battle. Paldean legends link its auspicious armor to royal paladins who defended border citadels, sparking lively fan debates over whether the armor houses an ancestor's lingering spirit. When its pauldrons lock forward, the air shimmers like a sunlit furnace.
 
 ## Family
@@ -44,3 +48,4 @@ Armarouge has Flash Fire (Uncommon) for Fire immunity and offensive boosts, plus
 - **Armor Cannon** *(Unique)* — Armarouge's signature 120-power Fire-type special move fires its own armor as blazing projectiles, lowering its Defense and Special Defense by one stage.
 - **Expanding Force** *(Rare)* — A Psychic-type special attack that becomes a spread move and increases in power by 50% when Armarouge is grounded on Psychic Terrain.
 - **Psyshock** *(Uncommon)* — Materializes psychic waves that deal special Psychic-type damage calculated against the target's physical Defense.
+

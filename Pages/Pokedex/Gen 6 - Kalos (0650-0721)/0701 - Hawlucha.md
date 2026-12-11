@@ -2,6 +2,10 @@
 
 ![Hawlucha](../../../Images/gen6/0701.jpg)
 
+## Description
+
+Hawlucha is a compact, bipedal bird-like Pokémon styled like a masked wrestler, featuring a crisp white chest and limbs contrasted by vibrant crimson, bright green, and dark-black plumage. A red-and-green mask-like crest wraps around its fierce yellow eyes and sharp hooked beak, while a flowing green feather cape flares behind its broad wings. Sharp yellow talons curl on its feet, and a fanned, tricolor tail balances its athletic stance.
+
 Despite its compact frame, Hawlucha dominates mountain thermals and backcountry wrestling rings alike with dazzling aerial grapples that culminate in its signature Flying Press. It uses the broad feathers of its cape-like wings to stall midair before plunging onto rivals, though its theatrical habit of striking a victory pose frequently leaves its flank exposed. Kalosian folklore insists its plumed mask is sacred armor never shed in defeat, and rural trainers whisper that wild flocks hold moonlit tournaments to crown their region’s reigning champion.
 
 ## Family
@@ -46,3 +50,4 @@ Hawlucha has Limber (preventing paralysis) and the Rare Unburden (doubling Speed
 - **Flying Press** *(Unique)* — Hawlucha's signature move that dives onto the target from the sky, dealing physical damage that simultaneously calculates both Fighting-type and Flying-type effectiveness.
 - **High Jump Kick** *(Uncommon)* — Launches a soaring 130-base-power Fighting-type knee strike, though missing causes Hawlucha to crash and lose half its maximum HP.
 - **Sky Attack** *(Uncommon)* — Charges on turn one before striking on turn two for 140-base-power Flying-type damage with a high critical-hit ratio and a 30% flinch chance, often paired with a Power Herb to trigger Unburden.
+

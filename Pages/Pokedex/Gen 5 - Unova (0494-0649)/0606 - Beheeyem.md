@@ -2,6 +2,10 @@
 
 ![Beheeyem](../../../Images/gen5/0606.jpg)
 
+## Description
+
+Beheeyem is a tall, slender alien Pokémon with a warm tan-brown body shaped like a long belted trench coat, complete with collar-like lapels and a dark-brown band across its torso. Its oversized, flat-topped tan head features bright glowing green oblong eyes and dark vertical forehead seams. Slender arms ending in glowing red, yellow, and green rounded fingertips extend from its coated shoulders.
+
 Capable of rewriting memories by flashing its tricolor fingertips, Beheeyem drifts silently over arid plateaus and starlit ruins. Whenever livestock vanish near lonely ranches, locals blame hovering silhouettes spotted above wheat fields beneath moonless skies. Community lore insists Beheeyem covertly erases witness recollections—and even League logs—to conceal an extraterrestrial landing site buried beneath Unova's desert sands. Victims who gaze too long at its pulsing lights awaken hours later with pocket watches frozen and strange starlight burned into their minds.
 
 ## Family
@@ -44,3 +48,4 @@ Beheeyem retains the Uncommon Telepathy, Synchronize, and the Rare Hidden Abilit
 - **Simple Beam** *(Rare)* — Replaces the target's ability with Simple, either neutralizing dangerous opposing abilities or supercharging an ally's setup in doubles.
 - **Psyshock** *(Uncommon)* — Hits Special Defense walls on their physical Defense, further amplified by Analytic's 30% boost.
 - **Trick Room** *(Uncommon)* — Inverts turn order for five turns so Beheeyem's low 40 Speed becomes a blazing offensive advantage.
+

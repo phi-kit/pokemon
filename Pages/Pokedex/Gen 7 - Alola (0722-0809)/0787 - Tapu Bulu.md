@@ -2,6 +2,10 @@
 
 ![Tapu Bulu](../../../Images/gen7/0787.jpg)
 
+## Description
+
+Tapu Bulu is a broad-shouldered, floating, black-bodied guardian Pokémon encased in a heavy, crimson-red and dark-brown shell shaped like a stylized bull's head, complete with massive curving yellow horns and a golden nose ring. Its thick, powerful arms bear large, red-and-black patterned wooden-looking gauntlets tipped with white geometric accents, while its narrow, fierce blue eyes gleam beneath a flat-topped black crest. A tapering lower body ending in a golden bell-like tip hangs beneath its bulky torso.
+
 Protector of Ula'ula Island, Tapu Bulu commands dense vegetation with Grassy Surge to draw vitality from the soil and uproots entire trees to wield as clubs. Though slow to anger and averse to needless bloodshed, it rings its tail bell to announce its approach and shows zero mercy to trespassers who defile sacred land. Local tales cite shattered ruins as proof of its wrath against greed, while desert wanderers pray for its distant chime to bloom sudden oases.
 
 ## Family
@@ -45,3 +49,4 @@ Tapu Bulu possesses the Rare Ability Grassy Surge alongside the Hidden Ability T
 
 - **Nature's Madness** *(Rare)* — A Fairy-type special move exclusive to the Alolan guardian deities that slices the opponent's remaining HP in half.
 - **Horn Leech** *(Rare)* — A Grass-type physical draining attack boosted by Grassy Terrain that restores HP equal to half the damage dealt.
+

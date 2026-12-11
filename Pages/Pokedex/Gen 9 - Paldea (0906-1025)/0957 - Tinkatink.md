@@ -2,6 +2,10 @@
 
 ![Tinkatink](../../../Images/gen9/0957.jpg)
 
+## Description
+
+Tinkatink is a tiny, pink-skinned, humanoid fairy Pokémon with a round head, large sparkling blue eyes, and a sweeping tuft of pale pink hair curling to one side. It wears a simple, sleeveless purple-gray tunic over its petite body and stubby limbs. In its small hands, it clutches a crude, oversized, rusted gray-and-brown metal rattle shaped like a miniature hammer.
+
 Clutching a handmade iron rattle nearly as big as itself, this diminutive Pokémon endlessly beats scrap metal against boulders to forge a sturdier hammer. Bold and surprisingly quarrelsome, it cries loudly if its prized tool is stolen, yet eagerly trades blows with steel-eating predators twice its weight. Paldean blacksmiths leave stray bolts outside their workshops as lucky offerings, joking that every crooked nail in the region eventually ends up in a Tinkatink's nursery.
 
 ## Family
@@ -45,3 +49,4 @@ Tinkatink has Mold Breaker (Uncommon), allowing its moves to ignore opposing Abi
 
 - **Fake Out** *(Uncommon)* — Strikes first with +3 priority on its first turn out to deal light damage and guarantee a flinch.
 - **Covet** *(Uncommon)* — Attacks the target and steals its held item if Tinkatink is not currently holding one.
+

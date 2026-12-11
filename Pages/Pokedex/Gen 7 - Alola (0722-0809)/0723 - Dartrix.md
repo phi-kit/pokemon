@@ -2,6 +2,10 @@
 
 ![Dartrix](../../../Images/gen7/0723.jpg)
 
+## Description
+
+Dartrix is a slender, upright owl-like Pokémon with a cream-white face and body accented by a light-brown mantle across its back and shoulders. A swooping tuft of dark-green head feathers drapes across one side of its face like a stylish fringe, partially veiling its sharp, dark eyes, while a four-pointed green collar and ruffled leaf-like vest ring its neck and chest. Its elongated brown wings conceal green feathered undersides, ending in a flared dark-green tail and orange-brown feet.
+
 Fastidious to a fault, Dartrix spends idle hours preening its emerald plumage and tossing its sweeping crest whenever mud or sloppy battle tactics offend its pride. Beneath those manicured wings lie stiff, blade-edged feathers that it hurls with uncanny spin to curve around obstacles and pin distant targets. Trainers joke that raising one feels like mentoring a brooding adolescent aristocrat—for all its dramatic sighs, a single speck of grime on its collar can plunge it into a sulking slump.
 
 ## Family
@@ -46,3 +50,4 @@ Dartrix retains Overgrow as its standard Ability and the Rare line-exclusive Hid
 
 - **Leafage** *(Uncommon)* — A Grass-type physical attack that hurls sharp leaves at the target to deal reliable early-stage damage.
 - **Razor Leaf** *(Uncommon)* — A Grass-type physical move that slices both opposing Pokémon with sharp leaves and carries an increased critical-hit ratio.
+

@@ -2,6 +2,10 @@
 
 ![Manectric](../../../Images/gen3/0310.jpg)
 
+## Description
+
+A sleek, wolf-like quadruped with vivid sky-blue fur and sharp, jagged bursts of bright yellow fur jutting from its head, chest, and haunches. A towering, cone-shaped yellow mane sweeps backward like a lightning rod above fierce red eyes and a dark-tipped snout. Long, athletic legs and a crooked, bolt-shaped tail sharpen its dynamic profile.
+
 Shrouded in a jagged mane that bleeds high-voltage arcs, Manectric summons localized thunderheads directly above its hunting grounds and strikes with lightning-bolt speed. It rarely reveals itself to humans, preferring to den inside charred hollows where recent bolts have split ancient timber. Old storm-watchers compare it to the mythical thunder-beast Raiju, warning travelers that smelling ozone on a clear afternoon means a Manectric has already claimed the horizon.
 
 ## Family
@@ -48,3 +52,4 @@ Manectric retains Static, Lightning Rod (Uncommon), and Hidden Ability Minus (Un
 - **Overheat** *(Uncommon)* — Unleashes a scorching 130-power Fire-type blast for crucial coverage against Grass- and Steel-types, harshly lowering Special Attack.
 - **Volt Switch** *(Uncommon)* — Zaps the foe for Electric-type damage before immediately switching out to a teammate.
 - **Discharge** *(Uncommon)* — Shocks all adjacent Pokémon with a 30% paralysis chance.
+

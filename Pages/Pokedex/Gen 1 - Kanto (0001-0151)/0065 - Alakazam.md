@@ -2,6 +2,10 @@
 
 ![Alakazam](../../../Images/gen1/0065.jpg)
 
+## Description
+
+Alakazam is a tall, gaunt, angular yellow humanoid with brown armor plating across its chest, shoulders, forearms, and knees, and no tail. Its narrow, fox-like head is crowned by long pointed ears, two sweeping horn-like crests, and an extraordinarily long, flowing white mustache cascading down its chest. Lean, three-fingered hands clutch two bent silver spoons simultaneously, giving it a sharp, austere silhouette.
+
 Because its brain cells never stop multiplying, Alakazam attains an IQ said to surpass five thousand and retains perfect recall of every moment since its birth. Its frail muscles can scarcely support its oversized cranium, forcing it to levitate its own body with constant, effortless psychokinesis. Community lore often wonders why such a godlike intellect obeys human trainers at all—until one earns the rare honor of being gifted one of its spoons.
 
 ## Family
@@ -48,3 +52,4 @@ Alakazam possesses Synchronize (Uncommon), Inner Focus (Uncommon), and the Rare 
 - **Kinesis** *(Unique)* — The Abra line's exclusive spoon-bending move that lowers the opponent's accuracy by one stage.
 - **Expanding Force** *(Rare)* — Deals 80 base Psychic damage normally, but rises to 120 power and hits all opposing Pokémon when Psychic Terrain is active.
 - **Psychic** *(Uncommon)* — Assails the foe with 90 base special Psychic power and a 10% chance to lower Special Defense.
+

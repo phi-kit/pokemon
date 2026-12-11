@@ -2,6 +2,10 @@
 
 ![Minccino](../../../Images/gen5/0572.jpg)
 
+## Description
+
+Minccino is a tiny, chinchilla-like Pokémon with soft gray fur, a white chest tuft, and oversized, rounded ears lined with bright pink interiors and fluffy white fur tufts. Its round head features large, dark brown eyes, a tiny pink nose, and a small tuft of white fur on its crown. A long, exceptionally bushy gray tail with a white tip curls behind its delicate little paws.
+
 Pathologically tidy and endlessly energetic, Minccino wields its plush tail like a feather duster, sweeping dust from woodland burrows and polishing shiny pebbles until they gleam. It greets companions by affectionately brushing tails together, though even friendly rubs leave its partners spotless. Village innkeepers jokingly warn that inviting a wild Minccino inside for berries means forfeiting your peace until it has dusted every rafter beam and tucked your rugs straight.
 
 ## Family
@@ -42,3 +46,4 @@ Minccino has Cute Charm and the Uncommon Technician (boosting moves with 60 or l
 
 - **Tail Slap** *(Rare)* — Originally the signature attack of Minccino's line, slapping the target two to five times—always five hits for 125 total power under Skill Link.
 - **Tidy Up** *(Rare)* — Clears all entry hazards and Substitutes from both sides of the field while raising the user's Attack and Speed by one stage.
+

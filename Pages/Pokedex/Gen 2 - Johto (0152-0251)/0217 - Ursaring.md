@@ -2,6 +2,10 @@
 
 ![Ursaring](../../../Images/gen2/0217.jpg)
 
+## Description
+
+Ursaring is a towering, heavily muscled brown bipedal bear with massive shoulders, thick forearms ending in long curved claws, and a shaggy fur ruff along its back. A bold, bright-yellow circular ring stands out prominently in the center of its broad chest. Narrow, fierce eyes, a pale tan snout, and a wide fanged mouth give it a formidable silhouette.
+
 Despite its towering bulk, Ursaring scales massive conifers with startling grace, choosing high boughs as both dining tables and slumbering perches. Using an extraordinary sense of smell to sniff out subterranean delicacies, it snaps thick trunks cleanly in half with one swipe to shake down fruit. Mountaineers near Mt. Silver call it the 'Moon-Ringed Sovereign,' swearing that seeing its golden chest ring glimmer through midnight pines means you have already wandered into its territory.
 
 ## Family
@@ -42,3 +46,4 @@ Ursaring wields two status-driven Abilities: the Uncommon Guts (+50% Attack when
 
 - **Hammer Arm** *(Uncommon)* — Swings its massive bear paw down for 100-power Fighting damage while lowering its own Speed.
 - **Facade** *(Uncommon)* — Doubles to 140 base power when the user is burned, poisoned, or paralyzed, synergizing ruthlessly with Guts.
+

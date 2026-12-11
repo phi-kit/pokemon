@@ -2,6 +2,10 @@
 
 ![Lunala](../../../Images/gen7/0792.jpg)
 
+## Description
+
+Lunala is a towering, skeletal-winged bat-like Pokémon with a deep-indigo, star-speckled body framed by enormous, sweeping crescent-shaped wings trimmed in gleaming gold and studded with glowing, pale-blue circular orbs. A thin, white, ribbed thoracic frame wraps around its dark torso, while a bright golden crescent-moon crest crowns its starry-faced head above luminous crimson-pink eyes. Two delicate, crescent-tipped tail ribbons trail gracefully beneath its expansive silhouette.
+
 Revered as the beast that calls the moon, Lunala unfurls vast crescent wings that greedily drink in every nearby photon, plunging sunlit skies into sudden midnight. When its third eye gleams in Full Moon phase, it tears rifts into other worlds and unleashes the piercing Moongeist Beam. Folklore associates its spectral nature with total lunar eclipses and silver alchemy, warning island night-watchers that an unscheduled noon twilight heralds a messenger crossing between realms.
 
 ## Family
@@ -48,3 +52,4 @@ Lunala possesses the Unique Ability Shadow Shield, exclusive to itself. Shadow S
 
 - **Moongeist Beam** *(Unique)* — Lunala's signature Ghost-type special beam that emits a sinister ray of moonlight and completely ignores the target's Ability.
 - **Moonlight** *(Uncommon)* — A Fairy-type healing move that restores Lunala's HP so it can reactivate Shadow Shield.
+

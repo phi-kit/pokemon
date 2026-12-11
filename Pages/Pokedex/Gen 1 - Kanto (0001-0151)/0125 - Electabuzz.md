@@ -2,6 +2,10 @@
 
 ![Electabuzz](../../../Images/gen1/0125.jpg)
 
+## Description
+
+Electabuzz is a muscular, hunched bipedal humanoid covered in bright golden-yellow fur boldly patterned with jagged black lightning-bolt stripes across its torso, arms, legs, and forehead. Two small, black antenna-like horns with bulbous tips sprout from its head above fierce, narrowed crimson eyes and a fanged jaw. It has five-clawed hands, three-toed feet, and a long, sinuous black-and-yellow striped tail ending in a furry tuft.
+
 Drawn like a moth to humming substations, Electabuzz feasts on raw high-voltage current and sheds so much static that its striped hide glows ghostly blue in darkness. Two members converse by touching fingertips and trading crackling arcs, though power-grid operators routinely blame hungry packs for sudden citywide blackouts. Street rumors also remember its fierce, inexplicable rage at the sight of crimson—a territorial quirk immortalized in Dark City legends of unending duels with Scyther.
 
 ## Family
@@ -43,3 +47,4 @@ Electabuzz's standard Ability is Static (Uncommon, 30% paralysis on contact). It
 
 - **Follow Me** *(Rare)* — Draws all single-target opposing attacks toward Electabuzz in Double Battles, pairing well with Eviolite bulk.
 - **Cross Chop** *(Rare)* — A rare Egg move for an Electric-type that delivers a 100-power Fighting chop with an elevated critical-hit ratio to break Rock- and Steel-type counters.
+

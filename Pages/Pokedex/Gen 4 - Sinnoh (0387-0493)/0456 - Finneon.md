@@ -2,6 +2,10 @@
 
 ![Finneon](../../../Images/gen4/0456.jpg)
 
+## Description
+
+Finneon is a small, graceful fish Pokémon with a sleek navy-blue upper body, a pale sky-blue underside separated by a glowing neon-pink horizontal stripe, and bright pink accents around its large dark eyes. Its most distinctive anatomical feature is a pair of oversized, scalloped pectoral-and-caudal fins shaped like butterfly wings, patterned in deep blue with vibrant pink borders. Its streamlined, delicate body tapers smoothly into its fluttering, wing-like tail.
+
 Revered by sailors as the "Beautifly of the Sea," Finneon glides effortlessly through sunlit shallows by fluttering its twin, wing-shaped tail fins. Throughout the day, the vivid pink lines running along its body absorb solar radiance, allowing the small fish to shimmer with an ethereal luminescence once night falls over the waves. Coastal folklore holds that when thick sea fog blinds a fishing vessel, a ribbon of glowing Finneon rising toward the surface will faithfully guide lost crews back toward safe harbor.
 
 ## Family
@@ -43,3 +47,4 @@ Finneon can have Swift Swim, doubling its Speed in rain, or Storm Drain, an Unco
 
 - **Silver Wind** *(Uncommon)* — Stirs up powdery scales for 60 Bug-type damage with a 10% chance to raise all five of the user's primary stats by one stage.
 - **Tailwind** *(Uncommon)* — Whips up a turbulent breeze that doubles the Speed of the user's entire team for four turns.
+

@@ -2,6 +2,10 @@
 
 ![Sneasel](../../../Images/gen2/0215.jpg)
 
+## Description
+
+Sneasel is a sleek, dark slate-blue bipedal weasel with slender limbs and long, razor-sharp curved white claws on both its hands and feet. Bright-red feather-like plumes sprout from its left ear and fan out in three jagged tips as its tail. Small yellow oval gems gleam on its forehead and chest, contrasting with its sharp crimson eyes.
+
 Propped on razor-sharp claws tucked safely inside its paws until the moment of ambush, Sneasel stalks frosty pinewoods in cunning pairs. While one partner lures nesting bird Pokémon away from their roosts, the other darts in swiftly to pilfer unguarded eggs. Echoing old Kamaitachi legends of wind-riding weasels, highland villagers blame Sneasel for phantom chill-cuts left in fresh snow—silent signatures of thieves that vanish into alpine blizzards before dawn.
 
 ## Family
@@ -50,3 +54,4 @@ Sneasel has Inner Focus and Keen Eye as standard Abilities. Its Rare Hidden Abil
 - **Beat Up** *(Rare)* — Calls upon every healthy member of the user's party to pile on the target in a multi-hit Dark-type barrage.
 - **Triple Axel** *(Rare)* — Delivers up to three consecutive Ice-type kicks that escalate in power from 20 to 40 to 60 on each hit.
 - **Ice Shard** *(Uncommon)* — Hurls flash-frozen ice chunks that always strike first with +1 priority.
+

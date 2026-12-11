@@ -2,6 +2,10 @@
 
 ![Flygon](../../../Images/gen3/0330.jpg)
 
+## Description
+
+A sleek, serpentine dragon with vivid lime-green scales, a paler green underside, and broad, diamond-shaped emerald wings trimmed in bright crimson. Translucent crimson lens-like covers shield its large eyes, while two long, swept-back green antennae trail gracefully behind its head. Dark green bands ring its long tail, which ends in three crimson-edged diamond fronds.
+
 Known in ancient tales as the Desert Spirit, Flygon whips up blinding sandstorms with sweeping strokes of its diamond-shaped wings while red ocular domes shield its eyes from grit. The haunting, musical hum of its wingbeats echoes through swirling sand, enchanting lost travelers and luring careless prey alike. Though scholars still debate its draconic lineage versus insectoid ancestry, oasis dwellers leave offerings after storms, believing Flygon's singing wards off harsher wasteland perils.
 
 ## Family
@@ -46,3 +50,4 @@ Flygon's sole Ability is Levitate (Uncommon), rendering it immune to Ground-type
 - **Dragon Dance** *(Uncommon)* — Performs a mystic dance that raises both Attack and Speed by one stage each.
 - **Boomburst** *(Rare)* — A 140-power sound-based Normal-type blast learned via Vibrava, bypassing Substitutes.
 - **First Impression** *(Rare)* — A potent +2 priority 90-power Bug-type strike that only works on the user's very first turn after entering battle.
+

@@ -2,6 +2,10 @@
 
 ![Garchomp](../../../Images/gen4/0445.jpg)
 
+## Description
+
+Garchomp is a tall, imposing bipedal shark-dragon Pokémon with a sleek navy-blue hide, a bright crimson lower jaw and chest, and a golden-yellow star marking on its snout and belly. Two broad, jet-like horizontal horns protrude from the sides of its angular head, while massive, scythe-like white-spiked fins sweep back from its forearms. A tall dorsal fin, jagged calf fins, powerful three-clawed limbs, and a notched shark-like tail define its streamlined, apex silhouette.
+
 Folding its sleek body and scythe-like wings into a living jet, Garchomp tears across storm clouds at supersonic speeds while creating wind blades sharp enough to fell trees. Driven by primal speed and territorial pride, it hunts across arid canyons and snow-dusted peaks without tiring. Known to trainers as an unstoppable apex predator, community legend portrays Garchomp as the terrifying gold standard of Sinnoh champions—a dragon forged equally for sky and stone.
 
 ## Family
@@ -50,3 +54,4 @@ Garchomp's standard Ability is Sand Veil, an Uncommon trait raising evasion by 2
 - **Dragon Rush** *(Uncommon)* — Slams into the target with intimidating draconic force for 100 base power and a 20% chance to cause flinching.
 - **Scale Shot** *(Rare)* — Fires hardened scales two to five times for Dragon-type damage, raising the user's Speed by one stage while lowering Defense.
 - **Earthquake** *(Uncommon)* — Shakes the battlefield for 100-power physical Ground-type STAB damage hitting all adjacent Pokémon.
+

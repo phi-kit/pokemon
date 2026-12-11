@@ -2,6 +2,10 @@
 
 ![Gothita](../../../Images/gen5/0574.jpg)
 
+## Description
+
+Gothita is a tiny, bipedal humanoid Pokémon with a smooth lavender-pink face, large wide blue eyes, and bright red lips framed by a black, dress-like torso. Two crisp white bow-shaped feelers sit atop its head, with a third matching white bow adorning its neck like a collar. Stubby black limbs and a bell-shaped lower body give it a doll-like silhouette.
+
 Amplifying faint telepathic waves through the ribbon-like feelers crowning its head, Gothita often freezes mid-step to stare unblinkingly at empty air where nothing appears to stand. Researchers note that its fixed gaze tracks faint psychic ripples invisible to human eyes, sometimes startling the young Pokémon into sudden tears. Late-night trainer lore whispers that if a Gothita tilts its head and watches just over your shoulder, it is reading a shadow of tomorrow's grief.
 
 ## Family
@@ -43,3 +47,4 @@ Gothita has Frisk (revealing the opponent's held item) and the Uncommon Competit
 
 - **Psyshock** *(Uncommon)* — Materializes odd psychic waves that calculate damage using the user's Special Attack against the target's physical Defense.
 - **Future Sight** *(Uncommon)* — Foreshadows a 120-power Psychic-type strike that lands two turns later, punishing trapped targets.
+

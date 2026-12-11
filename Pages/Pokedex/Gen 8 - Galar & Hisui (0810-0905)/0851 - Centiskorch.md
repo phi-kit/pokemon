@@ -2,6 +2,10 @@
 
 ![Centiskorch](../../../Images/gen8/0851.jpg)
 
+## Description
+
+Centiskorch is a massive, sinuous radiator-centipede Pokémon with an elongated, segmented crimson body marked by glowing yellow circular vents down its dark-striped back. Translucent sheets of blazing orange-yellow fire flare dramatically like a mustache from its fierce yellow-eyed head and fan out like wings along its tail and flanks. Dozens of small yellow legs line its pale yellow underside beneath its towering, coiled silhouette.
+
 When Centiskorch heats up, its undulating body reaches roughly 1,500 degrees Fahrenheit, venting blistering waves from its glowing belly rings as it lashes out like a living whip. Despite its razor-sharp fangs and Flash Fire resilience in Galar's mines, it fiercely guards nesting Sizzlipede. Old foundry folklore claims its towering Gigantamax form inspired hearth-serpent tapestries, warning travelers that one provoked adult can turn an entire cavern into a roaring kiln.
 
 ## Family
@@ -50,3 +54,4 @@ Centiskorch features Flash Fire (Uncommon) to absorb Fire moves and White Smoke 
 - **Fire Lash** *(Rare)* — Lashes the foe with a burning whip for 80 physical Fire damage while guaranteeing a one-stage Defense drop.
 - **Lunge** *(Rare)* — An 80-power Bug-type physical tackle that reliably lowers the target's Attack by one stage.
 - **Coil** *(Rare)* — Boosts Centiskorch's Attack, Defense, and Accuracy by one stage, making Power Whip and Fire Lash even deadlier.
+

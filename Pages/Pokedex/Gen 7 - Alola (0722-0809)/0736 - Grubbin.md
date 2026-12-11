@@ -2,6 +2,10 @@
 
 ![Grubbin](../../../Images/gen7/0736.jpg)
 
+## Description
+
+Grubbin is a small, segmented larval insect Pokémon with a plump, cream-white cylindrical body and a rounded, pale-yellow head capsule. Two large, curved, orange-brown pincer-like mandibles jut forward from its mouth below small, dark, bead-like eyes. Tiny stubby legs line its underside, while small orange-yellow plates accent the sides of its rear segments.
+
 Armed with formidable mandibles, Grubbin gouges thick tree bark to drink sweet sap and excavates snug burrows beneath mossy roots. When threatened, it spits sticky silk threads to tangle foes or hoist itself onto safer branches. Interestingly, colonies deliberately congregate near Electric-type Pokémon to deter swooping Pikipek and Trumbeak. Trail guides treat dense Grubbin gatherings as living static detectors, knowing that wherever these sap-drunk larvae cluster safely, a crackling nest of higher-voltage guardians lurks nearby.
 
 ## Family
@@ -43,3 +47,4 @@ Grubbin has only the standard Bug-type Ability Swarm, which increases the power 
 
 - **Vice Grip** *(Uncommon)* — A Normal-type physical attack in which Grubbin clamps down on the target with its oversized mandibles.
 - **X-Scissor** *(Uncommon)* — A slashing Bug-type physical attack delivered by crossing its mandibles like scythes.
+

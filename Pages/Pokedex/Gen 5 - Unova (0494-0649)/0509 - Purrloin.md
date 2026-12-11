@@ -2,6 +2,10 @@
 
 ![Purrloin](../../../Images/gen5/0509.jpg)
 
+## Description
+
+Purrloin is a lithe, feline Pokémon with sleek purple fur, cream-colored paws, chest, and muzzle, and a narrow cream patch curving around its forehead. Its large, tilted green eyes feature dark lavender eyelids and sharp pupils, framed by pointed ears with pink interiors. A long, sinuous purple tail curls at the tip into a sharp, pink-accented hook.
+
 Purrloin disarms wary targets by batting its emerald eyes and performing clumsy, adorable tricks, only to swipe valuables the instant their guard drops. Its thefts are rarely driven by hunger; the mischievous feline simply delights in watching flustered victims search empty pockets. Streetlore across Castelia City warns tourists never to smile back at a stray Purrloin perched on a café awning. If cornered, it bristles with razor claws and slips cleanly into narrow shadow-strewn alleys.
 
 ## Family
@@ -44,3 +48,4 @@ Purrloin has Limber and the Uncommon ability Unburden, which doubles its Speed a
 
 - **Night Slash** *(Uncommon)* — Slashes the target the instant an opening appears with an increased critical-hit ratio.
 - **Assist** *(Rare)* — Randomly selects and executes a move known by one of the user's party members, famously boosted to priority by Prankster.
+

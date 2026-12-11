@@ -2,6 +2,10 @@
 
 ![Koffing](../../../Images/gen1/0109.jpg)
 
+## Description
+
+Koffing is a floating, lumpy purple sphere studded with several raised, crater-like circular vents that continuously billow pale yellowish-green smoke. Its wide face features heavy-lidded, cheerful eyes and a broad grin showing two pointed white upper fangs. Directly beneath its mouth is a prominent, pale cream skull-and-crossbones marking painted cleanly across its curved belly.
+
 Buoyed by volatile, lighter-than-air toxins swirling inside its thin hide, Koffing drifts lazily around landfills and industrial vents while gorging on rotting refuse. Whenever temperature rises or a foe startles it, the skull-marked sac swells visibly, venting noxious fumes that bring tears to the eyes before threatening a violent explosion. Urban ecologists view its hazard emblem as nature’s own chemical warning label, born from Kanto’s rapid smokestack era just like feral Grimer.
 
 ## Family
@@ -43,3 +47,4 @@ Koffing has Levitate (Uncommon, granting Ground immunity), Neutralizing Gas (Uni
 
 - **Clear Smog** *(Uncommon)* — Fires a 50-power Poison cloud that never misses and immediately wipes all stat changes from the target.
 - **Destiny Bond** *(Rare)* — Forces an opposing attacker to faint alongside Koffing if it knocks Koffing out before the next turn.
+

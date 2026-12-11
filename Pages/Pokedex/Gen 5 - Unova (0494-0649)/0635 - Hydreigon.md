@@ -2,6 +2,10 @@
 
 ![Hydreigon](../../../Images/gen5/0635.jpg)
 
+## Description
+
+Hydreigon is a massive, floating three-headed dragon Pokémon with a deep navy-blue body striped with magenta bands across its belly and a thick, ruffled collar of black fur circling its neck. Its central head bears fierce red eyes and a crown of six jagged black-and-magenta crests, while its two arms terminate in smaller, eyeless blue dragon heads framed by black ruffs. Six tattered, wing-like black appendages fan out dramatically behind its hovering, legless lower body.
+
 Sweeping through storm-wracked skies on six tattered wings, Hydreigon treats anything that moves as an immediate threat to obliterate. Its twin arm-heads lack independent brains, snapping blindly at commands issued by the calculating central skull. Mythic chronicles still preserve tales of warlords mistaking this three-headed terror for a flying fortress, echoing whispers of its tank-inspired origin. Only trainers who raise a Hydreigon from a gentle egg ever see its destructive fury mellow into fiercely loyal guardianship.
 
 ## Family
@@ -46,3 +50,4 @@ Hydreigon sheds Hustle upon evolution and gains the Uncommon Levitate as its sol
 - **Draco Meteor** *(Rare)* — Summons 130-power Dragon-type meteors off Hydreigon's 125 base Special Attack at the cost of harshly lowering its own Special Attack.
 - **Nasty Plot** *(Uncommon)* — Sharply boosts Hydreigon's Special Attack by two stages, enabling devastating late-game sweeps.
 - **Dark Pulse** *(Uncommon)* — Emits a horrible aura of dark thoughts for reliable 80-power Dark STAB with a 20% flinch rate.
+

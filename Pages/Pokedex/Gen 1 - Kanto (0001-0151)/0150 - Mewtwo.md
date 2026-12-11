@@ -2,6 +2,10 @@
 
 ![Mewtwo](../../../Images/gen1/0150.jpg)
 
+## Description
+
+Mewtwo is a tall, sleek, humanoid feline-like psychic creature with smooth pale gray-lavender skin, a sculpted white-toned torso, and a thick, vibrant purple belly extending seamlessly into a long, powerful purple tail. Its sharp, angular head features two blunt horn-like ears, intense narrowed purple eyes, and a distinct fleshy tube looping cleanly from the back of its skull into its upper spine. Slender limbs ending in three bulbous-tipped fingers and long, three-toed feline feet give it an imposing, alien poise.
+
 Engineered in the secret laboratories of Cinnabar Island from the spliced DNA of Mew, Mewtwo possesses savage psychic power honed solely for combat by scientists who never taught it compassion. Haunted by relentless questions about its unnatural origin, it shattered its creators' mansion and retreated into the pitch-black labyrinths of Cerulean Cave. Trainer legends speak of Mewtwo with solemn awe—a solitary, brooding titan whose cold telekinetic gaze asks whether a creature born in a test tube truly possesses a soul.
 
 ## Family
@@ -48,3 +52,4 @@ Mewtwo's standard Ability is Pressure (Rare, forcing opposing moves to consume 2
 - **Psystrike** *(Unique)* — Mewtwo's signature 100-power special Psychic attack that calculates damage using the target's physical Defense stat, obliterating special walls like Blissey.
 - **Aura Sphere** *(Rare)* — Fires an 80-power special Fighting blast of aura that never misses, covering Dark- and Steel-type counters.
 - **Recover** *(Uncommon)* — Restores 50% of Mewtwo's max HP on demand, fueling Calm Mind and Nasty Plot setups.
+

@@ -2,6 +2,10 @@
 
 ![Smoochum](../../../Images/gen2/0238.jpg)
 
+## Description
+
+Smoochum is a tiny, petite pink-skinned humanoid with a disproportionately large head, plump full pink lips, and wide, glossy eyes with long lashes. Thick, wavy blonde hair parts cleanly in the middle and drapes past its shoulders in rounded curls. A small, sleeveless pink shift covers its tiny torso above stubby little feet.
+
 Because its lips hold its sharpest sense of touch, Smoochum gently kisses unfamiliar objects to learn their texture before ever trusting its eyes. Fastidious by nature, it lingers beside clear frozen pools to wipe away smudges and admire its own reflection. Winter villagers often smile upon finding rings of tiny lip prints pressed into frost-covered stones, joking that young Smoochum leave signatures wherever nature offers a worthy mirror.
 
 ## Family
@@ -43,3 +47,4 @@ Smoochum has Oblivious and the Uncommon Ability Forewarn, which reveals the oppo
 
 - **Sweet Kiss** *(Uncommon)* — Plants a charming kiss on the target to inflict confusion.
 - **Perish Song** *(Rare)* — Sings an eerie melody that faints all Pokémon on the field after three turns unless they switch.
+

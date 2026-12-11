@@ -2,6 +2,10 @@
 
 ![Vullaby](../../../Images/gen5/0629.jpg)
 
+## Description
+
+Vullaby is a small, plump vulture-chick Pokémon with a pale pink bald head, dark-brown feathered wings, and a small white tuft on its crown. Its lower torso is encased in a cracked, oversized ivory eggshell resembling a skull-patterned diaper, complete with a small bone tucked onto its head. Wide eyes, a hooked beak, and pale pink talons give it a compact, waddling shape.
+
 Because its wings are still too stubby for sustained flight, Vullaby scampers across barren badlands wearing a discarded skull over its tail like makeshift armor. As it grows, it constantly searches canyons for larger, sturdier bone plates to replace the ones it outgrows. Desert scavengers whisper unsettling rumors that some of those oversized shells once belonged to fallen Marowak or wandering prey. Despite that grim silhouette, Vullaby chases shiny pebbles with all the clumsy curiosity of a fledgling.
 
 ## Family
@@ -44,3 +48,4 @@ Vullaby features Big Pecks and the Uncommon Overcoat (blocking weather damage an
 
 - **Foul Play** *(Uncommon)* — Uses the opponent's Attack stat against them for Dark-type damage, letting defensive Vullaby hit hard without Attack investment.
 - **Mirror Move** *(Rare)* — Counters by copying and executing the last move directed at Vullaby.
+

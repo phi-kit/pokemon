@@ -2,6 +2,10 @@
 
 ![Vanilluxe](../../../Images/gen5/0584.jpg)
 
+## Description
+
+Vanilluxe is a large, floating twin-headed ice Pokémon built on a broad, faceted pale-blue icicle base topped by two side-by-side swirling scoops of white snow. Each snowy head displays its own pair of blue eyes, icy cheek diamonds, and distinct expression, with a frosty cylindrical ice-straw jutting diagonally from the right head. Jagged crystal shards rim its middle waist where snow meets ice.
+
 Formed when two Vanillish fuse together under bitter polar gales, Vanilluxe swallows vast quantities of water and atmospheric vapor to brew blizzards within its twin cores. When both heads grow furious in unison, it unleashes howling snowstorms capable of burying entire mountain passes within minutes. Ancient winter legends portray Vanilluxe as a capricious frost spirit whose twin mouths argue over which valley deserves an early freeze. Even seasoned explorers treat sudden twin-peaked snowdrifts with cautious respect.
 
 ## Family
@@ -44,3 +48,4 @@ Vanilluxe upgrades to the Rare standard ability Snow Warning, which automaticall
 - **Aurora Veil** *(Rare)* — Usable only in hail or snow, halves both physical and special damage taken by Vanilluxe's team for five turns.
 - **Freeze-Dry** *(Rare)* — Breaks straight through bulky Water-type switch-ins by dealing super-effective Ice-type special damage.
 - **Blizzard** *(Uncommon)* — A 110-power spread Ice-type storm that bypasses accuracy checks under Vanilluxe's Snow Warning.
+

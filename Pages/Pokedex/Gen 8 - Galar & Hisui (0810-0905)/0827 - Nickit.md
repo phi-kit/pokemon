@@ -2,6 +2,10 @@
 
 ![Nickit](../../../Images/gen8/0827.jpg)
 
+## Description
+
+Nickit is a slender, small fox-like Pokémon with rich russet-orange fur across its back, head, and slender legs, accented by cream fur on its chest, belly, and lower face. Dark brown fur forms a sleek bandit-like mask across its amber eyes and coats its pointed ears and slender paws. Its most striking feature is an oversized, sweeping dark-brown-and-orange tail shaped like a thick broom.
+
 Clever and light-footed, Nickit sneaks into berry caches and orchards to pilfer food right out from under other Pokémon's noses. Whenever it flees across muddy lanes or fresh snow, it sweeps its plush, bushy tail behind it to erase every last paw print. Streetwise villagers joke that if your pantry feels mysteriously lighter by dawn, a pair of gleaming amber eyes was watching from the garden hedge hours before.
 
 ## Family
@@ -44,3 +48,4 @@ Nickit can have Run Away or Unburden (Uncommon), which doubles its Speed once it
 
 - **Beat Up** *(Rare)* — A multi-hit Dark-type physical attack that strikes once for each healthy, non-statused Pokémon in the user's party.
 - **Quick Guard** *(Rare)* — A Fighting-type defensive move that protects Nickit and its ally from increased-priority attacks for the turn.
+

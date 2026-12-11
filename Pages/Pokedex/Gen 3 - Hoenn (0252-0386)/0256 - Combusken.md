@@ -2,6 +2,10 @@
 
 ![Combusken](../../../Images/gen3/0256.jpg)
 
+## Description
+
+A lean, bipedal bird with orange feathers across its torso and head, contrasted by thick yellow plumage around its thighs and flared wrists. A swept-back crest of three yellow feathers crowns its head, and a stubby, hooked yellow beak sits beneath fierce, dark-rimmed eyes. Long, muscular orange legs end in three sharp, pale talons.
+
 Forged by relentless sprints across rugged hillsides and scorching plains, Combusken develops muscular legs capable of unleashing ten blistering kicks in a single second. Before striking, it lets loose piercing, resonant cries that rattle opponents while sharpening its own fighting spirit to a razor edge. Martial artists in Hoenn’s remote dojos claim traditional rapid-kick forms were first copied from watching wild flocks spar at sunrise. Even amidst intense bouts, its internal flame surges hotter with every breath, scorching the air around its talons.
 
 ## Family
@@ -44,3 +48,4 @@ Combusken retains Blaze as its standard Ability to supercharge its flames in eme
 
 - **Sky Uppercut** *(Rare)* — Delivers a soaring Fighting-type uppercut that can even strike opponents suspended high in the air during Fly or Bounce.
 - **Double Kick** *(Uncommon)* — Strikes the target twice in rapid succession with swift Fighting-type kicks, breaking through Sturdy and Focus Sash.
+

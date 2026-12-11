@@ -2,6 +2,10 @@
 
 ![Giratina](../../../Images/gen4/0487.jpg)
 
+## Description
+
+Giratina is a massive, imposing dragon Pokémon with a dark charcoal-gray segmented body, bold crimson-and-black striped accents along its neck, and gleaming golden rib-like armor plates and a horned crown framing its fierce red eyes. In its Altered Forme, it stands on six stout, golden-clawed legs with two colossal, jagged black ghost-like wings tipped with bright crimson claws unfurling from its back. In its Origin Forme, its body elongates into a hovering, serpentine silhouette with six sweeping, red-tipped shadow tendrils trailing behind it.
+
 Banished by Arceus for its untamed violence, Giratina rules the inverted Distortion World, where gravity twists sideways and neither time nor space obeys mortal law. From beyond reflective surfaces, it silently monitors the physical universe, shifting between its grounded Altered Forme and serpentine Origin Forme whenever it crosses dimensional thresholds. Scholars equate Giratina with cosmic antimatter—a fallen sentinel whose rebellion masks a vital role in absorbing reality's darkest instability.
 
 ## Family
@@ -49,3 +53,4 @@ Giratina's Altered Forme has Pressure, an Uncommon Ability doubling enemy PP usa
 - **Shadow Force** *(Unique)* — Giratina's signature move; vanishes into the Distortion World on turn one and strikes on turn two for 120 physical Ghost-type power, breaking right through Protect and Detect.
 - **Aura Sphere** *(Rare)* — Fires an unerring 80-power Fighting-type blast of aura that covers its Dark-type opponents.
 - **Hex** *(Uncommon)* — A special Ghost-type attack that doubles from 65 to 130 base power against statused foes, pairing well with Will-O-Wisp.
+

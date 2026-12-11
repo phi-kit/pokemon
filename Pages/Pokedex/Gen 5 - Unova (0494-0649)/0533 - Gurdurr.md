@@ -2,6 +2,10 @@
 
 ![Gurdurr](../../../Images/gen5/0533.jpg)
 
+## Description
+
+Gurdurr is a muscular, broad-chested humanoid Pokémon with gray skin, thick pink-red vein-like ridges across its massive arms and torso, and a rounded bulbous red nose. A pronounced, clown-like hair ridge curves across the top of its head, and a dark-gray shorts-like marking wraps around its waist. It grips a heavy, dark-gray steel I-beam propped effortlessly against its shoulder.
+
 Trading wood for solid iron, Gurdurr swings a massive steel girder effortlessly, boasting muscles so densely packed that an entire troupe of wrestlers could not budge it an inch. Proud and theatrical, it gathers with rivals in forest clearings to flex its physique and compare the balance of its beams. Ironworkers say its crimson markings mimic rust-proof primer, and local bridge lore paints Gurdurr as a stern foreman testing every girder's mettle.
 
 ## Family
@@ -43,3 +47,4 @@ Gurdurr carries the powerhouse trio of Guts, the Uncommon Sheer Force, and the U
 
 - **Drain Punch** *(Uncommon)* — Delivers a heavy Fighting-type punch that restores HP equal to half the damage dealt, boosted by Iron Fist or Guts.
 - **Mach Punch** *(Uncommon)* — Strikes first with a blindingly fast priority Fighting-type punch to finish off faster opponents.
+

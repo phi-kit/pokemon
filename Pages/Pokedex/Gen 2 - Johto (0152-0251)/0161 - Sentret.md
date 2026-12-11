@@ -2,6 +2,10 @@
 
 ![Sentret](../../../Images/gen2/0161.jpg)
 
+## Description
+
+Sentret is a small, plump brown mammal with a round torso, stubby paws, and two tall, pointed ears tipped in dark brown. A pale tan oval patch marks its belly, matching the bright ring encircling the middle of its thick, striped tail. Its wide, dark eyes and tiny pink nose sit on a compact, rounded face.
+
 Perpetually anxious, Sentret props itself high on its coiled, springy tail to survey rolling meadows for circling aerial predators. When danger approaches, it lets out piercing barks and drums its tail against the soil to send frantic warning tremors through nearby burrows. Field folklore notes that Sentret colonies maintain strict midnight sentry rotations, leaving any lonely individual deeply restless until a partner takes watch. Country travelers take comfort in spotting a calm Sentret upright by the roadside, treating its relaxed posture as nature's all-clear.
 
 ## Family
@@ -42,3 +46,4 @@ Sentret has the standard Abilities Run Away and Keen Eye, allowing guaranteed es
 
 - **Follow Me** *(Rare)* — Draws the attention of all opposing Pokémon in Double Battles, forcing single-target moves to strike the user instead.
 - **Super Fang** *(Uncommon)* — Chomps down with sharp incisors to slice away exactly half of the target's remaining HP regardless of defenses.
+

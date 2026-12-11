@@ -2,6 +2,10 @@
 
 ![Stonjourner](../../../Images/gen8/0874.jpg)
 
+## Description
+
+Stonjourner is a towering, monolithic stone Pokémon built from massive, weathered gray megalith slabs stacked into a blocky humanoid frame resembling a standing arch. Two immense, pillar-like leg stones support a broad horizontal torso slab etched with simple geometric white eyes and a blocky mouth, while a smaller capstone forms its head. Heavy, rectangular stone arms hang at its sides, completing its ancient, architectural silhouette.
+
 Once a year at a precise seasonal moment, wild Stonjourner gather in circular formations across open plains, standing motionless as they measure the sun's arc through the sky. Though these colossal stone pillars usually live placid lives powered by Power Spot energy, their sweeping legs deliver earth-shaking stomps when provoked. Archaeologists on Route 10 have long debated whether ancient Galarians built stone circles to honor Stonjourner, or whether the Pokémon themselves served as the region's living calendars.
 
 ## Family
@@ -44,3 +48,4 @@ Stonjourner has only one Ability, Power Spot (Unique). While Stonjourner is on t
 - **Heat Crash** *(Rare)* — Uses Stonjourner's towering 520 kg weight to deal up to 120-power Fire-type physical coverage against lighter foes.
 - **Wide Guard** *(Rare)* — Shields Stonjourner and its allies from spread attacks like Earthquake and Heat Wave for the turn.
 - **Stone Edge** *(Uncommon)* — A 100-power Rock-type physical strike with a heightened critical-hit ratio.
+

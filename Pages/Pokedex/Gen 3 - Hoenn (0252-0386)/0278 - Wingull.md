@@ -2,6 +2,10 @@
 
 ![Wingull](../../../Images/gen3/0278.jpg)
 
+## Description
+
+A petite, plump seabird with snowy white feathers and exceptionally long, narrow wings tipped with broad sky-blue bands. A wide, blunt yellow beak marked with a black tip sits between tiny black eyes on its rounded head. Two small, pale webbed feet barely extend beneath its compact body.
+
 Built like a living glider, Wingull locks its long wings flat to ride ocean updrafts without flapping, effortlessly skimming waves for fish and stray scraps. It nests along sheer seaside cliffs, tucking prized morsels and shiny trinkets into hidden crevices across the rocks. Hoenn dockworkers swear these gulls remember every kind sailor's face, and seaside folklore insists their cliffside hoards double as secret charts of coastal currents. Even seasoned captains toss them salted berries for luck before leaving harbor.
 
 ## Family
@@ -45,3 +49,4 @@ Wingull has Keen Eye to prevent accuracy drops and Hydration (Uncommon), which c
 
 - **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water at the target that carries a 20% chance to inflict confusion.
 - **Air Slash** *(Uncommon)* — Slices the opponent with a blade of compressed air for Flying-type special damage with a 30% flinch chance.
+

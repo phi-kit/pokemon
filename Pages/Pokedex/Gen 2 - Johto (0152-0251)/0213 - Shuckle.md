@@ -2,6 +2,10 @@
 
 ![Shuckle](../../../Images/gen2/0213.jpg)
 
+## Description
+
+Shuckle is a small, plump creature tucked inside a smooth, rounded bright-red shell dotted with numerous circular white-rimmed holes. Its soft, noodle-like yellow head and four flexible, limbless yellow appendages emerge from the openings in the shell. Small black oval eyes and a tiny curved mouth sit on its rounded yellow head.
+
 Tucked beneath mossy boulders, Shuckle packs stolen berries inside its jar-like shell, where slow fermentation and digestive juices transform them into prized Berry Juice. Though sluggish and seemingly harmless, its carapace ranks among the toughest shields in nature, shrugging off blows that would shatter stone. Trainers everywhere repeat the old battle proverb never to underestimate a Shuckle, whispering of ancient apothecary brews hidden inside its shell and freakish counterstrikes capable of felling titans.
 
 ## Family
@@ -44,3 +48,4 @@ Shuckle carries Sturdy and Gluttony as standard Abilities. Its Rare Hidden Abili
 - **Power Trick** *(Rare)* — Swaps the user's Attack and Defense stats, temporarily turning Shuckle's legendary 230 base Defense into catastrophic offensive power.
 - **Power Split** *(Rare)* — Averages the user's abysmal Attack and Special Attack with the target's, crippling heavy hitters.
 - **Sticky Web** *(Rare)* — Weaves a speed-lowering web hazard across the opposing side of the field.
+

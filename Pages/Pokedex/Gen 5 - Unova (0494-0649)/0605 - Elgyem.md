@@ -2,6 +2,10 @@
 
 ![Elgyem](../../../Images/gen5/0605.jpg)
 
+## Description
+
+Elgyem is a small, bipedal alien-like Pokémon with a pale turquoise-green body, an oversized elongated oval head, and glowing yellow oblong eyes. Bold vertical dark ridges divide its tall forehead, while its short arms end in three distinct colored fingertips—red, yellow, and green. Its tiny, tapered lower body and stubby legs give it a classic miniature extraterrestrial silhouette.
+
 First sighted near a desert crash site fifty years ago, Elgyem wields immense psychic power capable of squeezing an opponent's brain until blinding headaches ensue. Its glowing, three-fingered hands pulse in rhythmic sequences that cryptozoologists suspect encode star charts rather than spoken language. Fans of Unovan mysteries have long linked its sudden arrival to the Desert Resort's buried relics and distant Ultra Wormholes, whispering that Elgyem monitors humanity from behind blank, unblinking eyes. Even television screens near its roosts dissolve into uncanny static.
 
 ## Family
@@ -43,3 +47,4 @@ Elgyem features the Uncommon Telepathy (blocking damage from allied spread moves
 
 - **Simple Beam** *(Rare)* — Fires a mysterious psychic beam that overwrites the target's ability with Simple, doubling all stat changes applied to it.
 - **Synchronoise** *(Rare)* — Unleashes a 120-power Psychic-type shock wave that only damages Pokémon sharing a type with the user.
+

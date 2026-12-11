@@ -2,6 +2,10 @@
 
 ![Scream Tail](../../../Images/gen9/0985.jpg)
 
+## Description
+
+Scream Tail is a round, bipedal, pastel-pink puffball Pokémon with a long, wildly flowing mane of bubblegum-pink hair cascading down its back like a feathered tail, accented by red stripes near the tips. Its large, pointed cat-like ears and huge, bright-yellow eyes with dark vertical pupils sit above a wide, snarling mouth lined with sharp white fangs. Tiny stubby arms and small pink feet support its plump, floating-looking torso.
+
 Despite sharing Jigglypuff's round silhouette, Scream Tail is a ferocious Paradox Pokémon crowned with a wild, flowing pink mane and jagged fangs. Where its modern counterpart lulls foes to sleep with gentle melodies, this aggressive creature unleashes ear-splitting ultrasonic shrieks that rattle Area Zero's cavern walls. Explorers whisper that Jigglypuff's soothing lullaby must have softened over millions of years from these primal war cries designed to stun apex beasts. Even seasoned researchers cover their ears when Scream Tail's fiery yellow eyes narrow in the gloom.
 
 ## Family
@@ -46,3 +50,4 @@ Scream Tail exclusively carries Protosynthesis (Rare, shared among Ancient Parad
 - **Boomburst** *(Rare)* — Unleashes a deafening 140-power sound-based blast that hits every adjacent Pokémon on the field.
 - **Wish** *(Uncommon)* — Passes massive healing equal to half of Scream Tail's high HP pool to itself or a teammate on the following turn.
 - **Encore** *(Uncommon)* — Forces the target to repeat its last used move for three turns, locking foes into disadvantageous actions.
+

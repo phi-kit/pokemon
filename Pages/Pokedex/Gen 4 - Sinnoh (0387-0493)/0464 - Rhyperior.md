@@ -2,6 +2,10 @@
 
 ![Rhyperior](../../../Images/gen4/0464.jpg)
 
+## Description
+
+Rhyperior is a colossal, heavily armored bipedal rhinoceros Pokémon with a rugged charcoal-gray hide plated in bright orange rocky armor across its chest, shoulders, waist, and massive forearms. Two thick beige drill-like horns jut from its snout—one large and one smaller—beneath fierce crimson eyes and jagged orange brow ridges. Its bulky, cannon-like forearms end in three-fingered hands, balanced by pillar-like legs and a thick tail tipped with a heavy orange-and-gray mace.
+
 Encased in terracotta-colored plating tough enough to deflect volcanic eruptions, Rhyperior functions like living siege artillery along jagged mountain slopes. By flexing the powerful muscles in its arms, it loads rocks into the cavities of its palms and launches them like cannonballs—occasionally firing a startled Geodude by mistake in the heat of battle. Veteran miners recount tales of ancient Rhyperior shattering whole granite cliffs in a single barrage, leaving thunderous echoes that villagers mistook for waking volcanoes.
 
 ## Family
@@ -47,3 +51,4 @@ Rhyperior has Lightning Rod, an Uncommon Ability that redirects Electric-type mo
 - **Rock Wrecker** *(Rare)* — Originally Rhyperior's signature move; hurls a massive boulder for 150 physical Rock-type damage, requiring a turn to recharge afterward.
 - **Horn Drill** *(Rare)* — Spins its drill horn like a bore to knock out the opponent in a single hit if it connects.
 - **Megahorn** *(Uncommon)* — Rams the target with its formidable horn for 120 physical Bug-type coverage damage.
+

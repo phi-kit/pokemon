@@ -2,6 +2,10 @@
 
 ![Nacli](../../../Images/gen9/0932.jpg)
 
+## Description
+
+Nacli is a tiny, blocky rock Pokémon shaped like a single pale brown cube of halite with a jagged white salt-crystal cap resting on top like a mushroom dome. Its flat front face displays two small, bright orange square eyes and a tiny horizontal slit for a mouth. Two minuscule, stubby brown rock feet protrude from the bottom corners of its cubical body.
+
 Born deep within subterranean strata of compressed rock salt, Nacli wanders arid trails while shedding fine crystalline grains from its cubic body. Ancient miners prized this tiny Rock-type not merely as a walking seasoning vein, but as a living barometer that stayed dry and sturdy before cave-ins. Thanks to its Purifying Salt, noxious status ailments slide right off its mineral shell like water off stone. Travel-worn prospectors still swear that following a Nacli's faint white trail inevitably leads to hidden desert springs.
 
 ## Family
@@ -43,3 +47,4 @@ Nacli boasts the signature Ability Purifying Salt (Unique to its line), granting
 
 - **Smack Down** *(Uncommon)* — Throws a projectile to deal Rock-type damage and knock airborne or Levitating foes down to the ground.
 - **Stealth Rock** *(Uncommon)* — Scatters pointed stones around the opposing team that deal Rock-type damage to foes switching in.
+

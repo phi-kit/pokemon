@@ -2,6 +2,10 @@
 
 ![Metang](../../../Images/gen3/0375.jpg)
 
+## Description
+
+A broad, hovering metallic body shaped like a flattened steel-blue saucer, marked across its center by a sharp, X-shaped silver cross. Two thick, articulated metallic arms ending in three massive gray claws extend from its sides, while glowing crimson eyes glare from beneath its armored brow. Twin rear spikes jut backward from its heavy, geometric chassis.
+
 Born when two Beldum fuse magnetically into a single armored frame, Metang links dual brains through a pulsing electromagnetic nervous system to amplify fierce psychic power. Its metallic plating shrugs off collisions with supersonic aircraft without a scratch, letting it cleave high-altitude winds with clawed arms tucked neatly back. Aviation lore tells of radar operators tracking ghostly twin-core signatures racing beside storm-chasing jets, marveling at the cold precision of its synchronized hive mind.
 
 ## Family
@@ -45,3 +49,4 @@ Metang retains Clear Body (Uncommon) to block all opposing stat drops and Hidden
 
 - **Meteor Mash** *(Rare)* — Strikes like a falling meteor for 90-power Steel-type physical damage with a 20% chance to raise the user's Attack.
 - **Bullet Punch** *(Uncommon)* — Delivers a rapid-fire +1 priority Steel-type punch.
+

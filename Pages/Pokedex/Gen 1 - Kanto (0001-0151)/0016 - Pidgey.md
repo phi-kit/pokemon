@@ -2,6 +2,10 @@
 
 ![Pidgey](../../../Images/gen1/0016.jpg)
 
+## Description
+
+Pidgey is a small, plump songbird with warm brown plumage across its back and wings, a pale cream belly and face, and a short, swept-back crest of brown-and-cream feathers on its head. Distinct black markings frame its dark eyes and sweep backward like a mask, contrasting with its short, hooked pinkish-gray beak. Its rounded wings fold neatly over a short, notched brown tail, supported by slender pinkish-gray feet with three forward toes.
+
 Docile by nature and common across grassy plains and suburban eaves, Pidgey prefers to avoid confrontation by kicking up blinding clouds of dust with rapid wingbeats when startled in tall grass. An uncanny sense of direction guides it effortlessly back to its home nest no matter how far winds blow it off course. Long before digital networks linked Kanto's cities, couriers relied on trained Pidgey for urgent dispatches, and old postmasters swear the birds still remember forgotten mountain mail routes.
 
 ## Family
@@ -44,3 +48,4 @@ Pidgey's standard Abilities are Keen Eye (preventing accuracy loss) and Tangled 
 
 - **Feather Dance** *(Uncommon)* — Covers the target in down feathers to harshly lower its Attack stat by two stages.
 - **Mirror Move** *(Rare)* — Copies and immediately counters with the last move directed at the user.
+

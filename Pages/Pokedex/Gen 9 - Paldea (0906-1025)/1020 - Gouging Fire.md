@@ -2,6 +2,10 @@
 
 ![Gouging Fire](../../../Images/gen9/1020.jpg)
 
+## Description
+
+Gouging Fire is a massive, quadrupedal, prehistoric dragon-lion Pokémon with dark reddish-brown fur, rocky gray plates, and a colossal, flaring, triceratops-like crimson-and-gold bone frill framing its head. Thick, blazing orange-and-yellow flames billow wildly from its mane and back, contrasting with its sharp white fangs and fierce, glowing golden eyes. Heavy, armored legs with dark metallic shackles and a flowing, flame-tipped tail emphasize its formidable, volcanic build.
+
 Crowned by a jagged volcanic crest reminiscent of Entei, Gouging Fire charges across ancient magma vents while its blazing mane flares under Protosynthesis. Few witnesses survive its Burning Bulwark, an incandescent shield that sears any attacker bold enough to strike it directly. Sightings of this fierce Paradox reptile remain confined to Area Zero's deepest strata and dubious paranormal magazines. Like its fellow ancient beasts, researchers wonder whether it is a true Cretaceous ancestor or a fiery myth pulled into flesh by Tera crystals.
 
 ## Family
@@ -45,3 +49,4 @@ Gouging Fire exclusively possesses Protosynthesis (Rare, shared among Ancient Pa
 - **Burning Bulwark** *(Unique)* — Gouging Fire's signature +4 priority protective move blocks incoming attacks for the turn and inflicts a burn on any opponent that makes direct contact.
 - **Flare Blitz** *(Uncommon)* — Unleashes a sun-boosted 120-power Fire-type STAB tackle with recoil damage.
 - **Dragon Dance** *(Uncommon)* — Raises both Attack and Speed by one stage each to turn Gouging Fire into a durable sweeper.
+

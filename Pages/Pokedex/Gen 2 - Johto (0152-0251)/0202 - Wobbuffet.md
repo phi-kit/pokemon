@@ -2,6 +2,10 @@
 
 ![Wobbuffet](../../../Images/gen2/0202.jpg)
 
+## Description
+
+Wobbuffet is a tall, plump, sky-blue punching-bag-shaped biped with flat, paddle-like arms and four stubby, rounded feet. Its face is frozen in a tightly squinted expression with closed, pinched eyes and a wavy, puckered mouth. Extending from behind its body is a jet-black tail bearing two stark white eyes.
+
 Dwelling in pitch-black caves until dusk, Wobbuffet endures relentless assaults without ever throwing the first punch, swelling its rubbery blue body to rebound double the impact. Yet the moment a foe targets its ink-black tail, this otherwise placid Pokémon flies into a desperate counterattack. Generations of trainers and researchers have long suspected the truth behind this quirk: the bright blue torso is merely a resilient decoy, while the watchful, wide-eyed tail is the true brain pulling the strings.
 
 ## Family
@@ -44,3 +48,4 @@ Wobbuffet is defined by its Rare Ability Shadow Tag, which traps opposing non-Gh
 - **Counter** *(Uncommon)* — Absorbs a physical attack and returns double the damage inflicted directly back to the attacker.
 - **Mirror Coat** *(Rare)* — Absorbs a special attack and reflects twice the damage taken back at the foe.
 - **Destiny Bond** *(Uncommon)* — Forces the opponent to faint alongside Wobbuffet if it lands a knockout blow before Wobbuffet's next turn.
+

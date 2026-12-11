@@ -2,6 +2,10 @@
 
 ![Iron Leaves](../../../Images/gen9/1010.jpg)
 
+## Description
+
+Iron Leaves is a sleek, quadrupedal, robotic antelope Pokémon with polished, metallic emerald-green and white armor plating, slender jointed legs, and glowing neon-pink energy accents. Its narrow, armored head features a glossy black faceplate with bright magenta LED eyes and sweeping, translucent, glowing pink blade-like horns. Sharp, glowing magenta leaf-blades flare out from its shoulders and neck collar, giving it a fast, razor-edged profile.
+
 Gleaming with smooth metallic armor that mirrors the Violet Book's speculative illustration, Iron Leaves glides effortlessly across forests and plains using glowing energy blades formed along its body. Powered by Quark Drive on Electric Terrain, it slices through targets with the precise Psyblade of an android Sword of Justice. Observers note it shows no hesitation before dissecting unfamiliar threats with laser-sharp horns. Community lore debates whether future scientists digitized Virizion to preserve vanishing woodlands or forged an artificial countermeasure against ecological collapse.
 
 ## Family
@@ -45,3 +49,4 @@ Iron Leaves exclusively has Quark Drive (Rare, shared among Future Paradox Poké
 - **Psyblade** *(Unique)* — Iron Leaves's signature 80-power physical Psychic-type slicing attack increases in power by 50% when Electric Terrain is active.
 - **Sacred Sword** *(Rare)* — Cuts through Dark- and Steel-type counters with 90-power Fighting damage that ignores the target's Defense boosts.
 - **Leaf Blade** *(Uncommon)* — Slashes the target with a sharp leaf for 90-power Grass-type STAB damage and a high critical-hit ratio.
+

@@ -2,6 +2,10 @@
 
 ![Blitzle](../../../Images/gen5/0522.jpg)
 
+## Description
+
+Blitzle is a compact, equine Pokémon with a sleek black coat crisscrossed by jagged white lightning-bolt stripes across its neck, flanks, and legs. A tall, upright white mane rises along its neck and ends in a glowing yellow-tipped horn-like crest between its pointed ears. Bright blue eyes, a white muzzle band, and a short tufted tail round out its energetic foal silhouette.
+
 Blitzle thrives under bruised thunderheads, raising its zigzag mane like a living lightning rod to drink stray bolts from the sky. The stored electricity pulses visibly down its crest, letting herds coordinate frantic night sprints across dark savannas through rhythmic flashes. Ranchers along Unova's grasslands claim you can predict a summer squall hours early by watching young Blitzle kick up sparks in unison. When a storm finally breaks, their joyous whinnies crackle louder than distant thunder.
 
 ## Family
@@ -43,3 +47,4 @@ Blitzle boasts two strong Electric-immunity abilities: Lightning Rod (drawing in
 
 - **Flame Charge** *(Uncommon)* — Cloaks Blitzle in fire to strike Grass- and Steel-type foes while boosting its own Speed by one stage.
 - **Ion Deluge** *(Rare)* — Disperses electrically charged particles that turn all Normal-type moves used that turn into Electric-type attacks.
+

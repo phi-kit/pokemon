@@ -2,6 +2,10 @@
 
 ![Flapple](../../../Images/gen8/0841.jpg)
 
+## Description
+
+Flapple is a small, winged green wyrm Pokémon that wears the split halves of a red apple shell across its body like hinged armor plates. Two red-skinned apple-slice wings extend from its back, while a smaller apple-rind crest rests atop its elongated, yellow-eyed green head. Its slender serpentine body tapers into a pointed green tail with an apple-bottom cap.
+
 Nurtured by a tart apple, Flapple takes wing on curled slices of peel and spits potent, chemical-burn acid from its cheek pouches. When danger approaches in the canopy, it snaps its apple-skin armor shut to disguise itself seamlessly as a harmless fruit. Orchard keepers tell stories of greedy travelers reaching for a crisp green prize, only for the branch to hiss back in draconic indignation.
 
 ## Family
@@ -50,3 +54,4 @@ Flapple has Ripen (Rare) to double Berry effects and Gluttony (Uncommon) to eat 
 - **Grav Apple** *(Unique)* — Flapple's signature 80-power Grass-type physical attack that drops an apple from above, guaranteeing a one-stage Defense drop and increasing in power by 50% under Gravity.
 - **Dragon Rush** *(Uncommon)* — A 100-power Dragon-type physical charge with a 20% flinch chance, devastating when backed by Hustle.
 - **Sucker Punch** *(Uncommon)* — A priority Dark-type strike that lets Flapple bypass its modest Speed stat to finish off weakened foes.
+

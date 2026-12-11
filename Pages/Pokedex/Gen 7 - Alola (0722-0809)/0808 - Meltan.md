@@ -2,6 +2,10 @@
 
 ![Meltan](../../../Images/gen7/0808.jpg)
 
+## Description
+
+Meltan is a tiny, floating Pokémon whose head consists of a chunky, hexagonal golden-bronze hex nut framing a single floating, glossy black spherical eye at its center. Beneath the metallic nut sits a smooth, amorphous, liquid-silver mercury-like body with stubby, rounded arms and a thin, red electrical wire protruding from its rear like a tiny tail. Its gleaming metallic textures contrast sharply between solid brassy gold and fluid chrome.
+
 Circulating liquid metal through its malleable torso, this curious Pokémon uses a spinning hexagonal nut for a head and melts down iron tools to grow stronger. It communicates with others of its kind through flashes from its single floating eye before fusing together in sudden bursts of electromagnetic heat. Dockyard mechanics blame mysterious vanishings of rusted bolts and spare gears on roaming Meltan swarms, calling them the cheeky scavengers of forgotten scrapyards.
 
 ## Family
@@ -44,3 +48,4 @@ Meltan has the Uncommon Ability Magnet Pull, which traps opposing Steel-type Pok
 
 - **Flash Cannon** *(Uncommon)* — A Steel-type special beam fired from Meltan's eye with a 10% chance to lower the target's Special Defense.
 - **Acid Armor** *(Uncommon)* — A Poison-type defensive move that liquefies Meltan's body to sharply raise its Defense by two stages.
+

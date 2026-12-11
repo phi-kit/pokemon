@@ -2,6 +2,10 @@
 
 ![Banette](../../../Images/gen3/0354.jpg)
 
+## Description
+
+A slender, dark-gray plush doll with a long, sagging head crest trailing behind it, stubby three-fingered arms, and a short, tattered tail. A gleaming golden zipper stretches tightly across its wide mouth, while glowing crimson eyes stare from beneath heavy, angular brows. Small yellow stitch-like accents mark its joints and ankles.
+
 Born when a discarded plush doll became infused with festering resentment, Banette prowls shadowy alleys searching tirelessly for the child who cast it aside. It drives pins into its own stitched hide to amplify cursed energy, keeping its mouth tightly zipped lest the volatile malice within spill out unchecked. Superstitious collectors refuse to buy secondhand dolls with broken zippers, and urban legends claim that any Banette finally reunited with its original owner either vanishes in quiet peace or exacts a chilling revenge.
 
 ## Family
@@ -49,3 +53,4 @@ Banette retains Insomnia, Frisk (Uncommon), and Hidden Ability Cursed Body (Unco
 - **Destiny Bond** *(Rare)* — Takes down the foe that knocks Banette out on the same turn—notoriously lethal with Mega Banette's Prankster priority.
 - **Phantom Force** *(Uncommon)* — Disappears into the shadows before striking through defensive barriers for 90-power Ghost damage.
 - **Shadow Sneak** *(Uncommon)* — Strikes first with +1 priority for Ghost-type physical damage.
+

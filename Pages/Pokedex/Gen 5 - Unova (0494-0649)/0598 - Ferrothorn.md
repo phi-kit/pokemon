@@ -2,6 +2,10 @@
 
 ![Ferrothorn](../../../Images/gen5/0598.jpg)
 
+## Description
+
+Ferrothorn is a large, flattened disc-shaped metallic Pokémon plated in dark-gray iron segments crisscrossed with dark-green bands and ringed by sharp green thorns. Three long, flexible vine-like iron tendrils sprout from its upper rim, each terminating in a heavy, spiked metallic mace-like disc. Its small, glowing yellow eyes glare from a narrow dark slit on the front of its armored hull.
+
 Suspending its armored hull from cavern ceilings, Ferrothorn sweeps three massive, spike-studded feelers across the stone to crush boulders and ambush prey passing below. Its steel-hard thorns pierce solid rock effortlessly, allowing it to drop down with thunderous force or fire barbed volleys from above. Battlers know all too well the agonizing sting of striking its Iron Barbs head-on, a reputation echoed in miners' tales of living metallic chandeliers. Beneath its thorny exterior, its glowing eyes track every echo.
 
 ## Family
@@ -47,3 +51,4 @@ Ferrothorn's signature Rare standard ability is Iron Barbs, dealing one-eighth m
 - **Power Whip** *(Uncommon)* — Violently lashes the foe with thorny vines for 120-power physical Grass-type damage.
 - **Gyro Ball** *(Uncommon)* — Weaponizes Ferrothorn's glacial 20 base Speed to strike fast opponents for up to 150-power Steel-type damage.
 - **Body Press** *(Uncommon)* — Uses Ferrothorn's high 131 base Defense stat instead of Attack to crush Steel- and Dark-type switch-ins.
+

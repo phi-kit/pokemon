@@ -2,6 +2,10 @@
 
 ![Cranidos](../../../Images/gen4/0408.jpg)
 
+## Description
+
+Cranidos is a compact, bipedal dinosaur-like Pokémon with a slate-gray body, dark-gray striped markings across its back and tail, and a thick, heavily domed cobalt-blue skullcap. Four short white horn-like spikes ring the edge of its rounded blue cranium above fierce red eyes and a blunt snout. Sturdy gray legs with three clawed toes, small clawed forelimbs, and a tapered tail give it a stocky, top-heavy build.
+
 Revived from Skull Fossils laid down in jungles a hundred million years ago, Cranidos charges headfirst with a dome-shaped cranium nearly as dense as forged iron. Its skull plates grew so extraordinarily thick that paleontologists note almost no room remained for brain tissue, leaving the dinosaur impulsive and endlessly combative. Prehistoric folklore imagines herds splintering ancient redwoods just to test their mettle against stubborn trunks. Even today, trainers learn quickly that a Cranidos greets boulders, gates, and rivals with the exact same thunderous headbutt.
 
 ## Family
@@ -43,3 +47,4 @@ Cranidos has Mold Breaker, an Uncommon Ability that allows its moves to ignore d
 
 - **Head Smash** *(Rare)* — Delivers a colossal 150-power Rock-type headbutt at the cost of massive 50% recoil damage to the user.
 - **Zen Headbutt** *(Uncommon)* — Focuses willpower into a Psychic-type ramming strike with a 20% chance to make the target flinch.
+

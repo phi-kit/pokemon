@@ -2,6 +2,10 @@
 
 ![Decidueye](../../../Images/gen7/0724.jpg)
 
+## Description
+
+Decidueye is a tall, lean, bipedal owl Pokémon draped in a deep forest-green feather hood and mantle that frame its white, dark-masked face and intense reddish-orange eyes. Its pale cream torso and long, slender legs contrast with dark-brown lower feathers, while two bright orange vine-like drawstrings hang from the collar of its hood over a white chest ruff. Broad brown wings edged in leafy green feathers and three-toed talons give it an athletic, cloaked silhouette.
+
 Moving without a whisper of rustled leaves, Decidueye plucks razor-fletched quills from its wings and looses them along taut vine bowstrings in a tenth of a second. It pulls the cords of its feathered hood shut to sharpen focus, striking targets half a mile away—or curving arrows midflight to pierce foes behind cover. Alolan folklore casts this spectral marksman as a phantom forest ranger, slipping between canopy shadows like an untouchable archer defending sacred groves from trespassers.
 
 ## Family
@@ -48,3 +52,4 @@ Decidueye features Overgrow alongside its Rare Hidden Ability Long Reach, shared
 
 - **Spirit Shackle** *(Unique)* — Decidueye's signature Ghost-type physical attack that stitches the target's shadow to the ground, preventing it from switching out or fleeing.
 - **Leaf Blade** *(Uncommon)* — A high-power Grass-type slashing attack with an elevated critical-hit ratio.
+

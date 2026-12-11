@@ -2,6 +2,10 @@
 
 ![Swinub](../../../Images/gen2/0220.jpg)
 
+## Description
+
+Swinub is a small, mound-shaped brown pig covered in thick, shaggy fur striped with dark-brown longitudinal bands. Its round, pink snout pokes out from the front of its low-slung body beneath two narrow, squinted eyes. Four tiny brown feet barely peek out from beneath the shaggy fringe of its coat.
+
 Snuffling blindly through waist-deep snowbanks, Swinub uses its extraordinarily keen nose to pinpoint buried mushrooms, frozen berries, and even steaming geothermal springs beneath permafrost. The instant it catches a mouthwatering scent, this wooly piglet charges headfirst into snowdrifts, plowing trenches with its snout. Northern villagers revere Swinub as furry winter dowsers; local chronicles credit stubborn herds with uncovering half the hidden hot springs nestled across Johto and Sinnoh's frostbitten peaks.
 
 ## Family
@@ -44,3 +48,4 @@ Swinub has Oblivious and Snow Cloak, raising evasion in hail or snow. Its Uncomm
 
 - **Freeze-Dry** *(Rare)* — Rapidly cools the foe with an Ice-type chill that uniquely deals super-effective damage against Water-type Pokémon.
 - **Icicle Crash** *(Uncommon)* — Drops large icicles onto the target for strong Ice-type damage with a 30% flinch chance.
+

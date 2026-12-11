@@ -2,6 +2,10 @@
 
 ![Deerling](../../../Images/gen5/0585.jpg)
 
+## Description
+
+Deerling is a small, slender fawn Pokémon with delicate hooves, large oval ears, and a tiny yellow flower blooming atop its forehead. Its sleek coat changes color by season—pink in spring, green in summer, orange in autumn, and brown in winter—paired with a cream-colored belly, throat, and tail tuft. Big, dark eyes and a tiny black nose give its slim face a gentle profile.
+
 Deerling serves as a living calendar across temperate woodlands, shifting the hue and floral scent of its coat to match spring blossoms, summer leaves, autumn foliage, or winter snow. Its sensitive antlers and pelt respond directly to subtle shifts in humidity and daylight hours rather than temperature alone. Rural farmers watch passing herds closely, believing an early russet coat foretells a harsh, unforgiving frost ahead. Young fawns stick close to thickets where their seasonal camouflage renders them virtually invisible.
 
 ## Family
@@ -48,3 +52,4 @@ Deerling has Chlorophyll (doubling Speed in sunlight) and the Uncommon Sap Sippe
 
 - **Horn Leech** *(Rare)* — Drains nutrients with an antler strike, dealing 75-power physical Grass damage and healing half the damage dealt.
 - **Aromatherapy** *(Uncommon)* — Releases a soothing seasonal scent that cures all status conditions across the user's entire party.
+

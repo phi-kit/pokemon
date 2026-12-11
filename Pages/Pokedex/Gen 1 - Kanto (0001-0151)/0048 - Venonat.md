@@ -2,6 +2,10 @@
 
 ![Venonat](../../../Images/gen1/0048.jpg)
 
+## Description
+
+Venonat is a compact, spherical fuzzball covered in thick, shaggy dark purple fur that obscures most of its body shape. Oversized, multifaceted crimson-red compound eyes dominate its face above a tiny white-fanged mouth, flanked by two small white pincer-like hands and two long, segmented white antennae. Two sturdy, oval brown feet support its round, plush silhouette.
+
 Shrouded in bristling purple fur that oozes trace toxins, Venonat hunts tiny insects beneath midnight canopies using compound eyes built like natural radar. Those luminous crimson orbs spot prey in pitch darkness and fire focused beams when cornered by owls or foxes. Entomologists have long marveled at how closely Venonat's antennae, claws, and crimson eyes mirror Butterfree's lineage, fueling decades of debate over swapped evolutionary paths.
 
 ## Family
@@ -44,3 +48,4 @@ Venonat has Compound Eyes (Uncommon, multiplying move accuracy by 1.3x) and Tint
 
 - **Signal Beam** *(Uncommon)* — Fires a sinister 75-power Bug-type beam of light with a 10% chance to confuse the target.
 - **Sleep Powder** *(Uncommon)* — Scatters sleep-inducing dust that becomes nearly 100% accurate when paired with Compound Eyes.
+

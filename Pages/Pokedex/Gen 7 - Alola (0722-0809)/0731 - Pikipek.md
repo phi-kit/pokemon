@@ -2,6 +2,10 @@
 
 ![Pikipek](../../../Images/gen7/0731.jpg)
 
+## Description
+
+Pikipek is a tiny, compact woodpecker Pokémon with glossy charcoal-black plumage covering its head, wings, and tail, contrasted by a bright white throat and gray lower belly. A striking red crest of swept-back feathers crowns its head above wide, expressive blue eyes and a sharp, tapered silver-gray beak. Short gray legs with two forward and two backward toes anchor its perky, perched posture.
+
 Striking tree trunks up to sixteen times per second, Pikipek drills neat storage hollows with a beak strong enough to chip solid stone. It stuffs spare Berries inside these cavities and even launches seeds like rapid-fire pellets to drive off scavengers. Flocks coordinate territory through crisp Morse-like drumming patterns that carry for miles across Alolan canopies. Woodland folklore treats their shifting tap rhythms as a living forest telegraph, alerting attentive travelers to hidden nests, ripe groves, and gathering storms.
 
 ## Family
@@ -44,3 +48,4 @@ Pikipek can have Keen Eye or the Uncommon Ability Skill Link, along with the Hid
 
 - **Rock Blast** *(Uncommon)* — A Rock-type multi-strike physical attack that hits two to five times, always landing five full hits with Skill Link.
 - **Bullet Seed** *(Uncommon)* — A Grass-type multi-hit physical move that fires seeds rapidly and maximizes its damage output with Skill Link.
+

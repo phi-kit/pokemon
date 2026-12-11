@@ -2,6 +2,10 @@
 
 ![Zoroark](../../../Images/gen5/0571.jpg)
 
+## Description
+
+Zoroark is a tall, bipedal fox-like Pokémon with dark charcoal-gray fur, jagged crimson markings around its sharp teal eyes and mouth, and a thick, dark mane covering its shoulders. An enormous, billowing crimson mane cascades down its back like a massive ponytail, cinched midway by a glowing turquoise bead. Long, slender limbs ending in sharp crimson claws give it a hunched, agile stance.
+
 Fiercely protective of its kin, Zoroark weaves vast, sensory-fooling illusions capable of transforming barren ravines into bustling villages or terrifying nightmares to drive intruders far from its pack's den. Anyone who harms a young Zorua risks being trapped indefinitely inside a shifting labyrinth of phantom shadows. Forest legends speak of solitary wanderers living peacefully for decades among villagers before slipping back into the trees as foxes with crimson manes.
 
 ## Family
@@ -49,3 +53,4 @@ Zoroark is renowned for its Rare signature ability Illusion, letting it imperson
 - **Night Daze** *(Rare)* — Zoroark's signature 85-power Dark-type shock wave that carries a generous 40% chance to lower the target's accuracy.
 - **Nasty Plot** *(Uncommon)* — Sharply raises Zoroark's Special Attack by two stages—often freely while the opponent tries to counter its Illusion disguise.
 - **Sucker Punch** *(Uncommon)* — A priority Dark-type strike that punishes opponents attempting to break Zoroark's Illusion with a direct attack.
+

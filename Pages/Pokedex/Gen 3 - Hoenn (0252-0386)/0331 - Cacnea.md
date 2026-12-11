@@ -2,6 +2,10 @@
 
 ![Cacnea](../../../Images/gen3/0331.jpg)
 
+## Description
+
+A tiny, round cactus creature covered in dark green spikes, with a bright yellow flower bud blooming atop its head like a crown. Jagged dark-green triangular cutouts form its empty-looking eyes and wide, stitched-like grin. Stubby, spiky green arms extend from its sides above a flat, footless base.
+
 Thriving across parched wastelands where rain scarcely falls, Cacnea stores enough moisture in its ribbed body to endure thirty days without water. It defends itself by swinging needle-studded arms like heavy maces, and once each year its crown bursts into a single intensely fragrant yellow flower. Desert nomads treasure sightings of that golden bloom as a living compass toward hidden aquifers, though legend warns its sweet aroma masks an ambush primed under Sand Veil.
 
 ## Family
@@ -43,3 +47,4 @@ Cacnea's standard Ability is Sand Veil (Uncommon), increasing its evasion by 20%
 
 - **Needle Arm** *(Rare)* — Originally the signature attack of Cacnea's line, it swings thorny arms for Grass-type damage with a 30% chance to flinch.
 - **Spiky Shield** *(Rare)* — Protects the user from attacks for one turn while dealing 1/8 max HP damage to any foe making contact.
+

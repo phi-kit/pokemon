@@ -2,6 +2,10 @@
 
 ![Celesteela](../../../Images/gen7/0797.jpg)
 
+## Description
+
+Celesteela is a colossal, towering, bamboo-and-rocket-like metallic Pokémon with a pale sage-green and white layered conical body resembling a flared, multi-tiered kimono silhouette. Two massive, detached, cylindrical thruster-like arms patterned like segmented bamboo stalks hover on either side of its broad torso, each capped with dark metallic nozzles. A tiny, elongated white head with small, glowing cyan eyes and a long, sweeping metallic hair-like crest perches atop its slender neck.
+
 Towering above forest canopies like an armored bamboo stalk, Celesteela stores vast reserves of volatile propellant gas inside its colossal metallic frame. When threatened or ready to ascend, it vents roaring jets from its twin thruster arms—capable of scorching entire woodlands—and blasts skyward with rocket force. Known as UB-04 Blaster, this gentle-voiced titan inspires lunar folktales of celestial maidens ascending in pillars of fire, blending botanical physiology with ancient orbital machinery.
 
 ## Family
@@ -45,3 +49,4 @@ Celesteela has the Rare Ultra Beast Ability Beast Boost, which can be tuned via 
 
 - **Heavy Slam** *(Uncommon)* — A Steel-type physical slam that almost always deals maximum 120 base power thanks to Celesteela's 999.9 kg weight.
 - **Autotomize** *(Rare)* — A Steel-type setup move that sheds weight to sharply raise Speed by two stages.
+

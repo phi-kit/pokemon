@@ -2,6 +2,10 @@
 
 ![Houndoom](../../../Images/gen2/0229.jpg)
 
+## Description
+
+Houndoom is a tall, sinewy black hound with an orange snout and underbelly, sporting long, sweeping pale-gray horns that curve dramatically backward from its head. White bone-like ribs wrap across its back, paired with pale skeletal bands around its ankles and a skull-shaped pendant hanging at its chest. Its long, slender black tail ends in a sharp, arrow-tipped spade.
+
 When Houndoom unleashes its searing breath, volatile toxins ignite alongside the flames to inflict burns whose sharp ache is said never to truly fade. Within a pack, the sharpest horns and mightiest howl determine who leads the hunt across barren hills. Ancient villagers once fled indoors whenever its chilling cry echoed through the night, naming the horned hound an envoy of the underworld whose ember-lit wounds bind prey to a lifelong curse.
 
 ## Family
@@ -49,3 +53,4 @@ Houndoom features Early Bird, Flash Fire, and the Uncommon Hidden Ability Unnerv
 - **Inferno** *(Rare)* — Scorches the target with 100-power hellfire that guarantees a burn if it lands.
 - **Nasty Plot** *(Uncommon)* — Schemes darkly to sharply boost its Special Attack by two stages.
 - **Destiny Bond** *(Uncommon)* — Drags the opponent down with it if Houndoom is knocked out before its next move.
+

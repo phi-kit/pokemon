@@ -2,6 +2,10 @@
 
 ![Staraptor](../../../Images/gen4/0398.jpg)
 
+## Description
+
+Staraptor is a sharp-featured, predatory bird Pokémon with dark charcoal-gray plumage, a stark white cheek-and-chest patch, and a sweeping black crest tipped in vivid red that juts forward over its face. Its fierce yellow eyes sit above a hooked, black-tipped yellow beak, and a dark collar-like ring frames its white breast. Broad, angular wings with layered flight feathers, a spread black-and-white tail, and powerful yellow-orange talons give it an aggressive profile.
+
 Casting aside its flock the moment it evolves, Staraptor claims solitary skies where its muscular wings and talons haul heavy prey with effortless grace. A relentless aerial brawler that presses its assault even when battered, it nonetheless spends quiet hours meticulously preening the sweeping crest atop its brow. Revered by trainers as a fierce champion's partner, frontier legends tell of scarred Staraptor diving straight through thunderheads without mussing a single crimson-tipped feather.
 
 ## Family
@@ -45,3 +49,4 @@ Staraptor's standard Ability is Intimidate, weakening all opposing Pokémon's At
 - **Brave Bird** *(Uncommon)* — A high-impact 120-power Flying-type dive that deals one-third recoil damage and synergizes directly with Reckless.
 - **Close Combat** *(Uncommon)* — An unguarded 120-power Fighting-type assault that gives Staraptor rare coverage against Rock and Steel types at the cost of its defenses.
 - **Final Gambit** *(Rare)* — Sacrifices the user's remaining HP to deal that exact amount as Fighting-type damage to the target.
+

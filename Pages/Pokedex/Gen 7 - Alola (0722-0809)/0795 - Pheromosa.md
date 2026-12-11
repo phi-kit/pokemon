@@ -2,6 +2,10 @@
 
 ![Pheromosa](../../../Images/gen7/0795.jpg)
 
+## Description
+
+Pheromosa is a tall, razor-thin, graceful cockroach-like humanoid Pokémon with a sleek, glossy pearl-white exoskeleton, impossibly slender limbs, and a long, flowing, translucent veil-like cape draping from its head down past its waist. Two long, delicate, whip-like golden antennae curve from its small, narrow face, framing piercing, heavy-lidded magenta eyes and sharp facial contours. A narrow golden-trimmed bodice and long, stiletto-like pointed white feet accentuate its statuesque, insectoid silhouette.
+
 Gliding across battlefields at blinding, supersonic velocity, the slender Pheromosa delivers effortless kicks while refusing to touch the ground for fear of contamination. Its body secretes a bewildering pheromone that strips foes of their will to fight, regardless of species or temperament. Observers often compare UB-02 Beauty's haughty poise to an aristocrat stranded in a dusty frontier, fueling theories that the Ultra Desert's crystalline sands belong to an impossibly sterile world.
 
 ## Family
@@ -44,3 +48,4 @@ Pheromosa features the Rare Ultra Beast Ability Beast Boost. Because of its blis
 
 - **High Jump Kick** *(Uncommon)* — A devastating Fighting-type physical strike that matches Pheromosa's glass-cannon playstyle.
 - **Triple Kick** *(Rare)* — A three-hit Fighting-type physical attack whose power escalates with each consecutive kick.
+

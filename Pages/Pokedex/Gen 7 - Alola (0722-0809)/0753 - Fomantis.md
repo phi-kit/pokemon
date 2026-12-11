@@ -2,6 +2,10 @@
 
 ![Fomantis](../../../Images/gen7/0753.jpg)
 
+## Description
+
+Fomantis is a tiny, upright mantis-like Pokémon with a slender pale-pink body, a rounded pink head, and a large, bright green leaf-like collar flaring around its neck. Two long, leafy green antennae curve gracefully upward from its brow above large, bright-pink eyes, while its slender forelimbs end in sharp, pale-pink scythe-like blades. A short, rounded green leaf-skirt wraps around its tiny waist above two stubby pink legs.
+
 By day, Fomantis curls among tangled undergrowth to drink in sunlight, storing energy inside its twin petal-shaped leaves while sleeping deeply. Only after sundown does it awaken to seek safer shelter, slicing away threats with razor-sharp beams fired from its forelimbs. Naturalists call it a solar battery on stalks, yet Alolan orchardists whisper that Fomantis dreams of blooming into a true mantis rather than a flower in disguise, mimicking petals purely to escape the gaze of hungry flying predators.
 
 ## Family
@@ -43,3 +47,4 @@ Fomantis has Leaf Guard and the Rare Hidden Ability Contrary. Contrary reverses 
 
 - **Leaf Blade** *(Uncommon)* — A sharp Grass-type physical slashing move with an increased critical-hit ratio.
 - **Synthesis** *(Uncommon)* — A Grass-type recovery move that restores HP based on the current weather, healing two-thirds of max HP in harsh sunlight.
+

@@ -2,6 +2,10 @@
 
 ![Tangela](../../../Images/gen1/0114.jpg)
 
+## Description
+
+Tangela is a compact, spherical tangle of thick, writhing deep-blue vines that completely envelops its hidden body in a dense, knotted mass. Only two wide, staring white eyes with black pupils peek out from a shadowy gap in the center of the tangled vines. Supporting the round bundle are two small, smooth, bright red boot-like feet.
+
 Concealed beneath an ever-writhing thicket of cobalt vines, Tangela shuffles through tall grass on tiny red feet while tickling passersby with curious tendrils. Whenever a predator snatches a strand, the vine snaps cleanly away without causing pain and regrows overnight, leaving the culprit clutching empty foliage. Generations of trainers have speculated about what hides behind those twin glowing eyes in the dark, spawning campfire tales of forgotten woodland spirits wrapped in living armor.
 
 ## Family
@@ -43,3 +47,4 @@ Tangela has Chlorophyll (Uncommon, doubling Speed in sunlight) and Leaf Guard (U
 
 - **Power Whip** *(Uncommon)* — Strikes with tangled vines for 120 base physical Grass damage.
 - **Ancient Power** *(Uncommon)* — A 60-power Rock attack with a 10% chance to raise all five stats by one stage, triggering Tangela's evolution into Tangrowth.
+

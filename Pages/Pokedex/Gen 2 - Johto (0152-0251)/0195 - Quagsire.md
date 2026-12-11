@@ -2,6 +2,10 @@
 
 ![Quagsire](../../../Images/gen2/0195.jpg)
 
+## Description
+
+Quagsire is a large, rotund, pale-blue bipedal amphibian with a wide, flat head, thick stubby arms ending in three-fingered hands, and heavy hind legs. A wavy purple dorsal fin runs down the center of its back and along the upper ridge of its broad, paddle-like tail. Tiny black eyes and a wide, curved mouth sit far apart on its smooth, rounded face.
+
 Blissfully unbothered by the world around it, Quagsire drifts lazily through muddy riverbeds, frequently bonking its head against passing boat hulls and boulders without so much as flinching. Rather than chasing meals, it simply lies motionless on the bottom with jaws wide open, waiting patiently for clueless prey to swim straight inside. Trainers adore its vacant, serene smile, joking that nothing—not fierce storms nor perilous battles—can disturb a mind so peacefully empty. Beneath that sluggish exterior lies stubborn resilience that shrugs off shocks effortlessly.
 
 ## Family
@@ -44,3 +48,4 @@ Quagsire pairs Damp and Water Absorb with the Rare Hidden Ability Unaware, which
 
 - **Recover** *(Uncommon)* — Restores up to half of the user's maximum HP, allowing Quagsire to wall boosted foes indefinitely.
 - **Haze** *(Uncommon)* — Creates a black mist that resets all stat changes for every Pokémon currently on the battlefield.
+

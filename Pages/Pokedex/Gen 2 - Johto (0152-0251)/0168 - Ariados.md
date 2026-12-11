@@ -2,6 +2,10 @@
 
 ![Ariados](../../../Images/gen2/0168.jpg)
 
+## Description
+
+Ariados is a large, red-and-black spider with a swollen, striped abdomen banded in yellow and black and tipped with a sharp purple stinger. Four long, segmented yellow-and-purple legs support its body, while two additional purple-tipped appendages protrude from its abdomen like extra limbs. Its red cephalothorax bears stern black-and-white eyes, a white horn on its crown, and pale mandibles.
+
 Capable of extruding tough silk from both its mouth and abdomen, Ariados leaves observers guessing which end will strike first as it stalks moonlit thickets. Before venturing out to hunt, it anchors a single gossamer lifeline behind it, faithfully trailing the thread back to its hidden nest before sunrise. Nocturnal campers swap eerie tales of feeling a tug on their boots only to find a silent Ariados rappelling straight from the canopy above. By feeding on trapped prey without leaving webs behind, it earns a ghostly reputation.
 
 ## Family
@@ -45,3 +49,4 @@ Ariados retains Swarm and Insomnia alongside the Rare Hidden Ability Sniper, whi
 - **Toxic Thread** *(Unique)* — Ariados's signature move shoots venomous silk at the target, poisoning it while simultaneously lowering its Speed by one stage.
 - **Sticky Web** *(Rare)* — Deploys a web trap on the opponent's field that reduces the Speed of every grounded Pokémon entering battle.
 - **Fell Stinger** *(Rare)* — Pierces the target with a stinging blow that drastically raises the user's Attack by three stages if it scores a knockout.
+

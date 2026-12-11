@@ -2,6 +2,10 @@
 
 ![Grumpig](../../../Images/gen3/0326.jpg)
 
+## Description
+
+A rotund, bipedal purple-and-black pig with oversized, curled ears, a flat pink snout, and a broad, jovial torso. Gleaming black pearls stud its forehead, chest, and belly like ornate jewels, contrasting with its glossy plum skin. Short, stubby arms, sturdy two-toed feet, and a tightly coiled spring-like tail complete its silhouette.
+
 Studded with lustrous black pearls that amplify its psychic waves, Grumpig performs bizarre, rhythmic dances to seize total control of an opponent's mind. Unlike its pre-evolution Spoink, whose heart stops if it ceases bouncing, the evolved manipulator channels calm, deliberate telekinesis through its spring-like tail. Rural folklore warns travelers never to watch its hypnotic steps in dim mountain clearings, and researchers long theorized its forehead pearls originate from Clamperl, forged darker through decades of resonant psychic saturation.
 
 ## Family
@@ -44,3 +48,4 @@ Grumpig keeps Thick Fat (Uncommon) for Fire/Ice resistance and Own Tempo (Uncomm
 - **Teeter Dance** *(Rare)* — Performs an erratic dance that confuses every other Pokémon on the field.
 - **Psyshock** *(Uncommon)* — Strikes the target's physical Defense using Grumpig's Special Attack stat.
 - **Power Gem** *(Uncommon)* — Fires a beam of sparkling light from its black pearls for Rock-type special coverage.
+

@@ -2,6 +2,10 @@
 
 ![Murkrow](../../../Images/gen2/0198.jpg)
 
+## Description
+
+Murkrow is a compact, dark navy-blue crow with a plump body, folded feathered wings, and yellow three-toed feet. A ruffled ring of dark feathers wraps around its neck, while its head feathers flare into a wide, tilted crest resembling a pointed witch's hat. Bright red eyes and a sharp, hooked yellow beak sit beneath the dark feathered brim, paired with a fan-like broom-shaped tail.
+
 Feared in superstitious towns as an omen of misfortune, Murkrow perches beneath witch-hat crests of dark feathers and delights in leading careless travelers astray down winding forest paths. Driven by an insatiable eye for glitter, it pilfers rings, coins, and mirrors to hoard in secret woodland caches, fiercely squabbling with Meowth over prized trinkets. Folk sayings warn that crossing a cawing murder at dusk invites seven days of lost keys and sour luck. Yet trainers who earn its respect find a razor-sharp strategist behind the mischief.
 
 ## Family
@@ -45,3 +49,4 @@ Murkrow features Insomnia and the Uncommon Ability Super Luck, boosting its crit
 - **Quash** *(Rare)* — Suppresses the target in Double Battles, forcing it to act last in the current turn regardless of its Speed.
 - **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority if the target is preparing an attacking move, failing otherwise.
 - **Perish Song** *(Rare)* — Caws a fateful tune that causes all Pokémon on the field to faint after three turns unless they switch.
+

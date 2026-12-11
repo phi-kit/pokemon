@@ -2,6 +2,10 @@
 
 ![Treecko](../../../Images/gen3/0252.jpg)
 
+## Description
+
+A small, slender bipedal gecko with bright green skin, a crimson throat and belly, and a thin line dividing its chin from its red chest. Large yellow eyes with narrow vertical pupils dominate its angular head, while tiny gripping pads cover its three-fingered hands and two-toed feet. Its thick, dark green tail splits into two rounded lobes that jut out horizontally behind it.
+
 Thousands of microscopic hooks lining its soles allow Treecko to sprint effortlessly up sheer cliffs and sleep upside down beneath broad canopy leaves. Calm and famously unflinching, it stares down predators ten times its size before whipping them with its thick, spring-loaded tail. Hoenn woodsmen say a Treecko tapping its tail rhythmically against wet bark foretells an incoming gale hours before clouds gather. Young trainers tell tales of quiet staring contests among saplings, where the first to blink surrenders the sunniest branch.
 
 ## Family
@@ -43,3 +47,4 @@ Treecko has the standard starter Ability Overgrow, which powers up Grass-type mo
 
 - **Leaf Storm** *(Uncommon)* — Unleashes a furious storm of razor-sharp leaves for massive Grass-type special damage, harshly lowering the user's Special Attack by two stages afterward.
 - **Energy Ball** *(Uncommon)* — Draws power from nature and fires a concentrated sphere of Grass-type energy that has a 10% chance to lower the target's Special Defense.
+

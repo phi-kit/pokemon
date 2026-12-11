@@ -2,6 +2,10 @@
 
 ![Scyther](../../../Images/gen1/0123.jpg)
 
+## Description
+
+Scyther is a tall, sleek, emerald-green reptilian mantis with a lean, armored torso, cream-colored segmented abdomen plates, and two pairs of translucent pale-yellow veined insect wings on its back. Its narrow, crested head features fierce slanted yellow eyes and three pointed head-spikes. Its most iconic weapons are two massive, razor-sharp, curving cream-white scythe blades forming its forearms, balanced by muscular three-clawed legs.
+
 Armed with razor-edged scythes that grow keener every time they clash against hard rock or oak, Scyther hunts through tall meadows in blurs of blinding speed. Though winged, it seldom takes flight, preferring to overwhelm prey with dizzying emerald afterimages before slicing trunks cleanly in half. Bug Catchers revere wild packs for following a strict warrior’s code, whispering that only a rival who earns a Scyther’s respect will survive long enough to glimpse its true blade.
 
 ## Family
@@ -47,3 +51,4 @@ Scyther has Swarm (Uncommon, boosting Bug moves at low HP) and Technician (Uncom
 - **Dual Wingbeat** *(Uncommon)* — Strikes twice for 40 base Flying damage per hit; Technician boosts each strike to 60 (120 total) while breaking Focus Sash.
 - **Bug Bite** *(Uncommon)* — Bites for 60 base Bug damage (90 with Technician) and immediately steals the effect of the target's Berry.
 - **Vacuum Wave** *(Rare)* — A +1 priority, 40-power special Fighting wave that receives a 50% Technician boost.
+

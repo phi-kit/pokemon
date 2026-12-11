@@ -2,6 +2,10 @@
 
 ![Buneary](../../../Images/gen4/0427.jpg)
 
+## Description
+
+Buneary is a small, fluffy rabbit-like Pokémon with soft medium-brown fur, puffy cream-colored cotton tufts enveloping its lower torso and paws, and a matching puff of cream fur over its brow. One of its long brown ears stands upright while the other curls tightly inward into a spiral, each tipped with thick cream fluff. Large dark eyes, a tiny pink nose, and a round, fluffy tail give it a compact, sprightly silhouette.
+
 Coiling its fluffy ears tightly like springs, Buneary can launch devastating kicks strong enough to shatter boulders when startled or cornered. In freezing weather, it curls its fur-lined ears over its face to trap warmth, sleeping upright with one ear alert for predators. Trainers jokingly note its notoriously guarded affection, as Sinnoh breeders pass down tales that only patience and shared berries can persuade a shy Buneary to uncoil its defensive stance and trust a partner.
 
 ## Family
@@ -42,3 +46,4 @@ Buneary has Run Away for guaranteed wild escapes and Klutz, a Rare Ability that 
 
 - **Dizzy Punch** *(Rare)* — Delivers a rhythmic 70-power Normal-type punch with a 20% chance to confuse the target.
 - **Healing Wish** *(Rare)* — The user faints so the next Pokémon switched in is fully restored in both HP and status.
+

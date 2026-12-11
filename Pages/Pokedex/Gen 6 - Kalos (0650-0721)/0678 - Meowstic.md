@@ -2,6 +2,10 @@
 
 ![Meowstic](../../../Images/gen6/0678.jpg)
 
+## Description
+
+Meowstic is a slender, bipedal cat Pokémon with a sleek, streamlined torso, long upright ears with curled inner tufts, and twin fluffy, bifurcated tails. Males are primarily deep navy blue with crisp white accents on their chest, paws, and tail tips, while females are predominantly white with dark navy markings on their ears, legs, and tails. Large, expressive eyes—teal on males and golden-yellow on females—dominate its smooth, delicate face.
+
 Meowstic conceals psychic organs inside its ears, unfurling them to unleash devastating telekinetic force capable of crushing a ten-ton tanker truck. Males rely on keen defensive instincts to shield allies, whereas females favor aggressive offensive blasts, mirroring the striking contrast of their opposite blue-and-white coats. Trainers joke that a Meowstic's twin-tailed posture acts like a psychic barometer, subtly twitching seconds before barometric shifts or emotional storms sweep through a quiet household.
 
 ## Family
@@ -48,3 +52,4 @@ Meowstic has Keen Eye and the Uncommon Infiltrator as standard abilities, pierci
 - **Misty Terrain** *(Rare)* — Male Meowstic can set this five-turn mist with priority via Prankster, blocking status conditions for grounded Pokémon and halving Dragon-type damage.
 - **Me First** *(Rare)* — Learned by female Meowstic, this move copies the target's selected attacking move if Meowstic acts first and unleashes it at 1.5x power.
 - **Miracle Eye** *(Rare)* — Removes Dark-type immunity to Psychic-type moves and resets any evasiveness boosts on the target.
+

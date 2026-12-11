@@ -2,6 +2,10 @@
 
 ![Urshifu](../../../Images/gen8/0892.jpg)
 
+## Description
+
+Urshifu is a tall, muscular, bipedal bear-like Pokémon with thick dark-gray fur across its broad chest, powerful arms, and sturdy legs, contrasted by white fur on its lower torso, knuckles, and cheeks. Sharp, glowing yellow eyes glare from beneath a spiked white-and-black brow ridge, while a long, flowing white headband-like tuft trails behind its head. In Single Strike Style it stands firmly grounded with a raised fist, whereas in Rapid Strike Style it leans forward in a fluid, open-palm martial stance.
+
 Having mastered the rigorous trials of either the Tower of Darkness or the Tower of Waters, Urshifu channels boundless fighting spirit into two starkly opposed martial styles. Single Strike Urshifu delivers one devastating blow designed to shatter defenses instantly, whereas Rapid Strike Urshifu unleashes an unbroken torrent of punches like crashing ocean surf. Remote island legends tell of wandering monks who watched wild Urshifu train beneath waterfalls, modeling entire regional martial arts after its shifting breath.
 
 ## Family
@@ -51,3 +55,4 @@ Urshifu possesses only one Ability, Unseen Fist (Unique). Any contact move Urshi
 - **Wicked Blow** *(Unique)* — Single Strike Urshifu's signature 75-power Dark-type contact punch that always lands a critical hit, ignoring Defense boosts and Reflect.
 - **Surging Strikes** *(Unique)* — Rapid Strike Urshifu's signature three-hit Water-type contact combo (25 power per hit) where every single strike is a guaranteed critical hit, breaking Focus Sashes and Substitutes.
 - **Close Combat** *(Uncommon)* — A 120-power Fighting-type contact assault that penetrates Protect thanks to Unseen Fist.
+

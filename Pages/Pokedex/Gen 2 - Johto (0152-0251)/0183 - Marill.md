@@ -2,6 +2,10 @@
 
 ![Marill](../../../Images/gen2/0183.jpg)
 
+## Description
+
+Marill is a small, plump, sky-blue mouse with a spherical body, a white belly, and tiny rounded paws. Two large circular blue ears with bright-red interiors perch on top of its head above dark oval eyes. A thin, jagged black zig-zag tail extends from its rear, terminating in a buoyant, round blue orb.
+
 Equipped with water-repellent fur and an oil-filled tail that works like an unsinkable buoy, Marill dives fearlessly into rushing rivers to forage for aquatic plants. Its large, sensitive ears catch the faintest ripple beneath the surface, alerting it to hidden predators long before they strike. Old-timers in Johto still smile at playground legends of a mythical 'Pikablu,' born when travelers mistook this cobalt swimmer for a sea-dwelling cousin of Pikachu. Even now, river guides trust a bobbing Marill tail as proof of safe currents.
 
 ## Family
@@ -44,3 +48,4 @@ Marill features Thick Fat, halving Fire and Ice damage, and the Rare Ability Hug
 
 - **Belly Drum** *(Rare)* — Sacrifices half of the user's maximum HP to immediately maximize its Attack stat to +6 stages.
 - **Aqua Jet** *(Uncommon)* — Darts forward in a burst of water to deal +1 priority Water-type damage, lethal when backed by Huge Power.
+

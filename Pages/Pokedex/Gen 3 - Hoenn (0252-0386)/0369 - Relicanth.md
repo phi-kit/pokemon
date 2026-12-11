@@ -2,6 +2,10 @@
 
 ![Relicanth](../../../Images/gen3/0369.jpg)
 
+## Description
+
+A stout, armored prehistoric fish covered in rough, mottled brown-and-tan rock-like scales patterned with map-like pale veins. A vivid crimson circular spot gleams on each flank behind heavy, plated cheek armor and small, dull eyes. Thick, lobe-like fins and a broad, tattered tail fin give it a rigid, fossilized appearance.
+
 Virtually unchanged for a hundred million years, Relicanth was presumed extinct until deep-sea submersibles spotted its craggy, pressure-forged scales drifting through Hoenn's pitch-black trenches. Lacking teeth, this living fossil glides effortlessly along ocean ridges using lipid-rich fins, vacuuming microscopic organisms from the silt. Archaeologists still marvel at its inexplicable appearance in ancient Braille inscriptions beside Wailord, fueling enduring lore that prehistoric sages revered Relicanth as a living cipher guarding the slumbering titans.
 
 ## Family
@@ -45,3 +49,4 @@ Relicanth features Swift Swim (Uncommon) for rain Speed or Rock Head (Uncommon),
 
 - **Head Smash** *(Rare)* — A colossal 150-power Rock-type attack that becomes completely recoil-free when paired with Relicanth's Rock Head.
 - **Liquidation** *(Uncommon)* — Strikes with a pressurized Water-type blow that has a 20% chance to lower Defense.
+

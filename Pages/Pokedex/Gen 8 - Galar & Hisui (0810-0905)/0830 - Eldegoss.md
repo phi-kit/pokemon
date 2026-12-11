@@ -2,6 +2,10 @@
 
 ![Eldegoss](../../../Images/gen8/0830.jpg)
 
+## Description
+
+Eldegoss is a small, floating botanical Pokémon dominated by a gigantic, fluffy sphere of cream-colored cotton-like fluff dotted with tiny golden seeds. Nestled inside the front of this voluminous white puff is a gentle yellow-green face with calm dark eyes, framed by a ruffled collar of dark green leaves and bright red floral accents. A short, slender green stem extends downward from the base of its leafy ruff.
+
 Crowned in a billowing halo of soft cotton, Eldegoss cushions fierce attacks with its resilient fluff while releasing nutrient-rich seeds onto the wind. Wherever those drifting seeds settle, parched meadows and tired pastures bloom anew in lush, vibrant green. Weavers prize thread spun from its shed fibers for its warm, pearlescent sheen, and old farmwives claim cloaks made from it carry the lingering blessing of sunlit fields.
 
 ## Family
@@ -44,3 +48,4 @@ Eldegoss features Cotton Down (Rare, shared only with Gossifleur), lowering ever
 - **Cotton Spore** *(Rare)* — Scatters clinging cotton spores that harshly lower the Speed of all adjacent foes by two stages.
 - **Pollen Puff** *(Rare)* — A versatile 90-power Bug-type special move that damages enemies or heals an ally for half of its max HP.
 - **Rapid Spin** *(Uncommon)* — Clears entry hazards and binding moves from Eldegoss's side of the field while raising its Speed by one stage.
+

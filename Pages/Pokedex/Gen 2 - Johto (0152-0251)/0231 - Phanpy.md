@@ -2,6 +2,10 @@
 
 ![Phanpy](../../../Images/gen2/0231.jpg)
 
+## Description
+
+Phanpy is a small, chubby, pale-blue elephant calf with a short, stubby trunk, four compact legs, and a tiny tuft of hair on its head. Large, floppy ears edged in bright red drape down the sides of its face, matching the red stripe running down the bridge of its trunk. Small, round black eyes and a gentle curve to its body give it a sturdy, rounded build.
+
 Playful and unexpectedly heavy-set, Phanpy loves splashing along sunlit riverbanks, using its nimble trunk to shower itself and cool off in the shallows. When fond of a trainer, it greets them with an affectionate swing of its snout—often forgetting that even a gentle tap packs enough force to bruise bone. Local hikers joke that surviving a Phanpy's enthusiastic welcome is a rite of passage, while villagers watch the splashing calves as living signs of pure, unspoiled streams.
 
 ## Family
@@ -44,3 +48,4 @@ Phanpy has Pickup as its standard Ability, occasionally gathering items after ba
 
 - **Ice Shard** *(Uncommon)* — Hurls frozen shards with +1 priority, giving the Ground-type unexpected coverage against Grass and Dragon foes.
 - **Head Smash** *(Rare)* — Delivers a massive 150-power Rock-type charge at the cost of heavy recoil.
+

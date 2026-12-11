@@ -2,6 +2,10 @@
 
 ![Honedge](../../../Images/gen6/0679.jpg)
 
+## Description
+
+Honedge is a floating, broad-bladed sword Pokémon with a gleaming silver metallic blade, a curved brown-and-gold hilt, and an ornate, scabbard-like sheath patterned in dark blue and gold. A single pale blue eye with a dark pupil sits centered inside the circular golden emblem of its crossguard. A long, tattered cerulean cloth ribbon with a pale hand-like fringed end trails gracefully from the pommel.
+
 Born when a departed spirit possesses a forgotten blade once wielded by humans, Honedge wraps its ghostly blue sash tightly around any careless traveler's arm to drain their life force. In battle, it flashes a metallic blue eye along its crossguard while parrying strikes with eerie martial precision. Antiquarians across Kalos speculate that each Honedge remembers the dueling stance of its original knight, humming softly whenever it crosses paths with a rival's descendant.
 
 ## Family
@@ -46,3 +50,4 @@ Honedge possesses the Rare No Guard as its sole ability. No Guard ensures that e
 - **Sacred Sword** *(Rare)* — Previously exclusive to the Swords of Justice, this 90-base-power Fighting-type slash ignores all of the target's Defense and evasiveness stat changes.
 - **Autotomize** *(Rare)* — Sheds superfluous weight to sharply raise Speed by two stages while reducing Honedge's weight by 100 kg.
 - **Shadow Sneak** *(Uncommon)* — Extends its shadow to strike the target from behind with +1 priority for physical Ghost-type damage.
+

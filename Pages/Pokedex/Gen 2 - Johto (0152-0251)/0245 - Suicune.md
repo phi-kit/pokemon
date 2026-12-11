@@ -2,6 +2,10 @@
 
 ![Suicune](../../../Images/gen2/0245.jpg)
 
+## Description
+
+Suicune is a sleek, graceful sky-blue lupine quadruped with a lean, athletic build, white diamond-shaped spots across its flanks, and a white underbelly. A flowing, voluminous violet mane drapes down its neck, paired with two long, ribbon-like white tails that billow effortlessly behind it. A tall, hexagonal turquoise crystal crest rises cleanly from its forehead above intense red eyes.
+
 Sweeping north winds follow wherever Suicune sprints, allowing the sleek guardian to glide across churning waves and purify fouled water with a single touch. Reborn in the wake of Johto's Burned Tower tragedy, it symbolizes the merciful downpour that finally quenched the roaring flames. Chroniclers of the region treasure every crystal-clear spring tucked inside ancient groves, believing each pure pool marks a quiet night where Suicune paused to drink.
 
 ## Family
@@ -44,3 +48,4 @@ Suicune has Pressure, which pairs brilliantly with its immense bulk to stall opp
 - **Sheer Cold** *(Rare)* — An absolute-zero Ice-type attack that instantly knocks out non-Ice targets in a single hit if it lands.
 - **Tailwind** *(Uncommon)* — Summons the north wind to double its entire team's Speed for four turns.
 - **Mirror Coat** *(Rare)* — Uses Suicune's massive Special Defense to absorb a special hit and return double the damage.
+

@@ -2,6 +2,10 @@
 
 ![Thundurus](../../../Images/gen5/0642.jpg)
 
+## Description
+
+Thundurus is a muscular, humanoid genie-like Pokémon with vivid sky-blue skin, jagged dark-purple lightning markings across its chest, and a billowing white cloud forming its legless lower body. A sharp, curved purple horn rises from its forehead above a thick white zigzag mustache and piercing yellow eyes. A long, segmented purple tail dotted with dark-blue spherical orbs trails behind its hovering form.
+
 Wherever Thundurus drifts on its thunderhead cushion, jagged bolts rain from the tail spikes jutting behind its armored torso. Wildfires often spark in its wake, yet the very lightning it hurls enriches scorched soil for future seasons of growth. Ancient shrine keepers linked its horned Incarnate silhouette and serpent-like Therian form to sky spirits that punish oathbreakers. Storm chasers insist the sudden smell of ozone heralds Thundurus laughing high above the clouds.
 
 ## Family
@@ -49,3 +53,4 @@ Thundurus Incarnate features the Rare Prankster (granting priority Thunder Wave 
 - **Wildbolt Storm** *(Unique)* — Thundurus's signature 100-power Electric-type spread storm that strikes all opposing Pokémon with a 20% paralysis chance and never misses in rain.
 - **Nasty Plot** *(Uncommon)* — Sharply boosts Thundurus's Special Attack by two stages, gaining +1 priority on its Incarnate form via Prankster.
 - **Thunder Wave** *(Uncommon)* — Paralyzes the opponent with +1 priority under Prankster, famously halting opposing sweepers in their tracks.
+

@@ -2,6 +2,10 @@
 
 ![Meloetta](../../../Images/gen5/0648.jpg)
 
+## Description
+
+Meloetta is a small, slender humanoid Pokémon with a smooth white face, large oval eyes, and a sleek black body resembling a stylized musical dress. In its Aria Forme, flowing, wavy sea-green hair etched with delicate white musical staff lines sweeps over its shoulders, accented by a black treble-clef headpiece and bright teal eyes. Slender white arms and tiny, delicate feet give it a graceful, floating dancer's silhouette.
+
 Capable of weaving melodies that command joy or sorrow in any listener, Meloetta once enchanted royal courts across ancient Unova. By singing its signature Relic Song, it shifts fluidly between its serene Aria Forme and nimble Pirouette Forme, turning sound into graceful martial art. Historians often connect its vanished red dancing shoes and lost sheet music to the submerged mystery of the Abyssal Ruins. Travelers who hear faint chimes near quiet ruins swear the Muse Pokémon is still rehearsing forgotten hymns.
 
 ## Family
@@ -49,3 +53,4 @@ Meloetta possesses the Rare ability Serene Grace, which doubles the probability 
 - **Relic Song** *(Unique)* — Meloetta's signature 75-power sound-based spread attack with a 10% sleep chance (20% with Serene Grace) that transforms Meloetta between its Aria and Pirouette Formes.
 - **Close Combat** *(Uncommon)* — A 120-power Fighting-type barrage that gains STAB and utilizes Pirouette Forme's 128 base Attack after transforming with Relic Song.
 - **Perish Song** *(Rare)* — A haunting melody that causes every Pokémon on the field to faint in three turns unless it switches out.
+

@@ -2,6 +2,10 @@
 
 ![Parasect](../../../Images/gen1/0047.jpg)
 
+## Description
+
+Parasect is a hunched, dull orange crustacean-insect whose entire back is completely engulfed by a gigantic, bulbous red mushroom cap speckled with bright yellow spots. Its pale, hollow white eyes lack visible pupils, set above a flat head flanked by two massive, jagged orange pincers. Four slender, segmented legs support the heavy, dome-like fungal carapace towering over its body.
+
 When the giant mushroom finally swallows Paras's back whole, the insect's eyes turn pale and vacant, leaving only the fungus to steer its hollowed body. Thriving in dark, humid timberlands, Parasect scatters toxic spores from its towering cap to claim decaying logs and seed new hosts. Wilderness legends warn travelers never to wake a motionless Parasect at dusk, whispering that the bug beneath died the very moment it evolved.
 
 ## Family
@@ -46,3 +50,4 @@ Parasect retains Effect Spore (Rare) and Dry Skin (Rare), granting immunity and 
 - **Spore** *(Rare)* — A 100%-accurate sleep-inducing move originally exclusive to Paras and Parasect in Generation 1.
 - **Rage Powder** *(Rare)* — Redirects enemy attacks toward itself in Double Battles, though Grass-types and Safety Goggles holders are immune.
 - **Leech Life** *(Uncommon)* — Deals 80 base physical Bug damage while restoring half the damage dealt as HP.
+

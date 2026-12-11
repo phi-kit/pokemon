@@ -2,6 +2,10 @@
 
 ![Glameow](../../../Images/gen4/0431.jpg)
 
+## Description
+
+Glameow is a slender, elegant feline Pokémon with sleek blue-gray fur, crisp white accents on its muzzle, chest, paws, and tail tip, and large, angular ears edged with white tufts. Its narrow, slanted yellow eyes sit above a tiny pink nose, giving its face a haughty, sharp expression. Most notably, its long, thin gray tail curls tightly into a spring-like coil before ending in a puffy white plume.
+
 With hypnotic eyes and a spring-coiled tail, Glameow alternates effortlessly between purring affection and sudden, razor-sharp clawing whenever its whims are ignored. It wraps its ribbon-like tail around its body to amplify its commanding aura, glaring down rivals from sunlit alleyways. Pampered by aristocrats, it inspires a lighthearted fan adage that trainers never truly own a Glameow—they merely pass temporary auditions for the privilege of filling its bowl.
 
 ## Family
@@ -42,3 +46,4 @@ Glameow can have Limber, granting immunity to paralysis, or Own Tempo, an Uncomm
 
 - **Fake Out** *(Uncommon)* — Strikes first with +3 priority on its opening turn to guarantee a flinch on the opponent.
 - **Sucker Punch** *(Uncommon)* — Preempts an opponent's attacking move with a +1 priority Dark-type strike.
+

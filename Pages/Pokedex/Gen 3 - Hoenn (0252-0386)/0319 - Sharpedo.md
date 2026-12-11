@@ -2,6 +2,10 @@
 
 ![Sharpedo](../../../Images/gen3/0319.jpg)
 
+## Description
+
+A torpedo-shaped, tailless shark with sleek cobalt-blue skin, a bright white belly, and a jagged golden star emblem stamped on its forehead. A tall, notched dorsal fin, wide pectoral fins, and twin ventral fins project like blades from its truncated rear silhouette. Intense crimson eyes and a gaping maw lined with razor-sharp white teeth dominate its pointed snout.
+
 Dubbed the Bully of the Sea, Sharpedo blasts pressurized seawater from its rear to rocket after prey at seventy-five miles per hour, though it tires quickly after short bursts. If its jagged fangs snap against steel hulls, fresh replacements grow back almost instantly, backed by abrasive skin that shreds anything brushing past. Sailors once hunted its dorsal fins nearly to ruin, leaving modern oceanographers to revere this torpedo-shaped predator as both terror and fragile sovereign of open reefs.
 
 ## Family
@@ -49,3 +53,4 @@ Sharpedo has Rough Skin (Uncommon) and Hidden Ability Speed Boost (Rare), allowi
 - **Psychic Fangs** *(Uncommon)* — Bites with psychic energy to shatter Reflect and Light Screen, gaining a 50% boost from Mega Sharpedo's Strong Jaw.
 - **Liquidation** *(Uncommon)* — Slams the target with a pressurized Water-type rush that has a 20% chance to lower Defense.
 - **Destiny Bond** *(Rare)* — If the user faints to an opponent's direct attack before its next action, the attacker faints alongside it.
+

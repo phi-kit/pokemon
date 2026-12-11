@@ -2,6 +2,10 @@
 
 ![Rapidash](../../../Images/gen1/0078.jpg)
 
+## Description
+
+Rapidash is a tall, athletic unicorn stallion with a gleaming pale cream coat, muscular slender legs tipped in dark hooves, and a long, spiraled pale-gray horn projecting sharply from its forehead. Intense crimson eyes sit beneath a sweeping, blazing mane of orange-red flames that flows down its arched neck and matches the fiery tufts on its fetlocks and its long, trailing tail of fire. Its poised, streamlined build exudes speed and elegance.
+
 Capable of galloping at 150 miles per hour after just ten strides, Rapidash races across plains with its fiery mane streaming like a comet's tail. Competitive by nature, it instinctively chases speeding trains or rival Pokémon, its hooves barely grazing the ground as its flames flare brighter with every surge of speed. Courier guilds pass down legends of Rapidash outrunning lightning storms along Kanto's highways, leaving charred hoofprints that glow until dawn. Only the steadiest riders can stay astride once it hits full stride.
 
 ## Family
@@ -48,3 +52,4 @@ Rapidash retains Run Away, Flash Fire (Uncommon), and Flame Body (Uncommon). Gal
 - **Megahorn** *(Rare)* — Charges with its unicorn horn for 120 base Bug damage, providing rare high-power coverage.
 - **Horn Drill** *(Rare)* — A one-hit knockout move that impales the opponent with a spinning horn if its 30% accuracy connects.
 - **High Horsepower** *(Uncommon)* — Fiercely attacks the target using its entire body for 95 base physical Ground damage.
+

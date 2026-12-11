@@ -2,6 +2,10 @@
 
 ![Seadra](../../../Images/gen1/0117.jpg)
 
+## Description
+
+Seadra is a sleeker, sharper-featured royal-blue seahorse with a longer, thicker cylindrical snout, fierce narrowed crimson eyes, and jagged, spiky blue crests flaring from its cheeks and crown. Its pale cream-yellow belly is heavily segmented, tapering into a tightly curled tail, while two large, spiny, wing-like white pectoral fins extend from its back with sharp protruding tips.
+
 Bristling with needle-sharp barbs tipped in potent venom, Seadra coils in deep coral crevices where even veteran divers hesitate to pry into its nest. Remarkably, male Seadra shoulder the duty of raising hatchlings in their pouches, swirling violent whirlpools with rapid fin beats to sweep intruders far away. Traditional coastal apothecaries treasure shed Seadra quills as potent remedies, though island folklore warns that taking a barb from a guarding father invites a tempest.
 
 ## Family
@@ -43,3 +47,4 @@ Seadra possesses Poison Point (Uncommon, 30% poison on contact), the Rare Sniper
 
 - **Focus Energy** *(Uncommon)* — Raises critical-hit ratio by two stages, setting up guaranteed critical hits with Scope Lens and Sniper.
 - **Hydro Pump** *(Uncommon)* — Unleashes a 110-power blast of pressurized water that becomes devastating on a Sniper critical hit.
+

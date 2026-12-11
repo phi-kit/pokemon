@@ -2,6 +2,10 @@
 
 ![Krokorok](../../../Images/gen5/0552.jpg)
 
+## Description
+
+Krokorok is a lean, bipedal crocodile Pokémon with dusty tan-brown scales, a pale cream belly, and bold jagged black stripes wrapping around its torso, limbs, and tail. Its long, toothed snout is accented by a pink tip, and dark black eye masks frame its piercing white-rimmed eyes. Long, three-clawed hands and sturdy hind legs give it a hunched, predatory stance.
+
 Standing upright to survey moonless wastelands, Krokorok hunts in tight-knit packs led by an older female who coordinates ambushes across shifting dunes. The dark membrane ringing its eyes functions like natural night-vision optics, allowing it to spot scuttling prey even in pitch-black subterranean tunnels. Caravaners along the desert fringe call them dune-bandits, claiming that seeing twin charcoal masks glinting beyond the campfire means a pack has already circled your supplies and picked its prize.
 
 ## Family
@@ -44,3 +48,4 @@ Krokorok keeps Intimidate, the Uncommon Moxie, and the Rare Hidden Ability Anger
 
 - **Foul Play** *(Uncommon)* — Turns the target's physical strength against itself with a deceptive Dark-type attack.
 - **Power Trip** *(Rare)* — Scales rapidly in physical Dark-type power with each Moxie or Hone Claws stat boost.
+

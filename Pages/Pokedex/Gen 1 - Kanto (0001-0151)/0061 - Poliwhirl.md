@@ -2,6 +2,10 @@
 
 ![Poliwhirl](../../../Images/gen1/0061.jpg)
 
+## Description
+
+Poliwhirl is a stocky, bipedal blue amphibian with large bulging eyes sitting atop its rounded head, no visible mouth, and a large white belly marked with a bold clockwise black spiral. Its muscular blue arms end in oversized, puffy white boxing-glove-like mittens with distinct thumbs. Short, sturdy blue legs with rounded, toeless feet anchor its compact, balanced silhouette.
+
 Equally at home in cool streams and damp reeds, Poliwhirl constantly secretes a glistening, oily film that lets it slip effortlessly out of any predator's grip. When cornered, the rhythmic undulation of its belly spiral induces a heavy drowsiness that leaves attackers swaying on their feet. Village tales fondly recount thwarted river bandits chasing drenched Poliwhirl through the reeds, forever empty-handed and strangely ready for a nap.
 
 ## Family
@@ -43,3 +47,4 @@ Poliwhirl shares Water Absorb (Uncommon), Damp (Uncommon), and the Hidden Abilit
 
 - **Belly Drum** *(Rare)* — Sacrifices 50% of max HP to catapult Attack all the way to +6 stages in a single turn.
 - **Mind Reader** *(Rare)* — Senses the opponent's movements to ensure the user's next attack cannot miss.
+

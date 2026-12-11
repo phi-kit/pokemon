@@ -2,6 +2,10 @@
 
 ![Hakamo-o](../../../Images/gen7/0783.jpg)
 
+## Description
+
+Hakamo-o is a medium-sized, upright bipedal dragon Pokémon with dark-gray scaly skin, a bright yellow belly, and overlapping plates of gleaming silver-gray and gold scales armoring its shoulders, arms, and thighs. A sweeping, layered crest of red-edged yellow scales rises from its head above fierce dark eyes and a sharp, angular snout. Heavily scaled forearms with sharp claws and a thick, scale-plated tail complete its sturdy, martial silhouette.
+
 Driven by solitary discipline, Hakamo-o leaps upon foes with a fierce war cry and tears through battles until its scales crack and shed, only to regrow tougher armor each cycle. Before every clash, it performs an intimidating rhythm by clashing its armored plates together in a booming cadence. Traditional martial artists revere this ritual as the wild origin of island war dances, and folk custom holds that carrying a naturally shed Hakamo-o scale steels a challenger's nerve.
 
 ## Family
@@ -44,3 +48,4 @@ Hakamo-o retains Bulletproof, Soundproof, and Overcoat, giving it an unusually v
 
 - **Sky Uppercut** *(Uncommon)* — A Fighting-type physical uppercut capable of striking foes even while they are airborne with Fly or Bounce.
 - **Dragon Dance** *(Uncommon)* — A premier Dragon-type setup move that raises both Attack and Speed by one stage.
+

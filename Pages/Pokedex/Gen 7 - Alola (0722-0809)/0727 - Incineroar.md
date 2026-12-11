@@ -2,6 +2,10 @@
 
 ![Incineroar](../../../Images/gen7/0727.jpg)
 
+## Description
+
+Incineroar is a broad-shouldered, heavily muscled bipedal tiger Pokémon with a bold black-and-red striped body, a charcoal-gray torso, and thick spiky cheek fur flaring from its fierce yellow-eyed face. Around its waist wraps a blazing, belt-like band of orange-yellow flames that flares out from its navel, contrasting with the dark stripes down its massive forearms and five-fingered clawed hands. A long red-and-black striped tail with a tufted tip balances its imposing, top-heavy stance.
+
 Once battle heats up, flames erupt from Incineroar's waist like a blazing championship belt while it unleashes ruthless punches, kicks, and spinning Darkest Lariat blows. Despite boasting a brutal heel persona that thrives on boos, it secretly swells with pride when children cheer and promptly loses spirit against fragile opponents. Alolan ring folklore insists its Dark typing reflects theatrical villainy rather than genuine malice. Backstage rumors even claim wild packs stage mock brawls on volcanic cliffs just to practice crowd-pleasing finishes.
 
 ## Family
@@ -44,3 +48,4 @@ Incineroar has Blaze as its standard Ability and the Uncommon Hidden Ability Int
 
 - **Darkest Lariat** *(Rare)* — Incineroar's signature Dark-type physical spinning strike that ignores the target's Defense and evasion stat changes.
 - **Throat Chop** *(Uncommon)* — A Dark-type physical strike aimed at the foe's throat, preventing the target from using sound-based moves for two turns.
+

@@ -2,6 +2,10 @@
 
 ![Hariyama](../../../Images/gen3/0297.jpg)
 
+## Description
+
+A towering, massively built humanoid wrestler with a broad cream-colored torso, thick navy-blue legs, and a wide yellow-and-blue apron-like flap around its waist. Oversized, flat orange hands hang from thick muscular arms, while a jagged navy crest crowns its small head. Narrow eyes and a red-and-blue facial mask accentuate its imposing, sumo-like stature.
+
 Stomping the earth with thunderous weight, Hariyama channels momentum into open-palm thrusts strong enough to snap utility poles cleanly in two or halt a rolling truck. Famous for challenging speeding locomotives just to measure its grip, this towering grappler respects worthy rivals and never wastes strength on weak foes. Hoenn railway folklore still jokes about conductors flashing headlights to wave stubborn Hariyama off mountain tracks before departing. Despite its intimidating bulk, elderly Hariyama turn remarkably gentle, spending quiet afternoons mentoring younger fighters.
 
 ## Family
@@ -44,3 +48,4 @@ Hariyama offers Thick Fat (Uncommon) for Fire and Ice resistance or Guts (Uncomm
 - **Arm Thrust** *(Uncommon)* — Delivers two to five rapid-fire open-palm Fighting-type strikes, originally exclusive to the Makuhita line.
 - **Smelling Salts** *(Rare)* — Slaps the target with a pungent strike that doubles in power against paralyzed foes before healing their paralysis.
 - **Close Combat** *(Uncommon)* — Charges recklessly for huge Fighting-type damage at the cost of lowering the user's Defense and Special Defense.
+

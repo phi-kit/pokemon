@@ -2,6 +2,10 @@
 
 ![Orthworm](../../../Images/gen9/0968.jpg)
 
+## Description
+
+Orthworm is a long, segmented, tubular earthworm Pokémon clad in smooth, matte salmon-pink metallic plating with pale silver-gray joints along its cylindrical body. Its rounded head displays wide, blank white-and-black eyes above a broad, boxy jaw, while pairs of small, retractable dark-gray tendril arms sprout from circular ports along its flanks. Its blunt, unadorned tail end gives it a heavy, industrial burrower silhouette.
+
 Burrowing tirelessly through iron-rich desert strata, Orthworm sustains its segmented steel body by swallowing tons of topsoil and smelting the ore in its gut. Whenever startled above ground, strange pink appendages burst from ports along its flanks, flailing like oversized hands to deliver rapid-fire Iron Tail blows. Miners prize its abandoned tunnels for exposing pure mineral veins, while baffled travelers still argue over whether its perpetually blank stare hides brilliance or absolute serenity.
 
 ## Family
@@ -45,3 +49,4 @@ Orthworm introduces the signature Ability Earth Eater (Unique), granting complet
 - **Shed Tail** *(Rare)* — Gives up half of its max HP to pass a sturdy Substitute to a teammate, enabling safe setup opportunities.
 - **Body Press** *(Uncommon)* — Weaponizes Orthworm's massive 145 base Defense stat as a hard-hitting Fighting-type attack.
 - **Coil** *(Uncommon)* — Coils its iron body to raise Attack, Defense, and Accuracy by one stage each.
+

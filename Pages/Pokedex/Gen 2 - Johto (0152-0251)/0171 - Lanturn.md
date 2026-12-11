@@ -2,6 +2,10 @@
 
 ![Lanturn](../../../Images/gen2/0171.jpg)
 
+## Description
+
+Lanturn is a sleek, dolphin-like navy-blue fish with a smooth, torpedo-shaped body, a curved dorsal fin, broad pectoral fins, and a sweeping forked tail. A pale-yellow mask surrounds its large red eyes, matching the soft yellow markings along its underbelly and tail fluke. Extending from its forehead is a long, bifurcated blue stalk tipped with two radiant yellow light bulbs.
+
 Known as the 'Deep-Sea Star,' Lanturn hosts bioluminescent bacteria inside its dorsal lure, reacting with bodily fluids to cast a glow visible from three miles below the ocean surface. It uses sudden blinding flashes to disorient abyssal predators before swallowing stunned fish whole. Whalers and lighthouse keepers once told tales of mistaking surfacing Lanturn pods for sunken ships' lanterns, guiding lost vessels away from jagged shoals. Community physics lore famously marvels at the sheer energy hidden inside so cheerful a creature.
 
 ## Family
@@ -44,3 +48,4 @@ Lanturn features the Uncommon Ability Volt Absorb and Illuminate, plus the Uncom
 
 - **Soak** *(Rare)* — Douses the target in a torrent of water, changing its typing to pure Water and making it vulnerable to Electric-type moves.
 - **Eerie Impulse** *(Uncommon)* — Emits an unsettling electrical pulse that harshly lowers the target's Special Attack by two stages.
+

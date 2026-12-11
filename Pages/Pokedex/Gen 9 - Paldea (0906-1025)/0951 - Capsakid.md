@@ -2,6 +2,10 @@
 
 ![Capsakid](../../../Images/gen9/0951.jpg)
 
+## Description
+
+Capsakid is a small, bipedal reptile Pokémon with a plump, bright green body, a pale cream belly, and a single serrated green leaf curling upward from the top of its head. It has large, expressive dark eyes, a wide smiling mouth with a single visible white tooth, and a bulbous, rounded nose. Short, stubby arms and two-toed feet give it a lively, compact stance.
+
 Basking across Paldea's sun-baked plains, this Spicy Pepper Pokémon grows spicier with every hour spent absorbing sunlight, though its shed baby teeth still make for dangerously fiery local delicacies. When threatened, Capsakid unleashes a volatile, capsaicin-laced bite whose heat rivals industrial pepper spray. Ranchers joke that its perpetually scowling brow comes from chronic heartburn, while desert travelers swear a single dropped tooth can keep a stew simmering until dawn.
 
 ## Family
@@ -43,3 +47,4 @@ Capsakid has Chlorophyll (Uncommon), which doubles its Speed in harsh sunlight, 
 
 - **Seed Bomb** *(Uncommon)* — Slams a barrage of hard-shelled seeds down on the target from above for solid physical Grass-type damage.
 - **Crunch** *(Uncommon)* — Bites down with sharp fangs for Dark-type physical damage with a 20% chance to lower Defense.
+

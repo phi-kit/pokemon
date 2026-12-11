@@ -2,6 +2,10 @@
 
 ![Donphan](../../../Images/gen2/0232.jpg)
 
+## Description
+
+Donphan is a heavy, muscular gray elephant with a broad, wheel-like silhouette formed by a thick, dark-gray tread-patterned armor band running from the tip of its trunk over its back to its tail. Two long, sharp white tusks curve forward on either side of its trunk, accented by red bands along its lower legs and around its ankles. Small, stern red eyes peer from beneath its heavy armored brow.
+
 Protected by a hide so thick that ordinary blows bounce harmlessly away, Donphan curls into a compact wheel and charges down slopes like a living boulder. Its massive tusks grow slowly over years, serving as both badges of herd dominance and tools strong enough to shatter fallen debris. Mountain folk revere the armored giant as nature's earthmover, telling tales of stampeding Donphan herds carving entire canyon trails through solid granite across generations.
 
 ## Family
@@ -45,3 +49,4 @@ Donphan relies on Sturdy to survive any single hit from full HP, paired with the
 - **Rapid Spin** *(Uncommon)* — Curls into a tire-like wheel to clear entry hazards while raising its own Speed by one stage.
 - **Ice Shard** *(Uncommon)* — A priority Ice-type attack that compensates for Donphan's low Speed.
 - **Endeavor** *(Uncommon)* — Pairs with Sturdy to drag an opponent's HP down to match Donphan's remaining 1 HP.
+

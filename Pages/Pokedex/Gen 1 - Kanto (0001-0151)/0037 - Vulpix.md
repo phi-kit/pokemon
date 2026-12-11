@@ -2,6 +2,10 @@
 
 ![Vulpix](../../../Images/gen1/0037.jpg)
 
+## Description
+
+Vulpix is a slender, dainty reddish-brown fox quadruped with a smooth cream belly, dark brown paws, and large pointed ears lined in dark brown. Its expressive amber-brown eyes sit beneath a trio of curled, burnt-orange bangs sweeping across its forehead. Flowing from its rump are six lush, radiant orange tails that curl smoothly upward at their tips.
+
 Born with a single white tail that splits into six fiery curls as it matures, Vulpix keeps a warm flame burning steadily inside its belly. When cornered by stronger foes, it feigns injury with sorrowful cries before slipping away in a swirl of embers. Ecruteak storytellers claim its fur glows brightest during autumn equinoxes, and superstitious travelers carry shed tail hairs to ward off winter chills and wandering spirits alike.
 
 ## Family
@@ -47,3 +51,4 @@ Vulpix's standard Ability is Flash Fire, an Uncommon trait granting Fire immunit
 
 - **Will-O-Wisp** *(Uncommon)* — Launches a sinister flame that inflicts a burn on the target, halving its physical Attack and dealing damage each turn.
 - **Inferno** *(Rare)* — Engulfs the foe in intense fire for 100 base power with 50% accuracy and a guaranteed burn on contact.
+

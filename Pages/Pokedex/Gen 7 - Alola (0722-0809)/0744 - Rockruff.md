@@ -2,6 +2,10 @@
 
 ![Rockruff](../../../Images/gen7/0744.jpg)
 
+## Description
+
+Rockruff is a small, agile canine Pokémon with soft light-brown fur, cream-colored paws, a cream muzzle, and a fluffy white ruff around its neck studded with four jagged gray-brown pebbles. Large, expressive blue eyes and dark-brown-tipped upright ears frame its alert face, while a tiny pink nose sits above its short snout. A curled, fluffy cream-and-brown tail rises over its compact hindquarters.
+
 Playful and fiercely loyal, Rockruff greets trusted companions by grinding the sharp stones jutting from its neck collar straight into their shins—an affectionate ritual trainers endure as a painful badge of honor. As evolution approaches, its gentle barks sharpen into restless twilight howls and it slips away from camp to test itself in the wilds. Island folklore holds that a wandering pup simply follows celestial instinct, listening for the dawn, dusk, or midnight sky meant to shape it.
 
 ## Family
@@ -43,3 +47,4 @@ Rockruff has Keen Eye, Vital Spirit, and the Uncommon Hidden Ability Steadfast, 
 
 - **Rock Throw** *(Uncommon)* — A classic Rock-type physical attack where Rockruff hurls small stones at the target.
 - **Crunch** *(Uncommon)* — A Dark-type biting attack that has a 20% chance to lower the opponent's Defense.
+

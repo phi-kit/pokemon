@@ -2,6 +2,10 @@
 
 ![Gyarados](../../../Images/gen1/0130.jpg)
 
+## Description
+
+Gyarados is a colossal, sinuous sea serpent with a long, muscular cobalt-blue body segmented along its pale-yellow underbelly and lined with sharp, fin-like white dorsal crests. Its massive, snarling dragon-like head features fierce red eyes, a towering triple-pointed blue crest, long flowing whiskers, and a huge gaping jaw lined with four prominent white fangs. Its sweeping tail ends in a broad, fan-shaped blue fin.
+
 Once triggered by evolutionary upheaval, Gyarados becomes a tempestuous leviathan whose rage can raze an entire settlement in minutes, driven by brain cells permanently rewired for aggression. Drawn to eras of human conflict, it erupts from churning seas to unleash hyper-beams that turn coastlines to ash. Old Johto mariners regard Gyarados as an avatar of the Dragon Gate myth—a carp rewarded with sky-splitting wrath—though scholars still puzzle over why it never formally bears the Dragon type.
 
 ## Family
@@ -50,3 +54,4 @@ Gyarados has Intimidate (Uncommon, dropping opposing Attack on switch-in) and th
 - **Dragon Dance** *(Rare)* — Performs a vigorous serpentine dance that raises both Attack and Speed by one stage each.
 - **Bounce** *(Uncommon)* — Springs high into the sky on turn one and crashes down on turn two for 85 base Flying damage with a 30% paralysis chance.
 - **Waterfall** *(Uncommon)* — Charges through water for 80 base physical Water damage and a 20% chance to flinch.
+

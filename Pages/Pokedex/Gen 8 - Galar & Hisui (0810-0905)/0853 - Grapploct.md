@@ -2,6 +2,10 @@
 
 ![Grapploct](../../../Images/gen8/0853.jpg)
 
+## Description
+
+Grapploct is a muscular, upright cephalopod Pokémon with sleek navy-blue skin, a pale blue underside, and bright yellow-and-red suction-cup markings arrayed along its powerful tentacles. Two broad, dark blue tentacles wrap around its torso like a martial-arts gi and black belt, while its other thick arms end in heavy, clenched fist-like tips. Sharp white-rimmed yellow eyes glare from a smooth, domed head flanked by rounded ear-like fins.
+
 Forged from pure muscle, Grapploct stalks coastal reefs and crushes prey with grappling holds whose sheer constriction is said to be unmatched among Galar's aquatic fighters. Once an opponent passes out—or a sparring match ends on land—this honorable grappler returns to the sea to recover its strength through Technician-boosted strikes and Octolock holds. Seaside dojo masters revere it as the original inventor of coastal jujitsu, claiming seasoned divers can earn safe passage across its territory simply by bowing before entering the surf.
 
 ## Family
@@ -44,3 +48,4 @@ Grapploct has Limber to prevent paralysis as its standard Ability and Technician
 - **Octolock** *(Unique)* — Grapploct's signature Fighting-type status move that traps the target in battle and lowers its Defense and Special Defense by one stage at the end of every turn.
 - **Topsy-Turvy** *(Rare)* — A Dark-type status move that completely inverts all of the target's stat stage changes, turning boosts into penalties.
 - **Circle Throw** *(Rare)* — Hurls the target out of battle with 60 base power—boosted to 90 by Technician—to disrupt setup sweepers.
+

@@ -2,6 +2,10 @@
 
 ![Conkeldurr](../../../Images/gen5/0534.jpg)
 
+## Description
+
+Conkeldurr is a towering, heavily muscled humanoid Pokémon with weathered gray-brown skin, bulging pink-red bands across its shoulders and thighs, and a stark white beard-like chin ruff framing its stern face. Its thick-browed head sports a bulbous red nose and a high, rounded crest, while its bulky torso tapers slightly to sturdy legs. It leans on two massive, cylindrical gray concrete pillars held one in each hand.
+
 Ancient records credit Conkeldurr with teaching humanity how to mix concrete over two thousand years ago. Though elderly in appearance, it whips twin concrete pillars around like weightless batons, relying on masterful centrifugal technique rather than brute force when battles turn serious. Mason guilds revere it as the silent patriarch of Unovan architecture, and ruins scholars speculate its earliest mixtures still bind the weathered foundations of Relic Castle.
 
 ## Family
@@ -44,3 +48,4 @@ Conkeldurr retains Guts, the Uncommon Sheer Force, and the Uncommon Hidden Abili
 - **Drain Punch** *(Uncommon)* — Conkeldurr's signature sustain attack, slamming foes for massive Fighting damage while recovering half the damage dealt.
 - **Mach Punch** *(Uncommon)* — A priority Fighting-type punch that compensates for Conkeldurr's low Speed, boosted by Iron Fist or Guts.
 - **Hammer Arm** *(Uncommon)* — Swings its concrete pillars down for 100-power Fighting damage at the cost of lowering its own Speed.
+

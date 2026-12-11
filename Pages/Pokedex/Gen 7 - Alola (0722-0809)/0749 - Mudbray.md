@@ -2,6 +2,10 @@
 
 ![Mudbray](../../../Images/gen7/0749.jpg)
 
+## Description
+
+Mudbray is a stocky, compact donkey-like Pokémon with coarse brown fur, a pale-tan muzzle and belly, and four sturdy legs heavily caked in thick, dripping dark-brown mud up to the knees. A bristly black mane stands upright between its two tall, broad, dark-brown ears, framing wide dark eyes. Its short tail ends in a thick tuft of black hair.
+
 Despite its compact frame, Mudbray effortlessly hauls cargo fifty times its own weight, drawing steady strength from the thick clay it chews and plasters across its hooves. Without daily mud baths to soothe its skin and sharpen traction, this stubborn donkey quickly grows irritable and refuses commands. Historical lore recounts how Mudbray once roamed continents worldwide before relentless overhunting nearly wiped it out. Only Alola's remote volcanic pastures and strict ranching customs preserved its resilient bloodline.
 
 ## Family
@@ -44,3 +48,4 @@ Mudbray has Own Tempo, the Rare Ability Stamina, and the Hidden Ability Inner Fo
 
 - **High Horsepower** *(Uncommon)* — A potent single-target Ground-type physical attack introduced in Generation 7 that avoids hitting allies in Double Battles.
 - **Heavy Slam** *(Uncommon)* — A Steel-type physical slam whose power scales up to 120 based on how much heavier the user is than the target.
+

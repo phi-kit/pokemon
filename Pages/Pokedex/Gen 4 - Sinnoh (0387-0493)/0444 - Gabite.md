@@ -2,6 +2,10 @@
 
 ![Gabite](../../../Images/gen4/0444.jpg)
 
+## Description
+
+Gabite is a lean, predatory bipedal dragon Pokémon with a deep-blue body, a crimson belly accented by a bright yellow chest stripe, and sweeping fin-like blades projecting from its forearms. Its angular, hammerhead-like skull sports two horizontal side-horns, fierce golden eyes, and a sharp, toothy snout, while a tall dorsal fin curves back from its spine. Muscular hind legs with white claws, a crimson-undersided tail, and jagged leg fins emphasize its sleek, fierce build.
+
 Obsessed with gleaming gemstones, Gabite hoards glittering crystals and shed scales deep inside mountain caves, fiercely attacking any intruder who eyes its treasure. Its jagged arm fins slice boulders effortlessly while its own scales shed medicinal luster prized by ancient healers. Mountain folklore claims its shimmering cave hoards once inspired dragon-hoard myths, and seasoned miners quietly leave uncut quartz at tunnel mouths to appease territorial Gabite patrolling the dark.
 
 ## Family
@@ -45,3 +49,4 @@ Gabite retains Sand Veil, an Uncommon Ability granting a 20% evasion boost in sa
 
 - **Dragon Rush** *(Uncommon)* — Charges recklessly for 100 physical Dragon-type damage with a 20% flinch chance.
 - **Dragon Claw** *(Uncommon)* — Slashes the target with sharp, draconic claws for reliable 80-power physical Dragon-type damage.
+

@@ -2,6 +2,10 @@
 
 ![Cradily](../../../Images/gen3/0346.jpg)
 
+## Description
+
+A tall, heavy-bodied prehistoric crinoid with a thick, sage-green stalk supported by four sturdy, root-like legs and a short, curving tail. Its bulbous head holds a dark shadowed opening with gleaming yellow eyes, framed by eight thick pink tentacles and a scalloped crown of green petals. Bright yellow rings and crescent markings pattern its neck and rounded belly.
+
 Hauling its ponderous, barnacle-crusted body across shallow ocean beds, Cradily extends a surprisingly supple neck to ensnare passing prey with eight radiant tentacles. Once entangled, it secretes potent digestive fluids that dissolve its catch before drawing nutrients inward, anchored steadfastly against crashing waves. Coastal myths speak of 'walking coral spires' rising through misty tidepools at dusk, an eerie reminder of how ancient crinoid predators once ruled primeval shallows.
 
 ## Family
@@ -44,3 +48,4 @@ Cradily has Suction Cups (Uncommon) to block forced switching and Hidden Ability
 - **Recover** *(Uncommon)* — Immediately restores 50% of Cradily's maximum HP, sustaining its formidable special bulk.
 - **Power Whip** *(Uncommon)* — Violently lashes the foe with heavy vines for 120-power Grass-type physical damage.
 - **Stockpile** *(Uncommon)* — Stores up to three charges that raise Defense and Special Defense, synergizing with Suction Cups.
+

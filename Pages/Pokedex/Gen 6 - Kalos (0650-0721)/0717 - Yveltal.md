@@ -2,6 +2,10 @@
 
 ![Yveltal](../../../Images/gen6/0717.jpg)
 
+## Description
+
+Yveltal is a colossal, avian-draconic Pokémon with a striking Y-shaped silhouette formed by its vast crimson wings and long, heavy tail, each ending in five black, clawed hand-like appendages. Intricate black branching markings stripe its dark-red underside, while a thick, billowing ruff of silver-gray feathers encircles its neck and shoulders. Sharp black horns curve back from its hooked beak and piercing blue eyes, underscoring its ominous, angular build.
+
 Soaring beneath storm-bruised clouds, Yveltal spreads its crimson-veined wings and tail to siphon the life force out of every breathing creature below. As its own centuries-long lifespan draws to an end, it unleashes a final pulse of oblivion, draining an entire valley before curling into a dormant cocoon to await rebirth. Scholars trace its shadow across tapestries of the ancient Kalosian war, where poets cast this dark avian deity as both death's reaper and the ruthless counterweight to Xerneas.
 
 ## Family
@@ -45,3 +49,4 @@ Yveltal wields the Unique Dark Aura, its signature ability. Dark Aura amplifies 
 - **Oblivion Wing** *(Unique)* — Yveltal's signature 80-base-power special Flying-type beam that absorbs the target's life force, restoring an extraordinary 75% of the damage dealt to Yveltal.
 - **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike amplified by Dark Aura that hits first whenever the opponent prepares an attacking move.
 - **Foul Play** *(Uncommon)* — Calculates Dark Aura-boosted Dark-type damage using the target's own Attack stat, punishing physical setup sweepers.
+

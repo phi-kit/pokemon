@@ -2,6 +2,10 @@
 
 ![Wailmer](../../../Images/gen3/0320.jpg)
 
+## Description
+
+A massive, beach-ball-shaped whale with smooth sky-blue skin across its upper half and a ribbed, cream-colored underside. Small, stubby blue pectoral fins jut from its rounded sides, while a pair of wide white horizontal tail flukes extend behind. Tiny dark eyes sit far apart above a broad, flat smile revealing blocky square teeth.
+
 Gulping down massive quantities of ocean water until its round body swells tight, Wailmer delights in bouncing across sandy shorelines like an enormous living beach ball. It devours nearly a ton of food daily and erupts into playful geysers from the blowholes above its eyes just to startle coastal onlookers. Harbor children eagerly await its summer shore visits, while seasoned captains smile whenever a Wailmer's mist throws a bright rainbow across their deck.
 
 ## Family
@@ -43,3 +47,4 @@ Wailmer can have Water Veil (Uncommon), granting immunity to burns, or Oblivious
 
 - **Water Spout** *(Rare)* — Unleashes a towering 150-power Water-type torrent that hits all opposing foes, scaling down in power as the user's HP decreases.
 - **Heavy Slam** *(Uncommon)* — Drops its buoyant, hefty body onto the target for Steel-type damage scaled by weight difference.
+

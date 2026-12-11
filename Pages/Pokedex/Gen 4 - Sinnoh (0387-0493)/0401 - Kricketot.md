@@ -2,6 +2,10 @@
 
 ![Kricketot](../../../Images/gen4/0401.jpg)
 
+## Description
+
+Kricketot is a small, plump bipedal beetle-like Pokémon with a glossy crimson carapace, a cream-colored collar-like chest plate, and a dark-brown segmented lower abdomen. Its rounded head bears two long, sweeping dark-brown antennae and large yellow eyes, while a tuxedo-like black tie marking sits at its throat. Tiny, stubby crimson arms and legs accentuate its compact, upright insectoid form.
+
 With legs too short for its stout frame, Kricketot often stumbles through Sinnoh's tall grass, knocking its stiff antennae together to produce crisp, xylophone-like chimes. Those nocturnal rhythms serve as long-distance signals across chilly autumn groves. Rural folklore claims its tuxedo-like collar marks a miniature maestro tuning the forest before the first frost, and old trail songs advise lost travelers to follow the wooden percussion back toward warm hearths.
 
 ## Family
@@ -43,3 +47,4 @@ Kricketot has Shed Skin as its standard Ability, giving it a 30% chance each tur
 
 - **Bug Bite** *(Uncommon)* — Bites the target and immediately consumes any held Berry, gaining its effect for the user.
 - **Struggle Bug** *(Uncommon)* — Resists with a Bug-type attack that hits all opposing Pokémon and lowers their Special Attack by one stage.
+

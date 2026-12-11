@@ -2,6 +2,10 @@
 
 ![Yungoos](../../../Images/gen7/0734.jpg)
 
+## Description
+
+Yungoos is a low-slung, elongated mongoose-like Pokémon with shaggy brown fur along its back and flanks, a pale cream underbelly, and a thick strip of bright yellow fur running from its forehead down to its tufted tail. Its broad snout opens to reveal sharp white fangs, beneath narrow, scowling eyes set in a heavy brow. Four short, clawed brown legs keep its long, tubular body close to the ground.
+
 Originally imported to Alola to curb swarming Rattata, Yungoos is little more than a ravenous stomach on legs, patrolling fixed routes all day until exhaustion drops it asleep mid-stride. When hunger gnaws, its sharp fangs and Stakeout instincts turn famously vicious against anything crossing its path. Ecological lore mirrors the classic island-introduction cautionary tale: relentless daytime hunting merely drove Rattata nocturnal rather than eliminating them. Now Yungoos endlessly stalks sunlit trails for prey that only emerges after dusk.
 
 ## Family
@@ -42,3 +46,4 @@ Yungoos has the Rare Ability Stakeout, the Uncommon Ability Strong Jaw, and the 
 
 - **Hyper Fang** *(Uncommon)* — A Normal-type biting attack that deals sharp damage with a 10% flinch chance and receives a 50% boost from Strong Jaw.
 - **Super Fang** *(Uncommon)* — A fierce biting move that halves the target's remaining HP regardless of defenses.
+

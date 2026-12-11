@@ -2,6 +2,10 @@
 
 ![Druddigon](../../../Images/gen5/0621.jpg)
 
+## Description
+
+Druddigon is a hulking, bipedal dragon Pokémon with rough, cobalt-blue scaly skin and a stark, jagged crimson-red head covered in sharp, craggy ridges. Broad, thorny green-and-red wings resembling jagged maple leaves sprout from its heavy shoulders, while spiked red ridges run down its thick blue tail. Powerful arms ending in three sharp claws and fierce, pale-yellow eyes complete its rugged, gargoyle-like appearance.
+
 Dwelling inside labyrinthine caves because its sluggish blood chills rapidly in shadow, Druddigon basks motionless on sunlit crags each morning to store heat beneath rough, rock-hard crimson scales. Its jagged wings cannot sustain true flight, instead acting like solar panels and shields as it charges down narrow tunnels. Spelunkers tell tall tales of mistaking a sleeping Druddigon for carved dragon-stone until two fierce eyes snap open. Community lore compares its stony, patchwork hide to clay gargoyles awakened atop forgotten citadels.
 
 ## Family
@@ -44,3 +48,4 @@ Druddigon boasts an impressive trio of abilities: the Uncommon Rough Skin (deali
 - **Glare** *(Rare)* — Paralyzes the opponent with an intimidating stare—notably able to paralyze Ground-types immune to Thunder Wave.
 - **Sucker Punch** *(Uncommon)* — A priority Dark-type ambush that compensates for Druddigon's low Speed.
 - **Outrage** *(Uncommon)* — A 120-power Dragon-type rampage driven by Druddigon's 120 base Attack.
+

@@ -2,6 +2,10 @@
 
 ![Florges](../../../Images/gen6/0671.jpg)
 
+## Description
+
+Florges is a graceful, human-sized floral Pokémon with a slender white upper torso, long tapering white arms, and a flowing, serpent-like green lower body patterned with dark leafy vines. An extravagant, collar-like wreath of vibrant blossoms—colored red, yellow, orange, blue, or white—encircles its neck and shoulders in thick, layered petals. Its serene white face features slender crimson eyes and long, wing-like ear crests sweeping backward.
+
 Florges claims vast, radiant gardens as sacred territory, bathing in shimmering waves of floral energy to unleash overwhelming Fairy-type power. Centuries ago, castle lords entrusted their fortified courtyards to Florges, whose gardens can endure for generations after a single bond. Travelers who tread carelessly across its blossoms risk facing walls of blinding petals raised in an instant. Poet-chroniclers describe ancient Florges as living queens outlasting the stone keeps they once defended.
 
 ## Family
@@ -49,3 +53,4 @@ Florges has the Rare Flower Veil as its standard ability, safeguarding allied Gr
 - **Misty Terrain** *(Rare)* — Surrounds the terrain with fairy mist for five turns, preventing status ailments on grounded Pokémon and cutting Dragon-type damage in half.
 - **Petal Blizzard** *(Uncommon)* — Whips up a fierce tempest of petals that hits every adjacent Pokémon on the field for physical Grass-type damage.
 - **Moonblast** *(Uncommon)* — Borrows the power of the moon to deal high special Fairy-type damage with a 30% chance to reduce the foe's Special Attack.
+

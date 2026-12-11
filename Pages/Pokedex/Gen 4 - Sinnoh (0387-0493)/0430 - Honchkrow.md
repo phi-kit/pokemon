@@ -2,6 +2,10 @@
 
 ![Honchkrow](../../../Images/gen4/0430.jpg)
 
+## Description
+
+Honchkrow is a large, imposing crow-like Pokémon with glossy midnight-blue plumage, a voluminous white chest tuft resembling a ruffled cravat, and a wide, dark-blue feathered crest shaped like a fedora hat. Sharp crimson-rimmed eyes glare above its curved golden beak, while red undersides flash beneath its broad, sweeping wings. Thick, feathered legs ending in sturdy yellow talons and a fanned blue tail with a red-ringed base complete its commanding profile.
+
 Ruling nocturnal skies from perched silhouettes, Honchkrow summons legions of Murkrow with a single resonant cry to gather shiny tributes and ambush rivals. It never forgives betrayal or failure, relentlessly hunting down any subordinate that returns empty-handed before dawn. City dwellers call it the "Summoner of Night," and Sinnoh underworld rumors claim crime bosses once modeled their hierarchies after Honchkrow's ruthless, impeccably organized aerial syndicates.
 
 ## Family
@@ -45,3 +49,4 @@ Honchkrow has Insomnia, preventing sleep, and Super Luck, a Rare Ability that ra
 - **Night Slash** *(Uncommon)* — Slashes the target for 70 Dark-type damage with an elevated critical-hit ratio that pairs naturally with Super Luck.
 - **Sucker Punch** *(Uncommon)* — A +1 priority 70-power Dark-type ambush that strikes first if the target is preparing a damaging attack.
 - **Brave Bird** *(Uncommon)* — Dives recklessly for 120 Flying-type power at the cost of one-third recoil damage.
+

@@ -2,6 +2,10 @@
 
 ![Diancie](../../../Images/gen6/0719.jpg)
 
+## Description
+
+Diancie is a petite, floating crystalline Pokémon with a smooth white upper body, dark-gray stone lower torso, and a massive, gleaming pink diamond forming its faceted, skirt-like base. A cluster of jagged rose-pink crystals and gleaming golden rings crowns its head like a royal tiara, framing its large, luminous crimson eyes. Delicate white arms and floating pink gem shards accentuate its regal, jewel-like silhouette.
+
 Born from an exceedingly rare mutation among slumbering Carbink, Diancie radiates a rose-pink brilliance celebrated by jewelers as the loveliest spectacle in the world. By drawing ambient carbon between its palms and compressing it under immense force, it conjures flawless diamonds out of thin air to deflect predators or crown subterranean shrines. Legends of the Diamond Domain tell of loyal Carbink courts guarding this crystalline sovereign from greedy monarchs, for only a true Diancie can sustain their cavern's living heart.
 
 ## Family
@@ -50,3 +54,4 @@ Diancie's standard ability is Clear Body, preventing opponents from lowering its
 - **Diamond Storm** *(Unique)* — Diancie's signature 100-base-power physical Rock-type spread move that whips up a storm of diamonds and carries a 50% chance to raise Diancie's Defense (by one stage in Gen 6, sharply by two stages in Gen 7+).
 - **Moonblast** *(Uncommon)* — Fires a potent Fairy-type STAB blast with a 30% chance to lower the opponent's Special Attack.
 - **Trick Room** *(Uncommon)* — Twists dimensions for five turns so slower Pokémon act first, letting standard Diancie leverage its low Speed.
+

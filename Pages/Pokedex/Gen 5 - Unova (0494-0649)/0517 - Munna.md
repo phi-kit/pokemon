@@ -2,6 +2,10 @@
 
 ![Munna](../../../Images/gen5/0517.jpg)
 
+## Description
+
+Munna is a small, floating, piggy-bank-shaped Pokémon with a plump, rounded pink body decorated with stylized, five-petaled magenta floral patterns across its back and flanks. Four tiny stubby legs tuck beneath its spherical torso, and a small rounded snout sits between its narrow red eyes. Its smooth, featureless surface gives it a soft, pillow-like silhouette.
+
 Drifting silently beside sleeping humans and Pokémon, Munna feasts upon nightmares and joyful dreams alike, exhaling a faint pink Dream Mist tinged with the sleeper's emotions. Its plump, violet-flowered hide recalls old Kanto travelers' tales of a mythical pink Pokémon patterned with blossoms years before Unova's Dreamyard was ever charted. Sleepers touched by Munna wake strangely refreshed yet unable to recall their finest dreams. Researchers still marvel at how its floating mist stores living memories.
 
 ## Family
@@ -43,3 +47,4 @@ Munna has the Rare ability Forewarn, which reveals the opponent's strongest move
 
 - **Stored Power** *(Uncommon)* — A Psychic-type special attack that starts weak but gains 20 base power for every positive stat stage boost on the user.
 - **Dream Eater** *(Uncommon)* — Consumes the dreams of a sleeping opponent to deal 100-power Psychic damage while restoring half the damage dealt as HP.
+

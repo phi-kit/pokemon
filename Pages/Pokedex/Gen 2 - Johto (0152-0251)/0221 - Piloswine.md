@@ -2,6 +2,10 @@
 
 ![Piloswine](../../../Images/gen2/0221.jpg)
 
+## Description
+
+Piloswine is a stocky, broad-shouldered brown boar shrouded in a dense, ragged coat of long, shaggy fur that completely obscures its eyes and legs. A large, bulbous pink snout protrudes from the front of its furry face, flanked by two short, upward-curving white tusks. Two long, floppy furry ears hang down beside its shaggy brow, and a thick hump rises along its back.
+
 Blanketed in shaggy fur that shrugs off howling blizzards, Piloswine relies on scent and keen ears while charging blindly forward, since thick bangs completely veil its eyes. Its broad hooves bite firmly into slick glaciers so it never loses footing, even while thrusting formidable ice-forged tusks through snowdrifts. Mountain guides swear that once a Piloswine plants itself against a gale, even avalanches part around it—an heirloom of ice-age endurance marching steadily through winter.
 
 ## Family
@@ -44,3 +48,4 @@ Piloswine combines Oblivious and Snow Cloak with the Uncommon Hidden Ability Thi
 
 - **Ancient Power** *(Uncommon)* — Attacks with prehistoric rock power carrying a 10% omni-boost chance and enabling evolution into Mamoswine.
 - **Icicle Crash** *(Uncommon)* — Pummels the foe with heavy icicles for 85 base power and a 30% chance to flinch.
+

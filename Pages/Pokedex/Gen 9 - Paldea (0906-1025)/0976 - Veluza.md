@@ -2,6 +2,10 @@
 
 ![Veluza](../../../Images/gen9/0976.jpg)
 
+## Description
+
+Veluza is a sleek, elongated hake-like fish Pokémon with a dark indigo-blue upper body, pale silver flanks, and a sharp, pointed snout filled with fine teeth. Prominent, pale-cream vertical seam lines run down its sides, framing glowing, intense pale-blue eyes and jagged crimson-and-white dorsal and ventral fins. Its long, tapered body terminates in a forked, angular tail fin.
+
 Patrolling Paldea's Casseroya Lake at blinding speed, Veluza sharpens its psychic power by shedding excess flesh in a signature burst of agility. Though its discarded fillets possess a mild, savory flavor prized by gourmet chefs, the streamlined predator regenerates its muscle mass almost instantaneously. Coastal anglers whisper that this eerie self-filleting reflex began as an ancient survival bargain, sacrificing replaceable meat to distract hungry leviathans while darting free. Even seasoned swimmers fear the sudden ripple of its keen-eyed, relentless pursuit.
 
 ## Family
@@ -44,3 +48,4 @@ Veluza has Mold Breaker (Uncommon), ignoring opposing Abilities during attacks, 
 - **Fillet Away** *(Unique)* — Veluza's signature setup move sheds its own flesh at the cost of half its max HP to sharply raise Attack, Special Attack, and Speed by two stages each.
 - **Aqua Cutter** *(Rare)* — Slashes the target with pressurized water blades for high-crit Water-type damage, boosted by 50% with Sharpness.
 - **Psycho Cut** *(Uncommon)* — Cuts the target with psychic blades featuring a high critical-hit ratio and a 50% power boost from Sharpness.
+

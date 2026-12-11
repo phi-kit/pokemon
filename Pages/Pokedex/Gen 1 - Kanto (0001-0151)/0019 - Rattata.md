@@ -2,6 +2,10 @@
 
 ![Rattata](../../../Images/gen1/0019.jpg)
 
+## Description
+
+Rattata is a small, hunched quadrupedal rodent covered in bright purple fur along its back and head with a cream-colored face, belly, and paws. It has wide, rounded ears with cream interiors, long stiff whiskers, red eyes, and a pair of prominent, oversized white upper incisors jutting over its lower jaw. A long, slender purple tail curls tightly into a spiral at the tip.
+
 Alert, cunning, and astonishingly adaptable, Rattata thrives everywhere from quiet meadows to bustling Vermilion alleyways, relying on ever-growing front incisors that must gnaw constantly on wood, stone, or electrical cable to stay trimmed. Its acute ears swivel toward the slightest footstep, letting it vanish into burrows before predators can pounce. City folklore jokes that for every Rattata spotted dashing beneath a streetlamp, forty more are already plotting a pantry raid, and trainers still debate the legend of a certain top-percentage specimen.
 
 ## Family
@@ -46,3 +50,4 @@ Rattata's standard Abilities are Run Away and Guts, an Uncommon offensive trait 
 
 - **Super Fang** *(Rare)* — Chomps down with oversized incisors to always cut the target's remaining HP cleanly in half, regardless of defenses.
 - **Hyper Fang** *(Rare)* — Bites fiercely with sharp front fangs for 80 base Normal damage and a 10% chance to make the foe flinch.
+

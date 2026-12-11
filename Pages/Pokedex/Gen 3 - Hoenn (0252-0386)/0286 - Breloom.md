@@ -2,6 +2,10 @@
 
 ![Breloom](../../../Images/gen3/0286.jpg)
 
+## Description
+
+A bipedal, kangaroo-like fungus creature with a smooth olive-green lower body, a cream-colored torso, and a wide, red-rimmed green mushroom cap crowning its head. A bulbous red-clawed fist ends each extendable arm, while a thick green tail tipped with a cluster of rounded yellow pods balances its stance. Sharp red-rimmed eyes peek out beneath the brim of its cap.
+
 Shedding its sluggish youth, Breloom dances across forest clearings on spring-loaded feet, snapping its coiled arms outward to deliver punches faster than professional boxers. In battle, it blankets opponents in toxic or sleep-inducing spores from its mushroom cap before closing in with devastating precision. Hoenn martial artists have long modeled footwork drills after its nimble bob-and-weave rhythm, and veteran Trainers still whisper cautionary tales of its terrifyingly patient Spore-and-strike ambush. Quiet woodlands often echo with sharp thuds as wild Breloom spar against ancient tree trunks.
 
 ## Family
@@ -45,3 +49,4 @@ Breloom retains Effect Spore (Uncommon) and the extraordinary Poison Heal (Rare)
 - **Spore** *(Rare)* — A 100%-accurate sleep-inducing move learned via Shroomish, giving Breloom unmatched battlefield control.
 - **Mach Punch** *(Uncommon)* — A +1 priority Fighting-type punch that becomes fearsomely strong when amplified by Technician.
 - **Bullet Seed** *(Uncommon)* — Fires two to five seeds in rapid succession, dealing huge Grass-type damage per hit under Technician.
+

@@ -2,6 +2,10 @@
 
 ![Yamper](../../../Images/gen8/0835.jpg)
 
+## Description
+
+Yamper is a stout, short-legged corgi-like puppy Pokémon with bright lemon-yellow fur along its back, head, and stubby tail, paired with a white chest, belly, and paws. A jagged, lightning-bolt-shaped yellow-and-brown collar of fur encircles its neck, while rich brown patches cover its rump, brow, and oversized upright ears. Large, bright green eyes and a plump, heart-shaped yellow marking on its rear complete its lively silhouette.
+
 Brimming with static built up at the base of its tail, Yamper crackles excitedly as it bounds after rolling balls, bicycles, and stray Wooloo. This affectionate herding Pokémon gladly assists Galarian farmers and delivery couriers, though its loyalty famously spikes whenever savory treats are offered. Trainers fondly call its sudden lightning-shaped zoomies 'sparking the hearth,' a sign of a lively home bursting with good cheer.
 
 ## Family
@@ -43,3 +47,4 @@ Yamper's standard Ability is Ball Fetch (Unique), which automatically retrieves 
 
 - **Nuzzle** *(Rare)* — An Electric-type physical touch that deals light damage and guarantees paralysis on the target.
 - **Spark** *(Uncommon)* — An electrically charged tackle with a 30% chance to paralyze the foe.
+

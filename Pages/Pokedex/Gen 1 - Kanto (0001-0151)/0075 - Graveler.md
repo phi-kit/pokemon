@@ -2,6 +2,10 @@
 
 ![Graveler](../../../Images/gen1/0075.jpg)
 
+## Description
+
+Graveler is a chunky, heavy spherical gray rock creature covered in rugged angular facets and ridges, supported by two short, stout rocky legs with three-toed feet. It possesses four rocky arms—two large, muscular upper arms ending in bulky fists and two smaller, thinner lower arms tucked across its stony chest. Deep-set dark eyes glare from beneath a jagged, overhanging rock brow.
+
 Crunching through over a ton of mossy boulders daily, Graveler barrels headlong down steep mountain ridges, shattering trees and shedding rocky chunks without slowing its descent. Though it possesses four sturdy arms—two massive brawlers and a smaller pair tucked across its chest for gripping cliff ledges—it prefers rolling like an unstoppable boulder. Mountaineers clear the trails at the first distant rumble, while researchers still study why Link-Cable trade trims its four-armed frame into Golem's reptilian shell.
 
 ## Family
@@ -50,3 +54,4 @@ Graveler shares the Rare Rock Head (negating recoil), Sturdy (Uncommon, survivin
 
 - **Explosion** *(Rare)* — Unleashes a massive 250-power blast that hits all surrounding Pokémon at the cost of fainting itself.
 - **Stone Edge** *(Uncommon)* — Stabs the foe from below with sharpened stones for 100 base Rock damage and a high critical-hit ratio.
+

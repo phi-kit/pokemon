@@ -2,6 +2,10 @@
 
 ![Pyukumuku](../../../Images/gen7/0771.jpg)
 
+## Description
+
+Pyukumuku is a small, plump, oval sea-cucumber Pokémon with velvety jet-black skin studded with six bright magenta-pink spikes arranged in two neat rows along its back. A pair of tiny, dark eyes sits above a small, white, jagged W-shaped mouth on its rounded front end, while a fluffy white pom-pom-like tuft adorns its rear. Its limbless, cushion-like silhouette rests flat against the ground.
+
 Dotting white sandbars like plump sea cushions, Pyukumuku defends its favorite spot by ejecting fist-shaped white internal organs straight from its mouth to punch intruders away. Because it refuses to budge even when food runs scarce, resort beaches hire workers every morning to toss starving Pyukumuku back toward richer currents—though stubborn individuals always crawl right back. Beachcombers joke that Pyukumuku's sticky mucus makes fine skin lotion, while folklore honors it as the quiet, unmoving mascot of Alolan tides.
 
 ## Family
@@ -43,3 +47,4 @@ Pyukumuku features the Unique Ability Innards Out alongside the Uncommon Hidden 
 
 - **Purify** *(Unique)* — Pyukumuku's signature Poison-type status move that cures a target's major status condition and restores 50% of Pyukumuku's own maximum HP.
 - **Counter** *(Uncommon)* — A retaliating Fighting-type move that lets Pyukumuku—which learns no direct-damaging moves—return double the physical damage it took.
+

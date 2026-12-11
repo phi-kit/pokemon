@@ -2,6 +2,10 @@
 
 ![Frillish](../../../Images/gen5/0592.jpg)
 
+## Description
+
+Frillish is a floating, jellyfish-like Pokémon with a bulbous, domed head crowned by a ruffled collar and long, translucent, ribbon-like tentacles trailing below. Males are soft sky-blue with a scalloped, star-shaped collar, diamond-shaped forehead marking, and stern half-lidded eyes, while females are pastel pink with a wavy, frilled collar, curled head tufts, and rounded lashes. Both have delicate, flowing silhouettes.
+
 Drifting like tattered silk through sunlit coastal shallows, Frillish wraps unsuspecting swimmers in delicate, veil-like tentacles laced with potent paralyzing venom. Once its prey goes limp, the ghostly jellyfish drags them miles beneath the waves to cold abyssal trenches where sunlight never reaches. Seafaring superstition calls the blue and pink variants the drowned bride and groom of lost galleons, haunting reefs on calm, windless nights. Even experienced divers keep a wary distance whenever translucent ribbons brush past the kelp.
 
 ## Family
@@ -44,3 +48,4 @@ Frillish features the Uncommon abilities Water Absorb (healing from Water moves)
 
 - **Water Spout** *(Rare)* — Unleashes a spread torrent of water with up to 150 base power when the user is at full HP.
 - **Strength Sap** *(Rare)* — Lowers the opponent's Attack by one stage while restoring Frillish's HP by an amount equal to the target's Attack stat.
+

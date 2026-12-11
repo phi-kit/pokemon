@@ -2,6 +2,10 @@
 
 ![Morgrem](../../../Images/gen8/0860.jpg)
 
+## Description
+
+Morgrem is a lean, lanky fiend Pokémon with pale magenta skin and thick, dark green-black hair-like fibers cascading over one eye and wrapping around its forearms, thighs, and back like spiky sleeves. A single fierce yellow eye glares from beneath its jagged dark bangs above a sharp, sneering mouth and pointed nose. Its hunched silhouette is accented by long clawed fingers and a pointed spear-like lock of hair jutting behind its head.
+
 A master of deceit, Morgrem drops to its knees in feigned remorse, luring sympathetic travelers close before slashing them with its spear-like locks of dark hair. Despite its ruthless cunning and signature False Surrender ambushes, the creature secretly nurtures crops and gardens when nobody is watching, as though hoping to keep its forest turf flourishing. Back-alley storytellers insist Morgrem represents Galar's rebellious youth phase—fiercely proud of looking wicked, yet too practical to let its own neighborhood fall to ruin.
 
 ## Family
@@ -45,3 +49,4 @@ Morgrem carries Prankster (Uncommon) for priority status disruption and Frisk (U
 
 - **False Surrender** *(Unique)* — An 80-power Dark-type physical attack exclusive to Morgrem and Grimmsnarl that feigns bowing before striking, never missing regardless of accuracy or evasion.
 - **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack before switching out, executing with +1 priority under Prankster.
+

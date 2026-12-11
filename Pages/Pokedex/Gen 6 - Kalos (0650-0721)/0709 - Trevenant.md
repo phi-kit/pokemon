@@ -2,6 +2,10 @@
 
 ![Trevenant](../../../Images/gen6/0709.jpg)
 
+## Description
+
+Trevenant is a towering, gnarled tree-like Pokémon with a thick, twisted dark-brown trunk supported by six heavy, root-like legs that grip the ground. Dense canopies of vibrant dark-green foliage crown its jagged antlers and wide, clawed wooden arms, accented by a single glowing red eye peering from a vertical slit in its bark torso. Exposed gray wood forms a jagged, rib-like mouth across its chest, completing its imposing forest silhouette.
+
 Driving sprawling roots deep beneath the forest floor, Trevenant hijacks surrounding trees like puppet limbs to reshape woodland paths and ensnare reckless lumberjacks forever. Despite its terrifying crimson gaze and spider-like gait, small birds and woodland Pokémon nest safely within its leafy crown, fiercely shielded from harm. Generations of charcoal burners have respected an unspoken truce with this spectral guardian, leaving offerings of sweet sap at the treeline before swinging an axe in its ancient domain.
 
 ## Family
@@ -45,3 +49,4 @@ Trevenant possesses Natural Cure and Frisk as standard abilities. Its Hidden Abi
 - **Forest's Curse** *(Rare)* — The Phantump line's signature move, cursing the target with an additional Grass type alongside its original types.
 - **Horn Leech** *(Rare)* — Strikes for 75-base-power physical Grass-type STAB damage and recovers 50% of the damage inflicted as HP.
 - **Phantom Force** *(Rare)* — Disappears on the first turn and ambushes the target on the second turn for 90-base-power Ghost-type damage, bypassing protective barriers like Protect.
+

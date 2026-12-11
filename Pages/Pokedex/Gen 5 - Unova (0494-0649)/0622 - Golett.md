@@ -2,6 +2,10 @@
 
 ![Golett](../../../Images/gen5/0622.jpg)
 
+## Description
+
+Golett is a compact, bipedal automaton Pokémon sculpted from weathered teal-blue clay with thick, cracked arms and sturdy, blocky legs. A glowing yellow spiral swirl shines brightly in the center of its chest, crossed diagonally by a dark-brown strap-like clay band. Its helmeted head features glowing yellow oval eyes, a small central crest, and a segmented, armor-like jaw.
+
 Sculpted from clay by an enigmatic ancient civilization and animated by mysterious internal energy, Golett tirelessly obeys commands etched millennia ago—long after its creators vanished into history. The cracked seal across its chest stabilizes that volatile core, glowing steadily inside forgotten towers like Dragonspiral. Archaeologists debate whether these earthen sentinels once served as tireless builders or guardians of sky-piercing temples. Some Unovan myths whisper that if its chest bandage ever comes loose, the ancient clay will crumble while a buried giant's spirit wakes.
 
 ## Family
@@ -45,3 +49,4 @@ Golett has the Uncommon Iron Fist (boosting punching moves by 20%) and Klutz, pl
 
 - **Dynamic Punch** *(Uncommon)* — A 100-power Fighting-type punch with a 100% confusion rate that becomes completely unmissable under No Guard.
 - **Phantom Force** *(Uncommon)* — Vanishes on turn one and strikes on turn two for 90-power Ghost damage, piercing right through Protect and Detect.
+

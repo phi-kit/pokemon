@@ -2,6 +2,10 @@
 
 ![Magearna](../../../Images/gen7/0801.jpg)
 
+## Description
+
+Magearna is a small, elegant, clockwork humanoid Pokémon with a polished silver-gray metallic body, a rounded, skirt-like lower sphere patterned like a segmented mechanical Poké Ball, and delicate golden trim. Two large, curved, rabbit-ear-like metallic appendages flank a sleek head featuring bright red, circular eyes with white cross-shaped pupils and a delicate golden gear-like crown. Slender silver arms with flared, bell-shaped cuffs and tiny pointed feet complete its ornate, automaton silhouette.
+
 Forged by an ingenious scientist over five centuries ago, this artificial Mythical Pokémon houses its true consciousness within the glowing Soul-Heart embedded in its metallic chest. It senses the joys and sorrows of nearby creatures, folding itself into a mechanical Poké Ball whenever it wishes to sleep or conceal its grief. Antiquarians and Kalosian folklore alike whisper that its clockwork chassis shares blueprints with the ancient Azoth Kingdom's lost automatons, preserving an alchemical spark meant to outlive empires.
 
 ## Family
@@ -49,3 +53,4 @@ Magearna possesses the Unique Ability Soul-Heart, exclusive to itself. Whenever 
 
 - **Fleur Cannon** *(Unique)* — Magearna's signature Fairy-type special cannon blast that unleashes tremendous power while harshly lowering its own Special Attack by two stages.
 - **Shift Gear** *(Rare)* — A Steel-type mechanical setup move that raises Attack by one stage and sharply raises Speed by two stages.
+

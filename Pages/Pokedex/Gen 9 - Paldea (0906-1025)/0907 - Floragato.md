@@ -2,6 +2,10 @@
 
 ![Floragato](../../../Images/gen9/0907.jpg)
 
+## Description
+
+Floragato is a slender, bipedal feline Pokémon with pale green fur, long dark-green arms, and a dark-green leafy collar around its neck. A dark green mask-like marking frames its red eyes and pointed snout, while long, upright ears and a thick, dark-green hip wrap give it a nimble, cloaked silhouette. A bright pink, spherical flower bud hangs from a vine-like stem tucked beneath its neck foliage.
+
 Concealed beneath Floragato's cape-like ruff lies a dense, hardened flower bud tethered to a supple vine that it whips around like a weighted yo-yo. Its temperament shifts in a heartbeat, turning its soft fur into rigid, needle-sharp bristles the instant a challenger catches its eye. Street performers in Mesagoza claim stray Floragato originally taught juggling apprentices how to snap wrist-bound orbs with pinpoint timing before vanishing back into alleyways.
 
 ## Family
@@ -43,3 +47,4 @@ Floragato retains Overgrow as its standard Ability, powering up Grass-type attac
 
 - **Magical Leaf** *(Uncommon)* — Scatters curious, glowing leaves that pursue the target and bypass accuracy checks to land a guaranteed hit.
 - **U-turn** *(Uncommon)* — Strikes the target with a quick Bug-type attack and immediately switches out to a teammate, maintaining offensive momentum.
+

@@ -2,6 +2,10 @@
 
 ![Lileep](../../../Images/gen3/0345.jpg)
 
+## Description
+
+A squat, bulbous lilac sea-lily anchored by four stubby, root-like tendrils to a thick, dark-purple stalk. Its rounded, flower-like head opens into a deep black cavity revealing two glowing yellow eyes, ringed by eight undulating pink-and-purple tentacles. Bright yellow circular markings dot its smooth lavender base.
+
 Extinct for a hundred million years before modern science restored it from Root Fossils, Lileep anchors firmly to seafloor boulders using Suction Cups. Disguised as swaying purple seaweed, it waves petal-like tentacles to beckon careless fish before engulfing them whole. Paleo-ecologists point out that the glowing yellow spots inside its hood are false eyes, conjuring vivid visions of primordial reefs where every colorful sea-flower concealed a patient ambush.
 
 ## Family
@@ -43,3 +47,4 @@ Lileep's standard Ability is Suction Cups (Uncommon), anchoring it firmly so mov
 
 - **Ingrain** *(Uncommon)* — Roots itself into the ground to recover 1/16 of its max HP every turn, though it prevents switching out.
 - **Gastro Acid** *(Uncommon)* — Nullifies the target's Ability with corrosive digestive fluid.
+

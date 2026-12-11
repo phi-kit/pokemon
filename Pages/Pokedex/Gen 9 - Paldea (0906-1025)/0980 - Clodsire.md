@@ -2,6 +2,10 @@
 
 ![Clodsire](../../../Images/gen9/0980.jpg)
 
+## Description
+
+Clodsire is a large, wide, quadrupedal amphibian Pokémon with a smooth, dark chocolate-brown body, a pale beige underside, and six round, pale-tan spots arranged along its broad back. Its flat, rounded head has simple dark dot eyes, a wide neutral mouth, and a thick, soft-looking profile with short, stubby legs. Extending behind its low, sprawling torso is a heavy, tapered brown tail.
+
 Adapting to Paldea's muddy marshes after ancient Paldean Wooper retreated onto land, Clodsire spends its days half-submerged in cool, murky bogs. Though its round, chocolate-brown silhouette and vacant smile make it look harmless, threatening it causes thick, venomous spines to erupt from its back. Marshland rangers affectionately joke that this placid amphibian guards the wetlands like a living mudbank, ferrying tiny Wooper safely across deep waters. Travelers who mistake a dozing Clodsire for a mossy boulder quickly learn to respect its toxic embrace.
 
 ## Family
@@ -46,3 +50,4 @@ Clodsire has Poison Point and Water Absorb (Uncommon), which turns its Water wea
 - **Toxic Spikes** *(Uncommon)* — Scatters poison traps around the opposing team that poison or badly poison grounded switch-ins.
 - **Recover** *(Uncommon)* — Restores up to half of Clodsire's huge HP pool for dependable defensive longevity.
 - **Earthquake** *(Uncommon)* — Triggers a 100-power Ground-type quake that hits all adjacent Pokémon.
+

@@ -2,6 +2,10 @@
 
 ![Castform](../../../Images/gen3/0351.jpg)
 
+## Description
+
+A tiny, floating pearl-gray cloud sprite with a smooth spherical head topped by a curling, swirl-shaped tuft. Dark gray mask-like rings frame its wide, glossy black eyes above a tiny oval mouth. Beneath its head, two small, rounded cloud-like lobes tuck together like a miniature body.
+
 Engineered at Hoenn's Weather Institute as a living meteorological probe, Castform alters its cellular makeup to mirror blazing sun, pouring rain, or drifting snow. Its silhouette resembles both a water molecule and a traditional teru teru bozu weather doll, fueling folklore that it draws in stray humidity to shield travelers from storms. Field researchers whisper its Forecast ability was originally calibrated to track ancient primal climate anomalies, making wild sightings prized by mountaineers as an infallible living barometer.
 
 ## Family
@@ -47,3 +51,4 @@ Castform's sole Ability is Forecast (Unique), which dynamically changes both its
 - **Weather Ball** *(Rare)* — Originally Castform's signature move, it doubles to 100 base power and changes type to Fire, Water, Ice, or Rock to match the current weather.
 - **Hurricane** *(Uncommon)* — Unleashes a fierce Flying-type tempest that never misses in rain and may confuse the foe.
 - **Hydro Pump** *(Uncommon)* — Blasts the target with a torrent of water that gains STAB and a weather boost in Castform's Rainy Form.
+

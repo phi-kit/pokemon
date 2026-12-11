@@ -2,6 +2,10 @@
 
 ![Sandshrew](../../../Images/gen1/0027.jpg)
 
+## Description
+
+Sandshrew is a small, stocky bipedal armadillo-like creature covered in smooth, brick-patterned yellow armor hide across its head, back, and stout tail, contrasting with a soft white belly and muzzle. Its domed head features pointed triangular ears with pale interiors, large dark almond-shaped eyes, and a short snout. Short, muscular arms and legs end in two sharp white digging claws apiece.
+
 Burrowing through arid badlands far from moisture, Sandshrew curls into a tight, brick-hard sphere that deflects falling boulders and sudden predator strikes alike. Its dry, segmented hide absorbs every drop of dew so efficiently that desert caravans once followed its tunnels toward hidden aquifers. Old Johto tales even insist a Sandshrew's shed scales can foretell droughts, though field biologists suspect the creature simply retreats deeper below the dunes whenever subterranean storms gather.
 
 ## Family
@@ -48,3 +52,4 @@ Sandshrew's standard Ability is Sand Veil, an Uncommon weather trait that raises
 
 - **Rapid Spin** *(Uncommon)* — Spins rapidly for 50 base Normal damage, clearing entry hazards and binding effects from the user's side while raising Speed by one stage.
 - **Crush Claw** *(Rare)* — Slashes the opponent with hardened claws for 75 base Normal damage and a 50% chance to lower Defense.
+

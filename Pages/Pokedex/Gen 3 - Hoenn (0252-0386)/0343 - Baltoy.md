@@ -2,6 +2,10 @@
 
 ![Baltoy](../../../Images/gen3/0343.jpg)
 
+## Description
+
+A tiny, top-shaped clay figurine with a smooth tan terracotta body, wide red-rimmed eyes, and red swirl markings painted across its rounded head and chest. Two short, blocky arms extend straight out from its sides, while a single pointed red foot forms its spinning base. A small triangular red crest sits neatly atop its head.
+
 Unearthed alongside crumbling desert ruins, Baltoy balances effortlessly on its single pointed foot and spins continuously—never pausing even while fast asleep. Ancient murals depict humans and these clay dolls living side by side, communicating through gentle telepathic pulses. Archaeologists and myth-weavers alike theorize Baltoy began as sacred terracotta figurines animated by forgotten psychic rites, faithfully spinning for millennia long after the civilizations that sculpted them vanished.
 
 ## Family
@@ -44,3 +48,4 @@ Baltoy's sole Ability is Levitate (Uncommon), granting immunity to Ground-type m
 
 - **Cosmic Power** *(Uncommon)* — Draws upon ancient mystical energy to raise both Defense and Special Defense by one stage.
 - **Power Split** *(Rare)* — Averages the Attack and Special Attack stats of the user and the target, weakening offensive threats.
+

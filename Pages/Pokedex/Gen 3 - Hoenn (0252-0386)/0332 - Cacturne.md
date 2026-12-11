@@ -2,6 +2,10 @@
 
 ![Cacturne](../../../Images/gen3/0332.jpg)
 
+## Description
+
+A tall, lanky scarecrow-like cactus with dark green ribbed skin, rows of sharp dark spikes along its limbs, and a jagged, pointed green hat-like crest crowning its head. Hollow yellow eyes and a wide, notched grin glare beneath the brim of its leafy hat, framed by a diamond-patterned spiky collar. Long, gangly arms end in three-pronged cactus hands.
+
 Standing rigid as a weathered scarecrow beneath the midday sun to conserve precious moisture, Cacturne awakens the moment desert temperatures plunge at night. Moving silently in patient packs, it trails heat-exhausted travelers across moonlit dunes until fatigue steals their final strength. Campfire folklore warns wanderers never to count the shadows behind their caravan, claiming Cacturne's needle-lined arms and glowing yellow eyes were born from desert spirits haunting forgotten trade routes.
 
 ## Family
@@ -46,3 +50,4 @@ Cacturne retains Sand Veil (Uncommon) to thrive in desert storms and Water Absor
 - **Needle Arm** *(Rare)* — Swings barbed, thorny arms for physical Grass-type damage carrying a 30% flinch rate.
 - **Spiky Shield** *(Rare)* — Blocks incoming attacks for a turn and punishes contact attackers with sharp thorn damage.
 - **Sucker Punch** *(Uncommon)* — A +1 priority Dark-type strike that compensates for Cacturne's low Speed.
+

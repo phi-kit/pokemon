@@ -2,6 +2,10 @@
 
 ![Mismagius](../../../Images/gen4/0429.jpg)
 
+## Description
+
+Mismagius is a hovering, spectral Pokémon clad in a flowing violet cloak that tapers into jagged, billowing hems, topped by an oversized, wide-brimmed witch's hat with a curled, pointed tip. Three glossy crimson orb-like beads adorn its chest like a necklace beneath a narrow purple face featuring fierce yellow eyes with red irises and a subtle smirk. Without visible arms or legs, its wavy, undulating silhouette drifts effortlessly in midair.
+
 Chanting incantations that sound like eerie melodies, Mismagius torments victims with vivid hallucinations and crippling headaches, though rare chants can bestow sudden happiness. Researchers note its flowing silhouette resembles a traditional coven robe, feeding on emotional resonance in shadowy forests. Folklorists along Mt. Coronet believe its spells are actually distorted echoes of ancient Sinnoh hymns, and nocturnal travelers carry silver charms lest they fall under its enchanting, mind-bending chorus.
 
 ## Family
@@ -45,3 +49,4 @@ Mismagius's sole Ability is Levitate, an Uncommon defensive Ability that grants 
 - **Mystical Fire** *(Rare)* — Breathes a special hot flame for 75 Fire-type damage that is guaranteed to lower the target's Special Attack by one stage.
 - **Phantom Force** *(Rare)* — Disappears into the shadows for one turn before striking through protective barriers for 90 physical Ghost-type power.
 - **Perish Song** *(Rare)* — Chants an eerie incantation that causes all Pokémon on the field to faint after three turns if they do not switch out.
+

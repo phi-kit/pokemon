@@ -2,6 +2,10 @@
 
 ![Cosmog](../../../Images/gen7/0789.jpg)
 
+## Description
+
+Cosmog is a tiny, weightless, cloud-like Pokémon with a spherical, translucent indigo-and-pink nebula body speckled with sparkling, star-like motes of light. Its pitch-black, oval face displays bright yellow, smiling crescent eyes and rosy pink cheeks, flanked by two small, golden, crescent-shaped ear-like crests. Billowing, twin puffs of wispy purple-blue gas drift outward from its sides like delicate, floating clouds.
+
 Composed of drifting cosmic gas so fragile that strong breezes threaten to scatter it, Cosmog slowly expands by absorbing atmospheric stardust. Its boundless curiosity and trusting temperament often invite peril, though terror triggers an instinctual dimensional warp to safety. Revered in ancient Alolan tablets as the Child of the Stars, this elusive nebula sprite sparks fierce debate among scholars—and endless tales of stubborn stowaways refusing to stay inside travelers' bags—over whether its true cradle lies beyond Ultra Space.
 
 ## Family
@@ -43,3 +47,4 @@ Cosmog has the Uncommon Ability Unaware, which causes it to ignore any stat stag
 
 - **Splash** *(Uncommon)* — A Normal-type status move with no combat effect on its own, reflecting Cosmog's fragile nebular state.
 - **Teleport** *(Uncommon)* — A Psychic-type move that lets Cosmog flee wild battles or pivot safely out of trainer battles.
+

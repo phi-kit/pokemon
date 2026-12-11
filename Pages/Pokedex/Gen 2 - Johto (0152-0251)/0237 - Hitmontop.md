@@ -2,6 +2,10 @@
 
 ![Hitmontop](../../../Images/gen2/0237.jpg)
 
+## Description
+
+Hitmontop is a compact, blue-and-tan humanoid with a wide, inverted-teardrop body, pale-tan arms, and a smooth, pointed blue crest on top of its round head. Thick brown bands wrap around its waist and ankles, while its long, slender blue tail terminates in a heavy white spherical bulb. Designed to balance upside down on its pointed crown, its legs flare upward like spinning blades.
+
 Balancing effortlessly on the horn atop its head, Hitmontop spins like a gyroscope to unleash sweeping, dance-like kicks that blur the boundary between offense and defense. Its whirling momentum lets it travel faster on its crown than on its feet, dodging incoming blows with seamless grace. Martial historians and street dancers alike tell of ancient dojo duels won without a single palm strike, as fighters learned to mirror its hypnotic, centrifugal poise.
 
 ## Family
@@ -44,3 +48,4 @@ Hitmontop carries Intimidate and the Rare Ability Technician, which powers up mo
 - **Triple Kick** *(Rare)* — Hitmontop's signature Gen 2 attack delivers up to three consecutive Fighting-type kicks that escalate in power with each hit, all boosted by Technician.
 - **Wide Guard** *(Uncommon)* — Shields Hitmontop and its allies from spread attacks for the turn.
 - **Mach Punch** *(Uncommon)* — A +1 priority Fighting-type punch amplified to 60 base power by Technician.
+

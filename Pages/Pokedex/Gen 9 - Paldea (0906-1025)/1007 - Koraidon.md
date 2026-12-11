@@ -2,6 +2,10 @@
 
 ![Koraidon](../../../Images/gen9/1007.jpg)
 
+## Description
+
+Koraidon is a tall, powerful, bipedal reptilian dragon Pokémon with vibrant crimson-red scales, dark charcoal-and-gold armored markings, and an enormous, flowing white-and-blue feathered crest streaming dramatically from its head. A massive, inflated, black-and-white wheel-like throat sac bulges proudly from its chest, mirrored by a curled, feathered tail wheel behind its hips. Muscular clawed limbs, glowing golden eyes, and iridescent wing-like plumes along its shoulders give it a majestic, primal presence.
+
 Known in ancient chronicles as the Winged King, Koraidon is an ancestral counterpart to Cyclizar whose Orichalcum Pulse whips up blazing sunlight as it bounds across primordial cliffs. Capable of folding its feathered crest and tail into swift riding postures or unleashing earth-splitting punches in Apex Build, it dominates both sky and stone. Despite its fearsome strength, trainers find it surprisingly affectionate around sweet sandwiches. Lore enthusiasts believe its scarlet plumage and wheel-like throat sac inspired Paldea's earliest myths of sun-chasing dragons.
 
 ## Family
@@ -49,3 +53,4 @@ Koraidon features the signature Ability Orichalcum Pulse (Unique), which automat
 - **Collision Course** *(Unique)* — Koraidon's signature 100-power physical Fighting-type attack crashes into the foe from above, dealing an additional 33% damage whenever it hits super-effectively.
 - **Flare Blitz** *(Uncommon)* — Cloaks itself in flame for 120-power Fire-type recoil damage, supercharged by Orichalcum Pulse's sunlight and Attack boost.
 - **Flame Charge** *(Uncommon)* — Strikes with sun-boosted Fire damage while raising Koraidon's blazing Speed by one stage.
+

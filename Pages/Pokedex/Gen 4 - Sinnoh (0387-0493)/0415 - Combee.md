@@ -2,6 +2,10 @@
 
 ![Combee](../../../Images/gen4/0415.jpg)
 
+## Description
+
+Combee is a small, floating insect Pokémon shaped like three hexagonal yellow honeycomb cells fused into an inverted triangle. Each golden-yellow cell displays its own tiny black-eyed face, with the top two cells sporting small antennae and the bottom center cell bearing a red triangular mark on females. Two translucent, veined white wings sprout from the upper outer corners, keeping the geometric trio aloft.
+
 Born as three synchronized bees joined into a single hexagonal unit, Combee spends every sunlit hour ferrying nectar back to its colony's hive. At dusk, hundreds lock together into vast, humming walls that radiate shared warmth through chilly woods. Trainers endlessly scan the lowest face for a telltale crimson mark, knowing only those rare females—just one in eight—can ever ascend into Vespiquen. Beekeepers tell fond stories of the trio's quirky teamwork, with each tiny head bickering softly whenever a breeze upsets their formation.
 
 ## Family
@@ -46,3 +50,4 @@ Combee's standard Ability is Honey Gather, a Rare out-of-battle trait that gives
 
 - **Sweet Scent** *(Uncommon)* — Releases a sweet aroma that harshly lowers the evasion of opposing Pokémon by two stages.
 - **Bug Buzz** *(Uncommon)* — Vibrates its wings to emit a 90-power sound-based Bug-type wave with a 10% chance to lower Special Defense.
+

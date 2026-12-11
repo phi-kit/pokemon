@@ -2,6 +2,10 @@
 
 ![Trubbish](../../../Images/gen5/0568.jpg)
 
+## Description
+
+Trubbish is a small, squat Pokémon shaped like a tied dark-green trash bag bulging with lumpy, mismatched scraps. Two twisted, ear-like bag knots rise from the top of its head above round white eyes and a tiny, toothy mouth, while stubby gray-brown arms dangle from its sides. Small, uneven feet and a patchy tan-and-green lower trim complete its scruffy, bulbous form.
+
 Born when discarded industrial waste reacted chemically inside a torn refuse sack, Trubbish scuttles happily through back alleys, inhaling foul odors and exhaling sleep-inducing toxic gas when startled. Rather than spreading filth, it steadily consumes rotting scraps that would otherwise choke urban storm drains. While fastidious citizens wrinkle their noses, sympathetic trainers cherish Trubbish as a gentle scavenger—a living reminder of city excess that turns forgotten garbage into fierce loyalty.
 
 ## Family
@@ -43,3 +47,4 @@ Trubbish has Stench (adding a 10% flinch chance to attacks) and Sticky Hold (pre
 
 - **Clear Smog** *(Uncommon)* — Hurls a clump of special Poison-type smog that never misses and resets all of the target's stat changes back to zero.
 - **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes across the opposing field that poison or badly poison grounded foes switching in.
+

@@ -2,6 +2,10 @@
 
 ![Hattrem](../../../Images/gen8/0857.jpg)
 
+## Description
+
+Hattrem is a slender, medium-sized pastel Pokémon with a pale white torso, slim arms, and a wide, bell-shaped pale-blue hat-like crown topped by a curled pink peak. Two long, thick pink braid-like appendages extend from either side of its head, ending in broad, flared, hand-like tufts. Its delicate face shows large, expressive dark blue eyes peeking out from beneath its sweeping pastel bangs.
+
 Unlike its timid pre-evolution, Hattrem refuses to tolerate emotional turbulence, charging straight at anyone radiating grief or anger to silence them with brutal punches from its braided pigtails. Its blows hit hard enough to knock out a professional boxer, earning it a fearsome reputation in quiet groves around Ballonlea and Glimwood Tangle. Local villagers half-jokingly warn travelers to keep a straight face on forest trails, insisting a single dramatic sigh might summon a Hattrem ready to enforce mandatory serenity.
 
 ## Family
@@ -43,3 +47,4 @@ Hattrem retains Healer (Uncommon) and Anticipation as standard Abilities, with M
 
 - **Brutal Swing** *(Uncommon)* — A Dark-type physical strike that hits all adjacent Pokémon on the field.
 - **Healing Wish** *(Rare)* — Sacrifices Hattrem to fully restore the HP and status of the next Pokémon switched into its place.
+

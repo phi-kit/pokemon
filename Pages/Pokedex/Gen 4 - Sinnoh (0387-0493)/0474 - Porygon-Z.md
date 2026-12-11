@@ -2,6 +2,10 @@
 
 ![Porygon-Z](../../../Images/gen4/0474.jpg)
 
+## Description
+
+Porygon-Z is a floating, abstract digital Pokémon with a smooth, rounded magenta-pink body accented by crisp cyan-blue markings, a floating detached head, and a sharp, curved antenna rising from its crown. Its wide, concentric yellow-and-black target-like eyes sit on either side of a pointed cyan beak, giving it an erratic, asymmetrical gaze. Two flat, fin-like pink arms float beside its torso above a tapering cyan-tipped tail, creating an eccentric, glitch-like silhouette.
+
 Created when unauthorized, buggy software—the infamous Dubious Disc—was forced onto Porygon2 in hopes of enabling interdimensional travel, Porygon-Z behaves with unsettling, twitchy unpredictability. Its detached head tilts at unnatural angles and its digital cry stutters like corrupted audio, clearly showing that its dimensional patch never functioned as intended. Tech circles debate to this day whether those violent glitches are merely broken code—or fleeting static from alien dimensions bleeding straight through its fractured wireframe.
 
 ## Family
@@ -43,3 +47,4 @@ Porygon-Z has Adaptability, a Rare offensive Ability that increases its Same-Typ
 - **Conversion** *(Rare)* — Porygon-line's signature-family technique that changes the user's type to match the type of the first move in its moveset.
 - **Conversion 2** *(Rare)* — Porygon-line's defensive signature technique that shifts the user's type to one that resists or is immune to the last move that hit it.
 - **Tri Attack** *(Uncommon)* — Fires a 80-power Normal-type beam—supercharged by Adaptability—with a 20% chance to burn, freeze, or paralyze.
+

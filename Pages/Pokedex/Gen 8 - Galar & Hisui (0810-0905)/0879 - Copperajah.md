@@ -2,6 +2,10 @@
 
 ![Copperajah](../../../Images/gen8/0879.jpg)
 
+## Description
+
+Copperajah is a massive, heavy-built metallic elephant Pokémon encased in thick, oxidized teal-green copper armor plating trimmed with gleaming bronze-orange bands and geometric rivets. Its enormous, blocky trunk ends in a flat, shovel-like bronze tip flanked by short yellow tusks, fierce narrow yellow eyes, and wide, hinged rectangular ears. Four pillar-like legs with wide, flat bronze feet anchor its imposing, industrial frame.
+
 Copperajah's oxidized green plating shrugs off water and rust alike, allowing herds of these gentle titans to reshape mountainsides with trunks strong enough to crush bedrock. Though docile toward trusted caretakers, it grows stubborn when startled, stomping the earth to test ground stability before marching forward. Many scholars and trainers suspect its ancestors hailed from an ancient eastern empire outside Galar, where royal architects once adorned temple facades with shed flakes of its polished bronze hide.
 
 ## Family
@@ -49,3 +53,4 @@ Copperajah features Sheer Force (Uncommon) as its standard Ability, trading seco
 - **Heavy Slam** *(Uncommon)* — A Steel-type physical crush that easily hits its maximum 120 base power thanks to Copperajah's immense weight and Heavy Metal.
 - **Heat Crash** *(Rare)* — A weight-based Fire-type slam that scorches opposing Steel-types for up to 120 base power.
 - **Power Whip** *(Uncommon)* — A 120-power Grass-type physical lash that punishes bulky Water- and Ground-types.
+

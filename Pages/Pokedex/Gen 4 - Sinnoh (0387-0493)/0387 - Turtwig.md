@@ -2,6 +2,10 @@
 
 ![Turtwig](../../../Images/gen4/0387.jpg)
 
+## Description
+
+Turtwig is a small, quadrupedal turtle-like Pokémon with a stout light-green body, a pale-yellow lower jaw, and a dark-brown shell rimmed in yellow along its back. A slender brown twig sprouts from the top of its rounded head, bearing two fresh green leaves, while its large eyes feature yellow sclerae and dark-brown irises. Four stubby green legs with blunt toes support its compact frame, complemented by a short, stubby tail.
+
 Nurtured by sunlight and clean spring water, Turtwig performs photosynthesis through the tender twin-leaved sprout crowning its head while its earthen shell hardens from damp soil. If its leaf begins to wilt from thirst, its vitality drops rapidly until it drinks deeply at a forest stream. Sinnoh farmers regard a glistening, moss-flecked Turtwig shell as a living barometer of fertile ground, and folk tales claim wildflowers sprout wherever contented hatchlings nap in sunlit clearings.
 
 ## Family
@@ -43,3 +47,4 @@ Turtwig's standard Ability is Overgrow, an Uncommon starter-exclusive trait that
 
 - **Razor Leaf** *(Uncommon)* — Launches sharp-edged leaves at opposing Pokémon with an increased critical-hit ratio.
 - **Synthesis** *(Uncommon)* — Restores the user's HP using sunlight, healing half its maximum HP normally and two-thirds in harsh sunlight.
+

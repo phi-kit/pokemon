@@ -2,6 +2,10 @@
 
 ![Kingdra](../../../Images/gen2/0230.jpg)
 
+## Description
+
+Kingdra is a sleek, regal blue seahorse with a curved, curled tail, a cream-colored ridged belly, and two delicate, translucent wing-like pectoral fins. Long, sweeping branching horns angle backward from the sides of its head, complemented by a shorter crest along its brow. Its elongated, cylindrical snout and fierce red eyes give it a sharp, aerodynamic profile.
+
 Slumbering in crushing abyssal trenches where few other creatures can endure the pressure, Kingdra quietly gathers immense energy in total darkness. Even a single sleepy yawn from its snout can stir violent undersea currents strong enough to snap a vessel's hull. Whenever typhoons churn the surface, Kingdra is said to awaken and ascend, leading sailors to blame sudden maelstroms and vanished ships on this sea dragon turning in its deep-water bed.
 
 ## Family
@@ -44,3 +48,4 @@ Kingdra pairs Swift Swim (doubling Speed in rain) with the Rare Ability Sniper, 
 
 - **Draco Meteor** *(Rare)* — Calls down 130-power meteors of draconic energy; when paired with Focus Energy and Sniper, its guaranteed critical hits ignore the Special Attack drop.
 - **Muddy Water** *(Uncommon)* — Whips up a swirling maelstrom hitting all adjacent foes with a 30% chance to lower accuracy.
+

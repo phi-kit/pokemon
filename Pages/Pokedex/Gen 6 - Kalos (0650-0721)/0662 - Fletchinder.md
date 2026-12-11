@@ -2,6 +2,10 @@
 
 ![Fletchinder](../../../Images/gen6/0662.jpg)
 
+## Description
+
+Fletchinder is a sleek, medium-sized avian Pokémon with a fiery reddish-orange head, chest, and long pointed crest, paired with a soft gray underbelly. Its broad, swept-back wings are dark charcoal-gray with bold white-and-orange plumage streaks along the feathers. Sharp yellow talons curl beneath its compact body, and a long black tail marked with white notches tapers into twin trailing plumes.
+
 An internal flame sac fuels Fletchinder's flight, burning hotter with every wingbeat until it darts across meadows at breathtaking velocity. To hunt, it scatters glowing embers into tall grass and snatches startled Bug-type prey mid-escape. Country travelers call its silhouette a twilight hearth-swallow, watching sparks trail like dying lanterns above golden fields. Old ranger almanacs caution campers never to mistake a roosting Fletchinder's warm glow for a forgotten trailside fire.
 
 ## Family
@@ -47,3 +51,4 @@ Fletchinder gains Flame Body as its standard ability, giving attackers a 30% cha
 - **Flame Charge** *(Uncommon)* — Launches a fiery tackle that deals Fire-type STAB damage and boosts Fletchinder's Speed by one stage.
 - **Acrobatics** *(Uncommon)* — Executes an agile aerial strike that doubles in power when the user holds no item.
 - **Tailwind** *(Uncommon)* — Summons a brisk breeze that doubles the party's Speed for four turns, gaining priority when paired with Gale Wings.
+

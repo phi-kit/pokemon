@@ -2,6 +2,10 @@
 
 ![Zeraora](../../../Images/gen7/0807.jpg)
 
+## Description
+
+Zeraora is a sleek, athletic bipedal feline Pokémon with vibrant golden-yellow fur accented by bold charcoal-black stripes across its limbs, torso, and cheeks, plus bright cyan lightning-bolt markings on its chest and forearms. A thick, spiky tuft of yellow fur juts from its forehead between tall, black-tipped ears, framing fierce cyan eyes and a pale-gray muzzle. A long, flowing, fluffy yellow tail extends from its upper back like a ponytail, balancing its muscular, blue-clawed stance.
+
 Lacking an internal organ to generate electricity, this thunderbolt-fast Mythical Pokémon instead stores ambient currents it absorbs and discharges them through razor-sharp claws. When charging at full speed, its cerulean lightning streaks across the horizon like falling stars, tearing the air with sonic cracks. Mountain folk revere it as a phantom storm-spirit born when skyfire struck a wild feline, leaving only scorched pawprints and static-charged mist in its wake.
 
 ## Family
@@ -43,3 +47,4 @@ Zeraora has the Uncommon Ability Volt Absorb, which grants it immunity to Electr
 
 - **Plasma Fists** *(Unique)* — Zeraora's signature Electric-type physical punch that electrifies the field for the rest of the turn, converting all Normal-type moves into Electric-type moves.
 - **Close Combat** *(Uncommon)* — A high-power Fighting-type physical flurry that lowers Zeraora's Defense and Special Defense by one stage.
+

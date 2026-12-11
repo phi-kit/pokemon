@@ -2,6 +2,10 @@
 
 ![Thwackey](../../../Images/gen8/0811.jpg)
 
+## Description
+
+Thwackey is a medium-sized, lanky primate Pokémon with bright lime-green fur across its torso, limbs, and long tail, contrasted by darker forest-green shading on its forearms, lower legs, and hands. Its face is framed by an orange-brown muzzle, dark brow markings, and expressive yellow-ringed eyes beneath a tall, mohawk-like crest of spiky green leaves. Two slender wooden sticks are tucked into its leafy crest, accenting its tall, wiry silhouette.
+
 Obsessed with maintaining an unbroken tempo, this energetic drummer wields two stout sticks and practices complex beats from dawn until dusk. The faster it strikes logs, boulders, and rivals, the deeper the respect it earns from its forest troop, often losing track of danger in the thrill of the rhythm. Rural woodcutters say you can navigate misty Galarian thickets blindfolded simply by following the echoing cadence of competing Thwackey.
 
 ## Family
@@ -43,3 +47,4 @@ Thwackey retains Overgrow as its standard Ability, empowering its Grass-type att
 
 - **Grassy Glide** *(Uncommon)* — A Grass-type physical strike that moves with increased priority on Grassy Terrain, pairing seamlessly with Grassy Surge.
 - **Double Hit** *(Uncommon)* — Strikes the target twice in one turn using its two drumsticks, breaking Focus Sashes and Substitutes.
+

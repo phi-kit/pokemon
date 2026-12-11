@@ -2,6 +2,10 @@
 
 ![Accelgor](../../../Images/gen5/0617.jpg)
 
+## Description
+
+Accelgor is a sleek, humanoid bug Pokémon with a slender blue body wrapped tightly in layered, pink-and-gray cloth-like bandages resembling a ninja's scarf and hood. A long, swept-back pink helmet crest trails behind its head, leaving only its narrow yellow eyes visible above a dark face mask. Its long, folded-back arms stay crossed neatly against its chest, ending in dark pointed tips.
+
 Liberated from its cumbersome shell during a startling trade-triggered metamorphosis, Accelgor wraps its vulnerable body in layered protective membranes to prevent fatal dehydration. Moving like a streak of shadow across moonlit reeds, it hurls pressurized water shurikens faster than the eye can track. Shinobi tales from distant regions honor Accelgor as a masterless ninja whose swapped armor forged an eternal rivalry—and silent pact—with Escavalier. Whenever bog mist swirls violently without a breath of wind, locals know an Accelgor just darted past.
 
 ## Family
@@ -44,3 +48,4 @@ Accelgor features the Uncommon Hydration, Sticky Hold, and its signature Uncommo
 - **Water Shuriken** *(Rare)* — A signature ninja-themed priority Water-type attack that throws two to five special shuriken in a single turn.
 - **Final Gambit** *(Rare)* — Blitzed off Accelgor's scorching Speed, sacrifices Accelgor to deal fixed damage equal to its current HP.
 - **Encore** *(Uncommon)* — Forces the opponent to repeat its last used move for three turns, crippling slower setup sweepers.
+

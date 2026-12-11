@@ -2,6 +2,10 @@
 
 ![Shiftry](../../../Images/gen3/0275.jpg)
 
+## Description
+
+A tall, imposing humanoid figure with dark brown skin, a sweeping mane of long white hair cascading past its shoulders, and massive three-pronged green leaf fans for hands. Narrow yellow eyes with red sclera glare above a long pointed nose and wide toothy mouth. Tall, wooden-looking clog-like feet anchor its hunched, angular frame.
+
 Perched atop thousand-year-old forest giants, Shiftry has inspired awe and dread as an enigmatic woodland guardian for centuries. With a single sweep of its broad, leaf-bladed fans, it unleashes hundred-mile-per-hour gales strong enough to uproot timber and flatten wooden cottages. Legends recount its uncanny gift for reading an intruder’s intentions before a foot ever touches sacred moss, letting it intercept trespassers effortlessly. Hikers who glimpse its white mane against storm clouds quickly bow and retreat before the wind rises.
 
 ## Family
@@ -46,3 +50,4 @@ Shiftry features Chlorophyll (Uncommon) for explosive sun-team Speed and Wind Ri
 - **Leaf Tornado** *(Uncommon)* — Envelops the target in a vortex of sharp leaves for Grass-type special damage with a 30% chance to lower accuracy.
 - **Hurricane** *(Uncommon)* — Wraps the foe in a fierce Flying-type windstorm that may cause confusion and never misses in rain.
 - **Leaf Storm** *(Uncommon)* — Unleashes a devastating tempest of leaves for massive Grass-type damage at the cost of harshly lowering Special Attack.
+

@@ -2,6 +2,10 @@
 
 ![Ninjask](../../../Images/gen3/0291.jpg)
 
+## Description
+
+A sleek, glossy black-and-gold cicada with a narrow, pointed abdomen striped in yellow and charcoal. Four translucent, razor-thin white wings angle sharply backward from its thorax, while fierce red eyes dominate its triangular head. Two tiny black forelegs tuck tightly beneath its armored chest.
+
 Bursting free of its subterranean shell, Ninjask accelerates with every passing second until its blurring wings vanish from plain sight, leaving only a shrill, headache-inducing whine. Long ago, travelers mistook it for an invisible wind demon because its piercing cries echoed through empty bamboo groves without a creature in view. Traditional ninja clans still train beside Speed Boost-driven Ninjask to sharpen reflexes against impossible afterimages. Yet behind the blinding velocity, it darts eagerly toward sweet tree sap whenever hunger slows its flight.
 
 ## Family
@@ -47,3 +51,4 @@ Ninjask's standard Ability is Speed Boost (Rare), raising its already blistering
 - **Baton Pass** *(Rare)* — Switches out while transferring all accumulated stat boosts—especially Ninjask's Speed Boost and Swords Dance—to the incoming ally.
 - **Swords Dance** *(Uncommon)* — Performs a frenetic battle dance that sharply raises Attack by two stages.
 - **X-Scissor** *(Uncommon)* — Carves through the foe with crossed scythes for reliable Bug-type physical damage.
+

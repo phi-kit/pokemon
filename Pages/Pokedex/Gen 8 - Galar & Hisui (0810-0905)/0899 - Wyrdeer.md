@@ -2,6 +2,10 @@
 
 ![Wyrdeer](../../../Images/gen8/0899.jpg)
 
+## Description
+
+Wyrdeer is a tall, stately stag Pokémon with a thick, shaggy coat of snow-white fur draping over its chest, neck, and lower legs like a heavy winter cape, contrasted by warm gray-brown fur along its sleek back and flanks. Its proud head features calm dark eyes, a bushy white beard-like ruff, and an enormous pair of curved black antlers framing two glossy, pearl-like black orbs. Slender, dark-hooved legs support its majestic, upright frame.
+
 In ancient Hisui, Stantler evolved into Wyrdeer to survive harsh alpine winters, weaving their shed facial hair into garments treasured across Jubilife Village for unmatched warmth. Its black orbs shimmer with psychic energy as it leaps through blinding blizzards, clearing safe snowbound paths for travelers and wandering herds alike. Modern trainers often wonder why this noble guardian vanished from Sinnoh's wilds, suspecting gentler climates and the fading of old Warden traditions made its evolution unnecessary.
 
 ## Family
@@ -45,3 +49,4 @@ Wyrdeer has Intimidate (Uncommon), lowering opposing Attack on switch-in, and Fr
 - **Psyshield Bash** *(Unique)* — Wyrdeer's signature 70-power Psychic-type physical charge that guarantees a one-stage Defense boost upon hitting.
 - **Megahorn** *(Uncommon)* — A 120-power Bug-type physical thrust that punishes Dark- and Psychic-type foes.
 - **Skill Swap** *(Rare)* — Exchanges Abilities with the target, allowing Wyrdeer to cycle Intimidate or steal threatening Abilities.
+

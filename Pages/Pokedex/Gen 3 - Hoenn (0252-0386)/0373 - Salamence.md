@@ -2,6 +2,10 @@
 
 ![Salamence](../../../Images/gen3/0373.jpg)
 
+## Description
+
+A massive, quadrupedal dragon with sleek cerulean-blue scales, armored pale-gray belly plates, and a pair of enormous, jagged crimson wings arching proudly from its back. Three sharp crimson crests flare from each cheek beside fierce yellow eyes and a wide, fanged jaw. Heavy, clawed legs and a long, tapered blue tail complete its sweeping, predatory profile.
+
 Driven by an obsession carried since infancy, Salamence literally rewrote its cellular blueprint to sprout sweeping crimson wings and claim the open sky. Overwhelmed by ecstatic triumph, it wheels above mountain peaks spouting celebratory torrents of flame—though crossing its path in anger invites devastating, blind fury. Mountain folk view a newly evolved Salamence carving fiery arcs across twilight clouds as both a majestic spectacle and an urgent cue to clear the ridges.
 
 ## Family
@@ -51,3 +55,4 @@ Salamence has Intimidate to lower foes' Attack on entry and Hidden Ability Moxie
 - **Dragon Dance** *(Uncommon)* — Raises both Attack and Speed by one stage, allowing Salamence to sweep entire teams.
 - **Outrage** *(Uncommon)* — Rampages for two to three turns with 120-power Dragon-type physical strikes before becoming confused.
 - **Draco Meteor** *(Rare)* — Summons comets from the sky for 130-power Dragon-type special damage at the cost of harshly lowering Special Attack.
+

@@ -2,6 +2,10 @@
 
 ![Gothorita](../../../Images/gen5/0575.jpg)
 
+## Description
+
+Gothorita is a slender, bipedal humanoid Pokémon with a pale purple face, dark eyelids over blue eyes, and a tiered black body resembling a ruffled gothic dress. Crisp white bow-shaped appendages ornament its waist, hips, and the sides of its rounded black hair-like head, while dark teardrop markings dot its cheeks. Thin black arms and tiny feet complete its upright, poised figure.
+
 Drawing psychic vitality directly from clear night skies, Gothorita arranges river pebbles into eerie geometric mirrors of distant constellations whenever starlight bathes the hills. Once empowered, it weaves hypnotic whispers to puppet sleeping travelers or guide unsuspecting children toward moonlit clearings under false dreams. Rural folklore still urges families to latch window shutters on cloudless evenings, warning that neat circles of garden stones signal a Gothorita rehearsing star-bound spells.
 
 ## Family
@@ -43,3 +47,4 @@ Gothorita retains Frisk, the Uncommon Competitive, and the infamous Rare Hidden 
 
 - **Psyshock** *(Uncommon)* — Strikes with special Psychic energy that targets the opponent's physical Defense stat.
 - **Magic Room** *(Rare)* — Creates a bizarre space for five turns in which all held items lose their effects.
+

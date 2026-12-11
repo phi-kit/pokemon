@@ -2,6 +2,10 @@
 
 ![Slither Wing](../../../Images/gen9/0988.jpg)
 
+## Description
+
+Slither Wing is a large, quadrupedal, moth-like Pokémon covered in thick, shaggy white-and-cream fur across its broad torso and sturdy, clawed legs. Six massive, sweeping, flame-orange wings patterned with bold black eye-spots and jagged blue-and-yellow markings fan out dramatically from its back. Its small, dark-blue head features glowing cyan compound eyes, twin curved red antennae, and a long, furry striped abdomen dragging behind it.
+
 Before Volcarona ever took to the skies as a radiant sun-moth, Slither Wing stalked primal jungles on four muscular, fur-wrapped legs. Its heavy wings are still too thick for sustained flight, instead radiating blinding heat as it charges down foes with First Impression strikes. Paldean naturalists theorize that modern Volcarona eventually sacrificed those brawling limbs for aerial grace, leaving this rare Paradox Pokémon as a living fossil of brute power. Only a handful of explorers have glimpsed its golden-eyed silhouette emerging from Area Zero's ferns.
 
 ## Family
@@ -45,3 +49,4 @@ Slither Wing carries Protosynthesis (Rare, shared among Ancient Paradox Pokémon
 - **First Impression** *(Rare)* — Delivers a +2 priority 90-power Bug-type strike on Slither Wing's first turn in battle, picking off faster sweepers.
 - **Morning Sun** *(Uncommon)* — Restores HP based on weather, recovering two-thirds of its max HP in the harsh sunlight that activates Protosynthesis.
 - **Close Combat** *(Uncommon)* — Unleashes a 120-power Fighting-type STAB barrage at the cost of lowering its own defenses by one stage.
+

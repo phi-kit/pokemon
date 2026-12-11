@@ -2,6 +2,10 @@
 
 ![Hippowdon](../../../Images/gen4/0450.jpg)
 
+## Description
+
+Hippowdon is a massive, heavy-set quadrupedal hippo Pokémon with a thick, rugged hide—sandy-ochre on males and dark charcoal-gray on females—marked with porous, crater-like vents along its broad back and flanks. Its enormous, blocky head opens into a colossal jaw lined with large, blunt square teeth beneath fierce, glowing crimson eyes and small rounded ears. Pillar-like legs with blunt toenails and a stout, armored tail anchor its colossal frame.
+
 Normally sluggish beneath deep dune drifts, Hippowdon erupts in towering rage if provoked, gaping its massive jaws to fire pressurized whirlwinds of swirling sand. Stones lodged inside its porous hide rattle loudly as it charges, shielding vital organs while burying foes under desert avalanches. Caravan guides respect its volatile temper above all other desert hazards, telling cautionary tales of entire oases reshaped overnight by a single furious Hippowdon.
 
 ## Family
@@ -45,3 +49,4 @@ Hippowdon possesses Sand Stream as its standard Ability, a Rare weather-summonin
 - **Slack Off** *(Rare)* — Reliable instant recovery that restores 50% of Hippowdon's massive HP pool.
 - **Fissure** *(Rare)* — Opens a chasm in the earth to knock out the target in a single hit if it connects.
 - **Whirlwind** *(Uncommon)* — Blows the target away to force a random teammate onto the field, resetting stat boosts and racking up hazard damage.
+

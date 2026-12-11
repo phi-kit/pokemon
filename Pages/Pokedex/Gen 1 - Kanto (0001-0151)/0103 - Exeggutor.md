@@ -2,6 +2,10 @@
 
 ![Exeggutor](../../../Images/gen1/0103.jpg)
 
+## Description
+
+Exeggutor is a tall, thick-trunked bipedal palm tree with textured tan bark, sturdy stubby two-toed roots for feet, and no arms. Crowning its stout trunk is a lush burst of broad, arching emerald-green palm fronds encircling three large, pale yellow coconut-like heads—each displaying a different expressive face with dark eyes and wide mouths. A tiny, leaf-like tail tuft peeks from its lower trunk.
+
 Known across tropical coasts as the Walking Jungle, Exeggutor towers on stumpy legs while its three coconut-like heads chatter loudly in independent voices yet coordinate through shared telepathy. Abundant sunlight fuels its rapid growth until a head grows too heavy and drops onto the soil, immediately calling out psychically to assemble a new Exeggcute. Island storytellers claim that each fallen head carries away a fraction of the tree’s oldest memories, leaving the towering parent serenely content in perpetual sun.
 
 ## Family
@@ -49,3 +53,4 @@ Exeggutor possesses Chlorophyll (Uncommon) for sun-doubled Speed and the Rare Hi
 - **Dragon Hammer** *(Rare)* — Alolan Exeggutor's signature 90-power physical Dragon move, swinging its towering neck like a hammer with 100% accuracy.
 - **Egg Bomb** *(Rare)* — A classic 100-power Normal attack historically exclusive to Chansey and the Exeggutor line.
 - **Barrage** *(Unique)* — The Exeggcute line's original signature multi-hit move striking two to five times.
+

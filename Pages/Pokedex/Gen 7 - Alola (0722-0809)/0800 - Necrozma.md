@@ -2,6 +2,10 @@
 
 ![Necrozma](../../../Images/gen7/0800.jpg)
 
+## Description
+
+Necrozma is a jagged, angular, pitch-black crystalline Pokémon composed of sharp, floating, prism-like obsidian shards arranged into a hunched, menacing humanoid silhouette. Its broad, asymmetrical head features a vibrant, mosaic-like crest of glowing neon-colored geometric eyes set within a dark, winged mask, while its oversized, three-clawed hands dwarf its slender, sharp-edged legs. A spiky, prism-tipped tail and jagged crystalline back plates give it a fractured, refracted profile.
+
 Slumbering for eons beneath the earth, Necrozma is a fractured being of obsidian prisms that relies entirely on absorbed light to survive and ease its perpetual agony. When starved of radiance, it grows wildly aggressive, firing Prismatic Laser beams and seizing Solgaleo or Lunala to reclaim its blinding Ultra form. Known across Ultra Megalopolis as the Pillager of Light, this tragic fallen star remains at the heart of cosmic lore—an ancient deity shattered by greed and desperate to shine again.
 
 ## Family
@@ -47,3 +51,4 @@ Necrozma has the Unique Ability Prism Armor, which reduces damage from super eff
 
 - **Photon Geyser** *(Unique)* — Necrozma's signature Psychic-type pillar of light that ignores the target's Ability and automatically becomes physical or special based on whichever attacking stat is higher.
 - **Prismatic Laser** *(Unique)* — A devastating signature Psychic-type special beam of immense power that forces Necrozma to recharge on the following turn.
+

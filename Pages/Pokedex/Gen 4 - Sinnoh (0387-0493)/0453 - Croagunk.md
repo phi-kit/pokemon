@@ -2,6 +2,10 @@
 
 ![Croagunk](../../../Images/gen4/0453.jpg)
 
+## Description
+
+Croagunk is a compact, hunched bipedal frog-like Pokémon with deep navy-blue skin, bright orange inflatable cheek sacs, and white bandage-like horizontal bands wrapping around its torso and waist. A jagged black-and-red marking spans its forehead above bright yellow eyes with dark-ringed pupils, framing a wide, toothy grin. Its slender limbs end in three-fingered hands featuring bright orange middle fingers and webbed blue feet.
+
 Croagunk haunts misty marshes and damp alleyways, inflating its tangerine cheek sacs to emit an unsettling, resonant croak that startles predators just long enough to slip in a paralyzing Poison Jab. Although it never fights fair, apothecaries in humid towns carefully harvest and dilute its potent toxin into soothing salves for aching backs and stiff joints. Local folklore insists that Croagunk's fixed, knowing grin belongs to a trickster spirit watching smugly from the reeds, always one hop ahead of trouble.
 
 ## Family
@@ -45,3 +49,4 @@ Croagunk has Anticipation, an Uncommon Ability that alerts it to dangerous super
 
 - **Sucker Punch** *(Uncommon)* — Ambush strike with +1 priority that hits for 70 Dark-type damage if the target is preparing an attack.
 - **Drain Punch** *(Uncommon)* — An energy-draining 75-power Fighting-type punch that restores HP equal to half the damage dealt.
+

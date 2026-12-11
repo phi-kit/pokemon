@@ -2,6 +2,10 @@
 
 ![Swadloon](../../../Images/gen5/0541.jpg)
 
+## Description
+
+Swadloon is a round, cocoon-like Pokémon completely swaddled in overlapping layers of dark and bright green leaves shaped like a bulbous hood. A narrow horizontal slit in the foliage reveals its shadowed face, showing only two wide, solemn yellow eyes and a tiny grimace. Two leafy horn-like tips curl gently from the top of its wrapped shell.
+
 Swaddled tight in layered foliage to stave off chilly drafts, Swadloon settles along damp, shadowy forest floors to munch steadily on fallen leaves. By breaking down decaying litter into rich nutrients, it leaves surrounding woodlands greener and more fertile wherever it lingers. Trainers everywhere relate to its perpetually grumpy, blanket-burrito silhouette, while Pinwheel Forest rangers call it the quiet gardener that nurtures ancient trees through winter slumber.
 
 ## Family
@@ -45,3 +49,4 @@ Swadloon swaps Swarm for Leaf Guard (preventing status conditions in harsh sunli
 
 - **Sticky Web** *(Rare)* — Lays a silk entry hazard that slows incoming grounded opponents by one Speed stage.
 - **Razor Leaf** *(Uncommon)* — Slices opposing foes with sharp leaves that carry an elevated critical-hit ratio.
+

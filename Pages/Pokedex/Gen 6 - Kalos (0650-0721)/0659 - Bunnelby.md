@@ -2,6 +2,10 @@
 
 ![Bunnelby](../../../Images/gen6/0659.jpg)
 
+## Description
+
+Bunnelby is a small, chubby rabbit-like Pokémon covered in scruffy gray fur with a fluffy cream bib around its chest and matching white fur on its lower cheeks and bushy round tail. Its oversized, dark-brown ears stand tall and wide, flaring into broad, shovel-like tips accented with gray stripes. Large dark eyes, a pink triangular nose, and two prominent square buckteeth define its round face.
+
 Bunnelby excavates intricate underground burrows throughout the night, using broad, shovel-shaped ears strong enough to slice straight through thick tree roots. Once it begins digging a den, it refuses to rest until every tunnel chamber is complete. Kalosian orchard keepers welcome Bunnelby onto their land, believing its tireless tunneling aerates the soil for sweeter autumn harvests. Some country elders even swear its sensitive ears twitch like dowsing rods hours before distant earth tremors.
 
 ## Family
@@ -43,3 +47,4 @@ Bunnelby has Pickup and the Uncommon Cheek Pouch as standard abilities, the latt
 - **Rototiller** *(Rare)* — Tills the soil with its shovel-like ears to make it easier for plants to grow, raising the Attack and Special Attack of all grounded Grass-type Pokémon by one stage.
 - **Super Fang** *(Uncommon)* — Chomps down furiously with sharp incisors, reliably cutting the target's current HP in half regardless of its Defense.
 - **Dig** *(Uncommon)* — Burrows underground on the first turn to evade most attacks, then bursts upward on the second turn to deal Ground-type damage.
+

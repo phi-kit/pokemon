@@ -2,6 +2,10 @@
 
 ![Lurantis](../../../Images/gen7/0754.jpg)
 
+## Description
+
+Lurantis is an elegant, bipedal mantis-like Pokémon patterned in vivid shades of magenta, pale pink, and white resembling a blooming orchid. Two oversized, curved pink-and-white scythe blades extend from its slender arms, while a high-collared pink mantle and striped magenta-and-white culotte-like petal legs accentuate its regal posture. Large pink eyes with white highlights sit beneath long, sweeping pink head fronds tipped in white.
+
 Often mistaken for a graceful Bug-type, Lurantis is actually a fiercely territorial Grass-type whose vivid pink petals and sweeping scythes perform dazzling, dance-like strikes such as Solar Blade. Keeping those blossoms vibrant demands meticulous daily grooming, so it forms fastidious bonds only with trainers who respect its vanity. Botanists marvel at its Batesian-style mimicry in reverse, while island tales claim a Lurantis's petal sheen mirrors its trainer's resolve—fading dull when neglected, yet glowing crimson like dawn under devoted care.
 
 ## Family
@@ -43,3 +47,4 @@ Lurantis has Leaf Guard and the Rare Hidden Ability Contrary. Contrary flips sta
 
 - **Solar Blade** *(Rare)* — Lurantis's signature-style two-turn Grass-type physical attack that absorbs sunlight on turn one and strikes on turn two, firing immediately in harsh sunlight.
 - **Petal Blizzard** *(Uncommon)* — A Grass-type physical tempest that damages all adjacent Pokémon on the field.
+

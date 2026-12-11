@@ -2,6 +2,10 @@
 
 ![Burmy](../../../Images/gen4/0412.jpg)
 
+## Description
+
+Burmy is a tiny, bagworm-like insect Pokémon with a slender black cylindrical body, a curled black antenna-like horn atop its head, and bright yellow eyes beside a small yellow beak-like mouth. Its entire torso is wrapped in a thick, conical cloak composed of dense green leaves, dried sandy grit, or fluffy pink fibers depending on its coat. Only its dark head and tiny stubby feet peek out from beneath the textured, tapered covering.
+
 Shivering whenever cold winds slip past its thin hide, Burmy frantically stitches together cloaks from whatever materials litter its surroundings. Forest individuals weave fallen leaves and twigs, coastal ones cement gritty sand, and city dwellers shamelessly drape themselves in pink building insulation. If battle shreds its makeshift coat, the tiny bagworm scrambles immediately to assemble a fresh disguise on the spot. Urban ecologists even treat Burmy's patchwork wardrobe as a living field sample showing exactly what debris defines a neighborhood.
 
 ## Family
@@ -47,3 +51,4 @@ Burmy has Shed Skin as its standard Ability, offering a 30% chance each turn to 
 
 - **Bug Bite** *(Uncommon)* — Bites the foe and immediately eats any Berry the target is holding to steal its effect.
 - **Electroweb** *(Uncommon)* — Captures opposing Pokémon in an electrified net, dealing Electric-type damage and lowering their Speed by one stage.
+

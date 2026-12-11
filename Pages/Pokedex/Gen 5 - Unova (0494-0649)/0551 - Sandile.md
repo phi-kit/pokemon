@@ -2,6 +2,10 @@
 
 ![Sandile](../../../Images/gen5/0551.jpg)
 
+## Description
+
+Sandile is a small, quadrupedal crocodile Pokémon with sandy tan-brown scales patterned with three dark black bands across its back and tail. Its elongated snout features pink nostrils and a row of small white teeth, while oversized, protruding eyes sit ringed in thick black goggles-like markings. Short, stubby clawed legs hold its low, sleek body close to the ground.
+
 Gliding beneath sun-baked desert dunes with only its nostrils and dark-rimmed eyes exposed, Sandile relies on the thermal warmth of the sand to keep its cold-blooded body active through chilly nights. A specialized black membrane shields its eyes from blinding glare and stinging sandstorms while letting it track prey above the surface. Seasoned desert travelers warn never to reach for twin dark pebbles peeking from quiet drifts, for local folklore insists the dunes have eyes that strike upward without warning.
 
 ## Family
@@ -44,3 +48,4 @@ Sandile has two standout standard abilities: Intimidate (lowering opposing Attac
 
 - **Foul Play** *(Uncommon)* — Uses the opponent's own Attack stat to inflict Dark-type physical damage.
 - **Power Trip** *(Rare)* — A Dark-type physical strike that gains 20 base power for every positive stat boost on the user, synergizing with Moxie.
+

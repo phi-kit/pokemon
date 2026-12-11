@@ -2,6 +2,10 @@
 
 ![Phione](../../../Images/gen4/0489.jpg)
 
+## Description
+
+Phione is a small, buoyant aquatic Pokémon with a translucent sky-blue teardrop-shaped body, a plump spherical red sac centered on its chest, and a single long, ribbon-like blue crest trailing back from the crown of its head. Two long, flipper-like blue arms extend gracefully from its sides, while a pair of large dark-blue eyes with pale-blue inner rings and yellow brow dots illuminate its cheerful face. A tiny, rounded tail finishes its sleek, floating marine silhouette.
+
 Inhabiting warm tropical seas, Phione inflates the buoyant sac atop its head to drift along ocean currents in search of food, yet instinctively navigates back to its exact birthplace no matter how far it wanders. Though hatched only from Manaphy Eggs, Phione mysteriously never evolves into its parent—sparking decades of heated debate among taxonomists over its true Mythical status. Marine biologists theorize Phione represents a specialized, neotenic surface-dweller built for wide oceanic dispersal.
 
 ## Family
@@ -43,3 +47,4 @@ Phione's sole Ability is Hydration, an Uncommon weather Ability that automatical
 
 - **Take Heart** *(Rare)* — Signature move shared exclusively by Phione and Manaphy; lifts the user's spirits to cure any status condition while raising both Special Attack and Special Defense by one stage.
 - **Acid Armor** *(Uncommon)* — Alters the user's cellular structure to liquefy its body, sharply raising Defense by two stages.
+

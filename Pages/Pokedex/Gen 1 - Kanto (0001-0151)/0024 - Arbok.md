@@ -2,6 +2,10 @@
 
 ![Arbok](../../../Images/gen1/0024.jpg)
 
+## Description
+
+Arbok is a massive, sinuous purple cobra with a wide, flared hood stretching down from its narrow, fanged head. Bold, menacing face-like markings adorn the front of its hood in black, red, and yellow, resembling glaring eyes, a grimacing mouth, and jagged chevrons. Its thick, scaly body is banded with thin dark horizontal stripes and tapers smoothly into a pointed purple tail.
+
 Expanding the ominous hood beneath its throat, Arbok flashes intricate markings that shift subtly across different regions, paralyzing prey with terror before squeezing the breath from them with crushing coils capable of flattening steel oil drums. Even if its tail is severed in battle, this tenacious serpent can regenerate its body completely within weeks as long as its head survives. Occultists and field naturalists alike catalog dozens of distinct hood patterns across Kanto and Johto, with folklore claiming the rarest crest foretells impending disaster.
 
 ## Family
@@ -44,3 +48,4 @@ Arbok shares the Uncommon Intimidate and Shed Skin as standard Abilities, plus t
 - **Glare** *(Rare)* — Paralyzes the opponent through sheer terror with 100% accuracy, bypassing Ground-type immunities to Electric status moves.
 - **Coil** *(Rare)* — Boosts Attack, Defense, and Accuracy by one stage apiece, making inaccurate moves like Gunk Shot far more reliable.
 - **Gunk Shot** *(Uncommon)* — Launches toxic refuse for 120 base Poison damage and a 30% poison chance.
+

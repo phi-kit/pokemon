@@ -2,6 +2,10 @@
 
 ![Pinsir](../../../Images/gen1/0127.jpg)
 
+## Description
+
+Pinsir is a bulky, armored brown stag-beetle biped with a rounded, segmented torso, muscular clawed arms, and thick two-clawed legs. Rising prominently from the crown of its head are two enormous, curved, ivory-white pincers lined along their inner edges with rows of sharp, conical spikes. Its stark face features fierce triangular eyes and a wide, vertical mouth packed tightly with flat, rectangular white teeth.
+
 Pinsir wields twin serrated pincers capable of snapping thick timber or crushing boulders with effortless vice-like pressure. Because its armored body freezes stiff in chilly weather, it burrows deep into warm soil or hides inside hollowed logs after sunset, emerging only when sunlight heats the forest canopy. Regional bug catchers whisper that Pinsir and Heracross maintain an uneasy truce over sap-rich trees, while old Sinnoh lore insists its jagged horns once inspired the design of heavy logging tongs.
 
 ## Family
@@ -48,3 +52,4 @@ Pinsir has Hyper Cutter (Uncommon, preventing Attack drops), Mold Breaker (Rare,
 - **Guillotine** *(Rare)* — Clamps down with giant pincers to deliver an instant one-hit knockout when it hits.
 - **Storm Throw** *(Rare)* — Hurls the target for 60 base Fighting damage that is guaranteed to land a critical hit every time.
 - **Quick Attack** *(Uncommon)* — A +1 priority Normal strike that transforms into a devastating STAB Flying priority attack under Mega Pinsir's Aerilate.
+

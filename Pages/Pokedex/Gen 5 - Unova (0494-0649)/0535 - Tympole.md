@@ -2,6 +2,10 @@
 
 ![Tympole](../../../Images/gen5/0535.jpg)
 
+## Description
+
+Tympole is a tiny, limbless tadpole Pokémon with a round cream-colored face, dark navy-blue upper body, and a fluttering, translucent blue tail fin. Large, concentric cream-and-blue circular cheek sacs bulge from either side of its head, paired with thick wavy eyebrows over small dark eyes. A compact, oval silhouette makes it look almost entirely head and tail.
+
 Tympole inflates and vibrates its puffy cheeks to broadcast ultrasonic warning ripples that travel far beneath murky pond surfaces, completely inaudible to human ears. By varying the tempo of these pulses, whole shoals coordinate escapes from swooping predators in unison. While trainers adore its perpetually unbothered, expressive brow, marshland folklore calls its silent cheek-tremors the 'water-bell omen,' signaling frogs and fishermen alike that a sudden squall is rolling in.
 
 ## Family
@@ -43,3 +47,4 @@ Tympole has Swift Swim (doubling Speed in rain) and Hydration (curing status con
 
 - **Echoed Voice** *(Uncommon)* — A sound-based Normal-type attack whose power escalates each consecutive turn any Pokémon uses it, up to 200 base power.
 - **Muddy Water** *(Uncommon)* — Crashes a wave of murky water onto opposing Pokémon with a 30% chance to lower their accuracy.
+

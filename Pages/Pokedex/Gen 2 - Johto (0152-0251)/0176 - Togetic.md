@@ -2,6 +2,10 @@
 
 ![Togetic](../../../Images/gen2/0176.jpg)
 
+## Description
+
+Togetic is a slender, white, avian-humanoid creature with a long neck, tiny arms, and two dainty two-toed feet. Red and blue triangular rings dot its slim torso, while a pair of small, rounded white wings sprout from its back. Three blunt crest tufts rise from the top of its round head above dark oval eyes.
+
 Floating effortlessly through quiet valleys without flapping its wings, Togetic seeks out pure-hearted souls and loses its luster if left among unkind company. It showers luminous joy dust over those it deems worthy, turning barren clearings into places of unexpected warmth. Rural Johto elders believe the red and blue triangles on its downy chest still echo the sacred shell it hatched from, acting as a living barometer of community harmony. Some scholars even claim its sudden appearance precedes decades of peace.
 
 ## Family
@@ -45,3 +49,4 @@ Togetic retains Hustle, the Rare Ability Serene Grace, and the Uncommon Hidden A
 
 - **Follow Me** *(Rare)* — Draws opposing single-target attacks onto itself in Double Battles, protecting fragile allies.
 - **Ancient Power** *(Uncommon)* — Hurls ancient stones with a Serene Grace-boosted 20% chance to raise Attack, Defense, Special Attack, Special Defense, and Speed.
+

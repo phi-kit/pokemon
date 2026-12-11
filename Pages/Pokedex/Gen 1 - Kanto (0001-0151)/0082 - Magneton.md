@@ -2,6 +2,10 @@
 
 ![Magneton](../../../Images/gen1/0082.jpg)
 
+## Description
+
+Magneton consists of three silver-gray Magnemite spheres rigidly fused together into a triangular cluster, with one unit perched slightly above and between the other two. Each sphere retains its single central eye, three protruding screws, and pairs of red-and-blue-tipped horseshoe magnets jutting outward in a balanced, bristling silhouette. Subtle electric arcs often bridge the tight metallic seams between the three joined bodies.
+
 Formed when three Magnemite lock together through intense magnetic force, Magneton generates a field strong enough to dry out surrounding moisture and raise nearby temperatures by several degrees. Power plants issue emergency alerts whenever clusters gather, as their combined interference scrambles radio signals and drains city grids. Oddly, three fused Magnemite weigh ten times as much as a single unit, leading hobbyists and physicists to joke that Magneton secretly bends local gravity or anchors itself to hidden subterranean ore veins.
 
 ## Family
@@ -46,3 +50,4 @@ Magneton retains the Rare Magnet Pull to trap and eliminate opposing Steel-types
 
 - **Tri Attack** *(Rare)* — Fires a tri-elemental 80-power special blast with a 20% chance to inflict burn, freeze, or paralysis.
 - **Zap Cannon** *(Rare)* — Unleashes a massive 120-power Electric orb at 50% accuracy that guarantees paralysis whenever it hits.
+

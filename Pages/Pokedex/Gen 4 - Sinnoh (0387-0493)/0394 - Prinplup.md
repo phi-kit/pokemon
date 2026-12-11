@@ -2,6 +2,10 @@
 
 ![Prinplup](../../../Images/gen4/0394.jpg)
 
+## Description
+
+Prinplup is a sturdy, upright penguin Pokémon with a royal-blue body, a white belly marked with four pale-blue dots, and a dark-blue head and feathered cape draped over its back. Two prominent yellow crests curve upward from its yellow beak across its brow, framing its sharp, oval eyes. Its broad, paddle-like blue flippers and wide yellow webbed feet give it a stout, commanding posture.
+
 Convinced of its own unmatched stature, Prinplup abandons the rookery to lead a solitary existence along frigid coastlines, refusing to cooperate with peers. Its broad, steel-edged flippers pack enough blunt force to snap thick timber clean in two, turning arrogant posturing into genuine danger for careless challengers. Northern sailors whisper of solitary Prinplup standing sentinel atop drifting icebergs, viewing every passing vessel with silent disdain as though policing sovereign waters of their own.
 
 ## Family
@@ -43,3 +47,4 @@ Prinplup uses Torrent as its standard Ability, an Uncommon starter trait that bo
 
 - **Metal Claw** *(Uncommon)* — Rakes the target with hardened steel claws, carrying a 10% chance to raise the user's Attack by one stage.
 - **Brine** *(Uncommon)* — Splashes salty water that doubles in power from 65 to 130 if the target's HP is at or below half.
+

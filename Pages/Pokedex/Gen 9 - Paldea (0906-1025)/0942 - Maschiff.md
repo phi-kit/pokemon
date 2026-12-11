@@ -2,6 +2,10 @@
 
 ![Maschiff](../../../Images/gen9/0942.jpg)
 
+## Description
+
+Maschiff is a stout, quadrupedal hound Pokémon covered in short brown fur with a lighter tan underside, thick dark-brown neck folds, and stubby legs. Its broad, heavy lower jaw juts prominently upward, exposing two sharp white fangs beneath a wrinkled black nose and stern, half-lidded eyes. Small, dark floppy ears and a short, stiff tail complete its burly build.
+
 Always wearing a ferocious scowl to intimidate rivals, Maschiff ironically has the opposite effect on crying toddlers, who tend to burst into laughter at its grumpy mug. Beneath that comical frown, however, sit iron-strong jaws and fangs capable of crunching solid boulders, backed by thick, resilient hide. Paldean families prize this Rascal Pokémon as a fiercely loyal yard companion that patrols stone fences with comical dignity. Locals joke that its Stakeout instinct is mostly reserved for ambushing dropped sausages.
 
 ## Family
@@ -44,3 +48,4 @@ Maschiff has Intimidate (Uncommon), lowering opposing Attack on entry, and Run A
 
 - **Jaw Lock** *(Rare)* — Bites down fiercely with Dark-type damage and prevents both Maschiff and the target from switching out.
 - **Crunch** *(Uncommon)* — Crunches up the target with sharp fangs for strong Dark-type damage and a 20% chance to lower Defense.
+

@@ -2,6 +2,10 @@
 
 ![Klink](../../../Images/gen5/0599.jpg)
 
+## Description
+
+Klink is a floating mechanical Pokémon composed of two interlocking, six-toothed gray steel gears tilted at an angle. Each gear displays a white X-shaped left eye, a round black-and-white right eye, a tiny green nose-like rivet in the center, and a small downturned mouth. Their teeth mesh cleanly as the pair hovers side by side.
+
 Klink consists of two interlocking steel bodies that must mesh and spin in opposite directions to generate the vital energy keeping both halves alive. If separated or paired with an incompatible partner, the twin gears grind to a halt and rapidly weaken. Mechanical historians still marvel at how closely Klink's teeth match ancient clockwork ruins, fueling theories that early Unovan engineers learned gearing principles by studying wild colonies. The pitch and rhythm of its whirring teeth form a precise metallic language.
 
 ## Family
@@ -44,3 +48,4 @@ Klink has the Uncommon paired abilities Plus and Minus (boosting Special Attack 
 
 - **Gear Grind** *(Rare)* — The signature Steel-type attack of Klink's line, hurling two interlocking gears that strike twice for 50 base power each.
 - **Shift Gear** *(Rare)* — Rotates its gears to raise Attack by one stage and sharply raise Speed by two stages in a single turn.
+

@@ -2,6 +2,10 @@
 
 ![Woobat](../../../Images/gen5/0527.jpg)
 
+## Description
+
+Woobat is a tiny, spherical bat Pokémon covered in fluffy, light-blue fur that obscures its eyes beneath a thick tuft. A prominent, upturned pink pig-like nose with a single heart-shaped nostril dominates the front of its round face. Two small, jagged black bat wings sprout directly from the sides of its plush body.
+
 Dwelling in pitch-black caverns, Woobat navigates narrow stone passages by emitting ultrasonic pulses from its distinctive heart-shaped nostril. When resting, it anchors itself to cavern ceilings through sheer suction, leaving behind a faint heart-shaped imprint on the rock face. Superstitious spelunkers prize these markings as charms of good fortune, while ecological lore suggests the fluffy fuzz hiding its eyes evolved alongside distant Zubat cousins to shield against abrasive cave dust.
 
 ## Family
@@ -45,3 +49,4 @@ Woobat has the Rare ability Unaware (ignoring the opponent's stat changes) and K
 
 - **Heart Stamp** *(Rare)* — Originally introduced as the signature attack of Woobat's line, striking with a Psychic-type blow that has a 30% chance to cause flinching.
 - **Stored Power** *(Uncommon)* — Scales rapidly in Psychic-type power with every stat boost, amplified twice as fast when combined with Simple.
+

@@ -2,6 +2,10 @@
 
 ![Hoothoot](../../../Images/gen2/0163.jpg)
 
+## Description
+
+Hoothoot is a compact, spherical brown owl with a pale-tan belly speckled with dark triangular feather markings. Large, bright-red circular eyes dominate its face, ringed in black and topped by thick, jagged black brow feathers shaped like clock hands. It balances upright on a single visible talon-tipped foot tucked beneath its round body, flanked by small, folded wings.
+
 Possessing an internal organ attuned to the planet's rotation, Hoothoot tilts its head in metronomic rhythm and hoots at the exact same minute every dusk. It perpetually balances on a single talon, swapping legs so swiftly that observers rarely catch the motion. Before mechanical pocket watches reached remote Johto hamlets, villagers relied on roosting Hoothoot as living town clocks to time night patrols and bakers' ovens. Superstitious travelers also whisper that a Hoothoot staring silently at noon foretells an impending geomagnetic storm.
 
 ## Family
@@ -44,3 +48,4 @@ Hoothoot has the standard Abilities Insomnia, which prevents sleep, and Keen Eye
 
 - **Hypnosis** *(Uncommon)* — Employs a hypnotic suggestion that lulls the target into a deep sleep.
 - **Synchronoise** *(Rare)* — Emits an odd shockwave that inflicts heavy Psychic-type damage solely on Pokémon sharing a type with the user.
+

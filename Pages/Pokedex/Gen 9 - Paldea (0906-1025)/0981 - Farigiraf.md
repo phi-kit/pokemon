@@ -2,6 +2,10 @@
 
 ![Farigiraf](../../../Images/gen9/0981.jpg)
 
+## Description
+
+Farigiraf is a tall, quadrupedal giraffe Pokémon with a golden-yellow coat patterned in bold dark-brown spots, a long slender neck, and dark-brown hooves. Encasing its head and neck like a hooded cowl is the oversized, dark-brown, toothed head of its former tail, complete with glowing yellow-ringed eyes, white oval markings, and two rounded ossicone horns on top. Inside the parted hood rests its calm, golden-yellow giraffe face with dark eyes and a gentle muzzle.
+
 Upon evolving into Farigiraf, Girafarig's watchful tail head finally envelops its main skull like an armored hood, uniting both brains with thick, pulsing psychic nerves. Now perfectly synchronized, the two minds coordinate flawless defenses while swinging the hardened helmet like a wrecking ball that shatters bedrock. Naturalists once feared the tail's dark intelligence would overtake its host, yet this palindrome-named Pokémon proved them wrong through true mental harmony. Across Paldea's savannas, its twin gazes sweep the horizon together, leaving predators nowhere to hide.
 
 ## Family
@@ -45,3 +49,4 @@ Farigiraf introduces the signature Ability Armor Tail (Unique), which blocks opp
 - **Twin Beam** *(Unique)* — Signature to Girafarig and Farigiraf, this Psychic-type special attack fires two mystical beams from its eyes in a single turn.
 - **Trick Room** *(Uncommon)* — Reverses turn order for five turns, strongly protected from Fake Out disruption by Armor Tail.
 - **Hyper Voice** *(Uncommon)* — Unleashes a resounding Normal-type sound wave that hits all opposing Pokémon and bypasses Substitute.
+

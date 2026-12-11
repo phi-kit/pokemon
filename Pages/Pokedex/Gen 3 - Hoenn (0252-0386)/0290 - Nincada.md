@@ -2,6 +2,10 @@
 
 ![Nincada](../../../Images/gen3/0290.jpg)
 
+## Description
+
+A small, stocky cicada nymph with a pale cream exoskeleton, dark gray segments across its back, and wide, spade-like brown forelegs built for digging. Two jagged, pale-green leaf-like wings fold neatly along its sides, while a pair of brown-rimmed antennae curve from its wide head. Small dark eyes sit far apart on its broad face.
+
 Buried in pitch-black earth for over a decade, Nincada survives by slicing into tree roots with sharp claws and sipping rich sap in quiet darkness. Nearly blind from life underground, it maps tangled soil tunnels using twin sensitive antennae, retreating whenever heavy footsteps shake the surface. Hoenn foresters consider its patient tunneling vital for aerating ancient woods, though folklore hints those ten silent years gather twin spirits inside one shell. When sunlight finally warms the topsoil, the cicada prepares for a startling transformation.
 
 ## Family
@@ -44,3 +48,4 @@ Nincada possesses Compound Eyes (Uncommon), boosting the accuracy of all its mov
 
 - **Dig** *(Uncommon)* — Burrows underground on turn one to avoid most attacks before surfacing on turn two for Ground-type damage.
 - **Mind Reader** *(Uncommon)* — Locks onto the target's movements so the user's very next attack is guaranteed to hit.
+

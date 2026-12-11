@@ -2,6 +2,10 @@
 
 ![Gastly](../../../Images/gen1/0092.jpg)
 
+## Description
+
+Gastly is a floating, perfectly spherical orb of dense, matte-black matter completely enveloped in a billowing, swirling aura of translucent violet-purple gas. Its stark face is composed of two large, sharply slanted white eyes with tiny black pupils and a wide, grinning pink mouth armed with two tiny white upper fangs. It has no limbs, tail, or solid body beyond its shrouded spherical core.
+
 Composed almost entirely of thin poisonous gas, Gastly haunts abandoned buildings and cemeteries, slipping effortlessly through cracks until strong winds scatter its misty form. By enveloping an Indian elephant in noxious fumes, it can fell massive prey in two seconds flat. Occult circles and Poké-folklore link Gastly's mischievous spirit to restless energy lingering around Kanto's Lavender Town, while others swear its floating black sphere is the stray soul of a Shellder or fallen Pokémon searching for a body.
 
 ## Family
@@ -45,3 +49,4 @@ Gastly's sole Ability is Levitate, an Uncommon defensive trait that grants compl
 
 - **Destiny Bond** *(Rare)* — Links fates with the opponent so that if the user faints from a foe's attack before its next move, the attacker faints too.
 - **Night Shade** *(Uncommon)* — Inflicts a terrifying mirage that deals fixed damage exactly equal to the user's level.
+

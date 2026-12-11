@@ -2,6 +2,10 @@
 
 ![Barraskewda](../../../Images/gen8/0847.jpg)
 
+## Description
+
+Barraskewda is a long, razor-sleek predatory fish Pokémon with a metallic bronze-brown back, pale cream underside, and dark vertical bar markings along its flanks. Its elongated head terminates in a fiercely pointed, spear-like lower jaw beneath sharp, angular red-orange eyes and jagged gill plates. Two spiny dorsal fins and a large, twin-bladed white propeller-like tail fin emphasize its high-speed, hydrodynamic silhouette.
+
 Spinning its propeller-like tail fins at blinding speed, Barraskewda slices through ocean currents at over a hundred knots to impale prey with a jaw as hard as steel. Once it locks onto a target, it turns into a living torpedo that few marine Pokémon can outmaneuver. Old sailors warn harbor apprentices to keep wooden skiffs clear of feeding frenzies, claiming a spooked Barraskewda can punch cleanly through an oak hull.
 
 ## Family
@@ -44,3 +48,4 @@ Barraskewda boasts Swift Swim (Uncommon) for unmatched Speed in rain, and its Hi
 - **Flip Turn** *(Rare)* — A 60-power Water-type physical strike that immediately switches Barraskewda out, preserving momentum.
 - **Liquidation** *(Uncommon)* — An 85-power Water-type physical slash with a 20% chance to drop the foe's Defense.
 - **Close Combat** *(Uncommon)* — A 120-power Fighting-type coverage strike that lowers the user's Defense and Special Defense by one stage.
+

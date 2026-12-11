@@ -2,6 +2,10 @@
 
 ![Garbodor](../../../Images/gen5/0569.jpg)
 
+## Description
+
+Garbodor is a massive, hulking mound of burst dark-green trash bags overflowing with lumpy brown-gray sludge, blue and pink lumpy nodules, and jagged, pipe-like debris. Its asymmetrical, bulging torso features a wide, uneven toothy grin, staring oval eyes, and thick tubular gray arms ending in three-nozzled claw-like hands. A frayed, bursting collar of shredded green plastic drapes around its shoulders and waist.
+
 Swallowing heaps of discarded scrap to bulk up its towering silhouette, Garbodor sprays stinging toxin from the burst pipe on its right arm after pinning intruders in a crushing left-handed grip. When fierce rivals clash over landfill turf, it swallows fresh debris to reinforce its battered hide. Urban folklore tells of ancient dump kings wearing shattered neon signs like crowns, locked in endless ecological tug-of-war with wandering Muk that graze on industrial sludge.
 
 ## Family
@@ -48,3 +52,4 @@ Garbodor combines Stench and the Uncommon Weak Armor with the Uncommon Hidden Ab
 - **Gunk Shot** *(Uncommon)* — Launches filthy garbage at the foe for 120-power physical Poison damage with a 30% chance to poison.
 - **Clear Smog** *(Uncommon)* — Strikes with an unavoidable burst of Poison smog that immediately wipes away all of the opponent's stat boosts.
 - **Belch** *(Rare)* — A 120-power special Poison-type blast that can only be used after Garbodor has consumed a held Berry in battle.
+

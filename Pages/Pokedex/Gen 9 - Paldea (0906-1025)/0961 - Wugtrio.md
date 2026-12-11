@@ -2,6 +2,10 @@
 
 ![Wugtrio](../../../Images/gen9/0961.jpg)
 
+## Description
+
+Wugtrio is a cluster of three long, sinuous, bright crimson-red eel-like Pokémon emerging together from a jagged mound of gray-and-tan coastal rock. Each slender, curving body sports a rounded head with two small black eyes and a large, bulbous pale-pink nose. Their flexible necks twist and weave independently in different directions, creating a tangled, rhythmic silhouette.
+
 Though its trio of sinuous bodies looks deceptively playful swaying above tidal sands, Wugtrio is a surprisingly fierce predator of the littoral zone. It wraps its muscular, ribbon-like necks around unwary fish and drags them straight down into its labyrinthine coastal burrows. Sailors avoid anchoring near speckled sandbars at low tide for fear of mistaking a resting colony for driftwood, while naturalists marvel at how three throats coordinate beneath a single buried shelter.
 
 ## Family
@@ -43,3 +47,4 @@ Wugtrio retains Gooey (Rare), punishing contact moves with a Speed drop, and Rat
 
 - **Triple Dive** *(Unique)* — Wugtrio's signature Water-type move hits the target with three synchronized dives in a single turn, breaking Focus Sashes and Substitutes.
 - **Throat Chop** *(Uncommon)* — Strikes the target's throat with Dark-type force, preventing it from using sound-based moves for two turns.
+

@@ -2,6 +2,10 @@
 
 ![Nidorina](../../../Images/gen1/0030.jpg)
 
+## Description
+
+Nidorina is a sturdier, slightly larger cyan-blue quadruped with darker teal patches on its flanks, a pale cream belly, and short pointed spines running down its back. Its broad, rounded ears have dark teal interiors and small notches, set above narrowed red eyes, a blunt snout with two cheek whiskers, and small upper fangs. Thick, muscular limbs ending in three sharp white claws give it a grounded, resilient stance.
+
 Once Nidoran♀ evolves into Nidorina, its venomous horn dulls and its maternal instincts sharpen, prompting it to flatten its barbed spines whenever nursing young inside deep burrows. Because its ultrasonic cries can disorient intruders across stony hills, hunters give its colonies wide berth at dusk. Breeding scholars have long puzzled over why Nidorina mysteriously loses its ability to produce eggs in captivity, fueling quiet theories of protective biological dormancy.
 
 ## Family
@@ -43,3 +47,4 @@ Nidorina keeps Poison Point (Uncommon) and Rivalry (Uncommon) as standard Abilit
 
 - **Toxic Spikes** *(Uncommon)* — Lays down layers of poison hazards that afflict switching-in grounded opponents with poison or bad poison.
 - **Crunch** *(Uncommon)* — Bites down with sharp fangs for 80 base Dark damage with a 20% chance to lower Defense.
+

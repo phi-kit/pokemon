@@ -2,6 +2,10 @@
 
 ![Tyrogue](../../../Images/gen2/0236.jpg)
 
+## Description
+
+Tyrogue is a small, lean, pale-lavender humanoid with a compact, athletic build and three blunt horn-like ridges sweeping back from its crown. Brown bandaging wraps around its waist and forms short, boot-like footwear on its feet. Fierce, angled eyes and raised fists give its petite frame a taut, combative silhouette.
+
 Brimming with restless fighting spirit, Tyrogue challenges opponents many times its size and rises immediately after every tumble to demand another match. Its physique shifts subtly with the regimen it follows, channeling raw offense, steadfast guard, or fluid balance into three distinct martial evolutions. Dojo masters compare this pint-sized brawler to uncast iron, believing each bruise and stubborn stance slowly reveals the legendary discipline sleeping within its blood.
 
 ## Family
@@ -43,3 +47,4 @@ Tyrogue has the Uncommon Ability Guts (+50% Attack when statused) and Steadfast 
 
 - **Fake Out** *(Uncommon)* — Strikes first with +3 priority on its first turn in battle to guarantee a flinch.
 - **Rapid Spin** *(Uncommon)* — Spins to clear entry hazards and raise Speed by one stage.
+

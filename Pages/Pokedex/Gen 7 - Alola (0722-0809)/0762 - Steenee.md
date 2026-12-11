@@ -2,6 +2,10 @@
 
 ![Steenee](../../../Images/gen7/0762.jpg)
 
+## Description
+
+Steenee is a small, sprightly bipedal fruit Pokémon with a white upper body, a plump magenta-pink lower torso shaped like a ruffled tutu, and two slender, cream-colored legs. A vibrant green, leafy calyx crowns its head, extending into two long, drooping leaf-like pigtails tipped with rounded yellow accents. Large, sparkling golden eyes with curled eyelashes and tiny stubby white arms complete its lively silhouette.
+
 As Steenee's outer sepal crown hardens, its once-frightened demeanor grows bold enough to ward off pecking bird Pokémon with brisk spinning kicks and stinging slaps from its resilient calyx leaves. Despite its sharper edge, its body still exudes a sweet scent prized by island perfumers. Market tales claim Steenee twirls through orchards out of pure pride in its tough new crown, and trainers say a dance with one leaves clothes smelling faintly of crushed berries for days.
 
 ## Family
@@ -43,3 +47,4 @@ Steenee maintains Leaf Guard, Oblivious, and the Uncommon Hidden Ability Sweet V
 
 - **Stomp** *(Uncommon)* — A Normal-type kicking attack with a 30% flinch chance that is required for Steenee to evolve into Tsareena.
 - **Teeter Dance** *(Rare)* — A disorienting Normal-type dance that inflicts confusion on every other Pokémon on the field.
+

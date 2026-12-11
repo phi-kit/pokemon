@@ -2,6 +2,10 @@
 
 ![Diggersby](../../../Images/gen6/0660.jpg)
 
+## Description
+
+Diggersby is a stout, heavy-set bipedal rabbit Pokémon with a wide, cream-and-gray belly encircled by a jagged brown belt-like fur pattern across its midsection. Its massive, muscular brown-and-gray ears extend upward like twin hulking arms, ending in broad, three-fingered hand-like tips capable of gripping and digging. Short gray legs, small stubby forepaws, and a scruffy, whiskered muzzle with buckteeth emphasize its stocky build.
+
 With massive ears rivaling industrial excavator buckets, Diggersby easily hoists boulders weighing more than a ton before tossing them aside. Between shifts, it folds its paws placidly over its belly and uses those muscular ears as makeshift arms. Though unassuming at a glance, competitive battlers revere its startling Huge Power strength as a deceptive powerhouse. Lumiose construction crews still tell tall tales of an old Diggersby out-tunneling an entire diesel crew on a bet.
 
 ## Family
@@ -45,3 +49,4 @@ Diggersby has Pickup and the Uncommon Cheek Pouch, which heals 33% max HP upon e
 - **Rototiller** *(Rare)* — Uses its muscular ears to churn the earth, boosting the Attack and Special Attack of every grounded Grass-type Pokémon on the field.
 - **Hammer Arm** *(Uncommon)* — Swings a massive ear-fist down on the foe for heavy Fighting-type damage at the cost of lowering Diggersby's Speed by one stage.
 - **Earthquake** *(Uncommon)* — Triggers a high-powered seismic tremor that strikes all adjacent grounded Pokémon for massive Ground-type STAB damage.
+

@@ -2,6 +2,10 @@
 
 ![Wo-Chien](../../../Images/gen9/1001.jpg)
 
+## Description
+
+Wo-Chien is a large, hulking, snail-like Pokémon whose body is formed from a dense, dark-green mass of damp moss and gnarled roots draped over a massive shell of stacked, weathered wooden tablets. Four glowing, pale-yellow eye-like ovals gleam from beneath a heavy brow of dark foliage, flanked by two long, curling, twig-like eyestalks tipped with glowing green orbs. Thick, tangled leafy tendrils trail behind its heavy, creeping frame.
+
 Born when the grudges of a scholar executed for chronicling a Paldean king's misdeeds infused ancient wooden tablets, Wo-Chien drags a withered body woven from rotting leaves across damp forest floors. Its Tablets of Ruin sap the strength of nearby foes, draining vitality from surrounding flora until clearings turn barren overnight. Botanists note its snail-like shell of inscribed slips preserves fragments of lost history, though folklore warns that anyone decoding its bitter calligraphy inherits the scribe's lingering despair.
 
 ## Family
@@ -46,3 +50,4 @@ Wo-Chien exclusively carries the signature Ability Tablets of Ruin (Unique), whi
 - **Ruination** *(Rare)* — A signature Dark-type move shared only by the four Treasures of Ruin that summons a ruinous calamity to immediately cut the target's current HP in half.
 - **Leech Seed** *(Uncommon)* — Plants a draining seed that saps one-eighth of the target's HP each turn to sustain Wo-Chien.
 - **Foul Play** *(Uncommon)* — Uses the target's own Attack stat to deal 95-power Dark-type STAB damage.
+

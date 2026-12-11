@@ -2,6 +2,10 @@
 
 ![Starly](../../../Images/gen4/0396.jpg)
 
+## Description
+
+Starly is a tiny, plump songbird Pokémon with grayish-brown plumage across its back and wings, a black head and neck, and a stark white face mask and breast patch. A small, dark-tipped orange beak sits beneath its beady black eyes, while a tiny curled feather tuft rises from its crown. Its short wings feature dark primaries, its tail is black with a white underside, and slender orange feet support its lightweight frame.
+
 Individually small and fragile, Starly compensates by gathering in sprawling, clamorous flocks that comb Sinnoh's meadows and foothills for Bug Pokémon. Despite their modest wingspans, a startled flock takes off with startling percussive force, filling tall grass with deafening chirps that echo across valleys. Every Sinnoh trainer remembers waking to Starly choruses along Route 201, where local lore holds that a flock wheeling sharply at sunrise foretells both brisk breezes and a promising journey.
 
 ## Family
@@ -44,3 +48,4 @@ Starly has Keen Eye as its standard Ability, preventing accuracy reductions and 
 
 - **Endeavor** *(Uncommon)* — Cuts the target's HP down to match the user's current HP if the user has less HP remaining.
 - **Brave Bird** *(Uncommon)* — Tucks in its wings and dives at low altitude for 120-power Flying-type damage, inflicting one-third recoil on the user.
+

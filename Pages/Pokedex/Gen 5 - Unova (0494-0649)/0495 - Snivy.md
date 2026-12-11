@@ -2,6 +2,10 @@
 
 ![Snivy](../../../Images/gen5/0495.jpg)
 
+## Description
+
+Snivy is a slender, bipedal grass-snake Pokémon with a leafy green upper body, a cream-colored underside, and a thin yellow stripe running along each flank. It has a sharply pointed snout, half-lidded red eyes, and curved yellow collar-like projections flaring out from its shoulders. Its thin limbs and long tail taper cleanly into a large, three-lobed green leaf at the tip.
+
 Poised and razor-sharp, Snivy absorbs sunlight through the glossy leaf atop its tail, accelerating its reflexes and precision during daylight battles. When deprived of light or exhausted, that telltale leaf droops noticeably, betraying a rare crack in its otherwise unflappable composure. Long before Unova researchers cataloged its species, trainers affectionately nicknamed it 'Smugleaf'—a nod to its aristocratic side-eye and the stubborn, regal pride this tiny reptile carries from the moment it hatches.
 
 ## Family
@@ -43,3 +47,4 @@ Snivy's standard ability is Overgrow, which powers up Grass-type moves when its 
 
 - **Leaf Tornado** *(Uncommon)* — A Grass-type special attack that whips up a sharp vortex of leaves around the target with a 30% chance to lower its accuracy.
 - **Leaf Storm** *(Rare)* — Unleashes a ferocious storm of leaves for massive special damage that normally sharply lowers the user's Special Attack, but instead sharply raises it when paired with Contrary.
+

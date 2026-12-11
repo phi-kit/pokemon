@@ -2,6 +2,10 @@
 
 ![Lilligant](../../../Images/gen5/0549.jpg)
 
+## Description
+
+Lilligant is a graceful, humanoid plant Pokémon with a slender pale-green body draped in a layered, bell-shaped skirt of overlapping bright-green leaves. A large, vivid red-orange flower with a golden stamen-like crown blooms atop its head, flanked by long, curling pale-green leafy tresses that sweep down its sides. Bright red oval eyes, tiny leaf-tip arms, and a delicate yellow-green floral neck ruff complete its elegant silhouette.
+
 Crowned by a delicate blossom whose tranquil scent captivates perfumers and nobility alike, Lilligant demands attentive care lest its prized petals quickly wilt. Even seasoned trainers struggle to coax its bud into full bloom without unwavering dedication. In Unovan society folklore, no gilded conservatory can force its fragrance; legend says a Lilligant opens completely only for kindness, dancing with Own Tempo grace through sunlit gardens and distant snowy ridges alike.
 
 ## Family
@@ -48,3 +52,4 @@ Lilligant retains Chlorophyll, the Uncommon Own Tempo, and the Hidden Ability Le
 - **Quiver Dance** *(Rare)* — One of the strongest setup moves in Pokémon, boosting Lilligant's Special Attack, Special Defense, and Speed all at once.
 - **Petal Dance** *(Uncommon)* — A 120-power Grass-type special barrage lasting two to three turns whose confusion drawback is completely prevented by Own Tempo.
 - **After You** *(Uncommon)* — Allows a slower ally such as Torkoal to act immediately after Chlorophyll-boosted Lilligant in doubles.
+

@@ -2,6 +2,10 @@
 
 ![Throh](../../../Images/gen5/0538.jpg)
 
+## Description
+
+Throh is a stocky, broad-shouldered humanoid Pokémon with rough red skin, a thick black eyebrow bar over fierce yellow eyes, and a wide, grimacing mouth. Its bulky torso is wrapped in a white martial-arts gi-like body pattern secured at the waist by a tied black belt. Heavy, five-fingered red hands and sturdy bare feet emphasize its solid, low-centered build.
+
 Driven by an unstoppable urge to topple opponents bigger than itself, Throh braids tough mountain vines into a black belt that channels focus and amplifies its throwing power when cinched tight. Often traveling in disciplined packs of five, it practices sweeping takedowns against boulders along rugged foothills. Martial artists debate whether its robe-like markings inspired early judo uniforms, while folklore claims Throh guards steep passes solely to test worthy challengers.
 
 ## Family
@@ -44,3 +48,4 @@ Throh features Guts and Inner Focus, along with the Rare Hidden Ability Mold Bre
 - **Storm Throw** *(Rare)* — Throh's signature Fighting-type judo throw that always results in a critical hit, bypassing defensive boosts.
 - **Circle Throw** *(Rare)* — Hurls the opponent away with a low-priority Fighting-type throw that forces the target to switch out.
 - **Mat Block** *(Rare)* — Flips up a tatami mat on the user's first turn on the field to shield itself and its allies from damaging attacks.
+

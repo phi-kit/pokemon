@@ -2,6 +2,10 @@
 
 ![Carkol](../../../Images/gen8/0838.jpg)
 
+## Description
+
+Carkol is a heavy, quadrupedal coal-cart Pokémon with a blocky, dark obsidian-gray rocky body resembling a mining hopper heaped with glowing red-orange embers. Two fierce, luminous red eyes glare from a shadowed recess at its front, framed by angular stone brows and rocky tusks. Four thick, wheel-shaped stony legs with glowing fiery hubs support its wide, industrial frame.
+
 Hauling freshly formed coal inside the cart-shaped hollow of its shell, Carkol barrels along underground rail beds at nearly twenty miles an hour. When cornered in deep shafts, it vents blinding flames reaching eighteen hundred degrees Fahrenheit to drive intruders back. Railway folklore holds that Galar's earliest steam engines learned their steady rhythm by racing Carkol through the echoing tunnels beneath Motostoke.
 
 ## Family
@@ -45,3 +49,4 @@ Carkol retains Steam Engine (Rare), catapulting its Speed by six stages if hit b
 
 - **Flame Charge** *(Uncommon)* — A Fire-type physical rush that boosts Carkol's Speed by one stage.
 - **Heat Crash** *(Rare)* — Slams the target with burning body mass, scaling up to 120 base power against lighter foes.
+

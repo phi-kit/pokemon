@@ -2,6 +2,10 @@
 
 ![Dewott](../../../Images/gen5/0502.jpg)
 
+## Description
+
+Dewott is a lithe, upright otter Pokémon with a sleek light-blue body, darker blue limbs, and a wide, dark-blue scalloped skirt-like flap circling its waist. Its pointed head displays whiskered white cheeks, dark oval eyes, a small red nose, and a pair of angular ears. Two cream-colored scalloped shells sit symmetrically on its thighs, balanced by a long, flat dark-blue tail.
+
 Through relentless discipline, Dewott masters flowing, double-scalchop swordsmanship that differs in stance and flourish from one individual to the next. Its thick, pleated thigh skirt conceals twin shells ready to flash outward in blinding arcs before a foe can even blink. Veteran anglers whisper of secluded waterfall grottos where wild Dewott duel the falling current for hours, treating every splash as a sparring partner. Trainers say its dignified silence marks the exact moment a playful pup becomes a proud ronin.
 
 ## Family
@@ -43,3 +47,4 @@ Dewott pairs the standard ability Torrent with the Uncommon Hidden Ability Shell
 
 - **Razor Shell** *(Uncommon)* — A swift physical Water-type slash using Dewott's twin scalchops that has a 50% chance to reduce the target's Defense by one stage.
 - **Aqua Jet** *(Uncommon)* — Lunges at blinding speed to deliver a priority Water-type strike that always moves first within its bracket.
+

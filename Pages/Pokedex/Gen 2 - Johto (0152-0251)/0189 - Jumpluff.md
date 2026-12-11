@@ -2,6 +2,10 @@
 
 ![Jumpluff](../../../Images/gen2/0189.jpg)
 
+## Description
+
+Jumpluff is a small, deep-blue spherical creature with tiny nubby legs, a short tail, and glowing red eyes. Three oversized, billowing white cotton-puff spheres sprout from its body—two serving as buoyant arms on either side and a third perched atop its head on a short green stem. Its lightweight, cloud-like silhouette is dominated by the plush white pom-poms.
+
 Borne aloft by three fluffy cotton spheres, Jumpluff catches high-altitude seasonal gales to cross entire oceans and continents with effortless grace. As it glides above patchwork fields, it scatters drifting spores across the wind, quietly seeding distant islands with wild flora. Should heavy rain soak its delicate puffs, however, it loses buoyancy and tumbles gently back to earth. Sailors greet passing Jumpluff far out at sea as lucky omens, calling them tiny living airships carrying spring from shore to shore.
 
 ## Family
@@ -47,3 +51,4 @@ Jumpluff leverages Chlorophyll for blistering Speed under the sun, alongside Lea
 - **Strength Sap** *(Rare)* — Saps the target's Attack stat to heal Jumpluff by an amount equal to the foe's Attack while dropping it one stage.
 - **Memento** *(Rare)* — Sacrifices itself to cripple an opponent's Attack and Special Attack by two stages each.
 - **Acrobatics** *(Uncommon)* — Delivers a 110-power Flying-type strike whenever Jumpluff is not holding an item.
+

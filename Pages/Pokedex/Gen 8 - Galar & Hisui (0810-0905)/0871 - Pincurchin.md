@@ -2,6 +2,10 @@
 
 ![Pincurchin](../../../Images/gen8/0871.jpg)
 
+## Description
+
+Pincurchin is a small, plump sea-urchin Pokémon with a rounded, charcoal-black body bristling with thick, blunt black spines tipped in bright electric yellow. Two bright yellow, round eyes and a pair of plump, yellow lip-like protrusions sit at the front of its low, dome-shaped silhouette. Short, stubby underside nubs let it sit flat against surfaces like a spiky cushion.
+
 Clinging to intertidal rocks, Pincurchin scrapes algae off stone with its five sharp teeth while storing fierce voltage inside every bristling needle along its back. Even a broken spine continues crackling with electricity for roughly three hours, turning careless beachcombing into an unpredictable hazard powered by Electric Surge. Tidepool rangers warn newcomers never to mistake its plump silhouette for a harmless sea berry, joking that Galar's lighthouses could run all winter on one grumpy colony.
 
 ## Family
@@ -44,3 +48,4 @@ Pincurchin has Lightning Rod (Uncommon) as its standard Ability, drawing in Elec
 - **Zing Zap** *(Rare)* — An 80-power Electric-type physical charge with a 30% chance to make the target flinch.
 - **Rising Voltage** *(Rare)* — A 70-power Electric-type special blast whose base power doubles to 140 against grounded targets while Electric Terrain is active.
 - **Memento** *(Rare)* — Faints Pincurchin to sharply drop the target's Attack and Special Attack, giving a terrain sweeper safe entry.
+

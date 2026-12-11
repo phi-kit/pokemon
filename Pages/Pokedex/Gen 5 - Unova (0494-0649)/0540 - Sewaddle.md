@@ -2,6 +2,10 @@
 
 ![Sewaddle](../../../Images/gen5/0540.jpg)
 
+## Description
+
+Sewaddle is a tiny, segmented caterpillar Pokémon with a pale yellow-green body wrapped tightly in a folded bright-green leaf hood that covers its head and torso. Only its round yellow face, tiny black button eyes, and two small orange-red mandibles peek out from the leafy collar. Stubby little legs line its underside as it curls snugly inside its natural cloak.
+
 Upon hatching, Sewaddle chews fallen leaves into neat patterns and stitches them with adhesive silk spun from its mouth, crafting a snug hood it pulls over its head while sleeping. Though nimble among forest undergrowth, it freezes motionless beneath dappled shade whenever predators sweep overhead. Unovan tailors affectionately hail it as the forest's tiniest apprentice, and woodland stories say a Sewaddle's careful seams foretell the artistry it will master later.
 
 ## Family
@@ -45,3 +49,4 @@ Sewaddle has Swarm and Chlorophyll (doubling Speed in sunlight), plus the Uncomm
 
 - **Sticky Web** *(Rare)* — Weaves a sticky trap on the opponent's side of the field that lowers the Speed of grounded foes switching in.
 - **Bug Bite** *(Uncommon)* — Bites the target and immediately consumes any Berry the opponent is holding to steal its effect.
+

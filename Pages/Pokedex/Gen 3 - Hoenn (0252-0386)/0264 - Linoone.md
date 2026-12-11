@@ -2,6 +2,10 @@
 
 ![Linoone](../../../Images/gen3/0264.jpg)
 
+## Description
+
+A long, low-slung mustelid with a sleek cream-colored body bisected from nose to tail tip by a bold brown dorsal stripe. Angular dark ears fold back along its streamlined head, and a round brown spot sits on its forehead above piercing blue eyes. Short, sturdy legs and a flat, pointed tail emphasize its narrow silhouette.
+
 Unlike its meandering pre-evolution, Linoone abandons zigzags for blistering straight-line sprints exceeding sixty miles per hour, tearing across meadows like a furry arrow. Because its rigid spine struggles with sharp turns, it must skid to a complete halt before pivoting toward a new heading—a quirk travelers witness whenever one overshoots a bend into hedgerows. Along quiet ponds, it hooks nimble fish straight from the shallows with curved claws. Veteran adventurers revere Linoone as the tireless backbone of wilderness expeditions across Hoenn.
 
 ## Family
@@ -46,3 +50,4 @@ Linoone shares Pickup and Gluttony (Uncommon), making it notorious for triggerin
 
 - **Belly Drum** *(Rare)* — Cuts half of Linoone's HP to boost its Attack to maximum, pairing infamously with Gluttony and priority moves.
 - **Extreme Speed** *(Rare)* — A blisteringly fast +2 priority Normal-type charge (obtainable via special events/egg inheritance in older generations) that outpaces nearly every other move.
+

@@ -2,6 +2,10 @@
 
 ![Type: Null](../../../Images/gen7/0772.jpg)
 
+## Description
+
+Type: Null is a chimerical, quadrupedal Pokémon with a patchwork anatomy combining scaly gray forelegs with bird-like talons, dark-blue furry hindquarters, and a large, finned pale-blue fish tail. Its entire head is encased in a heavy, angular, silver-and-black mechanical restraint helmet featuring a prominent metallic ring on each side and narrow slits revealing fierce, pale-gray eyes. A spiked black collar rings its neck above its muscular, asymmetrical frame.
+
 Engineered in secret Aether Foundation laboratories as a living anti-Ultra Beast weapon, Type: Null fuses biological traits from multiple types beneath a heavy restraint mask designed to seal its unstable RKS System power. Burdened by its own mismatched anatomy, it once lashed out blindly before its synthetic visor locked down its full fury. Fans and researchers alike see echoes of Arceus in its fragmented design, viewing Type: Null as a tragic chimera waiting for a partner worthy of its trust.
 
 ## Family
@@ -42,3 +46,4 @@ Type: Null has the Uncommon Ability Battle Armor, which completely shields it fr
 
 - **Crush Claw** *(Uncommon)* — A Normal-type physical slashing attack with a 50% chance to lower the target's Defense by one stage.
 - **Tri Attack** *(Uncommon)* — A Normal-type special beam with a 20% chance to burn, freeze, or paralyze the opponent.
+

@@ -2,6 +2,10 @@
 
 ![Pumpkaboo](../../../Images/gen6/0710.jpg)
 
+## Description
+
+Pumpkaboo is a small, floating jack-o'-lantern Pokémon whose round, dark-brown lower body resembles a pumpkin with two glowing yellow circular holes on its front. A fluffy, pale-tan bat-like upper torso rises from the top of the gourd, featuring long, pointed ears tipped with jagged tufts, bright yellow eyes, and a wide, fang-toothed grin. Its overall stature varies noticeably across four distinct sizes, from tiny to oversized.
+
 A restless spirit dwells inside Pumpkaboo's hollow gourd, projecting eerie amber light from twin jack-o'-lantern pores to guide stray souls toward the afterlife. Depending on the girth of the phantom bound within, individuals range from pocket-sized sprouts to towering Super Size specimens whose deep-throated sighs echo across autumn orchards. Rural villagers hang carved gourds on fence posts every harvest moon, hoping passing Pumpkaboo will mistake their porches for friendly waystations rather than lingering inside until dawn.
 
 ## Family
@@ -49,3 +53,4 @@ Pumpkaboo has Pickup and Frisk (identifying opponents' held items on entry) as s
 - **Trick-or-Treat** *(Rare)* — Signature to the Pumpkaboo and Gourgeist line, adding the Ghost type to the target's current typing and exposing it to Ghost- and Dark-type weaknesses.
 - **Phantom Force** *(Rare)* — Phases out of sight on turn one and strikes on turn two for physical Ghost-type damage that pierces through Protect.
 - **Leech Seed** *(Uncommon)* — Plants a draining seed on the target that saps one-eighth of its maximum HP every turn to heal Pumpkaboo.
+

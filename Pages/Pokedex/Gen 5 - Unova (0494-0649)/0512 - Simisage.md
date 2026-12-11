@@ -2,6 +2,10 @@
 
 ![Simisage](../../../Images/gen5/0512.jpg)
 
+## Description
+
+Simisage is a tall, upright ape Pokémon with green fur over its upper torso and head, cream-colored arms and legs, and a prominent, spiky green pompadour crest rising above its forehead. Sharp, triangular sideburns frame its stern face and wide green-rimmed ears, while a collar of leafy tufts circles its shoulders. Its long green tail terminates in a forked, twin-leaved tip.
+
 Fiery-tempered and fiercely territorial, Simisage lashes intruders with its thorny tail while wearing a bristling pompadour of jagged leaves like a rebel crown. Despite its rowdy swagger, it leaps effortlessly from canopy to canopy, raining razor-sharp foliage on anything threatening its grove. Fans across Unova affectionately liken it to a delinquent punk idol of the forest, theorizing its wild crest mimics ancient rock-and-roll pioneers. When calm, it quietly tends sapling groves no human forester could reach.
 
 ## Family
@@ -43,3 +47,4 @@ Simisage combines Gluttony with the Uncommon Hidden Ability Overgrow, which powe
 
 - **Leaf Storm** *(Rare)* — Unleashes a violent storm of leaves for 130 base power at the cost of sharply lowering the user's Special Attack.
 - **Seed Bomb** *(Uncommon)* — Bombards the opponent with explosive seeds for consistent physical Grass-type damage.
+

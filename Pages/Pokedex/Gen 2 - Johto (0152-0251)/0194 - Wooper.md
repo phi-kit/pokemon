@@ -2,6 +2,10 @@
 
 ![Wooper](../../../Images/gen2/0194.jpg)
 
+## Description
+
+Wooper is a small, plump, sky-blue amphibious creature with a smooth rounded head, a stubby armless torso, two short stubby feet, and a broad, flat tail. Dark-blue curved stripes cross its round belly, while two feathery, branched purple gills flare out from either side of its cheeks. Small beady black eyes and a wide, relaxed smile give it a simple, endearing profile.
+
 At home in frigid marshes, Wooper ventures onto damp riverbanks only when the air cools, sheathing its chubby blue body in a glossy, toxic mucus to lock in moisture. Anyone tempted to scoop up its perpetually cheerful, grinning frame quickly recoils from a sharp, numbing sting. Fans and researchers alike delight in the paradox of how this armless amphibian somehow masters punches in battle through sheer tail-whipping spirit. Pond keepers regard thriving Wooper colonies as unmistakable proof of pure, unpolluted spring water.
 
 ## Family
@@ -48,3 +52,4 @@ Wooper has Damp and the Uncommon Ability Water Absorb, healing 25% HP from Water
 
 - **Yawn** *(Uncommon)* — Looses a contagious yawn that makes the target drowsy, putting it to sleep at the end of the following turn.
 - **Muddy Water** *(Uncommon)* — Slams opposing Pokémon with murky swamp water, carrying a 30% chance to lower their accuracy.
+

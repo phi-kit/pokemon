@@ -2,6 +2,10 @@
 
 ![Machamp](../../../Images/gen1/0068.jpg)
 
+## Description
+
+Machamp is a towering, massively muscled blue-gray humanoid featuring four thick, powerful arms—two extending normally from its broad shoulders and two additional muscular arms sprouting directly from its upper back. Its head is topped by three tan ridges above intense red eyes and a wide, beige-lipped jaw. Black briefs and a bold golden-buckled black belt cinch its waist above heavy, columnar legs.
+
 Swinging four piston-fast arms capable of unleashing a thousand punches in two seconds, Machamp can shove a mountain aside yet helplessly tangles its fingers over a simple knot. Because its limbs react faster than conscious thought, its strikes land before an opponent can even blink. Veteran theorists still marvel at its sudden four-armed transformation via Link Cable, suspecting a mysterious genetic exchange occurs alongside a trading partner like Graveler.
 
 ## Family
@@ -48,3 +52,4 @@ Machamp possesses Guts (Uncommon) and the Rare signature-like Ability No Guard, 
 - **Dynamic Punch** *(Rare)* — Machamp's signature combo with No Guard: a 100-power Fighting attack that never misses and always confuses the target.
 - **Cross Chop** *(Rare)* — A high-critical-hit 100-power Fighting strike that tears through defensive walls.
 - **Bullet Punch** *(Uncommon)* — Throws rapid Steel-type punches with +1 priority for 40 base damage, compensating for Machamp's modest Speed.
+

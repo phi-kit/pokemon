@@ -2,6 +2,10 @@
 
 ![Mienfoo](../../../Images/gen5/0619.jpg)
 
+## Description
+
+Mienfoo is a small, agile bipedal weasel Pokémon with pale yellow fur across its torso, crimson-red fur on its legs, head tuft, and ear tips, and a thick yellow tail. Its narrow, focused face displays sharp red-rimmed eyes, a tiny pink nose, and delicate whisker-like ear fringes. Slender, pawed limbs and a low, poised martial stance accentuate its lithe frame.
+
 Practicing relentless strike combinations in remote mountain valleys, Mienfoo overwhelms far larger opponents with dazzling speed and fluid, unbroken footwork. When focused, its breathing slows into a calm cadence that lets every palm thrust land with pinpoint precision. Dojo apprentices travel to Dragonspiral foothills just to study wild troops sparring at dawn amid drifting mist. Martial folklore claims the golden band across its brow never drops sweat, symbolizing a mind sharpened beyond hesitation.
 
 ## Family
@@ -43,3 +47,4 @@ Mienfoo has Inner Focus (preventing flinching and Intimidate) and the elite Unco
 
 - **High Jump Kick** *(Uncommon)* — A 130-power Fighting-type flying knee strike boosted by 20% under Reckless, risking crash damage on a miss.
 - **U-turn** *(Uncommon)* — Strikes and immediately switches out, seamlessly activating Regenerator to recover lost HP.
+

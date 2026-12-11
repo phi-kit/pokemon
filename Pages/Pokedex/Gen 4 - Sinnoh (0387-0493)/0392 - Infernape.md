@@ -2,6 +2,10 @@
 
 ![Infernape](../../../Images/gen4/0392.jpg)
 
+## Description
+
+Infernape is a tall, athletic bipedal ape Pokémon with dark reddish-orange fur, a white chest and muzzle, and golden-plated armor accents across its shoulders, chest, wrists, and knees. A massive, roaring plume of golden-orange fire blazes from the crown of its head like a mane, while red-and-blue facial markings frame its sharp, focused eyes. Its lean, muscular arms and legs end in blue-fingered hands and feet, balanced by a long, curling orange tail.
+
 Crowned by an inextinguishable crest of fire, Infernape overwhelms opponents with blinding speed and an unconventional martial style uniting punches, kicks, and acrobatic leaps across all four limbs. Despite its tempestuous blaze, it fights with icy composure, reading an opponent's stance before delivering a decisive strike. Revered across Sinnoh as the living embodiment of the Monkey King myth, tales say its golden shoulder plates gleam brightest in warriors who temper wild passion with unwavering discipline.
 
 ## Family
@@ -45,3 +49,4 @@ Infernape has Blaze as its standard Ability, an Uncommon Fire-starter trait that
 - **Flare Blitz** *(Uncommon)* — Cloaks the user in intense flames for a reckless 120-power physical tackle that deals one-third recoil damage and can burn the target.
 - **Close Combat** *(Uncommon)* — Unleashes a relentless 120-power Fighting-type barrage at point-blank range, lowering the user's Defense and Special Defense afterward.
 - **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack that engulfs the opponent in a fiery explosion of 150 base power, forcing a recharge turn.
+

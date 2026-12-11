@@ -2,6 +2,10 @@
 
 ![Sableye](../../../Images/gen3/0302.jpg)
 
+## Description
+
+A small, hunched imp with smooth lavender-purple skin, pointed goblin-like ears, and a wide, jagged grin revealing sharp white teeth. Brilliant, hexagonal pale-blue gemstones replace its eyes, while a bright red gem gleams on its chest and multicolored jewels dot its back. Slender limbs end in three sharp, curved claws.
+
 Dwelling in pitch-black caverns, Sableye digs through bedrock with jagged claws to feast on raw minerals and glittering gemstones, which slowly crystallize into the facets gleaming across its body. When its diamond eyes catch a lantern's stray beam, old miners whisper that the goblin-like creature is measuring a traveler's soul to steal. Though it notoriously stalks Carbink for their sparkling hides, subterranean ecologists suspect its lithovorous diet actually recycles cave-dwelling jewels, turning Sableye into a living vault of the mountain's forgotten treasures.
 
 ## Family
@@ -49,3 +53,4 @@ Sableye has Keen Eye or Stall (Unique), which forces it to always move last with
 - **Foul Play** *(Uncommon)* — Uses the target's own Attack stat to calculate Dark-type damage, punishing heavy physical attackers.
 - **Quash** *(Uncommon)* — Suppresses a target in Double Battles, forcing it to act last during that turn—especially potent with Prankster.
 - **Recover** *(Uncommon)* — Restores 50% of Sableye's maximum HP, gaining +1 priority under Prankster.
+

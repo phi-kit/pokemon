@@ -2,6 +2,10 @@
 
 ![Cramorant](../../../Images/gen8/0845.jpg)
 
+## Description
+
+Cramorant is a lanky, aquatic cormorant-like Pokémon with deep royal-blue feathers across its head, long neck, wings, and tail, contrasted by a white chest and belly. Its goofy, wide-eyed face features large, glossy green eyes, a long, straight yellow beak, and a spiky tuft of blue feathers atop its crown. Long, webbed yellow feet and broad blue wings complete its gangly coastal silhouette.
+
 Driven by bottomless appetite and comical forgetfulness, Cramorant dives into choppy surf to swallow Arrokuda whole—or even an unlucky Pikachu—only to spit its catch out like a missile when startled. Though it frequently forgets what it was fighting mid-brawl, it never turns on anyone who has earned its trust. Coastal fishers laugh at its vacant stare, yet swear Cramorant remembers every rich tidepool along the Galarian shore.
 
 ## Family
@@ -50,3 +54,4 @@ Cramorant has only one Ability, Gulp Missile (Unique). Whenever Cramorant uses S
 - **Surf** *(Uncommon)* — A 90-power Water-type wave that immediately triggers Gulp Missile, loading Cramorant's mouth with prey.
 - **Dive** *(Uncommon)* — A two-turn Water-type attack that submerges Cramorant and activates Gulp Missile on the first turn.
 - **Feather Dance** *(Rare)* — Envelops the target in down feathers to harshly lower its Attack by two stages.
+

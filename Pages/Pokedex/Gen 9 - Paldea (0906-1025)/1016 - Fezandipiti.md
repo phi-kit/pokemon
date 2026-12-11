@@ -2,6 +2,10 @@
 
 ![Fezandipiti](../../../Images/gen9/1016.jpg)
 
+## Description
+
+Fezandipiti is a tall, elegant, bipedal pheasant Pokémon with glossy jet-black plumage, a crisp white chest, and sweeping, iridescent magenta-and-pink tail feathers cascading behind it like a cloak. A glowing, bright-purple chain wraps neatly around its slender neck like a bow-shaped cravat, framing a sharp pink-and-white crested head, intense magenta eyes, and a slender yellow beak. Its long, slender pink legs and broad, layered wing feathers project a regal, graceful profile.
+
 Vain and obsessed with its own splendor, Fezandipiti flaps iridescent wings to scatter toxic pheromones that charm onlookers into lowering their guard. Before receiving its shimmering Toxic Chain scarf from Pecharunt's binding mochi, it was a plain bird with dull plumage and a raspy cry. Now its melodious voice and graceful dance conceal venomous barbs ready to strike. Kitakami legend once praised its supposed sacrifice, yet modern tellings cast it as a narcissistic accomplice captivated by stolen masks.
 
 ## Family
@@ -46,3 +50,4 @@ Fezandipiti carries Toxic Chain (Rare, shared by the Loyal Three), allowing mult
 - **Beat Up** *(Uncommon)* — Hits once for each healthy ally in the party, rolling Toxic Chain's 30% bad-poison chance on every individual strike.
 - **Icy Wind** *(Uncommon)* — Chills all opposing Pokémon to lower their Speed by one stage while also threatening Toxic Chain poisoning.
 - **Moonblast** *(Uncommon)* — Fires a 95-power Fairy-type STAB blast with a 30% chance to drop the target's Special Attack.
+

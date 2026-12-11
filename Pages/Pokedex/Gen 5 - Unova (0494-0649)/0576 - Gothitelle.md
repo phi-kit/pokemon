@@ -2,6 +2,10 @@
 
 ![Gothitelle](../../../Images/gen5/0576.jpg)
 
+## Description
+
+Gothitelle is a tall, stately humanoid Pokémon wrapped in an expansive, floor-length black body shaped like a tiered, layered gown accented with crisp white bow-like clasps down the front. Its slender lavender-pink face displays piercing blue eyes and crimson lips beneath a wide, black flared headpiece flanked by two white bow-shaped feelers. Thin black arms extend gracefully from its narrow shoulders.
+
 Gothitelle warps nearby space with immense psychic power, projecting visions of distant galaxies and stars that burned out thousands of light-years away. By reading subtle shifts in starlight, it foresees the precise lifespan of its Trainer and often weeps silently in solitude over the inevitable farewell it already witnesses. Rural folklore casts these stoic figures as mourning oracles who remain devoted precisely because every shared moment feels fleeting. When agitated, its psychic ripples bend light around its silhouette like dark velvet.
 
 ## Family
@@ -44,3 +48,4 @@ Gothitelle combines Frisk and the Uncommon Competitive with its notorious Rare H
 - **Expanding Force** *(Rare)* — A Psychic-type special attack that becomes a 120-power spread move hitting all foes whenever Psychic Terrain is active.
 - **Psyshock** *(Uncommon)* — Bypasses high Special Defense walls by calculating special Psychic damage against the target's Defense.
 - **Trick** *(Uncommon)* — Swaps held items with the target—often locking a Shadow Tag-trapped foe into a Choice item.
+

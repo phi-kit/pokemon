@@ -2,6 +2,10 @@
 
 ![Inteleon](../../../Images/gen8/0818.jpg)
 
+## Description
+
+Inteleon is a tall, ultra-slender chameleon-like Pokémon with deep navy-blue and sky-blue skin that forms a sleek, tailored silhouette across its narrow chest and elongated limbs. A sharp, swept-back yellow crest crowns its angular head above cool, lidded golden eyes, while a pale cream stripe runs down its torso and inner thighs. Its long, dexterous fingers, bright yellow membrane glider folds along its back, and an exceptionally long, whip-thin dark blue tail define its poised profile.
+
 Hiding folded gliders beneath its sleek cape and nictitating membranes across its sharp eyes, this composed marksman behaves like an elite secret agent of the wetlands. It fires compressed water jets from its fingertips at Mach 3, piercing targets from miles away while tracking heat signatures with its crest. Galarian spy novels borrow heavily from Inteleon lore, imagining whole agencies of tuxedoed reptiles settling turf wars without a single splash.
 
 ## Family
@@ -48,3 +52,4 @@ Inteleon carries Torrent as its standard Ability, while its Hidden Ability, Snip
 - **Snipe Shot** *(Unique)* — Inteleon's signature 80-power Water-type special attack with a heightened critical-hit ratio that ignores redirection effects like Follow Me, Rage Powder, and Storm Drain.
 - **Soak** *(Rare)* — Drenches the target in water to change its typing to pure Water, stripping away resistances or STAB bonuses.
 - **Hydro Pump** *(Uncommon)* — A high-pressure 110-power Water-type blast that trades perfect accuracy for overwhelming special damage.
+

@@ -2,6 +2,10 @@
 
 ![Binacle](../../../Images/gen6/0688.jpg)
 
+## Description
+
+Binacle consists of two slender, orange-and-brown barnacle-like creatures emerging side by side from a jagged, pale-gray rock base. Each stalk-like neck is banded with dark brown stripes and topped with a flat, hand-shaped head featuring five white-tipped claw-like fingers and a single sharp-eyed, frowning face in the palm. Both heads share the rugged stone anchor, giving it an asymmetrical, rocky silhouette.
+
 Two stubborn Binacle share a single jagged boulder along wave-battered shores, stretching and retracting to snatch drifting kelp and plankton during high tide. Whenever the pair squabbles over territory or scraps, one may shove the other onto a neighboring rock to restore an uneasy truce. Tidepool naturalists compare their twin-bodied alliance to feuding siblings bound by necessity, noting how weathered coastal stones often bear twin claw marks etched by decades of bickering.
 
 ## Family
@@ -46,3 +50,4 @@ Binacle possesses the Rare Tough Claws (introduced in Generation 6, boosting con
 - **Shell Smash** *(Rare)* — Shatters its rocky shell to lower Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages each.
 - **Razor Shell** *(Rare)* — Cuts the target with sharp shells for contact Water-type damage—amplified by Tough Claws—with a 50% chance to lower Defense.
 - **Cross Chop** *(Uncommon)* — Delivers a double-handed Fighting-type chop with 100 base power and a high critical-hit ratio, boosted by both Tough Claws and Sniper.
+

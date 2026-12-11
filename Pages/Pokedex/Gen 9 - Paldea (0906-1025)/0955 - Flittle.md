@@ -2,6 +2,10 @@
 
 ![Flittle](../../../Images/gen9/0955.jpg)
 
+## Description
+
+Flittle is a tiny, hovering, pale-yellow chick-like Pokémon with a smooth, rounded oval body and a ruffled, pink-and-white frilly skirt flaring around its lower half. It has small, simple black dot eyes, a minuscule pointed pink beak, and two tiny, fluttering wing-like tufts on its sides. Its compact, delicate silhouette floats effortlessly without visible feet.
+
 Skimming inches above dry grasslands, Flittle propels itself with subtle psychic pulses emitted from the frills beneath its sunny yellow belly. It spends most of the day darting between wild Berry patches, though anyone who snatches its favorite fruit faces a flurry of sharp kicks and sudden telekinetic jolts. Travelers often mistake a flock of Flittle at dusk for drifting paper lanterns, and some researchers speculate their floating skirts echo ancient royal robes.
 
 ## Family
@@ -43,3 +47,4 @@ Flittle has Anticipation, which warns of super-effective moves, and Frisk, which
 
 - **Psybeam** *(Uncommon)* — Fires a peculiar Psychic-type ray that has a 10% chance to leave the target confused.
 - **Baton Pass** *(Uncommon)* — Switches out while passing any accumulated stat stage changes, such as Speed Boosts, to the incoming teammate.
+

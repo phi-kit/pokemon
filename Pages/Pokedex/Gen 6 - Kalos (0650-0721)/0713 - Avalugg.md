@@ -2,6 +2,10 @@
 
 ![Avalugg](../../../Images/gen6/0713.jpg)
 
+## Description
+
+Avalugg is a colossal, heavy-set quadrupedal glacier Pokémon with a broad, completely flat icy table forming its expansive back and thick, faceted sky-blue ice armor across its sides. Jagged icicle spikes jut along its lower flanks and heavy, blocky legs, which terminate in blunt, dark-blue frozen feet. Deep-set yellow eyes glow beneath an overhanging shelf of pale ice above a massive, serrated glacial jaw.
+
 Towering across arctic seas like a floating fortress, Avalugg boasts a frozen carapace harder than tempered steel, capable of cleaving freighters and glaciers alike as it plows through pack ice. Its broad, table-flat back serves as a mobile sanctuary for herds of Bergmite, earning it the nickname of nature's icebound aircraft carrier. Seafarers tell hushed stories of whaling crews mooring to what they mistook for an island shelf, only to feel the mountain groan and sail northward at dawn.
 
 ## Family
@@ -48,3 +52,4 @@ Avalugg possesses Own Tempo and Ice Body (gradually healing in Hail or Snow) as 
 - **Avalanche** *(Uncommon)* — Strikes late with -4 priority for Ice-type STAB damage that doubles to 120 base power whenever Avalugg is hit by the target first.
 - **Recover** *(Uncommon)* — Regenerates 50% of Avalugg's maximum HP, pairing with its colossal physical Defense to wall physical attackers indefinitely.
 - **Skull Bash** *(Uncommon)* — Tucks in its head on turn one to boost Defense by one stage, then slams the target on turn two for 130-base-power Normal-type damage.
+

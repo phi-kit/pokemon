@@ -2,6 +2,10 @@
 
 ![Typhlosion](../../../Images/gen2/0157.jpg)
 
+## Description
+
+Typhlosion is a burly, broad-shouldered badger-like biped with a cream chest and belly contrasting against a dark navy-blue back, thick forearms, and clawed hind feet. Its blocky head has small, pointed ears, fierce narrow red eyes, and a wide jaw lined with sharp fangs. A dense collar of red-hot, jagged orange and yellow flames bursts outward from the back of its neck and shoulders.
+
 When Typhlosion's temper ignites, the collar of fire around its shoulders burns so fiercely that the surrounding air ripples into a blinding heat haze. By grinding its coarse, blazing fur together, it detonates concussive blast waves capable of reducing boulders to ash. Whispered hearthside legends link wild Typhlosion to ancient volcanic spirits, claiming their eruptions once carved warm subterranean dens beneath Mt. Silver. Yet despite its explosive reputation, community lore often portrays it as a stoic protector that warms frostbitten hikers in blizzards.
 
 ## Family
@@ -48,3 +52,4 @@ Typhlosion features Blaze as its standard Ability and the Uncommon Hidden Abilit
 - **Eruption** *(Rare)* — Unleashes a catastrophic volcanic blast hitting all adjacent foes, scaling up to 150 base power when the user is at full HP.
 - **Blast Burn** *(Rare)* — An ultimate Fire-type starter attack of 150 base power that scorches the foe with a fiery explosion, leaving the user unable to move next turn.
 - **Burn Up** *(Rare)* — Inflicts massive Fire-type damage by expending all of the user's inner flame, stripping away the user's Fire typing until it switches out.
+

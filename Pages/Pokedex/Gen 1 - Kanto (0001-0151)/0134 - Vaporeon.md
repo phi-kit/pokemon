@@ -2,6 +2,10 @@
 
 ![Vaporeon](../../../Images/gen1/0134.jpg)
 
+## Description
+
+Vaporeon is a sleek, aquatic quadrupedal creature with smooth sky-blue skin, a pale white ruffled fin-collar flaring around its neck, and a spiky dark-blue ridge running down its spine to its tail. Its slender head is framed by three pale-yellow, translucent webbed ear-like fins—two fanning from its sides and one cresting its crown. Its long, tapering blue body ends in a broad, flat mermaid-like tail fin.
+
 Adapted seamlessly for aquatic life, Vaporeon possesses a cellular structure so close to water molecules that it can dissolve invisibly into calm seas and lakes. Its sleek fins detect minute changes in tidal pressure, allowing it to sense approaching storms hours before clouds gather overhead. Riverside myths tell of shimmering blue shapes vanishing into morning mist, while competitive trainers praise Vaporeon as a tireless guardian capable of outlasting storms through sheer liquid resilience.
 
 ## Family
@@ -44,3 +48,4 @@ Vaporeon's standard Ability is Water Absorb (Uncommon, healing 25% max HP when h
 - **Wish** *(Rare)* — Restores 50% of Vaporeon's huge base 130 HP to itself or a switched-in teammate at the end of the next turn.
 - **Flip Turn** *(Uncommon)* — Strikes for 60 base Water damage before immediately switching out, letting Vaporeon pass Wishes safely.
 - **Acid Armor** *(Uncommon)* — Melts into water to sharply raise Defense by two stages.
+

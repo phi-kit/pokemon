@@ -2,6 +2,10 @@
 
 ![Venomoth](../../../Images/gen1/0049.jpg)
 
+## Description
+
+Venomoth is a slender, hovering lavender moth with a segmented pale purple torso, tiny tucked legs, and a crest of three pointed pale horns atop its head. Its small face features bright blue eyes and subtle mouthparts framed by soft, fuzzy neck fur. Two pairs of large, broad pale violet wings edged with darker lavender scales and subtle dusty markings spread gracefully from its back.
+
 Fluttering through humid summer nights, Venomoth sheds microscopic wing scales whose color reveals their deadly potency: pale dust paralyzes foes, while dark powder delivers searing poison. Drawn toward porch lanterns and campfires, it rains shimmering toxins over anyone foolish enough to swat at its wings. Old island lore blames midnight Venomoth swarms for mysterious sleeping sicknesses, though field naturalists insist the moth only defends its moonlit feeding grounds.
 
 ## Family
@@ -45,3 +49,4 @@ Venomoth possesses Shield Dust (Uncommon, blocking secondary attack effects) and
 - **Quiver Dance** *(Rare)* — Raises Special Attack, Special Defense, and Speed by one stage each in a single turn.
 - **Baton Pass** *(Rare)* — Switches out to a teammate while passing along all accumulated stat boosts, such as those from Quiver Dance.
 - **Bug Buzz** *(Uncommon)* — Emits a 90-power sound wave that pierces Substitute and has a 10% chance to drop Special Defense.
+

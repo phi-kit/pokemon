@@ -2,6 +2,10 @@
 
 ![Spinda](../../../Images/gen3/0327.jpg)
 
+## Description
+
+A small, bipedal bear-like creature with soft cream fur, tall rounded ears, and an unpredictable arrangement of bright red-orange spots scattered across its face and body. Its wide, dizzy eyes are drawn as tight black spirals above a tiny red nose and cheerful mouth. Short, stubby arms and flat feet give it a swaying, top-heavy stance.
+
 No two Spinda share the same arrangement of crimson spots, with billions of asymmetrical patterns emerging across volcanic ashfields. Its perpetually wobbling, unsteady gait looks helplessly dizzy, yet that erratic stagger deftly foils aimed strikes and disorients predators through Tangled Feet. Ash-basin residents swear its swirling pupils reflect the constant fall of Mt. Chimney's soot, and combat theorists argue its apparent drunkenness is actually a masterwork of deceptive footwork honed to survive rocky mountain slopes.
 
 ## Family
@@ -43,3 +47,4 @@ Spinda has Own Tempo (Uncommon) or Tangled Feet (Uncommon), which doubles its ev
 - **Teeter Dance** *(Rare)* — Originally Spinda's signature move, this wobbly dance confuses all other Pokémon in battle.
 - **Skill Swap** *(Uncommon)* — Exchanges Abilities with a target—famous in Double Battles for passing Contrary to powerful allies.
 - **Dizzy Punch** *(Uncommon)* — Delivers a rhythmic Normal-type punch with a 20% chance to confuse the foe.
+

@@ -2,6 +2,10 @@
 
 ![Dubwool](../../../Images/gen8/0832.jpg)
 
+## Description
+
+Dubwool is a sturdy, quadrupedal ram Pokémon wrapped in a massive, tightly curled white fleece accented with bold black stripes across its broad back and hindquarters. Its dark brown head is crowned by four thick, dramatically spiraled golden-tan horns that sweep outward and forward around its calm, horizontal-pupiled yellow eyes. Slender dark-brown legs ending in cloven hooves support its heavy, woolly frame.
+
 Though Dubwool boasts sweeping, dramatically spiraled horns, it grows them solely to impress potential mates rather than for combat. Its dense fleece is so remarkably springy that rugs woven from it act like trampolines, sending anyone who steps onto them bouncing right back up. Highland shepherds swear that even a charging predator loses its nerve after colliding with a stubborn flock standing shoulder to shoulder.
 
 ## Family
@@ -43,3 +47,4 @@ Dubwool boasts Fluffy (Rare) as its signature defensive standard Ability, cuttin
 - **Cotton Guard** *(Rare)* — Drastically boosts Dubwool's Defense by three stages, turning it into a near-impenetrable physical wall.
 - **Body Press** *(Uncommon)* — Converts Dubwool's Cotton Guard-boosted Defense directly into massive Fighting-type physical damage.
 - **Last Resort** *(Rare)* — A 140-power Normal-type finisher that can only be executed after all of the user's other known moves have been used.
+

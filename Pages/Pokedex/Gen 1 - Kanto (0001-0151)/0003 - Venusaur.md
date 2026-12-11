@@ -2,6 +2,10 @@
 
 ![Venusaur](../../../Images/gen1/0003.jpg)
 
+## Description
+
+Venusaur is a massive, low-slung reptilian quadruped with thick, warty blue-green skin, heavy column-like legs ending in three blunt claws, and a wide, broad-snouted head. It features small red eyes, rounded dark-lined ears, and a wide mouth with stubby tusks. Towering from its back is a giant, wide-open red flower with six white-spotted petals radiating from a stout brown trunk ringed by broad, serrated palm-like leaves.
+
 After a rainstorm, the massive crimson flower atop Venusaur unfurls to drink in sunlight, releasing a soothing fragrance said to calm agitated creatures and lull hostile Pokémon into stillness. Broad palm-like fronds channel solar energy into devastating beams, while deep-rooted vitality lets it flourish near misty lakeshores and ancient woodlands. Field lore holds that an old Venusaur's pollen can coax withered saplings back to life, and veterans whisper of century-old elders whose canopies shelter entire miniature ecosystems of tiny Bug-types.
 
 ## Family
@@ -49,3 +53,4 @@ Venusaur possesses Overgrow, an Uncommon Grass-starter Ability boosting Grass mo
 - **Frenzy Plant** *(Rare)* — An ultimate Grass-type starter move that erupts massive roots for 150 base power, requiring the user to recharge on the following turn.
 - **Petal Blizzard** *(Uncommon)* — Whips up a violent storm of petals that strikes all adjacent Pokémon on the field for 90 base physical Grass damage.
 - **Power Whip** *(Uncommon)* — Strikes the opponent with heavy vines for 120 base physical Grass damage, punishing bulky Water- and Ground-type foes.
+

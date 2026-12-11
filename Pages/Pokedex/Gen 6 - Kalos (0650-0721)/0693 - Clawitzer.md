@@ -2,6 +2,10 @@
 
 ![Clawitzer](../../../Images/gen6/0693.jpg)
 
+## Description
+
+Clawitzer is a large, streamlined shrimp-like Pokémon encased in a glossy blue exoskeleton accented with black ridges, pale yellow belly plates, and a fanned, segmented tail. Its right arm is a monstrous, cannon-shaped pincer larger than its entire torso, detailed with glowing yellow stripes, black vents, and jagged jaws. Long yellow antennae sweep back over its crested head and sharp yellow eyes, contrasting with its tiny left claw.
+
 Equipped with a gargantuan cannon-like claw, Clawitzer draws seawater through rear jets for high-speed propulsion while firing concentrated water spheres that punch cleanly through tanker hulls. Its Mega Launcher ability amplifies aura and pulse attacks into devastating aquatic barrages visible across open bays. Harbor folk whisper that two rival Clawitzer once dueled off Kalos's southern cliffs, their supersonic shockwaves shattering lighthouse glass miles inland long after the tide rolled out.
 
 ## Family
@@ -44,3 +48,4 @@ Clawitzer has only the Rare Mega Launcher ability, its evolutionary line's signa
 - **Heal Pulse** *(Rare)* — Emits a restorative pulse that normally heals a target for 50% of its max HP, but Mega Launcher empowers it to restore 75% HP instead.
 - **Aura Sphere** *(Rare)* — Fires an unerring Fighting-type blast of aura energy whose power is boosted by 50% through Mega Launcher.
 - **Dark Pulse** *(Uncommon)* — Releases a horrible aura of dark thoughts—boosted to 120 effective base power by Mega Launcher—with a 20% chance to make the foe flinch.
+

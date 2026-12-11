@@ -2,6 +2,10 @@
 
 ![Primeape](../../../Images/gen1/0057.jpg)
 
+## Description
+
+Primeape is a muscular, stocky bipedal primate with a round, shaggy off-white torso, thick furred arms and legs, and black iron-like shackles encircling its wrists and ankles. Its broad face features a flat pink snout, triangular pink-lined ears, sharply furrowed crimson eyes, and a pulsing pink cross-shaped vein bulging on its forehead. Its brown-gloved hands and two-toed brown feet give it a brawler's stance, with no tail.
+
 Consumed by unyielding rage, Primeape locks onto anyone who meets its gaze and pursues them relentlessly, growing stronger as fury clouds its judgment. Only when asleep does its pounding pulse finally quiet, though grim Pokédex records note that extreme anger can stop its heart mid-rampage, leaving an unsettlingly serene smile behind. Martial arts folklore whispers that a Primeape whose wrath outlives its mortal frame does not truly rest—it transcends.
 
 ## Family
@@ -44,3 +48,4 @@ Primeape features Vital Spirit (Uncommon, sleep immunity) and the Rare Anger Poi
 - **Rage Fist** *(Rare)* — A Ghost-type punch starting at 50 base power that permanently gains +50 power each time the user is hit in battle (up to 350), enabling evolution into Annihilape.
 - **Cross Chop** *(Rare)* — Strikes with a high-crit 100-power Fighting blow at 80% accuracy.
 - **Final Gambit** *(Rare)* — Faints the user to deal exact damage equal to its current HP, trading one-for-one against bulky threats.
+

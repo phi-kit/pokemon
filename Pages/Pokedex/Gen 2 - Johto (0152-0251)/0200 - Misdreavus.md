@@ -2,6 +2,10 @@
 
 ![Misdreavus](../../../Images/gen2/0200.jpg)
 
+## Description
+
+Misdreavus is a small, floating, dark teal-blue ghostly head with no limbs, trailing wavy, tattered hair-like wisps tipped in magenta. A tight necklace of bright-red spherical beads encircles the base of its neck. Large, luminous red-and-yellow eyes and a mischievous little mouth sit on its smooth, pale-tinted face.
+
 Slumbering in shadowed caves by day, Misdreavus drifts out after midnight to ambush startled wanderers with chilling sobs, sudden shrieks, and mischievous tugs at coats and hair. Every gasp of fright feeds the luminous red orbs encircling its neck, sustaining the spectral prankster through the dark hours. Superstitious travelers swear those glowing beads trap echoes of past screams, clinking softly whenever danger nears. Yet seasoned Ghost-type trainers insist Misdreavus bears no true malice, merely treating human goosebumps as the sweetest midnight feast.
 
 ## Family
@@ -45,3 +49,4 @@ Misdreavus possesses the Uncommon Ability Levitate as its sole Ability, granting
 - **Perish Song** *(Rare)* — Wails an ominous dirge that faints every listening Pokémon after three turns unless they switch out.
 - **Destiny Bond** *(Uncommon)* — Links its fate to the foe so that if the opponent knocks Misdreavus out before its next move, the attacker faints as well.
 - **Pain Split** *(Uncommon)* — Adds the user's and target's remaining HP together and divides the total equally between both Pokémon.
+

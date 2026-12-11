@@ -2,6 +2,10 @@
 
 ![Metapod](../../../Images/gen1/0011.jpg)
 
+## Description
+
+Metapod is a crescent-shaped, hard-shelled chrysalis encased in bright emerald-green armor divided by crisp angular seams and ridges. Its curved silhouette tapers to a pointed tip at the top and a blunt, slightly hooked base, with a distinct protruding nose-like ridge on the front face. Two heavy-lidded, narrow eyes peer out sideways from beneath the ridged brow of its casing.
+
 Encased within a crescent-shaped shell as hard as iron plates, Metapod hangs motionless from shaded branches while its inner body liquefies into cellular soup to rebuild itself. If jarred violently by passing predators, its brittle outer casing risks cracking open and spilling the vulnerable creature inside. Rural children hold mock endurance duels between wild Metapod that last until sunset, inspiring an enduring Kanto proverb that true strength is knowing when to simply harden one's resolve and endure the storm.
 
 ## Family
@@ -43,3 +47,4 @@ Metapod's sole Ability is Shed Skin, an Uncommon status-cleansing trait that giv
 
 - **Iron Defense** *(Uncommon)* — Hardens the surface of its carapace to sharply raise its Defense stat by two stages.
 - **Electroweb** *(Uncommon)* — Entangles targets in a charged web via Move Tutor, dealing Electric damage while reducing their Speed.
+

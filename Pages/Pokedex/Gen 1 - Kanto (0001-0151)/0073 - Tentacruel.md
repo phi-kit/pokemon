@@ -2,6 +2,10 @@
 
 ![Tentacruel](../../../Images/gen1/0073.jpg)
 
+## Description
+
+Tentacruel is a massive, menacing blue jellyfish with a wide, bulbous head crowned by a giant glossy red orb on its forehead and two smaller red orbs flanking its rear crest. Sharp, angry eyes glare above a pointed, beak-like blue rim, while a dense cluster of dark gray-blue tentacles—up to eighty in full spread, typically gathered in thick waving bundles—trails from its dark lower mantle with bright red bands near their bases.
+
 Dubbed the gangster of the sea, Tentacruel normally keeps its eighty venomous tentacles coiled tight until prey drifts near, then stretches them outward like a living dragnet. Flashing its crimson domes as a silent warning, it floods the water with disorienting ultrasonic pulses while tightening its acidic grip. Coastal elders still recount old mariner legends of gargantuan Tentacruel rising from battered harbors to tear down piers built over their ancestral reefs.
 
 ## Family
@@ -44,3 +48,4 @@ Tentacruel retains Clear Body (Uncommon), the Rare Liquid Ooze (reversing all dr
 - **Toxic Spikes** *(Uncommon)* — Sets up to two layers of poisonous entry hazards while Tentacruel's Poison typing absorbs opposing layers on entry.
 - **Rapid Spin** *(Uncommon)* — Clears entry hazards from its own side of the field while raising Speed by one stage.
 - **Mirror Coat** *(Rare)* — Counters any special attack taken that turn for double the damage received, exploiting Tentacruel's high Special Defense.
+

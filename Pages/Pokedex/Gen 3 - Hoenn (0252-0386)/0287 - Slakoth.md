@@ -2,6 +2,10 @@
 
 ![Slakoth](../../../Images/gen3/0287.jpg)
 
+## Description
+
+A small, sprawling sloth with shaggy light-brown fur, a cream-colored belly, and three dark brown stripes across its back. Thick pink rings surround its half-closed eyes above a broad, flat pink snout and a tiny mouth. Long, limp arms and legs end in two curved pale claws.
+
 Sleeping up to twenty hours a day while draped over sun-warmed branches, Slakoth sustains itself on scarcely three leaves daily, its heart beating barely once a minute. Simply watching its motionless form induces an irresistible wave of drowsiness in passersby, an eerie aura matching its famously sluggish Truant nature. Weary students and overworked clerks jokingly revere it as a spirit animal of unbothered rest, swearing that five minutes near a dozing Slakoth cures insomnia better than herbal tea. It only relocates when every leaf within reach vanishes.
 
 ## Family
@@ -42,3 +46,4 @@ Slakoth's sole Ability is Truant (Rare), an iconic hindrance shared only with Sl
 
 - **Slack Off** *(Uncommon)* — Lazily rests to immediately restore 50% of its maximum HP.
 - **Yawn** *(Uncommon)* — Induces drowsiness in the opponent, putting it to sleep at the end of the next turn.
+

@@ -2,6 +2,10 @@
 
 ![Shroomish](../../../Images/gen3/0285.jpg)
 
+## Description
+
+A squat, mushroom-shaped creature with a domed cream-colored cap patterned with large olive-green spots and a scalloped lower rim. A permanently downturned mouth sits beneath small, bead-like black eyes on its shadowed face. A narrow opening at the crown of its head and two tiny beige feet complete its compact silhouette.
+
 Nestled among rotting logs and damp leaf litter in dark forests, Shroomish quietly feeds on rich compost while wearing a perpetual scowl. If startled by footsteps, it shakes violently and erupts in a cloud of toxic spores capable of wilting nearby shrubs and leaving careless travelers dizzy. Petalburg Woods foragers respect it as nature's grumpy sentry, noting that a sudden scent of damp earth means it is already too late to step lightly. Yet in undisturbed groves, its decomposition work keeps ancient soil fertile.
 
 ## Family
@@ -43,3 +47,4 @@ Shroomish has Effect Spore (Uncommon), giving contact attackers a 30% chance to 
 
 - **Spore** *(Rare)* — Scatters a cloud of soporific spores that puts any non-Grass, non-immune target to sleep with 100% accuracy.
 - **Worry Seed** *(Uncommon)* — Plants a seed of anxiety on the target, replacing its Ability with Insomnia and preventing sleep.
+

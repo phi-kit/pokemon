@@ -2,6 +2,10 @@
 
 ![Gardevoir](../../../Images/gen3/0282.jpg)
 
+## Description
+
+A tall, ethereal humanoid draped in a long, flowing white gown with a vivid green underside that trails to the floor. Smooth green hair curls around its pale face and crimson eyes, while a flat, angular red fin protrudes vertically from both its chest and upper back. Slender green arms with elongated fingers accentuate its regal, streamlined silhouette.
+
 Floating weightlessly as if untethered from gravity, Gardevoir peers ahead into fleeting glimpses of the future to shield those it loves from harm. When its trusted Trainer faces mortal danger, it unleashes its full psychic reserves to tear open a miniature black hole, sacrificing everything without hesitation. Community legend holds that its crystalline chest horn beats in sympathy with its partner's pulse, forging a bond deeper than spoken commands. Old Hoenn ballads warn villains never to corner a Trainer whose Gardevoir has gone eerily still.
 
 ## Family
@@ -50,3 +54,4 @@ Gardevoir has Synchronize (Uncommon), Trace (Uncommon), and Hidden Ability Telep
 - **Moonblast** *(Uncommon)* — Channels lunar power into a strong Fairy-type blast that carries a 30% chance to lower the target's Special Attack.
 - **Healing Wish** *(Rare)* — The user faints to completely restore the HP and cure any status condition of the next Pokémon switched in.
 - **Misty Terrain** *(Uncommon)* — Blankets the battlefield in protective mist for five turns, shielding grounded Pokémon from status conditions and halving Dragon-type damage.
+

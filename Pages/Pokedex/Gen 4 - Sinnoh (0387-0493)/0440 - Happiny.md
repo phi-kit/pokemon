@@ -2,6 +2,10 @@
 
 ![Happiny](../../../Images/gen4/0440.jpg)
 
+## Description
+
+Happiny is a small, chubby bipedal Pokémon with a smooth, oval pale-pink body, a darker pink diaper-like lower garment featuring a centered white pocket, and a single coiled ponytail of pink hair tied with a white band atop its head. Its cheerful face features tiny dark eyes, rosy cheeks, and a happy smile, while stubby pink arms clutch a smooth, white egg-shaped stone tucked snugly into its pouch. Tiny pink feet support its round, toddling frame.
+
 Treasuring round, smooth white stones above all else, Happiny tucks a polished pebble into its belly pouch to mimic the egg carried by Chansey. Though clumsy on stubby legs, it fiercely protects its prized stone and bursts into tears if its curled hair is tousled. Caretakers indulge its adorable imitation with hand-selected river rocks, passing down sweet folklore that a gifted pebble from Happiny guarantees lifelong health and gentle luck.
 
 ## Family
@@ -42,3 +46,4 @@ Happiny's standard Abilities are Natural Cure, an Uncommon trait that cures stat
 
 - **Copycat** *(Uncommon)* — Mimics and executes the very last move used by any Pokémon on the field.
 - **Sweet Kiss** *(Uncommon)* — Kisses the target with a sweet, angelic countenance that causes confusion.
+

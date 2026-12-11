@@ -2,6 +2,10 @@
 
 ![Gigalith](../../../Images/gen5/0526.jpg)
 
+## Description
+
+Gigalith is a massive, four-legged crystalline boulder Pokémon built from faceted dark-blue stone studded with huge, sharp crimson-orange crystal spires along its back, head, and knees. Four thick, pillar-like legs support its hulking angular torso, while small fierce red eyes peer from beneath a towering central crystal crest. Jagged stone ridges frame its blocky jaw and flanks.
+
 Gigalith absorbs sunlight through the jagged orange crystals protruding from its slate-dark hide, compressing the radiation inside its molten core until it can fire beams powerful enough to level a mountain. Because overcast skies leave its energy reserves depleted, excavation crews time deep-quarry blasts to bright midday clearings. Unovan miners tell stories that its radiant gems are crystallized fragments of fallen stars, and old folklore warns that a slumbering Gigalith silently records centuries of subterranean tremors within its crystalline lattice.
 
 ## Family
@@ -43,3 +47,4 @@ Gigalith gains the Rare standard ability Sand Stream, which automatically summon
 
 - **Solar Beam** *(Uncommon)* — Reflects Gigalith's Pokédex lore of compressing solar energy in its core to unleash a 120-power Grass-type beam.
 - **Body Press** *(Uncommon)* — Slams the target using Gigalith's massive 130 base Defense stat in place of its Attack stat to calculate Fighting-type damage.
+

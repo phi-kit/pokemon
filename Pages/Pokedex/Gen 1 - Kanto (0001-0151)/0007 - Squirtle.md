@@ -2,6 +2,10 @@
 
 ![Squirtle](../../../Images/gen1/0007.jpg)
 
+## Description
+
+Squirtle is a small, bipedal turtle-like creature with smooth sky-blue skin, large reddish-brown eyes, and a rounded, slightly hooked upper lip. Its torso is encased in a domed reddish-brown carapace with a thick white rim and a segmented pale yellow plastron across its belly. Four stubby limbs with three digits each support its compact frame, balanced by a thick, tightly curled blue tail resembling a cresting wave.
+
 When startled, Squirtle tucks its limbs inside its rounded shell, which hardens from soft, leathery plating at birth into resilient armor veined with hydrodynamic grooves that minimize water resistance. From safety, it blasts high-pressure jets of water from its mouth to knock berries from overhanging branches or deter larger river predators. Coastal legend celebrates stray gangs of mischievous Squirtle that adopt firefighters' shades and band together to douse brushfires along dry coastal cliffs before rangers even arrive.
 
 ## Family
@@ -43,3 +47,4 @@ Squirtle's standard Ability is Torrent, an Uncommon starter Ability that increas
 
 - **Skull Bash** *(Uncommon)* — Tucks in its head on the first turn to raise Defense by one stage, then rams the opponent on the second turn for 130 base power.
 - **Shell Smash** *(Rare)* — Breaks its own shell to lower Defense and Special Defense by one stage while sharply raising Attack, Special Attack, and Speed by two stages.
+

@@ -2,6 +2,10 @@
 
 ![Solgaleo](../../../Images/gen7/0791.jpg)
 
+## Description
+
+Solgaleo is a colossal, heavily muscled white lion Pokémon with a broad, radiant golden-and-white starburst mane framing a deep-blue, starry facial visor housing intense, glowing cyan eyes and a red forehead jewel. Sleek golden bands and jagged orange-gold stripes accent its powerful, armored-looking limbs, broad chest, and massive white paws with dark-blue claws. A long, slender white tail tipped with a sharp, dark-blue-and-gold blade completes its majestic feline silhouette.
+
 Hailed in ancient chronicles as the beast that devours the sun, Solgaleo radiates blinding solar brilliance from its stellar core and charges forth in a blazing Radiant Sun phase. Its third eye opens as it rips open Ultra Wormholes and strikes with meteoric Sunsteel Strike force. Alchemists and Poké-theorists alike trace its Psychic and Steel essence to the mythical lion of alchemy and the iron heart of dying stars, linking its roar to Alola's earliest sunrise hymns.
 
 ## Family
@@ -49,3 +53,4 @@ Solgaleo has the Unique Ability Full Metal Body, exclusive to itself. Full Metal
 
 - **Sunsteel Strike** *(Unique)* — Solgaleo's signature Steel-type physical attack that slams the target with the force of a meteor, completely ignoring the target's Ability.
 - **Morning Sun** *(Uncommon)* — A Normal-type recovery move that restores HP based on weather, healing two-thirds of max HP in harsh sunlight.
+

@@ -2,6 +2,10 @@
 
 ![Yanma](../../../Images/gen2/0193.jpg)
 
+## Description
+
+Yanma is a sleek, crimson-red dragonfly with a long, segmented abdomen banded in bright green and tipped with two forked tail spikes. Two pairs of large, translucent white-veined wings extend horizontally from its thorax, while six tiny black legs tuck beneath its belly. Oversized, bulging white-and-black compound eyes dominate its rounded green-and-red head.
+
 With massive compound eyes granting effortless 360-degree vision, Yanma can spot elusive prey and dart instantaneously in any direction without even turning its head. Its translucent wings beat so furiously they generate localized shockwaves strong enough to rattle shutters and shatter nearby glass windows. Glaziers in marshside towns joke that summer swarms keep their workshops busy, though farmers prize the swift dragonflies for curbing crop pests. Old marsh folklore claims a skilled Yanma can weave between falling raindrops and emerge completely dry.
 
 ## Family
@@ -46,3 +50,4 @@ Yanma boasts two premier Abilities: the Rare Ability Speed Boost, which automati
 
 - **Ancient Power** *(Uncommon)* — Strikes with prehistoric force and a 10% chance to boost all five stats, also enabling Yanma to evolve into Yanmega.
 - **Sonic Boom** *(Uncommon)* — Launches a destructive shockwave from its rapidly beating wings that always deals a fixed 20 HP of damage.
+

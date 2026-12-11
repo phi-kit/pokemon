@@ -2,6 +2,10 @@
 
 ![Maractus](../../../Images/gen5/0556.jpg)
 
+## Description
+
+Maractus is a slender, upright cactus Pokémon with a bright-green spiny body, yellow diamond patterns around its waist, and long, curving rabbit-ear-like paddles rising from its head. Vivid magenta flowers with yellow centers bloom at the tips of its head paddles and along its small, maraca-shaped arms. Bright yellow eyes and a cheerful, triangular mouth sit cleanly on its narrow green torso.
+
 Thriving in sun-scorched scrublands, Maractus shakes its twin ear-crests to rattle dried seeds inside its hollow frame like lively maracas, creating bright rhythms that startle away predatory birds. Once each year, vivid blossoms crown its spines with sweet nectar that draws desert pollinators from miles around. Old oasis folklore tells of Maractus circles swaying beneath desert starlight, their cheerful clatter guiding lost travelers toward hidden springs while disguising the prickle of their thorns.
 
 ## Family
@@ -44,3 +48,4 @@ Maractus features Water Absorb and Chlorophyll, plus the Rare Hidden Ability Sto
 - **Acupressure** *(Rare)* — Applies pressure to a point on the body to sharply raise one random stat of the user or an ally by two stages.
 - **Spiky Shield** *(Rare)* — Erects a prickly barrier that blocks attacks for the turn and deals one-eighth max HP damage to foes making contact.
 - **Cotton Guard** *(Rare)* — Surrounds Maractus with protective fluff to boost its Defense by three stages at once.
+

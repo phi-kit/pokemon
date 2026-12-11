@@ -2,6 +2,10 @@
 
 ![Crobat](../../../Images/gen2/0169.jpg)
 
+## Description
+
+Crobat is a sleek, deep-purple bat with a compact, oval torso and four sweeping wings—two large upper wings and two smaller lower wings—lined with teal inner membranes. Its wide, fierce face features glowing yellow eyes with red irises and a broad, toothed grimace. Short, pointed ears rise from the top of its head, completing its aerodynamic X-shaped silhouette.
+
 Emerging only when a Golbat shares profound trust with its trainer, Crobat transforms its hind legs into a second pair of wings, soaring silently through night skies at blistering speeds. By alternating which pair beats, it can glide for days without rest, though losing its hind feet leaves it awkward when trying to perch or walk on solid ground. Trainer lore cherishes Crobat as proof that even creatures feared in dark caves thrive through genuine affection. Mountain rangers track its faint ultrasonic clicks as a guardian presence.
 
 ## Family
@@ -45,3 +49,4 @@ Crobat has Inner Focus, preventing flinching and Intimidate drops. Its Uncommon 
 
 - **Cross Poison** *(Uncommon)* — Slashes the target with venomous blades in an X-pattern, featuring a heightened critical-hit ratio and a 10% poison chance.
 - **Brave Bird** *(Uncommon)* — Tucks in its four wings and dives at reckless speed for 120 base power Flying damage, inflicting one-third recoil.
+

@@ -2,6 +2,10 @@
 
 ![Cherrim](../../../Images/gen4/0421.jpg)
 
+## Description
+
+Cherrim is a petite, floral Pokémon that appears either cloaked in a dark-purple, closed-bud shell with two small pink feet peeking out, or fully bloomed with a bright pink five-petaled blossom framing its head and yellow-green leafy skirt. In its blossomed form, its cheerful yellow face features wide dark eyes, rosy cheeks, and tiny pink arms held beneath a golden stamen-like collar. Two small green leaves and a delicate stem crown its compact, buoyant silhouette.
+
 Under overcast skies, Cherrim stays hushed and immobile inside a drooping violet bud, enduring the gloom in quiet patience. The instant harsh sunlight breaks through the clouds, its petals snap open into a radiant, dancing blossom that floods meadows with sweet perfume. Botanists note its photosynthetic surge boosts allies nearby, turning a timid wallflower into a fierce solar herald. Woodland folklore likens Cherrim to an introverted poet who speaks in vivid color only when summer noon warms the earth.
 
 ## Family
@@ -48,3 +52,4 @@ Cherrim's sole Ability is Flower Gift, a Unique signature Ability that transform
 - **Petal Blizzard** *(Uncommon)* — Stirs up a violent 90-power physical Grass-type storm hitting all adjacent Pokémon, powered up by Flower Gift.
 - **Morning Sun** *(Rare)* — Recovers half of the user's max HP normally, or two-thirds in harsh sunlight when Cherrim is in Sunshine Form.
 - **Solar Blade** *(Rare)* — Gathers light on turn one and strikes for 125 physical Grass-type damage on turn two—or fires immediately in harsh sunlight.
+

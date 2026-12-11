@@ -2,6 +2,10 @@
 
 ![Scraggy](../../../Images/gen5/0559.jpg)
 
+## Description
+
+Scraggy is a small, bipedal lizard Pokémon with pale yellow skin, a red-crested head, and a loose, baggy fold of pale cream skin hanging around its waist like oversized trousers. Its oversized, round head features heavy-lidded eyes, a wide mouth, and a stubby red mohawk-like ridge. Short arms and a thick yellow tail balance its slouching, top-heavy stance.
+
 Always spoiling for a scrap, Scraggy headbutts anyone unfortunate enough to lock eyes with it, relying on a remarkably thick skull to absorb the rebound. Its baggy, rubbery hide is actually half-shed skin that it yanks up to its chin like protective armor whenever danger threatens. Back-alley trainers affectionately call it the street urchin of Unova, swapping stories of tiny brawlers hiking up their oversized pelts before challenging foes three times their height.
 
 ## Family
@@ -46,3 +50,4 @@ Scraggy features Shed Skin (a 30% chance each turn to cure status conditions) an
 
 - **High Jump Kick** *(Uncommon)* — A devastating 130-power Fighting-type knee strike that causes the user to crash for half its max HP if it misses.
 - **Head Smash** *(Rare)* — A reckless 150-power Rock-type headbutt that deals heavy recoil damage to the user.
+

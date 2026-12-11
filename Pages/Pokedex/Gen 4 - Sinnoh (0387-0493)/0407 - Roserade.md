@@ -2,6 +2,10 @@
 
 ![Roserade](../../../Images/gen4/0407.jpg)
 
+## Description
+
+Roserade is a slender, bipedal floral Pokémon with a bright green torso, a flowing dark-green leafy cape draped over its shoulders, and a crisp white rose-like crest crowning its head. A pale-green domino-like mask encircles its sharp crimson eyes above a small yellow collar with a red-and-blue accent. In place of hands, its arms end in large, lush rose bouquets—one vivid crimson on the right and one deep royal blue on the left.
+
 Gliding like a masked courtier, Roserade enchants targets with a hypnotic perfume before lashing out with hidden, razor-thorned vines. Its twin floral bouquets conceal distinct toxins: the right delivers swift paralysis while the left weaves a slow, lingering venom. Garden folklore romanticizes this Pokémon as a gallant phantom duelist who leaves a single crimson petal beside defeated foes. Botanists admire its asymmetrical chemistry, noting how each graceful spin balances deadly elegance with meticulous botanical defense.
 
 ## Family
@@ -45,3 +49,4 @@ Roserade has Natural Cure, an Uncommon Ability that cleanses status ailments on 
 - **Petal Dance** *(Uncommon)* — Attacks with a flurry of petals for 120 Grass-type power over two to three turns before confusing the user.
 - **Toxic Spikes** *(Uncommon)* — Scatters poison traps on the foe's side of the field that poison grounded switch-ins—or badly poison them with two layers.
 - **Aromatherapy** *(Rare)* — Releases a soothing scent that cures all status conditions across the user's entire party.
+

@@ -2,6 +2,10 @@
 
 ![Landorus](../../../Images/gen5/0645.jpg)
 
+## Description
+
+Landorus is a muscular, humanoid genie-like Pokémon with warm terracotta-orange skin, deep-pink spotted markings across its broad chest, and a billowing white cloud replacing its lower body. A wide, curling white mustache and a flat, pointed brown horn-crest frame its stern yellow eyes and sharp-eared head. A long, thick brown root-like tail studded with flat oval discs trails behind its hovering form.
+
 Blessed as the Guardian of the Fields, Landorus restores shattered topsoil whenever Tornadus and Thundurus clash in destructive fury. Energy drawn from wind and lightning pours from its tail, nourishing barren plains into abundant harvests overnight. Rural Unovan festivals celebrate its arrival with lanterns and grain offerings, honoring the serene arbiter that keeps weather spirits in check. Mythologists note how its tiger-like Therian stride anchors the sky duo back to the fertile earth.
 
 ## Family
@@ -50,3 +54,4 @@ Landorus Incarnate carries the Uncommon Sand Force and its elite Uncommon Hidden
 - **Sandsear Storm** *(Unique)* — Landorus's signature 100-power Ground-type spread storm that strikes all foes with a 20% chance to inflict a burn and never misses in rain.
 - **Earth Power** *(Uncommon)* — A 90-power special Ground-type eruption that becomes a devastating, recoil-free nuke under Sheer Force and Life Orb.
 - **Earthquake** *(Uncommon)* — A 100-power physical Ground-type tremor unleashed off Landorus Therian's massive 145 base Attack.
+

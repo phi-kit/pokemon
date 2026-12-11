@@ -2,6 +2,10 @@
 
 ![Brute Bonnet](../../../Images/gen9/0986.jpg)
 
+## Description
+
+Brute Bonnet is a bulky, quadrupedal mushroom Pokémon with a broad, dome-shaped red-and-white Poké Ball-patterned cap resting heavily over its hunched shoulders. Beneath the cap, a dark gray-green, mossy body sports thick, leafy petal-like frills around its neck and waist, along with four sturdy, clawed legs. Fierce, glowing yellow eyes peer out from a shadowed face beneath its oversized mushroom brim.
+
 Clad in shaggy moss and heavy, spiky mushroom caps, Brute Bonnet blends Amoonguss's deceptive silhouette with the savage fury of a prehistoric dinosaur. It lurks deep within Area Zero, showering trespassers in paralyzing spores before smashing them with its massive fungal shields. Yet occult researchers point to a chilling paradox: its cap already bears the exact crimson-and-white pattern of a modern Poké Ball. Could this beast truly hail from an ancient past, or did Area Zero's crystals weave it from an explorer's own memories?
 
 ## Family
@@ -46,3 +50,4 @@ Brute Bonnet has only one Ability, Protosynthesis (Rare, shared among Ancient Pa
 - **Spore** *(Rare)* — Scatters sleep-inducing spores with 100% accuracy, neutralizing opposing threats with reliable sleep.
 - **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority Dark-type STAB damage if the target is preparing an offensive move.
 - **Clear Smog** *(Uncommon)* — Hurls special mud that never misses and resets all of the target's stat stage changes.
+

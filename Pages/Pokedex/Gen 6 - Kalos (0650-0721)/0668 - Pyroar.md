@@ -2,6 +2,10 @@
 
 ![Pyroar](../../../Images/gen6/0668.jpg)
 
+## Description
+
+Pyroar is a large, regal quadrupedal lion Pokémon with a sleek dark-brown body, tan lower legs, and a long tail ending in a jagged tuft. Its head is framed by a dramatic, fiery mane of crimson and golden-yellow fur—forming a wide, radiating sunburst crest on males or a long, sweeping ponytail plume on females. Piercing blue eyes, a broad tan snout, and sharp black claws accentuate its powerful feline frame.
+
 Crowned with a blazing mane that burns like a royal emblem, male Pyroar stand guard over cubs while the pride's agile females hunt in coordinated packs. Together, they unleash fiery breath scorching past ten thousand degrees when defending sunlit crags. Echoing ancient Kalosian heraldry, old tapestries depict Pyroar flanking sovereign banners as guardians of noble bloodlines. Shepherd lore warns that a distant, crackling roar from the ridges signals the pride claiming twilight.
 
 ## Family
@@ -49,3 +53,4 @@ Pyroar features Rivalry and Unnerve as standard abilities, stopping foes from co
 - **Noble Roar** *(Rare)* — Lets out a commanding, sound-based roar that bypasses Substitutes to lower the target's Attack and Special Attack by one stage each.
 - **Hyper Voice** *(Uncommon)* — Emits a horribly echoing Normal-type sound wave that strikes all adjacent foes and pierces through Substitutes.
 - **Overheat** *(Uncommon)* — Fires an intense 130-base-power Fire-type eruption at the cost of sharply reducing Pyroar's Special Attack by two stages.
+

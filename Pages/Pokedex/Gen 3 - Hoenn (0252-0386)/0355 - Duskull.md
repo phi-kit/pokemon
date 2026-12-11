@@ -2,6 +2,10 @@
 
 ![Duskull](../../../Images/gen3/0355.jpg)
 
+## Description
+
+A small, floating black specter draped in a ragged, hooded cloak that tapers into wispy tatters below. A stark white skull-like mask with hollow eye sockets and a vertical bone ridge covers its face, revealing a single glowing crimson orb drifting between the sockets. Two pale bone-like markings cross the back of its shadowy shroud.
+
 Wreathed in tattered shadow, Duskull glides effortlessly through stone walls while its single crimson eye drifts lazily between hollow sockets behind a bone-white mask. It tracks chosen targets with chilling patience until sunrise forces it back into gloom, preferring the tearful cries of frightened prey. Across Hoenn, anxious parents still invoke Duskull as a nocturnal bogeyman to keep unruly children indoors after dark, though occultists speculate the hollow mask merely shields onlookers from a miniature void beneath.
 
 ## Family
@@ -44,3 +48,4 @@ Duskull's standard Ability is Levitate (Uncommon), granting Ground immunity. Its
 
 - **Destiny Bond** *(Rare)* — Links its fate to the attacker so that if Duskull is knocked out that turn, the foe faints too.
 - **Night Shade** *(Uncommon)* — Inflicts fixed Ghost-type damage equal to the user's level, bypassing Defense stats.
+

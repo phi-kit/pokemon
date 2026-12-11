@@ -2,6 +2,10 @@
 
 ![Oddish](../../../Images/gen1/0043.jpg)
 
+## Description
+
+Oddish is a tiny, spherical indigo-blue bulb creature with two small, flat oval feet and no arms. Its smooth, round body features a simple face with small, bright red beady eyes and a tiny mouth. Sprouting directly from the crown of its head is a lush cluster of five tall, blade-like emerald-green leaves that fan outward.
+
 By day, Oddish buries its round indigo body up to its sprouting leaves to disguise itself as an ordinary weed while drinking soil nutrients. Once moonlight bathes the meadow, it uproots itself on stubby feet and wanders up to a thousand feet to scatter fresh seeds. Herbalists traditionally knew it as Wandering Weed, and villagers whisper that pulling one carelessly at midnight fills the woods with shrill, echoing cries.
 
 ## Family
@@ -44,3 +48,4 @@ Oddish's standard Ability is Chlorophyll, an Uncommon weather trait that doubles
 
 - **Moonblast** *(Uncommon)* — Draws upon lunar energy for 95 base Fairy damage with a 30% chance to drop Special Attack.
 - **Strength Sap** *(Rare)* — Lowers the target's Attack by one stage and heals the user by an amount equal to the target's Attack stat.
+

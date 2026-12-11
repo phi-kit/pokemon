@@ -2,6 +2,10 @@
 
 ![Aggron](../../../Images/gen3/0306.jpg)
 
+## Description
+
+A towering, bipedal colossus armored in thick, riveted steel plates over a charcoal-gray underbody, with broad shoulder pauldrons and heavy metallic gauntlets. Twin swept-back silver horns jut from its helmeted head above fierce blue eyes and a jagged, bolted lower jaw. A thick, plated tail and massive spiked knees complete its fortress-like silhouette.
+
 Claiming an entire mountain as its sovereign territory, Aggron patrols craggy ridges and wears every dent upon its iron carapace like a hard-won medal. Beyond driving off trespassers with horns that can punch through armored plate, it diligently hauls fertile soil and replants saplings after landslides or wildfires scar its peaks. Mountain villagers revere it as the Iron Warden, telling tales of lost mountaineers gently nudged back toward safe trails by a towering guardian that knows every stone and cedar on its slope.
 
 ## Family
@@ -51,3 +55,4 @@ Aggron uses Sturdy, Rock Head (Uncommon)—enabling recoil-free Head Smash—and
 - **Head Smash** *(Rare)* — A cataclysmic 150-power Rock-type collision that normally inflicts massive 50% recoil, completely negated by Rock Head.
 - **Metal Burst** *(Rare)* — Strikes back for 1.5 times the damage received from the last opposing attack that turn.
 - **Heavy Slam** *(Uncommon)* — Uses Aggron's colossal metallic weight to deal devastating Steel-type physical damage.
+

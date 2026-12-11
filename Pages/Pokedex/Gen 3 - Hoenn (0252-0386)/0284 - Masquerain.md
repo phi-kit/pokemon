@@ -2,6 +2,10 @@
 
 ![Masquerain](../../../Images/gen3/0284.jpg)
 
+## Description
+
+A slender, pale-blue insect with four massive, diamond-shaped wings that resemble glaring eyespots ringed in dark charcoal, salmon-orange, and bright yellow. Two long, curling blue antennae sweep downward from its small head, while tiny pink cheeks accent its round dark eyes. Four short, delicate legs hang beneath its narrow abdomen.
+
 Hovering with four nimble wings, Masquerain darts forward, sideways, and backward in midair while displaying menacing, eye-patterned antennae to startle curious predators. Despite its eerie silhouette, a single downpour grounds it completely, forcing it to shelter beneath broad leaves until its soaked antennae dry. Forest wanderers often tell campfire tales of giant, unblinking eyes watching from dusk canopies, only to laugh when a harmless moth flutters away. Dawn photographers prize the rare sight of a flock fanning mist off its wings.
 
 ## Family
@@ -47,3 +51,4 @@ Masquerain possesses Intimidate as its standard Ability, lowering opposing Poké
 - **Quiver Dance** *(Rare)* — Boosts Special Attack, Special Defense, and Speed by one stage each in a single turn.
 - **Sticky Web** *(Rare)* — Inherited from Surskit, this entry hazard slows down grounded opposing Pokémon as they enter battle.
 - **Ominous Wind** *(Uncommon)* — Sends a repulsive gust of Ghost-type wind at the foe with a 10% chance to raise all five of the user's stats.
+

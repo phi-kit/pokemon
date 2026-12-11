@@ -2,6 +2,10 @@
 
 ![Zebstrika](../../../Images/gen5/0523.jpg)
 
+## Description
+
+Zebstrika is a tall, muscular zebra-like Pokémon with a glossy black coat etched with sharp, jagged white stripes and white-rimmed blue eyes. A towering, forked white mane erupts from its crown and neck in lightning-shaped spikes, accented by bright blue interiors inside its pointed ears. Long, powerful legs ending in dark hooves and a short, jaggedly tufted tail emphasize its lean, sprinter build.
+
 Ill-tempered and blindingly fast, Zebstrika charges at thunderbolt speed, triggering ear-splitting thunderclaps every time its hooves strike bare stone. When provoked, electric discharges erupt violently from its jagged mane in all directions, warning plains predators to stay miles clear. Nomad folklore warns never to outrun a storm front stampeded by Zebstrika, believing their galloping herd pulls lightning down from heaven. Beneath its volatile fury, however, an unbreakable bond turns that speed into fierce devotion.
 
 ## Family
@@ -43,3 +47,4 @@ Zebstrika retains Lightning Rod, the Rare Motor Drive, and the Uncommon Hidden A
 
 - **Ion Deluge** *(Rare)* — Electrifies the battlefield for the turn, converting Normal-type moves into Electric-type moves to trigger Motor Drive or Lightning Rod.
 - **Wild Charge** *(Uncommon)* — Shrouds Zebstrika in electricity for a high-speed 90-power physical charge that deals recoil damage.
+

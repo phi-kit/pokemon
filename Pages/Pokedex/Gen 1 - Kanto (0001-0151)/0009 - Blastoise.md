@@ -2,6 +2,10 @@
 
 ![Blastoise](../../../Images/gen1/0009.jpg)
 
+## Description
+
+Blastoise is a bulky, heavily armored bipedal tortoise with deep blue skin, a stout jaw, narrow dark-red eyes, and triangular ears set back on its head. Its massive, thick brown shell features a heavy white lip and a cream-colored segmented belly plate, with two retractable metallic gray water cannons protruding from openings at its upper shoulders. Thick, muscular limbs with three sturdy white claws and a short stubby tail complete its imposing frame.
+
 Twin pressurized cannons emerge from Blastoise's heavy carapace, firing water jets powerful enough to punch cleanly through thick steel plating from over one hundred sixty feet away. To absorb the bone-rattling recoil of its hydro barrages, this aquatic powerhouse deliberately packs on immense weight and anchors its clawed feet deep into shoreline bedrock. Naval folklore tells of lone Blastoise guarding fog-shrouded lighthouses against raging typhoons, using their cannons as storm-breakers while guiding lost wooden vessels safely back toward harbor lights.
 
 ## Family
@@ -48,3 +52,4 @@ Blastoise possesses Torrent (Uncommon) for low-HP Water boosts and Rain Dish (Un
 - **Hydro Cannon** *(Rare)* — An ultimate Water-type starter move that fires a pressurized torrent of 150 base power, requiring a turn to recharge afterward.
 - **Shell Smash** *(Rare)* — Sheds defensive protection to lower both defenses by one stage in exchange for doubling Attack, Special Attack, and Speed.
 - **Skull Bash** *(Uncommon)* — Fortifies Defense on the charging turn before slamming the target with a 130-power physical blow.
+

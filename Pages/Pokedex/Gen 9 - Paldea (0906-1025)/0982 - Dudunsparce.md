@@ -2,6 +2,10 @@
 
 ![Dudunsparce](../../../Images/gen9/0982.jpg)
 
+## Description
+
+Dudunsparce is a long, plump, serpentine Pokémon with a pale yellow, multi-segmented body banded in bright sky-blue stripes along its back and cream-white scales underneath. Depending on its individual build, its torso stretches across either two or three rounded, bulbous segments accented by tiny white angel-like wings on its flanks. Its heavy head features sleepy, striped eyes, a large cream-colored chin spike, and a ringed, drill-shaped tail tip.
+
 Generations of trainers speculated that Dunsparce would someday metamorphose into a towering sky-serpent, only to discover Dudunsparce—a hilariously literal extension of its burrowing ancestor. Boring labyrinthine tunnels through bedrock with its hardened tail drill, it inhales deeply to blast trespassers from its caverns with gale-force breaths. Underground folklore still reveres the rare Three-Segment form as a benevolent earth spirit, said to carry lost cave-dwellers safely back to daylight on its broad back. Its tiny wings remain useless for flight, yet its subterranean majesty is undeniable.
 
 ## Family
@@ -47,3 +51,4 @@ Dudunsparce retains Serene Grace (Rare), doubling the chance of secondary move e
 - **Hyper Drill** *(Unique)* — Dudunsparce's signature 100-power Normal-type attack spins its tail drill to pierce directly through Protect, Detect, and other protective barriers.
 - **Boomburst** *(Rare)* — Unleashes an explosive 140-power Normal-type sound wave that strikes all adjacent Pokémon without drawbacks.
 - **Glare** *(Rare)* — Intimidates the target with its belly pattern to inflict 100%-accurate paralysis, even on Ground-types.
+

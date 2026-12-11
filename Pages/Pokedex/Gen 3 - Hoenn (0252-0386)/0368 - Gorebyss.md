@@ -2,6 +2,10 @@
 
 ![Gorebyss](../../../Images/gen3/0368.jpg)
 
+## Description
+
+A slender, graceful pink sea serpent with a smooth, ribbon-like body tapering into a delicate, curling tail fin. Twin purple seashell-like plates adorn its chest, while a matching purple crest sweeps back from its elongated, narrow-snouted head. Large, expressive blue eyes with delicate lashes accentuate its elegant underwater silhouette.
+
 Gliding through southern sea currents with the poise of a silk ribbon, Gorebyss mesmerizes onlookers with pearl-trimmed scales and a delicate rose hue that deepens at feeding time. Yet beneath its ethereal grace lies an ambush predator that spears startled prey with a needle-thin snout to siphon their vital fluids clean. Mariners affectionately yet warily dub it the Coral Siren, warning admirers that the sea's most enchanting swimmer hides a chillingly clinical appetite.
 
 ## Family
@@ -44,3 +48,4 @@ Gorebyss has Swift Swim (Uncommon) for doubled Speed in rain and Hidden Ability 
 - **Shell Smash** *(Rare)* — Raises Attack, Special Attack, and Speed by two stages each while lowering defenses by one.
 - **Baton Pass** *(Rare)* — Passes Shell Smash or Amnesia boosts to an incoming ally.
 - **Draining Kiss** *(Uncommon)* — Deals Fairy-type damage while recovering 75% of the damage inflicted as HP.
+

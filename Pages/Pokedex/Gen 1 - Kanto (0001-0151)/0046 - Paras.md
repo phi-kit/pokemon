@@ -2,6 +2,10 @@
 
 ![Paras](../../../Images/gen1/0046.jpg)
 
+## Description
+
+Paras is a small, low-slung orange-red insectoid crab with a segmented body, six spindly legs, and two larger curved pincer-like forelegs. Its rounded head features large, staring white eyes with tiny black pupils and a row of small pale teeth along its lower jaw. Two bright orange-and-yellow spotted mushrooms sprout directly from its back.
+
 Across damp forest floors, Paras burrows beneath mossy tree roots to sip nourishing sap while two orange mushrooms ride atop its shell. Those parasitic tochukaso fungi siphon nearly every nutrient the insect gathers, directing its movements and swelling relentlessly as it grows. Apothecary elders in Johto revere the dried caps as longevity tonics, even as scholars shudder at a creature whose true host is already losing control.
 
 ## Family
@@ -45,3 +49,4 @@ Paras has Effect Spore (Rare, 30% chance to poison, paralyze, or sleep contact a
 
 - **Spore** *(Rare)* — The Paras line's original signature move, scattering fungal spores that put non-Grass targets to sleep with 100% accuracy.
 - **Rage Powder** *(Rare)* — Releases irritating powder with +2 priority that forces all opposing single-target moves to redirect to the user.
+

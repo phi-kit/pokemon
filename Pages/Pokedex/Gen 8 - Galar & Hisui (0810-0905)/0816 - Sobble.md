@@ -2,6 +2,10 @@
 
 ![Sobble](../../../Images/gen8/0816.jpg)
 
+## Description
+
+Sobble is a tiny, delicate light-blue chameleon-like Pokémon with a disproportionately large, rounded head and huge, glossy dark-blue eyes. A bright yellow, sail-like fin arches cleanly along the top of its crown, and pale blue circular patches dot its cheeks and slender torso. Its thin limbs end in small, two-toed hands and feet, while its long blue tail curls tightly into a neat spiral.
+
 Timid by nature, this watery lizard vanishes from sight the instant moisture coats its skin, slipping away like ripples in a pond. When cornered, it bursts into tears whose chemical compounds pack the potency of a hundred sliced onions, reducing predators to helpless weeping. Pondside grandmothers tease crying children that a hidden Sobble is nearby, sharing its gloom until someone offers a gentle pat and dry berries.
 
 ## Family
@@ -43,3 +47,4 @@ Sobble has Torrent as its standard Ability, raising Water-type move power by 50%
 
 - **Tearful Look** *(Rare)* — A Normal-type status move in which Sobble wells up with tears, lowering both the target's Attack and Special Attack by one stage.
 - **Water Pulse** *(Uncommon)* — Fires a pulsing ring of water that deals special damage with a 20% chance to confuse the target.
+

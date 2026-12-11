@@ -2,6 +2,10 @@
 
 ![Espathra](../../../Images/gen9/0956.jpg)
 
+## Description
+
+Espathra is a tall, slender, bipedal ostrich Pokémon with glossy bright-yellow plumage, long spindly dark-gray legs, and a sleek, curved neck. Its head is framed by a heavy, bob-shaped crest of dark purple feathers accented with glowing pink and cyan rings, shading its sharp magenta eyes and pointed pink beak. Layered, ruffled plumes of purple, pink, and yellow flare around its hips like an ornate, tiered skirt.
+
 Beneath its ostentatious, feathered silhouette, Espathra is a ruthless desert sprinter capable of crossing rocky plateaus at 120 miles per hour. The shimmering organs hidden beneath its layered frills radiate overwhelming psychic waves that leave larger predators frozen in place before they even notice the ambush. Fashion houses in Levincia once modeled runway silhouettes after its regal crest, while trainers wryly call its piercing gaze the judgment of an ancient desert empress.
 
 ## Family
@@ -43,3 +47,4 @@ Espathra introduces the signature Ability Opportunist (Unique), which automatica
 
 - **Lumina Crash** *(Unique)* — Espathra's signature Psychic-type special attack strikes with mind-affecting light and guarantees a harsh two-stage drop to the target's Special Defense.
 - **Stored Power** *(Uncommon)* — A Psychic-type move whose base power grows by 20 for every positive stat stage Espathra has accumulated from Speed Boost and Calm Mind.
+

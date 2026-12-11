@@ -2,6 +2,10 @@
 
 ![Arboliva](../../../Images/gen9/0930.jpg)
 
+## Description
+
+Arboliva is a tall, graceful, humanoid plant Pokémon draped in flowing, multi-layered olive-green and cream-white foliage resembling a long gown. Its broad, curved leafy arms form a circular wreath-like frame studded with glossy, dark-green and amber olives around its slender white torso. A serene white face with closed, dark-lashed eyes peeks out from beneath a sweeping, symmetrical crown of olive leaves.
+
 Towering like an ancient orchard matriarch, this compassionate Grass-type spreads grassy terrain through its Seed Sower ability while freely offering nutrient-packed oil to weakened creatures. Normally serene and maternal, Arboliva turns ferocious if its grove is threatened, blasting pressurized streams of olive oil hard enough to shatter boulders. Veteran Pokémon researchers theorize that its gnarled branches remember centuries of seasonal rainfall like living rings of history. In rural Paldea, elders still leave small bowls of spring water beneath Arboliva's canopy as a mark of respect.
 
 ## Family
@@ -45,3 +49,4 @@ Arboliva features the signature Ability Seed Sower (Unique), which automatically
 - **Terrain Pulse** *(Rare)* — Turns into a doubled-power Grass-type special attack once Seed Sower activates Grassy Terrain.
 - **Strength Sap** *(Rare)* — Restores Arboliva's HP by an amount equal to the target's Attack stat while lowering that Attack by one stage.
 - **Petal Blizzard** *(Uncommon)* — Stirs up a violent storm of petals that damages every adjacent Pokémon on the field.
+

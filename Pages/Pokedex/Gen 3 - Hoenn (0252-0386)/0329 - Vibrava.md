@@ -2,6 +2,10 @@
 
 ![Vibrava](../../../Images/gen3/0329.jpg)
 
+## Description
+
+A slender, dragonfly-like insect with a pale yellow-green segmented body, a thin neck, and a narrow head topped by two short antennae. Four large, diamond-shaped emerald wings edged in darker green angle sharply from its back, mirrored by a twin-bladed green tail tip. Four tiny legs tuck beneath its elongated thorax.
+
 Still lacking wings strong enough for true long-distance flight, Vibrava beats its emerald membranes at ferocious speeds to emit ultrasonic waves that inflict splitting headaches. Once prey collapses, it regurgitates potent digestive acid to liquefy its meal before feeding, drifting effortlessly over dunes via Levitate. Desert folklore claims the eerie, glass-rattling hum heard across canyons at dusk is never the wind, but hidden swarms of Vibrava conditioning their wings for dragon-like metamorphosis.
 
 ## Family
@@ -45,3 +49,4 @@ Vibrava's sole Ability is Levitate (Uncommon), granting complete immunity to Gro
 
 - **Bug Buzz** *(Uncommon)* — Vibrates its wings to emit a damaging sound wave that bypasses Substitutes and may lower Special Defense.
 - **Boomburst** *(Rare)* — Unleashes an ear-shattering 140-power Normal-type sonic wave hitting all adjacent Pokémon.
+

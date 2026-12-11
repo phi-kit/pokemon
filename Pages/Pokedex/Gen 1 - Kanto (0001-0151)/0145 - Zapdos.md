@@ -2,6 +2,10 @@
 
 ![Zapdos](../../../Images/gen1/0145.jpg)
 
+## Description
+
+Zapdos is a large, striking, fiercely angular yellow bird whose entire plumage—from its spiked head crest to its razor-edged wings and tail—is composed of sharp, jagged lightning-bolt-shaped feathers. Crisp black feathers layer directly beneath its golden wings and tail, contrasting dramatically with its long, needle-sharp pale beak and intense black-rimmed eyes. Slender, pale-orange legs ending in sharp talons give it a stark, electric silhouette.
+
 Dwelling inside towering thunderheads, Zapdos charges its jagged golden plumage through friction against storm clouds, unleashing deafening lightning bolts whenever it flaps its wings. Each violent beat scatters sparks across the sky, drawing summer squalls toward high-altitude plateaus and abandoned industrial grids. Power-grid workers near Kanto's old Power Plant whisper that Zapdos nests among humming turbines, and trainers who spot crackling golden feathers floating downwind know a fierce storm is imminent.
 
 ## Family
@@ -49,3 +53,4 @@ Zapdos has Pressure (Rare, draining enemy PP twice as fast) and the Hidden Abili
 - **Thunderous Kick** *(Unique)* — Galarian Zapdos's signature 90-power physical Fighting kick that always lowers the target's Defense by one stage.
 - **Discharge** *(Uncommon)* — Fires an 80-power Electric flare hitting all adjacent Pokémon with a high 30% paralysis chance.
 - **Hurricane** *(Uncommon)* — Unleashes a 110-power Flying windstorm with 30% confusion chance and 100% accuracy in rain.
+

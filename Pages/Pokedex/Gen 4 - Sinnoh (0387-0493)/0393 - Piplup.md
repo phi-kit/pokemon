@@ -2,6 +2,10 @@
 
 ![Piplup](../../../Images/gen4/0393.jpg)
 
+## Description
+
+Piplup is a small, plump penguin-like Pokémon with a rounded light-blue body, a darker navy-blue head and cape-like back, and a white facial mask encircling its large dark eyes. A bright yellow beak projects from the center of its face, flanked by a light-blue ridge running down the forehead, while two white button-like spots adorn its chest. Short flipper-like wings and stubby yellow webbed feet complete its compact, upright silhouette.
+
 Cloaked in dense, insulating down that shields it against icy northern seas, Piplup dives effortlessly after aquatic prey before waddling ashore with comical clumsiness. Though it frequently trips over its own webbed feet, its fierce pride compels it to puff out its chest and reject handouts from strangers. Coastal villagers fondly compare stubborn hatchlings to miniature aristocrats, joking that earning a Piplup's trust requires bowing to its dignity long before offering a single fish.
 
 ## Family
@@ -43,3 +47,4 @@ Piplup's standard Ability is Torrent, an Uncommon Water-starter Ability that str
 
 - **Bubble Beam** *(Uncommon)* — Sprays a pressurized stream of bubbles at the target with a 10% chance of lowering its Speed by one stage.
 - **Whirlpool** *(Uncommon)* — Traps the opponent inside a violent vortex of water for four to five turns, dealing residual damage each turn.
+

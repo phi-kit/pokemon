@@ -2,6 +2,10 @@
 
 ![Eevee](../../../Images/gen1/0133.jpg)
 
+## Description
+
+Eevee is a small, dainty quadrupedal fox-like mammal with warm brown fur, a thick fluffy cream-colored ruff encircling its neck, and a bushy brown tail tipped in soft cream. Its oversized, pointed ears have dark brown interiors, framing large expressive brown eyes, a tiny black button nose, and slender legs ending in three-toed paws with pink pads.
+
 Because its genetic code is remarkably unstable, Eevee responds rapidly to environmental pressures, elemental stones, and even the emotional bond it shares with a dedicated Trainer. Its fluffy collar traps warm air while keen ears twitch at faint vibrations across meadows and urban alleys alike. Community researchers marvel at how Eevee embodies pure evolutionary potential, and folklore holds that an Eevee raised under shifting stars may one day unlock forms yet unseen by science.
 
 ## Family
@@ -47,3 +51,4 @@ Eevee has Run Away and Adaptability (Rare, raising Same-Type Attack Bonus from 1
 - **Extreme Evoboost** *(Unique)* — Eevee's exclusive Z-Move that channels the power of all eight Eeveelutions to raise Attack, Defense, Special Attack, Special Defense, and Speed by two stages each.
 - **Last Resort** *(Rare)* — A massive 140-power Normal attack (doubled by Adaptability STAB) usable only after every other known move has been used.
 - **Baton Pass** *(Rare)* — Switches out while transferring all accumulated stat boosts to the incoming teammate.
+

@@ -2,6 +2,10 @@
 
 ![Charcadet](../../../Images/gen9/0935.jpg)
 
+## Description
+
+Charcadet is a small, humanoid fire Pokémon with a slender black body encased in bright crimson-red chest armor and blocky red shoulder pauldrons. Its charcoal-black head burns with a vibrant red-and-yellow flame plume rising from the crown, framing large, glowing blue eyes with fiery irises. Slender arms and legs end in simple, rounded crimson greaves and dark-tipped hands.
+
 Brought to fiery life when a lump of smoldering charcoal ignites within its small frame, Charcadet burns above a thousand degrees Celsius whenever its fighting spirit flares. Despite its fierce heat and Flash Fire resilience, it has an endearing weakness for sweet berries, eagerly cooling its visor beside campfires to beg for treats. Trainers view this Fire Child Pokémon as a blank slate of chivalry, waiting for either noble honor or bitter vengeance to shape its destiny. Old knightly tales claim its ember-lit eyes never forget a worthy rival.
 
 ## Family
@@ -43,3 +47,4 @@ Charcadet has Flash Fire (Uncommon), granting immunity to Fire-type attacks whil
 
 - **Clear Smog** *(Uncommon)* — Hurls a clump of special mud that never misses and resets all of the target's stat changes back to zero.
 - **Lava Plume** *(Uncommon)* — Unleashes an inferno of scarlet flames against all adjacent Pokémon with a 30% chance to inflict a burn.
+

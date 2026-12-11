@@ -2,6 +2,10 @@
 
 ![Gimmighoul](../../../Images/gen9/0999.jpg)
 
+## Description
+
+Gimmighoul is a tiny, slender, pale-gray ghostly Pokémon with a smooth, humanoid silhouette, small dark-ringed eyes, and two long, curling golden coin-like antennae sweeping from its forehead. In its Chest Form, it sits tucked inside a bulky, dark-brown wooden treasure chest reinforced with brass bands and overflowing with gleaming gold coins. In its Roaming Form, it stands freely on tiny legs, carrying a single large golden coin strapped to its back.
+
 Born from centuries of human greed clinging to ancient Paldean treasure, Gimmighoul exists in two starkly different forms. Its tiny Roaming Form darts out of sight clutching a single coin, while its heavy Chest Form ambushes greedy travelers, hypnotizing them to pile 999 gold pieces into its coffer. Merchant guilds warn apprentices never to pocket stray coins found beside ruined watchtowers, lest they become tireless servants of a haunted vault. Only when the final coin clicks into place does this spectral hoarder reveal its gilded true destiny.
 
 ## Family
@@ -48,3 +52,4 @@ Gimmighoul's Ability depends on its form: Chest Form has Rattled, raising Speed 
 
 - **Shadow Ball** *(Uncommon)* — Hurls a shadowy blob for 80-power special Ghost-type STAB damage with a 20% chance to lower Special Defense.
 - **Nasty Plot** *(Uncommon)* — Schemes dark thoughts to sharply raise its Special Attack by two stages.
+

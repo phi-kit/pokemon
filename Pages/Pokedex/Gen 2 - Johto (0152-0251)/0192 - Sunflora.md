@@ -2,6 +2,10 @@
 
 ![Sunflora](../../../Images/gen2/0192.jpg)
 
+## Description
+
+Sunflora is a bright, upright yellow-and-green sunflower creature with a round yellow face framed by a wide, radiant collar of pointed golden petals. Its slender, leafy green body tapers into a short waist with two broad green leaves serving as arms and two small leaf-like feet below. Cheerful black eyes and a wide smile sit centered in its floral face.
+
 Fueled entirely by solar radiance, Sunflora bursts into vibrant motion at sunrise, pivoting its wide golden petals to track the sun’s arc across the sky. The moment dusk settles over the horizon, however, its energetic bustle vanishes, leaving it rooted and motionless with closed petals until dawn returns. Country towns often line pathways with drowsing Sunflora that serve as living sundials, bowing in unison as twilight approaches. Folk tales say a sunny pasture full of their smiling faces can chase away even the bleakest storm.
 
 ## Family
@@ -43,3 +47,4 @@ Sunflora carries Chlorophyll and the Uncommon Ability Solar Power, transforming 
 
 - **Leaf Storm** *(Uncommon)* — Whips up a fierce 130-power storm of leaves that sharply lowers the user's Special Attack afterward.
 - **Petal Blizzard** *(Uncommon)* — Unleashes a swirling tempest of petals that damages every adjacent Pokémon on the field.
+

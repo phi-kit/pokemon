@@ -2,6 +2,10 @@
 
 ![Rampardos](../../../Images/gen4/0409.jpg)
 
+## Description
+
+Rampardos is a tall, heavily muscled bipedal dinosaur Pokémon with a dark charcoal-gray body, cobalt-blue striped accents along its chest, knees, and tail, and a massive domed cobalt-blue skull. Thick, jagged white horns protrude from the sides of its head and jut like spikes along its forearms, knees, and brow, framing its piercing red eyes. Powerful hind legs with large white claws and a heavy counterbalancing tail support its forward-leaning posture.
+
 Built like a living siege engine, Rampardos wields a reinforced, pearl-white skull capable of shattering skyscrapers with a single blistering charge. Because its brain stayed stubbornly small while its bone armor ballooned, scholars theorize reckless stampedes—and the collapse of forests it bulldozed—helped drive the species into ancient extinction. Battle lore celebrates it as an unbridled glass cannon that answers every problem with sheer forward momentum. Few sights rival a charging Rampardos, a Cretaceous comet that never learned the meaning of retreat.
 
 ## Family
@@ -43,3 +47,4 @@ Rampardos wields Mold Breaker, an Uncommon Ability that pierces through opposing
 
 - **Head Smash** *(Rare)* — Rampardos's signature-style 150-power Rock-type crash that obliterates targets while dealing half the damage dealt back as recoil.
 - **Zen Headbutt** *(Uncommon)* — A focused 80-power Psychic-type headbutt with a 20% flinch chance that receives a full boost from Sheer Force.
+

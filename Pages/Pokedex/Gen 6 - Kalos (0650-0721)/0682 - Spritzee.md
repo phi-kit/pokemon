@@ -2,6 +2,10 @@
 
 ![Spritzee](../../../Images/gen6/0682.jpg)
 
+## Description
+
+Spritzee is a tiny, round-bodied avian fairy Pokémon covered in fluffy pink plumage with a darker magenta lower torso and two small, scalloped wings. Its face resembles a curved white masquerade beak mask, accented by large, sleepy crimson eyes framed by long eyelashes and tiny pointed tufts above its head. Two petite pink webbed feet dangle beneath its buoyant, cloud-like body.
+
 Spritzee emits a sweet, intoxicating fragrance from specialized organs within its fluffy pink plumage, enchanting anyone who catches its scent. Because its aroma shifts dramatically depending on what berries and blossoms it eats, noblewomen of old Kalos kept Spritzee beside their vanity mirrors in place of bottled perfume. Apothecary guilds still debate whether wild Spritzee's plague-doctor-like beak once filtered miasma in crowded medieval streets, purifying foul air wherever flocks roosted at dusk.
 
 ## Family
@@ -45,3 +49,4 @@ Spritzee has Healer as its standard ability, offering a 30% chance each turn to 
 - **Aromatic Mist** *(Rare)* — Originally exclusive to the Spritzee line in Generation 6, this move envelops an ally in a mysterious aroma that raises its Special Defense by one stage.
 - **Draining Kiss** *(Uncommon)* — Steals the target's vitality with a Fairy-type kiss, restoring an exceptional 75% of the damage dealt as HP.
 - **Moonblast** *(Uncommon)* — Calls down lunar energy for 95-base-power Fairy-type damage with a 30% chance to lower the opponent's Special Attack.
+

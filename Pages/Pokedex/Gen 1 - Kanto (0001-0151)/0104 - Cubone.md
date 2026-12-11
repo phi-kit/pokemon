@@ -2,6 +2,10 @@
 
 ![Cubone](../../../Images/gen1/0104.jpg)
 
+## Description
+
+Cubone is a small, sturdy bipedal brown reptilian creature with a pale cream belly, tiny white claws on its stubby hands and feet, and a short tapered tail. Its entire head is completely encased in a smooth, bleached-white bone skull with two short back-swept horns, empty eye sockets revealing dark determined eyes inside, and a broad snout. In its right hand, it firmly grips a thick, knobby white bone club.
+
 Never seen without the weathered skull covering its face, Cubone weeps beneath full moons until hollow echoes ring from the bone and tear streaks stain its cheeks. Those resonant sobs attract hungry Mandibuzz, yet the grieving orphan bravely fends off predators with a scavenged bone club. Generations of trainers have circulated the bittersweet theory that Cubone is an orphaned Kangaskhan joey, donning its late mother’s cranium so her protective shadow never leaves its side.
 
 ## Family
@@ -44,3 +48,4 @@ Cubone has Rock Head (Rare, preventing recoil damage) and Lightning Rod (Uncommo
 
 - **Bonemerang** *(Unique)* — The Cubone line's signature move: hurls a bone like a boomerang that hits twice for 50 base Ground damage per hit, breaking Focus Sash and Substitute.
 - **Bone Club** *(Unique)* — Exclusive to Cubone and Marowak; clubs the target with a bone for 65 base Ground damage and a 10% flinch chance.
+

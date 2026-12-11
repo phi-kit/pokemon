@@ -2,6 +2,10 @@
 
 ![Shieldon](../../../Images/gen4/0410.jpg)
 
+## Description
+
+Shieldon is a small, quadrupedal ceratopsian-like Pokémon with a stout pale-yellow body, stubby legs tipped with white claws, and a broad, dark charcoal-gray armored shield forming its entire face. Rectangular white markings border the edges of its square facial plate, which features a blunt gray nose ridge and dark eyes set behind protective cheek guards. A smooth gray carapace plate covers its back, tapering into a short yellow tail.
+
 Unlike its rowdy Cretaceous counterpart, the gentle herbivore Shieldon relies on an almost indestructible facial plate forged over millennia of defensive evolution. It dutifully buffs its armored brow against rough tree bark, keeping the surface gleaming while grazing peacefully on ferns. Because its back lacks that heavy plating, naturalists believe ancient herds slept in tight, outward-facing circles like a living phalanx whenever Cranidos prowled nearby. Fossil-restoration keepers say a calm Shieldon will still plant its shield squarely between startled trainers and danger.
 
 ## Family
@@ -46,3 +50,4 @@ Shieldon's standard Ability is Sturdy, which guarantees survival with 1 HP from 
 
 - **Metal Burst** *(Rare)* — Retaliates against the last Pokémon that damaged the user this turn by dealing back 1.5 times the damage taken.
 - **Iron Defense** *(Uncommon)* — Hardens the user's armored hide to sharply raise Defense by two stages.
+

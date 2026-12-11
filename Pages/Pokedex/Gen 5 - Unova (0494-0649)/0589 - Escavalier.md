@@ -2,6 +2,10 @@
 
 ![Escavalier](../../../Images/gen5/0589.jpg)
 
+## Description
+
+Escavalier is a medium-sized, floating knight-like bug Pokémon encased in heavy, gleaming silver-gray metallic armor with a bright crimson plumed crest sweeping back from its visored helm. Its dark interior body peers out through a narrow visor slit showing fierce yellow eyes, while both arms terminate in massive, spiraled silver lances. Layered metallic pauldrons and a pointed lower shell complete its jousting silhouette.
+
 Clad head to thorax in the heavy steel-plated shell claimed from Shelmet, Escavalier charges across battlefields at blistering speeds with twin pointed lances leveled forward. Despite its cumbersome armor, it hovers effortlessly on buzzing wings, striking any foe bold enough to approach its territory. Chivalric tales cast Escavalier as a hot-blooded knight whose honorable spirit answers only to fearless Trainers. Naturalists often note the poetic symmetry between its fortress-like shell and Accelgor's newfound, unburdened agility.
 
 ## Family
@@ -46,3 +50,4 @@ Escavalier has Swarm, the Uncommon Shell Armor (blocking critical hits), and the
 - **Megahorn** *(Rare)* — Escavalier's signature jousting strike, slamming foes for 120-power Bug STAB off its formidable 135 base Attack.
 - **Fell Stinger** *(Rare)* — Stabs with its twin lances, drastically boosting Escavalier's Attack by three stages if the hit secures a knockout.
 - **Drill Run** *(Uncommon)* — Provides crucial Ground-type coverage with a high critical-hit ratio against Fire- and Steel-type opponents.
+

@@ -2,6 +2,10 @@
 
 ![Lampent](../../../Images/gen5/0608.jpg)
 
+## Description
+
+Lampent is a floating, street-lamp-shaped Pokémon featuring a round, translucent glass head housing a glowing purple-blue flame and two bright yellow oval eyes. A wide, pointed black iron cap with a small hanging loop rests atop its glass globe, while a matching black metal base tapers below. Two thin, curving black arms with flared cuffs drift outward from its sides.
+
 Drawn to hospitals and quiet sickrooms where life grows fragile, Lampent hovers outside frosted windows like a patient streetlamp waiting in the fog. When a spirit departs, it draws the fleeting essence inside its glass frame to feed its eerie violet flame. City watchmen whisper of dusk patrols where iron streetlamps dimmed in sequence behind a passing silhouette. Folklorists claim each Lampent carries faint echoes of the last unspoken wishes it has gathered along dark avenues.
 
 ## Family
@@ -45,3 +49,4 @@ Lampent keeps Flash Fire, Flame Body, and the Uncommon Hidden Ability Infiltrato
 
 - **Inferno** *(Rare)* — Engulfs the target in an intense 100-power firestorm that guarantees a burn whenever it lands.
 - **Hex** *(Uncommon)* — Doubles to 130 base power against burned or poisoned targets, punishing foes afflicted by Will-O-Wisp.
+

@@ -2,6 +2,10 @@
 
 ![Gulpin](../../../Images/gen3/0316.jpg)
 
+## Description
+
+A plump, rounded lime-green blob with a single smooth black diamond marking on its back and a curled yellow feather-like crest sprouting from its head. Small, squinted eyes sit above a surprisingly wide mouth that stretches across its lower face. Stubby green arms and a flat, footless base give it a squishy, pear-shaped profile.
+
 Comprising little more than an expandable, rubbery stomach, Gulpin unhinges its jaw to swallow berries, boulders, and scrap iron whole without bothering to chew. Its gastric juices are potent enough to dissolve nearly any solid matter, leaving even seasoned biologists baffled as to what lining protects its own insides. Market vendors keep a wary eye on wandering Gulpin, since half the coins and keys lost in Hoenn towns are rumored to vanish into their bottomless bellies.
 
 ## Family
@@ -43,3 +47,4 @@ Gulpin features Liquid Ooze (Rare), which causes HP-draining moves like Giga Dra
 
 - **Gastro Acid** *(Uncommon)* — Hurls stomach acid at the foe to suppress and nullify its Ability for as long as it remains on the field.
 - **Belch** *(Rare)* — A massive 120-power Poison-type special attack that can only be used after the user has consumed a Berry in battle.
+

@@ -2,6 +2,10 @@
 
 ![Chimchar](../../../Images/gen4/0390.jpg)
 
+## Description
+
+Chimchar is a petite, bipedal chimp-like Pokémon covered in bright orange fur with pale-yellow accents across its face, belly, inner ears, hands, and feet. A tight swirl-shaped crest curls atop its head above large brown eyes, and a matching spiral marking sits centered on its chest. In place of a normal tail, a flickering orange-and-yellow flame burns continuously at its rear, contrasting with its nimble five-fingered paws.
+
 Agile enough to scale sheer cliffs with ease, Chimchar fuels the flickering flame at its rear with flammable gas brewed inside its stomach. Unlike delicate embers, this blaze endures sudden rainstorms, dimming only when the Pokémon falls ill and snuffing itself cleanly each night for safe sleep. Mountaineers trace its spirited antics to legends of trickster monkey sages, warning campers that a chattering troop of Chimchar perched overhead means warm embers—and stolen trail rations—by dawn.
 
 ## Family
@@ -43,3 +47,4 @@ Chimchar's standard Ability is Blaze, an Uncommon Fire-starter trait that increa
 
 - **Flame Wheel** *(Uncommon)* — Cloaks the user in fire to charge the foe, thawing the user if frozen and carrying a 10% chance to inflict a burn.
 - **Slack Off** *(Rare)* — Allows the user to relax and immediately recover half of its maximum HP.
+

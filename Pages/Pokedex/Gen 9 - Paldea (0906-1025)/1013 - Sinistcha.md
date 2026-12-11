@@ -2,6 +2,10 @@
 
 ![Sinistcha](../../../Images/gen9/1013.jpg)
 
+## Description
+
+Sinistcha is a compact, hovering ghostly Pokémon housed within a wide, dark-green glazed ceramic matcha bowl repaired with gleaming golden kintsugi seams. Swirling above the rim is a frothy, vibrant matcha-green ghostly head featuring heavy-lidded yellow eyes, a mischievous grin, and a small bamboo whisk-like tuft sprouting from its brow. Two wispy, pale-green mist arms curl gracefully out from the sides of the bowl.
+
 Evolving inside an Unremarkable or Masterpiece Teacup mended with golden lacquer, Sinistcha swirls emerald matcha inside its vessel to brew Matcha Gotcha that drains foes' vigor while soothing allies through Hospitality. It prefers cool, shadowed shelves beneath old eaves, emerging to pour steaming tea for weary travelers. Yet beneath its polite posture, its spirit still punishes rude manners by chilling the broth to drain warmth from ungrateful guests. Collectors prize the rare gilded seal marking an authentic Masterpiece bowl.
 
 ## Family
@@ -49,3 +53,4 @@ Sinistcha retains Hospitality (Unique to its line), healing its partner for 25% 
 - **Matcha Gotcha** *(Unique)* — Sinistcha's signature 80-power Grass-type spread attack splashes scalding matcha on all opponents, healing Sinistcha for half the damage dealt with a 20% chance to burn.
 - **Strength Sap** *(Rare)* — Debuffs physical attackers while restoring massive HP to Sinistcha.
 - **Rage Powder** *(Rare)* — Scatters irritating powder at +2 priority to redirect single-target opposing attacks onto Sinistcha.
+

@@ -2,6 +2,10 @@
 
 ![Bayleef](../../../Images/gen2/0153.jpg)
 
+## Description
+
+Bayleef is a sleek, pale-yellow sauropod-like quadruped with a long neck, sturdy legs ending in single claws, and a tapering tail. A ring of tightly curled, dark-green leaves wraps around its neck like a thick ruff, with small brown woody stems protruding from the undersides. Its angular head features large red eyes and a tall, curved green leaf with notched edges rising from its forehead.
+
 Encircling Bayleef's neck are rolled, aromatic buds that exhale a brisk, peppery scent capable of revitalizing weary travelers and igniting a fierce urge to battle. Unlike its gentle pre-evolution, it uses those resilient leaf-tips and sharp vines to defend territory across temperate meadows. Apothecary folklore holds that ancient Johto warriors steeped shed Bayleef petals into tonic teas before marching, believing the invigorating spice warded off battlefield fatigue. Even in rest, its steady footsteps leave trails of crisp, warming fragrance in the grass.
 
 ## Family
@@ -43,3 +47,4 @@ Bayleef retains the Grass-starter Ability Overgrow to empower its Grass-type att
 
 - **Aromatherapy** *(Uncommon)* — Wafts a spicy, invigorating fragrance from its neck buds to cleanse status ailments across the user's entire team.
 - **Body Slam** *(Uncommon)* — Drops its full weight onto the target for solid Normal-type damage with a 30% chance to inflict paralysis.
+

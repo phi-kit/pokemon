@@ -2,6 +2,10 @@
 
 ![Raboot](../../../Images/gen8/0814.jpg)
 
+## Description
+
+Raboot is a lean, bipedal lagomorph Pokémon whose body is clad in dark charcoal-gray fur that resembles a fitted tracksuit, contrasted by bright red fur covering its lower legs and wide, flat feet. A high, fluffy red-orange collar of fur wraps around its neck and lower face, partially obscuring its chin beneath calm, half-lidded yellow eyes and long, dark-tipped white ears. Its trim silhouette is completed by a small red-orange puff tail and compact, tucked forepaws.
+
 Wrapped in a thick, heat-trapping coat that lets it endure freezing winds, this moody striker refuses to use its hands and practices juggling berries solely with its feet. By tucking its paws into its fluffy collar, it maintains a cool, aloof posture while perfecting blistering midair kicks. Trainers note that its sudden teenage detachment mirrors rebellious athletes, though folk tales insist it still secretly watches over younger Scorbunny from the sidelines.
 
 ## Family
@@ -43,3 +47,4 @@ Raboot carries Blaze as its standard Ability for emergency Fire-type firepower. 
 
 - **Flame Charge** *(Uncommon)* — Cloaks Raboot in fire to deal physical damage while boosting its Speed stat by one stage.
 - **Sucker Punch** *(Uncommon)* — A high-priority Dark-type physical ambush that strikes first if the target is preparing an attacking move.
+

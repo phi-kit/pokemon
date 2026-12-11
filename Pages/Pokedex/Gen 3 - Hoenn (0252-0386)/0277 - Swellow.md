@@ -2,6 +2,10 @@
 
 ![Swellow](../../../Images/gen3/0277.jpg)
 
+## Description
+
+A streamlined, falcon-like swallow with glossy navy-blue feathers along its broad, pointed wings and long, deeply forked tail. Vivid red plumage marks its forehead and throat above a spotless white breast and pale underside. Its sharp yellow-hooked beak and intense eyes emphasize its aerodynamic build.
+
 Circling high above sunlit forests, Swellow spots prey from afar before plunging in an unerring dive to snatch it with razor-sharp talons. It spends hours preening its glossy plumage and twin tail feathers, which stand upright whenever the bird is in peak health. Hoenn sky-racers treat those spotless plumes as a badge of honor, and folklore claims two Swellow grooming each other have sworn a lifelong pact. Rural couriers still watch its soaring silhouettes to read approaching upper-air storms.
 
 ## Family
@@ -45,3 +49,4 @@ Swellow excels with Guts (Uncommon), pairing its blazing Speed with a 50% Attack
 - **Boomburst** *(Rare)* — A thunderous 140-power sound-based Normal-type blast that hits all adjacent Pokémon and bypasses Substitutes—especially lethal with Scrappy.
 - **Facade** *(Uncommon)* — Doubles in power to 140 when the user is burned, poisoned, or paralyzed, synergizing directly with Swellow's Guts.
 - **Brave Bird** *(Uncommon)* — A high-power Flying-type plunge that deals heavy physical damage at the cost of recoil.
+

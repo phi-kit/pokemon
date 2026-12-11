@@ -2,6 +2,10 @@
 
 ![Bagon](../../../Images/gen3/0371.jpg)
 
+## Description
+
+A small, sturdy bipedal dragon with bright sky-blue scales, a pale yellow belly, and a thick, helmet-like gray rocky dome crowning its head. Sharp, determined dark eyes glare from beneath the ridged edge of its stony brow, while a blunt snout shows tiny fangs. Short, clawed arms and thick, flat-footed legs support its compact, top-heavy stance.
+
 Consumed by an overwhelming yearning to soar, Bagon hurls itself from jagged cliff edges every day in stubborn defiance of gravity. Each punishing impact has forged its cranial dome into rock-crushing armor, leaving the tiny dragon battered yet endlessly undeterred inside caves like Meteor Falls. Trainers revere Bagon as a fierce emblem of sheer willpower, whispering that its obsessive skyward leaps literally coaxed dormant draconic genetics into sprouting wings.
 
 ## Family
@@ -43,3 +47,4 @@ Bagon has Rock Head (Uncommon), negating recoil damage from Double-Edge and Head
 
 - **Double-Edge** *(Uncommon)* — A reckless 120-power Normal-type charge whose one-third recoil is completely negated by Rock Head.
 - **Dragon Dance** *(Uncommon)* — Boosts Attack and Speed by one stage each in a single turn.
+

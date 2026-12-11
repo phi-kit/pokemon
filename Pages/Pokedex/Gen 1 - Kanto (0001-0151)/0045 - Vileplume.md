@@ -2,6 +2,10 @@
 
 ![Vileplume](../../../Images/gen1/0045.jpg)
 
+## Description
+
+Vileplume is a compact indigo-blue biped with stubby arms, oval feet, and small crimson eyes beneath an enormous, umbrella-sized red blossom that completely caps its head. The massive flower consists of five wide, thick crimson petals speckled with large white spots around a round, rust-orange center. Its tiny dark-blue body peeks out directly beneath the heavy, sprawling floral canopy.
+
 Crowned with the world's largest blossom, Vileplume lumbers beneath petals so heavy its neck visibly strains to keep them upright. Every clumsy step shakes loose billowing clouds of toxic yellow pollen capable of paralyzing prey and turning sunlit glades into hazardous haze. Jungle guides tell of ancient Vileplume groves where abandoned statues lie choked in crimson blooms, inspiring tales of a forgotten parasite that never quite stops growing.
 
 ## Family
@@ -45,3 +49,4 @@ Vileplume possesses Chlorophyll (Uncommon) for sun-boosted Speed and the Rare Hi
 - **Strength Sap** *(Rare)* — Reduces the opponent's Attack by one stage while restoring HP equal to the foe's Attack stat, making Vileplume extraordinarily hard to KO physically.
 - **Petal Blizzard** *(Uncommon)* — Triggers a swirling 90-power physical Grass storm that hits every adjacent Pokémon.
 - **Aromatherapy** *(Rare)* — Releases a soothing scent that cures all major status conditions across the entire party.
+

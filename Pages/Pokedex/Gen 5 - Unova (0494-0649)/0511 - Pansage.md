@@ -2,6 +2,10 @@
 
 ![Pansage](../../../Images/gen5/0511.jpg)
 
+## Description
+
+Pansage is a small, agile monkey Pokémon with a bright green upper body, cream-colored face, belly, and limbs, and oversized round ears with pale green interiors. A cluster of three rounded green leaves sprouts directly from the crown of its head like a broccoli tuft. Its thin green tail ends in a pair of tiny pointed leaves, matching its nimble five-fingered hands and feet.
+
 Dwelling deep in sunlit woodlands, Pansage generously offers the fragrant, nutrient-rich leaves sprouting from its crown to weary Pokémon and lost travelers. A single nibble melts away crushing exhaustion, though its bitter herbal tang startles unprepared palates. Forest herbalists whisper that Pansage's head leaves bloom sweetest after summer rainstorms, forming the secret ingredient in traditional Striaton teas. Together with its elemental kin, folklore regards it as an ancient emissary bridging woodland spirits and hungry wanderers.
 
 ## Family
@@ -43,3 +47,4 @@ Pansage's standard ability is Gluttony, causing it to eat pinch Berries at 50% H
 
 - **Seed Bomb** *(Uncommon)* — Hurls a barrage of hard-shelled seeds from above to deal reliable physical Grass-type damage.
 - **Acrobatics** *(Uncommon)* — A nimble Flying-type attack whose power doubles to 110 when the user is not holding an item.
+

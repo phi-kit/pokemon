@@ -2,6 +2,10 @@
 
 ![Ralts](../../../Images/gen3/0280.jpg)
 
+## Description
+
+A tiny, slender humanoid figure draped in a flowing white gown-like body that flares gently toward its small feet. A rounded green helmet-like cap hides its eyes completely, pierced vertically by two flat crimson horns protruding from the front and back of its head. Thin, delicate arms extend subtly from beneath its pale frame.
+
 Shy and elusive, Ralts seldom reveals itself to humans, peering from beneath a bowl-like fringe while the twin red horns on its head sense surrounding emotions. Warm, cheerful feelings draw it cautiously closer, whereas the faintest spark of hostility sends it vanishing into deep shadows. Trainers across Hoenn treasure an encounter on Route 102 as a quiet sign of emotional honesty, believing the Pokémon chooses companions rather than the reverse. Rural folklore adds that its horns glow faintly when someone nearby speaks without deceit.
 
 ## Family
@@ -45,3 +49,4 @@ Ralts can have Synchronize (Uncommon), passing burn, paralysis, or poison back t
 
 - **Magical Leaf** *(Uncommon)* — Scatters curious shimmering leaves that pursue the target and never miss.
 - **Future Sight** *(Uncommon)* — Focuses psychic energy to strike the target's position with a powerful Psychic-type blast two turns later.
+

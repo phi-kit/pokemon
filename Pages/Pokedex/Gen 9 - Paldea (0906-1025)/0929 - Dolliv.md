@@ -2,6 +2,10 @@
 
 ![Dolliv](../../../Images/gen9/0929.jpg)
 
+## Description
+
+Dolliv is a slender, upright plant Pokémon with a pale green, dress-like leaf skirt flaring out from its waist and dark green, pointed arms. Atop its small white head sit two plump, glossy green olives tucked beneath a leafy dark-green crown that sweeps down like bobbed hair. Its gentle face has dark, oval eyes and small pink blush marks on its cheeks.
+
 Having evolved alongside human settlements for centuries, Dolliv sheds the bitterness of its youth to produce a rich, aromatic oil celebrated across Paldean kitchens. It eagerly shares this freshly pressed delicacy with travelers and neighboring Pokémon, thriving wherever sunlit hillsides meet terraced farms. Local folklore holds that ancient villagers first learned to press wild olives by watching Dolliv tend its gleaming fruit at dawn. Unlike its skittish pre-evolution, Dolliv carries itself with calm grace, swaying gently as warm breezes rustle its leafy crown.
 
 ## Family
@@ -44,3 +48,4 @@ Dolliv retains Early Bird as its standard Ability and Harvest (Rare) as its Hidd
 
 - **Terrain Pulse** *(Rare)* — Unleashes a special pulse that adapts its type and doubles its power under active terrain effects.
 - **Energy Ball** *(Uncommon)* — Draws power from nature and fires it at the target for solid Grass-type damage with a 10% chance to lower Special Defense.
+

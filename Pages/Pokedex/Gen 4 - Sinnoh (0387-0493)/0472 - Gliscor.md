@@ -2,6 +2,10 @@
 
 ![Gliscor](../../../Images/gen4/0472.jpg)
 
+## Description
+
+Gliscor is a dark, winged scorpion-bat Pokémon with a deep indigo-purple carapace, large jagged black wing membranes stretching between its clawed arms and legs, and a long, segmented tail ending in a sharp twin-pronged stinger. Its fierce head features tall, notched ears, glowing yellow eyes, and a wide, grimacing mouth revealing two prominent white fangs. Broad, crab-like purple pincers tip its arms, completing its menacing, angular silhouette.
+
 Catching even the faintest nocturnal updraft on its expansive wing-membrane, Gliscor can circle the globe silently without beating its wings a single time. By day it hangs upside down from gnarled branches, watching the forest floor before plunging soundlessly to wrap its tail around prey and sink in venomous fangs. Country folk once mistook its outstretched silhouette against a full moon for a winged phantom, spinning tales of smiling gargoyles patrolling quiet orchards after midnight.
 
 ## Family
@@ -46,3 +50,4 @@ Gliscor has Hyper Cutter, protecting its Attack from drops, and Sand Veil, an Un
 - **Guillotine** *(Rare)* — Snaps vicious pincers onto the target for an instant one-hit knockout if the attack connects.
 - **Acrobatics** *(Uncommon)* — An agile Flying-type strike whose base power doubles from 55 to 110 when the user holds no item.
 - **Crabhammer** *(Rare)* — Pounds the target with a heavy pincer for 100 physical Water-type power and an elevated critical-hit ratio.
+

@@ -2,6 +2,10 @@
 
 ![Obstagoon](../../../Images/gen8/0862.jpg)
 
+## Description
+
+Obstagoon is a tall, bipedal badger-like Pokémon with jagged, high-contrast black-and-white fur arranged in dramatic rock-star stripes across its lean, hunched frame. Its angular snout features blazing red eyes ringed with dark star-like markings, sharp white fangs, and a long pink tongue often lolling out. Thick white fur cuffs its forearms and shoulders like spiky gauntlets, ending in long, curved black claws.
+
 Evolved after surviving brutal Galarian turf wars, Obstagoon towers above ordinary Linoone and shatters attackers' resolve by crossing its arms and unleashing an ear-splitting Obstruct bellow. Rather than striking first, it goads foes into reckless swings, then counters with Guts-powered fury when its pride is tested. Spikemuth punks revere its black-and-white markings and dramatic poses as the true birthplace of Galar's rock aesthetic, swearing every great bassline echoes the rhythm of an Obstagoon's battle cry.
 
 ## Family
@@ -46,3 +50,4 @@ Obstagoon features Reckless (Uncommon), boosting recoil moves by 20%, and Guts (
 - **Obstruct** *(Unique)* — Obstagoon's signature Dark-type protective move that blocks incoming attacks and harshly lowers the Defense of any foe making contact by two stages.
 - **Facade** *(Uncommon)* — A Normal-type physical attack whose base power doubles to 140 when Obstagoon is burned, poisoned, or paralyzed—combining explosively with Guts.
 - **Knock Off** *(Uncommon)* — A Dark-type strike that removes the target's held item and gains a 50% power boost when doing so.
+

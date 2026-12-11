@@ -2,6 +2,10 @@
 
 ![Marshadow](../../../Images/gen7/0802.jpg)
 
+## Description
+
+Marshadow is a diminutive, shadowy, smoky-gray humanoid Pokémon with a smooth, rounded head crowned by a jagged, helmet-like crest of dark, wispy tendrils. Large, intense reddish-orange eyes with bright yellow pupils glow vividly from the darkness of its face, set above a tattered, scarf-like collar of trailing black mist. Stubby, rounded arms and small, nimble feet give it a compact, ghost-like martial silhouette.
+
 Slipping effortlessly into the shadows of people and Pokémon alike, this elusive fighter reads its host's emotions and copies their movements with uncanny precision. By hiding inside the silhouettes of master martial artists, it gradually absorbs their techniques until its spectral fists surpass the originals. Alolan storytellers warn travelers never to spar with their own elongating dusk shadows, believing Marshadow only reveals its blazing green fighting spirit when a rival's resolve proves worthy.
 
 ## Family
@@ -49,3 +53,4 @@ Marshadow has the Uncommon Ability Technician, which boosts the power of moves w
 
 - **Spectral Thief** *(Unique)* — Marshadow's signature Ghost-type physical attack that steals all of the target's positive stat boosts for itself before dealing damage.
 - **Shadow Sneak** *(Uncommon)* — A +1 priority Ghost-type physical attack amplified by Technician for reliable revenge-killing.
+

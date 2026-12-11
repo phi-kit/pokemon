@@ -2,6 +2,10 @@
 
 ![Simisear](../../../Images/gen5/0514.jpg)
 
+## Description
+
+Simisear is a stocky, broad-shouldered ape Pokémon with crimson fur along its torso and back, cream-colored limbs and face, and a thick, wavy mane of red fur spilling over its forehead and neck. Large, rounded ears and thick red eyebrows frame its heavy-lidded eyes and wide grin. A billowing flame-like collar rings its waist, and its tail ends in a bushy, flame-shaped tuft.
+
 Fueled by an internal furnace that burns sweeter the more sugary treats it devours, Simisear hurls blistering embers from both its blazing tail and fiery crest. Its laid-back, heavy-lidded grin masks explosive aggression the moment a rival threatens its territory or prized sweets. Long-running fan lore famously jokes about Simisear's underdog reputation in popularity polls, inspiring devoted trainers to champion it as a misunderstood hearth guardian. In chill caverns, its sheer warmth creates thriving subterranean oases.
 
 ## Family
@@ -43,3 +47,4 @@ Simisear pairs Gluttony with the Uncommon Hidden Ability Blaze, boosting Fire-ty
 
 - **Flame Burst** *(Uncommon)* — Fires an explosive ember that damages the primary target and inflicts splash damage on nearby opponents.
 - **Incinerate** *(Uncommon)* — Engulfs foes in fire, destroying any Berries they hold so they cannot heal or trigger pinch effects.
+

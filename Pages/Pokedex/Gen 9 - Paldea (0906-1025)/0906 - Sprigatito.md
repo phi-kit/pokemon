@@ -2,6 +2,10 @@
 
 ![Sprigatito](../../../Images/gen9/0906.jpg)
 
+## Description
+
+Sprigatito is a small, quadruped feline Pokémon covered in pale mint-green fur with a darker leaf-shaped marking spreading across its nose and eyes. It has large, pointed ears lined with dark green, pink-red eyes with dark pupils, a tiny pink nose, and a fluffy tuft of fur around its neck resembling a collar. Its slender legs end in small, digitless paws, and it sports a short, tapered green tail.
+
 Sprigatito's velvety emerald fur shares its cellular structure with sun-drinking foliage, requiring frequent grooming so its leafy coat never dries out. Whenever it kneads the ground with its forepaws, its ruffled collar releases a sweet botanical perfume that lulls nearby foes into a dazed calm. Paldean orchardists joke that keeping one happy demands constant praise, as an ignored Sprigatito will deliberately nap atop sunlit windowsills and sulk until bribed with berries.
 
 ## Family
@@ -43,3 +47,4 @@ Sprigatito has the standard starter Ability Overgrow, which boosts Grass-type mo
 
 - **Leafage** *(Uncommon)* — Sprigatito pelts the target with a flurry of sharp leaves in a reliable early-game physical Grass-type attack.
 - **Hone Claws** *(Uncommon)* — Sharpens its claws to raise both its Attack and Accuracy by one stage each, bolstering physical sweeping potential.
+

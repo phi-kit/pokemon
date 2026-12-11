@@ -2,6 +2,10 @@
 
 ![Ledyba](../../../Images/gen2/0165.jpg)
 
+## Description
+
+Ledyba is a small, plump, bipedal orange-red ladybug with a cream-colored belly and six stubby black legs ending in white mittens. Its rounded, glossy red wing casings bear five solid black circular spots on the back. Large, expressive black eyes sit on a pale-tan face topped by two short, curled black antennae.
+
 Timid when alone, Ledyba gains sudden courage only in dense, fluttering swarms that paint autumn orchards crimson. It communicates mood and danger by secreting distinct aromatic fluids from the joints of its six legs, leaving subtle scent-maps across tree bark. When frost creeps in, clusters huddle together beneath curled leaves until cold numbs them into quiet winter torpor. Orchard folklore holds that the shifting spots along a Ledyba's carapace mirror constellations, and farmers welcome its spring emergence as a living omen of pest-free harvests.
 
 ## Family
@@ -46,3 +50,4 @@ Ledyba has Swarm, boosting Bug-type moves at low HP, and the Uncommon Ability Ea
 
 - **Silver Wind** *(Uncommon)* — Blows powdery scales at the foe with a 10% chance to raise all five of the user's primary stats simultaneously.
 - **Baton Pass** *(Uncommon)* — Exits the field while transferring its active stat boosts and substitutes to the incoming teammate.
+

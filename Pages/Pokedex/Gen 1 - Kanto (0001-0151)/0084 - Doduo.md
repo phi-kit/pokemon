@@ -2,6 +2,10 @@
 
 ![Doduo](../../../Images/gen1/0084.jpg)
 
+## Description
+
+Doduo is a plump, flightless brown two-headed bird with no visible wings, supported by two long, slender tan legs ending in sharp three-toed black-clawed feet. Two long, thin necks rise side by side from its fuzzy oval body, each topped by a small round brown head with glossy black eyes and a sharp, pointed pale beak. A short tuft of brown tail feathers sprouts from its rear.
+
 Unable to fly despite its feathered body, Doduo sprints across open grasslands at sixty miles per hour, kicking up dust clouds while its two heads take turns standing watch. Both brains operate telepathically, sharing thoughts even as one head sleeps and the other stays alert for predators. Curious trainers have long wondered how a wingless bird executes Fly in battle; beloved community lore imagines Doduo furiously flapping its vestigial pinions or bicycling its legs mid-leap until sheer stubbornness carries it skyward.
 
 ## Family
@@ -44,3 +48,4 @@ Doduo has Run Away and Early Bird (Uncommon, halving the number of turns spent a
 
 - **Drill Peck** *(Rare)* — Spins its sharp beaks like a drill for 80 base physical Flying damage with 100% accuracy.
 - **Jump Kick** *(Rare)* — Leaps into a 100-power Fighting kick, though missing causes the user to crash for half its max HP.
+

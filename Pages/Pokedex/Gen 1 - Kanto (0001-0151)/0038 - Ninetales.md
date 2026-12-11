@@ -2,6 +2,10 @@
 
 ![Ninetales](../../../Images/gen1/0038.jpg)
 
+## Description
+
+Ninetales is a tall, graceful, slender fox covered in shimmering golden-cream fur with a thick, feathery mane cascading around its neck and chest. Its narrow, aristocratic head features pointed ears, piercing crimson-red eyes, and a swept-back crest of sleek head fur. Fanning out dramatically behind it are nine long, sinuous tails dipped in warm orange at their tapered tips.
+
 Vindictive and extraordinarily intelligent, Ninetales is said to live a thousand years, carrying distinct mystic power within each of its nine golden tails. Anyone foolish enough to tug a tail risks a century-long curse, for this fox understands human speech and never forgets a slight. Ancient Johto scrolls tie its origin to nine noble saints fused into one immortal guardian, while modern trainers whisper of its ghostly wrath inside burned towers.
 
 ## Family
@@ -48,3 +52,4 @@ Ninetales retains Flash Fire (Uncommon) and the Rare Hidden Ability Drought, whi
 - **Nasty Plot** *(Uncommon)* — Stimulates the brain with dark thoughts to sharply raise Special Attack by two stages.
 - **Inferno** *(Rare)* — Scorches the opponent with 100-power flames that always leave a burn if they connect.
 - **Aurora Veil** *(Rare)* — Used by Alolan Ninetales in snow to halve both physical and special damage taken by its team for five turns.
+

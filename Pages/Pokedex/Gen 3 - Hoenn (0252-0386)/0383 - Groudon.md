@@ -2,6 +2,10 @@
 
 ![Groudon](../../../Images/gen3/0383.jpg)
 
+## Description
+
+A towering, heavily armored dinosaurian behemoth covered in thick, overlapping crimson plates segmented by dark charcoal seams and glowing pale-blue circuit-like lines. Massive white claws tip its broad hands and feet, while rows of jagged black spikes run down its spine and across its wide, four-bladed tail. Fierce yellow eyes glare from beneath a horned, armored brow.
+
 Resting inside subterranean chambers of molten magma, Groudon is credited in ancient Hoenn myth with raising the continents and evaporating floodwaters beneath blazing, cloudless skies. When roused into battle against Kyogre, its incandescent armor triggers volcanic eruptions that reshape coastlines overnight. Geologists and lorekeepers alike marvel at how this terrestrial behemoth commands drought and solar fury from beneath lava lakes, theorizing that every dormant caldera quietly cradles its heartbeat until the ocean rises too far.
 
 ## Family
@@ -49,3 +53,4 @@ Groudon's standard Ability is Drought (Rare), summoning harsh sunlight upon ente
 - **Precipice Blades** *(Unique)* — Groudon's signature 120-power Ground-type spread attack, impaling all opposing foes with jagged blades of tectonic stone.
 - **Eruption** *(Rare)* — A 150-power Fire-type volcanic burst at full HP, boosted further by Drought or Desolate Land.
 - **Fissure** *(Rare)* — Splits open the earth to knock out grounded targets in a single hit upon connecting.
+

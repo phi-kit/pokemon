@@ -2,6 +2,10 @@
 
 ![Magnemite](../../../Images/gen1/0081.jpg)
 
+## Description
+
+Magnemite is a small, floating metallic silver-gray sphere with a single large, circular eye centered prominently on its front face. Three cross-headed steel screws protrude from its chassis—one on top of its head and two near its lower front. Flanking its left and right sides are two curved, U-shaped horseshoe magnets with red- and blue-tipped poles.
+
 Suspended effortlessly by electromagnetic waves radiating from its side units, Magnemite feeds on electricity from power lines, substations, and exposed outlets. When its internal charge runs low, it loses levitation and drops motionless to the ground until recharged by a passing storm or helpful Trainer. Industrial folklore often treats Magnemite as a relic of ancient metallic civilization rather than a modern machine, noting its resemblance to antique compasses and the eerie way wild swarms converge on underground magnetic anomalies.
 
 ## Family
@@ -46,3 +50,4 @@ Magnemite has Magnet Pull (Rare, trapping opposing Steel-type Pokémon so they c
 
 - **Tri Attack** *(Rare)* — Fires an 80-power Normal beam with a 20% chance to burn, freeze, or paralyze.
 - **Volt Switch** *(Uncommon)* — Deals 70 base special Electric damage before immediately switching out to an ally.
+

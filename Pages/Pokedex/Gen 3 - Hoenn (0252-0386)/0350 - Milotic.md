@@ -2,6 +2,10 @@
 
 ![Milotic](../../../Images/gen3/0350.jpg)
 
+## Description
+
+A long, sinuous sea serpent with smooth cream-colored scales transitioning smoothly into iridescent blue-and-pink diamond-patterned scales along its lower half. Flowing, ribbon-like crimson antennae sweep gracefully back from its slender head above piercing red eyes, while twin pale-red hair-like fins frame its cheeks. Its tail fans out into four overlapping, stained-glass-like blue scales rimmed in black.
+
 Widely celebrated as the most breathtaking of all Pokémon, Milotic glides through the depths of crystal-clear lakes, its iridescent tail shifting through subtle rainbow hues as light catches its Marvel Scale. Whenever conflict flares nearby, it rises from the water radiating serene energy that dissolves rage and hostility on sight. Born from humble Feebas through deep devotion, its legend inspires paintings and peacemaking lore—sailors say one glimpse ends bitter, lifelong feuds.
 
 ## Family
@@ -44,3 +48,4 @@ Milotic features Marvel Scale (Rare), which boosts its Defense by 50% while affl
 - **Recover** *(Uncommon)* — Restores half of Milotic's HP in one turn, allowing Marvel Scale sets to outlast almost any foe.
 - **Coil** *(Uncommon)* — Raises Attack, Defense, and accuracy by one stage each, making Hypnosis and Hydro Pump far more reliable.
 - **Mirror Coat** *(Uncommon)* — Retaliates against any special attack that hits it that turn for double the damage received.
+

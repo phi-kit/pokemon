@@ -2,6 +2,10 @@
 
 ![Vanillish](../../../Images/gen5/0583.jpg)
 
+## Description
+
+Vanillish is a medium-sized, floating ice-cone Pokémon with a longer, sharply faceted pale-blue icicle base crowned by a tall, swirling mound of white snow. Two bright blue eyes and a small mouth sit on its snowy upper section, accented by tiny icy-blue diamond crystals protruding from its cheeks and sides. A spiraling snow peak tops its cool, vertical silhouette.
+
 Vanillish cools the air around its body to crystallize ambient moisture into razor-sharp hailstones, pelting any intruder that wanders too close to its alpine perch. By sipping glacial meltwater, it steadily thickens its translucent core before retreating toward high peaks whenever spring thaws arrive. Mountaineers tell stories of lost hikers guided off treacherous ridges by the faint chime of Vanillish rattling its frozen shell. Some naturalists note that beneath its snowy mantle lies a remarkably smooth, faceted ice sculpture.
 
 ## Family
@@ -43,3 +47,4 @@ Vanillish keeps Ice Body, the Rare Snow Cloak, and the Uncommon Hidden Ability W
 
 - **Freeze-Dry** *(Rare)* — Chills foes with a 10% freeze chance while hitting Water-types for super-effective damage.
 - **Mirror Coat** *(Uncommon)* — Counters any special attack directed at Vanillish for double the damage taken.
+

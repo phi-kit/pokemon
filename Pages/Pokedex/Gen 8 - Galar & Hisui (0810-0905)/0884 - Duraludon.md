@@ -2,6 +2,10 @@
 
 ![Duraludon](../../../Images/gen8/0884.jpg)
 
+## Description
+
+Duraludon is a tall, angular, metallic dragon Pokémon sculpted from gleaming silver-white and dark steel-gray alloy plates that resemble a futuristic skyscraper. Its narrow, blocky head features sharp crimson eyes and a slanted silver crest, perched atop a broad, architectural torso with glowing pale-blue rectangular panels along its chest and back. Thick, pillar-like legs, a blunt geometric tail, and bulky, flat-edged metallic forearms complete its rigid silhouette.
+
 Crafted from dense metallic tissue that weighs surprisingly little despite rivaling steel in hardness, Duraludon inhabits cavernous mountain peaks where it grinds rocks into mineral dust. Because its smooth body corrodes easily in humid rain, it constantly seeks dry crags and shares rocky territories with Tyranitar in fierce territorial clashes. Galarian miners revere the sound of its metal claws scraping stone as an omen of rich ore veins, though many veterans joke its silhouette inspired Hammerlocke's towering steel skyline.
 
 ## Family
@@ -50,3 +54,4 @@ Duraludon has Light Metal (Uncommon), halving its weight, and Heavy Metal (Uncom
 - **Steel Beam** *(Rare)* — A 140-power Steel-type special laser that deals massive damage at the cost of half of Duraludon's maximum HP.
 - **Breaking Swipe** *(Rare)* — A 60-power Dragon-type physical sweep hitting all adjacent foes and lowering their Attack by one stage.
 - **Draco Meteor** *(Uncommon)* — Calls down 130-power Dragon-type meteors while sharply lowering the user's Special Attack by two stages.
+

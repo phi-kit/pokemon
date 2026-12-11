@@ -2,6 +2,10 @@
 
 ![Lillipup](../../../Images/gen5/0506.jpg)
 
+## Description
+
+Lillipup is a small, compact puppy Pokémon with light brown fur covering its back and legs and a dense puff of cream-colored fur framing its face. Its large, oval ears are tipped in dark brown, while its dark eyes and tiny red nose peek out from the fluffy facial ruff. A dark-blue patch marks its back, and a short, stubby tail rises from its hindquarters.
+
 Though small and deceptively cuddly, Lillipup navigates the world through the ultra-sensitive long fur framing its face, which acts like living radar to read nearby threats. It is famously brave enough to challenge huge foes, yet clever enough to bolt the instant it calculates losing odds. In bustling Unovan towns, old wives' tales say a Lillipup barking at an empty doorway senses lingering malice long before humans do. Novice trainers trust its keen instincts as their very first compass.
 
 ## Family
@@ -42,3 +46,4 @@ Lillipup features Vital Spirit (preventing sleep) and Pickup, while its Hidden A
 
 - **Retaliate** *(Uncommon)* — Strikes back with fierce loyalty, doubling in power to 140 if a teammate was knocked out on the preceding turn.
 - **Play Rough** *(Uncommon)* — Tackles the foe with boisterous Fairy-type energy, carrying a 10% chance to lower the target's Attack.
+

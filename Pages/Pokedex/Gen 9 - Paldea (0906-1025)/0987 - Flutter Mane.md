@@ -2,6 +2,10 @@
 
 ![Flutter Mane](../../../Images/gen9/0987.jpg)
 
+## Description
+
+Flutter Mane is a slender, levitating, ghostly Pokémon with a dark teal-indigo teardrop head and a wildly billowing, multi-tiered mane of jagged dark-teal tendrils tipped in bright magenta-red. A necklace of glowing, faceted crimson gems encircles its narrow neck, contrasting with its luminous, wide yellow-and-red eyes. Long, fluttering, ribbon-like appendages trail far behind it in a haunting, fluid silhouette.
+
 Streaming long, jagged ribbons of spectral hair, Flutter Mane glides silently through Area Zero's twilight like a primeval banshee. Unlike mischievous modern Misdreavus, this fierce Ghost/Fairy Paradox Pokémon hunts aggressively under cover of darkness, shredding prey with eerie fairy light. Legends recorded in the Scarlet Book speculate that it may be the vengeful spirit of an extinct pterosaur, preserved across eons by the crater's strange resonance. Wherever its glowing crimson necklace drifts through the mist, even mighty Dragon-types sense an ancient dread.
 
 ## Family
@@ -45,3 +49,4 @@ Flutter Mane exclusively possesses Protosynthesis (Rare, shared among Ancient Pa
 - **Moonblast** *(Uncommon)* — Channels lunar power for 95-power special Fairy-type STAB damage with a 30% chance to lower Special Attack.
 - **Shadow Ball** *(Uncommon)* — Hurls a shadowy blob for 80-power Ghost-type STAB damage with a 20% chance to lower Special Defense.
 - **Mystical Fire** *(Uncommon)* — Breathes a special flame that deals Fire-type coverage damage and guarantees a one-stage Special Attack drop.
+

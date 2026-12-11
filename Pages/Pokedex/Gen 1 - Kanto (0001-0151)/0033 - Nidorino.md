@@ -2,6 +2,10 @@
 
 ![Nidorino](../../../Images/gen1/0033.jpg)
 
+## Description
+
+Nidorino is a muscular, hunched purple quadruped with darker violet patches, a longer and thicker forehead horn, and a prominent crest of sharp spines bristling along its entire back. Its large, jagged ears have bright green-teal interiors, complementing fierce narrow red eyes and a fanged lower jaw. Stout, heavily built legs tipped with three white claws anchor its low, charging posture.
+
 Quick to anger and fiercely territorial, Nidorino patrols rocky foothills with ears rotating independently to pinpoint distant footsteps. Its diamond-hard horn outstrips precious gems in durability and drips a toxin that acts within seconds of a grazing strike. Roadside shrines in rural Kanto still bear carved Nidorino horns as wards against bandits, and battle historians remember its fierce silhouettes from early stadium murals beside grinning spectral shadows.
 
 ## Family
@@ -43,3 +47,4 @@ Nidorino retains Poison Point (Uncommon), Rivalry (Uncommon), and the Rare Hidde
 
 - **Horn Drill** *(Rare)* — Charges with a drill-like horn to score an instant knockout on targets if it hits.
 - **Poison Jab** *(Uncommon)* — Stabs the foe with a toxic horn for 80 base Poison damage with a 30% chance to inflict poison.
+

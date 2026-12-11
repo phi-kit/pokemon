@@ -2,6 +2,10 @@
 
 ![Froakie](../../../Images/gen6/0656.jpg)
 
+## Description
+
+Froakie is a small, quadrupedal frog-like Pokémon with smooth light-blue skin, a pale cream belly, and darker blue stripes running along its back and upper legs. Large, bulging yellow eyes with black pupils sit atop its head, flanking a white crest that connects to a thick, frothy collar of white bubbles wrapped around its neck and shoulders. Its webbed, three-toed feet and nimble fingers have pale gray pads suited for agile stances.
+
 Froakie secretes light, elastic bubbles called Frubbles across its chest and back, cushioning heavy blows while keeping predators off balance. Though its half-lidded stare appears dreamy and distracted, it monitors every ripple in its marshland home with razor focus. As the agile rogue initiate of Kalos's starters, its deceptive calm has fooled countless overconfident rivals. Riverbank folklore claims young Froakie conceal polished pebbles inside their foam, secretly practicing precision throws at midnight.
 
 ## Family
@@ -44,3 +48,4 @@ Froakie has Torrent as its standard ability, boosting Water-type moves by 50% at
 - **Camouflage** *(Rare)* — Alters Froakie's elemental type to match the surrounding terrain, such as becoming Grass-type on Grassy Terrain or Electric-type on Electric Terrain.
 - **Toxic Spikes** *(Uncommon)* — Lays a trap of poison spikes around the opposing team's feet, poisoning grounded foes upon switching in and badly poisoning them with two layers.
 - **Bounce** *(Uncommon)* — Leaps high into the air on the first turn to avoid most attacks, then crashes down on the second turn with a 30% chance to paralyze the target.
+

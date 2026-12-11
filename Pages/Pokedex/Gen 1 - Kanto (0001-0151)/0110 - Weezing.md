@@ -2,6 +2,10 @@
 
 ![Weezing](../../../Images/gen1/0110.jpg)
 
+## Description
+
+Weezing consists of two lumpy, smoke-venting purple spheres—one large main head and one smaller secondary head—joined together by a thick, tubular purple bridge that also sprouts a tiny third vestigial bud. Both main heads have furrowed, weary eyes, frowning mouths with jutting white lower fangs, and pale cream skull-and-crossbones markings beneath their chins. Billowing clouds of murky yellow-green gas puff from their cratered nozzles.
+
 Born when twin Koffing fuse into a single drifting smog cloud, Weezing thrives on foul garbage vapors by alternately inflating and deflating its two spheres to brew even deadlier toxins. Remarkably, diluting its concentrated essence yields a prized, high-end perfume favored by elite fashion houses. Observers have long puzzled over the silent, stunted third orb jutting from its flank, fueling eerie rumors that every Weezing carries a dormant sibling waiting for a chance to split.
 
 ## Family
@@ -48,3 +52,4 @@ Weezing possesses Levitate (Uncommon), the Unique Neutralizing Gas (completely s
 - **Strange Steam** *(Unique)* — Galarian Weezing's signature 90-power special Fairy attack that blasts scented steam with a 20% chance to confuse.
 - **Clear Smog** *(Uncommon)* — Deals 50 base Poison damage and strips away all of the opponent's accumulated stat boosts.
 - **Pain Split** *(Rare)* — Adds the user's and target's current HP together and divides it equally between them.
+

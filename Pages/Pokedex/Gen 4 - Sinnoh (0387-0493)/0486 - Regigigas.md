@@ -2,6 +2,10 @@
 
 ![Regigigas](../../../Images/gen4/0486.jpg)
 
+## Description
+
+Regigigas is a colossal, towering bipedal golem Pokémon with a massive, rounded white torso, broad shoulders draped in shaggy green moss, and heavy golden-yellow armored plates banding its chest, wrists, and ankles. Six glowing circular eyes—colored red, blue, and yellow—dot its black faceplate in a vertical geometric pattern beneath a single central yellow dot. Enormous, pillar-like arms with three-fingered black hands and stout, moss-tufted feet anchor its monumental frame.
+
 Legend proclaims that Regigigas sculpted the world's geography by binding continents with massive ropes and hauling them across primordial seas. Using clay, glacial ice, magma, lightning, and crystallized dragon energy, it fashioned the Legendary Titans in its own image before being sealed deep within Snowpoint Temple. Trainers view its notorious Slow Start ability not as weakness, but as the terrifying inertia of a tectonic colossus slowly shaking off millennia of petrified slumber.
 
 ## Family
@@ -43,3 +47,4 @@ Regigigas's sole Ability is Slow Start, a Unique signature drawback Ability that
 - **Crush Grip** *(Unique)* — Regigigas's signature move; crushes the target with massive force, dealing physical Normal-type damage up to 120 power scaled directly to the target's remaining HP percentage.
 - **Giga Impact** *(Uncommon)* — Charges with every bit of its colossal power for 150 physical Normal-type damage, requiring a recharge turn afterward.
 - **Heavy Slam** *(Uncommon)* — Drops its towering 420 kg frame onto the target for up to 120 physical Steel-type damage.
+

@@ -2,6 +2,10 @@
 
 ![Kingambit](../../../Images/gen9/0983.jpg)
 
+## Description
+
+Kingambit is a towering, heavily armored, bipedal samurai Pokémon clad in glossy crimson, black, and gold metallic plates with massive, curved blade-like crests sweeping from its helmet. A colossal, sweeping black mustache-like beard cascades down its chest, while an extraordinarily long, dense train of jet-black hair curls beneath it like a throne-like seat. Sharp, glowing yellow eyes glare from beneath its gold-trimmed brow, and its broad gauntlets end in bladed cuffs.
+
 Only a Bisharp that triumphs over three rival pack leaders can claim the crest and ascend into Kingambit, supreme ruler of a vast bladed army. Seated regally atop its own razor-sharp, folded locks like a feudal warlord's throne, it lacks sophisticated tactics and instead crushes foes through overwhelming force. Paldean tacticians call this armored monarch the Unyielding Shogun, noting how it grows terrifyingly stronger for every fallen ally on the battlefield. When Kingambit finally rises to strike, its sweeping Kowtow Cleave ends wars in a single blow.
 
 ## Family
@@ -46,3 +50,4 @@ Kingambit introduces the signature Ability Supreme Overlord (Unique), granting a
 - **Kowtow Cleave** *(Unique)* — Kingambit's signature 85-power Dark-type slashing attack feigns a bow before striking with guaranteed accuracy, never missing.
 - **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority Dark-type power if the foe selects an attack, turning Kingambit into a lethal late-game cleaner.
 - **Iron Head** *(Uncommon)* — Slams the target with its steel-hard head for 80-power Steel-type damage and a 30% flinch chance.
+

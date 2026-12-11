@@ -2,6 +2,10 @@
 
 ![Unfezant](../../../Images/gen5/0521.jpg)
 
+## Description
+
+Unfezant is a large, pheasant-like bird Pokémon with long, rounded wings, a broad fanned tail, and sharp yellow eyes framed by a curved beak. Males display a striking bright-pink ribbon-like mask trailing back from their forehead along with a vivid green breast and slate-gray wings, while females are sleekly feathered in warm brown with a pale cream belly and a short head crest. Both sexes stand on sturdy, three-toed gray-pink legs.
+
 Dramatically dimorphic, male Unfezant flaunt sweeping crimson masks to intimidate rivals, while plain-plumaged females boast superior aerial stamina and agility. Swinging its ornate head ribbons in menacing arcs, a male challenges intruders while fiercely guarding only its bonded trainer against outsiders. Unovan falconers note a curious paradox: the flashy showpiece captures crowds, yet the understated hen rules the high sky. Sightings of a mated pair wheeling together over canyons are hailed as omens of victory.
 
 ## Family
@@ -44,3 +48,4 @@ Unfezant features Big Pecks, the Uncommon ability Super Luck, and the Hidden Abi
 
 - **Sky Attack** *(Rare)* — A devastating 140-power Flying-type dive that pairs a high critical-hit rate with a 30% flinch chance.
 - **Night Slash** *(Uncommon)* — A swift Dark-type slash with a boosted critical-hit ratio that synergizes cleanly with Super Luck.
+

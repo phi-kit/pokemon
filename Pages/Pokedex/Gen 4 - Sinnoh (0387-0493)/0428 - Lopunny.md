@@ -2,6 +2,10 @@
 
 ![Lopunny](../../../Images/gen4/0428.jpg)
 
+## Description
+
+Lopunny is a tall, slender bipedal rabbit Pokémon with sleek medium-brown fur and voluminous, cloud-like cream fluff accenting its wrists, ankles, brows, and the tips of its extraordinarily long, drooping ears. Its narrow waist and graceful limbs contrast with the thick tufts crowning its head and its delicate pink nose and expressive dark eyes. A small, fluffy brown-and-cream tail sits at its lower back, completing its elegant, agile profile.
+
 Deceptively gentle until threatened, Lopunny sheds its winter coat twice a year to weave remarkably warm, plush garments while delivering lightning-fast ear strikes against intruders. Keenly sensitive to danger, it grooms its velvety fur obsessively so matted hair never slows its sprint across open meadows. Veteran coordinators admire its poised elegance, yet competitive folklore famously reminds challengers that behind that serene expression lies a fierce kickboxer capable of toppling steel-plated giants.
 
 ## Family
@@ -47,3 +51,4 @@ Lopunny's standard Abilities are Cute Charm, which can infatuate contact attacke
 - **High Jump Kick** *(Rare)* — Leaps into a 130-power Fighting-type knee strike that costs half the user's max HP in crash damage if it misses.
 - **Healing Wish** *(Rare)* — Sacrifices Lopunny to completely heal the HP and cure any status condition of its replacement teammate.
 - **Switcheroo** *(Uncommon)* — Swaps held items with the target faster than the eye can follow—famously used with Klutz to hand foes crippling items.
+

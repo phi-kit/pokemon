@@ -2,6 +2,10 @@
 
 ![Mothim](../../../Images/gen4/0414.jpg)
 
+## Description
+
+Mothim is a slender, winged moth Pokémon with a fuzzy black body, pale-tan fuzzy thorax, and two sweeping feathery orange antennae curving back from its head. Its four broad, scalloped wings are pale creamy-yellow accented with vivid orange-and-black banded patterns and circular eye-like spots along the lower hindwings. Six delicate black legs tuck beneath its thorax as its wide wingspan dominates its airy silhouette.
+
 Shedding every scrap of its juvenile cloak, male Burmy soar into the night as Mothim, restless nomads that never bother building nests of their own. Driven by an insatiable sweet tooth, they dart from blossom to blossom and brazenly raid Combee hives for golden nectar while guards slumber. Forest rangers jokingly dub them tuxedoed highwaymen, forever one wingbeat ahead of furious Vespiquen patrols. Whenever golden-barked honey trees glint beneath Sinnoh's moon, a faint flutter of orange scales usually means a feast is already underway.
 
 ## Family
@@ -46,3 +50,4 @@ Mothim has Swarm as its standard Ability, boosting Bug-type moves by 50% when HP
 
 - **Quiver Dance** *(Rare)* — A graceful dance that boosts Special Attack, Special Defense, and Speed by one stage apiece.
 - **Lunge** *(Uncommon)* — Lunges at full force for 80 physical Bug-type damage while lowering the target's Attack by one stage.
+

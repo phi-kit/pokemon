@@ -2,6 +2,10 @@
 
 ![Finizen](../../../Images/gen9/0963.jpg)
 
+## Description
+
+Finizen is a sleek, streamlined dolphin Pokémon with glossy sky-blue skin on its back, a pale white underside, and a bright pink, heart-shaped ring encircling its tail base. Its smooth, rounded snout leads up to cheerful, dark-blue eyes and a small dorsal fin along its back. Slender blue flippers and a broad, forked tail fluke complete its playful aquatic profile.
+
 Sporting a playful, buoyant demeanor, Finizen races alongside Paldean fishing boats and leaps through coastal swells using a buoyant ring of water around its tail. That water ring doubles as an acoustic sensor, letting whole pods communicate over miles of open surf through ultrasonic clicks and whistles. Sailors consider a Finizen escort an omen of calm seas, though few realize this cheerful dolphin harbors a secret worthy of a golden-age comic book.
 
 ## Family
@@ -43,3 +47,4 @@ Finizen has only one Ability, Water Veil, which prevents it from ever being burn
 
 - **Flip Turn** *(Uncommon)* — Attacks the target with a nimble Water-type strike and immediately switches out to a party teammate.
 - **Aqua Jet** *(Uncommon)* — Darts forward at +1 priority for quick physical Water-type damage.
+

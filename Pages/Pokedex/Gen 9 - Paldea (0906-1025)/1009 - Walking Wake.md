@@ -2,6 +2,10 @@
 
 ![Walking Wake](../../../Images/gen9/1009.jpg)
 
+## Description
+
+Walking Wake is a tall, bipedal, theropod-like dragon Pokémon with sleek cyan-blue scales, a long, muscular tail, and a massive, flowing mane of dark violet-purple fur sweeping down its back. Crowning its sharp reptilian snout is a towering, translucent crystal-blue crest shaped like a jagged, diamond-framed crown above fierce, glowing golden-red eyes. Twin white, ribbon-like plumes trail from its waist, complementing its powerful, clawed hind legs and slender forelimbs.
+
 Walking Wake straddles surging rivers on powerful bipedal hind legs, a feathered theropod bearing a striking likeness to the sketch of an imagined beast in the Scarlet Book. Its Protosynthesis ignites under harsh sun while Hydro Steam erupts with scorching force even through searing heat. Though unmistakably tied to Suicune, its existence baffles historians because Johto's Burned Tower birthed the Legendary Beasts only centuries ago. Many theorists conclude Area Zero's crystals manifested a prehistoric vision dreamed up by ancient explorers.
 
 ## Family
@@ -45,3 +49,4 @@ Walking Wake has only Protosynthesis (Rare, shared among Ancient Paradox Pokémo
 - **Hydro Steam** *(Unique)* — Walking Wake's signature 80-power special Water-type attack blasts boiling water that gains a 50% power boost in harsh sunlight instead of being weakened.
 - **Draco Meteor** *(Uncommon)* — Calls down meteors for 130-power Dragon-type STAB damage at the cost of a two-stage Special Attack drop.
 - **Flamethrower** *(Uncommon)* — Scorches Steel- and Grass-type foes with sun-boosted Fire coverage.
+

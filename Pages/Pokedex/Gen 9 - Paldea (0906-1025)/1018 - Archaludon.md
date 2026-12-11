@@ -2,6 +2,10 @@
 
 ![Archaludon](../../../Images/gen9/1018.jpg)
 
+## Description
+
+Archaludon is a large, angular, quadrupedal metallic dragon Pokémon with sleek, navy-blue and brushed-silver steel armor plates shaped like the sweeping girders of a suspension bridge. Its long, slender neck arches forward to a sharp, red-crested mechanical head with glowing yellow eyes, while tall, truss-like silver wing pylons rise from its back. Four sturdy, pillar-like armored legs and a tapering, cable-lined tail give it an unmistakable architectural silhouette.
+
 Exposed to Metal Alloy's intense metallic energy, Duraludon evolves into Archaludon, a towering skyscraper dragon that plants all four limbs to resemble a gleaming suspension bridge. It gathers static electricity along its span to unleash Electro Shot—firing instantly under rain—while Stamina hardens its frame under barrage. Roaming rugged mountain gorges to tunnel for mineral veins, it stands motionless during storms as lightning charges its rails. Unova engineers joke that Skyarrow Bridge's blueprints borrowed straight from Archaludon's balanced trusswork.
 
 ## Family
@@ -46,3 +50,4 @@ Archaludon has Stamina (Rare), which raises its Defense by one stage every time 
 - **Electro Shot** *(Unique)* — Archaludon's signature 130-power special Electric-type move raises its Special Attack by one stage on turn one before firing on turn two—or boosts and fires immediately in a single turn during rain.
 - **Body Press** *(Uncommon)* — Turns Archaludon's massive 130 Defense—and any Stamina boosts—into a devastating Fighting-type physical attack.
 - **Draco Meteor** *(Uncommon)* — Calls down 130-power Dragon-type STAB meteors for huge burst damage.
+

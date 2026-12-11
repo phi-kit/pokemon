@@ -2,6 +2,10 @@
 
 ![Remoraid](../../../Images/gen2/0223.jpg)
 
+## Description
+
+Remoraid is a sleek, light-gray fish with a streamlined, torpedo-shaped body, a forked tail fin, and a protruding tubular snout. Two dark-gray stripes encircle its midsection, and a large white crest-like dorsal fin sweeps back along its spine. Wide, round black eyes sit near the front of its tapered head.
+
 Clinging tightly beneath Mantine's broad wings to scavenge floating scraps, Remoraid hides an astonishing secret beneath its modest frame: a sniper's eye. By gulping water and blasting it through compressed gills, it can snipe airborne insects out of the sky from over three hundred feet away. Veteran anglers nickname it the 'Six-Shooter of the Reef,' nodding to its ballistic precision—and the baffling evolutionary leap that turns a sleek fish into a living artillery cephalopod.
 
 ## Family
@@ -43,3 +47,4 @@ Remoraid has Hustle and the Rare Ability Sniper, which increases critical-hit da
 
 - **Water Spout** *(Rare)* — Unleashes a torrential blast of water hitting both foes, reaching 150 base power when at full HP.
 - **Lock-On** *(Uncommon)* — Takes dead aim at the target so that the user's next attack is guaranteed not to miss.
+

@@ -2,6 +2,10 @@
 
 ![Magmortar](../../../Images/gen4/0467.jpg)
 
+## Description
+
+Magmortar is a hefty, broad-shouldered bipedal Pokémon with vivid crimson and golden-yellow flame-patterned skin, a plump striped belly, and billowing pinkish-red plumes of hair-like fire erupting from its head and shoulders. Its beak-like yellow mouth and fierce eyes sit beneath two prominent fiery brow tufts, while a dark-gray collar rings its neck. Most distinctively, its thick forearms end in massive, rounded black-and-pink cannon barrels with clawed rims.
+
 Dwelling deep within active volcanic craters, Magmortar transforms its forearms into twin biological cannons that blast compressed fireballs exceeding 3,600 degrees Fahrenheit. Thick soot and acrid smoke billow from its barrel-like wrists with every volley, yet when hunting smaller prey it carefully dials back its heat so its catch is not reduced to instant ash. Foundry smiths near volcanic peaks whisper that ancient artisans once traded embers for Magmortar's steady furnace-breath to temper legendary blades.
 
 ## Family
@@ -44,3 +48,4 @@ Magmortar has Flame Body as its standard Ability, giving contact attackers a 30%
 - **Lava Plume** *(Uncommon)* — Unleashes an 80-power inferno of scarlet flames hitting all adjacent Pokémon with a 30% chance to inflict burns.
 - **Fire Blast** *(Uncommon)* — Fires an intense 110-power kanji-shaped blast of flame with a 10% chance to burn.
 - **Clear Smog** *(Rare)* — Launches a never-missing Poison-type cloud that wipes away all of the target's stat changes.
+

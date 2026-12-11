@@ -2,6 +2,10 @@
 
 ![Dipplin](../../../Images/gen9/1011.jpg)
 
+## Description
+
+Dipplin is a small, round Pokémon resembling a glossy, bright crimson-red candied apple coated in glistening, translucent syrup with a wooden stick jutting from the top. Peeking out from two openings in the apple are a pair of tiny, chartreuse-green, worm-like wyrm heads with bright yellow eyes, small leafy crests, and a curled green tail tip sticking out the base. Droplets of thick red syrup cling to its smooth, shiny exterior.
+
 Actually two wyrm creatures sharing a single candy-coated Syrupy Apple in seamless symbiosis, Dipplin extends its head from the top while a hidden partner peeks out the tail end. By coating its fruit shell in fragrant layers produced inside its body, it unleashes Supersweet Syrup to drop foes' evasiveness and Syrup Bomb to mire them in sticky sugar. Kitakami orchardists prize its shed glaze for festival candied apples, though pranksters warn that biting an unripe Dipplin's apple brings swift twin dragon bites.
 
 ## Family
@@ -46,3 +50,4 @@ Dipplin introduces the signature Ability Supersweet Syrup (Unique to Dipplin and
 - **Syrup Bomb** *(Unique)* — Signature to Dipplin and Hydrapple, this Grass-type special attack coats the target in sticky candy syrup that lowers its Speed by one stage for three consecutive turns.
 - **Recover** *(Uncommon)* — Restores up to half of Dipplin's max HP, capitalizing on its Eviolite-boosted defenses.
 - **Dragon Pulse** *(Uncommon)* — Fires an 85-power shock wave of draconic energy for reliable special STAB damage.
+

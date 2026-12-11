@@ -2,6 +2,10 @@
 
 ![Slowpoke](../../../Images/gen1/0079.jpg)
 
+## Description
+
+Slowpoke is a plump, low-slung pink quadrupedal creature resembling a cross between a hippopotamus and a salamander, with four short legs ending in single blunt white claws. It has curled, rounded ears, wide vacant eyes with tiny black pupils, and a broad, blunt cream-colored muzzle. A long, thick pink tail tapers smoothly to a pale cream tip.
+
 Notorious for taking five full seconds to register pain, Slowpoke lounges along riverbanks dipping its sweet, sap-oozing tail into the water to lure unsuspecting prey. Even when a fish or Shellder clamps down, it often misses the bite entirely until hours later, drifting in a tranquil haze. Scholars and seaside storytellers alike debate whether its vacant stare masks profound psychic detachment—some insist Slowpoke perceives time so slowly that storms pass like mere blinks. Its shed tails regrow effortlessly and remain prized as a savory delicacy.
 
 ## Family
@@ -47,3 +51,4 @@ Slowpoke has Oblivious (Uncommon, preventing infatuation, Taunt, and Intimidate)
 
 - **Slack Off** *(Rare)* — Lazily lounges to immediately restore 50% of its maximum HP.
 - **Teleport** *(Rare)* — Pivots out at -6 priority to safely bring in a fragile teammate while triggering Regenerator.
+

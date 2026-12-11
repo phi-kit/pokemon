@@ -2,6 +2,10 @@
 
 ![Pancham](../../../Images/gen6/0674.jpg)
 
+## Description
+
+Pancham is a small, stocky bipedal panda Pokémon with a round cream-colored head, dark charcoal-gray shoulders and legs, and a plump cream belly. Large dark patches encircle its fierce, upturned eyes beneath round black ears, and a small pointed tuft of fur sticks up from its crown. A bright green leaf stem protrudes horizontally from the corner of its frowning mouth.
+
 Determined to appear intimidating, Pancham scowls constantly while chewing a sprig of bamboo, yet instantly melts into an embarrassed grin whenever someone pats its head. Behind its tough-guy swagger lies earnest Iron Fist training that keeps Scrappy brawlers sharper than their size suggests. Trainers joke that a Pancham's leaf is a rite of passage rather than mere fashion. Bamboo-grove lore insists only cubs who guard that leaf without dropping it earn respect.
 
 ## Family
@@ -44,3 +48,4 @@ Pancham has the Uncommon Iron Fist (boosting punching moves by 20%) and Mold Bre
 - **Parting Shot** *(Rare)* — Originally the signature move of the Pancham line in Generation 6, lowering the target's Attack and Special Attack by one stage before immediately switching the user out.
 - **Circle Throw** *(Rare)* — Hurls the target with a Fighting-type throw that forces a wild battle to end or drags out a random opposing party member in trainer battles.
 - **Sky Uppercut** *(Uncommon)* — Delivers a soaring Fighting-type uppercut—boosted by Iron Fist—that can even strike targets mid-Bounce or mid-Fly.
+

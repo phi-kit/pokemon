@@ -2,6 +2,10 @@
 
 ![Ogerpon](../../../Images/gen9/1017.jpg)
 
+## Description
+
+Ogerpon is a small, bipedal humanoid Pokémon draped in a layered, dark-green leafy cloak with bright orange-and-gold trim and a ruffled, petal-like collar. Its true face beneath its iconic, oversized, stylized oni mask is a petite, pale-green visage with large, sparkling golden-orange eyes, tiny dark horns, and a sweet expression. Depending on the ornate mask worn—Teal, Wellspring, Hearthflame, or Cornerstone—its silhouette is topped by vibrant, carved wooden-and-gemstone features in green, blue, red, or gray.
+
 Once feared across Kitakami as a menacing oni, Ogerpon is actually a shy, playful Grass-type who channels four Tera-crystal masks crafted long ago by a kind mask maker. Depending on whether she dons the Teal, Wellspring, Hearthflame, or Cornerstone Mask, her Ivy Cudgel shifts elemental fury while Embody Aspect awakens after Terastallization. Though villages shunned her after the Loyal Three stole her treasures and slew her human companion, restored records have since cleared her name, turning the Mask Festival into a joyful homecoming.
 
 ## Family
@@ -48,3 +52,4 @@ Ogerpon's base Ability changes with its equipped mask: Defiant (Teal Mask), Wate
 - **Ivy Cudgel** *(Unique)* — Ogerpon's signature 100-power physical attack has a high critical-hit ratio and changes type to match its mask—Grass (Teal), Water (Wellspring), Fire (Hearthflame), or Rock (Cornerstone).
 - **Spiky Shield** *(Rare)* — Shields Ogerpon from incoming moves for the turn while damaging contact attackers for 1/8 of their max HP.
 - **Horn Leech** *(Uncommon)* — Drains the target's energy for 75-power physical Grass-type STAB damage, healing Ogerpon for half the damage dealt.
+

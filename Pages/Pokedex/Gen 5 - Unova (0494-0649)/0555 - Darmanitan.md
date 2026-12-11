@@ -2,6 +2,10 @@
 
 ![Darmanitan](../../../Images/gen5/0555.jpg)
 
+## Description
+
+Darmanitan is a hulking, broad-shouldered ape-like Pokémon with vivid crimson fur, massive forearms, and a pale cream face framed by huge, flaring flame-shaped yellow eyebrows. Three yellow oval markings line its wide chest, and its broad jaw splits into a fierce, toothy grimace beneath glowing eyes. Short, sturdy legs and oversized three-fingered hands give it a top-heavy, crouching posture.
+
 Fueled by an internal blaze surpassing two thousand degrees, Darmanitan delivers roaring punches heavy enough to demolish armored trucks in a single strike. When battered near collapse, its Zen Mode awakens: it seals its flames inside, hardens into an immovable stone idol, and channels psychic clarity to mend its fighting spirit. Scholars and ruins-explorers speculate that the weathered statues flanking Unova's sunken desert castles were inspired by Darmanitan meditating through centuries of drifting sand.
 
 ## Family
@@ -48,3 +52,4 @@ Darmanitan's standard ability is the Uncommon Sheer Force, boosting moves with s
 - **Flare Blitz** *(Uncommon)* — A blistering 120-power Fire-type attack that becomes ridiculously strong under Sheer Force off Darmanitan's 140 base Attack.
 - **Belly Drum** *(Rare)* — Halves Darmanitan's HP to maximize Attack to +6—also instantly triggering Zen Mode in a single turn.
 - **Superpower** *(Uncommon)* — A 120-power Fighting-type smash that lowers the user's Attack and Defense by one stage after impact.
+

@@ -2,6 +2,10 @@
 
 ![Pecharunt](../../../Images/gen9/1025.jpg)
 
+## Description
+
+Pecharunt is a tiny, hovering, spherical Pokémon encased within a glossy, split, peach-shaped pale-pink shell that parts down the center to reveal a shadowed, dark-purple interior. Nestled inside the parted halves is a small, round, jet-black head with large, glowing, mischievous yellow-ringed eyes, a tiny dark grin, and a purple, swirling mist-like tuft atop its crown. Wispy, dark-magenta toxic vapors curl softly around the base of its smooth, fruit-like shell.
+
 Nestling inside a split peach shell, Pecharunt is a selfish Mythical Pokémon that kneads toxic Binding Mochi to enslave anyone foolish enough to take a bite. Victims fall under Poison Puppeteer, dancing and shouting 'Mochi!' while doing its bidding, though it originally crafted the treats to win affection from the elderly couple who raised it. Kitakami lore recasts the Peach Boy fable as a cautionary tale: the sweet-faced tyrant behind the Loyal Three now rests dormant, waiting for fresh greed to stir.
 
 ## Family
@@ -46,3 +50,4 @@ Pecharunt exclusively possesses the signature Ability Poison Puppeteer (Unique).
 - **Malignant Chain** *(Unique)* — Pecharunt's signature 100-power special Poison-type attack wraps the foe in toxic chains with a 50% chance to badly poison—automatically triggering Poison Puppeteer's confusion as well.
 - **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before pivoting out, leveraging Pecharunt's massive 160 Defense.
 - **Recover** *(Uncommon)* — Restores up to half of Pecharunt's max HP, sustaining it as a remarkably bulky defensive pivot.
+

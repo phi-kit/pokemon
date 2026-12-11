@@ -2,6 +2,10 @@
 
 ![Tyrunt](../../../Images/gen6/0696.jpg)
 
+## Description
+
+Tyrunt is a small, bipedal theropod dinosaur Pokémon with a chunky, reddish-brown body, pale gray underside, and a jagged ring of crisp white feathers encircling its neck. Its oversized, boxy head features a powerful white lower jaw lined with sharp teeth, deep orange eyes, and a bold orange crown-like crest jutting from its brow. Tiny two-clawed forelimbs contrast with its sturdy, muscular hind legs and thick, tapered tail.
+
 Revived from ancient Jaw Fossils, Tyrunt struts about with the spoiled temper of a prehistoric prince, casually biting through solid steel beams whenever displeased. Though scholars agree it was remarkably fierce for its size, modern trainers often mistake its playful nips for affection until armor plates start snapping. Paleontologists playfully theorize that wild Tyrunt packs behaved like unruly royal heirs, testing their jaws on fallen trunks to prove dominance before adolescence.
 
 ## Family
@@ -45,3 +49,4 @@ Tyrunt's standard ability is the Rare Strong Jaw, introduced in Generation 6 to 
 - **Head Smash** *(Rare)* — Unleashes a cataclysmic 150-base-power Rock-type headbutt that inflicts half of the damage dealt as recoil.
 - **Crunch** *(Uncommon)* — Chomps down with sharp fangs for Strong Jaw-boosted Dark-type damage and a 20% chance to lower the target's Defense.
 - **Dragon Claw** *(Uncommon)* — Slashes the opponent with sharp claws for reliable 80-base-power physical Dragon-type STAB damage.
+

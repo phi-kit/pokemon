@@ -2,6 +2,10 @@
 
 ![Golisopod](../../../Images/gen7/0768.jpg)
 
+## Description
+
+Golisopod is a hulking, heavily armored bipedal isopod Pokémon encased in thick, angular plates of pale lavender-gray chitin, layered like samurai armor across its broad shoulders, chest, and flared waist. Six limbs extend from its torso: two massive, heavily plated primary arms ending in sharp white claws, two smaller folded secondary arms tucked against its purple-plated abdomen, and two stout, heavily armored legs. Fierce, glowing yellow-slit eyes peer from beneath a sweeping, horned white-and-gray visor-like head crest.
+
 Emerging from Wimpod's armored chrysalis, Golisopod wields six gleaming limbs and blades sharp enough to cleave thick steel plating—even slicing seawater cleanly in two with a single First Impression strike. Despite its samurai-like ferocity, it retreats to quiet sea caves to meditate whenever battles grow unfavorable, activating its Emergency Exit instinct with cold pragmatism. Maritime lore respects Golisopod less as a brute than as a calculating ronin of the abyss, never ashamed to live and strike another day.
 
 ## Family
@@ -43,3 +47,4 @@ Golisopod has the Unique Ability Emergency Exit, functionally mirroring Wimp Out
 
 - **First Impression** *(Rare)* — A high-power +2 priority Bug-type physical attack originally signature to Golisopod that only succeeds on the first turn the user enters battle.
 - **Liquidation** *(Uncommon)* — A strong Water-type physical attack with a 20% chance to lower the target's Defense.
+

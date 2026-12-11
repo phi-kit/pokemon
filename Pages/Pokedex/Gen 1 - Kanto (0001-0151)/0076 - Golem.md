@@ -2,6 +2,10 @@
 
 ![Golem](../../../Images/gen1/0076.jpg)
 
+## Description
+
+Golem is a massive, dense sphere of tightly interlocking, faceted dark gray-brown rock plates forming a heavy, boulder-like shell around its torso. Emerging from this rocky carapace are a stout reptilian olive-gray head with fierce red eyes and a wide fanged jaw, two thick three-clawed arms, and two heavy, pillar-like three-clawed legs. Its compact, heavily armored frame looks built like a living rolling fortress.
+
 Encased in a boulder-like shell that it sheds once a year, Golem rolls down steep mountains along carved troughs so it can avoid crashing into homes below. Its rocky hide can withstand dynamite blasts without a scratch, though it detonates itself in emergencies to launch upward. Trainers have long noted that Graveler only achieves this massive, reptilian form when traded alongside a Machoke—a popular community theory holds that the two exchange armored shells and extra limbs mid-transfer. Over time, its discarded plates crumble into fertile mineral soil.
 
 ## Family
@@ -51,3 +55,4 @@ Golem features Rock Head (Rare), Sturdy (Uncommon), and Sand Veil (Uncommon). Al
 - **Explosion** *(Rare)* — A devastating 250-power blast that becomes an Electric-type nuke when wielded by Galvanize Alolan Golem.
 - **Steamroller** *(Rare)* — Crushes the opponent with its rolling body for 65 base Bug damage with a 30% flinch chance, dealing double damage to Minimize users.
 - **Double-Edge** *(Uncommon)* — Rams the foe for 120 base Normal damage with zero recoil when paired with Rock Head.
+

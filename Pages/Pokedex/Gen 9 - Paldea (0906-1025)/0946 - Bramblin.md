@@ -2,6 +2,10 @@
 
 ![Bramblin](../../../Images/gen9/0946.jpg)
 
+## Description
+
+Bramblin is a compact, spherical tumbleweed Pokémon formed from a tightly tangled mass of dry, dark-brown thorny twigs and branches. Deep within the hollow center of its woody lattice glow two small, pale-yellow eyes set against a shadowed inner void. Jagged, uneven sprigs protrude in every direction, giving it a prickly, irregular silhouette.
+
 Born when a wandering soul unable to pass into the afterlife became tangled in dry desert grass, Bramblin tumbles endlessly wherever arid winds carry it. It has no control over its destination, rolling across canyons and scrublands while detesting anything that might soak its brittle twigs. Travelers across dusty plateaus occasionally hear faint sighs drifting from bouncing brushwood, fueling ghost stories about lost pioneers hitching rides on the breeze. With Wind Rider, every desert squall only makes this eerie Grass-and-Ghost drifter faster.
 
 ## Family
@@ -44,3 +48,4 @@ Bramblin has the signature Ability Wind Rider (Unique to its line), granting imm
 
 - **Rapid Spin** *(Uncommon)* — Spins rapidly to deal Normal-type damage, clear entry hazards from its side of the field, and raise its Speed by one stage.
 - **Astonish** *(Uncommon)* — Startles the target with a sudden Ghost-type strike that carries a 30% chance to cause flinching.
+

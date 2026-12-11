@@ -2,6 +2,10 @@
 
 ![Lombre](../../../Images/gen3/0271.jpg)
 
+## Description
+
+A bipedal, mossy-green amphibian with a pale teal belly, lanky limbs, and a large, notched lily pad balanced atop its head like a wide-brimmed hat. Prominent pink lips curve beneath sleepy, half-lidded eyes, and webbed hands end in two thick clawed digits. Dark green markings run along its forearms and shins.
+
 Emerging from muddy riverbanks after sunset, mischievous Lombre delights in tugging anglers’ bobbers from beneath the surface just to watch startled fishers yank empty lines. Its slick, moss-coated skin and bowl-crowned silhouette have fooled countless dusk travelers into mistaking it for a small human child crouching by the reeds. Echoing ancient river-spirit folklore, clever fishermen leave sweet berries along shoreline rocks as peaceful bribes before casting nets. Beneath its playful pranks, it quietly grazes on slippery underwater algae.
 
 ## Family
@@ -44,3 +48,4 @@ Lombre retains both rain-focused Abilities, Swift Swim (Uncommon) and Rain Dish 
 
 - **Fake Out** *(Uncommon)* — A +3 priority Normal-type slap that only works on the user's first turn out, guaranteeing a flinch on non-immune targets.
 - **Hydro Pump** *(Uncommon)* — Blasts the opponent with a high-pressure torrent of water for heavy Water-type special damage.
+

@@ -2,6 +2,10 @@
 
 ![Togedemaru](../../../Images/gen7/0777.jpg)
 
+## Description
+
+Togedemaru is a small, nearly spherical hedgehog-like Pokémon with a plump silver-gray body, a bright white belly, and a patchwork of triangular brown, yellow, and white markings across its flanks. Two small, rounded gray ears, tiny dark eyes, pink circular cheek pouches, and a button nose give its face a cheerful look. A single long, metallic silver spine resembling a lightning rod extends backward from the top of its head, backed by a row of shorter gray quills along its spine.
+
 Unable to generate large electrical charges independently, Togedemaru raises the long conductive spine on its back like a lightning rod during tropical storms to siphon power into its cheek pouches. When startled, its normally smooth fur stiffens into steel-hard quills capable of delivering shocking, prickly counterattacks. Island folklore treats a congregation of rolling Togedemaru on coastal ridges as a natural storm barometer, while naturalists marvel at how this Pikachu-like rodent evolved metallic armor to thrive in Alola's thunderous squalls.
 
 ## Family
@@ -46,3 +50,4 @@ Togedemaru features the Uncommon Ability Iron Barbs, Lightning Rod, and the Hidd
 
 - **Zing Zap** *(Rare)* — Togedemaru's signature-style Electric-type physical attack that crashes into the target with a 30% chance to cause flinching.
 - **Spiky Shield** *(Rare)* — A Grass-type protective move that blocks incoming attacks and inflicts damage on foes that make direct contact.
+

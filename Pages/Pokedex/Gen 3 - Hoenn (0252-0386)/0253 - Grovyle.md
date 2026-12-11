@@ -2,6 +2,10 @@
 
 ![Grovyle](../../../Images/gen3/0253.jpg)
 
+## Description
+
+A sleek, agile reptilian biped with bright green scales, a reddish-pink belly, and a broad dark green band encircling its waist. Long, serrated emerald leaves sprout from its wrists, the back of its head, and the twin fronds of its tail. Its sharp, angular snout and keen yellow eyes give it a streamlined, predatory silhouette.
+
 Cloaked in broad, overlapping leaves that vanish seamlessly into dense jungle foliage, Grovyle rules the upper canopy with unmatched acrobatic precision. Its powerfully muscled thighs launch it across dizzying chasms between ancient branches, making it nearly impossible to track in its native forest. Hoenn folklore speaks of an emerald phantom that guards hidden forest relics and slips through shadows faster than the eye can follow. Trackers rarely spot the creature itself, finding only a single severed leaf drifting down from silent treetops.
 
 ## Family
@@ -43,3 +47,4 @@ Grovyle retains Overgrow to amplify its Grass-type attacks in a pinch. Its Hidde
 
 - **Leaf Blade** *(Uncommon)* — Originally a signature move of the Treecko line, this physical Grass-type slash cuts the target with razor leaves and boasts a heightened critical-hit ratio.
 - **X-Scissor** *(Uncommon)* — Slashes the opponent in an X-shaped strike with its arm blades, delivering reliable Bug-type physical coverage.
+

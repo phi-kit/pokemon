@@ -2,6 +2,10 @@
 
 ![Pichu](../../../Images/gen2/0172.jpg)
 
+## Description
+
+Pichu is a tiny, pale-yellow rodent with a disproportionately large head, a stubby body, and short limbs. Oversized, diamond-shaped ears edged thickly in black angle upward from its crown, matching the black ruff around its neck and its small, lightning-jagged black tail. Round pink cheek pouches and dark, shiny oval eyes accent its petite face.
+
 Still too young to regulate the electric sacs inside its rosy cheeks, Pichu accidentally crackles with stray sparks whenever it gets startled, thrilled, or bursts into giggles. In meadows after rainstorms, playful groups touch tails together to compare charges, sending harmless golden showers dancing across the grass. Folklore calls a Pichu's first controlled thunderbolt a coming-of-age milestone, much like a child learning to steady a trembling hand. Trainers quickly learn to keep rubber gloves handy before offering belly rubs.
 
 ## Family
@@ -47,3 +51,4 @@ Pichu's standard Ability is Static, giving contact attackers a 30% chance of par
 
 - **Volt Tackle** *(Rare)* — A signature Electric-type charge unique to the Pikachu line that deals 120 base power damage with one-third recoil and a 10% paralysis chance.
 - **Nasty Plot** *(Uncommon)* — Stimulates the brain with mischievous thoughts to sharply raise the user's Special Attack by two stages.
+

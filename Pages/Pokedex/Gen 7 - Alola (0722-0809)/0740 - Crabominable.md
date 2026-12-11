@@ -2,6 +2,10 @@
 
 ![Crabominable](../../../Images/gen7/0740.jpg)
 
+## Description
+
+Crabominable is a massive, shaggy, yeti-crab Pokémon covered in thick, tufted white fur that cloaks its bulky torso, broad shoulders, and four stout, blue-clawed legs. Its enormous, heavy white pincers are tipped with sky-blue and pale-yellow knuckle plates, while its face displays a pale-blue snout, a jutting underbite with a single fang, and heavy-lidded eyes beneath a fluffy white brow. Smaller dark-blue plates accent its waist and knees.
+
 In its relentless quest to conquer Alola's tallest summit, a Crabrawler that wandered into Mount Lanakila's blizzards adapted into Fighting- and Ice-type Crabominable. Thick white fur insulates its frame while freezing gas chills its pincers, letting its reckless haymakers shatter glacial walls and trigger avalanches. Mountaineers tell bittersweet folklore of the 'Yeti Crab,' noting it throws punches before noticing what stands ahead. Even after reaching the snowline, it stubbornly swings at howling winds, perhaps forgetting why it climbed.
 
 ## Family
@@ -43,3 +47,4 @@ Crabominable retains Hyper Cutter, the Uncommon Ability Iron Fist, and the Uncom
 
 - **Ice Hammer** *(Unique)* — Crabominable's signature Ice-type physical punch that deals massive damage—boosted by Iron Fist—at the cost of lowering its own Speed by one stage.
 - **Crabhammer** *(Rare)* — A powerful Water-type pincer strike with an elevated critical-hit ratio.
+

@@ -2,6 +2,10 @@
 
 ![Sandslash](../../../Images/gen1/0028.jpg)
 
+## Description
+
+Sandslash is a hunched, agile bipedal pangolin covered in pale yellow hide with a smooth white underbelly and a dense mantle of long, overlapping brown-tan quills bristling from its head and back. Its pointed ears, narrow fierce eyes, and tapered snout give it a sharp-featured face. Massive, curved twin white claws extend from both its hands and feet, counterbalanced by a short, thick yellow tail.
+
 Across jagged scrubland, Sandslash races through brush with hardened dorsal spikes and curved claws that snap cleanly in battle only to regrow stronger overnight. It climbs gnarled trees to ambush prey from above, curling into a whirling thicket of needles on descent. Desert smiths once collected its shed quills to forge resilient arrowheads, while campfire legends warn that an ancient Sandslash burrows beneath Mount Moon, sharpening its blades against veins of raw iron.
 
 ## Family
@@ -48,3 +52,4 @@ Sandslash features Sand Veil (Uncommon) for sandstorm evasion and the Rare Hidde
 
 - **Crush Claw** *(Rare)* — Rends the target with sharp claws for 75 base Normal damage, boasting a 50% chance to reduce Defense.
 - **Rapid Spin** *(Uncommon)* — Removes Spikes, Stealth Rock, and binding traps while boosting the user's Speed by one stage.
+

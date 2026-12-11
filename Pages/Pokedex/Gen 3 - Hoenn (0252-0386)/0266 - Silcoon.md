@@ -2,6 +2,10 @@
 
 ![Silcoon](../../../Images/gen3/0266.jpg)
 
+## Description
+
+A smooth, spherical cocoon wrapped tightly in glossy white silk threads that anchor outward from its sides in thin strands. Small tufts of silk puff out around its rounded perimeter, giving it a slightly fuzzy silhouette. Only a single narrow slit reveals its two glowing red eyes with dark pupils.
+
 Anchored securely to shaded branches by taut, glistening strands, Silcoon conserves every ounce of vitality within its thick white cocoon while preparing for metamorphosis. Each sunrise, it sips tiny droplets of morning dew condensed across its outer silk, requiring no other nourishment as its body reshapes. Through narrow slits in the weave, two watchful red eyes track passing footsteps in eerie silence. Petalburg hikers treat spotting dew-jeweled Silcoon at dawn as a quiet blessing for patience and steady growth.
 
 ## Family
@@ -42,3 +46,4 @@ Silcoon's sole Ability is Shed Skin (Uncommon), giving it a 30% chance at the en
 ### Signature, Rare & Uncommon Attacks
 
 - **Harden** *(Uncommon)* — Stiffens its silken cocoon to raise its Defense stat by one stage, reflecting its purely defensive pupa stage.
+

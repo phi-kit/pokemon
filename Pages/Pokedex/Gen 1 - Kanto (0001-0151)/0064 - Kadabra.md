@@ -2,6 +2,10 @@
 
 ![Kadabra](../../../Images/gen1/0064.jpg)
 
+## Description
+
+Kadabra is a lean, bipedal golden-yellow psychic humanoid with a pointed fox-like snout, long upright ears, and a massive, drooping white mustache framing its mouth. A bold crimson five-pointed star adorns its forehead, paired with three wavy red markings across its brown-armored abdomen and brown shoulder pauldrons. Its long, thick bushy tail is banded in brown, and it clutches a bent silver spoon in its right hand.
+
 Clutching a silver spoon that focuses its crackling alpha waves, Kadabra radiates a psychic field strong enough to reverse nearby clocks and warp shadows across television screens. Those standing too close suffer sudden migraines as their senses fray under its silent pressure. Yet its eerie aura pales beside the infamous Kanto urban legend recorded in early Pokédexes: that the very first Kadabra was once a psychic boy who awoke transformed.
 
 ## Family
@@ -43,3 +47,4 @@ Kadabra retains Synchronize (Uncommon), Inner Focus (Uncommon), and the Rare Hid
 
 - **Kinesis** *(Unique)* — Exclusive to Kadabra and Alakazam; bends a spoon to distract the target and lower its accuracy by one stage.
 - **Miracle Eye** *(Rare)* — Removes Dark-type immunity to Psychic moves and resets the target's evasion boosts.
+

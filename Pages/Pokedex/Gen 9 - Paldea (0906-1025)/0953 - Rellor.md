@@ -2,6 +2,10 @@
 
 ![Rellor](../../../Images/gen9/0953.jpg)
 
+## Description
+
+Rellor is a tiny, reddish-brown dung beetle Pokémon perched upside down atop a large, rough, spherical ball of dark brown mud and clay. Its compact, segmented insect body has pale yellow markings, wide white-and-black eyes, and a ridged brown horn-like crest on its head. Six small, dark jointed legs grip and balance tightly against the surface of its oversized mud sphere.
+
 Across Paldea's arid scrublands, this tiny Rolling Pokémon painstakingly sculpts a sphere of mud mixed with psychic-infused dirt, guarding the orb as fiercely as its own life. It rolls the ball backward with its hind legs to compress the clay while building the psychic energy required for evolution. Desert nomads claim you can judge a drought's severity by how tightly Rellor packs its sphere, and folklorists call the mud ball a living chrysalis.
 
 ## Family
@@ -43,3 +47,4 @@ Rellor has Compound Eyes (Uncommon), boosting the accuracy of its moves by 30%. 
 
 - **Lunge** *(Uncommon)* — Lunges at the target at full force for Bug-type damage while reliably lowering the target's Attack by one stage.
 - **Rollout** *(Uncommon)* — Continually rolls into the target for up to five turns, doubling in Rock-type power with each consecutive hit.
+

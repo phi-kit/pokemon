@@ -2,6 +2,10 @@
 
 ![Virizion](../../../Images/gen5/0640.jpg)
 
+## Description
+
+Virizion is a lithe, graceful antelope-like Pokémon with a slender bright-green body, a white belly and chest, and sleek, knee-high green boot-like leg markings. Two long, sweeping green horns with pale-yellow interiors arch gracefully back from its narrow head, accented by vivid pink-tipped leaf collars sprouting from its shoulders. Delicate pointed hooves and a poised, slender neck complete its elegant silhouette.
+
 Darting through sunlit clearings faster than the eye can track, Virizion slices foes cleanly with blades of light sprouting from its head horns. Alongside Cobalion and Terrakion, it shielded wild herds from human conflict, earning reverence in Moor of Icirrus folklore. Ballads describe its emerald silhouette leaping over thorny thickets without snapping a single branch. Though regal and aloof in demeanor, Virizion swiftly tests trainers whose hearts harbor reckless cruelty toward woodland life.
 
 ## Family
@@ -44,3 +48,4 @@ Virizion shares the Swords of Justice's Rare ability Justified, converting incom
 
 - **Sacred Sword** *(Rare)* — Virizion's signature 90-power Fighting-type blade attack that cuts cleanly through opposing Defense and evasion boosts.
 - **Leaf Blade** *(Uncommon)* — Slashes the opponent with sharpened Grass-type energy for 90 physical damage and an increased critical-hit ratio.
+

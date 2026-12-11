@@ -2,6 +2,10 @@
 
 ![Doublade](../../../Images/gen6/0680.jpg)
 
+## Description
+
+Doublade consists of two floating, twin broadswords whose silvery blades are edged with dark steel and sheathed in matching pink-and-gold ornate scabbards. Each hilt features a single glowing pink eye embedded in its crossguard and a long, trailing pale-pink ribbon extending from the pommel. The two blades hover side by side at sharp angles, united by a shared dark metallic crest behind their hilts.
+
 Upon evolving, Honedge splits into two twin blades that coordinate telepathically, weaving an impenetrable flurry of alternating slashes without pausing for breath. Clashing their hilts together produces a resonant metallic chime that intimidates foes long before a strike lands. Veterans of Kalosian battle chateaus tell tales of matched Doublade pairs forged for twin royal bodyguards, claiming the two blades still finish each other's unspoken sword forms centuries after their masters fell.
 
 ## Family
@@ -46,3 +50,4 @@ Doublade retains the Rare No Guard as its only ability, guaranteeing 100% accura
 - **Sacred Sword** *(Rare)* — Slices with twin blades for Fighting-type damage that completely ignores the target's Defense and evasion boosts.
 - **Autotomize** *(Rare)* — Strips away excess metal to sharply boost Speed by two stages and dramatically lighten Doublade's weight.
 - **Iron Head** *(Uncommon)* — Slams the foe with hardened steel for 80-base-power Steel-type STAB damage and a 30% chance to cause flinching.
+

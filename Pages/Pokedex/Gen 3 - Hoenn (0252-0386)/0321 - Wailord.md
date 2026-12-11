@@ -2,6 +2,10 @@
 
 ![Wailord](../../../Images/gen3/0321.jpg)
 
+## Description
+
+A colossal, blimp-like whale with an elongated, cylindrical navy-blue upper body and a deeply ridged cream underside stretching its entire length. Four pale white spots dot its broad back behind tiny, dark eyes and a wide, gentle grin. Long, sweeping pectoral fins and a massive forked tail fluke anchor its streamlined oceanic silhouette.
+
 Stretching nearly fifty feet from snout to fluke, Wailord dives ten thousand feet beneath the waves on a single breath and herds entire schools of fish into its cavernous mouth. Pods breach in thunderous unison, sending shockwaves rolling across bays to stun prey before they sink back into abyssal blue. Curious scholars have long marveled at its weirdly buoyant, low-density bulk—fueling playful rumors that a dry Wailord might drift skyward like an airship if it ever forgot the sea.
 
 ## Family
@@ -44,3 +48,4 @@ Wailord keeps Water Veil (Uncommon) and Oblivious as standard Abilities, with Pr
 - **Water Spout** *(Rare)* — Wailord's signature 150-power Water-type spread attack at full HP, devastating opposing teams when paired with Speed support.
 - **Soak** *(Uncommon)* — Drenches the target in water, changing its typing to pure Water.
 - **Heavy Slam** *(Uncommon)* — Leverages Wailord's huge weight to crush lighter opponents for Steel-type damage.
+

@@ -2,6 +2,10 @@
 
 ![Dodrio](../../../Images/gen1/0085.jpg)
 
+## Description
+
+Dodrio is a tall, muscular flightless three-headed bird with a bulky dark-brown feathered body, long powerful tan legs with sharp black talons, and three pink-and-cream plume-like tail feathers fanning from its rump. Three long necks support distinct heads—each crowned with a dramatic black V-shaped crest, fierce dark eyes, and a long, sharp pale beak. Black bands encircle its ankles, accentuating its swift, towering silhouette.
+
 When Doduo evolves into Dodrio, one original head splits into two, creating a triad embodying joy, sadness, and anger that bickers endlessly over food and strategy. If all three stop arguing long enough to agree, Dodrio sprints across savannas at forty miles per hour while its three hearts and lungs sustain extraordinary stamina. Steppe herders joke that the rarest sight in nature is a silent Dodrio, claiming its fleeting moments of triple harmony always precede sudden bursts of devastating speed.
 
 ## Family
@@ -45,3 +49,4 @@ Dodrio features Run Away, Early Bird (Uncommon, waking up in half the turns), an
 - **Tri Attack** *(Rare)* — Dodrio's classic three-headed attack dealing 80 base Normal damage with a 20% chance to burn, freeze, or paralyze.
 - **Jump Kick** *(Rare)* — Delivers a high-speed 100-power Fighting kick with crash damage if it misses.
 - **Drill Peck** *(Rare)* — Executes a reliable 80-power Flying strike without recoil.
+

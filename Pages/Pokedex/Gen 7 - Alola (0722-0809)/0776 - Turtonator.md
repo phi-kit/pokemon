@@ -2,6 +2,10 @@
 
 ![Turtonator](../../../Images/gen7/0776.jpg)
 
+## Description
+
+Turtonator is a heavy, bulky tortoise-like Pokémon with a thick, spiked dark-red and yellow carapace shaped like a jagged, octagonal mine studded with blunt yellow-tipped cones. Its long, angular red snout ends in a square tip with two nostrils, set below fierce yellow-ringed eyes and a sweeping, spiked red-and-yellow crest. Thick, banded charcoal-gray limbs, clawed hands, and a heavy, spiked tail support its upright, armored frame.
+
 Inhabiting active volcanoes, Turtonator feeds on sulfur and molten minerals that accumulate as a volatile, explosive crust across its spiked carapace. Because its armored back detonates violently at the slightest physical shock—a signature defense known as Shell Trap—it must expel excess fire and fumes through its nostrils and vulnerable belly port. Alolan mountaineers pass down cautionary tales of travelers mistaking slumbering Turtonator for slag boulders, fueling local folklore that certain calderas are living minefields guarding ancient volcanic craters.
 
 ## Family
@@ -44,3 +48,4 @@ Turtonator has the Uncommon Ability Shell Armor, protecting it from critical hit
 
 - **Shell Trap** *(Unique)* — Turtonator's signature Fire-type special move that primes its explosive shell at the start of the turn and detonates for massive spread damage if hit by a physical attack.
 - **Dragon Pulse** *(Uncommon)* — A Dragon-type special shockwave unleashed from the user's mouth.
+

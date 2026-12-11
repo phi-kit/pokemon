@@ -2,6 +2,10 @@
 
 ![Porygon2](../../../Images/gen2/0233.jpg)
 
+## Description
+
+Porygon2 is a smooth, glossy, rounded duck-like figure colored bright coral-red and sky-blue, completely free of sharp angles. Its spherical head features a smooth blue beak and wide circular eyes, connected by a short neck to a plump, egg-shaped body. Smooth, curved blue-and-red limbs and a short upright blue tail complete its seamless, streamlined silhouette.
+
 Engineered with advanced self-learning software for planetary exploration, Porygon2 rapidly absorbs new knowledge and even displays spontaneous, quirky gestures its creators never coded. Because its upgraded frame resists vacuum conditions yet lacks true flight, scientists watch it bob effortlessly through zero-gravity chambers like an inquisitive digital waterfowl. Tech folklore whispers that its unscripted curiosity marks the moment pure code awakened a nascent soul, quietly outgrowing the rigid blueprints of its laboratory birth.
 
 ## Family
@@ -43,3 +47,4 @@ Porygon2 boasts three high-impact Abilities: the Uncommon Trace (copying the foe
 - **Conversion 2** *(Rare)* — Exclusive to the Porygon line, dynamically alters the user's type to resist or be immune to the last move that struck it.
 - **Tri Attack** *(Uncommon)* — Fires a tri-elemental beam with a 20% chance to burn, freeze, or paralyze the target.
 - **Trick Room** *(Uncommon)* — Twists dimensions for five turns so that slower Pokémon move first.
+

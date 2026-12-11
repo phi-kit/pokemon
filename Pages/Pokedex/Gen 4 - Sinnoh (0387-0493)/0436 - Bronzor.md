@@ -2,6 +2,10 @@
 
 ![Bronzor](../../../Images/gen4/0436.jpg)
 
+## Description
+
+Bronzor is a flat, circular, disc-shaped metallic Pokémon with a smooth teal-blue bronze surface accented by six raised round rivets arranged symmetrically around its outer rim. Its face sits at the center of the disc, composed of a round, bulbous nose-like knob flanked by two large yellow eyes with dark-teal irises. The reverse side features a raised geometric tree-like relief pattern etched into the dark-blue metal.
+
 Unearthed from ancient tombs, Bronzor resembles a tarnished bronze mirror whose intricate back patterns once held sacred meaning in forgotten rituals. Researchers discovered it absorbs ambient humidity and reflects faint psychic impressions, though its hollow metallic body contains no traditional organs. Archaeologists debate whether it served as an oracle's looking glass, while popular fan theories suggest its mirror surface once captured the memories of Sinnoh's earliest kings before awakening with eerie sentience.
 
 ## Family
@@ -45,3 +49,4 @@ Bronzor has Levitate, an Uncommon Ability granting immunity to Ground-type moves
 
 - **Gyro Ball** *(Uncommon)* — Spins at high velocity to deal up to 150 Steel-type power, growing stronger the slower the user is relative to the target.
 - **Extrasensory** *(Uncommon)* — Attacks with an odd, unseeable psychic power for 80 damage and a 10% chance to make the target flinch.
+

@@ -2,6 +2,10 @@
 
 ![Magby](../../../Images/gen2/0240.jpg)
 
+## Description
+
+Magby is a small, plump, crimson-red bipedal creature with a rounded yellow belly, stubby clawed hands, and a short tapering tail. A thick, bumpy row of rounded red knobs crowns the top of its head, framing wide black eyes and a prominent yellow duck-like beak. Small yellow bands accent its neck and ankles.
+
 Thriving beside bubbling volcanic vents, Magby maintains a body temperature exceeding eleven hundred degrees Fahrenheit, letting tiny embers drift lazily from its mouth with every calm breath. When vigorous, it exhales clean yellow sparks, whereas dark, sooty smoke warns trainers that the little fire-breather is exhausted. Hot-spring caretakers watch wild Magby with fond respect, passing down island lore that their playful naps beneath bedrock keep mountain baths simmering all winter.
 
 ## Family
@@ -43,3 +47,4 @@ Magby has Flame Body, risking a burn on physical attackers and halving Egg hatch
 
 - **Lava Plume** *(Uncommon)* — Engulfs all adjacent Pokémon in scarlet magma with a 30% burn chance.
 - **Belly Drum** *(Rare)* — Halves its own HP to max out its Attack stat to +6 stages.
+

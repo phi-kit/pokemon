@@ -2,6 +2,10 @@
 
 ![Deino](../../../Images/gen5/0633.jpg)
 
+## Description
+
+Deino is a small, quadrupedal dragon Pokémon with a stocky sky-blue body, black leg markings, and a thick, shaggy mop of dark-black fur completely covering its head and obscuring its eyes. A jagged, violet-tinted spike rises from the top of its furry hood, and its wide mouth shows tiny white teeth. Four stubby, three-toed legs and a short tail complete its stout, blindfolded silhouette.
+
 Born completely blind, Deino navigates dark mountain caverns by lunging and biting at every stone, root, and passerby within reach. Only by tasting and gnawing unfamiliar shapes does it build a mental map of its jagged territory, leaving trainers covered in bruises. Old dragon-tamer legends advise wearing thick leather gauntlets before offering a single Berry ration to a hatchling. Beneath that shaggy blue fringe lies a restless instinct that memorizes scent long before sight ever awakens.
 
 ## Family
@@ -45,3 +49,4 @@ Deino's sole ability is the Uncommon Hustle, which increases its physical Attack
 
 - **Head Smash** *(Rare)* — A reckless 150-power Rock-type crash further supercharged by Hustle's 50% Attack multiplier.
 - **Dragon Rush** *(Uncommon)* — Charges with menacing Dragon-type force for 100 base power and a 20% flinch chance.
+

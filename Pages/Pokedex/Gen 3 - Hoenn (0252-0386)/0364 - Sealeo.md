@@ -2,6 +2,10 @@
 
 ![Sealeo](../../../Images/gen3/0364.jpg)
 
+## Description
+
+A stout, whiskered sea lion with smooth sky-blue fur, a pale cream belly, and a thick mane of long, shaggy white whiskers cascading down its chest. Small dark eyes and a rounded pink nose sit atop its broad muzzle, flanked by tiny pointed ears. Four wide, flat blue flippers and a forked tail fin support its bulky, streamlined frame.
+
 Sealeo tests every unfamiliar object by spinning and balancing it atop its sensitive snout, memorizing scent and texture before accepting it as food or toy. While ungainly across jagged ice sheets, it glides effortlessly through freezing currents to patrol its coastal herd's hunting grounds. Harbor folklore fondly notes that playful Sealeo often juggle curled-up Spheal on their noses—a seemingly whimsical game that sharpens young pups' balance for stormy ocean swells.
 
 ## Family
@@ -44,3 +48,4 @@ Sealeo keeps Thick Fat (Uncommon) and Ice Body (Uncommon) as standard Abilities,
 
 - **Ice Ball** *(Uncommon)* — Attacks continuously for up to five turns with exponentially increasing Ice-type physical power.
 - **Brine** *(Uncommon)* — A Water-type attack that doubles in power to 130 if the target's HP is at or below half.
+

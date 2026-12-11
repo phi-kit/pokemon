@@ -2,6 +2,10 @@
 
 ![Grotle](../../../Images/gen4/0388.jpg)
 
+## Description
+
+Grotle is a bulky, quadrupedal tortoise Pokémon with a light-green body, a pale-yellow underbelly and lower jaw, and four thick legs ending in three white claws each. Its broad, domed yellow shell is divided into ridged plates with a brown rim and supports two dense green bushes sprouting on either side of its back. Its heavy head features red eyes set beneath a prominent brow, an angled beak-like snout, and a short green tail at the rear.
+
 Wandering quietly through ancient woodlands, Grotle grows hardy shrubs across its hardened earthen shell, offering sweet berries and nuts that smaller forest Pokémon happily nibble. It remembers the locations of hidden, crystal-clear springs and generously carries thirsty companions on its broad back to drink. Sinnoh rangers celebrate Grotle as a walking oasis of mutualism, while woodland folklore insists that following its unhurried, moss-dampened trail always leads lost travelers back toward fresh water.
 
 ## Family
@@ -43,3 +47,4 @@ Grotle retains Overgrow as its standard Ability, an Uncommon starter trait that 
 
 - **Curse** *(Uncommon)* — For non-Ghost users like Grotle, lowers Speed by one stage while raising both Attack and Defense by one stage.
 - **Leech Seed** *(Uncommon)* — Plants draining seeds on the target that siphon one-eighth of its maximum HP at the end of every turn to heal the user.
+

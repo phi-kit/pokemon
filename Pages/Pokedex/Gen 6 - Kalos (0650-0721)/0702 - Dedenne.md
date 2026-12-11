@@ -2,6 +2,10 @@
 
 ![Dedenne](../../../Images/gen6/0702.jpg)
 
+## Description
+
+Dedenne is a tiny, plump bipedal rodent Pokémon with warm golden-orange fur, a round pale-cream belly, and a smooth white muzzle. Its large, round black ears and curved, pronged black whiskers resemble radio antennae, contrasting with its bright red circular cheek pouches and glossy dark eyes. A long, sleek black tail tapers to a flat, jagged lightning-bolt tip behind its compact body.
+
 Its delicate, dish-shaped whiskers function as living transceivers, allowing Dedenne to exchange faint radio signals with distant kin across miles of forest and city skyline. Because its own body generates very little electricity, it creeps into human homes at night and jams its conductive tail into wall outlets to siphon power into its cheek pouches. Local folk wisdom blames this pint-sized rodent for every unexplained brownout, and utility workers swear whole neighborhoods of attic-dwelling Dedenne coordinate blackouts over secret frequency bands.
 
 ## Family
@@ -45,3 +49,4 @@ Dedenne has Pickup and the Uncommon Cheek Pouch as standard abilities, with Chee
 - **Nuzzle** *(Rare)* — Introduced in Generation 6, this Electric-type contact move nuzzles the target with electrified cheeks to guarantee paralysis while bypassing Taunt.
 - **Parabolic Charge** *(Rare)* — Discharges an Electric-type shockwave hitting all adjacent Pokémon and restoring Dedenne's HP by half of the total damage dealt.
 - **Play Rough** *(Uncommon)* — Strikes with a physical Fairy-type tackle that has a 10% chance to reduce the target's Attack stat.
+

@@ -2,6 +2,10 @@
 
 ![Lucario](../../../Images/gen4/0448.jpg)
 
+## Description
+
+Lucario is a tall, lean bipedal jackal-like Pokémon with cobalt-blue fur, a cream-colored shaggy torso, and sleek black fur forming its shorts-like thighs, arms, paws, and a sharp mask across its intense crimson eyes. Four black aura-sensing appendages drape behind its head like dreadlocks beneath tall, pointed blue ears, while conical steel-gray spikes jut from its chest and the backs of its paws. Digitigrade blue legs, a slender tail, and an upright posture accentuate its disciplined, athletic frame.
+
 Reading the thoughts and movements of opponents through subtle aura ripples, Lucario strikes from over half a mile away in spirit before closing in with lethal precision. Its spiked paws channel concentrated aura spheres born of fierce discipline and unwavering loyalty to virtuous trainers. Immortalized in legends of the Aura Guardians, Lucario remains the subject of enduring folklore claiming it only reveals its true strength to hearts completely free of deceit.
 
 ## Family
@@ -50,3 +54,4 @@ Lucario has Steadfast, an Uncommon trait that boosts Speed upon flinching, and I
 - **Aura Sphere** *(Rare)* — Originally Lucario's iconic signature-style move; fires a blast of concentrated aura for 80 special Fighting-type damage that never misses.
 - **Extreme Speed** *(Rare)* — Charges at blinding velocity for 80 physical Normal-type damage with +2 priority, outpacing nearly every other priority move.
 - **Meteor Mash** *(Rare)* — Delivers a comet-hard 90-power Steel-type punch with a 20% chance of raising the user's Attack by one stage.
+

@@ -2,6 +2,10 @@
 
 ![Skeledirge](../../../Images/gen9/0911.jpg)
 
+## Description
+
+Skeledirge is a massive, quadrupedal crocodilian Pokémon with a white skull-like face, bright red armored plates, and black geometric markings running along its back and flanks. Billowing orange-red flames erupt from the sides of its jaws, while a small, glowing fiery bird sits perched directly on the tip of its snout. Its broad body features multicolored triangular patterns along its sides, sturdy four-clawed legs, and a long, heavy, flame-tipped tail.
+
 When Crocalor's fiery nest finally hatched, the flame spirit perched on its snout gained an independent soul, guiding Skeledirge's booming aria in battle. Its resonant Torch Song sends shimmering, spirit-bound waves that scorch enemies while soothing weary allies with gentle warmth. During Paldea's autumn festivals, families light marigold candles in its honor, believing the tiny ember-bird actually ferries lost spirits home through the melody's glowing embers.
 
 ## Family
@@ -46,3 +50,4 @@ Skeledirge carries Blaze as its standard Ability and Unaware (Rare) as its Hidde
 - **Torch Song** *(Unique)* — Skeledirge's signature sound-based Fire-type move scorches the target with scorching flames while raising its own Special Attack by one stage.
 - **Hex** *(Uncommon)* — A relentless Ghost-type attack whose base power doubles from 65 to 130 if the target is afflicted with a status condition.
 - **Slack Off** *(Uncommon)* — Restores up to half of Skeledirge's maximum HP, giving it dependable longevity as a defensive wall.
+

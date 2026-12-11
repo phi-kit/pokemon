@@ -2,6 +2,10 @@
 
 ![Timburr](../../../Images/gen5/0532.jpg)
 
+## Description
+
+Timburr is a small, stout humanoid Pokémon with pale gray skin, bulky rounded shoulders, and thick pink-red vein-like bands bulging across its forehead and arms. Its wide face features heavy-lidded eyes, a round pink nose, and a prominent crest of three rounded bumps on its head. It carries a rectangular, light-brown wooden beam slung over its shoulder.
+
 Timburr hefts squared timber beams nearly three times its own body weight, swaggering across building sites eager to lend a hand. The moment it can hoist a massive log without breaking a sweat, evolution draws near. Carpenter guilds pass down affectionate lore that each Timburr bonds with its first plank like a knight's sword, while playful tavern rumors pit its bulging forehead veins against Machop in endless regional lifting rivalries.
 
 ## Family
@@ -43,3 +47,4 @@ Timburr features Guts (boosting Attack by 50% when statused) and the Uncommon ab
 
 - **Drain Punch** *(Uncommon)* — A Fighting-type punch that drains energy from the target, healing the user for half of the damage dealt.
 - **Dynamic Punch** *(Uncommon)* — A wild 100-power punch that always confuses the target if it lands, further boosted by Iron Fist.
+

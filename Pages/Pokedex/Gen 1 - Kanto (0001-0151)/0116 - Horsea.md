@@ -2,6 +2,10 @@
 
 ![Horsea](../../../Images/gen1/0116.jpg)
 
+## Description
+
+Horsea is a tiny, delicate sky-blue seahorse with a long, slender cylindrical snout, large crimson eyes, and a triple-pointed pale crest fanning backward from the sides of its head. Its ribbed pale-cream belly curves smoothly downward into a long, tightly coiled spiral tail. A single translucent white fan-shaped dorsal fin flutters neatly on its back.
+
 Anchoring its tightly curled tail around coral branches to resist roaring ocean currents, Horsea flutters a single translucent dorsal fin to hover or swim backward with effortless grace. When startled by larger marine predators, it fires precise jets of pitch-black ink from its tubular snout and vanishes into the murky cloud. Coastal fishermen say schools of Horsea gather beneath moonlit piers to dance in gentle eddies, an auspicious omen of calm seas ahead.
 
 ## Family
@@ -43,3 +47,4 @@ Horsea has Swift Swim (Uncommon, doubling Speed in rain) and Sniper (Rare, boost
 
 - **Octazooka** *(Rare)* — Sprays ink for 65 base special Water damage with a 50% chance to lower the opponent's accuracy.
 - **Dragon Pulse** *(Uncommon)* — Fires a shockwave of draconic energy for 85 base special Dragon damage.
+

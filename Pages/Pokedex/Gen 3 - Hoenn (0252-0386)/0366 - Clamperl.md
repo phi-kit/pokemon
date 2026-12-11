@@ -2,6 +2,10 @@
 
 ![Clamperl](../../../Images/gen3/0366.jpg)
 
+## Description
+
+A small, hard-shelled bivalve encased in a thick, ridged sky-blue shell with jagged, tooth-like edges and a pair of small yellow studs on its lower valve. Inside its slightly parted shell rests a large, glossy pink pearl adorned with a serene, smiling face and rosy cheeks. Soft, dark-blue flesh cushions the glowing orb within its armored halves.
+
 Anchored along dim ocean shelves, Clamperl seals its soft turquoise body behind twin armored valves thick enough to deflect crushing abyssal pressure and predatory jaws. Once in a lifetime, it nurtures a radiant pearl said to amplify psychic energy tenfold—an heirloom fiercely sought by mystics and treasure divers alike. Deep-water lore cautions seekers never to pry open a resting shell, whispering that a Clamperl's pearl shares arcane resonance with the bouncing orbs carried by Spoink.
 
 ## Family
@@ -43,3 +47,4 @@ Clamperl's standard Ability is Shell Armor (Uncommon), preventing critical hits,
 
 - **Shell Smash** *(Rare)* — Lowers Defense and Special Defense by one stage to sharply raise Attack, Special Attack, and Speed by two stages each.
 - **Clamp** *(Uncommon)* — Snaps its thick shell shut on the target, trapping it and dealing residual damage for four to five turns.
+

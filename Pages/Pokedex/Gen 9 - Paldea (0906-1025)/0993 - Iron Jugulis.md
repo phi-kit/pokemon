@@ -2,6 +2,10 @@
 
 ![Iron Jugulis](../../../Images/gen9/0993.jpg)
 
+## Description
+
+Iron Jugulis is a large, hovering, three-headed robotic dragon Pokémon with glossy, dark navy-blue metallic plating, glowing magenta collar rings, and black digital visors showing bright cyan-pink LED eyes. Six rigid, angular, jet-black wings edged with neon-pink energy panels fan out symmetrically behind its sleek torso. Its twin auxiliary heads serve as armored arm-like appendages, while a segmented metallic tail trails beneath it.
+
 Gliding effortlessly on hovering thrusters, Iron Jugulis resembles a sleek, emotionless Hydreigon forged from brushed steel and neon circuitry. It shows neither mercy nor rage, methodically leveling structures with concentrated dark-energy beams from its three glowing heads. A notorious tabloid cited in the Violet Book famously claimed it was born after a Hydreigon fell in love with a machine, though sober researchers see a grim war-drone from a hollow future. Beneath its cold glass visors, not a single spark of biological warmth remains.
 
 ## Family
@@ -45,3 +49,4 @@ Iron Jugulis has only Quark Drive (Rare, shared among Future Paradox Pokémon). 
 - **Hurricane** *(Uncommon)* — Engulfs the target in a 110-power Flying-type STAB tempest with a 30% chance to confuse.
 - **Snarl** *(Uncommon)* — Hits all opposing Pokémon with a Dark-type STAB sound wave that lowers their Special Attack by one stage.
 - **Tailwind** *(Uncommon)* — Whips up a tailwind that doubles its team's Speed for four turns.
+

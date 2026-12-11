@@ -2,6 +2,10 @@
 
 ![Arceus](../../../Images/gen4/0493.jpg)
 
+## Description
+
+Arceus is a majestic, towering quadrupedal equine-like Pokémon with a sleek snowy-white body, a striated dark-gray underbelly and neck, and four slender, pointed legs tipped with golden hooves. Its most striking anatomical feature is a colossal, golden cross-shaped wheel studded with four glowing emerald-green gems that encircles its midsection. A long, flowing white mane sweeps back from its refined gray-faced head, framed by pointed ears, fierce crimson eyes with green sclerae, and a sweeping white-and-gray tail.
+
 Mythology proclaims that Arceus hatched from a solitary egg amid primordial nothingness before shaping the cosmos with a thousand unseen arms. Changing elemental affinities through its mystical Plates, it birthed Dialga, Palkia, Giratina, and the Lake Guardians from its Hall of Origin above Mt. Coronet. To reconcile how a mortal trainer could ever hold such omnipotence inside a Poké Ball, scholars and fans alike embrace the revelation that any captured Arceus is merely one humble avatar sent to witness humanity.
 
 ## Family
@@ -47,3 +51,4 @@ Arceus's sole Ability is Multitype, a Unique signature Ability that changes Arce
 - **Judgment** *(Unique)* — Arceus's signature move; releases countless shots of 100-power special light whose type dynamically changes to match the Plate held by Arceus (and becomes super-effective via Legend Plate in Legends: Arceus).
 - **Extreme Speed** *(Rare)* — Charges at blinding speed for 80 physical Normal-type power with +2 priority, powering Arceus's iconic 'Extreme Killer' sweeping sets.
 - **Recover** *(Uncommon)* — Instantly regenerates half of Arceus's massive maximum HP, supporting its unmatched versatility across all 18 types.
+

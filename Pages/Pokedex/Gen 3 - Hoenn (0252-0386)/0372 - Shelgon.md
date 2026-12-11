@@ -2,6 +2,10 @@
 
 ![Shelgon](../../../Images/gen3/0372.jpg)
 
+## Description
+
+A heavy, rounded quadruped encased almost entirely in a thick, smooth ivory-white armored shell segmented along its back and flanks. Only a narrow shadowed opening at the front reveals its fierce yellow eyes peeking out between overlapping white plates. Four stubby, dark-gray clawed feet protrude from beneath its rigid, cocoon-like carapace.
+
 Encased within an iron-hard carapace of bone-like cells, Shelgon endures a silent, fasting pupation while extraordinary transformations unfold in darkness. It neither eats nor wanders far, rolling sluggishly across cavern floors as stored energy fuels the unseen growth of wings beneath its heavy armor. Explorers near Meteor Falls report hearing low, rhythmic tremors inside shedding shells—a breathless sign that a patient dreamer is nearly ready to burst free.
 
 ## Family
@@ -43,3 +47,4 @@ Shelgon's standard Ability is Rock Head (Uncommon) to block recoil damage, while
 
 - **Double-Edge** *(Uncommon)* — Delivers 120-power physical Normal damage with zero recoil under Rock Head.
 - **Dragon Claw** *(Uncommon)* — Slashes the opponent with sharp draconic claws for reliable Dragon-type physical damage.
+

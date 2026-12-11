@@ -2,6 +2,10 @@
 
 ![Magcargo](../../../Images/gen2/0219.jpg)
 
+## Description
+
+Magcargo is a heavy, coiled lava snail with a bright-red molten body dripping along the ground and glowing yellow eyes beneath raised brows. Resting on its back is a large, cracked, spiral-shaped gray rock shell with glowing orange fissures radiating from within. Fiery orange flames and wisps of heat curl outward from the edges of its brittle, volcanic shell.
+
 Encased in a fragile shell of cooled lava that flakes at a touch, Magcargo houses an inner core burning at eighteen thousand degrees Fahrenheit—hotter than the surface of the sun. Whenever raindrops strike its scorching back, they hiss instantly into blinding steam across volcanic slopes. Fans and physicists alike marvel at this walking paradox, playfully theorizing that Magcargo's porous crust radiates an invisible thermal barrier so trainers can somehow travel beside a miniature star.
 
 ## Family
@@ -46,3 +50,4 @@ Magcargo carries Magma Armor, Flame Body, and the Uncommon Hidden Ability Weak A
 - **Shell Smash** *(Rare)* — Cracks its volcanic shell to raise Attack, Special Attack, and Speed by two stages at the cost of Defense and Special Defense.
 - **Lava Plume** *(Uncommon)* — Erupts in molten rock hitting all adjacent Pokémon with a high 30% burn rate.
 - **Guard Swap** *(Rare)* — Swaps all Defense and Special Defense stat changes between Magcargo and its target.
+

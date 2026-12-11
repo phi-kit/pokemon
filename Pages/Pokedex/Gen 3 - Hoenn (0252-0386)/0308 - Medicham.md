@@ -2,6 +2,10 @@
 
 ![Medicham](../../../Images/gen3/0308.jpg)
 
+## Description
+
+A lithe, humanoid biped with a gray torso, bright crimson-pink harem pants marked with yellow dots, and matching crimson-pink sleeves. A tall, bulbous red crest studded with three vertical yellow spots rises from its head above slender, serious eyes and red-rimmed lips. Delicate gray feet and hands emerge from its flared, ornamental limbs.
+
 Having perfected ascetic yoga, Medicham awakens a sixth sense that lets it blend seamlessly into mountain mists and read an opponent's intent before a muscle twitches. It drifts across battlefields in hypnotic, dance-like arcs, slipping past blows and striking pressure points infused with focused psychokinetic energy. Dojo masters study its fluid cadence like living calligraphy, swearing that a truly enlightened Medicham answers not the swing of a fist, but the fleeting thought that summoned it.
 
 ## Family
@@ -48,3 +52,4 @@ Medicham—and Mega Medicham—possesses Pure Power (Unique to Meditite and Medi
 - **High Jump Kick** *(Uncommon)* — A devastating 130-power Fighting-type strike that hits with absurd force under Pure Power, risking crash damage on a miss.
 - **Zen Headbutt** *(Uncommon)* — Focuses psychic energy into its forehead for Psychic-type physical damage with a 20% flinch chance.
 - **Acupressure** *(Rare)* — Applies pressure to a key point to sharply raise one random stat of the user or an ally by two stages.
+

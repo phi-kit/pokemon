@@ -2,6 +2,10 @@
 
 ![Spinarak](../../../Images/gen2/0167.jpg)
 
+## Description
+
+Spinarak is a small, round green arachnid with a plump abdomen and six yellow-and-black banded legs. On its back, two black spots and a dark curved line form a distinct face-like marking that contrasts with its actual face in front. Its real head features two small black eyes, a pale lower mandible, and a single sharp white horn on its forehead.
+
 Spinning silk tough enough to snare heavy prey, Spinarak hangs motionless for days until twilight settles, reading every vibration along its strands to identify whatever blundered into the trap. Its yellow-and-black abdomen bears an unsettling face-like pattern that startles pecking birds long enough for it to strike with toxic fangs. Forest folklore teaches lost hikers to watch Spinarak webs at dawn, believing the direction of the tightest anchor-thread points toward sheltered hollows. Patience is its deadliest weapon, turning silent branches into invisible snares.
 
 ## Family
@@ -44,3 +48,4 @@ Spinarak features Swarm and Insomnia as standard Abilities. Its Rare Hidden Abil
 
 - **Spider Web** *(Rare)* — Ensnares the foe in sticky silk strands, preventing it from fleeing or switching out of battle.
 - **Sticky Web** *(Rare)* — Weaves a sticky hazard across the opposing side of the field that lowers the Speed of grounded foes switching in.
+

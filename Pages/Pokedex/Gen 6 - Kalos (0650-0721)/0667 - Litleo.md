@@ -2,6 +2,10 @@
 
 ![Litleo](../../../Images/gen6/0667.jpg)
 
+## Description
+
+Litleo is a compact, quadrupedal lion cub Pokémon with a warm dark-brown coat, light tan belly, and tan paws. A bright, flame-shaped tuft of crimson-orange fur rises proudly from the top of its round head, matching the fluffy reddish tuft at the tip of its short tail. Large rounded ears, a broad tan muzzle, and expressive amber-brown eyes give its face a bold, youthful profile.
+
 Whenever Litleo squares up against a formidable rival, its tufted mane ignites with intense heat fueled by sheer fighting spirit. Young cubs soon leave their birth pride to roam alone, honing Moxie and Rivalry instincts across windswept plains. Savanna storytellers say a wandering Litleo's mane crackles brightest on chilly nights as if remembering the warmth of its family. Trainers cherish its stubborn spark as the first flare of royalty.
 
 ## Family
@@ -45,3 +49,4 @@ Litleo has Rivalry and Unnerve as standard abilities, the latter preventing oppo
 - **Noble Roar** *(Rare)* — Introduced with the Litleo line, this intimidating roar lowers both the target's Attack and Special Attack by one stage.
 - **Overheat** *(Uncommon)* — Unleashes a full-power 130-base-power Fire-type blast that sharply lowers Litleo's Special Attack by two stages afterward.
 - **Incinerate** *(Uncommon)* — Scorches opposing Pokémon with Fire-type damage and destroys any Berries or Gems they are holding.
+

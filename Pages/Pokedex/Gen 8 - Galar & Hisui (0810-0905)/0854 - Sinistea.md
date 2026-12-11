@@ -2,6 +2,10 @@
 
 ![Sinistea](../../../Images/gen8/0854.jpg)
 
+## Description
+
+Sinistea is a tiny, floating ghost Pokémon composed of swirling, translucent violet-purple liquid swirling inside an ornate, chipped white-and-blue porcelain teacup. Two bright, round yellow eyes and a small, crooked mouth float within the ghostly tea, while a single wispy purple tendril curls outward from the rim. Its compact silhouette is accented by delicate blue scroll patterns along the cup's exterior.
+
 Born when a lonely soul possessed a cup of cold, leftover black tea, Sinistea drifts through shadowy Galarian parlors searching for someone careless enough to take a sip. Though its taste is wretchedly bitter and drains life force from unwary drinkers, antique collectors prize the rare authentic specimens stamped beneath their porcelain rims. Tavern lore insists that if a teacup clinks softly in an empty cupboard at midnight, a Sinistea is merely checking whether the household still remembers proper tea etiquette.
 
 ## Family
@@ -48,3 +52,4 @@ Sinistea's standard Ability is Weak Armor (Uncommon), which lowers Defense by on
 
 - **Shell Smash** *(Rare)* — Lowers both defenses by one stage to sharply boost Attack, Special Attack, and Speed by two stages.
 - **Strength Sap** *(Rare)* — Lowers the target's Attack by one stage and heals Sinistea by an amount equal to the target's Attack stat.
+

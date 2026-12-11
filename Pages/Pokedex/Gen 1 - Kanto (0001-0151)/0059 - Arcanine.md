@@ -2,6 +2,10 @@
 
 ![Arcanine](../../../Images/gen1/0059.jpg)
 
+## Description
+
+Arcanine is a massive, regal canine quadruped with rich orange fur patterned in jagged black tiger-like stripes along its muscular flanks and legs. A voluminous, flowing cream-colored mane cascades over its head, chest, and shoulders, matched by fluffy cream tufts along its ankles and a huge, billowing cream tail. Sharp dark eyes, pointed ears, and a strong fanged muzzle give it an imposing, lion-like silhouette.
+
 Revered in ancient scrolls as a creature of near-mythic grace, Arcanine can sprint over six thousand miles in a single day and night with fire roaring inside its chest. Its billowing cream mane and thunderous stride inspired centuries of legends, and scholars still point to weathered stone tablets depicting Arcanine beside the three winged titans of Kanto. Though never officially classed as a Legendary, many historians suspect it once shared their mythic mantle.
 
 ## Family
@@ -48,3 +52,4 @@ Arcanine carries Intimidate (Uncommon) and Flash Fire (Uncommon), plus the Rare 
 - **Extreme Speed** *(Rare)* — Arcanine's original signature move: an 80-power Normal attack with +2 priority that outspeeds almost all other priority moves.
 - **Burn Up** *(Rare)* — Unleashes a 130-power Fire blast that extinguishes the user's own Fire typing for the rest of its stay on the field.
 - **Raging Fury** *(Rare)* — A 120-power Fire rampage exclusive to Hisuian Arcanine's line that locks the user in for two to three turns before causing confusion.
+

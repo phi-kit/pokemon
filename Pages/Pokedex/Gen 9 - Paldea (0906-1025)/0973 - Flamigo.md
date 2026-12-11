@@ -2,6 +2,10 @@
 
 ![Flamigo](../../../Images/gen9/0973.jpg)
 
+## Description
+
+Flamigo is a tall, slender, bright-pink flamingo Pokémon with a plump, smooth oval body, folded wings, and extraordinarily long, thin legs ending in webbed feet. Its long, sinuous neck is tied into a neat, unmistakable knot near its base before rising to a small head with yellow eyes and a curved black-and-white beak. Its clean, minimalist contours closely resemble a classic lawn ornament.
+
 True to its Synchronize nature, an entire flock of Flamigo takes flight and strikes in uncanny unison, looking like a single crimson wave sweeping across wetlands. To keep the immense fighting energy coiled inside its belly from leaking out, this tall bird literally ties its own neck into a tight, flexible knot. Lawn ornaments in distant regions eerily mirror its balanced stance, prompting lighthearted fan theories that travelers modeled garden statues after sleeping Flamigo.
 
 ## Family
@@ -46,3 +50,4 @@ Flamigo has Scrappy (Rare), letting its Normal and Fighting moves hit Ghost-type
 - **Close Combat** *(Uncommon)* — Delivers a 120-power Fighting-type strike that can hit Ghost-types unresisted when paired with Scrappy.
 - **Brave Bird** *(Uncommon)* — Dives recklessly for 120-power Flying-type STAB damage at the cost of recoil.
 - **Tailwind** *(Uncommon)* — Doubles its team's Speed for four turns, enabling rapid offensive pressure.
+

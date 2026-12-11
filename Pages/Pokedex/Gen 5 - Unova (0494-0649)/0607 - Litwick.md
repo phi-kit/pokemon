@@ -2,6 +2,10 @@
 
 ![Litwick](../../../Images/gen5/0607.jpg)
 
+## Description
+
+Litwick is a tiny, squat candle Pokémon made of dripping white wax with a small, glowing purple-blue flame burning steadily atop its head. A thick, melting lock of wax drapes over one side of its face, leaving a single bright yellow oval eye peeking out above its tiny smiling mouth. Stubby, rounded wax nubs serve as tiny arms along its cylindrical body.
+
 While pretending to guide lost travelers through shadowy halls with its warm violet flame, Litwick secretly siphons their life force as fuel to keep its waxen wick burning. The brighter its candle glows, the closer its unsuspecting companion inches toward utter exhaustion. Tavern keepers in old Unovan towns nail iron charms above thresholds after hearing tales of children following friendly blue lights straight into abandoned mansions. Rumor holds that every Litwick begins when a forgotten chandelier drinks the last breath of a lonely estate.
 
 ## Family
@@ -45,3 +49,4 @@ Litwick has Flash Fire (granting Fire immunity and a 50% boost to its own Fire m
 
 - **Hex** *(Uncommon)* — A Ghost-type special attack that doubles in power from 65 to 130 against statused opponents.
 - **Memento** *(Rare)* — Sacrifices Litwick to harshly lower the target's Attack and Special Attack by two stages each.
+

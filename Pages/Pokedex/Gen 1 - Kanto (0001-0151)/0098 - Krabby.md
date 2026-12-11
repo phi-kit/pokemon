@@ -2,6 +2,10 @@
 
 ![Krabby](../../../Images/gen1/0098.jpg)
 
+## Description
+
+Krabby is a small, vibrant orange-red crab with a smooth, rounded pale cream lower carapace and a jagged red-orange upper shell crowned by two stubby eye-stalks. Its narrow, determined eyes sit above a wide cream mouth-plate. Four thin, segmented cream legs support its wide frame, while two oversized, heavy orange pincers extend forward from thick jointed arms.
+
 Scuttling sideways across sandy beaches and rocky tide pools, Krabby digs shallow burrows where it hides whenever gulls or trainers draw near. If cornered, it blows thick white foam from its mouth to look twice its size, and should a pincer snap off in battle, a fresh claw regenerates rapidly. Coastal fishermen tell fond tales of competitive Krabby snapping rhythms against driftwood at low tide, claiming the fiercest little drummers grow up to rule entire shorelines.
 
 ## Family
@@ -43,3 +47,4 @@ Krabby has Hyper Cutter (Uncommon, preventing Attack drops) and Shell Armor (Unc
 
 - **Crabhammer** *(Rare)* — The Krabby line's iconic signature move: a 100-power physical Water slam with an elevated critical-hit ratio.
 - **Guillotine** *(Rare)* — Snaps massive pincers for a one-hit knockout if its 30% accuracy hits.
+

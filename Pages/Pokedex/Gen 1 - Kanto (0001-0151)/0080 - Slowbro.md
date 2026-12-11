@@ -2,6 +2,10 @@
 
 ![Slowbro](../../../Images/gen1/0080.jpg)
 
+## Description
+
+Slowbro is a bulky, upright bipedal pink creature with a round, tan-striped belly, stubby clawed arms, and heavy two-clawed feet. Its broad head retains Slowpoke's curled ears, wide blank eyes, and pale muzzle, giving it a placid expression. Clamped firmly onto its tail is a large, spiraled gray-brown conical shell studded with blunt spikes, complete with narrow eyes peering from the base of its clamped jaw.
+
 When a Shellder latches onto a Slowpoke's tail, the resulting venom seeps into its bloodstream and triggers a sudden bipedal evolution into Slowbro. Freed from the burden of hunting alone, it now swims with ease, relying on the spiral-shelled passenger to scavenge scraps while the host remains pleasantly daydreaming. Researchers and fans alike marvel at a unique quirk of biology: if the Shellder ever detaches during battle, Slowbro promptly reverts to Slowpoke. Many suspect the Shellder is the true strategist steering the partnership.
 
 ## Family
@@ -48,3 +52,4 @@ Slowbro has Oblivious (Uncommon), Own Tempo (Uncommon), and the Rare Hidden Abil
 - **Shell Side Arm** *(Unique)* — Galarian Slowbro's signature 90-power Poison attack that automatically chooses physical or special damage based on which hurts the target more, with a 20% poison chance.
 - **Slack Off** *(Rare)* — Recovers half of Slowbro's maximum HP on demand, pairing with Regenerator for exceptional longevity.
 - **Future Sight** *(Uncommon)* — Sets a 120-power Psychic strike that lands two turns later, creating immense offensive pressure.
+

@@ -2,6 +2,10 @@
 
 ![Ekans](../../../Images/gen1/0023.jpg)
 
+## Description
+
+Ekans is a long, sleek purple serpent with a smooth, cylindrical body coiled in tight loops and a bright yellow belly stripe running along its underside. A broad yellow band encircles its neck like a collar, and its narrow head features slitted yellow eyes, a wide jaw, and a forked pink tongue. The tapered end of its body terminates in a segmented, cream-colored rattle.
+
 Gliding silently through tall grass, Ekans unhinges its flexible jaw to swallow whole Pidgey and Spearow eggs, puffing into an awkward lump before curling in hidden burrows to digest its meal in peace. Its flickering, purple tongue tastes scent particles in the air, guiding it toward unsuspecting nests while its smooth scales shed dirt cleanly. Rural orchard keepers secretly tolerate calm Ekans near barn eaves for keeping Rattata numbers down, though tales warn never to step near a rattling tail at dusk.
 
 ## Family
@@ -44,3 +48,4 @@ Ekans has Intimidate (Uncommon, lowering opposing Pokémon's Attack by one stage
 - **Glare** *(Rare)* — Intimidates the target with a terrifying gaze to inflict paralysis with 100% accuracy, notably affecting even Ground-type Pokémon.
 - **Coil** *(Rare)* — Winds up tightly to simultaneously raise Attack, Defense, and Accuracy by one stage each.
 - **Gunk Shot** *(Uncommon)* — Hurls filthy garbage at the foe for 120 base Poison damage with a 30% chance to poison.
+

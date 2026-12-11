@@ -2,6 +2,10 @@
 
 ![Rowlet](../../../Images/gen7/0722.jpg)
 
+## Description
+
+Rowlet is a small, round, owl-like avian Pokémon with plump light-brown plumage, a cream-white belly, and a heart-shaped white facial disc framing two large, dark, glossy eyes. Its stubby hooked beak is white on top and orange-brown on the underside, while a bright green two-leaf bow tie sits neatly on its chest. Short brown wings lined with green undersides, a leafy green tail, and tiny orange-brown talons complete its compact silhouette.
+
 Silently gliding through Alolan canopies under cover of dusk, Rowlet stalks unsuspecting prey before unleashing silent kicks and razor-sharp leaf feathers from above. By day it photosynthesizes in sunny clearings, rotating its round head nearly 180 degrees to inspect trainers behind it without shifting its wings. Adored across the islands for its leafy bow tie and spherical charm, this nocturnal fledgling famously prefers curling up inside cramped backpacks over staying neatly inside a Poké Ball.
 
 ## Family
@@ -46,3 +50,4 @@ Rowlet has the standard Grass starter Ability Overgrow and the Rare Hidden Abili
 
 - **Leafage** *(Uncommon)* — A Grass-type physical attack introduced in Generation 7 where Rowlet pelts the foe with razor-sharp leaves.
 - **Ominous Wind** *(Rare)* — A Ghost-type special attack that strikes with a repulsive gust of wind and has a 10% chance to raise all of the user's primary stats.
+

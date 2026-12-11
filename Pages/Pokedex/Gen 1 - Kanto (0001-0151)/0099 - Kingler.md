@@ -2,6 +2,10 @@
 
 ![Kingler](../../../Images/gen1/0099.jpg)
 
+## Description
+
+Kingler is a large, heavily armored crimson-orange crab with a cream-colored lower belly, four long slender cream legs, and a jagged crown of pointed red spikes lining the top ridge of its broad carapace. Its most striking feature is extreme asymmetry: its left claw is a massive, colossal, heavily notched crimson pincer nearly the size of its entire body, while its right claw is noticeably smaller and sleeker.
+
 Wielding one massively oversized pincer capable of crushing steel with ten thousand horsepower of force, Kingler struts along surf lines like an armored monarch. Yet its colossal claw is so heavy that the crustacean tilts clumsily when aiming and tires quickly if forced to fight prolonged duels. Harbor legends describe rival Kingler settling territory through silent, ritualized claw-waving contests on misty piers—and veteran mariners still swap stories of a rookie's underdog Krabby evolving mid-league to crush titans.
 
 ## Family
@@ -48,3 +52,4 @@ Kingler possesses Hyper Cutter (Uncommon), Shell Armor (Uncommon), and the Rare 
 - **Crabhammer** *(Rare)* — Kingler's signature 100-power physical Water attack boasting a high critical-hit ratio.
 - **Guillotine** *(Rare)* — A one-hit KO pincer strike that instantly faints targets of equal or lower level.
 - **Liquidation** *(Uncommon)* — Strikes with an 85-power Water slam that receives a 30% power surge from Sheer Force.
+

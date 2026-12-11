@@ -2,6 +2,10 @@
 
 ![Crocalor](../../../Images/gen9/0910.jpg)
 
+## Description
+
+Crocalor is a stocky, bipedal crocodilian Pokémon with a red, orange, and pale yellow body marked by rectangular yellow scales along its jaw, chest, and underside. Resting atop its broad, blunt snout and head is a ring-shaped crown of blazing orange-red flames cradling a spherical, pale yellow egg-like orb. It has small, dark-ringed eyes, pointed teeth jutting from its lower jaw, thick clawed limbs, and a short, heavy tail.
+
 Overflowing fire energy and restless vitality coalesce atop Crocalor's brow into a crackling, egg-shaped fireball cradled inside a nest of twigs. Its vocal cords sit directly beside its flame sac, causing raspy bellows to erupt as showering sparks whenever it bursts into song. Village bakers say the rhythmic popping of its fiery sombrero keeps dough rising evenly, and travelers often mistake its gravelly crooning for distant canyon thunder.
 
 ## Family
@@ -43,3 +47,4 @@ Crocalor keeps Blaze as its standard Ability for low-HP Fire boosts. Its Hidden 
 
 - **Snarl** *(Uncommon)* — Yells as if ranting at opposing Pokémon in a sound-based Dark-type attack that lowers their Special Attack by one stage.
 - **Will-O-Wisp** *(Uncommon)* — Shoots a sinister bluish-white flame at the target to inflict a burn, halving its physical attack damage and draining HP each turn.
+

@@ -2,6 +2,10 @@
 
 ![Nidoran♂](../../../Images/gen1/0032.jpg)
 
+## Description
+
+Nidoran♂ is a small, stocky violet-pink quadruped with darker purple spots scattered across its flanks and a sharp, conical horn protruding from its forehead. Its large, jagged ears feature bright teal interiors and serrated edges, framing crimson eyes and a small mouth with a single protruding upper fang. A row of sharp dorsal spikes runs along its spine above four short, three-clawed legs.
+
 Forever twitching its oversized ears toward the slightest rustle in the brush, Nidoran♂ scans the savanna for rivals and wandering predators alike. When cornered, it charges headfirst to drive its sharp, venom-coated horn deep into flesh, releasing poison proportional to its horn's length. Rural trackers read the scarred bark of roadside trees to judge a colony's dominance, while seasoned breeders swear male and female Nidoran share a single ancestral lineage.
 
 ## Family
@@ -43,3 +47,4 @@ Nidoran♂ shares Poison Point (Uncommon) and Rivalry (Uncommon) as standard Abi
 
 - **Horn Drill** *(Rare)* — A one-hit knockout move that impales the foe with a spinning horn, instantly fainting targets of equal or lower level if its 30% accuracy connects.
 - **Toxic Spikes** *(Uncommon)* — Sets poisoned traps on the opponent's field to poison grounded Pokémon upon entry.
+

@@ -2,6 +2,10 @@
 
 ![Spearow](../../../Images/gen1/0021.jpg)
 
+## Description
+
+Spearow is a compact, wiry brown bird with a messy, spiky crown of dark brown feathers, a pale cream belly, and short wings tinged with reddish-pink plumage at the tips. Its fiercely narrowed eyes sit behind a sharp, hooked pale-pink beak, giving it an intense, sharp-featured profile. A short brown tail feathers out behind its narrow frame, perched on slender three-toed pink feet.
+
 Belligerent and loud, Spearow compensates for its inability to fly high or far by flapping its stubby wings furiously to dart through low scrub while screeching warnings heard over half a mile away. It fiercely defends open fields and perches, pecking recklessly at creatures many times its size if they cross its territory. Trainers traveling toward Pewter City learn early to respect a lone Spearow's cry, as rural folklore warns a single sharp squawk can summon an entire storm-cloud flock within seconds.
 
 ## Family
@@ -44,3 +48,4 @@ Spearow's standard Ability is Keen Eye, preventing accuracy drops and ignoring o
 
 - **Drill Peck** *(Rare)* — A corkscrewing beak attack that deals 80 base physical Flying damage with 100% accuracy and no drawbacks.
 - **Mirror Move** *(Rare)* — Mimics the last attack used by the opponent and fires it right back.
+

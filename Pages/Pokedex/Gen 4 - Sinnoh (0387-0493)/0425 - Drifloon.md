@@ -2,6 +2,10 @@
 
 ![Drifloon](../../../Images/gen4/0425.jpg)
 
+## Description
+
+Drifloon is a small, buoyant balloon-like Pokémon with a spherical violet body, a fluffy white cloud-like tuft resting atop its head, and a crisp yellow X-shaped bandage-like marking across the center of its face. Two tiny oval black eyes sit on either side of the yellow cross, giving it a blank, floating appearance. Dangling from its bottom are two long, thin black string-like arms, each ending in a small yellow heart-shaped hand.
+
 Woven from drifting spirits and buoyant gas, Drifloon floats lazily on evening winds like an innocent lavender toy, its stitched yellow cross gleaming softly. A sinister irony lurks beneath that cute facade: it drifts down to clasp small children's hands, hoping to spirit them toward the afterlife, though its featherlight frame usually ends up tugged clumsily behind heavier kids instead. Community lore adores that grimly comedic paradox around Valley Windworks. Parents still tell twilight warnings never to chase stray balloons bobbing alone against dusk clouds.
 
 ## Family
@@ -45,3 +49,4 @@ Drifloon can have Aftermath, a Rare Ability that deals 25% of the attacker's max
 
 - **Destiny Bond** *(Rare)* — Links the user's fate to the opponent so that if the user faints from an opponent's attack before its next move, the attacker faints too.
 - **Strength Sap** *(Rare)* — Restores the user's HP by an amount equal to the target's Attack stat before lowering the target's Attack by one stage.
+

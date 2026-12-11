@@ -2,6 +2,10 @@
 
 ![Swampert](../../../Images/gen3/0260.jpg)
 
+## Description
+
+A broad-shouldered, heavily built amphibious biped with deep blue skin, a pale gray underside, and muscular arms tipped with webbed fingers. Twin curved black crests sweep backward from its head, mirrored by wide, fan-like black tail fins and serrated orange gill plates along its cheeks. Raised orange armor pads reinforce its forearms and knees.
+
 With rock-hard arms capable of shattering boulders in a single blow or towing a one-ton stone effortlessly through surf, Swampert commands both turbulent seas and muddy shores. Its sweeping dorsal fins register minuscule changes in tidal swells and gale winds, alerting it to brewing tempests long before barometers drop. Sensing danger, it fortifies its coastal den by stacking heavy stones into makeshift breakwaters. Old harbor hands swear by watching wild Swampert, treating their frantic stone-piling as nature’s surest typhoon warning.
 
 ## Family
@@ -49,3 +53,4 @@ Swampert uses Torrent normally and Damp (Uncommon) as its Hidden Ability to neut
 - **Muddy Water** *(Uncommon)* — Originally introduced as the signature Water-type attack of Swampert's line, it strikes all foes and has a 30% chance to drop accuracy.
 - **Hydro Cannon** *(Rare)* — An ultimate Water-type starter move that blasts the opponent with a colossal torrent of water, leaving the user unable to act on the next turn.
 - **Hammer Arm** *(Uncommon)* — Swings a heavy, muscular fist for high Fighting-type physical damage while lowering the user's own Speed by one stage.
+

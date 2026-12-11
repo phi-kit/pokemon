@@ -2,6 +2,10 @@
 
 ![Munkidori](../../../Images/gen9/1015.jpg)
 
+## Description
+
+Munkidori is a slender, bipedal monkey Pokémon with sleek black fur, a pale lavender-gray face, and a long, curling dark tail tipped with bright magenta. Wrapped diagonally across its head like a tilted headband is a glowing, neon-purple chain adorned with a bright cyan orb, shading its sly, half-lidded magenta eyes. Its thin, nimble limbs end in pale, elongated fingers and toes, giving it an agile, wiry silhouette.
+
 Once clumsy and dim-witted, Munkidori underwent a dramatic surge in intellect when Pecharunt's binding mochi formed a glowing Toxic Chain around its brow. From safe vantage points high in Kitakami's trees, it wields dazzling psychic waves to disorient enemies and lace its attacks with virulent poison. Scholars note its smug grin rarely wavers even when its plots unravel. Fans of Kitakami myth often compare the cunning retainer to the scheming monkey of ancient folktales—only twisted by an ambitious master's purple confection.
 
 ## Family
@@ -45,3 +49,4 @@ Munkidori features Toxic Chain (Rare, shared by the Loyal Three), adding a 30% c
 - **Parting Shot** *(Rare)* — Lowers the target's Attack and Special Attack by one stage before immediately switching Munkidori out.
 - **Sludge Wave** *(Uncommon)* — Unleashes a 95-power Poison-type spread wave that pairs with Toxic Chain to spread bad poison.
 - **Psychic** *(Uncommon)* — Hits the target with 90-power Psychic-type STAB force with a 10% chance to lower Special Defense.
+

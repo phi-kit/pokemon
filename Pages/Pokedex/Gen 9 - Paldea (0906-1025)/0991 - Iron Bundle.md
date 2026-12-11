@@ -2,6 +2,10 @@
 
 ![Iron Bundle](../../../Images/gen9/0991.jpg)
 
+## Description
+
+Iron Bundle is a small, bipedal robotic penguin Pokémon with a polished, metallic crimson-and-white body and a glossy black head faceplate featuring glowing, pixelated cyan eyes. Its bright yellow beak and metallic flippers contrast with a translucent, spherical icy-blue containment pack attached to its back by a flexible, ribbed hose. Its short, metallic feet and rounded torso give it a playful, mechanical silhouette.
+
 Skimming across frozen ledges on built-in ski feet, Iron Bundle looks like a cheerful robotic Delibird until its detachable sack unleashes subzero hydro blasts. Powered by an internal ice-generating turbine, this nimble Future Paradox Pokémon rockets around Area Zero faster than almost any organic rival. Though the Violet Book cites fringe theories of a lost civilization crafting it as a winter courier, modern trainers jokingly call it a rogue cryogenic delivery drone. Beneath its blinking pixel eyes, every festive chime precedes an unforgiving blizzard.
 
 ## Family
@@ -45,3 +49,4 @@ Iron Bundle carries Quark Drive (Rare, shared among Future Paradox Pokémon) as 
 - **Freeze-Dry** *(Rare)* — Rapidly cools the target for 70-power Ice-type STAB damage that is uniquely super-effective against Water-type Pokémon.
 - **Hydro Pump** *(Uncommon)* — Blasts the target with a huge volume of water for 110-power special Water-type STAB damage.
 - **Flip Turn** *(Uncommon)* — Deals Water-type damage and pivots out immediately to maintain momentum.
+

@@ -2,6 +2,10 @@
 
 ![Carnivine](../../../Images/gen4/0455.jpg)
 
+## Description
+
+Carnivine is a hovering, vine-like plant Pokémon whose large, round bright-green head splits open into a colossal Venus-flytrap jaw lined with sharp white thorns and a vivid red interior. Pale-green spots dot its rounded skull above bright yellow eyes, while dark-green tendrils hang loosely beneath its neck like trailing roots. Two long, slender vine arms extend from its sides, each terminating in a broad, jagged-edged green leaf.
+
 Anchored high in moss-draped marsh trees by its vine-like tendrils, Carnivine hangs motionless with its jagged maw propped wide, exhaling a sugary, nectar-sweet scent from its saliva. Unwary insects and small creatures drawn to the aroma are snapped up in a heartbeat, after which the plant spends an entire day slowly digesting its catch. Old swamp tales warn wanderers never to trust the sudden perfume of wildflowers among dead cypresses, lest the canopy itself clamp shut above their heads.
 
 ## Family
@@ -43,3 +47,4 @@ Carnivine's sole Ability is Levitate, an Uncommon defensive Ability that keeps i
 
 - **Power Whip** *(Uncommon)* — Violently lashes the target with thick vines for massive 120-power physical Grass-type damage.
 - **Ingrain** *(Uncommon)* — Roots the user into the ground to heal 1/16 max HP every turn and block forced switches, though it prevents switching out.
+

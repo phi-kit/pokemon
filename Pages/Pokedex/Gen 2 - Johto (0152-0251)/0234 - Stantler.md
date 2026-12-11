@@ -2,6 +2,10 @@
 
 ![Stantler](../../../Images/gen2/0234.jpg)
 
+## Description
+
+Stantler is a slender, tan-furred stag with long, spindly legs tipped in dark-brown hooves, a cream belly, and a fluffy white tail. Its most striking feature is a pair of large, curved, tan antlers cradling smooth, dark-brown spherical orbs that create the uncanny illusion of wide, staring eyes. A dark-brown nose, pointed ears, and a small goatee tuft frame its narrow face.
+
 Stantler's sweeping antlers subtly warp the surrounding air, bending light and sound into vivid illusions that trap predators in waking dreams. At the base of each branch sit smooth black orbs once prized for sleep remedies, a demand that drove the noble deer near extinction before strict protections took hold. Woodland lore tells travelers never to follow mist-shrouded trails at dusk, for a sentinel Stantler may be weaving phantom paths to keep sacred groves hidden.
 
 ## Family
@@ -43,3 +47,4 @@ Stantler has Intimidate and the Uncommon Ability Frisk, revealing the target's h
 - **Psyshield Bash** *(Rare)* — Cloaks itself in psychic energy to slam the foe while raising its Defense by one stage, triggering evolution into Wyrdeer.
 - **Me First** *(Rare)* — Steals and executes the target's intended attacking move at 1.5x power if Stantler moves first.
 - **Role Play** *(Uncommon)* — Mimics the target completely, copying the opponent's Ability onto itself.
+

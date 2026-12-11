@@ -2,6 +2,10 @@
 
 ![Rhydon](../../../Images/gen1/0112.jpg)
 
+## Description
+
+Rhydon is a massive, upright bipedal armored dinosaur covered in thick, sculpted gray rock-like plating with a segmented cream-colored belly and a thick, banded tail. A large, spiraling drill-like horn projects straight from its snout above fierce red eyes, flanked by jagged ear crests and a row of sharp dorsal spikes running down its back. Bulky clawed arms and heavy three-toed legs anchor its towering silhouette.
+
 Standing upright on sturdy hind legs, Rhydon gains newfound intelligence alongside a drill-like horn that rotates fiercely enough to bore through raw diamond. Its hide grows so dense that the armored titan can wade unscathed through molten lava exceeding three thousand degrees, shrugging off cannon fire like falling pebbles. Across Kanto and Johto, carved Rhydon statues flank prestigious Gym arenas—a reverence fans trace back to its legendary status as the very first Pokémon conceived.
 
 ## Family
@@ -47,3 +51,4 @@ Rhydon retains Lightning Rod (Uncommon), the Rare Rock Head (preventing recoil d
 - **Megahorn** *(Rare)* — Unleashes a devastating 120-power physical Bug attack against Grass- and Psychic-type foes.
 - **Hammer Arm** *(Uncommon)* — Swings a heavy fist for 100 base Fighting damage at the cost of lowering Speed by one stage.
 - **Horn Drill** *(Rare)* — A one-hit KO strike that instantly faints targets of equal or lower level.
+

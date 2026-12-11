@@ -2,6 +2,10 @@
 
 ![Dialga](../../../Images/gen4/0483.jpg)
 
+## Description
+
+Dialga is a colossal, quadrupedal sauropod-like dragon Pokémon covered in sleek steel-blue hide armored with heavy silver-gray metallic plating across its chest, head, back, and legs. A massive, faceted sky-blue diamond sits embedded in its broad armored chest plate, while bright cyan glowing lines trace geometric circuits along its neck, flanks, and sweeping dorsal fin. A curved, crest-like metallic crown rises from its horned head above fierce red eyes, balanced by a thick tail and silver-clawed feet.
+
 Honored in Sinnoh myth as the deity of time, Dialga was born with the power to accelerate, rewind, or halt the flow of history with a single Roar of Time. Time itself began flowing at its creation, and scholars believe every beat of Dialga's heart regulates the steady pulse of the universe's clockwork. Its Steel-hard hide and diamond chestplate evoke an immortal astrolabe, inspiring theories that its Origin Forme mimics Arceus's own silhouette to anchor reality's timeline.
 
 ## Family
@@ -50,3 +54,4 @@ Dialga's standard Ability is Pressure, an Uncommon Legendary-staple trait that f
 - **Roar of Time** *(Unique)* — Dialga's signature move; blasts the target with a temporal distortion of 150 special Dragon-type power so intense that the user must recharge the next turn.
 - **Flash Cannon** *(Uncommon)* — Gathers light energy and releases it for 80 special Steel-type STAB damage with a 10% chance to lower Special Defense.
 - **Aura Sphere** *(Rare)* — Fires an unerring 80-power Fighting-type blast of aura that never misses.
+

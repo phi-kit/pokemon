@@ -2,6 +2,10 @@
 
 ![Zigzagoon](../../../Images/gen3/0263.jpg)
 
+## Description
+
+A small, bristly raccoon-like quadruped whose coat alternates in jagged bands of warm brown and cream fur. Dark brown rings encircle its bright eyes, and a pink-tipped black nose juts from its pointed muzzle. Short legs with black paws and a spiky, tufted tail complete its zig-zagged outline.
+
 Restlessly darting back and forth in erratic zigzags, this curious omnivore inspects every tuft of grass and hollow log in search of buried treats. Its jagged, bristly coat camouflages it amidst swaying meadow reeds, and when cornered by stronger predators, it dramatically flops over to play dead. Trainers half-jokingly credit Zigzagoon with fueling Hoenn’s entire roadside economy, as its uncanny knack for scavenging turns up misplaced potions and glittering nuggets. Tree trunks scarred by its tiny claws mark overlapping foraging territories.
 
 ## Family
@@ -46,3 +50,4 @@ Zigzagoon has Pickup, which passively gathers free items after battles, or Glutt
 
 - **Belly Drum** *(Rare)* — Halves the user's maximum HP to immediately maximize its Attack stat to +6 stages, setting up devastating physical sweeps.
 - **Covet** *(Uncommon)* — Approaches the target endearingly before dealing Normal-type damage and stealing the foe's held item if the user holds none.
+

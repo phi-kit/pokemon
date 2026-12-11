@@ -2,6 +2,10 @@
 
 ![Dracozolt](../../../Images/gen8/0880.jpg)
 
+## Description
+
+Dracozolt is a bizarre, mismatched bipedal chimera Pokémon combining a small, bright yellow-and-green raptor-like upper torso with a gigantic, heavy dark-green reptilian lower body. Its petite yellow head features large, cheerful eyes, crimson-rimmed cheeks, and a lightning-bolt crest, while its enormous lower half boasts thick, clawed green legs and a massive, spiny red-and-green tail. The abrupt seam between its slender upper torso and colossal hips gives it an unmistakable, lopsided silhouette.
+
 Reconstructed by Cara Liss from mismatched fossils on Route 6, Dracozolt pairs a shivering, electrically charged upper body with the colossal hind legs of an ancient terrestrial predator. Its mighty lower muscles once allowed it to sprint effortlessly across prehistoric plains, yet its tiny forequarters generate excess voltage that leaves it perpetually jittery. Paleontologists still debate how such a chimeric creature survives so cheerfully, fueling the widespread community belief that Dynamax energy itself stabilizes these unnatural restorations.
 
 ## Family
@@ -45,3 +49,4 @@ Dracozolt has Volt Absorb (Uncommon), healing HP when struck by Electric moves, 
 - **Bolt Beak** *(Rare)* — An 85-power Electric-type physical strike exclusive to Dracozolt and Arctozolt whose base power doubles to 170 if the user moves before the target.
 - **Dragon Claw** *(Uncommon)* — An 80-power Dragon-type physical slash providing reliable secondary STAB.
 - **Fire Fang** *(Uncommon)* — A Fire-type biting attack that covers Grass- and Steel-types resisting Bolt Beak.
+

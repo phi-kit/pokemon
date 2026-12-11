@@ -2,6 +2,10 @@
 
 ![Articuno](../../../Images/gen1/0144.jpg)
 
+## Description
+
+Articuno is a majestic, regal ice-blue avian with a sleek slender torso, a pale frost-blue chest, and a dramatic three-pointed dark-blue crest rising from its forehead above piercing crimson eyes. Its broad, sweeping wings are composed of layered, translucent crystal-like sky-blue feathers, while an extraordinarily long, flowing dark-blue ribbon tail trails gracefully far behind it. Delicate gray talons anchor its elegant silhouette.
+
 With translucent wings forged from crystalline ice, Articuno chills moisture in the surrounding air as it flies, conjuring sudden blizzards across jagged alpine peaks. Rather than seeking battle, it glides serenely above frozen ridgelines, its long cerulean tail trailing ribbons of frost beneath the aurora. Mountain folklore reveres this elusive mirage bird as a merciful savior, telling of frostbitten climbers guided back to safety by a shimmering blue silhouette emerging through blinding snow.
 
 ## Family
@@ -50,3 +54,4 @@ Articuno's standard Ability is Pressure, a Rare Legendary trait forcing foes to 
 - **Mind Reader** *(Rare)* — Locks onto the target so Articuno's next move—most notoriously Sheer Cold—is guaranteed to hit.
 - **Sheer Cold** *(Rare)* — An absolute-zero one-hit KO attack that instantly faints non-Ice foes, turning lethal when paired with Mind Reader.
 - **Freezing Glare** *(Unique)* — Galarian Articuno's signature 90-power special Psychic beam with a 10% chance to freeze the target.
+

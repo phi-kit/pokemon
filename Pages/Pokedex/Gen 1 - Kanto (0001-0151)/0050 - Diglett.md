@@ -2,6 +2,10 @@
 
 ![Diglett](../../../Images/gen1/0050.jpg)
 
+## Description
+
+Diglett is a tiny, cylindrical brown mole-like creature emerging vertically from a jagged ring of upturned brown soil and small pebbles. Its smooth, rounded dome head has no visible ears or limbs, featuring only two small, glossy vertical oval black eyes and a prominent, shiny oval pink nose protruding from the center of its face.
+
 Skimming barely a foot beneath plowed pastures, Diglett leaves behind a trail of freshly aerated soil that farmers treasure for boosting harvests. Because its skin burns under prolonged sunlight, it pops above ground only in dim shadows, retreating faster than a startled blink. Generations of trainers have traded wild theories about what lies beneath that rounded brown mound, from subterranean centipede legs to muscular underground bodies.
 
 ## Family
@@ -48,3 +52,4 @@ Diglett has Sand Veil (Uncommon, boosting evasion in sandstorms) and the Rare Ar
 
 - **Fissure** *(Rare)* — Opens a chasm in the earth to score a one-hit knockout on grounded targets if its 30% accuracy hits.
 - **Sucker Punch** *(Uncommon)* — Strikes first with +1 priority for 70 base Dark damage if the target is preparing a damaging attack.
+

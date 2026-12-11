@@ -2,6 +2,10 @@
 
 ![Alcremie](../../../Images/gen8/0869.jpg)
 
+## Description
+
+Alcremie is a petite, confection-like Pokémon sculpted from billowing swirls of whipped cream that form a tiered, ruffled dress-like lower body and voluminous, curled hair-like puffs around its head. Its small face features sweet, colored eyes framed by twin decorative garnishes—such as strawberries, berries, flowers, or stars—perched above its brows. Depending on its variety, its creamy body appears in pastel shades of vanilla, ruby, matcha, mint, lemon, salted, caramel, or rainbow swirl.
+
 When Milcery spins in delight while clutching a sweet garnish, it transforms into Alcremie, piping swirls of whipped cream that taste heavenly enough to soothe bitter rivalries. When threatened, however, it flings dizzying globs of Sweet-scented frosting at foes, shielding allies with Decorate buffs and Aroma Veil poise. Connoisseurs fiercely debate which swirl flavor reigns supreme, though fairy-tale bakers insist every Alcremie's flavor reflects the exact mood of the Trainer who spun beside it.
 
 ## Family
@@ -49,3 +53,4 @@ Alcremie features Sweet Veil (Uncommon) to keep its team awake and Aroma Veil (U
 - **Decorate** *(Unique)* — Alcremie's signature Fairy-type status move that sharply raises a target ally's Attack and Special Attack by two stages each, even bypassing Protect.
 - **Mystical Fire** *(Rare)* — A 75-power Fire-type attack that lowers the foe's Special Attack by one stage.
 - **Recover** *(Uncommon)* — Restores 50% of Alcremie's maximum HP to sustain its bulky support or Calm Mind sets.
+

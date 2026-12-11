@@ -2,6 +2,10 @@
 
 ![Shuppet](../../../Images/gen3/0353.jpg)
 
+## Description
+
+A small, floating slate-gray puppet resembling a draped cloth doll, with a pointed, horn-like spike rising from the crown of its round head. A wide, scalloped lower hem sways gently in the air without limbs, and a pale gray collar rings its neck. Bright sky-blue eyes with dark pupils stare intensely from its shadowy face.
+
 Drawn like a moth to quiet bitterness, Shuppet drifts under the eaves of restless households after dusk to siphon envy, spite, and unspoken grudges through its crowning horn. Though unsettling to behold, old Hoennese folklore treats its nightly visits as an odd blessing, claiming families wake lighter in spirit once the Ghost-type has fed on lingering resentment. Rural elders still warn children never to harbor petty hatred near discarded toys, whispering that a well-fed Shuppet eventually seeks an abandoned vessel to inhabit.
 
 ## Family
@@ -44,3 +48,4 @@ Shuppet has Insomnia (preventing sleep) or Frisk (Uncommon), which reveals oppos
 
 - **Grudge** *(Rare)* — Depletes all PP of the move that knocks out the user on the same turn.
 - **Phantom Force** *(Uncommon)* — Vanishes on turn one and strikes through Protect on turn two for heavy Ghost-type damage.
+

@@ -2,6 +2,10 @@
 
 ![Qwilfish](../../../Images/gen2/0211.jpg)
 
+## Description
+
+Qwilfish is a round, spherical pufferfish colored dark teal across its upper half and pale cream along its rounded underbelly. Thick, sharp, cone-shaped spikes jut outward from every side of its inflated body. A wide, pink-lipped mouth sits between its wide eyes, while a flat, paddle-like teal tail fin with pale circular spots extends behind it.
+
 Because its round frame makes it a clumsy swimmer, Qwilfish survives open waters by swallowing gallons of seawater in a heartbeat, ballooning to double its size to intimidate predators. When cornered, it fires venom-tipped quills outward in every direction, turning a modest fish into a drifting hazard. Coastal sailors still compare it to a living naval mine, warning divers that mistaking a puffed-up Qwilfish for harmless flotsam guarantees a painful lesson in humility.
 
 ## Family
@@ -48,3 +52,4 @@ Qwilfish has Poison Point and Swift Swim, doubling its Speed in rain. Its Uncomm
 - **Fell Stinger** *(Rare)* — Stabs the foe with venomous spines, drastically raising Attack by three stages if the strike scores a KO.
 - **Destiny Bond** *(Uncommon)* — Takes the opponent down with it if Qwilfish is knocked out before its next action.
 - **Toxic Spikes** *(Uncommon)* — Scatters venomous spikes across the enemy field to poison or badly poison grounded switch-ins.
+

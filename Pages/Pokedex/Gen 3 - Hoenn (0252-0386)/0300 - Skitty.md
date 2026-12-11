@@ -2,6 +2,10 @@
 
 ![Skitty](../../../Images/gen3/0300.jpg)
 
+## Description
+
+A small, dainty pink kitten with a crescent-shaped cream face, perpetually closed slit-like eyes, and oversized, rounded pink ears tipped in cream. A thick cream collar rings its neck, and four tiny paws carry its slender body. Its long pink tail ends in a plump, pincushion-like tuft sprouted with three yellow-tipped bristles.
+
 Irresistibly playful, Skitty chases anything that flutters or rolls, frequently spinning in frantic circles after its own pin-cushioned tail until it collapses in a dizzy heap. Though wild individuals are famously aloof at first, its endearing antics and Cute Charm quickly melt even the sternest Trainer's resolve. Beyond Hoenn Contest stages, Pokéfans across every region endlessly chuckle over daycare lore linking tiny Skitty to colossal Wailord within the same egg group—proof that biology ignores sheer scale. On quiet evenings, it curls beneath sunlit windowsills purring softly.
 
 ## Family
@@ -42,3 +46,4 @@ Skitty has Cute Charm (Uncommon), which can infatuate contact attackers of the o
 
 - **Assist** *(Rare)* — Randomly selects and executes a move known by one of the user's benched party members.
 - **Copycat** *(Uncommon)* — Mimics and immediately uses the very last move executed by any Pokémon on the field.
+

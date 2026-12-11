@@ -2,6 +2,10 @@
 
 ![Aegislash](../../../Images/gen6/0681.jpg)
 
+## Description
+
+Aegislash is an imposing, levitating royal sword-and-shield Pokémon with a broad, golden-hilted steel blade and a large, circular metallic shield embossed with dark-gray and gold concentric rings. A single glowing violet eye gazes out from a dark opening beneath its crown-like golden pommel, flanked by two long, dark-purple cloth arms tipped with pale yellow fringes. Its shield rests prominently in front of its blade or swings aside to expose its sharp metallic edge.
+
 Generations of kings stood beside Aegislash, whose innate ability to read leadership qualities allegedly crowned Kalos's greatest monarchs while exposing tyrants with a silent glance. Shifting seamlessly between Blade Forme and Shield Forme via Stance Change, it manipulates spiritual power to shatter defenses or turn aside catastrophic blows. Historians still debate whether Aegislash merely served ancient thrones or subtly ruled behind them, draining the ambition of weak-willed rulers until only its golden hilt remained.
 
 ## Family
@@ -50,3 +54,4 @@ Aegislash possesses the Unique Stance Change, its signature ability. Stance Chan
 - **King's Shield** *(Unique)* — Aegislash's signature +4 priority protective move that reverts it to Shield Forme, blocks incoming attacking moves, and lowers the Attack of any contact attacker (by two stages in Gen 6–7, one stage in Gen 8+).
 - **Sacred Sword** *(Rare)* — A precise Fighting-type blade strike that slices right through the opponent's Defense and evasion stat boosts.
 - **Shadow Sneak** *(Uncommon)* — A +1 priority Ghost-type STAB strike that lets Blade Forme Aegislash pick off weakened targets before they can retaliate.
+

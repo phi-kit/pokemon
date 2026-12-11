@@ -2,6 +2,10 @@
 
 ![Dondozo](../../../Images/gen9/0977.jpg)
 
+## Description
+
+Dondozo is a colossal, bulky catfish Pokémon with a deep navy-blue armored body, a cream-white belly, and a massive, wide mouth framed by long, pale yellow whisker-like barbels. A thick, pale-white crest with wavy ridges arches across its broad head and along its back, shading small, intense yellow eyes. Heavy, rounded pectoral fins and a broad, paddle-like tail give it an imposing, leviathan build.
+
 Despite its colossal size and bottomless appetite, the giant catfish Dondozo is surprisingly clumsy when hunting on its own. To survive in Casseroya Lake, it swallows a clever Tatsugiri into its mouth, acting as an unstoppable armored vessel while its tiny passenger issues tactical commands. Local fishermen tell of an ancient famine when Dondozo's unchecked gluttony nearly emptied the waters, forcing the gentle giant to swear loyalty to a sharper mind. Together, the titan and its hidden general rule the murky depths in unbroken harmony.
 
 ## Family
@@ -44,3 +48,4 @@ Dondozo has Unaware (Rare), allowing it to ignore opposing stat boosts when taki
 - **Order Up** *(Unique)* — Dondozo's signature Dragon-type attack dishes out 80-power damage and, if a Tatsugiri is inside its mouth via Commander, raises Attack (Curly), Defense (Droopy), or Speed (Stretchy) by one stage.
 - **Wave Crash** *(Uncommon)* — Unleashes a massive 120-power physical Water-type crash at the cost of recoil damage.
 - **Yawn** *(Uncommon)* — Induces drowsiness that puts the target to sleep at the end of the next turn, forcing switches.
+

@@ -2,6 +2,10 @@
 
 ![Leafeon](../../../Images/gen4/0470.jpg)
 
+## Description
+
+Leafeon is a graceful, quadrupedal fox-like Pokémon with sleek cream-colored fur, rich dark-brown paws, and vibrant leafy-green botanical accents sprouting from its ears, chest, legs, and forehead. Its long, pointed ears and sweeping, blade-like tail resemble crisp, veined green leaves with subtly notched edges, framing large brown eyes and a tiny dark nose. Slender, agile limbs and small leafy tufts along its ankles emphasize its nimble, organic silhouette.
+
 Evolving amid moss-covered forest stones, Leafeon draws nourishment directly from sunlight through cellular photosynthesis, exhaling crisp, purified air wherever it rests. Though peaceful by temperament and reluctant to fight, it hones its blade-sharp leaf tail until it can cleave a thick tree trunk in a single stroke. Woodsmen claim that resting near a sun-drowsy Leafeon eases weary lungs, and old forest lore notes its sweet, grassy perfume deepens into the scent of crisp autumn leaves as the years pass.
 
 ## Family
@@ -44,3 +48,4 @@ Leafeon's standard Ability is Leaf Guard, an Uncommon sun-weather Ability that p
 - **Leaf Blade** *(Uncommon)* — Slashes the target with a razor-sharp leaf for 90 physical Grass-type power and a high critical-hit ratio.
 - **Solar Blade** *(Rare)* — Condenses sunlight into a 125-power physical Grass-type blade that strikes in a single turn during harsh sunlight.
 - **Synthesis** *(Uncommon)* — Restores half of Leafeon's max HP normally, or two-thirds in harsh sunlight.
+
